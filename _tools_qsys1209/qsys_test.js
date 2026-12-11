@@ -37,11 +37,15 @@ const job = 'doctor'; s.jq[job] = 21; s.act = s.act.filter(a => a.lane !== 'job'
 for (let i = 0; i < 4; i++) { day(); L.tick(); G.p.money += 3000; G.p.fame += 20; G.p.solved += 5; G.met.push(1000 + i); G.p.techs.push('t' + i + Math.random()); G.ret.push(i + 100); G.p.battles++; G.p.city = i % 2 ? 'a' : 'b'; }
 console.log('jq doctor', s.jq[job], 'perk', L.perkPct());
 // 6) 직업 일감(조사봇 초안) 확인
+// 12/12 오너 결정: v2 원고(jobdraft_v2)는 장마다 일감 10개 + 장 마무리 1개 × 10장 = 직업마다 110개가 정상
+const JOBQ_CHAPTERS = 10, JOBQ_PER_CHAPTER = 10, JOBQ_CHAPTER_END = 1;
+const JOBQ_EXPECTED = JOBQ_CHAPTERS * (JOBQ_PER_CHAPTER + JOBQ_CHAPTER_END);
 for (const jb of ['doctor', 'wood', 'shop']) {
-  const seq = L.jobqSeq(jb) || Array.from({ length: 220 }, (_, q) => L.jobQuest(jb, q));
-  ok(seq.length === 220, jb + ' 직업 줄기 220개 ' + seq.length);
+  const seq = L.jobqSeq(jb) || Array.from({ length: JOBQ_EXPECTED }, (_, q) => L.jobQuest(jb, q));
+  const lastEnd = seq.ends && seq.ends.length ? seq.ends[seq.ends.length - 1] : seq.length;   // 장 끝 번호가 있으면 마지막 장 끝 = 전체 길이
+  ok(seq.length === JOBQ_EXPECTED && lastEnd === seq.length, jb + ' 직업 줄기 ' + JOBQ_EXPECTED + '개 ' + seq.length);
   const seen = new Set(); let dup = 0; for (const x of seq) { const k = x.kind === 'jobq' ? (x.ct ? 'ct' : x.tpl) + '|' + x.c : x.metric + '|' + x.noun + '|' + x.n; if (seen.has(k)) dup++; seen.add(k); }
-  console.log(jb, '중복', dup, '/ 220', L.jobqSeq(jb) ? '(고유 일감 틀)' : '(옛 생성기)'); ok(dup === 0, jb + ' 같은 직업 안 중복 0');
+  console.log(jb, '중복', dup, '/ ' + seq.length, L.jobqSeq(jb) ? '(고유 일감 틀)' : '(옛 생성기)'); ok(dup === 0, jb + ' 같은 직업 안 중복 0');
 }
 // 8) 업적 등록
 L.regAch(); ok(REG && REG.length === 6 + 3 + 1 + 43 && REG[0].name.split('|').length === 18, '업적 18칸 이름 ' + (REG && REG.length));
