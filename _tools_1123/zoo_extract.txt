@@ -1,0 +1,97 @@
+﻿/* ===== 동물원 (사회 · 생물): 사냥터에서 처음 보는 짐승을 사로잡아 소지품에 넣고, 동물원으로 보낸다 ===== */
+(function(){if(TECH.zoo)return;const t={id:'zoo',n:"Zoo",f:['bio','cul'],lane:'bio',t:5,sp:true,lv:0,cat:'soc',req:['bio_4_1'],
+  d:"Modern · Biology — collect rare beasts from home and abroad, raise them and show them to the people. With this tech, you can meet and capture beasts you haven't seen at hunting grounds in towns at home and abroad. Captured beasts are carried in your inventory (cages) and sent to the zoo. More beasts mean more admission fees and fame."};
+  TECHS.push(t);TECH.zoo=t;(CHAINS.bio=CHAINS.bio||[]).push('zoo');CHAINS.bio.sort((a,b)=>TECH[a].t-TECH[b].t||(TECH[a].sp?1:0)-(TECH[b].sp?1:0)||(TECH[a].j||0)-(TECH[b].j||0));
+  if(typeof TT!=='undefined')TT.cache={};if(typeof TECH_ICON!=='undefined'&&TECH_ICON.zoo==null&&TECH_ICON.bio_1_0!=null)TECH_ICON.zoo=TECH_ICON.bio_1_0;})();
+// 짐승: n 이름 · w 사는 곳(나라 또는 고을 id) · pop 인기(관람료) · diff 사로잡기 어려움 · d 설명
+const ZOO_A=[
+ {id:'tiger',n:"Tiger",w:['joseon','jurchen'],pop:40,diff:85,d:"Lord of the mountains. The zoo's top attraction."},
+ {id:'leopard',n:"Leopard",w:['joseon'],pop:30,diff:70,d:"A nimble hunter that climbs rocks."},
+ {id:'moonbear',n:"Asiatic black bear",w:['joseon','neutral'],pop:24,diff:65,d:"A white half-moon mark on its chest."},
+ {id:'wolf',n:"Wolves",w:['joseon','jurchen','mongol'],pop:14,diff:45,d:"Ancestor of wild dogs, howling in packs."},
+ {id:'fox',n:"Fox",w:['joseon','japan'],pop:10,diff:25,d:"Long-tailed trickster."},
+ {id:'otter',n:"Otter",w:['joseon'],pop:14,diff:30,d:"A skilled fisher underwater."},
+ {id:'muskdeer',n:"Musk deer",w:['joseon'],pop:12,diff:30,d:"Males have long fangs. Famous for musk pods."},
+ {id:'goral',n:"Goral",w:['joseon'],pop:12,diff:40,d:"A mountain goat that leaps across cliffs."},
+ {id:'leopardcat',n:"Leopard cat",w:['joseon','annam'],pop:10,diff:30,d:"A wildcat with tiger-like stripes."},
+ {id:'crane',n:"Red-crowned crane",w:['joseon','jurchen'],pop:18,diff:30,d:"Crane with a red crown. Symbol of long life."},
+ {id:'spoonbill',n:"Black-faced spoonbill",w:['joseon'],pop:14,diff:25,d:"Stirs the mudflats with its spoon-shaped bill."},
+ {id:'amurleopard',n:"Amur leopard",w:['jurchen'],pop:34,diff:75,d:"A long-furred leopard of snowy forests."},
+ {id:'brownbear',n:"Brown bear",w:['jurchen','matsumae'],pop:26,diff:72,d:"The largest of all bears."},
+ {id:'reindeer',n:"Reindeer",w:['jurchen'],pop:16,diff:30,d:"Northern deer where both sexes have antlers."},
+ {id:'lynx',n:"Lynx",w:['jurchen','mongol'],pop:18,diff:50,d:"A big wildcat with tufts on its ear tips."},
+ {id:'panda',n:"Giant panda",w:['chengdu','chongqing','xian'],pop:60,diff:55,d:"A black-and-white bear that eats only bamboo. Crowds gather just to look."},
+ {id:'goldmonkey',n:"Golden snub-nosed monkey",w:['chengdu','xian','chongqing'],pop:30,diff:45,d:"A monkey with golden fur and a blue face."},
+ {id:'redpanda',n:"Red panda",w:['chengdu','kunming'],pop:28,diff:35,d:"A red-furred animal that looks like a raccoon."},
+ {id:'alligator',n:"Chinese alligator",w:['nanjing','anqing','wuchang','nanchang','hangzhou','suzhou','yangzhoufu'],pop:26,diff:55,d:"A small alligator living in the Yangtze."},
+ {id:'davidsdeer',n:"Père David's deer",w:['beijing','tianjin','baoding'],pop:22,diff:35,d:"A deer said to look like a horse, cow, deer and donkey at once."},
+ {id:'peacock',n:"Peacock",w:['kunming','guilin','guangdong','hainan','hanoi'],pop:22,diff:20,d:"Spreads its tail feathers like a fan."},
+ {id:'gibbon',n:"Gibbon",w:['hainan','kunming','hanoi'],pop:20,diff:35,d:"Flies through the trees on long arms."},
+ {id:'chinatiger',n:"South China tiger",w:['changsha','guilin','fuzhou','nanchang'],pop:34,diff:80,d:"A small tiger with tight stripes."},
+ {id:'snowleopard',n:"Snow leopard",w:['lanzhou','ningxia','karakorum'],pop:36,diff:80,d:"Ghost of the snowy mountains. Its tail is as long as its body."},
+ {id:'bactrian',n:"Bactrian camel",w:['mongol','lanzhou','ningxia','datong'],pop:18,diff:25,d:"Two humps. The ship of the desert."},
+ {id:'takhi',n:"Przewalski's horse",w:['mongol'],pop:20,diff:45,d:"The last wild horse, never tamed."},
+ {id:'gazelle',n:"Mongolian gazelle",w:['mongol'],pop:12,diff:40,d:"Runs across the steppe in herds."},
+ {id:'goldeagle',n:"Golden eagle",w:['mongol','jurchen'],pop:20,diff:50,d:"A great eagle nomads use for falconry."},
+ {id:'macaque',n:"Japanese macaque",w:['japan'],pop:18,diff:30,d:"Soaks in hot springs in winter."},
+ {id:'sikadeer',n:"Sika deer",w:['nara','kyoto','hiroshima'],pop:14,diff:20,d:"White-spotted deer. The shrine deer of Nara."},
+ {id:'serow',n:"Japanese serow",w:['japan'],pop:14,diff:40,d:"An antelope living among mountain rocks."},
+ {id:'tanuki',n:"Raccoon dog",w:['japan','joseon'],pop:8,diff:15,d:"Round body and dark eye patches."},
+ {id:'ibis',n:"Crested ibis",w:['niigata','kanazawa','akita'],pop:24,diff:30,d:"A rare bird with pinkish feathers."},
+ {id:'iriomote',n:"Ryukyu sea turtle",w:['ryukyu','kagoshima'],pop:20,diff:25,d:"A great turtle that comes from southern seas to lay eggs."},
+ {id:'formosamonkey',n:"Formosan macaque",w:['neutral'],pop:16,diff:30,d:"A short-tailed monkey of island forests."},
+ {id:'elephant',n:"Elephant",w:['annam'],pop:50,diff:70,d:"A giant beast whose nose is a hand. Japan once presented one in King Taejong's time."},
+ {id:'saola',n:"Saola",w:['annam'],pop:40,diff:60,d:"An ox with straight horns from the deep forests of Annam. Rarely seen."},
+ {id:'waterbuffalo',n:"Water buffalo",w:['annam','guangdong'],pop:12,diff:35,d:"A paddy ox with bow-curved horns."}];
+const ZOO_ID={};for(const a of ZOO_A)ZOO_ID[a.id]=a;
+function zooS(){const p=G.p;if(!p.zoo)p.zoo={has:{},bag:{},visit:0};return p.zoo;}
+function zooHere(c){return ZOO_A.filter(a=>a.w.includes(c.id)||a.w.includes(c.nation));}
+function zooBagN(){return Object.values(zooS().bag).reduce((s,n)=>s+n,0);}
+// 사냥: 동물원 기술이 있으면 아직 못 잡은 짐승을 만날 수 있다
+{const _hz=hunt;hunt=async function(){const r=await _hz.apply(this,arguments);try{const p=G.p;if(!p.techs.includes('zoo'))return r;const c=G.cities[p.city];const Z=zooS();
+    const L=zooHere(c).filter(a=>!Z.has[a.id]&&!Z.bag[a.id]);if(!L.length||Math.random()>0.45)return r;const a=pick(L);
+    const k=await ask(`Beyond the bushes, ${jo(a.n,'이')} caught your eye! A beast not yet in the zoo. (${a.d})`,[`Capture it (Strength check · difficulty ${a.diff})`,"Leave it"]);
+    if(k!==0)return r;const me=eff('str')*0.7+R(0,60)+(hasProf&&hasProf('tiger')?15:0);
+    if(me>=a.diff*0.9){Z.bag[a.id]=(Z.bag[a.id]||0)+1;sfx&&sfx('coins');grow('str');await say(`You captured ${jo(a.n,'을')} alive and put it in a cage! It went into your inventory as “Captured beasts”. Send it to the zoo.`);}
+    else{const hurt=Math.round(10+a.diff/4);p.sta=Math.max(0,p.sta-hurt);await say(`${jo(a.n,'이')} tore the net and escaped… you only got hurt. (Stamina −${hurt})`);}}catch(e){console.error(e);}return r;};}
+// 소지품: 사로잡은 짐승
+{const _iwz=invWin;invWin=function(){_iwz();try{const p=G.p,Z=zooS();const w=$('#win');const body=w&&w.querySelector('.win-body');if(!body)return;const bag=Object.entries(Z.bag).filter(x=>x[1]>0);
+  if(!bag.length&&!p.techs.includes('zoo'))return;const d=document.createElement('div');
+  d.innerHTML=`<h4>Captured beasts (cages)</h4>${bag.length?`<table class="tbl">${bag.map(([id,n])=>`<tr><td><b>${ZOO_ID[id].n}</b> ×${n}</td><td><small>${esc(ZOO_ID[id].d)}</small></td><td><button data-zs="${id}"${p.techs.includes('zoo')?'':' disabled'}>Send to zoo</button></td></tr>`).join('')}</table>`:"<p>None · you can capture beasts you've never seen when you meet them at hunting grounds</p>"}${p.techs.includes('zoo')?`<button class="mini-btn" id="zoo-go">View zoo (${Object.keys(Z.has).length}/${ZOO_A.length} species) →</button>`:''}`;
+  const first=body.querySelector('h4');body.insertBefore(d,first&&first.nextElementSibling?first.nextElementSibling.nextElementSibling:null);
+  d.querySelectorAll('[data-zs]').forEach(b=>b.addEventListener('click',()=>{zooSend(b.dataset.zs);invWin();}));const g=d.querySelector('#zoo-go');if(g)g.addEventListener('click',zooWin);}catch(e){console.error(e);}};}
+function zooSend(id){const p=G.p,Z=zooS(),a=ZOO_ID[id];if(!a||!(Z.bag[id]>0))return;if(!zooTowns().length){toast("You must first build a zoo in a town (town “Build” · zoo 3,000 nyang)");return;}Z.bag[id]--;if(!Z.bag[id])delete Z.bag[id];
+  if(Z.has[id]){Z.has[id].n++;toast(`Sent one more ${a.n} to the zoo`);return;}Z.has[id]={n:1,y:G.y,m:G.m,city:p.city};const fame=Math.round(a.pop/4)+2;p.fame+=fame;
+  toast(`New zoo resident: ${a.n}! (fame +${fame})`);G.news.push(`${jo(a.n,'이')} arrived at the zoo. Onlookers flock in (fame +${fame})`);}
+function zooIncome(){const Z=zooS();let s=0;for(const[id,o]of Object.entries(Z.has))s+=ZOO_ID[id].pop*(1+Math.min(4,o.n-1)*0.15);return Math.round(s*12);}
+function zooWin(){const p=G.p,Z=zooS();const by={"Joseon":[],"Manchuria · Primorye":[],"Qing":[],"Mongolia":[],"Japan · Ryukyu":[],"Taiwan · Annam":[]};
+  const grp=a=>a.w.some(x=>x==='joseon')?"Joseon":a.w.some(x=>x==='jurchen'||x==='matsumae'&&false)?"Manchuria · Primorye":a.w.some(x=>x==='mongol'||x==='karakorum')?"Mongolia":a.w.some(x=>x==='japan'||x==='ryukyu'||G.cities[x]&&G.cities[x].nation==='japan')?"Japan · Ryukyu":a.w.some(x=>x==='neutral'||x==='annam'||x==='hanoi')?"Taiwan · Annam":"Qing";
+  for(const a of ZOO_A)by[grp(a)].push(a);const got=Object.keys(Z.has).length;
+  const tw=zooTowns();openWin("Zoo",`<p class="sub">Beasts collected <b>${got}</b>/${ZOO_A.length} species · zoo ${tw.length?tw.map(c=>c.name).join('·'):"<b style=\"color:#b3261e\">Not yet built</b> (build it under town “Build”)"} · monthly admission about <b>${fmt(tw.length?Math.round(tw.reduce((s,c)=>s+DAILY.zoo(c),0)*30):0)}</b> nyang · send captured beasts in from your inventory or the zoo</p>
+   ${Object.entries(by).map(([g,L])=>`<h4>${g}</h4><div class="tscroll"><table class="tbl">${L.map(a=>{const h=Z.has[a.id];const where=a.w.map(x=>G.cities[x]?G.cities[x].name:({joseon:"Joseon",jurchen:"Manchuria",china:"Qing",mongol:"Mongolia",japan:"Japan",ryukyu:"Ryukyu",neutral:"Taiwan",annam:"Annam"}[x]||x)).slice(0,4).join('·');
+     return`<tr><td>${h?`<b>${a.n}</b>`:'<span style="opacity:.55">？？？</span>'}</td><td><small>${h?esc(a.d)+` · ${h.n} · ${h.m}/${h.y}`:`Habitat: ${where} hunting grounds`}</small></td><td><small>popularity ${'★'.repeat(Math.max(1,Math.round(a.pop/12)))}</small></td></tr>`;}).join('')}</table></div>`).join('')}
+   <p class="note">After learning the zoo tech, “Hunt” at hunting grounds in towns at home and abroad to meet local beasts not yet in the zoo.</p>`);}
+// 매달 관람료
+/* 마을에 동물원 짓기: 건설 메뉴(내 고을) · 가게·시설 짓기(남의 고을) */
+try{loadImg('zoo','img/ranch.webp');}catch(e){}
+Object.assign(BSPAN,{zoo:2.7});Object.assign(BUILD,{zoo:{n:"Zoo",d:"Rare beasts greet onlookers in every cage"}});Object.assign(BUILD_COST,{zoo:3000});Object.assign(BUILD_FX,{zoo:{mind:6,edu:3}});
+if(typeof BUILD_REQ!=='undefined')BUILD_REQ.zoo='zoo';if(typeof BLD_AMB!=='undefined')BLD_AMB.zoo='boar';if(typeof BIZ_ANY!=='undefined'&&!BIZ_ANY.includes('zoo'))BIZ_ANY.push('zoo');
+function zooTowns(){return Object.values(G.cities).filter(c=>c.bld&&c.bld.includes('zoo'));}
+// 하루 관람료: 모은 짐승 인기 × 고을 크기 (동물원이 여러 곳이면 짐승을 돌려 가며 보여 준다)
+if(typeof DAILY!=='undefined')DAILY.zoo=c=>{const base=zooIncome()/30;const n=Math.max(1,zooTowns().length);return base/Math.sqrt(n)*(0.6+(c.size||1)*0.2);};
+// 사냥터 메뉴에 동물원 보기 · 동물원 건물 안
+{const _baz=bActions;bActions=function(id,c){const A=_baz.apply(this,arguments);try{
+  if(id==='zoo'){const Z=zooS();const bag=Object.entries(Z.bag).filter(x=>x[1]>0);A.unshift({l:`Tour the zoo (${Object.keys(Z.has).length}/${ZOO_A.length} species · daily admission about ${fmt(Math.round(DAILY.zoo(c)))} nyang)`,fn:()=>zooWin()});
+    if(bag.length)A.unshift({l:`Send in ${bag.reduce((s,x)=>s+x[1],0)} captured beasts`,fn:()=>{for(const[k,n]of bag)for(let q=0;q<n;q++)zooSend(k);refresh();}});}if(id==='hunt'&&G.p.techs.includes('zoo')){const Z=zooS();const left=zooHere(c).filter(a=>!Z.has[a.id]&&!Z.bag[a.id]).length;A.push({l:`View zoo (${left} species at this town's hunting ground not yet seen)`,fn:()=>zooWin()});}}catch(e){}return A;};}
+if(typeof TECHVID_URL!=='undefined')TECHVID_URL.zoo='/_blob/eef8658ab69ac7bf72387ac91e90c94e';
+
+/* ===== 근두운: 도사가 문무대왕릉에서 구름의 신 운사(雲師)를 만나 시험을 통과해야 얻는다 ===== */
+const UNSA_CLOUD={baekdu:"white clouds of Heaven Lake on Mount Baekdu",taebaek:"dark clouds of Cheonjedan on Mount Taebaek",halla:"mist clouds of Baengnokdam on Mount Halla"};
+function unsa(){const p=G.p;if(!p.unsa)p.unsa={st:0,c:{},tries:0};return p.unsa;}
+function hasCloud(){return !!(G&&G.p&&G.p.unsa&&G.p.unsa.st===3);}
+async function unsaSeek(m){const p=G.p,U=unsa();if(UI.busy)return;const base=sgBase(m);if(base&&p.city!==base.id){toast(`You must first go to ${base.name} to climb ${m.n}`);return;}
+  if(p.sta<SG_STA){toast(`Not enough energy (${SG_STA} needed)`);return;}
+  UI.busy=true;closeWin();try{U.tries++;await spend(SG_DAYS,SG_STA);
+    // 운사에게서 이미 도술을 배웠으면 반드시, 아니면 도사라도 넷에 하나
+    const S=skills();const knows=Object.keys(S).some(id=>SG_TEACH[id]==="Unsa");const hit=sgCheat()||knows||Math.random()<0.25;
+    if(!hit){await say(`Clouds hung low over the sea off Daewangam, but there was no human shadow in them… (search for Unsa #${U.tries})`);return;}

@@ -1,0 +1,1018 @@
+{
+  "job": "bio",
+  "name": "Biologiste",
+  "chapters": [
+    "Jeune chasseur d'insectes",
+    "Apprenti naturaliste",
+    "Observateur de flore cantonale",
+    "Érudit des ferments et levures",
+    "Chroniqueur des mues d'insectes",
+    "Enquêteur sur les poissons migrateurs",
+    "Collecteur naturaliste du Sud",
+    "Conseiller séricicole du Palais",
+    "Éditeur d'atlas marin du Gyujanggak",
+    "Grand naturaliste de Joseon"
+  ],
+  "templates": [
+    {
+      "id": "bi01",
+      "m": "scene",
+      "title": "Observer la pollinisation entre {a}",
+      "ladder": [
+        "les fleurs de courge de haie et les bourdons",
+        "les fleurs de chou du jardin et les piérides",
+        "les azalées des coteaux et les bourdons alpins",
+        "les iris du ruisseau et les syrphes",
+        "les poiriers du verger et les abeilles locales",
+        "les poivriers des pinèdes et les machaons",
+        "les colzas de Namhae et les essaims sauvages",
+        "les cornouillers du Jirisan et les abeilles de roc",
+        "les pruniers du bourg lettré et les osmies",
+        "les pivoines royales et les abeilles dorées"
+      ],
+      "scene": {
+        "setup": "En observant le pollen jaune coller aux pattes des insectes et effleurer les pistils parmi {a}, vous comparez la fructification des fleurs libres et de celles voilées sous un fin filet.",
+        "opts": [
+          {
+            "t": "Envelopper des grappes choisies dans des sachets de ramie fine pour comparer les fruits avec ou sans visite d'insectes",
+            "stat": "tac",
+            "ok": "Des fruits charnus ne gonflent que sur les rameaux visités, prouvant le rôle décisif de la pollinisation.",
+            "ko": "Les rafales de pluie desserrent les liens de ramie, laissant les abeilles se glisser dans les rameaux témoins."
+          },
+          {
+            "t": "Approcher une loupe de cristal pour croquer les grains de pollen poudrant pattes arrière et trompes",
+            "stat": "cra",
+            "ok": "Les textures épineuses ou rondes propres à chaque fleur emplissent un album botanique d'insectes et de fleurs.",
+            "ko": "Vous approcher trop près pour faire la mise au point effraie l'insecte butineur qui s'envole."
+          },
+          {
+            "t": "Classer les espèces visiteuses selon la teinte des pétales et les heures de plein parfum",
+            "stat": "int",
+            "ok": "Les fleurs rouges diurnes et les blanches odorantes la nuit attirent chacune des insectes pollinisateurs distincts.",
+            "ko": "Prévoir l'observation par temps frais et couvert laisse les fleurs désertes et vos pages vierges."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi02",
+      "m": "scene",
+      "title": "Noter les stades de mue chez {a}",
+      "ladder": [
+        "les jeunes vers à soie du champ de mûriers",
+        "les vers au troisième stade d'élevage rural",
+        "les vers à soie sauvages des mûriers montagnards",
+        "les vers tussah nourris de feuilles de chêne",
+        "les vers blancs de la magnanerie cantonale",
+        "les chenilles du bombyx de l'ailante",
+        "les vers blancs d'élite d'une magnanerie d'État",
+        "les vers à cocon pourpre du tribut à Seonjamdan",
+        "les vers à cocon doré du Sanguiwon",
+        "les vers impériaux élevés pour le rite de la Reine"
+      ],
+      "scene": {
+        "setup": "En suivant chaque jour les sommeils de mue et les exuvies chez {a}, vous réglez chaleur et sécheresse des feuilles du filage du cocon à l'émergence du papillon.",
+        "opts": [
+          {
+            "t": "Relever le rapport entre largeur de tête et longueur du corps lors des quatre sommeils de mue",
+            "stat": "int",
+            "ok": "Quatre mues successives tracent une courbe nette où taille et glandes séricigènes croissent de concert.",
+            "ko": "Prendre des larves immobiles avant la mue pour des malades vous fait écarter des sujets sains du suivi."
+          },
+          {
+            "t": "Schématiser les balancements en huit de la filière pour tracer les couches internes et externes du cocon",
+            "stat": "cra",
+            "ok": "Des boucles de soie continues en huit apparaissent nettement sur vos planches pas à pas du cocon.",
+            "ko": "Fendre un cocon frais trop tôt blesse la chrysalide encore tendre avant la fin de sa métamorphose."
+          },
+          {
+            "t": "Comparer feuilles essuyées de rosée et brises légères sur les claies de bambou pour une mue sans accroc",
+            "stat": "tac",
+            "ok": "Des feuilles sèches et une douce chaleur régulière fondent des règles d'élevage sûres pour une mue nette.",
+            "ko": "La chaleur excessive du brasero dessèche l'air nocturne et colle les vieilles cuticules au dos des vers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi03",
+      "m": "scene",
+      "title": "Tester la fleur de ferment sur {a}",
+      "ladder": [
+        "les galettes d'orge et de blé d'une cuisine rurale",
+        "la paille de riz des blocs de soja de cour",
+        "les briques de ferment au haricot mungo d'auberge",
+        "les pains de soja fermenté du cellier monastique",
+        "les galettes ihwagok de riz gluant de la brasserie",
+        "les ferments mères au son de blé de la guilde",
+        "les célèbres pains de ferment parfumé de Wansan",
+        "les galettes de ferment médicinal du tribut",
+        "les disques de ferment baeksugok du Saongwon",
+        "les ferments de vin clair du tribut palatin"
+      ],
+      "scene": {
+        "setup": "En testant chaleur et humidité où les fleurs blanches et dorées s'épanouissent uniformément sur {a}, vous prévenez les moisissures bleu-noir qui aigrissent vin et pâte de soja.",
+        "opts": [
+          {
+            "t": "Suspendre des briques d'essai entre sols chauds, bouts frais et vérandas ventilées pour comparer les teintes",
+            "stat": "tac",
+            "ok": "Une chaleur modérée sans humidité étouffante s'avère essentielle à de parfumées fleurs blanc-jaune.",
+            "ko": "La vive chaleur du foyer durcit la croûte externe tout en faisant aigrir le cœur humide."
+          },
+          {
+            "t": "Coucher les galettes sur aiguilles de pin et paille de riz aérées contre la condensation pour une pousse égale",
+            "stat": "cra",
+            "ok": "Le bon ferment file net le long des brins de paille jusqu'au cœur, révélant une mie sans tache à la coupe.",
+            "ko": "Serrer les nattes de paille de façon hermétique piège la sueur et répand des taches bleu-noir."
+          },
+          {
+            "t": "Noter les seuils d'humidité exacts séparant le duvet blanc suave aux notes de noix des odeurs de moisi",
+            "stat": "int",
+            "ok": "Des tables d'arômes et de teintes permettent aux brasseurs de juger la fermentation au premier flair.",
+            "ko": "Manquer le moment de retourner les blocs laisse une humidité amère gagner la face inférieure."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi04",
+      "m": "scene",
+      "title": "Tester l'épuration de l'eau : {a}",
+      "ladder": [
+        "lentilles d'eau d'une jarre de cour",
+        "jacinthes d'eau des fossés de rizière",
+        "rosettes de mâcre d'une mare de village",
+        "tapis d'hydrilles des rapides du ruisseau",
+        "touffes d'acore d'un étang à lotus municipal",
+        "nénuphars et roseaux d'un bassin de temple",
+        "peuplements de zizanie près d'un barrage",
+        "massettes et lotus des douves de Sungkyunkwan",
+        "massettes naines de l'étang de Gyeonghoeru",
+        "massifs de lotus du jardin royal de Buyongji"
+      ],
+      "scene": {
+        "setup": "En faisant flotter des spécimens de {a} dans des jarres d'eau boueuse, vous observez le limon se déposer et l'eau s'éclaircir pour mesurer comment radicelles et animalcules nettoient la vase.",
+        "opts": [
+          {
+            "t": "Placer les jarres plantées près de témoins nus pour comparer limpidité et disparition de l'odeur rance",
+            "stat": "tac",
+            "ok": "Les jarres plantées deviennent limpides jusqu'aux galets du fond et l'odeur s'efface, prouvant l'action des plantes.",
+            "ko": "Poser les jarres à l'ombre épaisse flétrit les plantes, et leurs feuilles pourries troublent davantage l'eau."
+          },
+          {
+            "t": "Descendre un disque de porcelaine blanche tracé à l'encre pour noter la profondeur de visibilité cran par cran",
+            "stat": "cra",
+            "ok": "Des relevés de plus en plus profonds démontrent le rythme d'épuration en chiffres nets et incontestables.",
+            "ko": "Descendre le disque trop bas heurte la vase du fond et remet aussitôt le limon en suspension."
+          },
+          {
+            "t": "Examiner les flocons de sédiments sur les radicelles avec les daphnies broutant parmi les fibres immergées",
+            "stat": "int",
+            "ok": "Radicelles et micro-organismes brouteurs agissent de concert dans un cycle filtrant aquatique.",
+            "ko": "Racler seulement les algues vertes vous fait manquer les minuscules daphnies affairées le long des racines."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi05",
+      "m": "scene",
+      "title": "Pister les migrations de frai : {a}",
+      "ladder": [
+        "bancs de vairons des ruisseaux alpins",
+        "chevaines pâles et sombres des rapides",
+        "bancs de mulets gris des roselières d'estuaire",
+        "saumons de la mer de l'Est de la Namdaecheon",
+        "bancs d'ayus remontant les rapides du Seomjingang",
+        "bancs de tétrodons du Hangang à Mapo",
+        "bancs d'anchois-aloses à l'embouchure du Geumgang",
+        "bancs de maigres jaunes au large de Chilsan",
+        "harengs et maquereaux des eaux de Heuksan",
+        "bancs migrateurs entre rivières et mers de Joseon"
+      ],
+      "scene": {
+        "setup": "En suivant les passages saisonniers et marées de {a}, vous cartographiez hauts-fonds amont et herbiers côtiers où les œufs éclosent et où les alevins survivent selon la fraîcheur de l'eau et la taille des graviers.",
+        "opts": [
+          {
+            "t": "Consulter de vieux pêcheurs aguerris pour noter teintes de l'eau et signes du vent annonçant chaque remontée",
+            "stat": "cha",
+            "ok": "Des récits vivants relient floraison des pêchers et ciels d'orge mûre au passage côtier de chaque banc.",
+            "ko": "Soupçonnant un relevé fiscal des pêcheries, des pêcheurs méfiants vous aiguillent vers des méandres stériles."
+          },
+          {
+            "t": "Comparer la maturité des poches d'œufs des prises aux grappes collées aux galets des rapides",
+            "stat": "int",
+            "ok": "Zones d'acclimatation saumâtres et frayères de gravier en amont s'assemblent sur une carte écologique.",
+            "ko": "Échantillonner des poissons vidés redescendant le courant fausse l'estimation du pic de frai."
+          },
+          {
+            "t": "Patauger à l'aube dans les rapides glacés et criques rocheuses pour suivre les remous abritant les alevins",
+            "stat": "str",
+            "ok": "Des nourriceries de galets sous les herbes où les alevins fuient les prédateurs se confirment sous vos yeux.",
+            "ko": "Glisser dans des rapides gonflés trempe votre carnet et vous oblige à réécrire la moitié des notes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi06",
+      "m": "scene",
+      "title": "Cultiver le mycélium dans {a}",
+      "ladder": [
+        "la souche de chêne pourrie sur la colline",
+        "le tronc de charme tombé d'un ravin humide",
+        "la vieille souche de châtaignier du bosquet",
+        "le pied ombragé d'un vieux tronc d'orme",
+        "les fines racines sous de vieux pins",
+        "le vieux mûrier montagnard à polypore",
+        "les bûches de chêne d'un vallon du Jirisan",
+        "les couches à morilles en sapin du mont Odae",
+        "les bûches de pin rouge à pachyme du Seorak",
+        "les vieux feuillus à lingzhi du tribut médical"
+      ],
+      "scene": {
+        "setup": "En testant les seuils d'humidité et d'ombre où les filaments blancs s'étendent sous l'écorce dans {a}, vous évitez que soleil direct ou bois sec n'arrêtent la pousse.",
+        "opts": [
+          {
+            "t": "Comparer les bûches humides sous paillis de feuilles aux bûches ventilées pour voir où le mycélium s'épaissit",
+            "stat": "tac",
+            "ok": "Une pénombre humide de rosée avec un léger courant d'air se révèle idéale pour un dense réseau blanc.",
+            "ko": "Trop arroser les bûches étouffe les fils blancs sous une moisissure noire visqueuse."
+          },
+          {
+            "t": "Soulever doucement de fins lambeaux d'écorce à la loupe pour croquer les nœuds gonflant en têtes d'épingle",
+            "stat": "cra",
+            "ok": "Des dessins par étapes montrent les nœuds blancs se condensant en boutons avant d'ouvrir leur chapeau après la pluie.",
+            "ko": "Écorcer trop largement dessèche l'aubier exposé et stoppe la formation des chapeaux."
+          },
+          {
+            "t": "Analyser les stricts accords hôte-champignon liant chaque espèce au bois mort feuillu ou aux racines de pin",
+            "stat": "int",
+            "ok": "Des tableaux d'hôtes clairs distinguent les champignons du bois mort feuillu des partenaires des racines vives de conifères.",
+            "ko": "Ensemencer des billots de pin vert résineux avec du mycélium amateur de chêne ne donne pas un seul bourgeon."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi07",
+      "m": "scene",
+      "title": "Soudure du cambium greffé : {a}",
+      "ladder": [
+        "des poiriers sauvages et greffons doux de cour",
+        "des pêchers sauvages et pousses de pêche blanche",
+        "des plaqueminiers lotus et bourgeons de kaki doux",
+        "des poncirus et rameaux de cédrat du verger",
+        "des jujubiers sauvages et pousses de jujube géant",
+        "des aubépines et greffons de pommier sauvage",
+        "des poires vertes de Geumseong sur poirier sauvage",
+        "des jujubiers dorés greffés du verger de Boeun",
+        "des mandariniers de Tamna sur racine de pomelo",
+        "des greffes fruitières de tribut du Jardin royal"
+      ],
+      "scene": {
+        "setup": "En voyant le cal pâle souder l'écorce interne sur {a}, vous vérifiez que les anneaux verts du cambium du porte-greffe et du greffon coïncident sans un cheveu d'écart, sinon la sève manque.",
+        "opts": [
+          {
+            "t": "Taillez des biseaux lisses au greffoir affûté et serrez les anneaux verts d'écorce interne dans du chanvre.",
+            "stat": "cra",
+            "ok": "Des bourrelets de cal vert gonflent sur neuf greffes sur dix, lançant de vigoureuses pousses printanières.",
+            "ko": "Une lame émoussée déchire les fibres, laissant l'eau de pluie s'infiltrer et pourrir la soudure."
+          },
+          {
+            "t": "Relevez les taux de reprise au fil des périodes solaires du début du printemps, dès la montée de sève.",
+            "stat": "int",
+            "ok": "La meilleure soudure survient quand la sève monte dans le porte-greffe alors que les bourgeons du greffon dorment encore.",
+            "ko": "Greffer des rameaux tardifs déjà feuillus dessèche les greffons avant que les vaisseaux ne se relient."
+          },
+          {
+            "t": "Comparez les cônes de papier huilé contre vent et soleil aux ligatures nues pour mesurer la vitesse du cal.",
+            "stat": "tac",
+            "ok": "Protéger les entailles des rafales sèches du printemps fait éclore les feuilles nettement avant les greffes nues.",
+            "ko": "Laisser les cônes huilés serrés après le débourrement étuve les tendres bourgeons sous le soleil de midi."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi08",
+      "m": "scene",
+      "title": "Nidification et nichée : {a}",
+      "ladder": [
+        "un couple d'hirondelles sous l'avant-toit",
+        "un creux de pic dans un tronc de colline",
+        "un couple de loriots sur un saule de digue",
+        "un nid de rousserolle dans les joncs",
+        "un nid de pluvier sur un banc de sable",
+        "une héronnière d'aigrettes en haut des pins",
+        "une aire de faucon pèlerin en haute falaise",
+        "des grues du Japon hivernant à Cheorwon",
+        "des cygnes chanteurs à l'embouchure du Nakdonggang",
+        "des pics à ventre blanc de la forêt de Gwangneung"
+      ],
+      "scene": {
+        "setup": "Dissimulé à bonne distance devant {a} pour que votre présence n'effraie pas les parents, vous consignez le tressage de boue et d'herbes, les tours de couvaison et les allées et venues d'insectes.",
+        "opts": [
+          {
+            "t": "Tapissez-vous derrière un affût de branches de pin pour noter en silence les proies rapportées et la relève des repas.",
+            "stat": "tac",
+            "ok": "Les parents donnent d'abord des larves tendres aux nouveau-nés avant de passer aux gros coléoptères quand le plumage pousse.",
+            "ko": "Craquer une brindille sèche sous votre botte effraie la mère méfiante, qui s'éloigne jusqu'au crépuscule."
+          },
+          {
+            "t": "Relevez les durées de couvaison, du premier jour au bêchage de la coquille, à la perte du duvet et au premier envol.",
+            "stat": "int",
+            "ok": "Les jalons d'incubation et d'envol par espèce forment un calendrier précis de reproduction aviaire.",
+            "ko": "Compter un œuf de coucou parasite pondu en secret dans la couvée fausse vos mesures de croissance."
+          },
+          {
+            "t": "Examinez les nids désertés en automne pour schématiser pas à pas le tressage des herbes et les couches de boue.",
+            "stat": "cra",
+            "ok": "L'armature de paille entrelacée et le mortier de boue expliquent comment ces coupes fragiles résistent intactes aux orages.",
+            "ko": "Décoller à la main un vieux nid cassant émiette sa coupe intérieure tapissée de plumes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi09",
+      "m": "scene",
+      "title": "Émergence nocturne chez {a}",
+      "ladder": [
+        "des lucioles sur les brins d'herbe du ruisseau",
+        "des nymphes de cigale sur un zelkova de cour",
+        "des larves d'aeschne sur les roseaux de l'étang",
+        "des nymphes de cigale en lisière de pinède",
+        "des éphémères montant d'une gorge rocheuse",
+        "des nymphes de scarabée dans l'humus",
+        "des nymphes de lucane dans un chêne vermoulu",
+        "des lucioles tardives au bord des eaux de Muju",
+        "des chrysalides de machaon du val de Cheonggye",
+        "des anax émergeant à l'étang du Jardin secret"
+      ],
+      "scene": {
+        "setup": "Veillant au crépuscule devant {a} tandis que les carapaces dorsales se fendent et que les ailes froissées se tendent pour sécher, vous observez cet instant fragile où rafales ou fourmis peuvent clouer un adulte au sol pour toujours.",
+        "opts": [
+          {
+            "t": "Restez immobile dans l'herbe nocturne couverte de rosée pour noter chaque étape, de la première fente dorsale à l'envol de l'aube.",
+            "stat": "str",
+            "ok": "Les corps jade pâle s'extrayant puis s'assombrissant avant l'envol à l'aube remplissent un journal d'observation continu.",
+            "ko": "Somnoler un instant dans l'air frais ne vous laisse qu'une exuvie vide accrochée à l'écorce au réveil."
+          },
+          {
+            "t": "Voilez votre lanterne et croquez au pinceau fin le fluide affluant dans les nervures translucides des ailes.",
+            "stat": "cra",
+            "ok": "Les ébauches d'ailes fripées se déployant comme des éventails prennent vie sur vos planches à l'encre étape par étape.",
+            "ko": "Approcher la lampe vive effarouche l'insecte encore mou, qui lâche prise et froisse une aile humide."
+          },
+          {
+            "t": "Reliez les nuits d'émergence à l'humidité après la pluie, au calme du vent et à l'éclat de la lune.",
+            "stat": "int",
+            "ok": "L'émergence groupée par nuit humide et sans vent après l'averse s'avère une défense clé contre les prédateurs.",
+            "ko": "Oublier des brindilles droites dans le bocal oblige les adultes à déployer leurs ailes au fond, tout tordus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi10",
+      "m": "scene",
+      "title": "Propagation sans fleurs chez {a}",
+      "ladder": [
+        "les hépatiques d'un muret de puits ombragé",
+        "les polytrics des tuiles au nord du chaume",
+        "les fougères-aigles d'un ravin rocheux",
+        "les osmondes royales des prés humides",
+        "les sélaginelles des rochers forestiers",
+        "les pyrrosies feutrées d'entrée de grotte",
+        "les mousses d'embruns près d'une cascade",
+        "les loxogrammes du bois volcanique de Tamna",
+        "les dryoptéris de la forêt primaire d'Ulleung",
+        "les fougères d'ombre du val de Geumgangsan"
+      ],
+      "scene": {
+        "setup": "En étudiant comment {a} colonisent les corniches humides du nord sans fleurs ni graines, vous voyez les sacs bruns sous les feuilles éclater en poussière et germer en minuscules lames vertes au contact de la rosée.",
+        "opts": [
+          {
+            "t": "Secouez la poussière brune des spores sur un tesson de tuile humide et observez à la loupe l'éclosion des prothalles verts.",
+            "stat": "cra",
+            "ok": "La fine poussière brune éclot d'abord en minuscules lames vertes en cœur avant de dresser de vraies frondes.",
+            "ko": "Laisser le tesson de tuile se dessécher flétrit les délicates lames vertes avant la sortie des frondes."
+          },
+          {
+            "t": "Placez des tuiles sporées au soleil et d'autres à l'ombre humide de rosée pour tester le seuil d'humidité requis.",
+            "stat": "tac",
+            "ok": "Les gouttes de rosée en surface s'avèrent indispensables à l'union sans fleur avant toute montée de tige.",
+            "ko": "Laisser les tuiles sous l'égout du toit rince toute la fine poussière en une seule averse."
+          },
+          {
+            "t": "Classez ces cryptogames à spores à part des plantes à graines pour réfuter les mythes de génération spontanée.",
+            "stat": "int",
+            "ok": "Vos tables de lignée empiriques réfutent les vieux traités affirmant que mousses et fougères naissent de la seule humidité.",
+            "ko": "Récolter des frondes vertes immatures ne donne que des sacs clos qui ne lâchent aucune spore."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi11",
+      "m": "scene",
+      "title": "Pistes et symbiose : {a}",
+      "ladder": [
+        "des fourmis noires près des terrasses à jarres",
+        "des pucerons du haricot gardés par des fourmis",
+        "des fourmilières rousses sous les pommes de pin",
+        "des fourmis charpentières buvant la sève du chêne",
+        "des fourmilions et fourmis pressées du sable",
+        "des membracides des ronces protégés par des fourmis",
+        "des termites creusant le cœur de billots morts",
+        "des chenilles de clavalier et fourmis rouges",
+        "des larves d'azurés du Jirisan en fourmilière",
+        "des supercolonies géantes des forêts du Joseon"
+      ],
+      "scene": {
+        "setup": "En observant les ouvrières tapoter leurs antennes sur les pistes et monter la garde près des insectes à miellat parmi {a}, vous testez comment les colonnes se reforment une fois les traces olfactives des éclaireuses effacées.",
+        "opts": [
+          {
+            "t": "Frottez de la terre humide sur une piste de pierre pour effacer l'odeur et voir la colonne se reconnecter.",
+            "stat": "tac",
+            "ok": "Les fourmis s'arrêtent et balaient la roche de leurs antennes pour rétablir la piste, prouvant le rôle de l'odorat.",
+            "ko": "Frotter trop près de l'entrée du nid fait surgir les soldates en alerte et disperse toute la file."
+          },
+          {
+            "t": "Consignez cette entraide où les fourmis traient le miellat sucré tout en chassant les coccinelles prédatrices.",
+            "stat": "int",
+            "ok": "Les coups d'antennes tirant des gouttes sucrées en échange d'une garde rapprochée nourrissent un vif rapport de symbiose.",
+            "ko": "Confondre proies chassées et partenaires à miellat protégés brouille vos notes de comportement."
+          },
+          {
+            "t": "Posez une pointe de pollen jaune de pin sur le dos des ouvrières pour distinguer éclaireuses, porteuses et gardiennes.",
+            "stat": "cra",
+            "ok": "Les marques de pollen révèlent une nette division du travail entre exploration, portage et soin du couvain.",
+            "ko": "Des taches de pollen trop épaisses masquent l'odeur du nid, et les compagnes attaquent les ouvrières marquées."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi12",
+      "m": "scene",
+      "title": "Métamorphose aquatique : {a}",
+      "ladder": [
+        "des pontes de grenouille en flaque de rizière",
+        "des têtards de rainette dans les cressonnières",
+        "des pontes de grenouille brune en source froide",
+        "des cordons d'œufs de crapaud dans les herbes d'étang",
+        "des têtards de microhyle dans les mares",
+        "des sacs d'œufs de salamandre en torrent",
+        "des larves de grenouille dorée des berges",
+        "des larves de salamandre tétradactyle d'alpage",
+        "des pontes de sonneur à ventre de feu à Cheorwon",
+        "des pontes de grenouille du mont Baekdu en cratère"
+      ],
+      "scene": {
+        "setup": "En suivant le développement avec {a} alors que les branchies plumeuses cèdent la place aux pattes arrière, aux pattes avant et à la montée sur terre, vous notez la résorption de la queue et le passage des algues aux insectes.",
+        "opts": [
+          {
+            "t": "Illustrez étape par étape l'apparition des pattes arrière avant les pattes avant, puis le retrait de la queue.",
+            "stat": "int",
+            "ok": "Les brouteurs pisciformes devenus chasseurs quadrupèdes à l'intestin raccourci ressortent nettement sur vos planches.",
+            "ko": "Mélanger têtards de grenouille et de crapaud dans un baquet sans étiquette brouille vos dessins de croissance."
+          },
+          {
+            "t": "Comparez la vitesse de métamorphose entre des jarres tiédies au soleil et des jarres fraîches à l'ombre.",
+            "stat": "tac",
+            "ok": "Les têtards en eau tiédie forment leurs membres bien plus tôt, prouvant que la chaleur gouverne la métamorphose.",
+            "ko": "Le soleil de midi surchauffe la jarre exposée, forçant un changement d'eau d'urgence qui fausse l'essai."
+          },
+          {
+            "t": "Disposez des rampes de tuiles inclinées et des herbes flottantes dans les jarres pour que les jeunes grenouilles respirent hors de l'eau.",
+            "stat": "cra",
+            "ok": "Les jeunes grenouilles à poumons sautent sans peine sur les plages de tuiles, vous laissant noter toute la résorption de la queue.",
+            "ko": "Les parois glissantes et raides laissent les jeunes grenouilles à quatre pattes nager jusqu'à l'épuisement faute de perchoir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi13",
+      "m": "scene",
+      "title": "Géométrie des toiles et chasse chez {a}",
+      "ladder": [
+        "des pholques aux coins d'avant-toit",
+        "des épeires perlées dans l'herbe des prés",
+        "des argiopes sur treilles de courges",
+        "des tégénaires dans les murets de pierre",
+        "des argiopes frelons dans les roseaux",
+        "des araignées-loups sous feuilles sèches",
+        "néphiles dorées le long des sentiers de pins",
+        "araignées maçonnes sous trappes de terre",
+        "araignées d'eau et dolomèdes glissant sur les marais",
+        "colonies de néphiles géantes des bois de Namhae"
+      ],
+      "scene": {
+        "setup": "En observant les rayons secs posés avant les spirales collantes sur le terrain de chasse de {a}, vous cherchez pourquoi les feuilles au vent n'éveillent aucun intérêt alors qu'une mouche prise déclenche un assaut immédiat.",
+        "opts": [
+          {
+            "t": "Effleurer les fils externes d'un brin d'herbe pour tester comment la toile distingue une proie du vent",
+            "stat": "tac",
+            "ok": "Des frémissements rapides déclenchent une charge sur les rayons secs, prouvant que les pattes lisent la fréquence.",
+            "ko": "Un coup trop brusque déchire les mailles spirales et fait fuir l'araignée dans les feuilles."
+          },
+          {
+            "t": "Tendre un tissu noir derrière les toiles perlées de brume pour relever l'angle des rayons et les spirales",
+            "stat": "cra",
+            "ok": "Les spirales perlées de rosée et les rayons secs ressortent en planches octogonales d'une netteté géométrique.",
+            "ko": "Un coin de tissu qui claque effleure la toile et réduit la soie matinale en amas collant."
+          },
+          {
+            "t": "Examiner les griffes des tarses à la loupe de cristal pour voir comment l'araignée marche sans coller",
+            "stat": "int",
+            "ok": "Des soies huileuses et des griffes triples agrippant les rayons secs expliquent qu'elle ne se piège jamais.",
+            "ko": "Appliquer les critères des toiles géométriques aux chasseuses errantes embrouille votre classement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi14",
+      "m": "scene",
+      "title": "Tester le sens d'enroulement des vrilles de {a}",
+      "ladder": [
+        "jeunes pousses de calebasse sur toit de chaume",
+        "tiges de liseron grimpant sur clôture",
+        "vrilles de concombre et de luffa du potager",
+        "lianes de kudzu et de houblon des talus",
+        "tiges de codonopsis et campanules des coteaux",
+        "vigne vierge escaladant les murs de pierre",
+        "glycines et kiwaïs volubiles de la vallée",
+        "jasmin étoilé et lierre sur rocher de pinède",
+        "chèvrefeuille et lianes d'akébie des bois du Sud",
+        "bignones et vignes sauvages des terrasses royales"
+      ],
+      "scene": {
+        "setup": "En plantant des tuteurs droits près des jeunes pousses de {a}, vous vérifiez si chaque espèce s'enroule strictement à gauche ou à droite tout en suivant la course du soleil sur les pétioles.",
+        "opts": [
+          {
+            "t": "Dérouler doucement une pousse grimpante et l'attacher en sens inverse pour voir si la pointe reprend son tour",
+            "stat": "tac",
+            "ok": "Au-dessus du lien lâche, la pointe reprend dès le matin son sens d'enroulement naturel.",
+            "ko": "Serrer trop fort le collet d'une pousse tendre meurtrit les fibres et fane la pointe."
+          },
+          {
+            "t": "Classer les familles végétales entre volubiles à gauche, à droite, à vrilles et à crampons",
+            "stat": "int",
+            "ok": "La glycine et le kudzu tournant en sens opposés illustrent la chiralité fixe de la flore.",
+            "ko": "Mêler vues de dessus et de dessous inverse les relevés horaire et antihoraire."
+          },
+          {
+            "t": "Enfermer des pousses en pot dans des boîtes percées d'un trou latéral pour mesurer leur courbure vers la lumière",
+            "stat": "cra",
+            "ok": "Les tiges se courbent nettement vers l'unique rai de soleil, quantifiant leur phototropisme.",
+            "ko": "Des joints qui fuient laissent passer le jour de trois côtés et les tiges poussent tout droit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi15",
+      "m": "scene",
+      "title": "Étudier l'écologie des terriers à marée de {a}",
+      "ladder": [
+        "colonies de crabes de vase des chenaux de Ganghwa",
+        "mactres et palourdes des vasières sableuses de Jemulpo",
+        "nuées de crabes violonistes mâles à Namyang",
+        "crevettes fouisseuses et couteaux de Taean",
+        "périophthalmes bondissant sur la vase à Boryeong",
+        "crabes des rives et des marais à l'estuaire de Gunsan",
+        "soupiraux de petits poulpes dans la vase rouge de Muan",
+        "crabes à pinces rouges des roselières de Suncheon",
+        "échiuriens et jambonneaux des hauts-fonds de Jindo",
+        "bancs de coquillages et crabes des vasières du Sud-Ouest"
+      ],
+      "scene": {
+        "setup": "Sur les vasières abritant {a}, les habitants sortent à marée basse pour tamiser des boulettes de vase et boucher leur terrier avant le flot. La forme des déblais et le profil des conduits doivent livrer une clé d'identification claire.",
+        "opts": [
+          {
+            "t": "Couler de la cire d'abeille fondue dans les conduits vides et déterrer le moulage pour dresser le plan des galeries",
+            "stat": "cra",
+            "ok": "Les tubes droits contrastent nettement avec les terriers en J à poche d'air sur les moulages intacts.",
+            "ko": "L'eau stagnante à mi-parcours fige la cire en grumeaux brisés avant la chambre du fond."
+          },
+          {
+            "t": "Comparer l'aire de quête et l'heure d'obturation des terriers entre vives-eaux et mortes-eaux",
+            "stat": "int",
+            "ok": "Les crabes scellent leur dôme avant même que le flot ne mouille leurs pattes, révélant un sens prodigieux des marées.",
+            "ko": "Des pas lourds effraient les crabes trop tôt et faussent l'heure réelle de fermeture."
+          },
+          {
+            "t": "Glisser sur la vase profonde en traîneau de bois pour observer la faune intacte jusqu'au flot",
+            "stat": "str",
+            "ok": "Des parades nuptiales à grands gestes de pinces entrent dans votre carnet, loin de toute trace humaine.",
+            "ko": "Enliser le nez du traîneau dans l'argile oblige à regagner la rive en hâte devant la marée montante."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi16",
+      "m": "scene",
+      "title": "Étudier la mère de vinaigre et l'acidité dans {a}",
+      "ladder": [
+        "une jarre de vinaigre de makgeolli en coin de cuisine",
+        "un pot de vinaigre d'orge sur l'étagère",
+        "un flacon de vinaigre de cheongju de banquet",
+        "une cuve de vinaigre de kaki tombé au verger",
+        "une jarre de vinaigre de prune verte du temple",
+        "un pot de vinaigre d'omija mûri chez l'apothicaire",
+        "une jarre de vinaigre noir de riz complet de brasserie",
+        "un pot de vinaigre mère familial du Yeongnam",
+        "une cuve de vinaigre de riz des cuisines du Saongwon",
+        "une jarre de vieux vinaigre médicinal d'apothicairerie"
+      ],
+      "scene": {
+        "setup": "En observant un voile blanc lisse s'étendre en surface dans {a} tandis que l'alcool s'aigrit, vous testez les seuils d'air et de chaleur, car fermer hermétiquement ou couler le voile stoppe tout net.",
+        "opts": [
+          {
+            "t": "Comparer l'acidification entre jarres voilées de ramie respirante et jarres scellées",
+            "stat": "tac",
+            "ok": "L'air frais s'avère indispensable pour épaissir le voile qui change le vin en vinaigre parfumé.",
+            "ko": "Une ramie trop lâche laisse passer les mouches à vinaigre et gâte un pot d'essai."
+          },
+          {
+            "t": "Prélever un carré sain de mère mûre sur du vin neuf pour amorcer une prise rapide",
+            "stat": "cra",
+            "ok": "Flottant intact à la surface, le voile s'étend vite et mûrit une acidité franche et ronde.",
+            "ko": "Une manipulation maladroite coule le voile fragile au fond et bloque l'acétification."
+          },
+          {
+            "t": "Relever les seuils d'alcool et de température saisonnière où la mère prospère ou stagne",
+            "stat": "int",
+            "ok": "Un alcool trop fort et le froid d'automne étouffent le voile, fixant les limites exactes de fermentation.",
+            "ko": "Remuer chaque jour à la louche brise sans cesse les voiles naissants en surface."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi17",
+      "m": "scene",
+      "title": "Consigner les adaptations à la chasse nocturne chez {a}",
+      "ladder": [
+        "des chauves-souris juchées sous le toit d'une grange",
+        "un petit-duc chantant depuis l'arbre sacré",
+        "un couple de chouettes sur une cheminée déserte",
+        "un petit-duc à collier près des bambous",
+        "des rhinolophes suspendus à une voûte de grotte",
+        "une chouette de l'Oural patrouillant en chênaie",
+        "un grand-duc nichant sur une falaise fluviale",
+        "des écureuils volants planant dans les sapinières",
+        "des colonies d'oreillards d'une grotte du Seorak",
+        "des chevêches et nuées de chauves-souris des forêts boréales"
+      ],
+      "scene": {
+        "setup": "En suivant les chasses nocturnes silencieuses menées par {a} qui happent leurs proies dans le noir absolu sans effleurer une brindille, vous étudiez les franges assourdies des plumes et le guidage auditif.",
+        "opts": [
+          {
+            "t": "Comparer les barbes dentelées des rémiges de chouette aux plumes diurnes pour expliquer le vol muet",
+            "stat": "int",
+            "ok": "Les franges veloutées en peigne étouffent le sifflement de l'air, laissant les mulots sans alerte.",
+            "ko": "Examiner des plumes muées collées par la pluie masque les fines dents des bordures externes."
+          },
+          {
+            "t": "Tendre de fins fils de chanvre dans une grange obscure pour tester l'esquive sans aucune lumière",
+            "stat": "tac",
+            "ok": "Les chauves-souris filent entre les fils tendus dans le noir total, prouvant l'écholocalisation.",
+            "ko": "Suspendre trop de grelots le long des fils effraie les chauves-souris hors de la grange."
+          },
+          {
+            "t": "Disséquer les pelotes de réjection sous les perchoirs pour identifier les proies via les petits os",
+            "stat": "cra",
+            "ok": "Mâchoires et élytres assemblés révèlent un réseau alimentaire nocturne précis de campagnols et hannetons.",
+            "ko": "Casser les pelotes sèches trop vite broie les crânes fragiles de souris hors d'identification."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi18",
+      "m": "scene",
+      "title": "Tester la dispersion par le vent de {a}",
+      "ladder": [
+        "graines à aigrette de pissenlit de la cour",
+        "plumets de miscanthus et de roseau des collines",
+        "samares doubles d'érable des sentiers de montagne",
+        "graines ailées de cônes de pinède",
+        "graines cotonneuses de saule des ruisseaux",
+        "samares rondes d'orme des pentes",
+        "graines à aigrette soyeuse des crêtes",
+        "samares simples de frêne des vallées",
+        "graines écailleuses d'épicéa alpin",
+        "graines ailées de la canopée du Joseon"
+      ],
+      "scene": {
+        "setup": "En lâchant des spécimens de {a} dans la brise sèche pour mesurer leur vol plané en rotation loin de l'arbre mère, vous vérifiez aussi comment les cônes se referment sous l'humidité de la mousson et s'ouvrent par temps sec.",
+        "opts": [
+          {
+            "t": "Lâcher les graines d'une hauteur fixe pour mesurer l'autorotation et la portée sous le vent",
+            "stat": "tac",
+            "ok": "La masse décentrée fait tournoyer les samares en hélices qui portent sur des dizaines de pas.",
+            "ko": "Lancer les essais par rafales emporte toutes les graines par-dessus le toit hors de vue."
+          },
+          {
+            "t": "Mouiller puis sécher les cônes au soleil pour élucider l'ouverture hygroscopique des écailles",
+            "stat": "int",
+            "ok": "Les écailles se ferment sous la pluie et s'ouvrent au sec, gardant les graines pour le bon vent.",
+            "ko": "Sécher les cônes trop près des braises fige la résine et bloque les écailles à jamais."
+          },
+          {
+            "t": "Découper des maquettes d'ailes en papier hanji lestées diversement pour comparer leur chute",
+            "stat": "cra",
+            "ok": "Retirer le lest de la graine casse la rotation en chute libre, prouvant un équilibre exact.",
+            "ko": "Un hanji trop mou s'affaisse sans raideur et échoue à imiter le tournoiement naturel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi19",
+      "m": "scene",
+      "title": "Comparer la décomposition des feuilles par {a}",
+      "ladder": [
+        "des vers rouges d'un tas de compost du potager",
+        "des cloportes et gloméris sous un muret de pierre",
+        "des nuées de mille-pattes dans l'humus de chêne",
+        "des vers blancs dans les souches pourries",
+        "des bousiers sous le fumier d'une écurie",
+        "des lombrics montagnards de l'humus de bambous",
+        "des perce-oreilles enfouis dans un ravin",
+        "de minuscules acariens de la litière de pins",
+        "des décomposeurs de la forêt de Gwangneung",
+        "la faune décomposeuse des sous-bois du Joseon"
+      ],
+      "scene": {
+        "setup": "Dans des bacs d'essai abritant {a}, vous comparez la vitesse à laquelle les feuilles mortes deviennent un terreau noir et riche tandis que de fines galeries aèrent le sol compact pour les racines.",
+        "opts": [
+          {
+            "t": "Placer des bacs peuplés près de bacs tamisés témoins pour comparer la formation du terreau",
+            "stat": "tac",
+            "ok": "Les feuilles mortes ne deviennent humus noir et friable qu'en présence de la faune du sol.",
+            "ko": "Sans trous de drainage, l'eau de pluie stagne au fond et fait fuir tous les vers par-dessus bord."
+          },
+          {
+            "t": "Comparer l'infiltration et la rétention d'eau des turricules de vers face à l'argile rouge aride",
+            "stat": "int",
+            "ok": "Les turricules granuleux retiennent l'humidité tout en ouvrant des pores d'air aux racines, expliquant comment la terre vivante bâtit sa fertilité.",
+            "ko": "Mélanger sans distinction dures aiguilles de pin et tendres feuilles de chêne fausse la comparaison des vitesses de décomposition."
+          },
+          {
+            "t": "Fixer une vitre claire sur un cadre étroit en bois pour voir les vers de terre mêler couches de terre noire et jaune",
+            "stat": "cra",
+            "ok": "Les strates distinctes d'humus et de sous-sol s'entrelacent nettement au fil de galeries sinueuses juste derrière la vitre.",
+            "ko": "Laisser la vitre sans voile d'ombre chasse les vers lucifuges tout au fond, hors de vue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi20",
+      "m": "scene",
+      "title": "Délimiter l'habitat de courant pour {a}",
+      "ladder": [
+        "des escargots d'eau douce sur des bancs de gravier",
+        "des écrevisses cachées en fossés froids de montagne",
+        "des gammares et larves de perles sous les galets de rapides",
+        "des gobies sombres et vairons rayés en ruisseaux clairs",
+        "des corbicules et moules d'eau douce sur des bancs sableux",
+        "des sangsues et tubifex sous les pierres à laver du village",
+        "des larves de phryganes à étui en torrents profonds",
+        "des barbeaux tachetés et insectes lithophiles des méandres du Donggang",
+        "des vairons du Geumgang et écrevisses en sources pures",
+        "la faune aquatique des sources montagnardes aux estuaires"
+      ],
+      "scene": {
+        "setup": "En explorant les tronçons abritant {a}, vous retracez comment la force du courant et la limpidité règlent la limite où la faune d'eau froide cède l'aval aux espèces tolérant l'eau trouble.",
+        "opts": [
+          {
+            "t": "Distinguer espèces exclusives des sources froides et survivants des eaux troubles pour dresser un indice vivant de pureté",
+            "stat": "int",
+            "ok": "Examiner une poignée d'insectes sous les pierres suffit aux voyageurs pour savoir aussitôt si l'eau du ruisseau est potable.",
+            "ko": "Enquêter juste après une averse torrentielle montre des larves d'amont charriées vers l'aval, brouillant les zones."
+          },
+          {
+            "t": "Recueillir et dessiner les fourreaux mobiles de phryganes tissés de soie, grains de sable et brindilles",
+            "stat": "cra",
+            "ok": "Lourds étuis lestés de cailloux en rapides contre légers tubes de roseau en eaux calmes révèlent une adaptation saisissante.",
+            "ko": "Tirer brusquement une larve avec des pincettes en bambou écrase son fragile tube de gravier."
+          },
+          {
+            "t": "Retourner dix galets semblables tous les cent pas dans le courant glacé pour compter net la faune accrochée",
+            "stat": "str",
+            "ok": "Des comptages rigoureux des sources jusqu'à l'aval livrent une carte continue de répartition par tronçon.",
+            "ko": "Laisser les pierres retournées à l'envers expose les pontes abritées et perturbe le lit du rapide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi21",
+      "m": "scene",
+      "title": "Étudier les gîtes d'hibernation chez {a}",
+      "ladder": [
+        "des rainettes blotties sous les murets de pierre",
+        "des hérissons roulés au fond des tas de feuilles",
+        "des couleuvres lovées dans les fentes rocheuses",
+        "des tamias dormant près de réserves de glands sous chêne",
+        "des familles de blaireaux en terriers à flanc de colline",
+        "des lucanes géants engourdis dans le bois pourri",
+        "des colonies de chauves-souris groupées en grottes calcaires",
+        "des tortues molles enfouies dans la vase d'étang",
+        "des ours noirs d'Asie blottis dans les troncs creux du Seorak",
+        "des bêtes de montagne hivernant en cavernes enneigées du Nord"
+      ],
+      "scene": {
+        "setup": "En repérant les gîtes d'hiver abritant {a}, vous étudiez la profondeur des terriers, l'abri contre le vent et l'épaisseur de litière permettant de ralentir le souffle sans nourriture au cœur du gel.",
+        "opts": [
+          {
+            "t": "Mesurer sans bruit l'orientation coupe-vent et l'épaisseur de feuilles sèches avant de refermer l'entrée intacte",
+            "stat": "tac",
+            "ok": "Sans éveiller un seul dormeur, versants abrités plein sud et litières épaisses d'herbes sèches rejoignent vos notes.",
+            "ko": "Écarter largement le bouchon de feuilles laisse entrer des rafales glacées qui agitent l'animal et brûlent sa graisse."
+          },
+          {
+            "t": "Opposer les dormeurs profonds à réserves de graisse aux somnambules hivernaux s'éveillant pour grignoter des glands",
+            "stat": "int",
+            "ok": "Les espèces en torpeur continue se distinguent nettement de celles à garde-manger qui somnolent par pauses.",
+            "ko": "Confondre un garde-manger de mulot rempli de glands avec une chambre d'hivernage de tamia fausse vos notes."
+          },
+          {
+            "t": "Sonder doucement le givre d'entrée et la profondeur du boyau avec une baguette graduée pour repérer la limite hors gel",
+            "stat": "cra",
+            "ok": "Les chambres creusées à trois chi sous terre restent sous la croûte gelée, fixant la profondeur de survie hivernale.",
+            "ko": "Forcer une baguette de bambou droite dans un coude serré du terrier fait s'ébouler la terre meuble de l'entrée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi22",
+      "m": "scene",
+      "title": "Étudier le parasitisme de sève chez {a}",
+      "ladder": [
+        "la cuscute des champs enroulée sur le soja",
+        "la cuscute littorale emmêlée aux armoises",
+        "la grande cuscute étouffant les lianes de kudzu",
+        "des touffes de gui perchées en cime de chêne",
+        "du gui à baies jaunes sur de vieux poiriers",
+        "l'orobanche poussant sur racines de miscanthus",
+        "des épis d'orobanche parasitant les racines d'aulne",
+        "des touffes de monotrope perçant l'épaisse litière de pin",
+        "le gui du camélia agrippé aux branches de Tamna",
+        "de rares plantes parasites des racines et rameaux alpins"
+      ],
+      "scene": {
+        "setup": "En examinant les points de fixation chez {a}, espèces privées de racines en terre ou de feuilles vertes qui puisent dans un hôte vivant, vous sectionnez les jonctions pour observer comment les suçoirs percent les vaisseaux d'eau et de sève.",
+        "opts": [
+          {
+            "t": "Trancher au rasoir de fines coupes de jonctions séchées pour dessiner à la loupe les suçoirs en coin",
+            "stat": "cra",
+            "ok": "Des crampons en coin puisant droit dans les anneaux d'eau et de sève de l'hôte apparaissent nettement en coupe.",
+            "ko": "Tailler les tiges vertes avec un couteau émoussé écrase les limites tissulaires au point de les rendre méconnaissables."
+          },
+          {
+            "t": "Suivre les oiseaux frugivores essuyant les graines gluantes sur l'écorce haute pour élucider la dispersion en cime",
+            "stat": "int",
+            "ok": "Bulbuls et grives déposant leurs graines visqueuses sur les hautes branches résolvent l'énigme du gui des cimes.",
+            "ko": "Supposer que le vent porte ces lourdes baies vers les cimes fait manquer le rôle de la pulpe gluante pour les oiseaux."
+          },
+          {
+            "t": "Semer la cuscute près d'hôtes ou en pot isolé pour voir les plantules couper leurs racines dès l'enroulement",
+            "stat": "tac",
+            "ok": "Les pousses isolées flétrissent vite tandis que celles enroulées à un hôte coupent leurs racines et prospèrent en hauteur.",
+            "ko": "Sans frein, la cuscute étouffe si vite le petit hôte en pot que tous deux sèchent avant terme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi23",
+      "m": "scene",
+      "title": "Observer la régénération des membres et de la queue chez {a}",
+      "ladder": [
+        "des scinques sans queue chauffant au soleil sur les murets",
+        "des larves de mante religieuse privées d'une patte marcheuse",
+        "des vers de terre coupés en deux dans l'humus du potager",
+        "des crabes mitaines manchots au bord d'un ruisseau",
+        "des lézards-léopards refaisant leur queue sur bancs de sable",
+        "des étoiles de mer à quatre bras en mares rocheuses",
+        "des poulpes côtiers régénérant un bout de tentacule",
+        "des salamandres de torrent cicatrisant des orteils blessés",
+        "des crabes éventails à pince unique des récifs du Namhae",
+        "des créatures littorales et forestières en régénération"
+      ],
+      "scene": {
+        "setup": "En notant la fermeture des plaies et la repousse chez {a}, vous opposez les espèces formant un bourgeon tissulaire continu aux crustacés dépliant leurs pattes de rechange palier par palier à chaque mue.",
+        "opts": [
+          {
+            "t": "Comparer les écailles et le soutien interne des queues de lézard régénérées aux vertèbres articulées d'origine",
+            "stat": "int",
+            "ok": "Les queues repoussées s'avèrent soutenues par une tige de cartilage souple plutôt que par des vertèbres osseuses, sous des écailles distinctes.",
+            "ko": "Confondre des malformations de naissance atrophiées avec des queues en régénération brouille les relevés anatomiques."
+          },
+          {
+            "t": "Élever les spécimens en bacs individuels bien nourris pour suivre le dépliement des bourgeons de patte au fil des mues",
+            "stat": "tac",
+            "ok": "Les crabes forment sous leur vieille carapace des pattes repliées qui surgissent plus grandes à chaque mue.",
+            "ko": "Entasser plusieurs crabes dans un bac laisse les voisins à carapace dure blesser un individu tout juste mué."
+          },
+          {
+            "t": "Mesurer doucement le bourgeon au fil de soie à intervalles fixes pour dresser des planches de croissance à l'échelle",
+            "stat": "cra",
+            "ok": "Une fois la plaie lissée, l'allongement rapide du bourgeon se lit clairement sur les dessins grandeur nature.",
+            "ko": "Saisir brusquement un scinque pour mesurer au fil l'effraie et lui fait lâcher de nouveau sa queue en cours de guérison."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi24",
+      "m": "scene",
+      "title": "Relever les mouvements diurnes et nocturnes des feuilles et pétales chez {a}",
+      "ladder": [
+        "les liserons du matin et belles-de-nuit de la cour",
+        "les folioles jumelées d'un arbre à soie du porche",
+        "les feuilles trifoliées d'oxalide d'un carré de jardin",
+        "les nénuphars et fleurs de lotus au bord d'un étang",
+        "les touffes d'onagre sur un talus herbeux",
+        "les fleurs blanches de calebasse s'ouvrant le soir sur pente",
+        "les feuilles d'impatiente et de kudzu en vallon humide",
+        "les pourpiers à grandes fleurs et pissenlits d'un parterre",
+        "les lotus blancs et roses d'une cour de temple",
+        "la flore s'ouvrant à l'aube et au soir sur les terrasses de Changgyeonggung"
+      ],
+      "scene": {
+        "setup": "En suivant les heures d'éclosion et de repli chez {a}, de l'ouverture au lever du jour à la fermeture crépusculaire, vous vérifiez si ciel couvert ou remise obscure dérèglent leur rythme interne.",
+        "opts": [
+          {
+            "t": "Couvrir des pots tests de caisses sombres à midi près de pots au soleil pour comparer l'heure de repli des folioles",
+            "stat": "tac",
+            "ok": "Même enfermées dans le noir, les folioles de l'arbre à soie se replient à l'heure du soir, révélant une horloge interne.",
+            "ko": "Les caisses noires surchauffées au soleil de midi fanent les feuilles sous la chaleur au lieu de provoquer leur sommeil."
+          },
+          {
+            "t": "Associer les horaires des fleurs diurnes et nocturnes aux heures de vol des papillons de jour et sphinx",
+            "stat": "int",
+            "ok": "Ouverture des pétales et diffusion du parfum coïncident avec l'éveil des pollinisateurs en une harmonie frappante.",
+            "ko": "Confondre le repli nocturne des feuilles contre la rosée avec l'éclosion des fleurs attirant les insectes embrouille le propos."
+          },
+          {
+            "t": "Mesurer l'ouverture des pétales à chaque ombre du cadran solaire pour tracer une horloge florale heure par heure",
+            "stat": "cra",
+            "ok": "Les fleurs s'ouvrant et se fermant de l'heure du tigre à celle du sanglier forment une charmante horloge vivante.",
+            "ko": "Les nuages de pluie effacent l'ombre du cadran solaire, et les heures estimées au jugé faussent la table florale."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi25",
+      "m": "scene",
+      "title": "Vérifier les récits naturels anciens consignés dans {a}",
+      "ladder": [
+        "un album usé d'insectes et poissons d'échoppe",
+        "un manuscrit de flore d'école locale",
+        "les notes d'herbes et bêtes d'un vieux lettré",
+        "un glossaire naturel transmis par un temple montagnard",
+        "un recueil illustré de faune marine d'un port",
+        "un traité de sériciculture d'une maison noble du Yeongnam",
+        "un précis provincial imprimé de matière médicale",
+        "le manuscrit marin d'un lettré exilé à Heuksan",
+        "un rare traité naturel des archives de Sungkyunkwan",
+        "le Compendium naturel des Huit Provinces du Gyujanggak"
+      ],
+      "scene": {
+        "setup": "En vérifiant dans {a} les vieux récits affirmant qu'insectes et petits poissons naissent seuls d'herbes pourries, vous élevez des spécimens depuis l'œuf pondu pour corriger les erreurs héritées par l'expérience.",
+        "opts": [
+          {
+            "t": "Mettre des herbes bouillies humides en bocaux scellés de toile fine près de bocaux ouverts pour prouver que les larves viennent d'œufs pondus",
+            "stat": "tac",
+            "ok": "Des larves ne grouillent que dans les bocaux ouverts visités par les mouches, prouvant que toute vie naît d'un œuf.",
+            "ko": "Des herbes crues non lavées portent des œufs minuscules jusque dans les bocaux scellés, faussant le premier essai."
+          },
+          {
+            "t": "Recouper les noms classiques ambigus avec les parlers locaux et des spécimens vivants de chaque province",
+            "stat": "int",
+            "ok": "Démêler les synonymes régionaux d'une même espèce des sosies partageant un même nom renouvelle la nomenclature.",
+            "ko": "S'en tenir aux seuls noms savants des livres omet les appellations vivantes des pêcheurs et paysans."
+          },
+          {
+            "t": "Présenter pontes conservées et mues lors d'une conférence lettrée pour réfuter la génération spontanée",
+            "stat": "spe",
+            "ok": "Devant de véritables pontes et dépouilles, même les lettrés les plus rigides reconnaissent l'observation empirique.",
+            "ko": "Railler brutalement les anciens sages glace aussitôt l'auditoire d'une hostilité figée."
+          }
+        ]
+      }
+    }
+  ]
+}

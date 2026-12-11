@@ -1,0 +1,676 @@
+{
+  "job": "painter",
+  "name": "Pintor",
+  "chapters": [
+    "Mozo de moler tinta",
+    "Aprendiz de apresto con alumbre",
+    "Dibujante de bocetos del mercado",
+    "Artífice aldeano de biombos",
+    "Pintor comarcal de costumbres",
+    "Artista invitado de salones nobles",
+    "Paisajista del natural de cumbres célebres",
+    "Pintor examinado de la Academia Real",
+    "Pintor mayor de protocolos reales",
+    "Maestro encargado del retrato regio"
+  ],
+  "templates": [
+    {
+      "id": "pn01",
+      "m": "scene",
+      "title": "Aplicar apresto base de cola y alumbre: {a}",
+      "ladder": [
+        "medio pliego de papel basto de morera",
+        "papel puro de montaje de taller del mercado",
+        "papel grueso de morera para soporte",
+        "papel blanco de algodón de galería comarcal",
+        "papel fino de fibra suave del sur",
+        "seda cruda destinada a rollo de salón exterior",
+        "ocho pliegos anchos de papel para gran obra",
+        "seda refinada de tributo de la Academia Real",
+        "papel selecto especial para libros de protocolo real",
+        "gasa de seda suprema para retrato de la corona"
+      ],
+      "scene": {
+        "setup": "Obra — {a}: para que la tinta no se corra y el pigmento cale hondo, hay que cubrir la superficie de modo uniforme con agua de cola y alumbre antes de secar. Si la brocha carga un solo lado, quedan manchas que arruinan la base.",
+        "opts": [
+          {
+            "t": "Empapar lo justo una brocha ancha de apresto y pasarla con presión constante a lo largo y ancho de la veta",
+            "stat": "cra",
+            "ok": "La base quedó tersa y tensa sin una mota, lista para sostener con nitidez el trazo más fino.",
+            "ko": "Un leve charco de cola en la esquina dejó cerco al secar y obligó a recortar el margen."
+          },
+          {
+            "t": "Tender el pliego plano a la sombra ventilada vigilando con rigor la humedad y el ritmo de secado",
+            "stat": "int",
+            "ok": "La proporción de alumbre y cola casó con el clima y dio a la fibra brillo firme de seda.",
+            "ko": "Calcular mal la corriente de aire encogió antes una punta y dio trabajo alisarla de nuevo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn02",
+      "m": "pact",
+      "title": "Pintar un álbum de escenas costumbristas: {a}",
+      "ladder": [
+        "lavadero junto al pozo del vecindario",
+        "juego infantil de palillos en el callejón",
+        "fuelle encendido de una herrería rural",
+        "taberna de sopa de arroz del embarcadero",
+        "aula estival de estudio en escuela aldeana",
+        "puestos de buhoneros en feria de cinco días",
+        "corro de lucha junto al arroyo en fiesta estival",
+        "era otoñal de trilla en campo abierto",
+        "tiendas concurridas de la avenida de la campana",
+        "gran explanada festiva de armonía popular"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "pn03",
+      "m": "scene",
+      "title": "Moler y ligar pigmentos minerales naturales: {a}",
+      "ladder": [
+        "bloque de tinta de hollín de pino",
+        "granos de ocre rojo del cerro trasero",
+        "polvo blanco de conchas calcinadas",
+        "tinte azul de hojas de añil fermentadas",
+        "resina amarilla endurecida de gutagamba",
+        "verde malaquita de mineral de cobre molido",
+        "azul profundo de piedra azurita",
+        "cinabrio bermellón preciado en vigas de templos",
+        "azul ultramar traído por rutas de occidente",
+        "polvo de oro puro para obras ante el trono"
+      ],
+      "scene": {
+        "setup": "Taller — {a}: puesto en mortero de porcelana, toca moler fino el material y mezclarlo con cola tibia para extraer su color vivo. El grano grueso se desprende del lienzo y el exceso de espesor traba la punta del pincel.",
+        "opts": [
+          {
+            "t": "Cargar peso firme de muñeca sobre la mano del mortero y decantar solo el polvo más fino en suspensión",
+            "stat": "str",
+            "ok": "Brotó un matiz limpio como joya, logrando un tono profundo que jamás perderá viveza.",
+            "ko": "Confiar solo en la fuerza y moler con prisa coló granos gruesos que dejaron textura áspera."
+          },
+          {
+            "t": "Tantear con la yema el calor y viscosidad de la cola al baño maría mezclando gota a gota",
+            "stat": "cra",
+            "ok": "La densidad abrazó el pincel con exactitud, dando luz limpia que no enturbia ni en varias capas.",
+            "ko": "Mezclar cuando la cola ya había enfriado un poco cuajó el color y obligó a entibiar de nuevo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn04",
+      "m": "pact",
+      "title": "Acondicionar y aprestar pinceles de precisión: {a}",
+      "ladder": [
+        "pincel gastado de pelo de cabra para práctica",
+        "pincel de lana fina con mango de bambú",
+        "pincel elástico de pelo amarillo de comadreja",
+        "pincel de punta fina de pelusa de liebre montés",
+        "pincel recio mezclado con cerda de tejón",
+        "pincel finísimo de rostros para trazar cejas",
+        "brocha plana grande para fondos amplios",
+        "pincel largo artesanal de pelo de ardilla gris",
+        "pincel selecto oficial de la Academia Real",
+        "pincel supremo heredado de maestros de corte"
+      ],
+      "n": [1, 1, 2, 2, 3, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "pn05",
+      "m": "scene",
+      "title": "Subir a cumbres reales para pintar paisajes del natural: {a}",
+      "ladder": [
+        "loma de pinar detrás de la aldea",
+        "risco ribereño envuelto en neblina",
+        "falda rocosa escarpada del monte Inwang",
+        "peñón mirador sobre el recodo del río Han",
+        "cañada con cascada del monte de tres picos",
+        "acantilado costero oriental cubierto de pinos",
+        "picos de jade entre nubes de Danyang",
+        "columnas marinas de basalto del mar del Este",
+        "cumbre mayor erizada de riscos del monte Geumgang",
+        "doce mil agujas nevadas de la sierra invernal"
+      ],
+      "scene": {
+        "setup": "Paisaje — {a}: con el estuche al hombro a media ladera, toca trasladar al papel la osamenta viva de la naturaleza. De pronto sopla viento del valle y la bruma cambia a cada instante la veta de las peñas.",
+        "opts": [
+          {
+            "t": "Lanzar tajos vigorosos de pincel que imiten la roca partida para atrapar de un tirón su ímpetu",
+            "stat": "cra",
+            "ok": "Peñascos y pinares quedaron palpitando con tal fuerza que parecían salirse del pliego.",
+            "ko": "Dejarse llevar por el brío estrechó el vacío lejano y obligó a desplegar una hoja nueva."
+          },
+          {
+            "t": "Observar hasta el final el claro de luz al abrirse la niebla y destilar solo las líneas maestras",
+            "stat": "tac",
+            "ok": "Al distinguir qué omitir y qué realzar, lució entera la majestad límpida de las montañas del reino.",
+            "ko": "Aguardar la mejor luz dejó caer el sol y hubo que rematar detalles de memoria en la posada."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn06",
+      "m": "pact",
+      "title": "Pintar un biombo de las Cuatro Nobles Plantas: {a}",
+      "ladder": [
+        "cuarto del preceptor de una escuela rural",
+        "alcoba principal de un labrador rico vecino",
+        "galería de lectura de la escuela confuciana local",
+        "aposento de honor de la hospedería oficial",
+        "salón exterior mayor de una casa hidalga",
+        "despacho principal del gobernador provincial",
+        "gran sala de recibo de un ministro capitalino",
+        "sala de juntas de la Real Academia Confuciana",
+        "biblioteca privada de la mansión de un príncipe",
+        "respaldo del sitial regio en el salón de despacho"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "pn07",
+      "m": "scene",
+      "title": "Plasmar forma y espíritu vivo en retrato: {a}",
+      "ladder": [
+        "jefe aldeano que celebra su sexagésimo aniversario",
+        "anciano erudito comarcal de temple apacible",
+        "consejero local de mirada penetrante",
+        "oficial militar de guarnición de porte imponente",
+        "rector de academia privada de honda erudición",
+        "inspector general del censorado de genio severo",
+        "almirante curtido de la flota de tres provincias",
+        "canciller veterano de cabellera blanca en la corte",
+        "ministro benemérito de primer rango del reino",
+        "soberano reinante venerado por todo el pueblo"
+      ],
+      "scene": {
+        "setup": "Retrato — {a}: frente a su postura erguida, hay que trasladar a la seda tanto el contorno del rostro como el temple vivo de la mirada. Si falla una sola cana o arruga, rechazarán la obra por carecer de alma.",
+        "opts": [
+          {
+            "t": "Contener el aliento y levantar pelo a pelo barba y manchas de piel con pincel finísimo",
+            "stat": "cra",
+            "ok": "Tez y mirada cobraron vida exacta como espejo, arrancando exclamaciones a cuantos miraban.",
+            "ko": "Obsesionarse con arrugas menudas endureció la pupila y exigió retocar el brillo final del ojo."
+          },
+          {
+            "t": "Aflojar el gesto rígido con charla amena para captar el instante en que aflora su carácter real",
+            "stat": "cha",
+            "ok": "Los labios tensos se suavizaron con naturalidad y su nobleza interior impregnó todo el lienzo.",
+            "ko": "La conversación movió levemente su postura y obligó a reajustar el ángulo del tocado oficial."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn08",
+      "m": "pact",
+      "title": "Colorear motivos policromados arquitectónicos: {a}",
+      "ladder": [
+        "pequeño cenador a la entrada de la aldea",
+        "portal de un solo pilar de ermita serrana",
+        "alero de triple puerta exterior de escuela comarcal",
+        "gran mirador ribereño de bellas vistas",
+        "vigas del salón principal de antiguo monasterio",
+        "imponente torreón sur de villa amurallada",
+        "artesonado del pórtico mayor de sede provincial",
+        "aleros del pabellón ritual y portal rojo de tumba real",
+        "ménsulas del piso medio de la Gran Puerta Sur",
+        "dosel imperial sobre el trono del palacio principal"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "pn09",
+      "m": "scene",
+      "title": "Trazar cuadro procesional de protocolo real: {a}",
+      "ladder": [
+        "cortejo inaugural de llegada del magistrado local",
+        "columna de escolta de gira del gobernador provincial",
+        "marcha diplomática de embajada enviada ultramar",
+        "ceremonia solemne de investidura del príncipe heredero",
+        "hilera de palanquines de esponsales de boda real",
+        "guardia de carroza regia rumbo al santuario dinástico",
+        "gran cortejo fúnebre de Estado de un rey difunto",
+        "gran comitiva regia en visita a la fortaleza amurallada",
+        "banquete ceremonial palaciego de gala",
+        "gran asamblea de salutación por entronización real"
+      ],
+      "scene": {
+        "setup": "Registro — {a}: cientos de caballos, guardias y estandartes deben quedar consignados con rigor absoluto según las normas de corte. Un solo color de túnica o lanza fuera de sitio acarrea sanción por violar el rito.",
+        "opts": [
+          {
+            "t": "Cotejar primero actas del Ministerio de Ritos para cuadrar sin fallo insignias y ropajes por rango",
+            "stat": "int",
+            "ok": "Infinidad de figuras y emblemas ocuparon su sitio sin error, elogiados como modelo para la posteridad.",
+            "ko": "Ahondar tanto en los documentos apretó el plazo y exigió pincelar sin tregua bajo el candil."
+          },
+          {
+            "t": "Sobre cuadrícula precisa a regla, infundir movimiento vivo al ángulo de cascos y zancadas",
+            "stat": "cra",
+            "ok": "Dentro de la etiqueta estricta brotó una gran obra donde parecían sonar tambores y galopes.",
+            "ko": "El penacho del casco de un escolta trasero llevó tinte erróneo y hubo que cubrirlo con blanco y corregir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn10",
+      "m": "pact",
+      "title": "Dominar la pincelada copiando pinturas clásicas: {a}",
+      "ladder": [
+        "manual de bambú a tinta legado por el maestro",
+        "álbum de bocetos de paisaje de pintor veterano",
+        "copia del viaje onírico al bosque de durazneros",
+        "rollo clásico del sabio contemplando las aguas",
+        "estudio en color de hierbas e insectos de maestra antigua",
+        "trazo audaz de patriarca meditando a tinta suelta",
+        "copia minuciosa de autorretrato clásico de letrado",
+        "panorama general del natural de las montañas de diamante",
+        "rollo de inmortales custodiado en la Academia Real",
+        "originales magistrales atesorados en la colección regia"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "pn11",
+      "m": "scene",
+      "title": "Corregir el boceto preliminar ante cliente exigente: {a}",
+      "ladder": [
+        "labrador rico rural preocupado por las apariencias",
+        "jefe de tienda capitalina de gusto quisquilloso",
+        "anciano de familia de intérpretes devoto de la geomancia",
+        "primogénito de casa solariega estricto en etiqueta",
+        "poeta y calígrafo del barrio sur de ojo exigente",
+        "erudito consejero obsesionado con la exactitud histórica",
+        "señora de linaje ilustre amante de la distinción",
+        "secretario del Ministerio de Ritos propenso a buscar faltas",
+        "comisionado real de protocolo de criterio inflexible",
+        "dignatario del clan real de refinado sentido estético"
+      ],
+      "scene": {
+        "setup": "Revisión — {a}: al presentar el trazado al carboncillo de sauce, tuercen el gesto diciendo que no convencen composición ni pliegues. Ceder en todo apaga el nervio de la obra, pero chocar de frente rompe el encargo.",
+        "opts": [
+          {
+            "t": "Explicar con orden los símbolos de buen augurio y la nobleza implícita en el encuadre",
+            "stat": "spe",
+            "ok": "Dándose una palmada en la rodilla, admitió cortedad de vista y añadió generosa gratificación.",
+            "ko": "Desplegar teoría pictórica demasiado árida hirió su amor propio y multiplicó pedidos de retoque."
+          },
+          {
+            "t": "Sacudir suave el carboncillo y trazar al vuelo un arreglo que salve su pedido sin dañar el brío",
+            "stat": "biz",
+            "ok": "Ver nacer de inmediato el nuevo encuadre lo dejó tan satisfecho que encargó también un biombo.",
+            "ko": "Añadir adornos al vacío contentó al cliente, aunque dejó cierta espina estética por dentro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn12",
+      "m": "pact",
+      "title": "Pintar y repartir estampas protectoras de Año Nuevo: {a}",
+      "ladder": [
+        "portillo de ramaje de un vecino del barrio",
+        "hojas del portón de una taberna habitual",
+        "puerta de granero de un corredor portuario",
+        "puerta interior de casa de escribiente local",
+        "portón elevado de mansión de un hacendado",
+        "acceso al despacho de un comandante militar",
+        "portales de oficinas de los Seis Ministerios",
+        "entrada principal de palacio de un pariente real",
+        "puertas laterales del palacio heredero",
+        "paneles de año nuevo de los pabellones reales"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "pn13",
+      "m": "scene",
+      "title": "Presentar examen oficial de aptitud pictórica: {a}",
+      "ladder": [
+        "materia inicial de trazos básicos para alumnos",
+        "prueba práctica de bambú a tinta para novicios",
+        "certamen estacional de aves, flores y pelaje",
+        "ejercicio de perspectiva de paisajes y pabellones",
+        "examen de vestiduras y movimiento de figuras",
+        "evaluación periódica de ascenso de grado",
+        "concurso extraordinario por el primer puesto",
+        "selección especial de pintores de guardia real",
+        "prueba de destreza para comisión de protocolos",
+        "elección final de pintor jefe supervisor"
+      ],
+      "scene": {
+        "setup": "Examen — {a}: antes de consumirse una varilla de incienso debe entregarse obra acabada fiel al verso propuesto. Si el roce apresurado de los pinceles vecinos acelera el pulso, tiembla primero la firmeza del trazo.",
+        "opts": [
+          {
+            "t": "Desentrañar la alusión clásica oculta entre líneas del poema para plantear un encuadre original",
+            "stat": "int",
+            "ok": "Los jueces otorgaron nota máxima a una composición audaz y noble que caló en la médula del tema.",
+            "ko": "Meditar a fondo el planteamiento apretó el cierre y dejó algo justo el margen junto al sello."
+          },
+          {
+            "t": "Confiar en el tacto curtido de miles de prácticas y resolver de un solo aliento rico en matices",
+            "stat": "cra",
+            "ok": "Hojas de bambú y vetas de roca brotaron sin titubeo del pincel logrando el primer puesto unánime.",
+            "ko": "El exceso de brío salpicó una gotita de tinta, convertida con ingenio en musgo sobre la peña."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn14",
+      "m": "pact",
+      "title": "Dejar pintado un lienzo conmemorativo de hermandad: {a}",
+      "ladder": [
+        "reunión de condiscípulos de escuela comarcal",
+        "encuentro de promoción de licenciados clásicos",
+        "banquete de despedida de un magistrado saliente",
+        "tertulia de jóvenes eruditos del pabellón de lectura",
+        "convite fraternal de escribas de la secretaría real",
+        "banquete de colegas inspectores del censorado",
+        "paseo fluvial por el Han de oficiales de Hacienda",
+        "ingreso de ministros al Consejo de Ancianos",
+        "fiesta de gratitud de laureados a sus sinodales",
+        "gran banquete de álbum de ministros venerables"
+      ],
+      "n": [1, 2, 2, 3, 4, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "pn15",
+      "m": "scene",
+      "title": "Restaurar y reforzar soporte de obra dañada: {a}",
+      "ladder": [
+        "viejo rollo colgante húmedo de escuela aldeana",
+        "biombo familiar apolillado de casa solariega",
+        "boceto tiznado de gran pendón de monasterio",
+        "álbum ilustrado de sabio antiguo con bordes raídos",
+        "retrato con moho de un antepasado benemérito",
+        "plano jurisdiccional de magistratura calado de lluvia",
+        "álbum descolorido de tres generaciones hidalgas",
+        "mapa antiguo despegado de la Biblioteca Real",
+        "montaje envejecido de registro genealógico regio",
+        "retrato antiguo de soberano marcado por incendio"
+      ],
+      "scene": {
+        "setup": "Restauración — {a}: con el soporte quebradizo y el pigmento descascarado, toca desmontar la pieza para devolverle aliento. Un descuido de presión al retirar las capas viejas del reverso rasgaría los trazos supervivientes.",
+        "opts": [
+          {
+            "t": "Ablandar despacio el engrudo viejo con vapor tibio y despegar capa por capa con espátula de bambú",
+            "stat": "cra",
+            "ok": "Separado sin dañar un trazo original, lució sobre papel nuevo con retoque idéntico al tono antiguo.",
+            "ko": "Un fragmento reseco del borde se abrió apenas, quedando unido sin rastro con tira fina de refuerzo."
+          },
+          {
+            "t": "Analizar primero pigmentos de época y fibra del papel para igualar sin contraste cada material",
+            "stat": "int",
+            "ok": "Revivió su aire antiguo sin huella visible de arreglo y el coleccionista estrechó ambas manos emocionado.",
+            "ko": "Conseguir papel añejo idéntico duplicó la labor, pero evitó por completo cualquier alabeo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn16",
+      "m": "pact",
+      "title": "Pintar cuadro de aves, flores y animales: {a}",
+      "ladder": [
+        "gorriones y crisantemos silvestres junto a tinajas",
+        "oropéndolas sobre ramas primaverales de sauce",
+        "gato acechando mariposas bajo un parterre florido",
+        "pareja de patos mandarines nadando en el estanque",
+        "pavo real vistoso entre peonías abiertas",
+        "halcón cazador de mirada fiera en rama de pino",
+        "bandada de gansos bajo la luna sobre carrizales",
+        "tigre montés rugiendo al borde de un precipicio",
+        "pinos añosos y grullas blancas de longevidad",
+        "fénix auspicioso posado en árbol de paulonia"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "pn17",
+      "m": "scene",
+      "title": "Improvisar aguada de tinta en encuentro de poesía y pintura: {a}",
+      "ladder": [
+        "velada de luna llena de eruditos de escuela vecinal",
+        "tertulia floral en cenador ribereño",
+        "encuentro de estetas del bambusal para admirar ciruelos",
+        "convite del loto ofrecido por el magistrado local",
+        "círculo poético estival refrescando pies en el arroyo",
+        "velada literaria de faroles otoñales del barrio sur",
+        "banquete de nieve de ilustres del barrio norte",
+        "ágape literario de agasajo a enviados extranjeros",
+        "reunión de versos por encargo de la Biblioteca Real",
+        "certamen poético ante el trono en el jardín florido"
+      ],
+      "scene": {
+        "setup": "Improvisación — {a}: entre copas y versos recién compuestos, piden desplegar al instante tinta acorde con el encanto del poema. Las miradas de todos los letrados convergen en la punta del pincel sin margen de duda.",
+        "opts": [
+          {
+            "t": "Musitar en voz baja el verso para recoger su eco y responder con pintura expresiva rica en vacío",
+            "stat": "cha",
+            "ok": "Verso y tinta fundidos en un mismo aliento desataron aplausos y elevaron al máximo la velada.",
+            "ko": "Embargado por la inspiración, un trazo ancho invadió hueco de caligrafía y obligó a letra menuda."
+          },
+          {
+            "t": "Captar al vuelo el ánimo del salón y el gusto del huésped principal trazando un motivo propicio",
+            "stat": "tac",
+            "ok": "La elegancia estacional cuadró tan bien que el anfitrión proclamó allí mismo la obra reliquia familiar.",
+            "ko": "Elegir un motivo seguro no dejó tacha, aunque los poetas jóvenes esperaban un rasgo más audaz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn18",
+      "m": "pact",
+      "title": "Elaborar cartografía detallada sobre el terreno: {a}",
+      "ladder": [
+        "azudes de riego y sendas agrícolas de la aldea baja",
+        "rutas de barca y calas del embarcadero vecino",
+        "sede oficial y calles de feria de la cabecera comarcal",
+        "murallas de fortaleza serrana y accesos de almenaras",
+        "rutas de postas orientales de nueve villas costeras",
+        "vías marítimas sureñas de barcas de grano fiscal",
+        "línea defensiva de fuertes fronterizos del norte",
+        "plano pormenorizado de barrios de las cinco zonas capitalinas",
+        "gran mapa general de montes y ríos de ocho provincias",
+        "carta militar fronteriza del Consejo de Defensa para el rey"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "id": "pn19",
+      "m": "scene",
+      "title": "Completar pintura de estantería erudita coloreando por el reverso: {a}",
+      "ladder": [
+        "tintero de piedra y libros sobre mesa de letrado",
+        "jarrón de porcelana azul y blanca con narcisos",
+        "antiguo incensario de bronce y rollos manuscritos",
+        "portalápices con plumas de pavo real junto a sellos",
+        "fuente con granadas y cidras aromáticas",
+        "estante curioso con anteojos y reloj de campana",
+        "composición simétrica de cuatro hojas de útiles de estudio",
+        "panel decorativo de seis hojas para biblioteca señorial",
+        "gran biombo de ocho hojas del archivo palaciego",
+        "monumental biombo de diez hojas tras el salón real"
+      ],
+      "scene": {
+        "setup": "Estantería — {a}: trazado el armazón a regla precisa, toca sumar hondura aplicando color desde el reverso de la seda. Si se calcula mal cuánto traspasa hacia el frente, el volumen de los objetos muere opaco.",
+        "opts": [
+          {
+            "t": "Superponer tonos suaves de base por detrás y modelar luego sombras nítidas en el anverso",
+            "stat": "cra",
+            "ok": "Libros y porcelanas irradiaron tal relieve luminoso que parecía posible tocarlos al tender la mano.",
+            "ko": "El tinte posterior caló algo oscuro y exigió realzar brillos al frente con blanco de concha."
+          },
+          {
+            "t": "Calcular al milímetro puntos de fuga y casilleros para que varios paneles formen un solo espacio",
+            "stat": "int",
+            "ok": "Cada compartimento abrió una hondura limpia que transformó la estancia en gabinete majestuoso.",
+            "ko": "Tanto rigor geométrico apretó los objetos de esquina y costó sudor equilibrar los huecos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn20",
+      "m": "pact",
+      "title": "Consagrar pintura sacra budista para altar: {a}",
+      "ladder": [
+        "lienzo del espíritu montañés de pequeña ermita",
+        "retablo de las Siete Estrellas de templo aldeano",
+        "cuadro de los Diez Reyes del pabellón del juicio",
+        "imagen compasiva de la luna reflejada en el agua",
+        "retablo mayor de los Tres Budas del salón central",
+        "gran obra de las ocho escenas de predicación",
+        "lienzo del néctar compasivo para rito de mar y tierra",
+        "retablo de los nueve grados del paraíso de templo regio",
+        "inmenso pendón exterior de gran monasterio protector",
+        "pintura en líneas de oro consagrada en capilla real"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "pn21",
+      "m": "scene",
+      "title": "Captar atmósfera nocturna y resplandor de faroles: {a}",
+      "ladder": [
+        "convite bajo luna llena en el cenador aldeano",
+        "juego primaveral de faroles flotantes en el arroyo",
+        "patio de faroles de loto en monasterio de montaña",
+        "salida nocturna de barcas pesqueras con antorchas",
+        "velada de cítara en jardín trasero de casa noble",
+        "banquete nocturno en barca sobre estanque provincial",
+        "avenida capitalina engalanada en fiesta de faroles",
+        "celebración nocturna de estudiantes de la Real Academia",
+        "festejo palaciego por natalicio del príncipe heredero",
+        "banquete regio nocturno junto al estanque de loto real"
+      ],
+      "scene": {
+        "setup": "Nocturno — {a}: el temblor de los faroles entre sombras debe cobrar vida solo con aguadas de tinta y color sutil. Un fondo demasiado negro sepulta las figuras y un brillo excesivo borra el encanto de la noche.",
+        "opts": [
+          {
+            "t": "Acumular aguadas tenues para crear penumbra honda dejando halos limpios ámbar junto a cada farol",
+            "stat": "cra",
+            "ok": "Una tibieza viva pareció brotar del papel dando forma a una escena nocturna fascinante.",
+            "ko": "Dar segunda mano antes de secar dejó leve cerco en la sombra, suavizado como bruma vespertina."
+          },
+          {
+            "t": "Atrapar con agudeza gestos iluminados y ángulo de sombras para dar presencia viva al festejo",
+            "stat": "tac",
+            "ok": "Nació una obra vibrante de la que parecían llegar risas y música a través de la oscuridad.",
+            "ko": "Concentrarse en los rostros oscureció las crestas lejanas hasta rescatarlas con un filo de luna."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn22",
+      "m": "pact",
+      "title": "Dibujar matrices ilustradas para grabado en madera: {a}",
+      "ladder": [
+        "cartilla infantil de mil caracteres básicos",
+        "almanaque mensual de labranza para campesinos",
+        "edición popular grabada de romance clásico",
+        "novela predilecta de tienda de préstamo sobre piedad filial",
+        "manual ilustrado de instrucción de lanza y espada",
+        "crónica de hijos ejemplares repartida por escuelas",
+        "compendio oficial ilustrado de las cinco virtudes",
+        "tratado médico con láminas de hierbas curativas",
+        "códice musical de corte sobre instrumentos e insignias",
+        "manual ilustrado de los cinco ritos de la corona"
+      ],
+      "n": [1, 1, 2, 2, 3, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "pn23",
+      "m": "scene",
+      "title": "Trazar paisaje estival a tinta sobre faz de abanico: {a}",
+      "ladder": [
+        "abanico blanco sencillo de un anciano del barrio",
+        "abanico plegable de uso diario de erudito de feria",
+        "abanico fino de varillaje tupido de bambú sureño",
+        "abanico florido de danza de célebre artista de salón",
+        "abanico plegable de bambú gigante de Naju",
+        "abanico lacado de obsequio para la fiesta estival",
+        "gran abanico de cincuenta varillas ofrecido por gobernador",
+        "abanico diplomático con pan de oro para embajada",
+        "abanico real otorgado a un inspector secreto",
+        "abanico aceitado selecto presentado ante el trono"
+      ],
+      "scene": {
+        "setup": "Abanico — {a}: sobre el papel ondulado por tupidas varillas de bambú hay que posar montes y aguas sin tropiezo. Si la punta engancha una nervadura y salpica tinta, se echa a perder entera una pieza valiosa.",
+        "opts": [
+          {
+            "t": "Mantener la muñeca suspendida en el aire para deslizar curvas fluidas sobre el relieve de bambú",
+            "stat": "cra",
+            "ok": "Brisa fluvial y cascadas se abrieron siguiendo el arco, disipando el calor apenas desplegarlo.",
+            "ko": "Rebotar en la varilla central salpicó dos puntitos, transformados con ingenio en golondrinas al vuelo."
+          },
+          {
+            "t": "Dejar libre la base estrecha del arco y asentar pinos y rocas solo en la curva ancha superior",
+            "stat": "tac",
+            "ok": "El vacío elegante revelaba el paisaje poco a poco al abrirse, maravillando a quien lo recibía.",
+            "ko": "Tanto espacio blanco lució algo desnudo hasta equilibrarlo con un sello discreto y breve inscripción."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn24",
+      "m": "pact",
+      "title": "Instruir en técnica de pincel a discípulos del taller: {a}",
+      "ladder": [
+        "mozo menor del estudio que aprende a moler tinta",
+        "aprendiz novato que ensaya líneas rectas",
+        "discípulo joven que practica mezclas de color",
+        "artesano joven que pule trazos de roca y monte",
+        "alumno aplicado en líneas finas de retrato",
+        "aspirante que prepara ingreso al aula de la Academia",
+        "aprendiz de maestro carpintero en motivos de vigas",
+        "pintor joven de la Academia que aspira al primer puesto",
+        "pintor adjunto encargado de cuadros procesionales",
+        "discípulo principal heredero del linaje pictórico"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "pn25",
+      "m": "scene",
+      "title": "Demostrar maestría auténtica en duelo público de pintura: {a}",
+      "ladder": [
+        "veterano pintor afamado de la feria vecina",
+        "viejo conocedor habitual de la galería comarcal",
+        "pintor errante foráneo lleno de arrogancia",
+        "erudito aferrado a la pintura letrada de escuela sureña",
+        "artista norteño orgulloso de su colorido suntuoso",
+        "pintor intérprete versado en sombreado occidental",
+        "maestro tradicionalista veterano de la Academia Real",
+        "talento joven aclamado por coleccionistas capitalinos",
+        "pintor oficial extranjero venido con una embajada",
+        "gran maestro consagrado como cumbre de la época"
+      ],
+      "scene": {
+        "setup": "Certamen — {a}: rodeados de curiosos y conocedores, cuelgan lado a lado ambas obras maestras para juzgar el vigor del pincel. Más que trucos vistosos, hace falta un aliento vivo capaz de cortar la respiración.",
+        "opts": [
+          {
+            "t": "Desatar todo el nervio del paisaje patrio pulido toda una vida con audaz contraste de tinta",
+            "stat": "cra",
+            "ok": "Ante tal vitalidad y nobleza cristalina, hasta el rival inclinó la frente rindiendo franco respeto.",
+            "ko": "El vigor parejo cosechó elogios, aunque un remate algo rudo dejó el encuentro en honroso empate."
+          },
+          {
+            "t": "Reconocer primero con nobleza las virtudes del estilo rival y exponer con calma la idea propia",
+            "stat": "cha",
+            "ok": "Conmovidos por su porte magnánimo y honda filosofía, los presentes coronaron la obra como suprema.",
+            "ko": "Honrar al rival cerró la cita en gran armonía, aunque quienes buscaban choque feroz quedaron con ganas."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+﻿
+=== 정보부대
+memo1123.js:332: j_shaman: '점집을 차려 매달 수입을 얻고, 모든 행동 전에 점괘(추가 정보)를 본다 — 정보부대가 없어도.|Runs a fortune-telling house for income and sees an omen before every action — even without intel corps.|占い屋で毎月収入、全ての行動前に占い（追加情報）を見る。|开设占卜屋每月有收入，每次行动前看卦象（额外情报）。|開設占卜
+world.js:142: openWin(`세계 · ${c.n}`,`<p class="sub">${WRG[c.rg]} · <b style="color:${wOwnerColor(c)}">${wOwnerName(c)}</b>${c.port?' · 항구':''} · 인구 ${vis?fmt(wPop(c)):'?'} · 수비군 ${vis?fmt(wGar(c)):'?'}${vis?'':' <b style="color:#a33">(안개 — 정보부대
+world.js:170: // 매달: 해외 영지 조공 · 정보부대(온 세상)가 세계 고을을 정탐
+world.js:172: if(typeof intelScopes==='function'&&intelScopes().has('world')){const men=corpsMen('intel');const n=Math.min(WCITIES.length,Math.round(men/100*2));const L2=WCITIES.filter(wExists).sort(()=>Math.random()-0.5).slice(0,n);for(const c
+=== intel
+memo1123.js:245: intel: /정보|통신|전신|전화|무선|레이더|위성|암호|첩보|감시|CCTV|인터넷|컴퓨터|telegraph|radio|radar|satellite|intel|spy|cctv|internet|computer/i,
+memo1123.js:248: const LANE = { craft: ['craft'], med: ['med'], clean: [], build: ['arch', 'eng'], trade: ['biz'], show: ['cul'], intel: [], police: ['adm'] };
+memo1123.js:281: const SCALE = { trade: 1, build: 1, show: 1, craft: 1, intel: 1, clean: 1, med: 1, hunt: 0, tax: 0 };
+memo1123.js:289: if (typeof intelLv === 'function') wrap('intelLv', f => function () { return f.apply(this, arguments) * techMul('intel'); });
+memo1123.js:332: j_shaman: '점집을 차려 매달 수입을 얻고, 모든 행동 전에 점괘(추가 정보)를 본다 — 정보부대가 없어도.|Runs a fortune-telling house for income and sees an omen before every action — even without intel corps.|占い屋で毎月収入、全ての行動前に占い（追加情報）を見る。|开设占卜屋每月有收入，每次行动前看卦象（额外情报）。|開設占卜
+world.js:172: if(typeof intelScopes==='function'&&intelScopes().has('world')){const men=corpsMen('intel');const n=Math.min(WCITIES.length,Math.round(men/100*2));const L2=WCITIES.filter(wExists).sort(()=>Math.random()-0.5).slice(0,n);for(const c
+=== 탐험가
+memo1123.js:334: explorer: '탐험가|Explorer|探検家|探险家|探險家|Explorador|Explorador|Entdecker|Explorateur|Исследователь|Nhà thám hiểm|Penjelajah|Kâşif|Odkrywca|Esploratore|Дослідник|นักสำรวจ|مستكشف',
+memo1123.js:358: // 탐험가 직업 (2회차 · 전문직)
+memo1123.js:379: // 가게 사들이기 (술집주인·노름판주인·소리꾼) · 화가·무속인·탐험가 행동
+memo1123.js:411: // 특산물: 탐험가는 다니는 고을 둘레에서 저절로 · 다른 인물은 주막·시장 소문으로 (지역 탐사는 그대로)
+=== explorer
+memo1123.js:333: j_explorer: '대동여지도를 지은 김정호의 자손에게 지도 만들기를 배웠다. 다니는 고을 둘레의 숨은 특산물·광물을 저절로 알아내고, 지역 탐사 성공률이 크게 오른다.|Learned map-making from a descendant of Kim Jeong-ho (Daedongyeojido). Automatically finds hidden specialties around visited towns; s
+memo1123.js:334: explorer: '탐험가|Explorer|探検家|探险家|探險家|Explorador|Explorador|Entdecker|Explorateur|Исследователь|Nhà thám hiểm|Penjelajah|Kâşif|Odkrywca|Esploratore|Дослідник|นักสำรวจ|مستكشف',
+memo1123.js:357: const JD = { parttime: 'j_parttime', housewife: 'j_housewife', hostess: 'j_hostess', cook: 'j_cook', wood: 'j_wood', porter: 'j_haul', peddler: 'j_haul', barowner: 'j_barowner', shop: 'j_shop', gambler: 'j_gambler', lender: 'j_len
+memo1123.js:359: if (!PROFS.some(p => p.id === 'explorer')) { const pro = PROFS.find(p => p.id === 'doctor'); PROFS.push({ id: 'explorer', n: L('explorer'), g: pro ? pro.g : '전문직', fixed: { int: 80, hp: 80 }, fields: ['eng', 'sea'], d: '' }); }
+memo1123.js:417: const carto = pr() === 'explorer' || (G.ret || []).some(r => r.m23carto);
+memo1123.js:418: if (carto) { const n = revealAround(c, pr() === 'explorer' ? 3 : 2, 6); if (n) G.news.push(L('resFound', c.name, n)); } });
+memo1123.js:419: wrap('surveyChance', f => function () { const v = f.apply(this, arguments); return Math.min(0.97, v + (pr() === 'explorer' ? 0.3 : 0) + ((G.ret || []).some(r => r.m23carto) ? 0.1 : 0)); });
+memo1123.js:422: const cartoOn = () => G && G.p && (pr() === 'explorer' || (G.ret || []).some(r => r.m23carto));
+=== 박물관
+=== museum
+=== 이민
+memo1123.js:500: d_insp: '미래 · 우주 — 태양계 안의 행성을 조사해 과학을 연구하고, 자원을 캐고, 우주 이민을 연구한다. 연구 속도·매달 자원 수입이 늘고 고을 인구가 조금씩 는다.|Future · space — survey the planets of the solar system for science, mining and emigration research. Faster research, monthly resou
+memo1123.js:502: d_outsp: '미래 · 우주 — 태양계 너머 행성으로 정찰선과 개척선을 보낸다. 과학 연구·자원 채집·우주 이민이 크게 는다.|Future · space — send scout and colony ships beyond the solar system. Science, mining and emigration grow greatly.|未来・宇宙 — 太陽系の外へ偵察船・開拓船を送る。科学・資源・移民が大きく増える。|
+=== immig
+=== 권위
+=== 외교 태도|attitude|호감
+game.js:630: const need=[`명성 ${p.fame}/${nx.fame}`,nx.fav?`세도가 호감 ${fav}/${nx.fav}`:'',p.rank===1?`과거 급제 또는 호감 30 (${G.flags.gwPass?'급제':'미급제'})`:'',`악명 ${p.notor} (50 미만)`].filter(Boolean).join(' · ');
+game.js:647: function familyWin(){const draw=()=>{const p=G.p;const fs=familiesNow();openWin('세도가',`<p class="sub">선물을 바치면 호감이 오른다. 호감은 승진에 필요하다. 매달 조금씩 식는다. 소지금 ${fmt(p.money)}냥</p><table class="tbl">${fs.map(([f,h])=>`<tr><td><b>${f}</b><sma
+game.js:648: w.querySelectorAll('[data-f]').forEach(b=>b.addEventListener('click',async()=>{if(UI.busy)return;UI.busy=true;try{const g=+b.dataset.g,f=b.dataset.f;if(p.money<g)return;if(!(await useDay(0)))return;p.money-=g;const inc=Math.round(
+=== function dipl
+=== function migrate|이주
+game.js:763: function migrateBld(){for(const c of Object.values(G.cities)){if(c.bld&&c.bld.includes('smith')){c.bld=c.bld.filter(b=>b!=='smith');if(!c.bld.includes('workshop'))c.bld.push('workshop');}}}
+memo1123.js:657: function migrate() { try { if (!G) return; const SPLIT = { america: ['namerica', 'camerica', 'samerica'], africa: ['nafrica', 'cafrica', 'safrica'], russia: ['russia', 'wsib', 'csib', 'esib'] };

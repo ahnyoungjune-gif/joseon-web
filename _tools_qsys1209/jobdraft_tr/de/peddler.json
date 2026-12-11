@@ -1,0 +1,1018 @@
+{
+  "job": "peddler",
+  "name": "Wanderkrämer",
+  "chapters": [
+    "Marktstraßen-Laufbursche",
+    "Unerfahrener Kurzwaren-Krämer",
+    "Fünftagemarkt-Träger",
+    "Hinterland-Hausierer",
+    "Dreiprovinz-Reisehändler",
+    "Kreisgilden-Stellvertreter",
+    "Bezirksmarkt-Gildenwart",
+    "Provinzgilden-Vorsteher",
+    "Achtprovinz-Gildenoberhaupt",
+    "Großmeister des Krämeramts"
+  ],
+  "templates": [
+    {
+      "id": "pd01",
+      "m": "scene",
+      "title": "{a} an der Bambushutkrempe befestigen, um den Gildenrang zu zeigen",
+      "ladder": [
+        "ein kleines Büschel neuer Baumwolle",
+        "eine Baumwollkapsel mit Wildblumen",
+        "ein blau umwickeltes Baumwollbällchen",
+        "ein purpur verknotetes Baumwollbüschel",
+        "ein fünffarbiges Seiden-Baumwollabzeichen",
+        "ein weißes Dongnae-Gilden-Baumwollemblem",
+        "eine Seidenbaumwollblüte der Gilde Jeonju",
+        "eine Baumwollquaste mit Marke aus Pyeongyang",
+        "ein Goldfaden-Baumwollwappen der Acht Provinzen",
+        "ein vom Kroninspektor verliehenes Baumwollzweiglein"
+      ],
+      "scene": {
+        "setup": "Vor dem Aufbruch auf eine ferne Marktstraße muss an jeder Seite des geflochtenen Bambushuts ordentlich {a} stecken. Gefährten auf den Pässen wie auch Torwachen erkennen an diesem Zeichen den rechtmäßigen Gildenstand.",
+        "opts": [
+          {
+            "t": "Den inneren Halteknoten fest mit feinem Hanfgarn vernähen, damit Regen und Böen ihn niemals lockern",
+            "stat": "cra",
+            "ok": "Selbst heftige Kammwinde konnten das Abzeichen nicht verrücken, was bei jedem vorbeiziehenden Gildenbruder ein anerkennendes Nicken hervorrief.",
+            "ko": "Durch einen lockeren Stich kippte das Zeichen unterwegs schief und brachte einen scharfen Tadel eines älteren Krämers ein."
+          },
+          {
+            "t": "Linke und rechte Seite exakt nach strenger Gildenetikette ausrichten und mit ruhiger Würde ausschreiten",
+            "stat": "cha",
+            "ok": "Das gepflegte Auftreten weckte sofort Vertrauen, sodass ein fremder Wirt bereitwillig ein oberes Gästezimmer anbot.",
+            "ko": "Das Ringen um Symmetrie zog das Kinnband zu straff und ließ beide Schläfen unterwegs pochen."
+          },
+          {
+            "t": "Die Knotenneigung exakt nach dem geheimen Gildencode für Heimatkreis und Amtsrang ausrichten",
+            "stat": "int",
+            "ok": "Torwachen fremder Provinzen erkannten die Verschlüsselung auf einen Blick und winkten den Packen sofort durch.",
+            "ko": "Das seitenverkehrte Anstecken zog eine strenge Befragung durch einen Nachbarbezirks-Inspektor nach sich."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd02",
+      "m": "scene",
+      "title": "{a} am Bergdorfbrunnen ausbreiten, um Blicke anzuziehen",
+      "ladder": [
+        "in Baumwolltuch gewickelte Nadelpäckchen",
+        "bunte Garnstränge auf Bambusspulen",
+        "feinzinkige Haarkämme aus Birkenholz",
+        "Fläschchen mit Kameliensamen-Haaröl",
+        "weiße Wunderblumen-Puderquasten",
+        "kleine Handspiegel aus Perlmutt",
+        "Pflaumenblüten-Haarnadeln mit Silberemail",
+        "zinnoberlackierte Ochsenhorn-Spulen aus Namwon",
+        "Seidenbeutel mit Kranichpaar-Stickerei",
+        "Zierquasten aus der Provinzwerkstatt"
+      ],
+      "scene": {
+        "setup": "Am Brunnen eines fernen Bergweilers werden {a} ordentlich auf einem Tuch ausgebreitet. Dorffrauen mit Wäscheklopfern und Wasserkrügen treten mit neugierigen Blicken näher.",
+        "opts": [
+          {
+            "t": "Lebhafte Neuigkeiten aus fernen Städten erzählen und die Waren behutsam zum Befühlen in ausgestreckte Hände legen",
+            "stat": "cha",
+            "ok": "Fröhliches Lachen ging um den Brunnen, und Schürzenbänder lösten sich, um in Kupfermünzen und abgemessenem Korn zu zahlen.",
+            "ko": "Das Geplauder war zwar munter, doch da sich kaum Beutel öffneten, wanderte das Bündel vor Sonnenuntergang zurück auf die Schultern."
+          },
+          {
+            "t": "Das Auslagetuch zum klaren Sonnenlicht neigen, damit Farben und feine Arbeit hell erstrahlen",
+            "stat": "tac",
+            "ok": "Der edle Glanz zog sofort die Blicke junger Bräute auf sich und lockte eine eifrige Käuferschlange an.",
+            "ko": "Eine trockene Böe wehte Staub über die polierten Flächen und erzwang hastiges Abwischen mit dem Ärmel."
+          },
+          {
+            "t": "Sesamsamen und frische Eier zu großzügigen Tauschkursen von Haushalten ohne Kupfermünzen annehmen",
+            "stat": "biz",
+            "ok": "Der Tauschhandel blühte in dem münzarmen Weiler auf und füllte bis zur Abreise einen schweren Kornsack.",
+            "ko": "Durch zu hoch angesetzte Eierpreise reichte der Erlös in der Stadt kaum für die eigenen Kosten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd03",
+      "m": "scene",
+      "title": "Mit {a} zwischen Hafen und Bergweilern gewinnbringend handeln",
+      "ladder": [
+        "getrocknetem Wakame und Bergland-Sojabohnen",
+        "Sardellenlake-Krügen und frischer Gerste",
+        "grobem Siedesalz und ungebleichtem Hanf",
+        "getrocknetem Pollack und Jirisan-Felshonig",
+        "getrockneten Umberfisch-Zöpfen und Andong-Ingwer",
+        "getrockneten Miesmuscheln und feiner Hansan-Ramie",
+        "gesalzenem Meeräschenrogen und Punggi-Ginseng",
+        "getrockneten Seegurken und Ganggye-Wildginseng",
+        "getrockneten Riesengarnelen und nördlichen Zobelfellen",
+        "palastreifer Trocken-Abalone und weißer Rohjade"
+      ],
+      "scene": {
+        "setup": "Wer Küstenfang über steile Pässe schultert, entfacht auf dem Dorfplatz im Binnenland einen regen Tauschhandel mit {a}. Jede Gegend schätzt die Waren der anderen, was bei gutem Kurs stattlichen Gewinn verspricht.",
+        "opts": [
+          {
+            "t": "Jüngste Binnenlandernten sorgsam gegen Küstenfänge abwägen, um einen exakten Tauschkurs zu setzen",
+            "stat": "biz",
+            "ok": "Faire Bedingungen stellten beide Seiten zufrieden und ließen eine satte Gewinnspanne übrig.",
+            "ko": "Die verpasste Kunde vom Verfall der Binnenland-Getreidepreise schmälerte den Erlös am nächsten Stadtmarkt merklich."
+          },
+          {
+            "t": "Jeden Ballen von Hand prüfen, um nur meergetrocknete und sonnengereifte Erstklasse anzunehmen",
+            "stat": "int",
+            "ok": "Ohne eine einzige hohle Hülse erzielte die Spitzenware am nächsten Halt Aufpreise.",
+            "ko": "Glänzendes Packpapier verbarg minderwertige Ware, die beim Auspacken tiefe Seufzer auslöste."
+          },
+          {
+            "t": "Mit voller Kraxe scharf über steile Pässe drängen, um vor Rivalen ins Tal zu gelangen",
+            "stat": "spe",
+            "ok": "Vor allen Mitbewerbern am Dorftor einzutreffen sicherte die besten Exklusivbedingungen.",
+            "ko": "Das atemlose Hetzen ließ die Lungen zu stark keuchen, um vor den versammelten Dörflern flüssig zu feilschen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd04",
+      "m": "scene",
+      "title": "{a} auf dem Marktweg an die Heimatfamilie überbringen",
+      "ladder": [
+        "den Grußbrief einer verheirateten Tochter",
+        "die zerknitterte Nachricht eines Bergarbeiters",
+        "eine geknüpfte Münzschnur eines Lohnknechts",
+        "einen Ankunftsbrief eines reisenden Gelehrten",
+        "die Heimkehr-Botschaft eines Seemanns",
+        "eine innige Botschaft eines Grenzsoldaten",
+        "einen Muttergruß eines Poststationsschreibers",
+        "das eindringliche Schreiben eines Verbannten",
+        "die Anweisungen eines Grenzkommandanten an Frau und Kinder",
+        "einen wachsversiegelten Brief eines Gesandten-Dolmetschers"
+      ],
+      "scene": {
+        "setup": "Im Vertrauen auf das Straßennetz der Krämer durch die acht Provinzen übergab jemand in der Ferne inständig {a} zur Zustellung. Regengeschützt in der Weste verstaut, muss das Anvertraute unversehrt einen abgelegenen Familienhof erreichen.",
+        "opts": [
+          {
+            "t": "Das Päckchen doppelt in Ölpapier einschlagen und fest in die innere Brusttasche einnähen",
+            "stat": "cra",
+            "ok": "Trotz Böen und Flusswinden knickte keine Ecke, bevor die Sendung sauber in Familienhände gelangte.",
+            "ko": "Körperschweiß drang leicht durch die Falz und verwischte die äußeren Pinselstriche etwas."
+          },
+          {
+            "t": "An jeder Weggabelung Dorfälteste nach Sippengeschichte und Torschildern fragen, um das Haus zu finden",
+            "stat": "int",
+            "ok": "Selbst einen ungemeldeten Umzug in eine neue Gasse aufgespürt und die Nachricht vor Einbruch der Dämmerung sicher überbracht.",
+            "ko": "Die Verwechslung mit einem gleichnamigen Verwandtenhaushalt führte in falsche Gassen."
+          },
+          {
+            "t": "Den des Lesens unkundigen Eltern jede Zeile warm vorlesen und die gute Verfassung des Absenders schildern",
+            "stat": "cha",
+            "ok": "Dankbare Tränen wischend drückte das alte Paar dampfenden Gerstenreis und Reisegeld in die Hand.",
+            "ko": "Eine trockene, stockende Stimme ließ die Ältesten aus Furcht vor schlechter Kunde nach der Brust greifen, bis sich der Sinn klärte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd05",
+      "m": "scene",
+      "title": "{a} am Tor des Fünf-Tage-Markts schmettern, um Leute anzulocken",
+      "ladder": [
+        "einen Plappergesang im Takt der Zuckerbäcker-Schere",
+        "ein Waren-Aufzähllied nach Art fahrender Sänger",
+        "einen Marktruf mit klatschendem Feilsch-Rhythmus",
+        "ein von Trommelstöcken begleitetes Wanderkrämerlied",
+        "einen beschwingten Ausrufervers im Südprovinz-Ton",
+        "eine geistreiche Ballade auf Spezialitäten der acht Provinzen",
+        "eine muntere Gildenweise zur Sanduhrtrommel",
+        "eine meisterhafte Marktballade voller Zugkraft",
+        "einen großen Marktgesang, der überall Passanten bannt",
+        "die berühmte Gildenhymne der Hauptstadtmärkte"
+      ],
+      "scene": {
+        "setup": "In einer lauten Marktecke liegt eine Strohmatte bereit, doch die Käufer strömen weiter zu fremden Ständen. Ein Räuspern, um {a} anzustimmen, muss neugierige Schritte direkt herüberlenken.",
+        "opts": [
+          {
+            "t": "Einen vollen Brustklang aus dem Zwerchfell tragen lassen, damit der Ruf über den ganzen Platz hallt",
+            "stat": "str",
+            "ok": "Donnernde Töne zogen Neugierige selbst von fernen Reisständen an, bis sich alle dicht um die Matte drängten.",
+            "ko": "Übermäßiges Pressen machte die Stimme nach zwei Strophen heiser und ließ nur trockenes Husten übrig."
+          },
+          {
+            "t": "Ortssprache mit schelmischem Spott über Alltagsschwächen mischen, bis sich die Zuhörer vor Lachen biegen",
+            "stat": "cha",
+            "ok": "Klatschend und lachend öffneten begeisterte Käufer um die Matte großzügig ihre Geldbeutel.",
+            "ko": "Ein Spott geriet zu keck, sodass ein strenger Gelehrter mit der Zunge schnalzte und davonstapfte."
+          },
+          {
+            "t": "Im Rückenwind am Eingang zur Fährstraße Aufstellung nehmen, wo die Marktmenge am dichtesten strömt",
+            "stat": "tac",
+            "ok": "Vom Wind geradewegs den Hauptgang hinabgetragen, wurde die Matte zum belebtesten Punkt des Markts.",
+            "ko": "Klirrende Hämmer aus der nahen Schmiede übertönten den Text und hielten die Menge klein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd06",
+      "m": "scene",
+      "title": "{a} in einer regengepeitschten Bergschenke knochentrocken halten",
+      "ladder": [
+        "Bündel aus Maulbeerpapier in der Tragweste",
+        "einen Lederbeutel mit trockenem Zundermoos",
+        "Ballen von gesalzenem Trockenfisch",
+        "gefärbte Seidenreste für Stickereien",
+        "Netzsäcke voller getrockneter Heilkräuter",
+        "Packen geleimter Bambus-Faltfächer",
+        "edle Kalligrafie-Pinsel- und Tuschkästen",
+        "Schachteln für blattsilberne Brauthaarbänder",
+        "Zither-Resonanzböden aus Paulownienholz",
+        "sperrige Ballen aus feinem weißem Baumwollpapier"
+      ],
+      "scene": {
+        "setup": "Prasselnder Regen zwingt unter das Dach einer schlichten Pass-Schenke, doch zähe Feuchtigkeit hängt über der Lehmveranda. Dringt Nässe in {a} für den morgigen Markt ein, bricht der Verkaufswert ein.",
+        "opts": [
+          {
+            "t": "Bei der Wirtin ein hohes Regal über dem Küchenherd erbitten, um die Ballen vor Bodenkälte zu schützen",
+            "stat": "tac",
+            "ok": "Sanfte Herdwärme vertrieb jede Feuchtigkeit und hielt jedes Bündel bis zum Morgen trocken und fest.",
+            "ko": "Eine zu nah am Rauchabzug abgelegte Ecke versengte die äußere Hülle mattgelb."
+          },
+          {
+            "t": "Die Ladung straff in Lagen aus gewachstem Ölpapier und trockenem Reisstroh unter verknoteter Schnur einschlagen",
+            "stat": "cra",
+            "ok": "Weder Morgennebel noch tropfende Traufen drangen durch eine Falte und bewahrten frische Trockenheit.",
+            "ko": "Eine unsauber eingeschlagene Ecknaht ließ Nachtnebel eindringen und feuchtete eine Außenkante an."
+          },
+          {
+            "t": "Den eng zusammengerückten Zimmergästen Reiswein ausgeben, um eine warme, trockene Ecke über dem beheizten Boden zu ergattern",
+            "stat": "cha",
+            "ok": "Fröhliche Reisende rückten bereitwillig zur Seite und überließen dem kostbaren Bündel die wärmste, trockene Ecke.",
+            "ko": "Das Weingeld war umsonst ausgegeben, denn ein angetrunkener Schläfer trat im Dunkeln immer wieder gegen das Bündel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd07",
+      "m": "scene",
+      "title": "{a} über Bezirksgrenzen bringen und Preisspannen nutzen",
+      "ladder": [
+        "Buchweizenmehl für ein Dorf nach Missernte",
+        "Kalmuswurzeln vor dem Dano-Fest",
+        "Baumwollgarn für Dörfer zur Webzeit",
+        "Salzgarnelen für Kreisstädte vor dem Kimjang",
+        "Wieselhaarpinsel für Gelehrte vor den Prüfungen",
+        "Weihrauchbündel für ein Regenritual des Magistrats",
+        "geschnitzte Holzschalen für Bezirke in der Hochzeitszeit",
+        "Gebetsketten vor Tempeltoren im bunten Ahornherbst",
+        "Trockenkaki-Schnüre für Neujahrsmärkte der Hauptstadt",
+        "Cheongsimhwan-Pillen entlang der Gesandtenstraße"
+      ],
+      "scene": {
+        "setup": "Was im unteren Talmarkt billig und reichlich ist, erzielt jenseits des Passes fürstliche Preise. Wer {a} pünktlich hinüberschafft, streicht den drei- bis vierfachen Gewinn ein.",
+        "opts": [
+          {
+            "t": "Nachbar-Markttage und saisonale Nachfrage zurückrechnen, um den Einkauf exakt zu planen",
+            "stat": "biz",
+            "ok": "Das Auspacken pünktlich am Morgen des größten Mangels ließ jedes Stück zum Wunschpreis weggehen.",
+            "ko": "Einen Markttag nach der Konkurrenz einzutreffen bedeutete, alles zum gewöhnlichen Preis abzustoßen."
+          },
+          {
+            "t": "Zügig über taufeuchte Bergkamm-Abkürzungen eilen, um pünktlich zur Marktglocke einzutreffen",
+            "stat": "spe",
+            "ok": "Noch vor dem Ende des Morgennebels an den Marktbuden zu sein sicherte den besten Eckstand.",
+            "ko": "Ein Fehltritt auf dem dunklen Kammpfad erzwang einen Umweg, der länger dauerte als die Hauptstraße."
+          },
+          {
+            "t": "Beim Einsammeln kleiner Talposten gleich bar in Kupfer zahlen, um den Stückpreis zu drücken",
+            "stat": "tac",
+            "ok": "Niedrige Einkaufskosten erlaubten leichte Rabatte in der Stadt bei dennoch sattem Gewinn.",
+            "ko": "Zu geiziges Feilschen verärgerte einen Erzeuger und ließ die Kraxe nur halb voll."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd08",
+      "m": "scene",
+      "title": "Im Herbergshof Gilden-Krankenhilfe für {a} sammeln",
+      "ladder": [
+        "einen jungen Gildenbruder mit verstauchtem Knöchel",
+        "einen Neuling mit Schüttelfrost auf erster Tour",
+        "einen alten Träger nach Zusammenbruch im Stall",
+        "einen von Giftinsekten gebissenen Berggefährten",
+        "eine von kaltem Wind ans Bett gefesselte Händlerin",
+        "einen Kollegen mit Erfrierungen aus dem Norden",
+        "einen im Kampf gegen Räuber verletzten Gildenvogt",
+        "einen vor Erschöpfung erkrankten Alt-Obmann",
+        "Hinterbliebene einer verheerenden Seuchenwelle",
+        "einen Gildenältesten, dessen Kraft auf endloser Wanderschaft schwand"
+      ],
+      "scene": {
+        "setup": "Nach Gildenbrauch gelten Weggefährten als Familie, weshalb am Abend ein Rundschreiben alle im Hof versammelt. Die Kunde über {a} in einer fernen Unterkunft soll Münzen für Arznei und Brei einbringen.",
+        "opts": [
+          {
+            "t": "Zuerst den eigenen Geldbeutel in die Schale leeren und herzlich von Kameradschaft sprechen",
+            "stat": "cha",
+            "ok": "Aufrichtige Worte rührten die Runde zu Tränen und brachten reichlich Münzen für Medizin und Proviant ein.",
+            "ko": "Eine zu hitzige Rede ließ arme Hausierer mit leeren Beuteln verlegen in die hinteren Reihen rücken."
+          },
+          {
+            "t": "Faire, gestaffelte Beiträge festlegen, passend für Großhändler wie für knappe Anfänger",
+            "stat": "biz",
+            "ok": "Gerechte Anteile sorgten für null Murren und hielten das Gilden-Hilfsbuch sauber im Gleichgewicht.",
+            "ko": "Der Streit um die Beitragsstufen löste kleinliches Gezänk aus und störte die ernste Stimmung."
+          },
+          {
+            "t": "Sofort alle Heilerstuben abklappern, um ohne Verzug Kräuterpakete auf Gildenkredit zu sichern",
+            "stat": "spe",
+            "ok": "Noch vor Ende der Sammlung erreichte dampfender Sud das Krankenbett und half über die Krise hinweg.",
+            "ko": "Die Hast durch verschlossene Seitengassen verzögerte die Suche nach einer offenen Apotheke bis zum Morgen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd09",
+      "m": "scene",
+      "title": "Gildenerlaubnis einholen, um {a} als Standplatz zu beziehen",
+      "ladder": [
+        "einen kleinen Morgenmarktplatz am Berghang",
+        "eine stille Ecke am Fluss-Halbtagesmarkt",
+        "das Tor des Fünftagemarkts vor der Kreismauer",
+        "den Mittelgang des großen Drei-Wege-Postmarkts",
+        "einen Nachschubhof vor dem Garnisonstor",
+        "eine belebte Standreihe in einer Provinzhauptstadt",
+        "einen Grenzhandelsplatz am Grenzhafen",
+        "einen Ginseng-Handelshof innerhalb Gaeseongs",
+        "den Chilpae-Fischgroßmarkt vor Hanyang",
+        "einen Spitzenplatz auf dem Baeogae-Markt in Hanyang"
+      ],
+      "scene": {
+        "setup": "Wer in die Fremde zieht, um {a} mit seinen Ballen zu beziehen, erntet misstrauische Blicke der Ortsansässigen. Für einen offenen Empfang muss dem örtlichen Marktaufseher förmlich der Gildenrespekt erwiesen werden.",
+        "opts": [
+          {
+            "t": "Den Bambushut vor die Brust halten und Älteste mit traditionellem Gildenjargon und Verbeugung grüßen",
+            "stat": "int",
+            "ok": "Erfreut über die tadellose alte Etikette klatschte der Älteste aufs Knie und vergab einen sonnigen Spitzenplatz.",
+            "ko": "Ein Patzer beim Gildengruß weckte Verdacht gegen einen Landstreicher und brachte eine staubige Hinterecke ein."
+          },
+          {
+            "t": "Zusagen, nur seltene Spezialitäten aus fernen Gegenden zu verkaufen, ohne örtliche Waren zu stören",
+            "stat": "tac",
+            "ok": "Neue Kundschaft anzulocken, ohne Einheimischen zu schaden, sorgte in der ganzen Reihe für Beifall.",
+            "ko": "Die halbe Ladung überschnitt sich mit örtlichen Waren und musste verschnürt im Tuch bleiben."
+          },
+          {
+            "t": "Heimatlichen Reiswein und herzhafte Speisen auftischen, um die örtlichen Gildenvögte großzügig zu bewirten",
+            "stat": "cha",
+            "ok": "Gemeinsame Becher machten Fremde zu Blutsbrüdern und sicherten auch für den nächsten Markt einen Topplatz.",
+            "ko": "Fröhliche Trinksprüche festigten den guten Willen, doch die Bewirtung schmälerte den Gewinn am ersten Tag."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd10",
+      "m": "scene",
+      "title": "In dichter Formation gegen Bestien und Räuber über {a} ziehen",
+      "ladder": [
+        "den mit Silbergras überwucherten Fuchspass",
+        "den nebelverhangenen Ulmengrat",
+        "den von Wildschweinen heimgesuchten Eichelpass",
+        "den von Räubergerüchten umgebenen Birkenpass",
+        "den steil abfallenden Neun-Kehren-Pass",
+        "den von Wolfsgeheul erfüllten Hangyeryeong-Grat",
+        "den schneebedeckten Daegwallyeong-Kamm",
+        "die von Banditen belauerte Chupungnyeong-Schlucht",
+        "den von Tigerspuren gezeichneten Mungyeong-Saejae-Pass",
+        "den von berittenen Räubern durchstreiften Macheonnyeong"
+      ],
+      "scene": {
+        "setup": "Rund zwanzig Hausierer versammeln sich vor dem schroffen Weg über {a}, wo Alleinreisende Gepäck und Leben riskieren. Noch vor der Dämmerung müssen die Reihen fest schließen und Eschenstäbe sicher den Kamm bezwingen.",
+        "opts": [
+          {
+            "t": "Kräftige Träger vorn und hinten aufstellen und unter Gong- und Zimbelklang stramm marschieren",
+            "stat": "tac",
+            "ok": "Dichte Reihen und schallende Bronze hielten lauernde Schatten ohne einen Angriff im Gehölz zurück.",
+            "ko": "Langsame Ältere fielen hinter die flotte Vorhut zurück und erzwangen auf halber Höhe eine Rast."
+          },
+          {
+            "t": "Vorn einen dicken Eschenstab mit beiden Händen packen und den Pfad durchs Gestrüpp freischlagen",
+            "stat": "str",
+            "ok": "Die standfeste Vorhut vertrieb alle Furcht dahinter und führte den ganzen Zug flott über den Gipfel.",
+            "ko": "Das Beiseiteräumen gestürzter Stämme zehrte an den Beinen und ließ beim Abstieg die Knie zittern."
+          },
+          {
+            "t": "Aufgeschreckte Vogelrufe und geknickte Zweige deuten, um einen sicheren Gratpfad zu wählen",
+            "stat": "int",
+            "ok": "Rechtzeitig entdeckte Stolperfallen führten die Gruppe sicher über einen alten Jägerpfad herum.",
+            "ko": "Übervorsichtige Umwege über hohe Kämme zogen sich bis in die Nacht und verlangten nach Kiefernfackeln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd11",
+      "m": "scene",
+      "title": "Vor dem Verladen {a} auf Haarrisse abklopfen",
+      "ladder": [
+        "kleine ascheglasierte Tondämpfer",
+        "rote Tonkannen für Kräutersud",
+        "bauchige Steinguttöpfe für Lake",
+        "derbe Tontöpfe und Pfannen",
+        "gusseiserne Kessel samt Deckeln",
+        "blaugrau glasierte Reisweinkrüge",
+        "glänzend gehämmerte Messingschalen",
+        "große Sojasoßenbottiche für Haupthöfe",
+        "gestapelte Porzellandosen für Konfekt",
+        "riesige Gusseisenkessel der Tempelküche"
+      ],
+      "scene": {
+        "setup": "Frisch aus Brennofen und Gießerei müssen {a} einzeln mit dem Knöchel abgeklopft werden, ehe sie auf die Kraxe kommen. Schon ein verborgener Haarriss zerspringt bei ruppigen Stößen unterwegs in Scherben.",
+        "opts": [
+          {
+            "t": "Den Atem anhalten und jeden Rand leicht anklopfen, um klaren Klang von dumpfem Ton zu scheiden",
+            "stat": "int",
+            "ok": "Leicht dumpfe Fehlstellen fielen sofort auf und jedes schlechte Stück wurde am Ofen getauscht.",
+            "ko": "Der Marktlärm übertönte einen dumpfen Klang, sodass ein rissiges Gefäß mitten am Pass zerbrach."
+          },
+          {
+            "t": "Weiche Strohpolster und Kiefernnadel-Zöpfe fest zwischen alle Gefäße stecken gegen Reibung",
+            "stat": "cra",
+            "ok": "Selbst dreißig Li über steinige Pfade hinterließen keinen einzigen Kratzer an einem Rand.",
+            "ko": "Dünne Polsterung in der unteren Lage ließ zwei Ränder aneinanderstoßen und die Glasur abschürfen."
+          },
+          {
+            "t": "Den Ofenmeister bestimmt wegen untergeschobener Fehler stellen und ein Zusatzgefäß verlangen",
+            "stat": "biz",
+            "ok": "Vom scharfen Blick beeindruckt packte der Meister beste Ware nach und legte gratis eine Schale bei.",
+            "ko": "Zu hitzige Beschwerden lösten einen lauten Streit aus, der bestes Tageslicht kostete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd12",
+      "m": "scene",
+      "title": "{a} kompakt packen, um Ballast zu sparen und Gewinn zu steigern",
+      "ladder": [
+        "bunte Stoffreste und bestickte Fingerhüte",
+        "Seidenstickgarn und Bambus-Nadelbüchsen",
+        "Silberhaarnadeln und Jadering-Tücher",
+        "Moschussäckchen und feine Pinzetten",
+        "Perlenkugeln und Jade-Ohrlöffelchen",
+        "Zinnoberrot und gelbes Talismanpapier",
+        "Korallennadeln und Bernsteinknöpfe",
+        "westliche Glasperlen und Pfauenfedern",
+        "Borneol-Weihrauch und Gold-Zwillingsringe",
+        "Waegwan-Silberspiegel und Schildpattkämme"
+      ],
+      "scene": {
+        "setup": "Auf Hundert-Li-Touren schlagen kompakte Kostbarkeiten wie {a} jeden sperrigen Billigkram und halten den Schritt leicht. Jedes Fach im Paulownia-Kurzwarenkasten muss bündig sitzen, ohne einen Hauch Platz zu vergeuden.",
+        "opts": [
+          {
+            "t": "Waren streng nach Gewinn pro Gewicht ordnen, um das Kapital auf die Fächer zu verteilen",
+            "stat": "biz",
+            "ok": "Das Bündelgewicht sank um die Hälfte, während sich der Reingewinn der Tour glatt verdoppelte.",
+            "ko": "Nur Luxusware einzupacken ließ den Bargeldumschlag auf bescheidenen Dorfmärkten stocken."
+          },
+          {
+            "t": "Seidengepolsterte Trennwände bauen, damit zarter Schmuck unterwegs nicht aneinanderkratzt",
+            "stat": "cra",
+            "ok": "Beim Öffnen funkelte es wie ein Schmuckkästchen und entlockte adligen Damen entzücktes Staunen.",
+            "ko": "Zu dicke Seidenpolster nahmen Platz weg, sodass mehrere geplante Stücke zurückbleiben mussten."
+          },
+          {
+            "t": "Gerüchte über Feste und Hochzeiten an der Route aushorchen und nur sichere Verkaufsschlager packen",
+            "stat": "int",
+            "ok": "Jeder Verlobten-Haushalt fand genau den gesuchten Schmuck und leerte den Kasten auf Anhieb.",
+            "ko": "Falsche Gerüchte brachten unpassende Mode ein, die unverkauft wieder nach Hause getragen wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd13",
+      "m": "scene",
+      "title": "Schwere Münzlast aus {a} in Händlerwechsel umtauschen",
+      "ladder": [
+        "zwei Kupfermünz-Schnüren vom Gerstenmarkt",
+        "Bündeln von Sangpyeong-Tongbo-Münzen der Rundtour",
+        "Säcken voller Trockenfisch-Erlöse vom Hafen",
+        "einem schweren Geldgurt für zwanzig Hanfballen",
+        "fünf Münzschnüren aus dem Heilkräuter-Verkauf",
+        "Holzkisten voller Kupfergeld von Südtouren",
+        "hundert Nyang Erlös aus Gaeseong-Ginseng",
+        "eine Wagenladung Münzen für Amtslieferungen",
+        "eine Gilden-Gemeinschaftseinlage von tausend Nyang",
+        "hohe Gesamterlöse einer Acht-Provinzen-Reise"
+      ],
+      "scene": {
+        "setup": "Flotte Geschäfte lassen dich {a} schmerzhaft an der Hüfte spüren und locken auf einsamen Pässen Räuberblicke an. Bei einem vertrauenswürdigen Großmakler tauscht du das schwere Kupfer gegen einen Wechsel für die nächste Niederlassung.",
+        "opts": [
+          {
+            "t": "Provisionen und Barreserven der Filialen genau vergleichen, um den solidesten Makler zu wählen",
+            "stat": "biz",
+            "ok": "Geringe Gebühren und sofortige frische Auszahlung am Zielort mehrten das Handelskapital mühelos.",
+            "ko": "Die Wahl eines billigen Kleinmaklers bedeutete langes Warten, bis vor Ort genug Bargeld zusammenkam."
+          },
+          {
+            "t": "Geteilte Siegelhälften und geheime Zeichen auf dem zerrissenen Wechselblatt Zeile für Zeile prüfen",
+            "stat": "int",
+            "ok": "Fälschungssichere Kerbzeichen schenkten ruhigen Schlaf in jeder Herberge am Wegesrand.",
+            "ko": "Das Falten bei feuchter Tusche verschmierte das Siegel und erschwerte die Prüfung in der Filiale."
+          },
+          {
+            "t": "Den echten Wechsel in der Strumpfsohle verbergen und einen leeren Beutel als Köder am Gürtel tragen",
+            "stat": "tac",
+            "ok": "Ein Beutelschneider im Wirtshaus schnappte nur den Lockbeutel und ließ den harten Verdienst unberührt.",
+            "ko": "Zu geschicktes Verstecken löste am Fähranleger eine hektische Suche nach dem richtigen Strumpf aus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd14",
+      "m": "scene",
+      "title": "Marktgerüchte über {a} nach Ladenschluss beim Makler aufschnappen",
+      "ladder": [
+        "die Frühlings-Bergkräuterernte in Nachbardörfern",
+        "die Seidenraupen-Kokonernte jenseits des Flusses",
+        "die Gelbcorvina-Fänge an den Küstendörfern",
+        "die Heilkräutersuche in Bergrodungen",
+        "Dürre- und Regenberichte aus den Südebenen",
+        "Pelzlieferungen von der Nordgrenze",
+        "Kupferhandelstrends in Dongnae Waegwan",
+        "Qing-Seidenpreise am Grenztor von Uiju",
+        "Wakame- und Mandarinenladungen aus Jeju",
+        "wechselnde Ankaufquoten des Tributamts"
+      ],
+      "scene": {
+        "setup": "Bei Sonnenuntergang versammeln sich Händler aus allen acht Provinzen unter Wirtshauslampen bei Schalen trüben Reisweins. Aus dem Geplauder verlässliche Kunde über {a} herauszuhören, entscheidet über Gewinn oder Verlust auf der nächsten Route.",
+        "opts": [
+          {
+            "t": "Eine großzügige Platte herzhafter Speisen herumreichen, um einem weitgereisten Händler die Zunge zu lösen",
+            "stat": "cha",
+            "ok": "In heiterer Stimmung flüsterte der alte Händler von einer noch unbekannten regionalen Knappheit.",
+            "ko": "Zu eifriges Einschenken trübte das Gedächtnis, sodass bis zum Morgen jeder Hinweis vergessen war."
+          },
+          {
+            "t": "Prahlereien mit echter Erntelage abgleichen, um wahre Trends von leerem Gerede zu trennen",
+            "stat": "int",
+            "ok": "Während Rivalen falschen Gerüchten nachjagten, brachte der Gegenkurs ungestört satte Verkäufe.",
+            "ko": "Übertriebenes Misstrauen tat einen echten Tipp ab und ließ das beste Einkaufsfenster verstreichen."
+          },
+          {
+            "t": "Eigene Routenpläne geheim halten und nebenbei aushorchen, was Rivalen in ihren Bündeln tragen",
+            "stat": "tac",
+            "ok": "Die Fracht der Konkurrenz klar zu überblicken erlaubte einen frühen Schwenk in einen freien Marktort.",
+            "ko": "Verschlossenes Schweigen wirkte zu geheimniskrämerisch und ließ die Runde auf der Matte abkühlen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd15",
+      "m": "scene",
+      "title": "Einem Bergland-Stammkunden {a} bis zum nächsten Markt anschreiben",
+      "ladder": [
+        "eine Spule Garn für eine nähende Witwe",
+        "bunte Stoffreste für ein Kinderfestgewand",
+        "einen Jujubeholz-Kamm für eine alte Mutter",
+        "ein Päckchen Süßholzwurzel für einen kranken Vater",
+        "eine Puderdose für die Aussteuer einer Braut",
+        "einen Ersatzstiel für die Hacke zur Jätzeit",
+        "Hanf-Leichentuch für ein Trauerhaus",
+        "Bündel Trockenwakame für die Suppe einer Wöchnerin",
+        "drei Paar Strohsandalen für den Prüfungsweg eines Schülers",
+        "ein Maß Salz für eine Bergsiedlung in karger Zeit"
+      ],
+      "scene": {
+        "setup": "Ein treuer Stammkunde aus dem Hinterland zögert ohne Bargeld und gesteht, dringend {a} zu brauchen. Wort zu halten sichert Kundschaft fürs Leben, doch leichtfertiger Kredit bindet wichtiges Betriebskapital.",
+        "opts": [
+          {
+            "t": "Fleiß des Haushalts fair einschätzen und klare Korn-Rückzahlung nach der Herbsternte vereinbaren",
+            "stat": "biz",
+            "ok": "Zur Erntezeit gab es gehäufte Maße frischer Bohnen und Sesam weit über dem Warenwert zurück.",
+            "ko": "Überschätzte Erntekraft ließ die Hälfte der Frühjahrs-Schuld bis in den Winterschnee offen."
+          },
+          {
+            "t": "Die Ehre des Hausherren mit warmem Lächeln wahren und die Ware großzügig für guten Willen übergeben",
+            "stat": "cha",
+            "ok": "Dankbares Lob sprach sich im Tal herum und brachte zehn neue Stammhaushalte entlang des Weges.",
+            "ko": "Aus Höflichkeit auf Notizen zu verzichten machte beiden Seiten später die genaue Summe unklar."
+          },
+          {
+            "t": "Gleiche Waren- und Datumszeichen in zwei gespaltene Bambuskerbhölzer ritzen, je eine Hälfte für jeden",
+            "stat": "cra",
+            "ok": "Passende Bambuskerben klärten die Rechnung selbst ohne Tusche eindeutig und ohne jeden Streit.",
+            "ko": "Hastiges Schnitzen ließ den Schnitt verrutschen, sodass beide Hälften bei der Abrechnung schief lagen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd16",
+      "m": "scene",
+      "title": "Bei Hochwasser Überfahrt auf {a} erbitten",
+      "ladder": [
+        "einem Schilf-Skiff eines Anglers",
+        "einem vertäuten Holzfloß eines Holzfällers",
+        "einem Beiboot im Schlepp eines Salzkahns",
+        "dem Arbeitsboot eines Fischers im Morgengrauen",
+        "einem Winkel eines Amtskurier-Boots",
+        "einem Holzboot mit Tempel-Opferreis",
+        "einem Beiboot hinter einem Tribut-Kornschiff",
+        "einer Reisigfähre von Gildengefährten",
+        "einem Eisenbug-Boot im Eis des Daedong",
+        "dem breiten Deck eines Mapo-Handelsschiffs"
+      ],
+      "scene": {
+        "setup": "Hochwasser hält die öffentliche Fähre vertäut, doch den Morgenmarkt jenseits des Flusses zu verpassen würde die ganze Runde ruinieren. Am Ufer findet sich ein Schiffer auf {a} kurz vor dem Ablegen, deine einzige Chance auf Mitfahrt.",
+        "opts": [
+          {
+            "t": "Als Fährlohn einen feinen Birkenkamm und Haaröl aus dem Kurzwarenbündel statt Kupfer anbieten",
+            "stat": "cha",
+            "ok": "Münzen ließen ihn kalt, doch über das Geschenk für seine Frau strahlte der Schiffer und machte Platz am Bug.",
+            "ko": "Einem verwitweten Schiffer Damen-Haaröl anzubieten führte zur verlegenen Suche nach Tabak."
+          },
+          {
+            "t": "Wasserlinie und Strömung lesen und versprechen, die schwere Last zur Stabilisierung mittschiffs zu verstauen",
+            "stat": "int",
+            "ok": "Kundige Worte sicherten das Nicken des Schiffers und brachten Ware samt Händler pünktlich ans Ufer.",
+            "ko": "Gute Strömungskenntnis bewahrte einen Stiefel beim Einsteigen nicht davor, knietief im Uferschlamm zu versinken."
+          },
+          {
+            "t": "Ärmel hochkrempeln und kräftig an Ruder und Stakstange mit anpacken",
+            "stat": "str",
+            "ok": "Geübte Trägerkraft trieb das Boot weit schneller zur fernen Sandbank als einsames Rudern.",
+            "ko": "Ungeübtes Staken spritzte Wasser über die Bordwand und brachte scharfes Murren vom Steuermann ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd17",
+      "m": "scene",
+      "title": "{a} vor dem Gildenhaus wegen Betrugs an Käufern maßregeln",
+      "ladder": [
+        "einen beim Sesamöl-Panschen ertappten Neuling",
+        "einen Herumtreiber mit verdorbenem Fisch im Korb",
+        "einen Händler mit gestrecktem Kamelienöl",
+        "einen Tandhändler mit Messing statt Gold",
+        "einen Salzhändler mit abgefeilten Waagegewichten",
+        "einen Kräuterhändler mit schimmligen Wurzeln",
+        "einen Tuchhändler mit stark gestärkter alter Seide",
+        "einen gierigen Gehilfen beim Wildern in fremdem Revier",
+        "einen Schwindler mit gefälschtem Hutabzeichen",
+        "einen korrupten Vorsteher beim Griff in die Kasse"
+      ],
+      "scene": {
+        "setup": "Man hat {a} dabei ertappt, den lebenswichtigen Ruf der Gilde in den Schmutz zu ziehen, und vor die offene Versammlung geladen. Sehen die geprellten Bürger keine harte Strafe, könnte sich jedes Markttor im Bezirk verschließen.",
+        "opts": [
+          {
+            "t": "Alte Gildenstatuten verlesen, das Bambushut-Abzeichen entziehen und volle Wiedergutmachung erzwingen",
+            "stat": "int",
+            "ok": "Das unparteiische Urteil brachte dem Ehrgefühl und der Selbstkontrolle der Händler tiefen Respekt ein.",
+            "ko": "Streit über Paragrafen verzögerte die Entschädigung und zog am Markttor kalte Blicke auf sich."
+          },
+          {
+            "t": "Geschädigte Käufer persönlich mit tiefer Verbeugung aufsuchen und die Ware aus Gildenmitteln ersetzen",
+            "stat": "cha",
+            "ok": "Besänftigte Käufer lobten die Redlichkeit der Gilde und schworen, nur bei Händlern mit Abzeichen zu kaufen.",
+            "ko": "Die Käufer verziehen das Unrecht, doch hohe Auszahlungen sorgten beim nächsten Treffen für Murren."
+          },
+          {
+            "t": "Wechselnde Gilden-Prüftrupps an jedem Markteingang postieren, um Betrug künftig auszumerzen",
+            "stat": "tac",
+            "ok": "Überraschungskontrollen vertrieben Schund und steigerten die Umsätze im ganzen Bezirk spürbar.",
+            "ko": "Zu häufige Kontrollen verärgerten ehrliche Gefährten, die über unnötige Verzögerungen klagten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd18",
+      "m": "scene",
+      "title": "{a} auf einer schmerzhaften Marktstraße flicken und schnüren",
+      "ladder": [
+        "locker geflochtene alte Reisstrohsandalen",
+        "gepolsterte Rohrkolben-Strohsandalen",
+        "fest geflochtene Hanfbastsandalen",
+        "baumwollene Wadenwickel für festen Halt",
+        "rindslederne Langstrecken-Wandersandalen",
+        "Kudzu-Schneeschuhe für eisige Hänge",
+        "hochstelzige Holzschuhe für Schlammwege",
+        "engmaschige Binsensandalen für Felswege",
+        "pelzgefütterte Winterstiefel gegen Nordfrost",
+        "seidenbesetzte Feinhanfsandalen für Eilboten"
+      ],
+      "scene": {
+        "setup": "Hundert Li Marsch scheuern die Fersen wund, und selbst das Ersatzpaar {a} am Gürtel hat lockere Bänder. Eine Rast unter einem Wegpavillon lässt Blasen versorgen und Zehenschlaufen festziehen.",
+        "opts": [
+          {
+            "t": "Blasen sauber mit Baumwollfaden entleeren und die Bänder passgenau an den Fuß neu einflechten",
+            "stat": "cra",
+            "ok": "Der passgenaue Sitz ließ die letzten dreißig Li über den Bergkamm federleicht wirken.",
+            "ko": "Zu straffes Festzurren der Kappe ließ die Zehen einschlafen und erzwang ein erneutes Binden."
+          },
+          {
+            "t": "Zähne zusammenbeißen und Schrittwinkel ändern, um vor Sonnenuntergang das Wirtshaus zu erreichen",
+            "stat": "str",
+            "ok": "Eiserne Ausdauer brachte dich vor Dunkelheit zur Herberge, wo warmes Salzwasser die Schmerzen löste.",
+            "ko": "Erzwungenes Weitergehen rieb die Blasen tiefer auf und sorgte am nächsten Morgen für humpelnden Aufbruch."
+          },
+          {
+            "t": "Heiße Spannstellen mit zerstoßenen Weidenblättern kühlen und Pausen gleichmäßig einteilen",
+            "stat": "tac",
+            "ok": "Die Schwellung klang ab und brachte dich pünktlich zum Öffnungsglockenschlag auf den Marktplatz.",
+            "ko": "Der kühle Pavillonschatten verleitete zu einem Nickerchen, bis die Mittagssonne zum hastigen Trab trieb."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd19",
+      "m": "scene",
+      "title": "Erlesene {a} im inneren Adelshof würdevoll darbieten",
+      "ladder": [
+        "bestickte Festtagsgürtel für einen jungen Erben",
+        "Pflaumenblüten-Haarnadeln für eine Jungvermählte",
+        "schlichte Weißjade-Ringe für eine Hausherrin",
+        "Schildpatt-Lesebrillen für eine hochbetagte Dame",
+        "geblümte Porzellan-Wassertropfer fürs Damenzimmer",
+        "Bernstein-Anhänger für eine junge Edelfrau",
+        "Goldblatt-Saumborten für das Festgewand einer Ministersgattin",
+        "Emaille-Brautkronen für ein hohes Beamtenhaus",
+        "Eisvogel-Jadehaarnadeln für Prinzessinnen-Zofen",
+        "Doppelphönix-Silberdolche für königliche Gaben"
+      ],
+      "scene": {
+        "setup": "Man wurde durch das sonst streng verschlossene innere Tor eines Adelshauses gerufen, wo {a} nun ehrerbietig vor dem Bambusvorhang der Veranda ausgebreitet liegen. Ein einziges grobes Wort führt zum sofortigen Hinauswurf, während feiner Geschmack reiche Gönnerschaft gewinnt.",
+        "opts": [
+          {
+            "t": "Blick gesenkt auf die Dielen richten und die Glückssymbole ruhig und würdevoll erklären",
+            "stat": "cha",
+            "ok": "Makellose Manieren und anmutige Worte begeisterten die Hausherrin für ganze Brautaussteuern.",
+            "ko": "Nervosität ließ die Stimme zu leise sinken, sodass die Haushälterin hinter dem Vorhang dreimal nachfragen musste."
+          },
+          {
+            "t": "Stil zwischen Schlichtheit und Pracht sowie Alter der Trägerin vorab bei der Auswahl berücksichtigen",
+            "stat": "int",
+            "ok": "Die Wahl schlichter Meisterwerke passend zum bescheidenen Familienstolz gewann das dauerhafte Vertrauen der Dame des Hauses.",
+            "ko": "Prunkvolle Zierrate zuerst auszulegen brachte einen Tadel wegen Verschwendung ein, ehe schlichtere Bündel geöffnet wurden."
+          },
+          {
+            "t": "Auf Feilschen verzichten und die besten Stücke zur Ansicht dalassen, damit die Zuneigung von selbst wächst",
+            "stat": "biz",
+            "ok": "Die Rückkehr am vereinbarten Tag brachte den vollen Wunschpreis samt großzügigem Trinkgeld obendrauf.",
+            "ko": "Während der Ansichtszeit verhedderte ein neugieriges Kind die feinen Seidenquasten und machte mühsames Glätten nötig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd20",
+      "m": "scene",
+      "title": "Am Pass zusammengebrochen: {a} – Hilfe und Gildenmeldung",
+      "ladder": [
+        "ein namenloser Reisender fern der Heimat",
+        "ein ermatteter Ältester auf einem Bergpass",
+        "ein Träger aus dem Nachbarkreis mit nur seinem Gildenschild",
+        "ein fieberkranker fahrender Schausteller",
+        "ein über einen Steilhang gestürzter Kräutersammler",
+        "ein auf verschneiten Wegen gestrandeter Postläufer",
+        "ein ausgeraubter Kurzwarenhändler aus einer fernen Provinz",
+        "ein im Hinterzimmer einer Schenke zusammengebrochener Alt-Händler",
+        "eine erschöpfte Familie auf der Flucht vor Küstenräubern",
+        "ein bewusstloser Kurier mit einer Siegeldepesche in der Weste"
+      ],
+      "scene": {
+        "setup": "Hinter einer einsamen Biegung des Passes liegt {a}, reglos und ohne Kraft neben der zerfurchten Spur. Gemäß dem Gildengelöbnis, Gefallene oder Kranke nie hilflos zurückzulassen, zählt zuerst die Rettung, während gestempelte Kunde an die Heimatangehörigen eilt.",
+        "opts": [
+          {
+            "t": "Notfall-Getreidepulver und Heilpillen in Wasser einrühren und die eigene Weste über die ausgekühlten Schultern legen",
+            "stat": "cra",
+            "ok": "Sorgfältige Erste Hilfe brachte Farbe auf die blassen Wangen zurück, bis sich die Augenlider zitternd öffneten.",
+            "ko": "Zu hastig eingeflößtes Wasser löste heftiges Husten aus, sodass ein Huckepack-Abstieg bis zum nächsten Gasthof nötig wurde."
+          },
+          {
+            "t": "Die Zeichen auf dem Ausweistäfelchen ablesen und Gilden-Rundschreiben über abreisende Gefährten in alle Richtungen senden",
+            "stat": "int",
+            "ok": "Die Familie eilte atemlos aus hundert Li Entfernung herbei und verneigte sich unter Tränen vor der Gilde.",
+            "ko": "Abgenutzte Schriftzeichen auf dem Holzplättchen lenkten die erste Nachricht an den falschen Kreisamtssitz."
+          },
+          {
+            "t": "Marktpläne aufschieben und den Kranken dreißig Li auf dem Rücken direkt zur Stadtarzneistube und zum Amt tragen",
+            "stat": "str",
+            "ok": "Gepäck und Patient zugleich zu schleppen rettete ein Leben und brachte eine amtliche Belobigung des Magistrats ein.",
+            "ko": "Ein Leben zu retten bedeutete, die Markteröffnung zu verpassen und das Reisegeld auf der nächsten Etappe knapp zu halten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd21",
+      "m": "scene",
+      "title": "Unrechtmäßige Forderungen stoppen: Mit königlichen Gildenbriefen gegen {a}",
+      "ladder": [
+        "Standgelder für Strohmatten auf Halbtagesmärkten",
+        "willkürliche Aufschläge in Kupfermünzen an Fähren",
+        "von Kreisschreibern aufgeblähte Standmakler-Gebühren",
+        "von Straßenraufbolden geforderte Schutzgelder",
+        "von Hafenschreibern überhöhte Anlegegebühren",
+        "kleinliche Schmiergelder der Torwachen",
+        "doppelte Warenzölle durch Provinzboten",
+        "Wegezölle rivalisierender Banden am Bergpass",
+        "private Marktabgaben eines Gutsverwalters",
+        "erfundene Sondersteuern eines gierigen Magistrats"
+      ],
+      "scene": {
+        "setup": "Männer am Markttor verlangen {a}, die in keinem Gesetzbuch stehen, und bedrohen jedes ankommende Bündel. Wer hier klein beigibt, bringt auch jeden nachfolgenden armen Gildengefährten um seine sauer verdienten Münzen.",
+        "opts": [
+          {
+            "t": "Die hofgesiegelten Gildenbriefe und Steuerklauseln Wort für Wort vortragen, um die unrechtmäßige Erpressung bloßzustellen",
+            "stat": "int",
+            "ok": "Angesichts des amtlichen königlichen Siegels verstummten Schreiber und Schläger und machten den Weg frei.",
+            "ko": "Schreibunkundige Raufbolde missachteten die schriftlichen Erlasse, bis der Rechtsbeamte des Kreises gerufen wurde."
+          },
+          {
+            "t": "Den kleinen Gong als Zeichen schlagen und mit einem geschlossenen Marktstreik aller Händler auf dem Platz drohen",
+            "stat": "tac",
+            "ok": "Aus Furcht vor einem verwaisten Markttag eilten Stadtbeamte herbei und hoben die unrechtmäßige Abgabe sofort auf.",
+            "ko": "Die langwierige Konfrontation am Tor machte Kleinhändler, die von der Hand in den Mund lebten, zusehends unruhig."
+          },
+          {
+            "t": "Den Rädelsführer beiseiteziehen, damit er öffentlich das Gesicht wahrt, und die Durchfahrt gegen ein kleines Teegeld regeln",
+            "stat": "biz",
+            "ok": "Ein hässliches Handgemenge für ein paar Kupfermünzen abzuwenden rettete allen die beste Verkaufszeit am Morgen.",
+            "ko": "Einmal nachzugeben und Münzen zu zahlen führte dazu, dass sich am nächsten Markttag erneut gierige Hände ausstreckten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd22",
+      "m": "scene",
+      "title": "Qualitätsbeweis auf dem Markt: {a} vor Zuschauern vorführen",
+      "ladder": [
+        "funkensprühende Feuerstähle mit Quarzstein",
+        "gusseiserne Scheren für glatte Schnitte durch Baumwollstoff",
+        "Jujubeholz-Kämme gegen verfilztes Haar",
+        "Aschelaugen-Seifenstücke gegen Fettflecken",
+        "Blaustein-Wetzsteine für stumpfe Sicheln",
+        "Bienenwachs-Salbentiegel gegen rissige Winterhände",
+        "scharfe Pfefferminzsäckchen gegen Vorratsmäuse",
+        "wasserabweisende Perillaöl-Papierbögen",
+        "faltbare Papierlaternen für dunkle Pfade",
+        "weittragende westliche Fernrohre für ferne Höhen"
+      ],
+      "scene": {
+        "setup": "Mit verschränkten Armen stehen die Marktleute zweifelnd vor fremder Ware und wollen {a} auf die Probe gestellt sehen. Eine einzige gelungene Vorführung verwandelt misstrauische Blicke in ausgestreckte Hände voller Münzen.",
+        "opts": [
+          {
+            "t": "Mit geübten Handgriffen sofort einen eindrucksvollen Beweis liefern, der der Menge um die Matte ein Staunen entlockt",
+            "stat": "cra",
+            "ok": "Staunende Käufer drängten beim ersten Beweis nach vorn und streckten Münzschnüre aus, ehe der Vorrat erschöpft war.",
+            "ko": "Schwitzige Hände rutschten beim ersten Versuch ab, was die Begeisterung trotz des erfolgreichen zweiten Anlaufs etwas dämpfte."
+          },
+          {
+            "t": "Den misstrauischsten Dorfältesten nach vorn bitten, damit er das Stück eigenhändig prüft",
+            "stat": "cha",
+            "ok": "Als der strenge Älteste nickte und das Wunderstück laut pries, sprang das Vertrauen auf die ganze Menge über.",
+            "ko": "Ein ungeschickter Freiwilliger griff falsch zu, sodass rasche helfende Hände nötig waren, um die Probe zu retten."
+          },
+          {
+            "t": "Kostenlosen Ersatz genau an diesem Standplatz am nächsten Markttag zusichern, falls im Gebrauch etwas versagt",
+            "stat": "biz",
+            "ok": "Beruhigt durch die feste Zusage des wiederkehrenden Händlers kauften Hausfrauen gleich zwei oder drei Stück für Nachbarn mit.",
+            "ko": "Ein Käufer ging achtlos mit dem Werkzeug um und brachte es verbogen zur kostenlosen Ausbesserung zurück."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd23",
+      "m": "scene",
+      "title": "Vor dem großen Jahrmarkt durch Erzeugerdörfer ziehen und {a} einsammeln",
+      "ladder": [
+        "Frühjahrs-Engelwurzsprösslinge und Bergfarn",
+        "rohen Lacksaft aus den Tälern von Namwon",
+        "fein gesponnene Mittsommer-Ramiefäden",
+        "frischen Geumsan-Ginseng aus dem siebten Mond",
+        "kernlose Trockenkakis aus Cheongdo zur Herbstmitte",
+        "Engelwurz und Brenndolde für Kräutermärkte",
+        "getrocknete Jeju-Mandarinenschalen zur Wintersonnenwende",
+        "weißes Maulbeerpapier aus Jeonju vom Jahresende",
+        "Pinienkerne und Walnüsse aus Jeongseon zum ersten Vollmond",
+        "wilde Heilkräuter aus Ganggye für die Frühlingskarawane"
+      ],
+      "scene": {
+        "setup": "Lange vor einem großen Landesmarkt, der Kaufleute aus dem ganzen Reich anzieht, führen die Pfade von Hof zu Berghütte, um {a} in kleinen Mengen zusammenzukaufen. Sich die beste Ware zu sichern, ehe Großhändler die Täler leerräumen, begründet das Glück eines Hausierers.",
+        "opts": [
+          {
+            "t": "Von früh bis spät zwölf Taldörfer ablaufen und selbst bescheidene Körbe einzelner Haushalte einsammeln",
+            "stat": "spe",
+            "ok": "Abgelegene Weiler ohne Großhändler abzusuchen füllte das schwere Tragegestell bis zum Rand.",
+            "ko": "Kleinstmengen aus verstreuten Hütten zu sammeln erschwerte beim Sortieren eine einheitliche Güteklasse."
+          },
+          {
+            "t": "Salz und Nadeln für jeden Hof mitbringen, um Tauschhandel und Münzen zu günstigen Ab-Hof-Preisen zu mischen",
+            "stat": "biz",
+            "ok": "Vom weiten Weg in die Stadt verschont, holten dankbare Bauern ihre reifste Spitzenware hervor.",
+            "ko": "Weil Salz und Nadeln früh ausgingen, musste in den oberen Dörfern der volle hohe Preis in Kupfermünzen gezahlt werden."
+          },
+          {
+            "t": "Trockenheit und Duft mit Fingerspitzen und Nase prüfen, damit unterwegs auf langen Wegen nichts verdirbt",
+            "stat": "int",
+            "ok": "Auf dem großen Jahrmarkt ausgepackt, erzielten unerreichter Duft und satte Farbe Aufpreise bei den Großmaklern.",
+            "ko": "Ein zu feucht eingekaufter Posten brachte leichte Schimmelflecken, die unterwegs rasches Nachtrocknen in der Sonne erforderten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd24",
+      "m": "scene",
+      "title": "Kriegsboten im Geheimnetz der Hausierer: {a} überbringen",
+      "ladder": [
+        "Abkürzungsskizzen für eine Bergfestungs-Garnison",
+        "Eilberichte zum Pfeilnachschub für ein Nachbarlager",
+        "Sichtungen feindlicher Späherbewegungen",
+        "Abschriften eines Aufrufs der Gerechten Armee",
+        "Rauchsignal-Chiffren für erloschene Leuchtfeuer",
+        "versteckte Tal-Koordinaten mit Heeresgetreide",
+        "Heilkräuterbündel für eine belagerte Festung",
+        "einen dringenden Hilferuf aus dem Lager des Provinzgouverneurs",
+        "versiegelte Kampfbefehle des Oberbefehlshabers",
+        "Berichte über die Volksstimmung für den Kriegshof"
+      ],
+      "scene": {
+        "setup": "Da der Krieg die amtlichen Poststationen abgeschnitten hat, vertraut der Hof der Hausierergilde, die jeden Schleichpfad durch acht Provinzen kennt, {a} an. Als einfacher wandernder Krämer verkleidet muss der Bote an feindlichen Posten vorbei zu den eigenen Linien gelangen.",
+        "opts": [
+          {
+            "t": "Nachrichten in Bambushut-Streben und Sandalensohlen aufteilen und den einfältigen Krämer spielen",
+            "stat": "tac",
+            "ok": "Feindliche Wachposten durchwühlten nur den billigen Kleinkram und winkten den schlichten Hausierer unversehrt durch.",
+            "ko": "Ein unsicherer Blickwechsel mit einer Wache kostete vor der Freilassung die Hälfte des Kurzwaren-Bündels."
+          },
+          {
+            "t": "Unkartierte Wildpfade und finstere Bergpässe ohne Rast durcheilen, um die Heeresfrist zu schlagen",
+            "stat": "spe",
+            "ok": "Weit vor der Zeit im Hauptquartier einzutreffen gab den eigenen Truppen Raum für einen rechtzeitigen Hinterhalt.",
+            "ko": "Der stürmische Abstieg durch felsige Nachtschluchten prellte ein Knie und verlangte auf dem Schlussstück einen Wanderstab."
+          },
+          {
+            "t": "An jedem Staffelposten verschlüsselte Marktlied-Verse mit wartenden Bezirksleitern tauschen und nahtlos übergeben",
+            "stat": "int",
+            "ok": "Gefährten entlang hunderter Li griffen wie ein einziger Körper ineinander und überholten berittene Kuriere.",
+            "ko": "Ein Staffelposten stand inmitten fliehender Menschen leer, was einen Alleinlauf über zwei zusätzliche Etappen erzwang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd25",
+      "m": "scene",
+      "title": "Gildeneinigung der Acht Provinzen über {a}",
+      "ladder": [
+        "überschneidende Fünftagemarkt-Termine in drei Städten",
+        "die Aufteilung der Berg- und Küstenreviere",
+        "die Ausgabe amtlicher Bambushut-Abzeichen an Neulinge",
+        "die Eröffnung von Notmärkten in Hungerkreisen",
+        "die Wahl gemeinsamer Gasthäuser für Nord- und Südverbände",
+        "die Einführung fälschungssicherer Teilkerb-Gildensiegel",
+        "die Bildung bewaffneter Geleitschutz-Trupps auf rauen Pässen",
+        "faire Tauschtabellen für regionale Spezialitäten",
+        "den Aufbau einer Alterskasse für verdiente Älteste",
+        "die Verkündung einer landesweiten Großen Hausierer-Charta"
+      ],
+      "scene": {
+        "setup": "Abgesandte aus den Provinzen füllen den großen Versammlungssaal, während Tuchbündel-Hausierer und Rückenträger heftig über {a} streiten. Beide Seiten klug zu einem Konsens zu führen, ohne einen Verband zu übergehen, festigt die Einheit der Gilde.",
+        "opts": [
+          {
+            "t": "Die beschworene Bruderschaft zwischen Bündel- und Gestellträgern auf gemeinsamen Pfaden anrufen, um gegenseitige Zugeständnisse zu wecken",
+            "stat": "cha",
+            "ok": "Der eindringliche Appell ließ laute Stimmen verstummen und sicherte einstimmige Unterschriften unter der neuen Satzung.",
+            "ko": "Bruderschaft über Einzelheiten zu stellen ließ Abgesandte kleinerer Kreise im Stillen unzufrieden zurück."
+          },
+          {
+            "t": "Bücher über Wegstrecken, Einwohnerzahlen und Saisonumsätze aufschlagen, um ausgeglichene Gewinne in harten Zahlen zu belegen",
+            "stat": "biz",
+            "ok": "Unwiderlegbare Wechselzahlen zeigten klaren Gewinn für beide Seiten und brachten rasche Zustimmung.",
+            "ko": "Genaue Zahlen beeindruckten die Abgeordneten, doch strenge Älteste sträubten sich kurz gegen den Bruch mit altem Brauch."
+          },
+          {
+            "t": "Einen Probelauf bis zur Herbstversammlung vorschlagen, bei dem Gildengelder Verluste einzelner Kreise ausgleichen",
+            "stat": "tac",
+            "ok": "Das Verlustrisiko abzufedern löste die Blockade sofort und brachte den Antrag reibungslos durch.",
+            "ko": "Das Ausfeilen der Probeklauseln ließ die Pinsel bis tief in die Nacht über die Satzungszusätze kratzen."
+          }
+        ]
+      }
+    }
+  ]
+}

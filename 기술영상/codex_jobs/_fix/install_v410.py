@@ -1,0 +1,41 @@
+import pathlib,json,datetime,ast
+root=pathlib.Path(__file__).resolve().parent.parent
+b=pathlib.Path(r'C:\Users\ADMINI~1\AppData\Local\Temp\techvid')
+r=b/'recipes_v4.py';src=r.read_text(encoding='utf-8')
+table=(root/'_fix/v410_recipes.txt').read_text(encoding='utf-8')
+insert="\nADDITIONS_V410 = {r[0]:r[1:] for line in '''\n"+table+"\n'''.splitlines() if (r:=line.split())}\nRECIPES.update(ADDITIONS_V410)\n"
+src=src.replace('\ndef validate(',insert+'\ndef validate(').replace('assert len(RECIPES)==412',"assert len(RECIPES)==len(techs)").replace("print('412 three-shot recipes validated; subjects'","print(str(len(RECIPES))+' three-shot recipes validated; subjects'")
+r.write_text(src,encoding='utf-8')
+p=b/'models_v4.py';src=p.read_text(encoding='utf-8')
+insert=(root/'_fix/v410_models_insert.py').read_text(encoding='utf-8')
+src=src.replace('\ndef title_set():','\n'+insert+'\n\ndef title_set():')
+src=src.replace("group in ('farm','animal','vehicle','structure')","group in ('farm','animal','vehicle','structure','v410_arch','v410_military')")
+src=src.replace("group in ('farm','vehicle','structure','ship')","group in ('farm','vehicle','structure','ship','v410_arch','v410_military')")
+src=src.replace("if group not in ('ship','vehicle','structure','farm','animal'):","if group not in ('ship','vehicle','structure','farm','animal','v410_arch','v410_military','v410_civic','v410_culture'):")
+p.write_text(src,encoding='utf-8')
+p=b/'run_v4.py';src=p.read_text(encoding='utf-8')
+src=src.replace("REVISION='4.0.1'","REVISION='4.10.0'")
+src=src.replace("creationflags=subprocess.CREATE_NO_WINDOW)","creationflags=subprocess.CREATE_NO_WINDOW | subprocess.BELOW_NORMAL_PRIORITY_CLASS)")
+src=src.replace("'render_samples':48","'render_samples':48,'resource_limit':80")
+src=src.replace("'-preset','medium'","'-threads','6','-preset','medium'")
+src=src.replace("'-t','10'","'-t','6'")
+src=src.replace("print('412 scripts and recipes validated')","print(f'{len(TECHS)} scripts and recipes validated')")
+src=src.replace('scripts=412 voice4=', 'scripts={len(TECHS)} voice4=')
+src=src.replace("'total':412","'total':len(TECHS)").replace('if count==412:', 'if count==len(TECHS):').replace("log('FINAL v4 412/412 verified')","log(f'FINAL v4 {count}/{len(TECHS)} verified')").replace('{count}/412','{count}/{len(TECHS)}')
+p.write_text(src,encoding='utf-8')
+p=b/'render_v4.py';src=p.read_text(encoding='utf-8')
+# Resource-limited jobs render in one GPU context, then idle 25% of render time.
+src=src.replace("for index,(start,end) in enumerate([(1,split),(split+1,cfg['frames'])]):","for index,(start,end) in enumerate([(1,cfg['frames'])] if cfg.get('resource_limit') else [(1,split),(split+1,cfg['frames'])]):")
+src=src.replace("creationflags=subprocess.CREATE_NO_WINDOW)","creationflags=subprocess.CREATE_NO_WINDOW | subprocess.BELOW_NORMAL_PRIORITY_CLASS)")
+src=src.replace("bpy.ops.render.render(animation=True)","""if cfg.get('resource_limit'):
+    for frame in range(start,end+1):
+        started=time.monotonic()
+        s.frame_set(frame);s.render.filepath=str(w/'frames_v32'/f'frame_{frame:04d}.jpg')
+        bpy.ops.render.render(write_still=True)
+        time.sleep(max(.08,(time.monotonic()-started)*.25))
+else:
+    bpy.ops.render.render(animation=True)""")
+p.write_text(src,encoding='utf-8')
+for name in ('recipes_v4.py','models_v4.py','run_v4.py','render_v4.py'):ast.parse((b/name).read_text(encoding='utf-8'))
+with (root/'progress.log').open('a',encoding='utf-8') as f:f.write(f'{datetime.datetime.now():%Y-%m-%d %H:%M:%S} RECIPES v4.10 added=65 shots=195 procedural_models=4_families resources=80percent low_priority\n')
+print('Installed 65 recipes and procedural models; syntax passed')

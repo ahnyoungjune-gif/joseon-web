@@ -1,0 +1,1018 @@
+{
+  "job": "martial",
+  "name": "Kampfkünstler",
+  "chapters": [
+    "Hoflehrling der Übungshalle",
+    "Novize am Holzstab",
+    "Schüler der Waffenhalle",
+    "Gehilfe der privaten Kampfschule",
+    "Schüler am Bezirks-Bogenplatz",
+    "Absolvent der Militär-Vorprüfung",
+    "Drilloffizier der Garnison",
+    "Hauptstadt-Meister der 24 Künste",
+    "Kampflehrer der Königsgarde",
+    "Großmeister der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "ma01",
+      "m": "scene",
+      "title": "Kampfstabformen {a} schärfen",
+      "ladder": [
+        "des dreistufigen Grund-Hüftschnitts",
+        "des fünfstufigen Vorwärts-Überkopfschlags",
+        "der siebenstufigen Links-Rechts-Abwehr",
+        "des neunstufigen Halbschritt-Rückzugstoßes",
+        "des zwölfstufigen Drehschlags in Folge",
+        "des fünfzehnstufigen Allseiten-Konters",
+        "der orthodoxen Muyejebo-Stabhaltung",
+        "des Langstab-Vorstoßes des Südlagers",
+        "der überarbeiteten Muyesinbo-Stabfolge",
+        "der kompletten Meister-Stabform der 24 Künste"
+      ],
+      "scene": {
+        "setup": "Es ist Zeit, sich jede Bewegung {a}, als Wurzel aller Waffen gepriesen, ohne geringste Nachlässigkeit in Fleisch und Blut einzuprägen. Bei jedem Schwung des schweren Eichenstabs durch die Luft müssen Beinarbeit und Rumpfdrehung zu einer einzigen Bewegung verschmelzen.",
+        "opts": [
+          {
+            "t": "Schultern lockern und tausend Mal allein aus der Hüftdrehung schwingen, um Sehnen und Knochen zu stählen",
+            "stat": "str",
+            "ok": "Mit einem scharfen Knall, der den Wind zerreißt, sitzt jeder Vorstoß und jedes Innehalten felsenfest.",
+            "ko": "Übereifrige Armkraft übernimmt die Oberhand, bis eine Blase in der Handfläche platzt und der Stand leicht wackelt."
+          },
+          {
+            "t": "Schrittwinkel und Angriffs-Abwehr-Übergänge des Handbuchs im Geist nachzeichnen und einen nahtlosen Bogen ziehen",
+            "stat": "int",
+            "ok": "Sobald die Logik hinter jedem halben Ausfallschritt einleuchtet, schwindet jede Stockung zwischen den Zügen.",
+            "ko": "Das Nachrechnen im Kopf verzögert die Hände um einen halben Takt, was einen Hinweis des Meisters einbringt."
+          },
+          {
+            "t": "Sich von allen vier Seiten anstürmende Feinde vorstellen und das Tempo wie im echten Gefecht variieren",
+            "stat": "tac",
+            "ok": "Mitschüler halten den Atem an, unfähig, den Blick von den lebensechten Tempowechseln zu wenden.",
+            "ko": "Zu viel Fokus auf unkonventionelle Wechsel lässt die Zehen in der Schlussstellung leicht wanken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma02",
+      "m": "scene",
+      "title": "Langspeer-Stöße gegen {a} verfeinern",
+      "ladder": [
+        "einen Strohpfahl in der Hofecke",
+        "einen schwingenden Strohball am Hanfseil",
+        "eine gepanzerte Bambusgeflecht-Puppe",
+        "ein lehmverputztes Dreifach-Schildbrett",
+        "eine Reihe Holzfiguren im Abstand von drei Schritten",
+        "einen schwenkbaren Holz-Zielrahmen",
+        "eine schwere Panzerplatte vom Exerzierplatz",
+        "ein Engpass-Übungsgestell für Speer und Schwert",
+        "eine Reiter-Strohpuppe auf Kavalleriehöhe",
+        "ein Münzloch-Meisterziel der Königsgarde"
+      ],
+      "scene": {
+        "setup": "Die Spitze eines über zehn Fuß langen Schafts muss sich ohne Zittern sammeln, um {a} exakt im Zentrum zu durchstoßen. Armkraft allein lässt die Speerspitze tanzen, darum muss der Schub des sich vom Boden abstoßenden Hinterfußes direkt durch Hüfte und Schulter fahren.",
+        "opts": [
+          {
+            "t": "Unterkörper tief absenken und mit einem Satz des Hinterfußes blitzschnell geradeaus vorstoßen",
+            "stat": "str",
+            "ok": "Wilde Wucht biegt den Schaft und durchschlägt sauber exakt die Mitte.",
+            "ko": "Ein zu starker Abstoß vom Boden wirft den Oberkörper vor und bremst das Zurückziehen."
+          },
+          {
+            "t": "Mit der vorderen Hand leicht lenken, während die hintere per Hebelwirkung Stoß und Rückzug fein abstimmt",
+            "stat": "cra",
+            "ok": "Der lange Schaft gehorcht wie eine Fingerspitze und trifft ohne Wackeln immer wieder exakt denselben Punkt.",
+            "ko": "Zu festes Zupacken der vorderen Hand erzeugt Reibung und mindert die Stoßgeschwindigkeit."
+          },
+          {
+            "t": "Eine täuschende Finte üben, um die feindliche Deckung zu narren, bevor der echte Stoß folgt",
+            "stat": "tac",
+            "ok": "Eine blendende Spitzenfinte samt Blitzstoß bringt ein anerkennendes Nicken des Drilloffiziers ein.",
+            "ko": "Eine zu weite Finte hinterlässt ein Nachzittern in der Speerspitze und verfehlt die Mitte knapp."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma03",
+      "m": "scene",
+      "title": "Dreizackspeer-Konter gegen {a} meistern",
+      "ladder": [
+        "einen geraden Holzstab-Schlag von oben",
+        "einen Bambusspeer-Ausfall in die Flanke",
+        "einen tiefen Stabschwung auf die Knöchel",
+        "einen schrägen Hieb Richtung Schulter",
+        "einen gnadenlosen Hagel von Doppelkeulen",
+        "einen hinter einem Schild vorstoßenden Kurzspeer",
+        "eine weit schwingende schwere Eisenpeitsche",
+        "einen Zangen-Speerstoß von beiden Seiten",
+        "eine vom hohen Wall herabstoßende Reiterlanze",
+        "eine echte Kampfform des Chefausbilders"
+      ],
+      "scene": {
+        "setup": "Es ist Zeit, {a} zwischen den drei Zinken des Dreizackspeers einzuklemmen und gerade zurückzustoßen. Schon ein leicht schiefes Handgelenk beim Block lässt die gegnerische Waffe durchrutschen, daher darf der Blick nie vom Schaft weichen.",
+        "opts": [
+          {
+            "t": "Mittelspitze und Seitenzinken schräg verdrehen, um die herannahende Waffe festzuklemmen",
+            "stat": "tac",
+            "ok": "Fest in der Dreizack-Gabel eingeklemmt, rührt sich die gegnerische Waffe nicht, bevor ein sauberer Konter trifft.",
+            "ko": "Ein etwas zu frühes Drehen streift nur die Zinkenspitzen und drückt den Stand einen halben Schritt zurück."
+          },
+          {
+            "t": "Den Aufprall mit dem ganzen Körper abfangen und den Schaft hart vorstoßen, um das Gleichgewicht des Gegners zu brechen",
+            "stat": "str",
+            "ok": "Die felsenfeste Parade schlägt die Waffe fast aus der Hand, zwingt zum Zurücktaumeln und sichert die Initiative.",
+            "ko": "Das frontale Parieren hinterlässt ein taubes Gefühl in den Unterarmen und verlangsamt den nächsten Block."
+          },
+          {
+            "t": "Verräterische Schulter- und Zehenregungen vorab lesen, um den Hieb am schwächsten Punkt abzulenken",
+            "stat": "int",
+            "ok": "Die Bahn noch vor voller Streckung abzufangen lenkt den Schlag mühelos ins Leere.",
+            "ko": "Eine kurze Finte lenkt den Blick ab und erzwingt einen hastigen Schaftblock, der kalten Schweiß treibt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma04",
+      "m": "scene",
+      "title": "Drehformen der Mondsichel-Glefe mit {a} üben",
+      "ladder": [
+        "der grundlegenden Griffwechsel-Beinarbeit",
+        "der Rückenwickel-Hiebstellung",
+        "der tiefen Beinfeger-Stellung",
+        "der Wirbelwind-Überkopfstellung",
+        "der Schaftdorn-Rückzugshiebstellung",
+        "dem Vier-Tore-Hieb in alle Himmelsrichtungen",
+        "der orthodoxen Achtzehn-Formen-Glefensequenz",
+        "dem schweren Rossfäller-Hieb auf Eisenhelme",
+        "der großen Rad-Durchbruchsform in Folge",
+        "dem königlichen Schaukampf-Glefefinale"
+      ],
+      "scene": {
+        "setup": "Eine schwere Eisenklinge an langer Stange bei {a} sauber zu führen, verlangt die Beherrschung der Fliehkraft des gesamten Körpers. Die Klinge mit roher Armkraft zu stoppen verdreht die Handgelenke, also muss jeder Schritt natürlich dem Schwung folgen.",
+        "opts": [
+          {
+            "t": "Den Atem fest im Unterbauch sammeln und den Bodenrückstoß nutzen, um wuchtige, lückenlose Bögen zu ziehen",
+            "stat": "str",
+            "ok": "Die wuchtige Mondsichelklinge wirbelt wie ein Sturm und steht doch an jedem Endpunkt reglos still.",
+            "ko": "Gegen Ende geht der Atem schwer, sodass die schwere Klingenspitze leicht nach unten sinkt."
+          },
+          {
+            "t": "Gleitende Griffwechsel nahtlos wie fließendes Wasser mit der Gewichtsverlagerung verbinden",
+            "stat": "cra",
+            "ok": "Die schwere Waffe gleitet federleicht um Rücken und Achsel und erntet Lob vom Meister.",
+            "ko": "Das Nachgreifen am schweißglatten Schaft bringt den Takt durcheinander und zwingt mitten im Schwung zum Halt."
+          },
+          {
+            "t": "Den Schwung jedes Hiebs direkt in Schaftdorn-Schläge und Paraden für echten Kampffluss überführen",
+            "stat": "tac",
+            "ok": "Der Schaftdorn schließt jede Lücke nach weiten Hieben und vollendet eine eisenharte Abfolge aus Angriff und Abwehr.",
+            "ko": "Zu viel Acht auf den hinteren Dorn nimmt den Haupthieben etwas von ihrem kühnen Schwung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma05",
+      "m": "scene",
+      "title": "Hinter einem Rattanschild durch {a} vorrücken",
+      "ladder": [
+        "geradeaus fliegende stumpfe Übungspfeile",
+        "tief über den Boden donnernde Holzwalzen",
+        "abwechselnd hoch und tief stoßende Doppelspeere",
+        "vom Hang herabprasselnde Übungs-Sandsäcke",
+        "von vorn drängende lange Astspeere",
+        "nacheinander aus drei Winkeln abgeschossene Holzbolzen",
+        "einen Wald aus gefällten Langpiken der Frontreihe",
+        "herabsausende Hiebe von Kavallerie-Attrappen am Pass",
+        "stumpfe Salvenpfeile aus einem Übungs-Raketenwagen",
+        "einen vierseitigen Angriff von Elite-Drilloffizieren"
+      ],
+      "scene": {
+        "setup": "Geschützt hinter einem dicht aus Rattanranken geflochtenen Rundschild gilt es, geradewegs durch {a} vorzudringen. Passives Ducken nagelt die Füße fest, darum muss der Hüftsäbel sofort in jede Lücke stoßen, sobald ein Schlag abgleitet.",
+        "opts": [
+          {
+            "t": "Schildfläche schräg neigen, um Treffer seitlich abzuleiten und tief am Boden vorzurollen",
+            "stat": "tac",
+            "ok": "Heftige Hiebe gleiten harmlos an der Rattanmaserung ab, während ein flinker Sprint die Distanz schließt.",
+            "ko": "Zu tiefes Ducken nimmt die Sicht, sodass ein Flankenhieb hart am Schildrand hängen bleibt."
+          },
+          {
+            "t": "Den Schild felsenfest am linken Arm abstützen, um den Stoß abzufangen, und sofort mit dem Hüftsäbel kontern",
+            "stat": "str",
+            "ok": "Standhafte Kraft durchbricht die Abwehrlinie in lehrbuchreifer Vorhut-Infanterie-Manier.",
+            "ko": "Wiederholte Frontalstöße lassen den linken Arm kribbeln und bremsen den Vorsturm."
+          },
+          {
+            "t": "Den Takt der Salven und kurzen Nachladepausen zählen, um in gezielten Sätzen vorzuspringen",
+            "stat": "int",
+            "ok": "Drei zackige Schritte in jeder kurzen Pause schließen die Lücke ohne einen verschwendeten Schweißtropfen.",
+            "ko": "Ein falsch gezählter Takt erzwingt einen Vollstopp hinter dem erhobenen Schild, um den Hagel auszusitzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma06",
+      "m": "scene",
+      "title": "Fußbogenschießen auf {a} verfeinern",
+      "ladder": [
+        "einen breiten Strohballen in zehn Schritt Entfernung",
+        "ein quadratisches Holzziel in zwanzig Schritt Entfernung",
+        "eine rote Stoffmarkierung jenseits eines windigen Bachs",
+        "eine Kiefernzapfen-Schnur auf fünfzig Schritt",
+        "eine offizielle Bezirks-Zielscheibe auf achtzig Schritt",
+        "eine Hundert-Schritt-Strohscheibe im Morgennebel",
+        "eine Vorprüfungs-Bärenscheibe auf 120 Schritt",
+        "ein Fernziel auf 150 Schritt am stürmischen Hügel",
+        "einen kleinen Bronzegong unter den Festungszinnen",
+        "ein goldenes 200-Schritt-Zentrum bei der Königsschau"
+      ],
+      "scene": {
+        "setup": "Mit tief in den Unterbauch gesenktem Atem wird die Bogensehne voll ausgezogen und zielt mitten auf {a}. Schon ein Hauch von Gier in der Daumenring-Hand lenkt den Pfeil ab, sodass Geist und Atem ins Ziel fließen müssen.",
+        "opts": [
+          {
+            "t": "Windrichtung und Flugbahn-Abfall genau abschätzen, um den exakten Vorhaltepunkt zu setzen",
+            "stat": "int",
+            "ok": "Von der Sehne gelöst reitet der Pfeil in sauberem Bogen auf der Brise und schlägt genau mittig ein.",
+            "ko": "Ein jäher Gegenwind bleibt unbemerkt und lässt den Schaft eine halbe Spanne zu tief sinken."
+          },
+          {
+            "t": "Bogenhand und Daumenring-Ablass fein ausbalancieren, damit der Pfeil ohne Zittern abgleitet",
+            "stat": "cra",
+            "ok": "Nach einem sauberen Ablass gruppieren sich fünf Pfeile fast in ein einziges Loch, während die Schützen staunen.",
+            "ko": "Eine Fingerspitze hakt beim Ablass leicht am Daumenring ein, sodass die Befiederung am Rand vorbeitrudelt."
+          },
+          {
+            "t": "Rückenmuskeln und Schulterblätter straff spannen, um die volle Schnellkraft des schweren Bogens in den Schuss zu legen",
+            "stat": "str",
+            "ok": "Die Sehne erklingt hell und klar, als der Pfeil geradewegs davonschießt und sich tief ins dicke Brett bohrt.",
+            "ko": "Überschüssige Kraft presst den Bogengriff zu fest zusammen und lenkt den Pfeil leicht nach links ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma07",
+      "m": "scene",
+      "title": "Berittenes Bogenschießen auf {a} meistern",
+      "ladder": [
+        "den ersten Strohpfahl an einer leichten Galoppbahn",
+        "ein rotes Bannerziel, das links vorbeihuscht",
+        "eine runde Fellpauke auf einem Hügel rechts",
+        "drei niedrige Erdsäulen in einer Reihe",
+        "ein hinter dem Sattel zurückweichendes Ziel",
+        "wechselnde Bretter links und rechts am Schlammweg",
+        "fünf rot-weiße Prüfungsziele in Folge",
+        "eine bewegliche Holztafel zwischen Kiefern",
+        "eine kleine Münzscheibe am steilen Abhang",
+        "die fünf Ziele der Königsparade im Galopp"
+      ],
+      "scene": {
+        "setup": "Ohne Zügel, den Sattel nur mit Knien und Schenkeln umklammert, dreht sich der Oberkörper auf {a} zu. Nur ein Ablass im Takt der donnernden Hufe trifft im Galopp ins Schwarze.",
+        "opts": [
+          {
+            "t": "Den Sekundenbruchteil abpassen, in dem alle vier Hufe schweben, und blitzschnell ablassen",
+            "stat": "tac",
+            "ok": "In jedem ruhigen Schwebemoment singt die Sehne und an jedem Pfosten steigt die Trefferfahne.",
+            "ko": "Das Warten auf den Huftakt trägt etwas über die Ideallinie hinaus und erzwingt eine ungünstige Hüftdrehung."
+          },
+          {
+            "t": "Ziehen aus dem Köcher und Einnocken im Wimpernschlag verketten, um das Schnellfeuertempo zu halten",
+            "stat": "cra",
+            "ok": "Meisterhaftes blindes Einnocken füttert die Sehne nahtlos und verfehlt kein einziges Ziel der Bahn.",
+            "ko": "Beim hastigen Griff nach dem nächsten Schaft rutscht die Nocke einmal ab und ein Ziel bleibt unbeschossen."
+          },
+          {
+            "t": "Den Oberkörper im Vollauszug durch reine Bein- und Rumpfkraft ruhig wie ebenen Boden halten",
+            "stat": "str",
+            "ok": "Selbst im wilden Galopp bleibt der Rumpf felsenfest und treibt die Pfeile mitten durchs Zentrum.",
+            "ko": "Zu festes Zudrücken der Schenkel treibt das Pferd an und überhastet den letzten Schuss am Bahnende."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma08",
+      "m": "scene",
+      "title": "Reitakrobatik-Balance mit {a} stärken",
+      "ladder": [
+        "dem einbeinigen Grundstand auf einem Holzpferd",
+        "dem aufrechten Stand auf dem Schritt-Sattel",
+        "dem Verbergen seitlich an der Pferdeflanke",
+        "Sprüngen links und rechts über den Sattel",
+        "einem Handstand auf dem galoppierenden Rücken",
+        "dem Querliegen hinter dem Sattelkranz im Ritt",
+        "dem Aufgreifen eines Pfands vom Boden im Ritt",
+        "dem Überspringen zweier parallel galoppierender Pferde",
+        "dem Durchschlüpfen unter dem Pferdebauch im Galopp",
+        "einer durchgehenden Kür aller sechs Reitkunst-Übungen"
+      ],
+      "scene": {
+        "setup": "Wer Atem und Rhythmus bei {a} nicht mit dem feurigen Ross vereint, landet direkt im Sand. Alle Furcht muss weichen, während Sohlen und Hüfte jede Regung von Mähne und Rücken spüren.",
+        "opts": [
+          {
+            "t": "Vorab den Hals des Pferdes streicheln und das Tempo sanft abstimmen, um tiefes Vertrauen aufzubauen",
+            "stat": "cha",
+            "ok": "Als läse es jeden Gedanken, hält das Ross den Takt und trägt die Übung zu einem anmutigen Abschluss.",
+            "ko": "Lärm von der Nebenkoppel lässt das Pferd zucken und zwingt zum raschen Griff an den Sattelknauf."
+          },
+          {
+            "t": "Hände und Füße gezielt auf Steigbügelriemen und Mähne verteilen, um das Gewicht wackelfrei zu verlagern",
+            "stat": "cra",
+            "ok": "Leicht wie eine Schwalbe im Wind gewendet und sanft im Sattel gelandet, erntet die Kür lauten Beifall.",
+            "ko": "Beim Lösen des Fußes streift der Saum den Bügel, was zu einem brenzligen Nachfassen zwingt."
+          },
+          {
+            "t": "Den gesamten Körper durch reine Muskelkraft wie einen Bogen spannen, um jeden Stoß abzufangen",
+            "stat": "str",
+            "ok": "Eiserne Hüfte und fester Griff halten die gewagte Haltung reglos bis zum Ende.",
+            "ko": "Das steife Abfedern kostet Luft und macht die Landung beim Absitzen schwerfällig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma09",
+      "m": "scene",
+      "title": "Beherrschung des Zweigspeers gegenüber {a}",
+      "ladder": [
+        "einem gerade vorstoßenden Übungskurzstab",
+        "flinken, vorstoßenden Zweihand-Holzschwertern",
+        "einem Nahkämpfer hinter einem Rundschild",
+        "einem tief vorstoßenden japanischen Langschwert",
+        "einem Zweier-Zangentrupp mit Wechselstößen",
+        "einem Hakenspeer-Trupp an den Frontschilden",
+        "Säbeltruppen hinter Rattanschilden",
+        "Langwaffen-Reihen vor einer Mandarinenenten-Vorhut",
+        "Übungs-Belagerern auf nächtlichen Sturmleitern",
+        "einer engen Enterlinie nach Schiffdeck-Vorbild"
+      ],
+      "scene": {
+        "setup": "Das Schwingen des schweren, dicht mit Bambuszweigen besetzten Schafts muss bei {a} die Waffen verstricken und die Sicht nehmen. Aus der Hüfte statt aus den Handgelenken zu drehen, verhindert ein Verhaken der Dornen.",
+        "opts": [
+          {
+            "t": "Die Zweige wie ein Netz heben, den Weg versperren und die Waffen nach innen einwickeln",
+            "stat": "tac",
+            "ok": "Sicht und Waffe zugleich im dichten Bambusgeflecht gefangen, weicht der Gegner hilflos zurück.",
+            "ko": "Zu tief geführte Zweige streifen den Boden und bremsen den Schwung um einen Takt."
+          },
+          {
+            "t": "Den klobigen, schweren Schaft mit unermüdlicher Kraft vorantreiben, um dem Gegner keine Atempause zu lassen",
+            "stat": "str",
+            "ok": "Überwältigt, als bräche ein ganzes Dickicht heran, stolpert die gegnerische Reihe und bricht ein.",
+            "ko": "Starker Luftwiderstand bei weiten Schwüngen macht die Schultern allmählich steif und schwer."
+          },
+          {
+            "t": "Die Abstände der eisenbeschlagenen Zweige über neun Ebenen berechnen und gezielt die Handgelenke fangen",
+            "stat": "int",
+            "ok": "Präzise Winkelarbeit hakt die gegnerische Waffe mühelos und ohne rohe Gewalt aus.",
+            "ko": "Beim Abmessen der Winkel schlüpft ein flinker Gegner einen halben Schritt heraus und setzt neu an."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma10",
+      "m": "scene",
+      "title": "Schlagtiming des Kriegsflegels auf {a} abstimmen",
+      "ladder": [
+        "ein unter der Traufe hängendes Strohbündel",
+        "einen Eichen-Querbalken auf Brusthöhe",
+        "ein verdecktes Ziel hinter einer Schutzstange",
+        "eine doppelt mit Leder gepolsterte Helmpuppe",
+        "eine Holzfigur mit dreifachem Winkelwechsel",
+        "ein Konterziel direkt nach der Pikenparade",
+        "eine schwer mit Eisenplatten gerüstete Puppe",
+        "ein Flankenziel aus Sattelhöhe",
+        "eine Hochwinkel-Tafel über einer Schildwand",
+        "einen eisernen Prüfstand für die Garnisonsschau"
+      ],
+      "scene": {
+        "setup": "Der über Eisenringe am Schaftende befestigte kurze Schlagkopf muss überschlagen und genau auf {a} niedersausen. Ein Schlag ins Leere schleudert ihn zur eigenen Schulter zurück und verlangt einen messerscharfen Handgelenk-Ruck.",
+        "opts": [
+          {
+            "t": "Den Rückzug des langen Hauptschafts sauber abstoppen, um die Fliehkraft im Schlagkopf zu vervielfachen",
+            "stat": "cra",
+            "ok": "Blitzschnell über die Schutzstange abknickend trifft der Schlagkopf exakt ins Zentrum und kehrt sauber zurück.",
+            "ko": "Ein halber Takt Verzug im Handgelenk lässt den zurückprallenden Kopf schmerzhaft am Unterarm streifen."
+          },
+          {
+            "t": "Eine fließende Achterbahn beibehalten, um endlose Schlagketten niederprasseln zu lassen",
+            "stat": "tac",
+            "ok": "Jeden Rückprall direkt in die nächste Schleife zu lenken, entfesselt einen unaufhaltsamen Hagel.",
+            "ko": "Bei der dritten Drehung verdreht sich der Eisenring und zwingt zum Entwirren einen Schritt zurück."
+          },
+          {
+            "t": "Das volle Körpergewicht mit beiden Händen nach unten werfen und Ziel samt dicker Rüstung eindellen",
+            "stat": "str",
+            "ok": "Ein donnernder Krach erschüttert das stabile Gestell bis ins Mark und lässt Zuschauer sprachlos.",
+            "ko": "Der heftige Rückstoß eines wuchtigen Schlags drückt den Vorderfuß beim Abfangen einen Schritt zurück."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma11",
+      "m": "scene",
+      "title": "Wacklige Beinarbeit bei {a} korrigieren",
+      "ladder": [
+        "einem staunenden Neuling vom Vortag",
+        "einem verkrampften Schüler mit steifen Schultern",
+        "einem hastigen Jungen mit stolpernden Schritten",
+        "einem Neuling, der unter Waffenlast einknickt",
+        "einem Bogenschüler mit abhebender Hinterferse",
+        "einem Mittelstufenschüler ohne Halt bei Drehungen",
+        "einem nervösen Prüfling der Provinzschule",
+        "einem neuen Banneroffizier aus dem Landlager",
+        "einem Hauptstadtwache-Truppführer beim Drill",
+        "einem Garde-Elitesoldaten vor der Hofschau"
+      ],
+      "scene": {
+        "setup": "Ohne Fundament werden selbst kluge Techniken zu Luftschlössern, daher müssen Fußstellung und Kniewinkel bei {a} genau geprüft werden. Ein festes Vorbild und passende Anleitung formen den Stand besser als hundert Vorträge.",
+        "opts": [
+          {
+            "t": "Unnötige Spannung aufzeigen und erklären, wie sich das Gewicht gleichmäßig auf die ganze Sohle verteilt",
+            "stat": "int",
+            "ok": "Wer die Balance sofort begreift, gewinnt sichtlich einen festen und geerdeten Stand.",
+            "ko": "Zu viel Theorie lässt den Schüler grübeln und macht jeden Schritt steif wie bei einer Holzpuppe."
+          },
+          {
+            "t": "Ungeduld besänftigen und gemeinsam tief im Reiterstand ausharren, um Kampfgeist zu wecken",
+            "stat": "cha",
+            "ok": "Den Lehrer mitschwitzen zu sehen gibt Kraft, die Zähne zusammenzubeißen und festen Stand zu meistern.",
+            "ko": "Frühes Lob sorgt für voreilige Entspannung, sodass sich die Knie bis zum nächsten Hinweis wieder strecken."
+          },
+          {
+            "t": "Trittmarken mit Kalkpulver auf den Hofboden zeichnen, damit Schrittweite und Drehwinkel sitzen",
+            "stat": "tac",
+            "ok": "Nach hunderten geübten Schritten auf den Kalklinien treffen die Füße selbst blind exakt den Punkt.",
+            "ko": "Das Starren auf die Kalklinien senkt jedoch das Kinn und erfordert als Nächstes eine Blickkorrektur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma12",
+      "m": "scene",
+      "title": "Praktische Militärprüfungen vor {a} durchgehen",
+      "ladder": [
+        "der örtlichen Vorprüfung des Bezirksrichters",
+        "der Regionalausscheidung des Provinzkommandeurs",
+        "dem Auftakttest in der Hanyanger Ausbildungshalle",
+        "der Dreijahres-Vorprüfung mit Holzpfeilen",
+        "der Sonderprüfung für Eisenpfeil-Schussweiten",
+        "dem zweiten Reiterspeer-Test zum Königsfest",
+        "der Schreinprüfung mit Flegel und Bogenritt",
+        "der Offiziersauswahl des Hauptstadtkommandos",
+        "der letzten Hauptprüfung vor dem Kriegsminister",
+        "der königlichen Palastprüfung am Chundangdae"
+      ],
+      "scene": {
+        "setup": "Unzählige Schweißtropfen stehen bei {a} auf dem Spiel, daher müssen Waffen wie Kondition gründlich geprüft werden. Ein letzter Probelauf in offizieller Reihenfolge bewahrt den ruhigen Atem vor der Nervosität.",
+        "opts": [
+          {
+            "t": "Wertungsregeln und Punktabzüge jeder Disziplin durchgehen, um einen sicheren Punkteplan zu schmieden",
+            "stat": "int",
+            "ok": "Statt riskanter Manöver auf saubere Bestmarken zu setzen, bringt gleichmäßig hohe Noten in allen Disziplinen.",
+            "ko": "Die Sorge um kleine Abzüge dämpft beim allerersten Schuss die gewohnte Kühnheit."
+          },
+          {
+            "t": "Die Ausdauer klug einteilen und mit ungebrochener Kraft bis zur Schlussdisziplin durchziehen",
+            "stat": "str",
+            "ok": "Unermüdliche Form bei schweren Eisenpfeilen und Reitprüfungen in Folge fällt jedem Prüfer auf.",
+            "ko": "Alles in den Auftakt zu stecken lässt den Atem in den Schlussrunden schwer gehen."
+          },
+          {
+            "t": "Vor dem Betreten des Platzes Reaktionen auf fremde Seitenwinde und störrische Reitpferde einüben",
+            "stat": "tac",
+            "ok": "Plötzliche Böen und ein bockiges Prüfungspferd lösen keine Panik aus und lassen das volle Können glänzen.",
+            "ko": "Unerwarteter Zuschauerlärm stört kurz den Atem, bis ein tiefer Zug die Fassung zurückbringt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma13",
+      "m": "scene",
+      "title": "Wichtige Stellen aus {a} für die mündliche Prüfung auslegen",
+      "ladder": [
+        "den Langstock-Merksprüchen des Muyejebo",
+        "den Truppenkapiteln der Kriegskunst des Meisters Wu",
+        "den Disziplinsätzen der Methoden des Sima",
+        "der Lageraufstellungs-Schrift des Wei Liaozi",
+        "der Feldherrntugend-Rolle der Drei Strategien",
+        "dem Kavallerie-Abschnitt der Sechs Geheimen Lehren",
+        "Herzog Li Weis Dialogen über Finten und Orthodoxie",
+        "Sunzis Neun-Variablen-Lehre zur Geländeanpassung",
+        "den Militärstatuten des Staatskodex Gyeongguk Daejeon",
+        "dem Muyedobotongji-Kommentar zu allen vierundzwanzig Künsten"
+      ],
+      "scene": {
+        "setup": "Geschick mit Bogen und Speer allein macht noch keinen wahren Offizier, darum muss jede Formel und Taktik aus {a} klar erläutert werden. Um Prüfern ohne Zögern zu antworten, muss man klassische Lehrsätze mit eigenen Worten auf echte Schlachtfelder übertragen.",
+        "opts": [
+          {
+            "t": "Tiefe strategische Prinzipien logisch ordnen und mit praktischen Anwendungen in Joseons Bergland verknüpfen",
+            "stat": "int",
+            "ok": "Über bloßes Auswendiglernen hinaus Bergfestungs-Verteidigung und Nachschubwege zu erklären bringt Lob für die Einheit von Feder und Schwert.",
+            "ko": "Sich in nebensächlichen Kommentar-Streitigkeiten zu verzetteln erschwert die Zusammenfassung des Hauptgedankens."
+          },
+          {
+            "t": "Flotte Frage-Antwort-Übungen mit voller, beherrschter Stimme führen, wie es einem Befehlshaber gebührt",
+            "stat": "spe",
+            "ok": "Klare, klangvolle Antworten hallen durch den Saal und entlocken selbst strengen Prüfern ein Nicken.",
+            "ko": "Eine vergessene Stelle mit Lautstärke zu übertönen bringt Tadel wegen mangelnder Gelassenheit ein."
+          },
+          {
+            "t": "Theoretische Strategien aus Büchern mit eigener Erfahrung beim Einüben echter Truppenformationen abgleichen",
+            "stat": "tac",
+            "ok": "Lebendige Lagerbeispiele in der klassischen Auslegung lassen Prüfer begeistert auf die Schenkel klopfen und Bestnoten vergeben.",
+            "ko": "Zu langes Verweilen bei Feldanekdoten lässt beinahe einen Pflichtvers aus dem Originaltext aus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma14",
+      "m": "scene",
+      "title": "Einkehr bei {a} zum Stockkampf mit patriotischen Kriegermönchen",
+      "ladder": [
+        "dem Kiefernhof einer kleinen Einsiedelei am Hinterhang",
+        "dem Steinpagoden-Vorhof eines alten Taltempels",
+        "einem Mönchsgarnisonskloster in Namhansanseong",
+        "dem Übungsplatz des Mönchsheers in Jungheungsa am Bukhansan",
+        "der Langstockhalle von Beopjusa am Berg Songni",
+        "dem Tripitaka-Wächterquartier von Haeinsa am Berg Gaya",
+        "dem Festungswacht-Tempel Hwaeomsa am Berg Jiri",
+        "dem nördlichen Mönchsmiliz-Kloster Yujeomsa am Geumgangsan",
+        "Meister Seosans Kampfkunstkloster in Daeheungsa",
+        "dem Sitz des Mönchsbefehlshabers der acht Provinzen in Bohyeonsa"
+      ],
+      "scene": {
+        "setup": "Bei {a}, wo einzigartige Stockmethoden seit Generationen Bergpässe schützen, wurde ein höflicher Übungskampf gewährt. Statt dem Sieg nachzujagen, erweitert der Austausch besonderer Schrittarbeit und Pariergeheimnisse die Kampfeinsicht.",
+        "opts": [
+          {
+            "t": "Einen achtungsvollen Handflächen- und Faustgruß entbieten, um in offenem Wohlwollen geschätzte Techniken zu tauschen",
+            "stat": "cha",
+            "ok": "Gerührt von der aufrichtigen Höflichkeit, führt ein älterer Mönch bereitwillig die geheimen Drehparaden-Schritte des Tempels vor.",
+            "ko": "Wettkampfeifer verdrängt kurz die Etikette und bringt eine sanfte Bambusklapper-Ermahnung des älteren Mönchs ein."
+          },
+          {
+            "t": "Die Höhenwinkel der Bergmönch-Taktiken rasch erfassen und mit Schritten für ebenes Gelände verbinden",
+            "stat": "tac",
+            "ok": "Unorthodoxe Hiebe von Felsvorsprüngen herab abzulenken sorgt für einen unvergesslichen Kampf auf Augenhöhe.",
+            "ko": "Ungewohnte Mönchsschrittarbeit treppauf und treppab auf Steinstufen zwingt in den ersten drei Gängen in die Defensive."
+          },
+          {
+            "t": "Geradlinige Garnisons-Orthodoxie mit wuchtigen, aufrechten Frontalhieben des Stocks vorführen",
+            "stat": "str",
+            "ok": "Klare, schnörkellose Kraft beeindruckt die Kriegermönche, die die Tiefe der königlichen Heeresausbildung loben.",
+            "ko": "Geschmeidige Klosterblocks leiten schwere Wucht sanft ab und machen klare Lücken schwer zu knacken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma15",
+      "m": "scene",
+      "title": "Ferneskort-Formationen zum Schutz von {a} ersinnen",
+      "ladder": [
+        "einer Kreis-Kräuterhändlertruppe auf einem Gebirgspass",
+        "einem Ochsenkarrenzug von Packhändlern auf steilen Graten",
+        "einem Binnenland-Steuerkorn-Wagenkonvoi",
+        "südlichen Konfuzius-Gelehrten auf dem Weg zur Staatsprüfung",
+        "einer Rotginseng-Karawane aus Kaesong zu Grenzmärkten",
+        "einer Eisenwaren-Karrenkolonne aus Bergschmieden in Gangwon",
+        "einem Küsten-Poststationstrupp mit Königstribut aus Jeju",
+        "einem Kaufmanns-Pferdezug aus Uiju mit Silbertruhen",
+        "einem großen Yeongnam-Konvoi mit Handelswaren aus Dongnae",
+        "der Winter-Sonnenwende-Gesandtschaft auf dem Weg nach Peking"
+      ],
+      "scene": {
+        "setup": "Enge Schluchten und Waldpfade liegen voraus, sodass Speerträger und Bogenschützen dicht vor und hinter {a} stehen müssen. Klare Hornsignale und Ablöseregeln müssen bereitsein, damit kein Hinterhalt die Reihen bricht.",
+        "opts": [
+          {
+            "t": "Vorhut-Späher und flankierende Rattanschild-Trupps zu einer dreifachen Formation staffeln, die sich dem Gelände anpasst",
+            "stat": "tac",
+            "ok": "Weglagerer hinter einer Biegung erspähen die starrenden Piken und gespannten Bögen und schleichen kampflos davon.",
+            "ko": "Verwickelte Signalrufe verwirren die Träger in der Kolonne und verlangsamen das Marschtempo."
+          },
+          {
+            "t": "Abstände zwischen Leuchtfeuertürmen, Poststationen und Versorgungspunkten vorab kartieren, um sichere Lager zu wählen",
+            "stat": "int",
+            "ok": "Riskante Nachtmärsche auszulassen und nur neben besetzten Posten zu lagern bringt alle unversehrt heim.",
+            "ko": "Ein angeschwollener Bach erzwingt einen Umweg, der Rationen und Ersatzpfeile knapp werden lässt."
+          },
+          {
+            "t": "Klare Wachlöhne und Notvorrats-Klauseln mit dem Frachtherrn vereinbaren, um die Moral der Eskorte zu heben",
+            "stat": "biz",
+            "ok": "Großzügiger Sold und faire Bedingungen halten jeden Begleitwächter an den Lagerfeuern wachsam.",
+            "ko": "Unterschätzte Kosten für Ersatzfutter und Fackeln erfordern an einer Zwischenstation Griff in eigenes Geld."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma16",
+      "m": "scene",
+      "title": "Unterbauch-Atem und Kampfschreie bei {a} stählen",
+      "ladder": [
+        "einem frostbedeckten Bambushain hinter dem Hügel",
+        "einer von Morgennebel umhüllten Kiesbank am Fluss",
+        "einem breiten flachen Felsen auf einem windumtosten Pass",
+        "einem dünn vereisten Gebirgsbach in tiefer Schlucht",
+        "einem von Kiefernschnee gepeitschten Klippenpavillon",
+        "dem tosenden Sprühnebel unter dem Neun-Drachen-Wasserfall",
+        "einem schneidend windigen Felsgrat hoch am Berg Inwang",
+        "einer eiszapfenbehangenen Eiskaskade am Berg Dobong",
+        "einer tiefen verschneiten Schlucht im Tausend-Buddha-Tal",
+        "einem sturmgepeitschten Schneefeld unterhalb des Baekdu-Kraters"
+      ],
+      "scene": {
+        "setup": "Bei {a} herrschen beißende Kälte und ungezähmte Naturgewalt, was unerschütterliche Sammlung und Härte verlangt. Heißer Atem tief im Unterbauch und ein donnernder Schrei jagen klare Kraft durch taube Glieder.",
+        "opts": [
+          {
+            "t": "Muskeln und Knochen wie Felsgrund verankern und die bittere Kälte frontal mit einem Donnerschrei brechen",
+            "stat": "str",
+            "ok": "Ein dröhnendes Brüllen hallt das Tal hinab, während warmer Dampf vom Rücken steigt und eine höhere Stufe erschließt.",
+            "ko": "Zu heftiges Ausatmen am Anfang lässt eisigen Wind in die Kehle fahren und zwingt zum Unterdrücken von Husten."
+          },
+          {
+            "t": "Ein- und Ausatmen ruhig dem Puls anpassen und den Frost als Teil der Natur annehmen",
+            "stat": "int",
+            "ok": "Während der Geist klar wird wie polierte Bronze, weicht die äußere Kälte stetiger Wärme aus der Mitte.",
+            "ko": "Ein einziger abschweifender Gedanke lässt die Zähne klappern und zwingt zur Atemkontrolle von vorn."
+          },
+          {
+            "t": "Sich gegenseitig Anfeuerungsrufe mit Mitschülern zuwerfen, damit kein einziger Übender wankt",
+            "stat": "cha",
+            "ok": "Ineinandergreifender Kampfgeist trägt alle Schüler gemeinsam durch die Prüfung und vertieft den Bund der Halle.",
+            "ko": "Sich zuerst um einen zitternden jüngeren Schüler zu kümmern lässt die eigene Atemübung halb unvollendet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma17",
+      "m": "scene",
+      "title": "Diagramme und Formverse zu {a} zusammenstellen",
+      "ladder": [
+        "einem Übungshallen-Wandholzschnitt der Anfänger-Schrittarbeit",
+        "den Speernotizen eines verstorbenen Meisters auf ausgefranstem Maulbeerpapier",
+        "einem Provinzlager-Büchlein über Rattanschild-Abwehr",
+        "einer Bogenpavillon-Fibel zu Grundlagen des Bogengriffs",
+        "einer Vergleichs-Übungstafel für Reiter- und Bambusspieße",
+        "einem Bildleitfaden zur Schrittarbeit mit Langsäbel und Kurzschwert",
+        "einer Rolle verbundener Reiterbewegungen für Glefe und Flegel",
+        "einer Garnisons-Aufstellungstafel für die Mandarin-Enten-Formation",
+        "einer Königsgarde-Exerzierausgabe der vierundzwanzig Künste",
+        "einem großen Lebenswerk-Kompendium für künftige Schüler"
+      ],
+      "scene": {
+        "setup": "Nur mündlich überlieferte Techniken verzerren über Generationen leicht, daher müssen genaue Fußmarken und Waffenbahnen in {a} mit klarer Tusche festgehalten werden. Schon ein falsches Zeichen oder ein falscher Handwinkel führt Schüler in die Irre, also wird jede Haltung selbst erprobt.",
+        "opts": [
+          {
+            "t": "Alte Handbuchausgaben abgleichen, um vage Verse durch glasklare Anweisungen zu ersetzen",
+            "stat": "int",
+            "ok": "Lange verworrene Formfolgen finden ihre endgültige Ordnung und werden zum Maßstab für Exerzieroffiziere.",
+            "ko": "Das Abwägen feiner Nuancen klassischer Wendungen macht schon das Umblättern einer einzigen Seite zur Mühe."
+          },
+          {
+            "t": "Linke und rechte Fußspuren sowie punktierte Waffendrehbahnen fein mit einem dünnen Pinsel einzeichnen",
+            "stat": "cra",
+            "ok": "Lebensechte, genaue Diagramme lassen selbst Anfänger den richtigen Stand direkt vom Blatt einnehmen.",
+            "ko": "Ein einziger Klecks feuchter Tusche verdirbt eine Tafel verbundener Formen und erfordert ein neues Blatt."
+          },
+          {
+            "t": "Anweisungen zu eingängigen viersilbigen Rhythmusversen feilen, die Übende in der Bewegung laut aufsagen",
+            "stat": "spe",
+            "ok": "Einprägsame Rhythmusverse helfen Schülern, Folgen aus zwanzig Zügen mühelos auswendig zu lernen.",
+            "ko": "Das Kürzen der Zeilen für den Reim lässt feine Winkelangaben wegfallen und erfordert kurze Randnotizen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma18",
+      "m": "scene",
+      "title": "{a} nach dem Training pflegen und ausbalancieren",
+      "ladder": [
+        "einen abgesplitterten Übungsstab aus Eschenholz",
+        "einen Übungs-Langspeer mit gelockertem Schaftkeil",
+        "einen Kiefern-Übungsbogen mit ausgefranster Hanfsehne",
+        "einen an der Tülle klappernden Dreizackspeer",
+        "einen am Rand dünn gescheuerten Lager-Rattanschild",
+        "einen Infanterie-Dreschflegel mit abgewetzten Lederriemen",
+        "eine an der schweren Schneide stumpfe Exerzierplatz-Glefe",
+        "einen durch feuchte Luft weichen Wasserbüffelhorn-Bogen",
+        "einen vielästigen Bambusspeer mit verbogenen Eisenspitzen",
+        "eine für die Königsmusterung ausgepackte Truhe Erbwaffen"
+      ],
+      "scene": {
+        "setup": "Für einen Krieger sind Waffen Verlängerungen des Körpers, daher muss man {a} einölen und überall dort richten, wo Verzug auftritt. Schon leichte Unwucht beschwört im Kampf Unheil herauf und verlangt sorgsames Prüfen mit den Fingerspitzen.",
+        "opts": [
+          {
+            "t": "Mit Schachtelhalm polieren, Öl auftragen und Keile mit handwerklicher Sorgfalt fest einschlagen",
+            "stat": "cra",
+            "ok": "Satter Griff und haargenaue Balance kehren zurück und lassen jeden Schwung reiner pfeifen.",
+            "ko": "Ein zu tief geschlagener Keil reißt einen Haarspalt entlang der Maserung auf, was Fischleim und Hanfwicklung erfordert."
+          },
+          {
+            "t": "Das Schwinden von Holz und Horn bei Wetterumschwüngen durch Anpassen von Wärmeraumhitze und Lagerung ausgleichen",
+            "stat": "int",
+            "ok": "Straffe Spannkraft hält über die Jahreszeiten hinweg stand und verdoppelt die Lebensdauer der Hallenwaffen.",
+            "ko": "Übereiltes Trocknen versteift die Oberfläche leicht und erfordert zwei zusätzliche Schichten Kamelienöl."
+          },
+          {
+            "t": "Einen festen Liefervertrag mit einem vertrauenswürdigen Schmied und Bogenbauer über erschwingliche Teile schließen",
+            "stat": "biz",
+            "ok": "Reichliche Vorräte an gutem Leim und Eisenbeschlägen setzen selbst die abgenutzte Ausrüstung jüngerer Schüler sauber instand.",
+            "ko": "Steigende Preise für erstklassigen Fischleim und Eichenschäfte erfordern extra Lauferei, um im Budget zu bleiben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma19",
+      "m": "scene",
+      "title": "Berittene Waffenformen mit {a} einüben",
+      "ladder": [
+        "einem einfachen einhändigen Holzstab auf einem Holzpferd",
+        "einem kurzen Hüftsäbel für Links- und Rechtshiebe im Schritt",
+        "einer leichten Reiterlanze zum Stoß aus ruhigem Galopp",
+        "Zwillingsschwertern in wechselnden Zweihandbögen",
+        "einem langen beringten Peitschenflegel am Pferdehals vorbei",
+        "einer schweren Mondsichelglefe gegen Ziele an beiden Flanken",
+        "einem zweihändigen Langsäbel mit Zügeln zwischen den Zähnen",
+        "einem waagerecht eingelegten Vorhut-Langspeer im Sturmangriff",
+        "einem Konterstab für die Wende nach vorgetäuschtem Rückzug",
+        "der dreiteiligen Reiter-Wechselfolge der vierundzwanzig Künste"
+      ],
+      "scene": {
+        "setup": "Auf einem schwankenden Sattel muss die Bahn von {a} auf den Zoll genau bleiben, damit weder Ohr noch Hals des Reittiers Schaden nehmen. Die Unterschenkel pressen sich fest an die Flanken, während der Oberkörper geschmeidig dreht, um Galoppschwucht in jeden Hieb zu lenken.",
+        "opts": [
+          {
+            "t": "Sichere Abstände am Pferdehals vorbei ins Handgelenksgedächtnis einprägen, bis blinde Schwünge sauber vorbeigehen",
+            "stat": "cra",
+            "ok": "Nicht eine einzige Mähnensträhne wird gestreift, während Flankenziele auf beiden Seiten sauber fallen.",
+            "ko": "Übergroße Vorsicht treibt den Schwungbogen zu weit nach außen und bremst rasche Links-Rechts-Wechsel."
+          },
+          {
+            "t": "Galoppschwung beim Aufprall direkt in die Waffenspitze leiten und mit der Trägheit zurück in die Ausgangslage schwingen",
+            "stat": "tac",
+            "ok": "Du entfesselst ein Vielfaches der Schlagkraft eines Fußsoldaten, ohne das Handgelenk im Mindesten zu belasten.",
+            "ko": "Der Hieb dringt zu tief ein; der Schwung reißt heftig an der Waffe und entwindet dir fast den Griff."
+          },
+          {
+            "t": "Den Oberkörper mit eiserner Rumpfkraft aufrecht halten, selbst wenn schwerer Stahl zur Seite zieht",
+            "stat": "str",
+            "ok": "Du schwingst den schweren Stahl einhändig und sitzt kerzengerade im Sattel, was ringsum Bewunderung weckt.",
+            "ko": "Nach einem weiten Rechtshieb reißt du deinen Schwerpunkt zurück, sodass das Steigbügelleder unter der Last ächzt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma20",
+      "m": "scene",
+      "title": "Polobälle auf {a} sauber ins Tor schlagen",
+      "ladder": [
+        "dem Fuß-Übungsplatz hinter der Kampfhalle",
+        "einem kleinen Sandplatz mit kurzem Bretttor",
+        "einer unebenen Gras-Kurvenbahn",
+        "einer weiten, windigen Flusskoppel",
+        "einem Freundschaftsfeld der Bezirkshalle",
+        "einem Drei-gegen-Drei-Feld der Garnisonsreiterei",
+        "der offiziellen Auswahlbahn des Trainingsinstituts",
+        "einem schlammigen Exerzierfeld nach dem Regen",
+        "dem Meisterschaftsrasen der Fünf Militärkommandos",
+        "dem königlichen Poloplatz bei Chundangdae"
+      ],
+      "scene": {
+        "setup": "Du schöpfst den roten Holzball mit der Löffelspitze eines langen Poloschlägers und musst ihn auf {a} sauber zwischen die schmalen Torpfosten jagen. Handgelenktechnik und Reitkunst stehen zugleich auf dem Prüfstand, sodass Auge und Hand wie eins wirken müssen.",
+        "opts": [
+          {
+            "t": "Den Ball in der Schlägerkelle sicher im vollen Galopp führen und punktgenau ins Ziel schlenzen",
+            "stat": "cra",
+            "ok": "Wie angeklebt folgt der Ball dem Schlägerkopf und zischt auf schnurgerader Bahn mitten durchs Tor.",
+            "ko": "Ein loser Kiesel lässt den Schlägerkopf aufspringen, sodass der Ball seitwärts wegrollt und du nachsetzen musst."
+          },
+          {
+            "t": "Die Reitbahn des Gegners früh lesen, den Ball ins freie Feld tippen und ihm den Weg abschneiden",
+            "stat": "tac",
+            "ok": "Dein kluges Raumspiel lässt die Verteidiger ins Leere schlagen, während schon die Treffertrommel dröhnt.",
+            "ko": "Der Vorstoß ins freie Feld gerät etwas zu kräftig, sodass du den Ball gerade noch an der Auslinie abfängst."
+          },
+          {
+            "t": "Im Schultergedränge felsenfest im Sattel bleiben und einen wuchtigen Fernschlag abfeuern",
+            "stat": "str",
+            "ok": "Pfeilschnell saust der rote Ball glatt durch das Tor und löst donnernden Jubel aus.",
+            "ko": "Ein voller Wuchtschlag knallt frontal gegen den Torpfosten und prallt unter dem Stöhnen der Menge ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma21",
+      "m": "scene",
+      "title": "Verbundene Waffenformationen mit {a} einüben",
+      "ladder": [
+        "einer fünfköpfigen Neulingsgruppe der Kampfhalle",
+        "einem Zweiergespann aus Schildträger und Pikenier",
+        "einem Sechsertrupp hinter einem Zweigspeer",
+        "einer Zwölfermiliz in Mandarin-Enten-Formation",
+        "einer Abwehrreihe aus Langpiken und Dreizacken",
+        "einer Bergfestungswache samt Kriegermönchen",
+        "einer dreißig Mann starken Vorhut des Provinzlagers",
+        "einem Hundert-Mann-Karree des Hauptstadtkommandos",
+        "dem Wallschutztrupp der Hwaseong-Außengarnison",
+        "der gemeinsamen Vorhut der Fünf Kommandos zur Königsparade"
+      ],
+      "scene": {
+        "setup": "Wie glänzend das Geschick eines Einzelnen auch sein mag, auf dem Schlachtfeld verlangt das Überleben von {a}, wie ein einziger Körper vorzurücken und zurückzuweichen. Hunderte Wiederholungen stimmen jeden Schritt auf Trommeln und Flaggen ab, damit die Speerspitzen vorschnellen, sobald sich die Schilde teilen.",
+        "opts": [
+          {
+            "t": "Gong-, Trommel- und Bannersignale klar und simpel halten, damit Formationen im Getümmel sofort wechseln",
+            "stat": "tac",
+            "ok": "Auf einen Trommelschlag teilt sich der Schildwall und lange Piken starren wie Igelstacheln hervor.",
+            "ko": "Ein Rekrut im Hinterglied verwechselt die Bannerfarben, sodass Schäfte klirren, ehe sich die Reihen neu ordnen."
+          },
+          {
+            "t": "Mit dröhnenden Taktkommandos vorangehen und müde Soldaten zu fester Kameradschaft zusammenschweißen",
+            "stat": "cha",
+            "ok": "Unbeirrbares Vertrauen schmiedet die Soldaten Rücken an Rücken zu einer eisernen Mauer, die kein Ansturm erschüttert.",
+            "ko": "Übereifrige Männer der ersten Reihe preschen einen halben Schritt vor, sodass du kurz zum Ausrichten anhalten musst."
+          },
+          {
+            "t": "Waffenreichweiten und tote Winkel genau berechnen, um Schrittabstände ohne jede Lücke festzulegen",
+            "stat": "int",
+            "ok": "Kurze Klingen und lange Stangen greifen wie Zahnräder ineinander und bilden eine lückenlose Schlachtordnung.",
+            "ko": "Einheitliche Schrittlängen beißen sich mit Körpergröße und Armlänge, bis Feinabstimmung jedes Glied passend macht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma22",
+      "m": "scene",
+      "title": "Speerspitzen allein nach Gespür in {a} parieren",
+      "ladder": [
+        "einem kerzenlosen Holz-Übungsraum",
+        "einem Übungshof mit schwarzer Augenbinde",
+        "einem mondlichtundurchlässigen Bambusdickicht",
+        "einer nächtlichen, über Steine tosenden Stromschnelle",
+        "einem dicht nebelverhangenen Festungsturm bei Tagesanbruch",
+        "einem ziegelgedeckten Traufgang im prasselnden Regen",
+        "einem in dichten Rauch gehüllten Lager-Übungshof",
+        "einem stockfinsteren Ausfalltor ohne Fackeln",
+        "einer mondlosen Bergzitadelle im heulenden Kiefernwind",
+        "einem abgedunkelten Übungssaal, umringt von vier Meistern"
+      ],
+      "scene": {
+        "setup": "Sich vom Augenlicht zu lösen verhindert Panik bei Nachtüberfällen, weshalb du nur mit einem Holzstab bewaffnet in {a} stehst. Ein flüsterleises Luftschneiden und das Beben von Schritten müssen dir jeden nahenden Stoß verraten.",
+        "opts": [
+          {
+            "t": "Den Atem dämpfen und Gehör sowie Hautgespür schärfen, um jeden Luftzug genau zu erfassen",
+            "stat": "int",
+            "ok": "Vier unsichtbare Überfälle wehrst du wie am helllichten Tag ab und versetzt die Meister in Staunen.",
+            "ko": "Du verwechselst ein Nebengeräusch mit einem Schritt und schlägst einmal voreilig ins Leere."
+          },
+          {
+            "t": "Einen halben Schritt zur gespürten Bewegung ausweichen und mit kreisendem Stab Schutzraum schaffen",
+            "stat": "tac",
+            "ok": "Fließende Kreisparaden lenken gerade Stöße harmlos ab und verraten dir punktgenau das Handgelenk des Angreifers.",
+            "ko": "Beim Zurückweichen stößt du an eine Säulenecke und rettest dich mit einer schnellen Seitwärtsrolle."
+          },
+          {
+            "t": "Sobald Holz auf Holz streift, mit blitzschnellem Handgelenk am gegnerischen Schaft kleben bleiben",
+            "stat": "cra",
+            "ok": "Bei der leisesten Berührung klebst du wie ein Blutegel am Gegnerstab und erstickst jede Folgeattacke.",
+            "ko": "Da du dich ganz auf den Schaftkontakt konzentrierst, trifft dich ein zeitgleicher Gegenschlag an der Schulter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma23",
+      "m": "scene",
+      "title": "Zum Stählen von Sehnen und Knochen {a} sauber stemmen",
+      "ladder": [
+        "einen runden 50-Katti-Felsblock am Hallenbrunnen",
+        "einen glatten 70-Katti-Flussstein im Hof",
+        "einen 100-Katti-Granitquader vor der Militärhalle",
+        "einen bemoosten 120-Katti-Blaustein am Schießplatz",
+        "einen gekerbten 150-Katti-Sandstein am Lagertor",
+        "einen 180-Katti-Prüfstein für Offiziersanwärter",
+        "einen 200-Katti-Großstein auf dem Prüfungsplatz",
+        "einen 230-Katti-Gusseisendreifuß der Hauptstadtwache",
+        "einen 260-Katti-Monolithen der Königsgarde-Meister",
+        "den legendären 300-Katti-Stein der Drei Kommandos"
+      ],
+      "scene": {
+        "setup": "Langwaffen in schwerer Rüstung zu führen erfordert eine so starke Rumpfkraft, dass du {a} sauber über die Brust stemmst. Wer nur mit den Armen reißt, verletzt den unteren Rücken; also stemme die Füße in den Boden und ziehe mit angehaltenem Atem in einem Zug hoch.",
+        "opts": [
+          {
+            "t": "Einen donnernden Kampfschrei aus der Körpermitte stoßen und mit explosiver Bein- und Hüftkraft zur Brust heben",
+            "stat": "str",
+            "ok": "Das gewaltige Gewicht steigt glatt auf Schulterhöhe, und die zuschauenden Krieger brechen in Jubel aus.",
+            "ko": "Bis über die Knie klappt es gut, doch am Totpunkt entweicht dir der Atem und du musst vorsichtig absetzen."
+          },
+          {
+            "t": "Die Hände mit Kiefernharz pudern, die ausgewogene Unterseite umfassen und den Knieschwung mitnehmen",
+            "stat": "tac",
+            "ok": "Griffige Hände und ein zackiger Beinimpuls bezwingen eine Last, die weit über deine Statur hinauszugehen scheint.",
+            "ko": "Das kurze Abstützen auf den Knien gerät aus dem Takt, schürft den Hosenstoff und kippt dich nach vorn."
+          },
+          {
+            "t": "Atem und Gelenkwinkel präzise abstimmen, um die gehobene Last mühelos ruhig zu halten",
+            "stat": "int",
+            "ok": "Mit dem gestemmten Stein drei ruhige Schritte vorwärts zu gehen setzt Maßstäbe für die Offiziersprüfung.",
+            "ko": "Zu zögerliches Ausrichten nimmt den ersten Schwung vom Boden, sodass du zweimal nachgreifen musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma24",
+      "m": "scene",
+      "title": "Die orthodoxen 24 Kampfkünste vor {a} vorführen",
+      "ladder": [
+        "Eltern aus dem Viertel, die ihre Söhne anmelden wollen",
+        "konfuzianischen Gelehrten und Dorfältesten",
+        "einem neuen Magistrat und Sechs-Kammer-Schreibern",
+        "Gastlehrern benachbarter Kampfhallen",
+        "einem inspizierenden Provinzgouverneur und Kommandeuren",
+        "versammelten Seeoffizieren im Drei-Provinzen-Hauptquartier",
+        "dem Prüfgremium der Ausbilder der Fünf Militärkommandos",
+        "hohen Kriegsbeamten und dem Trainingskommandanten",
+        "ausländischen Gesandten bei einem Hauptstadtbankett",
+        "dem Königsthron während des Königszuges nach Hwaseong"
+      ],
+      "scene": {
+        "setup": "Die Würde und Disziplin der Joseon-Kampfkunst vor {a} vorzuführen zieht jeden Blick zur Hofmitte. Vom ersten Faustgruß bis zum abschließenden Einholen der Waffe müssen straffe Haltung und kühner Geist Bewunderung gebieten.",
+        "opts": [
+          {
+            "t": "Die Versammlung sofort mit würdevoller Haltung, tadelloser Etikette und einem durchdringenden Ruf bannen",
+            "stat": "cha",
+            "ok": "Strenge, doch edle Haltung lässt selbst waffenunkundige Zivilbeamte applaudierend aufstehen.",
+            "ko": "Die prüfenden Blicke machen deine Eingangsverbeugung steif, ehe sich die Glieder zur Hälfte der Folge lockern."
+          },
+          {
+            "t": "Messerscharfe Waffenkunst vom Stab bis zur Mondsichelglefe zeigen und in regloser Schlussstellung enden",
+            "stat": "cra",
+            "ok": "Formen wie direkt aus den Holzschnitt-Lehrbüchern ernten uneingeschränktes Lob erfahrener Offiziere.",
+            "ko": "Beim Waffenwechsel bleibt ein Ärmel kurz am Heft hängen, sodass du ihn geschickt freischnippen musst."
+          },
+          {
+            "t": "Den Boden mit Stampfen erschüttern und die Luft mit wuchtigen Hieben voller Schlachtkraft zerreißen",
+            "stat": "str",
+            "ok": "Wirbelnder Hofstaub und kühne Wucht fegen über den Platz und bringen dir Belobigung samt Ehrengaben ein.",
+            "ko": "Überbordende Kraft spaltet den Strohzielständer entzwei, sodass die Übung zum Aufräumen kurz stockt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma25",
+      "m": "scene",
+      "title": "Sichere Sparringregeln mit Polsterrüstung in {a} einführen",
+      "ladder": [
+        "einem kleinen Lehmhof, wo die Ortsjugend ficht",
+        "dem Kampfraum einer neuen Privatkampfhalle",
+        "einem lebhaften Waffenhof des Bezirks-Bogenhauses",
+        "einer oft von Prellungen geplagten Garnisonsschule",
+        "einem Prüfhof für Karawanenwächter",
+        "einem Speer-und-Stab-Hof einer Bergfestung",
+        "einer Scheinprüfungsarena des Trainingsinstituts",
+        "einem Rekruten-Übungslager der Hauptstadtwache",
+        "der Kampfhalle der Königsgarde für 24 Künste",
+        "einer Austauscharena des Meistertreffens aller acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Ungeschützte Kämpfe für mehr Echtheit verletzen ständig Talente, weshalb die Trainingsbräuche in {a} Reformen fordern. Dick gesteppte Baumwollrüstungen, Lederhelme und strikte Verbote von Treffern auf Lebenspunkte lassen Krieger ihr Können sicher schulen.",
+        "opts": [
+          {
+            "t": "Mit Baumwolle und Leder gepolsterte Bambuswaffen samt Schutzausrüstung für Gefühl und Sicherheit fertigen",
+            "stat": "cra",
+            "ok": "Die robuste Rüstung fängt volle Schläge sicher ab, sodass alle ohne Furcht kühne Techniken entfesseln.",
+            "ko": "Zu dick gestopfte Baumwolle am ersten Prototyp wirkt klobig, sodass du die Gelenkpartien schlanker schneiderst."
+          },
+          {
+            "t": "Gültige Trefferzonen, Siegpunkte und Regelstrafen in klaren ausgehängten Artikeln festlegen",
+            "stat": "int",
+            "ok": "Faire, geordnete Regeln verbannen hitzigen Streit und wecken regen Eifer für saubere Technik.",
+            "ko": "Streit über gleichzeitige Treffer erfordert einen Zusatz, der zwei Seitenrichter einführt."
+          },
+          {
+            "t": "Heißblütige Kämpfer überzeugen, dass Achtung vor dem Trainingspartner wahre Kampftugend zeigt",
+            "stat": "spe",
+            "ok": "Die Lehre, dass wahre Stärke Kameraden schützt, verankert vor und nach jedem Gang zackige Grüße.",
+            "ko": "Sture Veteranen murren über den stickigen Kopfschutz, bis du sie mit Geduld zum Anschnallen bewegst."
+          }
+        ]
+      }
+    }
+  ]
+}

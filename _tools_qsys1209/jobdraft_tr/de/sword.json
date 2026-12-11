@@ -1,0 +1,868 @@
+{
+  "job": "sword",
+  "name": "Schwertkämpfer",
+  "chapters": [
+    "Neuling mit geschnitztem Holzschwert",
+    "Strohgarben-Schneideschüler",
+    "Säbeltragender Geleitwächter",
+    "Aufstrebende Klinge des Übungsplatzes",
+    "Ehrenhafter Streiter der Nachtpfade",
+    "Meister der Bonguk-Schwertkunst",
+    "Wanderfechter der drei Südprovinzen",
+    "Geladener Schwertlehrer des Bezirksamts",
+    "Verehrter Großmeister der acht Provinzen",
+    "Unvergleichlicher Schwertunsterblicher Joseons"
+  ],
+  "templates": [
+    {
+      "id": "sw01",
+      "m": "scene",
+      "title": "Schnittwinkel beim Hieb auf {a} verfeinern",
+      "ladder": [
+        "ein einzelnes Bündel trockenen Reisstrohs",
+        "eine dicke, wassergetränkte Strohgarbe",
+        "einen einzelnen Stamm grünen Riesenbambus",
+        "einen dreifach gerollten, fest gebundenen Strohpfosten",
+        "eine Strohrolle mit frischem Bambuskern",
+        "drei nebeneinander gesetzte grüne Bambusstämme",
+        "einen in der Luft hängenden, pendelnden Schnurknoten",
+        "ein dünnes, auf Wasser treibendes Weidenblatt",
+        "fünf dicke, in einer Reihe stehende Bambusrohre",
+        "ein einzelnes, im Windhauch schwebendes Blatt Maulbeerpapier"
+      ],
+      "scene": {
+        "setup": "Stellt man {a} mitten im Hof auf, wird der Atem ganz still. Allein mit Armkraft zuzuschlagen verdreht die Klinge und franst den Schnitt aus, weshalb Hüftdrehung und Klingenebene in einer Linie laufen müssen.",
+        "opts": [
+          {
+            "t": "Das Handgelenk eisern ruhig halten und die Klingenfase exakt ausrichten, um in einem Hieb einen spiegelglatten Schnitt zu setzen",
+            "stat": "cra",
+            "ok": "Beinahe lautlos bleibt der Stumpf reglos stehen, während die obere Hälfte sauber abgleitet.",
+            "ko": "Ein leichtes Zucken des Handgelenks am Ende lässt eine äußere Faser ungeschnitten und entlockt ein leises Seufzen."
+          },
+          {
+            "t": "Den Schwerpunkt tief wie Fels verlagern und das ganze Körpergewicht explosionsartig in die Klingenspitze legen",
+            "stat": "str",
+            "ok": "Mit einem tiefen Kampfschrei teilt sich das Ziel sauber entzwei und sendet ein klares, helles Gefühl in den Griff.",
+            "ko": "Übermäßige Schulterspannung verklemmt die Klinge auf halbem Weg und wirft Ständer samt Ziel um."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw02",
+      "m": "scene",
+      "title": "{a} auf dem Wetzstein schärfen und ölen",
+      "ladder": [
+        "einen schartigen Gusseisen-Übungssäbel",
+        "ein altes, leicht angerostetes Seitenschwert",
+        "einen scharfen, einschneidigen Flachstahlsäbel",
+        "eine Faltstahlklinge mit Wolkenmaserung",
+        "ein fein ausgewogenes gerades Zeremonialschwert",
+        "eine Leibwachenklinge mit silbernem Stichblatt",
+        "ein frosthelles Sieben-Sterne-Prunkschwert",
+        "eine hundertfach gehärtete Meisterstahlklinge",
+        "ein von einem General vererbtes Langschwert",
+        "eine vom König verliehene Klinge mit Goldeinlage"
+      ],
+      "scene": {
+        "setup": "Feinen Blaustein und ein sauberes Baumwolltuch auszubreiten leitet die Pflege für {a} ein. Für Schwertkämpfer spiegelt ein Fleck Rost oder Feuchte einen unruhigen Geist wider, also muss die Schneide unter einem dünnen Ölfilm glänzen wie Herbstwasser.",
+        "opts": [
+          {
+            "t": "Vom groben Stein bis zum feinen Abziehstein in gleichbleibendem Winkel gleiten, bis kalter Glanz erwacht",
+            "stat": "cra",
+            "ok": "Eine frostklare Politur kehrt so makellos zurück, dass selbst eine im Stahl gespiegelte Braue scharf steht.",
+            "ko": "Ein winziges Zittern des Winkels auf dem Abziehstein hinterlässt feine Kratzer und erzwingt einen neuen Durchgang."
+          },
+          {
+            "t": "Stahlhärte und jahreszeitliche Feuchte abwägen, um Nelkenöl exakt gegen Rost zu mischen",
+            "stat": "int",
+            "ok": "Ein gleichmäßiger, dezenter Schimmer versiegelt den Stahl, sodass selbst in Monsunfeuchte kein Rostfleck entsteht.",
+            "ko": "Etwas zu viel Öl droht das Scheidenholz zu durchtränken und erfordert mehrfaches Trockenwischen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw03",
+      "m": "scene",
+      "title": "Allein durch Klingenwind {a} löschen",
+      "ladder": [
+        "eine einzelne Bienenwachskerze in einem geschlossenen Raum",
+        "zwei nebeneinanderstehende Tischkerzenleuchter",
+        "eine Tonöllampe mit dickem Docht",
+        "einen drei Schritt entfernten Bronzeleuchter",
+        "vier an den Säulen einer Holzhalle brennende Laternen",
+        "fünf auf einem Geländer gereihte rote Pavillonkerzen",
+        "sieben im Kreis angeordnete kleine Öllampen",
+        "eine Seladonlaterne mit kaum sichtbarer Dochtspitze",
+        "neun unter dem Dachvorsprung hängende Steinlaternen",
+        "zwölf zehn Schritt entfernt in Reihe stehende Kerzen"
+      ],
+      "scene": {
+        "setup": "Ohne dass Stahl je einen Docht berührt, muss bloße durch die Luft getriebene Klingenwucht {a} löschen. Schon das kleinste Wackeln beim Hieb lässt die Flamme nur tanzen, ohne zu erlöschen.",
+        "opts": [
+          {
+            "t": "Leere Luft mit plötzlicher Explosivkraft verdichten, um einen messerscharfen Windstrahl genau vorauszuschießen",
+            "stat": "str",
+            "ok": "Mit einem scharfen Pfeifen, das die Luft zerreißt, erlischt die Flamme sofort und ein gerader Rauchfaden steigt auf.",
+            "ko": "Allzu wilder Elan wirft Ständer samt Flamme um und verspritzt geschmolzenes Wachs über die Dielen."
+          },
+          {
+            "t": "Zieh- und Rückführbogen ohne ein Haar Abweichung zügeln, um das Licht lautlos zum Schweigen zu bringen",
+            "stat": "cra",
+            "ok": "Dunkelheit fällt ein, noch bevor der Zug zu sehen ist, und lässt eine unheimlich präzise Meisterschaft kosten.",
+            "ko": "Die Fixierung auf das Rückzugstempo verkürzt den Stoß um einen halben Zoll und lässt die letzte Glut weiterflackern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw04",
+      "m": "scene",
+      "title": "Im Holzschwertkampf gegen {a} antreten",
+      "ladder": [
+        "einen steifschultrigen jüngeren Schulbruder",
+        "einen leichtfüßigen Schüler der Nachbarhalle",
+        "einen stimmgewaltigen Marktgeleit-Krieger",
+        "einen weitgereisten Experten für unorthodoxe Stöße",
+        "einen lückenlos deckenden Garnisonsoffizier",
+        "einen jungen Fechter mit wechselnden Zweihandhieben",
+        "einen erfahrenen Ausbilder im Ruhestand auf Schwachstellensuche",
+        "einen ungeschlagenen Schnellklingen-Sieger des Südens",
+        "einen in tiefer Schwertlehre bewanderten Einsiedlermeister",
+        "einen in allen acht Provinzen verehrten Großmeister"
+      ],
+      "scene": {
+        "setup": "Über den Hof hinweg Birkenholzgriffe zu fassen beginnt mit einem respektvollen Faustgruß an {a}. Selbst stumpfes Hartholz bricht bei Unachtsamkeit Knochen und verlangt harte Gefechte in strenger Höflichkeit.",
+        "opts": [
+          {
+            "t": "Beim Ausholen eines weiten Hiebs einen halben Schritt ausweichen und das äußere Handgelenk zackig antippen, um den Schwung zu brechen",
+            "stat": "tac",
+            "ok": "Überrumpelt lässt der Gegner den Holzgriff fallen und verneigt sich tief in sauberer Niederlage.",
+            "ko": "Eine Finte mitten im Schwung zieht den Schlag früh zurück, sodass der eigene Hieb ins Leere geht und die Distanz neu gesucht wird."
+          },
+          {
+            "t": "Bei Mittellinien-Kollisionen keinen Fußbreit weichen und die Deckung mit wuchtigen Folgeschlägen brechen",
+            "stat": "str",
+            "ok": "Nach flinkem Klacken von Hartholz taumelt der Gegner drei Schritte zurück und entscheidet den Kampf.",
+            "ko": "Kraft gegen Kraft lässt beide Handflächen kribbelnd taub werden und endet in einem lachenden Unentschieden bei Getränken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw05",
+      "m": "scene",
+      "title": "Bonguk-Schwertkunst durch {a} einüben",
+      "ladder": [
+        "die grundlegende Erd-Klinge-Feindblick-Haltung",
+        "die tief fegende Vorstoß-Hieb-Haltung",
+        "die himmelweisende Rechts-Innenfeger-Haltung",
+        "die schräg parierende Linksflügel-Schlag-Haltung",
+        "die wirbelnde Rückendeckung der Rechtswehr-Haltung",
+        "die schwalbenspringende Weißaffe-verlässt-Höhle-Haltung",
+        "die rundum schützende Goldhahn-Einbein-Haltung",
+        "die blitzschnell vorstoßende Tiger-im-Wald-Haltung",
+        "die verbundene Angriffs- und Abwehrfolge Zum-Himmel-Zeigen",
+        "den höchsten Fluss des Geradschwerts durch alle vierundzwanzig Haltungen"
+      ],
+      "scene": {
+        "setup": "Mit aufgeschlagenem Kampfbuch werden die fließenden Übergänge für {a} tausendfach wiederholt. Prunkvolle Formen bloß nachzuahmen taugt im Ernstfall nichts, wenn Fußstellung und Blick nicht dem wahren Prinzip gehorchen.",
+        "opts": [
+          {
+            "t": "Jeden Buchvers durchdenken, um zu begreifen, warum Rückzug und Parade exakt in diesem Winkel treffen",
+            "stat": "int",
+            "ok": "Einst rätselhafte Drehschritte entpuppen sich klar als kreisförmige Schutzlinien gegen mehrseitige Angriffe.",
+            "ko": "Überladene Gedanken verheddern die Schritte mitten in der Drehung und erzwingen eine Pause zum Durchatmen."
+          },
+          {
+            "t": "Atem und Schrittarbeit nahtlos von ruhiger Haltung bis zu blitzschnellen Wechseln verknüpfen",
+            "stat": "cra",
+            "ok": "Alle vierundzwanzig Bewegungen fließen wie ein einziger Strom, während Saum und Ärmel klar im Wind singen.",
+            "ko": "Eine Landung einen halben Zoll neben dem Zentrum erfordert, jeden Schritt geduldig von Haltung eins an zu wiederholen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw06",
+      "m": "scene",
+      "title": "{a} sicher über dunkle Nachtpfade geleiten",
+      "ladder": [
+        "einen mit Markteinnahmen heimkehrenden Seidenhändler",
+        "einen Arzt samt Sohn auf nächtlicher Kräutersuche über den Pass",
+        "einen Trupp mit Brautgeschenk-Truhen über dem Bergkamm",
+        "eine Gelehrtensänfte mit einer betagten Mutter auf dem Heimweg",
+        "einen Ochsenkarren mit Hilfsgetreide für Bergdörfer",
+        "einen eiligen Kurier nach Hanyang mit versiegelten Depeschen",
+        "einen Händlerzug aus Kaesong mit Silbertruhen",
+        "einen verdeckten Trupp mit einem zu Unrecht angeklagten Zeugen",
+        "einen königlichen Geheiminspektor auf Grenzinspektion",
+        "ein Sondergesandten-Kommando mit geheimem Erlass"
+      ],
+      "scene": {
+        "setup": "Wolken verschlucken selbst das Mondlicht am Bergpass, während man im Gleichschritt {a} beschützt. Hinter dem Gebüsch rascheln Wegelagerer und fordern eine furchteinflößende Haltung, die ohne Blutvergießen abschreckt.",
+        "opts": [
+          {
+            "t": "Das Stichblatt mit dem Daumen kalt klickend lösen und Banditen mit strengem Ruf erstarren lassen",
+            "stat": "cha",
+            "ok": "Schleichende Schatten in der Dunkelheit spüren einen furchteinflößenden Meister und gleiten lautlos in die Bäume zurück.",
+            "ko": "Die Banditen fliehen beim Gebrüll, doch erschrockene Fahrgäste in der Sänfte brauchen Schlucke Wasser zur Beruhigung."
+          },
+          {
+            "t": "Reisende sicher an Felsdeckung postieren und Steine zielsicher ins Hinterhalt-Gebüsch werfen, um ihren Mut zu brechen",
+            "stat": "tac",
+            "ok": "Als jedes Versteck enttarnt ist, stiebt die Bande kopflos davon und gibt den Pass frei.",
+            "ko": "Ein laut aus dem Gebüsch auffliegender Fasan löst Fehlalarm aus und hält die Nerven bis zum Kamm gespannt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw07",
+      "m": "scene",
+      "title": "Restaurierung einer beschädigten alten Klinge bei {a} beauftragen",
+      "ladder": [
+        "einer alten Hintergassen-Schmiede hinter dem Markt",
+        "einer Bachschmiede mit duftender Kiefernholzkohle",
+        "einem Gebirgs-Blasebalgmeister beim Eisensand-Sieben",
+        "einem für Säbelhärtung berühmten Bezirksschmied",
+        "einem von Südkriegern aufgesuchten Meisterschmied",
+        "einem einsiedlerischen Eisenmeister des Wellenschmiedens",
+        "einem Hauptquartier-Schmiedemeister für Garnisonssäbel",
+        "einer Familienschmiede in dritter Generation für Prunkschwerter",
+        "einem führenden Hofschmied des Königlichen Zeughauses",
+        "einem legendären Meisterschmied für unvergleichliches Meteoreisen"
+      ],
+      "scene": {
+        "setup": "Ein im gerechten Kampf schartiges und verbogenes Schwert in Tuch gehüllt über die Schwelle von {a} zu tragen ist eine feierliche Bitte. Nur wenn ein eisenkundiger Schmied und der Klingenführer denselben Geist teilen, kann kalter Stahl neu erwachen.",
+        "opts": [
+          {
+            "t": "Erlesene Eichenholzkohle und veredelte Eisenluppen persönlich samt großzügigem Lohn und Höflichkeit beschaffen",
+            "stat": "biz",
+            "ok": "Umgestimmt entfacht der anspruchsvolle Meister eine frische Esse und schmiedet eine stabilere Schneide als zuvor.",
+            "ko": "Verärgert über Unreinheiten in der gebrachten Eisenluppe lehnt der Schmied sie ab, bis feineres Material gefunden ist."
+          },
+          {
+            "t": "Bevorzugten Schwerpunkt und Grifflänge genau erläutern, damit Angel und Parier exakt zur Armlänge passen",
+            "stat": "cra",
+            "ok": "Angel und Stichblatt sind perfekt ausgewogen und schmiegen sich leicht wie ein Teil des eigenen Arms in die Hand.",
+            "ko": "Zu kleinliche Sonderwünsche kränken den Stolz des Schmieds, sodass eine Einigung erst nach drei Tagen zustande kommt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw08",
+      "m": "scene",
+      "title": "Die Runde bei {a} mit einem Schwerttanz verzaubern",
+      "ladder": [
+        "einem Dano-Hoffest unter Mitschülern",
+        "einem Treffen am Bogenpavillon der Kreiskrieger",
+        "einem Erntefest unter dem Dorfginkgo",
+        "einem Gartenbankett zum sechzigsten Geburtstag eines Altgenerals",
+        "einem Empfang im Kreisamt für den neuen Magistrat",
+        "einem Flusspavillon voller Dichter und Edelleute",
+        "einem Paradeplatz der Garnison vor dem Kommandeur",
+        "einem großen Friedensbankett im Gouverneurssaal",
+        "einem Staatsbankett im Mohwagwan für fremde Gesandte",
+        "einem Hofbankett vor dem König im Gyeonghoeru-Pavillon"
+      ],
+      "scene": {
+        "setup": "In die Mitte von {a} zu treten, während Zithersaiten und Trommelschläge anschwellen, gebietet sofortige Stille. Zwei Stahlklingen müssen in silbernen Bögen sowohl kriegerische Ehre als auch erlesene Anmut vereinen, um allen den Atem zu rauben.",
+        "opts": [
+          {
+            "t": "Verbinde scharfe Sprungdrehungen mit fließenden Ärmelschwüngen, um jeden Blick im Saal zu fesseln",
+            "stat": "cha",
+            "ok": "Kaum klickt die Klinge beim letzten Wegstecken ein, brechen die stillen Reihen in donnernden Jubel und Beifall aus.",
+            "ko": "Schwungvolle weite Drehungen lassen die Lampenflammen bedrohlich flackern und sorgen für ein knappes Finale."
+          },
+          {
+            "t": "Bewahre selbst bei rasendem Trommeltakt messerscharfe Haltung, ohne auch nur einen Gewandsaum zu streifen",
+            "stat": "cra",
+            "ok": "Blendende Silberkreise schweben in der Luft, sodass selbst erfahrene Meister vor Staunen auf ihre Knie schlagen.",
+            "ko": "Die Trommler treiben das Tempo um einen halben Schlag schneller an, sodass bei der Schlussverbeugung Schweiß auf der Stirn perlt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw09",
+      "m": "scene",
+      "title": "{a} für geschmeidiges Tragen und Ziehen anpassen",
+      "ladder": [
+        "eine schlichte weiße Scheide aus ausgehöhltem Kiefernholz",
+        "eine ölgehärtete Birkenscheide gegen Feuchtigkeit",
+        "eine mit Hanf umwickelte schwarze Lackscheide",
+        "einen Messing-Gürtelhaken für ruhigen Sitz",
+        "einen rutschfesten Griff mit Rochenleder-Wicklung",
+        "einen Messing-Mundring für lautloses Ziehen",
+        "eine dicht geflochtene Seiden-Quastenschnur",
+        "eine rote Prunkscheide mit Perlmuttwolken-Intarsie",
+        "einen Doppelriemen-Gürtel für Ross und Fußmarsch",
+        "eine vergoldete Zeremonial-Oberscheide nach Hofprotokoll"
+      ],
+      "scene": {
+        "setup": "Wie scharf die Schneide auch sein mag: Sitzt die Montierung schlecht, klemmt sie im Ernstfall oder löst sich ungewollt. Passt man {a} an den Fugen genau an, schmiegt sich alles wie ein Teil des eigenen Körpers an die Hüfte.",
+        "opts": [
+          {
+            "t": "Schabe die innere Holzmaserung fein mit einem Hohleisen aus, damit die Klinge glatt gleitet und fest einrastet",
+            "stat": "cra",
+            "ok": "Ein leichter Daumendruck lässt den Stahl lautlos hervorgleiten, doch selbst kopfüber gerüttelt lockert sich nichts.",
+            "ko": "Eine Innenwand gerät einen Hauch zu dünn und klappert leicht, was ein eingeklebter Bambusspan wieder ausgleicht."
+          },
+          {
+            "t": "Knote Tragriemen und Neigungswinkel kampftauglich fest, damit beim Sprinten und Abrollen nichts an der Hüfte schlägt",
+            "stat": "tac",
+            "ok": "Selbst beim Mauersprung und tiefen Abrollen bleibt die Scheide eng an der Hüfte und jederzeit griffbereit.",
+            "ko": "Zu straff gezurrte Riemen drücken beim Hinhocken auf die Rippen, sodass der Knoten etwas lockerer sitzt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw10",
+      "m": "scene",
+      "title": "{a} Schwertetikette und ruhigen Geist beibringen",
+      "ladder": [
+        "einem Nachbarsjungen mit seinem ersten Holzschwert",
+        "einem heißblütigen jungen Militärprüfungs-Anwärter",
+        "einem stolzen, jähzornigen Spross aus reichem Haus",
+        "einem Bauernsohn, der schwache Nachbarn schützen will",
+        "einem standfesten älteren Schüler der Übungshalle",
+        "einem Gastschüler einer anderen Schule auf Ratssuche",
+        "jungen Nachwuchskriegern frisch nach der Vorprüfung",
+        "einer Ausbildungstruppe der Kreiswache",
+        "einem direkten Erben der Schwertlinie",
+        "jungen Meistern der nächsten Generation aus acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Wahre Ritterlichkeit beginnt damit, die Klinge in der Scheide zu halten, noch ehe man sie zu ziehen lernt. Blickt man {a} fest in die Augen, weckt man eine Haltung, die wegen kleinlichem Zorn niemals blankzieht.",
+        "opts": [
+          {
+            "t": "Erzähle von rechtschaffenen Recken früherer Zeiten, warum ein Schwert Leben schützen statt Verderben bringen muss",
+            "stat": "spe",
+            "ok": "Unbesonnene Blicke werden ruhig und klar, begleitet vom ernsten Gelübde, den Griff nur für Schwache zu fassen.",
+            "ko": "Nach einer langen Belehrung windet sich jemand mit eingeschlafenen Beinen in der Ecke und muss zur Buße im Reiterstand ausharren."
+          },
+          {
+            "t": "Wirke wortlos durch reglose Sitzmeditation und ein gestochen scharfes Vorführen des Wegsteckens",
+            "stat": "cha",
+            "ok": "Ehrfürchtig vor der ruhigen, kühlen Würde halten die jüngeren Schüler sogar den Atem an und richten sich auf.",
+            "ko": "Eine zu strenge Ausstrahlung lässt alle vor Ehrfurcht erstarren, bis warmer Tee die Runde wieder löst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw11",
+      "m": "scene",
+      "title": "Blick und Zugtempo beim Zerteilen von {a} schärfen",
+      "ladder": [
+        "einem langsam herabsegelnden breiten Paulownia-Blatt",
+        "einem roten Ahornblatt im leichten Windwirbel",
+        "drei schräg herabflatternden Ginkgoblättern",
+        "fünf Bambusblättern in einer wirbelnden Böe",
+        "einem dicken Regentropfen von der Dachtraufe",
+        "Pflaumenblütenblättern, die von überall her wehen",
+        "drei hochgeworfenen roten Adzukibohnen",
+        "Kiefernnadeln, die schräg durch eine Böe schießen",
+        "Schilfflaum, der wild in einer plötzlichen Böe tanzt",
+        "einem Schwalbenschatten, der blitzschnell vorbeihuscht"
+      ],
+      "scene": {
+        "setup": "Mit den Augen zu folgen kommt zu spät; Windzug und leises Spüren müssen die Bahn vor der Bewegung verraten. Im Einklang mit dem Treiben von {a} gelingen Ziehen und Wegstecken in einem einzigen Atemzug.",
+        "opts": [
+          {
+            "t": "Lies Windrichtung und Flugtempo frühzeitig ab, um den exakten Schnittpunkt vorab zu treffen",
+            "stat": "tac",
+            "ok": "Zwei saubere Hälften landen ordentlich im Staub und bestätigen eine spürbar geschärfte Kampfwahrnehmung.",
+            "ko": "Eine plötzliche Gegenböe drückt die Bahn um einen Zoll ab, sodass das Ziel nur gestreift wird und heil zu Füßen fällt."
+          },
+          {
+            "t": "Löse jede Schulterspannung und bündle alle Kraft im Moment des Zupackens für ein blitzschnelles Ziehen und Schließen",
+            "stat": "cra",
+            "ok": "Ein einziger Blitz zuckt auf, und schon ruht der Stahl wieder eingerastet in der Scheide.",
+            "ko": "Wer nur nach Tempo jagt, schlägt mit dem Klingenrücken gegen den Scheidenmund und muss erst wieder Ruhe finden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw12",
+      "m": "scene",
+      "title": "Die Willkür von {a} mit Klingenflanke und Rücken brechen",
+      "ladder": [
+        "zwei randalierenden Betrunkenen in einer Suppenstube",
+        "Marktschlägern, die einem Alten Standgeld abpressen",
+        "Hafenraufbolden, die Fährgäste ausnehmen",
+        "skrupellosen Wucherern mit Schuldscheinen vor einer Witwe",
+        "herumstreunenden Wegelagerern, die Hausierer berauben",
+        "wandernden Knüppelschlägern, die Reisende bedrohen",
+        "einer üblen Bande, die gezinkte Spielhöllen betreibt",
+        "überheblichen Herrschaftsdienern, die den Ort terrorisieren",
+        "einer bewaffneten Banditenvorhut vor einem Lagerhaus",
+        "berüchtigten Waldräubern, die in den Südkreisen gesucht werden"
+      ],
+      "scene": {
+        "setup": "Während verängstigte Bewohner zurückweichen, ziehst du alle Blicke auf dich, als du ruhig den Weg von {a} verstellst. Wahre Ehre schafft Ordnung statt Blutvergießen und bricht ihren Übermut, ohne je die scharfe Schneide zu wenden.",
+        "opts": [
+          {
+            "t": "Schlage Knüppel und Waffen mit umhüllter Scheide sauber aus den Händen, sodass die Handgelenke vor Taubheit versagen",
+            "stat": "str",
+            "ok": "Dumpfe Schläge lassen Waffen in alle Richtungen klirren, während panische Schläger auf die Knie fallen und um Gnade flehen.",
+            "ko": "Ein Hauch zu viel Wucht lässt einen zerbrochenen Knüppel an einem Wasserkrug schrammen, was eine Entschuldigung und Münzen für die Wirtin kostet."
+          },
+          {
+            "t": "Trenne in einem unsichtbaren Blitz nur das Mantelband des Rädelsführers ab, um ihm jeden Kampfgeist zu rauben",
+            "stat": "tac",
+            "ok": "Als ihre Schärpe fällt, noch bevor ein Ziehen zu sehen war, ergreifen die bleichen Raufbolde kopflos die Flucht.",
+            "ko": "Ein großmäuliger Handlanger stürmt dennoch verspätet los und landet nach einem schnellen Beinfeger im Dreck."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw13",
+      "m": "scene",
+      "title": "Einbeinige Schrittbalance auf {a} trainieren",
+      "ladder": [
+        "zehn im Hof aufgereihten Ziegelsteinen",
+        "tauglatten runden Gartensteinen hinter der Halle",
+        "kniehoch eingeschlagenen Eichenpfählen",
+        "moosigen Trittsteinen über einem reißenden Bach",
+        "einem schaukelnden Holzfloß an einer windigen Fähre",
+        "dicht stehenden schulterhohen Pflaumenblüten-Pfählen",
+        "einer dünn vereisten Brunnenplatte im Winter",
+        "zackigen Küstenfelsen in brechender Brandung",
+        "einem schmalen Einbaumsteg über schnellen Stromschnellen",
+        "einem wolkenumtosten Messergrat auf einem Berggipfel"
+      ],
+      "scene": {
+        "setup": "Die halbe Schwertkunst entspringt dem Stand beider Füße. Auf schmalem, tückischem Grund auf {a} vorzurücken, sich zu drehen und zurückzuweichen verleiht dem Unterkörper einen Stand, den kein Hieb erschüttert.",
+        "opts": [
+          {
+            "t": "Verankere Schenkel und Zehen fest und vollende hundert saubere Hiebe ohne Wanken trotz starkem Schwanken",
+            "stat": "str",
+            "ok": "Die Waden festigen sich wie Eisenpfeiler und halten den Oberkörper aus jedem erdenklichen Winkel ruhig.",
+            "ko": "Bei der neunzigsten Drehung zieht ein leichter Wadenkrampf an, sodass kurz massiert und durchgeatmet werden muss."
+          },
+          {
+            "t": "Löse jede Spannung aus den Fußsohlen, gleite mit dem Schwanken mit und wechsle die Richtung leicht wie Nieselregen",
+            "stat": "tac",
+            "ok": "Die Zehen huschen von Halt zu Halt in einer flinken Beinarbeit, bei der kein Gegner die Reichweite abschätzen kann.",
+            "ko": "Ein allzu federleichter Schritt rutscht vom nassen Rand ab, und nur weit ausgebreitete Arme retten das Gleichgewicht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw14",
+      "m": "scene",
+      "title": "Geheimnisse alter Schwertschriften in {a} entziffern",
+      "ladder": [
+        "einem abgegriffenen Bildband für Grundschritte",
+        "Kampf-Randnotizen eines alten Offiziers",
+        "einer Langsäbel-Abschrift eines Vorfahren aus dem Imjin-Krieg",
+        "einem frühen Holzdruck-Schwertplan des Ausbildungsamts",
+        "einer geheimen Familienschrift einer berühmten Schwertsippe",
+        "einer Reitersäbel-Verschronik der Nordgrenze",
+        "einem kommentierten Admiralschwert-Klassiker aus einer Tempelkammer",
+        "einem Sammelwerk zum Vergleich dreier Schultraditionen",
+        "einem halb zerrissenen Manuskript über das Geist-Schwert",
+        "einer königlichen Meisterausgabe tief aus dem Jangseogak"
+      ],
+      "scene": {
+        "setup": "Im Lampenschein wendet man Seite um Seite von {a} mit großer Sorgfalt. Entschlüsselt man die Rätsel um Atem und Schrittfolge in knappen Versen und Holzschnitten, erweitert sich der Horizont der eigenen Klinge.",
+        "opts": [
+          {
+            "t": "Erschließe fehlende Übergangsbögen zwischen ausgelassenen Tafeln logisch, um verlorene Formen wiederherzustellen",
+            "stat": "int",
+            "ok": "Lange umstrittene Verse zur Hinterhalt-Abwehr offenbaren ihren wahren Sinn und schenken eine neue Trumpftechnik.",
+            "ko": "Zwei wurmzerfressene Zeichen werden verlesen, sodass linker und rechter Fuß vertauscht sind, bis ein genauer Blick den Irrtum aufdeckt."
+          },
+          {
+            "t": "Tritt nach jedem einzelnen Vers in den Hof, führe hundert Probehiebe aus und prüfe alles im eigenen Körpergefühl",
+            "stat": "cra",
+            "ok": "Winkel, die am Schreibtisch sperrig wirken, entfalten im echten Drehschwung eine verheerende Geschmeidigkeit.",
+            "ko": "Langes Üben im Nachttau macht den Ellbogen steif, sodass ein warmer feuchter Umschlag nötig wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw15",
+      "m": "scene",
+      "title": "Echtheit und Stahlmaserung bei {a} prüfen",
+      "ladder": [
+        "einem verrosteten Altsäbel eines Markthändlers",
+        "einem hastig verpfändeten Familienschwert eines verarmten Adeligen",
+        "einer exotischen Langklinge aus einer Hafenschenke",
+        "einem alten Garnisonssäbel aus einer Festungsruine",
+        "einem herkunftslosen Schwert mit bekanntem Schmiedestempel",
+        "einer unter Sammlern begehrten Sieben-Sterne-Klinge",
+        "ein Schlachtschwert aus einem verdienten Ministerhaus",
+        "zwei berühmte Zwillingsklingen, unter denen das Original zu finden ist",
+        "ein mit Gold und Silber verziertes Schwert als angebliche Königsgabe",
+        "ein uraltes unerreichtes Meisterwerk aus legendärem Stahl"
+      ],
+      "scene": {
+        "setup": "Hebt man {a} vom Seidentuch ins Sonnenlicht, zeigt der Stahl sein wahres Wesen. Schmiedewellen und klarer Klang verraten, ob Prunkbeschläge nur weiches Eisen oder echten hundertfach gefalteten Stahl verbergen.",
+        "opts": [
+          {
+            "t": "Kalligrafie der Angel-Inschrift und Wellenmaserung mit alten Schmiedechroniken abgleichen",
+            "stat": "int",
+            "ok": "Unter dem Rost wird echte hundertfache Wolkenmaserung sichtbar und rettet ein verkanntes Meisterstück.",
+            "ko": "Ein raffiniert gefälschter Schmiedestempel sorgt für Zweifel und erfordert genauen Abgleich mit der Kristalllupe."
+          },
+          {
+            "t": "Balance auf der Handfläche prüfen und Klingenrücken leicht antippen, um innere Risse am Nachklang zu hören",
+            "stat": "cra",
+            "ok": "Ein leiser dumpfer Nachhall nach dem klaren Glockenklang entlarvt einen unsichtbaren Haarriss im Inneren.",
+            "ko": "Der Marktlärm übertönt das feine Nachklingen, sodass die Prüfung in ein stilles Hinterzimmer umzieht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw16",
+      "m": "scene",
+      "title": "Blind und nur nach Gespür gegen {a} parieren",
+      "ladder": [
+        "langsame gerade Überkopfhiebe auf einem stillen Hof",
+        "gleichmäßige Seithiebe im Wechsel von links und rechts",
+        "plötzliche Ausfallstöße über eine windige Veranda",
+        "rückwärtige Drehhiebe im Rascheln trockenen Laubs",
+        "vierseitige Kettenhiebe neben einer klappernden Wassermühle",
+        "ungewöhnliche Finten durch prasselnden Platzregen",
+        "einen lautlosen Zangenangriff zweier Partner von vorn und hinten",
+        "einen dreiseitigen Angriff auf dem Tempelhof bei Glockenklang",
+        "einen atemlosen Meisterstreich unter tosenden Wasserfällen",
+        "gleichzeitige Hiebe aus acht Richtungen im dunklen Raum"
+      ],
+      "scene": {
+        "setup": "Mit schwarzem Tuch fest vor den Augen steht man mittendrin bereit, {a} abzuwehren. Um in Nachtnebel oder Finsternis ruhig zu bleiben, muss man Klingenbahnen allein am Luftzug auf bloßer Haut ablesen.",
+        "opts": [
+          {
+            "t": "Auf feine Schritte und schneidende Luft horchen, um jeden Hieb fehlerlos abzuleiten",
+            "stat": "tac",
+            "ok": "Jedes Holzschwert noch geschmeidiger abzuwehren als mit offenen Augen entlockt den Gefährten staunende Rufe.",
+            "ko": "Ein vom Wind bewegter Ast wird für einen Stoß gehalten, was zu einer Luftparade und einem verlegenen Grinsen führt."
+          },
+          {
+            "t": "Atemrhythmus und frühere Muster des Gegners einprägen, um den nächsten Angriffswinkel vorauszuahnen",
+            "stat": "int",
+            "ok": "Das Hartholz steht schon im Weg, ehe sich ein Handgelenk dreht, und erstickt jeden Angriff im Keim.",
+            "ko": "Ein Gegner hält den Atem gegen den Takt an und setzt geschickt einen leichten Treffer an die Schulter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw17",
+      "m": "scene",
+      "title": "Geleitformation und Schwertkunst für {a} lehren",
+      "ladder": [
+        "eine Bergdorf-Wache gegen nächtliche Diebe",
+        "eine Schutztruppe für Händler auf Fernreise",
+        "Hafenlager-Wächter einer Kaufmannsherberge",
+        "einen jungen Schulmeister einer neuen Kampfhalle",
+        "Kreisbüttel, die für den Stadtfrieden sorgen",
+        "Panokseon-Matrosen zum Geleitschutz von Steuerbarken",
+        "Garnisonstruppen im Drill zur Bergfestungswehr",
+        "die persönliche Säbelgarde eines Provinzkommandanten",
+        "eine neue Schwertklasse des Ausbildungsamts",
+        "Eliteschwertkämpfer der Palastwache auf Nachtwache"
+      ],
+      "scene": {
+        "setup": "Als Ausbilder für {a} mit ungleichen Reihen zählt vor allem das Überleben. Streicht man prahlerische Schnörkel zugunsten knapper, standfester Gänge, wächst lebensrettendes Können schnell.",
+        "opts": [
+          {
+            "t": "Auf Fachjargon verzichten und drei glasklare Parade-Konter-Kommandos für alle einüben",
+            "stat": "spe",
+            "ok": "Zuvor verstreute Rufe und Klingenspitzen greifen plötzlich wie ein einziger Krieger präzise ineinander.",
+            "ko": "Übereifriges Brüllen macht die Kehle heiser, sodass ein Gehilfe die Kommandos übernehmen muss."
+          },
+          {
+            "t": "Schüler Rücken an Rücken paaren, um gemeinsame Deckung für tote Winkel einzuprägen",
+            "stat": "tac",
+            "ok": "Schlichtes Einzelkönnen fügt sich zu einem starrenden Abwehrring, den selbst Meister nicht stürmen.",
+            "ko": "Zwei ungeschickte Partner schlagen beim Drehen die Holzschwerter aneinander und brauchen neue Schrittlinien im Sand."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw18",
+      "m": "scene",
+      "title": "Einen brenzligen Klingenkonflikt bei {a} schlichten",
+      "ladder": [
+        "rivalisierenden Hallenschülern im hitzigen Urteilsstreit",
+        "benachbarten Kampfschulen im Streit um ein Aushängeschild",
+        "verwandten Schulen im Zwist wegen abgeworbener Schüler",
+        "zwei Geleittrupps mit der Hand am Griff wegen eines Auftrags",
+        "Nord- und Südschwertklans im Streit um eine alte Rolle",
+        "hitzköpfigen Schülern wegen einer Schmähung ihres Meisters",
+        "zwei einst verbündeten, durch Gerüchte verfeindeten Familien",
+        "zwei führenden Südschulen kurz vor dem Kampf um die Vorherrschaft",
+        "einer verschärften Konfrontation zwischen Truppen und Wanderern",
+        "einer großen Kampfkunst-Versammlung, die acht Provinzen spaltet"
+      ],
+      "scene": {
+        "setup": "Unbewaffnet mitten ins Geschehen bei {a} zu treten, wo beiderseits halb gezogener Stahl blitzt, lässt keinen Fehler zu. Kreuzen sich erst Klingen, schwelen Blutfehden, also muss die Wahrheit ans Licht und beider Würde gewahrt bleiben.",
+        "opts": [
+          {
+            "t": "Die Lügen eines Intriganten Punkt für Punkt entlarven und mit ritterlicher Ehre zum Einstecken der Klingen mahnen",
+            "stat": "spe",
+            "ok": "Zur Wahrheit erwacht, verneigen sich beide Anführer beschämt, legen die Fäuste aneinander und teilen Versöhnungsschalen.",
+            "ko": "Ein hitzköpfiger Jüngling bockt hartnäckig weiter und braucht abseits ein ernstes Wort unter vier Augen."
+          },
+          {
+            "t": "Die Stichblätter beider Vorkämpfer zugleich mit überlegener Ruhe zudrücken und jede Torheit verbieten",
+            "stat": "cha",
+            "ok": "Blanken Zorn mit bloßen Fingerspitzen zu bändigen lässt den Platz in achtungsvoller Einsicht verstummen.",
+            "ko": "Zwei gegnerische Züge zugleich aufzuhalten lässt eine Ärmelnaht leicht reißen, doch ruhige Fassung verbirgt es."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw19",
+      "m": "scene",
+      "title": "Tausendmal Ziehen und Einstecken inmitten {a}",
+      "ladder": [
+        "eines vom Morgenfrost weißen Hinterhofs",
+        "einer von beißenden Böen gepeitschten Flusssandbank",
+        "einer von Platzregen gepeitschten Bambuslichtung",
+        "eisiger Gischt unter einem Bergtempel-Wasserfall",
+        "hüfttiefen reißenden Wassers in einer Stromschnelle",
+        "eines weiten, im Herbstschilf wogenden Flussufers",
+        "eines knietief verschneiten Winter-Kiefernwalds",
+        "eines von hoher Brandung umtosten Ostmeer-Strands",
+        "eines schwindelnden Hochgebirgsgrats über Wolken",
+        "einer sturmumtosten Gletscherebene auf Schneegipfeln"
+      ],
+      "scene": {
+        "setup": "Mit vor Kälte steifen Fingern wiederholt man inmitten {a} lautlos Ziehen und Einstecken ohne Pause. Erst nach neunhundertneunundneunzig Zügen, wenn alle Restspannung weicht, eilt der Hieb dem Gedanken voraus.",
+        "opts": [
+          {
+            "t": "Brennende Müdigkeit in Schulter und Unterarm mit bloßer Willenskraft bis zum tausendsten Zug bezwingen",
+            "stat": "str",
+            "ok": "Als der tausendste Zug einrastet, fühlt sich der ganze Körper erfrischt und von zäher Ausdauer gestählt.",
+            "ko": "Danach zittern die Finger beim Heben der Teeschale, sodass man beidhändig zugreift und herzlich lacht."
+          },
+          {
+            "t": "Ganz im Tastgefühl der gleitenden Klinge aufgehen und mit geschlossenen Augen stets denselben Bogen ziehen",
+            "stat": "cra",
+            "ok": "Tausend Züge legen sich übereinander wie ein einziger Pinselstrich, während Griff und Hand nahtlos verschmelzen.",
+            "ko": "Klamm gefrorene Knöchel streifen einmal schmerzend den Scheidenrand, doch ruhiger Atem bringt die Zahl zu Ende."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw20",
+      "m": "scene",
+      "title": "Wahre Schwertkunst bei {a} zeigen",
+      "ladder": [
+        "einem Holzschwert-Turnier zum Dano-Dorffest",
+        "einem Vier-Jahreszeiten-Freundschaftskampf der Stadt",
+        "einer Auswahlprüfung für Kreiswachen des Magistrats",
+        "einer Herbstschau junger Klingen aus dem Süden",
+        "einem Garnisonswettkampf um den besten Säbelkämpfer",
+        "einem Provinzkampffest im Beisein des Gouverneurs",
+        "der Schwert-Vorprüfung am Hanyang-Ausbildungsamt",
+        "einem großen Turnier berühmter Schulen aus acht Provinzen",
+        "den zweiten Staats-Militärfinals des Kriegsministers",
+        "dem königlichen Palast-Endkampf auf dem Chundangdae"
+      ],
+      "scene": {
+        "setup": "Unter den Blicken aller Zuschauer und Richter bei {a} in die Mitte gerufen, steht nun die Ehre im Rampenlicht. Statt mit schäbigen Tricks nach dem Sieg zu jagen, müssen hart erarbeitete Haltung und reine Schule glänzen.",
+        "opts": [
+          {
+            "t": "Lehrbuchpräzision und echte Kampfschärfe in einer makellosen Form vereinen, die Richter staunen lässt",
+            "stat": "cra",
+            "ok": "Würdevolle Beinarbeit und ein sauberer Schlussstand bringen einhelliges Nicken und Bestnoten vom Podium.",
+            "ko": "Zu stures Festhalten an der Lehrbuchlinie überlässt einem Trickser erst das Tempo, bevor man das Blatt wendet."
+          },
+          {
+            "t": "Den gefürchteten Wirbel des Rivalen ruhig überstehen und den Kampf mit einem sauberen Konter entscheiden",
+            "stat": "tac",
+            "ok": "Die Holzspitze einen Zoll vor der Kehle anzuhalten entlockt Keuchen und lässt die Siegestrommel dröhnen.",
+            "ko": "Vorsichtiges Lauern auf eine sichere Lücke dehnt den Kampf zehrend aus, bis ein Stoß um einen halben Takt siegt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw21",
+      "m": "scene",
+      "title": "Ritterliche Ehre wahren und {a} zurückholen",
+      "ladder": [
+        "die gestohlene Silberhaarnadel eines Waisenpaars",
+        "eine einem alten Bauern erschwindelte Reisfeld-Urkunde",
+        "die gestohlenen Erbbücher eines Dorflehrers",
+        "die lebenslangen Erinnerungsmeißel eines Meisterbildhauers",
+        "eine aus einer Heilstube geraubte Notfall-Kräutertruhe",
+        "den Säbel des gefallenen Gatten einer Kriegerwitwe",
+        "aus einem Bergtempel verschwundene Ritualgefäße",
+        "von Flusspiraten geplünderte Tributseide-Truhen",
+        "eine von einem Mächtigen geraubte Königsurkunden-Schatulle",
+        "ein Hilfskornspeicher-Siegel für die Kreishungersnot"
+      ],
+      "scene": {
+        "setup": "Unfähig, die Tränen der Nachbarn zu übersehen, spürt man {a} bis vor ein Banditenversteck auf. Stahl glänzt am hellsten, wenn er die Tränen der Schwachen trocknet, also gilt es, alles leise und ohne Aufruhr zurückzuholen.",
+        "opts": [
+          {
+            "t": "Bei der Wachablösung lautlos eindringen, die Waffen der Wachen fesseln und das Bündel unversehrt bergen",
+            "stat": "tac",
+            "ok": "Ohne dass jemand verletzt wird, liegt das geborgene Bündel im Morgengrauen still auf der Veranda des Besitzers.",
+            "ko": "Schnatternde Hofgänse auf dem Rückweg lösen eine Verfolgungsjagd über drei Ziegeldächer aus, um die Häscher abzuschütteln."
+          },
+          {
+            "t": "Kühn durchs Haupttor schreiten, krumme Taten tadeln und den Anführer einschüchtern, bis er es beidhändig herausgibt",
+            "stat": "cha",
+            "ok": "Unter eiskaltem Blick und großem Ruf knickt der Rädelsführer ein und überreicht das Paket tief verbeugt.",
+            "ko": "Die Rückgabe klappt reibungslos, doch Marktgerüchte locken dankbare Mengen an, die man kaum bescheiden abwimmeln kann."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw22",
+      "m": "scene",
+      "title": "In die Schwertangel {a} feierlich einmeißeln",
+      "ladder": [
+        "die zwei Zeichen Herzenswacht für den ersten Entschluss",
+        "ein Motto Klarer Wind als Warnung vor blinder Gier",
+        "das Gelöbnis Volkesschutz für schwache Nachbarn",
+        "ein Zeichen Herbstfrost voller unbeugsamer Treue",
+        "den Vers Rechte Klinge gegen dunkle Versuchung",
+        "die Inschrift Stilles Wasser ruhig in jedem Sturm",
+        "den Eid Ohne Scham unnachgiebig gegen Unrecht",
+        "das Leitwort Lebensrettende Pflicht über dem Töten",
+        "den Spruch Edler Geist aufrecht unterm weiten Himmel",
+        "ein Vier-Zeichen-Gebet für Reichsschutz und Volksfrieden"
+      ],
+      "scene": {
+        "setup": "Es bannt Erinnerung in Stahl, {a} im Geiste klar in die Angel einer lebenslangen Klinge zu gravieren. Jeder Schlag von Meißel und Hammer wird zum lebenslangen Gebot tief im Herzen.",
+        "opts": [
+          {
+            "t": "Würdevolle Siegelschrift aus alten Versen der Treue passend zum eigenen Weg auswählen",
+            "stat": "int",
+            "ok": "Edle Schriftzeichen nehmen Gestalt an und wecken bei jedem Blick stille Würde und neuen Mut.",
+            "ko": "Verschnörkelte alte Striche drängen sich auf der schmalen Angel und brauchen drei Vorskizzen."
+          },
+          {
+            "t": "Meißeltiefe und Hammerschläge gleichmäßig führen, um scharfe, mit Silberdraht eingelegte Rillen für die Ewigkeit zu schaffen",
+            "stat": "cra",
+            "ok": "Gleichmäßige, wie Pinselstriche sauber in harten Stahl geschnittene Rillen schimmern sanft, sobald der Silberdraht bündig sitzt.",
+            "ko": "An der dichten Stahlmaserung rutscht der Meißel einmal ab, doch symmetrische Randlinien retten das Muster sauber."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw23",
+      "m": "scene",
+      "title": "Bei Tee mit {a} über Schwertkunst philosophieren",
+      "ladder": [
+        "einem alten Gelehrten der Kalligrafie-Pinselführung",
+        "einem Tuschemaler, der sich ganz Bambushalmen und Blättern widmet",
+        "einem alten Zen-Mönch in Bergmeditation",
+        "einem Einsiedler, der sechs Zithersaiten stimmt",
+        "einem weißhaarigen General im Ruhestand von der Nordgrenze",
+        "einem alten Freund, der das Wesen einer fremden Schule bewahrt",
+        "einem Gelehrtenbeamten, der Kampfschriften mitverfasste",
+        "einem einfachen Weisen fernab weltlicher Fehden",
+        "einem verehrten Altmeister der südlichen Schwertkreise",
+        "einem berühmten Kanzler, gerühmt für Feder wie Schwert"
+      ],
+      "scene": {
+        "setup": "Im nach Kiefern duftenden Pavillon kniet man ordentlich gegenüber von {a}, legt den Stahl beiseite und teilt still Tee. Ruhe und Bewegung in Pinselpausen und Zen-Rätseln zu begreifen verleiht der Klinge Tiefe jenseits bloßer Technik.",
+        "opts": [
+          {
+            "t": "Pinselpausen und musikalische Zäsuren auf den Kampfatem übertragen, um eine lange blockierte Form zu lösen",
+            "stat": "int",
+            "ok": "Lässt man die blinde Gier nach Tempo los, offenbart sich ein ruhiger Zug ganz ohne Blöße.",
+            "ko": "Die tiefsinnigen Gleichnisse entziehen sich dem raschen Verstehen und geben auf dem ganzen Heimweg Stoff zum Grübeln."
+          },
+          {
+            "t": "Zweifel vom ritterlichen Pfad offen teilen und innere Unruhe im aufrichtigen Gespräch abwaschen",
+            "stat": "spe",
+            "ok": "Ein herzlicher Rat löst alte Beklemmung in der Brust und stellt unerschütterlichen Gleichmut wieder her.",
+            "ko": "Ins Gespräch vertieft leeren sich unbemerkt drei Teekannen, bis die Dämmerung zum hastigen Abschied mahnt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw24",
+      "m": "scene",
+      "title": "Sturmschäden an Übungsplätzen und Ständern in {a} beheben",
+      "ladder": [
+        "einem regennassen Lehmhof einer ländlichen Schule",
+        "einer knarrenden Schwertakademie der Kreisstadt",
+        "einer privaten Lehrhalle voller Holzschwertgriffe",
+        "einem Akademie-Hinterhof, wo junge Krieger schwitzen",
+        "einem Exerzierhof des Kreisamts für lokale Wachen",
+        "einem Übungsplatz einer Geleitschutz-Kaserne",
+        "einem Truppenübungsplatz eines Regionalkommandanten",
+        "einer großen südlichen Schwerthalle für Gesamtvorträge",
+        "einer Halle des Ausbildungsinstituts für Offiziersanwärter",
+        "dem Hauptquartier der Königlichen Garde vor Hofvorführungen"
+      ],
+      "scene": {
+        "setup": "Jeden Winkel von {a} nach einem heftigen Sturm abzugehen enthüllt aufgerissenen Boden und gespaltene Holzständer. Schon eine einzige Furche oder ein splitternder Halter gefährdet die Jüngeren, also muss der Übungsplatz selbst wieder tadellos stehen.",
+        "opts": [
+          {
+            "t": "Gespaltene Holzständer mit Schachtelhalm glattschleifen und wackelige Pfosten samt Handschutz fest verstreben",
+            "stat": "cra",
+            "ok": "Auf splitterfreien, glatten Ständern reihen sich die Holzschwerter ordentlich auf und richten auch die Hallendisziplin auf.",
+            "ko": "Beim Ziehen eines krummen Nagels reißt eine Diele, sodass ein neues Kiefernholzbrett bündig gehobelt eingesetzt werden muss."
+          },
+          {
+            "t": "Schichten gerecht aufteilen und Holz sowie Stroh sparsam beschaffen, um die Instandsetzung unter Budget abzuschließen",
+            "stat": "biz",
+            "ok": "Das gesparte Geld reicht für reichlich frische Schnittstrohballen, was alle über die sparsame Pflege erfreut.",
+            "ko": "Das Feilschen beim Holzhändler zieht sich bis in einen Regenschauer hin, sodass der Hof noch einmal gefegt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw25",
+      "m": "scene",
+      "title": "Nächtlichen Überfall von {a} ruhig abwehren",
+      "ladder": [
+        "maskierten Schleichern, die Steine über eine Gassenmauer werfen",
+        "Nachteinbrechern, die lautlos vom Gasthausdach gleiten",
+        "zwei Lauschern, die Dolche durch Papiertüren der Schenke stoßen",
+        "angeheuerten Schlägern im nebligen Schilf der Fähre",
+        "schwarzgekleideten Schergen eines korrupten Lokalherrn",
+        "flinken Nachtklingen rund um die äußeren Tempelquartiere",
+        "privaten Elitewachen auf Jagd nach einem Zeugenwagen",
+        "Schatten-Assassinen auf regennassen Dachziegeln",
+        "Meistern eines Geheimbunds zur Tilgung von Verratsbeweisen",
+        "einem ungeschlagenen, landweit berüchtigten Verfolgertrupp"
+      ],
+      "scene": {
+        "setup": "Mitten im tiefen Mitternachtsschlaf eisige Mordlust zu spüren lässt die Hand zum Heft neben dem Kissen greifen, als man {a} entgegentritt. In Panik Licht zu machen gäbe nur ein leichtes Ziel ab, also müssen Mondlicht und Stahlklang einen Täter lebend fassen, um den Drahtzieher zu entlarven.",
+        "opts": [
+          {
+            "t": "Schattenrisse auf Papiergittern und Schrittabstände lesen, um zuerst die Klinge des Anführers zu fangen und festzusetzen",
+            "stat": "tac",
+            "ok": "Den Anführer blitzschnell zu fesseln erschüttert die übrigen Angreifer so sehr, dass sie die Waffen fallen lassen und sich ergeben.",
+            "ko": "Der Vorkämpfer wird überwältigt, doch Handlanger werfen Rauchbomben und fliehen unter Zurücklassung eines einzigen Hinweises."
+          },
+          {
+            "t": "Mit einer wirbelnden Rundparade aus der Tür stürmen und die Waffen quer über den Hof schleudern",
+            "stat": "str",
+            "ok": "Drei funkensprühende Hiebe schlagen jede Klinge davon und zwingen die Eindringlinge in die Knie.",
+            "ko": "Heftige Schlagabtausche vertreiben den Überfall sauber, doch zersplitterte Türen und Geländer brauchen am Morgen einen Tischler."
+          }
+        ]
+      }
+    }
+  ]
+}

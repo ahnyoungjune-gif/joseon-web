@@ -1,0 +1,1018 @@
+{
+  "job": "housewife",
+  "name": "Maîtresse de maison",
+  "chapters": [
+    "Jeune bru de cuisine",
+    "Jeune épouse de chaumière",
+    "Ménagère de la ruelle",
+    "Ménagère économe du village",
+    "Maîtresse de maison tuilée",
+    "Dame d'intérieur fortunée",
+    "Aînée d'un foyer de notables",
+    "Matrone d'un illustre clan",
+    "Matriarche d'une demeure de la capitale",
+    "Parangon ménager des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "hw01",
+      "m": "scene",
+      "title": "Préparer {a} en un jour faste du Nouvel An",
+      "ladder": [
+        "la sauce soja fraîche en pot verni",
+        "la pâte de soja fermentée de la chaumière",
+        "la sauce soja mère affinée de la ruelle",
+        "la pâte de soja à l'orge du haut village",
+        "la sauce soja claire du pavillon tuilé",
+        "la sauce soja brune de terrasse au soleil",
+        "la sauce secrète d'un manoir de notables",
+        "la sauce soja double héritée du clan",
+        "la sauce au poisson pour table de ministre",
+        "la sauce soja suprême d'un illustre lignage"
+      ],
+      "scene": {
+        "setup": "On brosse les blocs de soja fermentés avant de les plonger en saumure pour fonder la saveur de {a}. Charbon, piments rouges et jujubes flottants écartent le mauvais sort tandis que le juste dosage scelle le goût de la maison.",
+        "opts": [
+          {
+            "t": "Faire flotter un œuf dans la saumure et ajuster le sel selon la coquille émergée",
+            "stat": "int",
+            "ok": "La salinité fut exacte au millimètre, offrant un umami profond sans nulle moisissure.",
+            "ko": "La saumure trop faible laissa un voile blanc se former, obligeant à la faire réduire de nouveau."
+          },
+          {
+            "t": "Glisser vite braises de chêne et piments secs dans la jarre puis tendre la corde sacrée",
+            "stat": "cra",
+            "ok": "Toute mauvaise odeur s'effaça sous un reflet ambré limpide, attirant les éloges des aînés.",
+            "ko": "De la cendre de charbon se dispersa en surface, exigeant de multiples filtrages au tamis fin."
+          },
+          {
+            "t": "Guider calmement les aides en cuisine pour acheminer jarres d'eau et sacs de sel en bon ordre",
+            "stat": "cha",
+            "ok": "Tous œuvrèrent d'un même élan, emplissant avec soin chaque jarre de terre avant le zénith.",
+            "ko": "Des pas contrariés renversèrent la saumure dans la cour, faisant cruellement manquer de sel marin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw02",
+      "m": "scene",
+      "title": "Aérer et lustrer {a} sous un soleil clair",
+      "ladder": [
+        "la petite jarre derrière la cuisine",
+        "les jarres vernissées jumelles sous le mur de terre",
+        "la jarre de pâte pimentée près de la clôture",
+        "les jarres moyennes en grès au bord du potager",
+        "les sept jarres à sauce de la cour est",
+        "les grandes jarres ventrues du perron intérieur",
+        "les jarres au soleil du jardin des notables",
+        "les pots en porcelaine blanche sur la cour dallée",
+        "la terrasse à trois gradins du grand jardin",
+        "les jarres séculaires héritées de la maison mère"
+      ],
+      "scene": {
+        "setup": "Un clair soleil s'étend après l'averse pour baigner {a} d'air vif et de tiédeur. Essuyer les fleurs de sel et éloigner les oiseaux préserve toute la pureté du goût.",
+        "opts": [
+          {
+            "t": "Lustrer poussière et fleur de sel au chiffon de coton sec jusqu'à faire briller l'émail",
+            "stat": "cra",
+            "ok": "La douce lumière baigna la surface brillante comme un miroir, embaumant la cour d'un parfum grillé.",
+            "ko": "Un essuyage hâtif au torchon humide laissa des traces et faillit faire suinter le bord."
+          },
+          {
+            "t": "Observer la course des nuages avant l'averse pour refermer les couvercles au bon moment",
+            "stat": "tac",
+            "ok": "Dès que les nuages noirs s'amassèrent, chaque couvercle tomba net sans laisser passer une goutte.",
+            "ko": "Une giboulée soudaine surprit les jarres ouvertes, imposant de faire bouillir la couche supérieure."
+          },
+          {
+            "t": "Écumer finement la croûte du bord à la spatule de bois pour laisser respirer le ferment",
+            "stat": "int",
+            "ok": "La fermentation étouffée repartit avec entrain, rendant la teinte plus limpide et lustrée.",
+            "ko": "Un raclage trop profond gâcha une pâte précieuse et valut un vif reproche des aînés."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw03",
+      "m": "scene",
+      "title": "Matelasser {a} de coton fin avant le vent froid",
+      "ladder": [
+        "le gilet en coton du benjamin",
+        "le sous-pantalon d'hiver du maître",
+        "une veste de soie pour la belle-mère",
+        "un chaud manteau pour le fils écolier",
+        "les chaussons doublés du foyer intérieur",
+        "un gilet finement piqué pour le vieil aîné",
+        "une couette de naissance pour la belle-sœur",
+        "une tunique de voyage sans manches pour l'héritier",
+        "une veste de banquet en soie pour le vieux ministre",
+        "une sous-veste de cérémonie pour les rites ancestraux"
+      ],
+      "scene": {
+        "setup": "Les premières gelées arrivent ; il faut étaler la ouate de coton fraîchement cardée pour achever de coudre {a}. Un faufilage droit et des rangs réguliers gardent le rembourrage léger et la coupe nette après lavage.",
+        "opts": [
+          {
+            "t": "Tracer des lignes à la règle de bambou et piquer rang par rang à points menus et réguliers",
+            "stat": "cra",
+            "ok": "Les boudins moelleux se gonflèrent également, formant un habit léger contre la bise glaciale.",
+            "ko": "Les yeux las sous la lampe firent dévier les lignes, obligeant à découdre pour refaire le bâti."
+          },
+          {
+            "t": "Alléger le coton aux épaules et aux genoux tout en garnissant bien le dos pour suivre le geste",
+            "stat": "int",
+            "ok": "L'étoffe tomba avec souplesse sans lourdeur, ravissant celui qui la porte par son aisance.",
+            "ko": "Des aisselles trop bourrées raidissaient les bras et suscitèrent des plaintes à l'essayage."
+          },
+          {
+            "t": "Répartir étalage du coton et enfilage entre couturières et servantes pour soutenir l'ardeur",
+            "stat": "cha",
+            "ok": "Une tisane chaude de feuilles de kaki et de doux propos chassèrent la fatigue à temps.",
+            "ko": "Une aide somnolente renversa de l'huile sur un ourlet, déclenchant la chasse à la tache."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw04",
+      "m": "scene",
+      "title": "Lisser {a} aux battoirs de bouleau",
+      "ladder": [
+        "un drap fin en coton amidonné",
+        "la chemise en chanvre de sortie du maître",
+        "une nappe écrue pour la table rituelle",
+        "une housse en ramie pour les hôtes",
+        "la robe blanche du lettré de l'étude",
+        "le tissu de jupe en soie grège de la maîtresse",
+        "les habits de route du jeune candidat aux examens",
+        "la tenue rituelle saisonnière de l'héritier",
+        "une robe d'audience en ramie blanche de ministre",
+        "les atours de gala de l'aîné du grand lignage"
+      ],
+      "scene": {
+        "setup": "Deux personnes s'assoient face à face devant la pierre de granit en plaçant {a} en plis humides entre elles. Une cadence régulière ménage la trame et révèle un doux éclat soyeux.",
+        "opts": [
+          {
+            "t": "Frapper fort au début pour aplanir les plis puis enchaîner de menus coups rapides sur le grain",
+            "stat": "str",
+            "ok": "Les avant-bras endoloris offrirent des plis tranchants et un lustre digne d'une fine soie.",
+            "ko": "Des coups inégaux martelèrent un angle trop fort, effilochant légèrement le bord du tissu."
+          },
+          {
+            "t": "Écouter le battoir d'en face pour accorder chaque temps et accent comme une eau vive",
+            "stat": "tac",
+            "ok": "Un tintement clair et cadencé monta dans la nuit tandis que chaque pli s'effaçait à plat.",
+            "ko": "Un faux rythme fit s'entrechoquer les battoirs, secouant un poignet et stoppant l'ouvrage."
+          },
+          {
+            "t": "Vaporiser de la bouche une fine brume sur les zones sèches tout en retournant le tissu",
+            "stat": "cra",
+            "ok": "L'humidité se répartit sans grumeau d'amidon, offrant un apprêt net mais souple.",
+            "ko": "De grosses gouttes éclaboussèrent l'étoffe en taches d'amidon qu'il fallut sécher et reprendre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw05",
+      "m": "scene",
+      "title": "Tisser serré {a} d'un battement de peigne régulier",
+      "ladder": [
+        "une pièce de gros chanvre domestique",
+        "une toile à torchons en coton pour la parenté",
+        "une ramie d'été légère pour les enfants",
+        "une fine ramie destinée au marché de la ruelle",
+        "une soie lisse pour les coussins du salon",
+        "une ramie blanche ultrafine de trousseau",
+        "un tissu de linceul en soie grège pour un aîné",
+        "une gaze de soie façonnée pour le tribut du clan",
+        "une soie rayée apprêtée pour l'habit de cour",
+        "un brocart de soie impérial au tissage rare"
+      ],
+      "scene": {
+        "setup": "Les fils de chaîne sont tendus un à un tandis que la navette vole de gauche à droite pour tisser {a}. Un seul fil rompu laisse un défaut et un peigne irrégulier déforme la laize.",
+        "opts": [
+          {
+            "t": "Garder pédales et lancers de navette bien cadencés pour tasser chaque fil avec égalité",
+            "stat": "cra",
+            "ok": "Une étoffe d'élite, régulière comme des ailes de cigale, se déroula de l'ensouple sans jour.",
+            "ko": "La navette s'accrocha dans la chaîne et emmêla les fils, laissant des nœuds visibles."
+          },
+          {
+            "t": "Poser des bols d'eau près du métier pour tempérer l'air et garder souples les fibres fines",
+            "stat": "int",
+            "ok": "Une douce moiteur préserva les fils les plus fins intacts du début à la fin de la pièce.",
+            "ko": "Un souffle sec brisa les fils de chaîne en série, bloquant le travail avant la mi-parcours."
+          },
+          {
+            "t": "Tenir ferme sa posture malgré dos et jambes las pour maintenir une tension nette jusqu'au bout",
+            "stat": "str",
+            "ok": "Des coups de peigne sans faille gardèrent les deux lisières droites comme une règle.",
+            "ko": "La fatigue des épaules relâcha les derniers coups de peigne, laissant la fin de pièce lâche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw06",
+      "m": "scene",
+      "title": "Assaisonner et farcir {a} au sel juste",
+      "ladder": [
+        "les choux salés pour la maisonnée",
+        "le kimchi d'eau au radis de l'aïeule",
+        "le kimchi mêlé chou et radis de ruelle",
+        "les choux entiers pour toute la saison froide",
+        "le kimchi bossam enroulé pour les hôtes",
+        "les choux aux fruits de mer de grande maison",
+        "le kimchi blanc doux des rites ancestraux",
+        "le kimchi à l'ormeau saumuré de la maison mère",
+        "le kimchi grenade d'une grande maison de la capitale",
+        "le kimchi d'hiver au soja en tribut d'un grand clan"
+      ],
+      "scene": {
+        "setup": "Les légumes salés et égouttés attendent colle de riz gluant, piment moulu et saumure affinée pour assaisonner {a}. Maîtriser salage et épices garde le croquant frais jusqu'au printemps.",
+        "opts": [
+          {
+            "t": "Doser le sel entre les couches selon l'épaisseur des côtes et l'ordre de garde",
+            "stat": "int",
+            "ok": "Même au cœur de l'hiver, le croquant demeura vif et le bouillon mûrit clair et net.",
+            "ko": "Un salage trop léger fit aigrir la cuvée dès le dégel, la vouant très tôt aux ragoûts."
+          },
+          {
+            "t": "Glisser la farce épicée entre chaque feuille puis envelopper fermement des feuilles externes",
+            "stat": "cra",
+            "ok": "Les saveurs pénétrèrent jusqu'au cœur tandis que le serrage excluait l'air pour aviver la couleur.",
+            "ko": "Des feuilles externes lâches laissèrent fuir la farce dans le jus, rendant les cœurs fades."
+          },
+          {
+            "t": "Partager découpe et mélange entre servantes et voisines pour garder l'entrain bien vif",
+            "stat": "cha",
+            "ok": "Partager du porc bouilli dans la bonne humeur a vite fait fondre la montagne de choux.",
+            "ko": "Chacune dosant la pâte à sa guise, chaque jarre s'est retrouvée différemment salée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw07",
+      "m": "scene",
+      "title": "Trancher et sécher au soleil {a} avant le printemps maigre",
+      "ladder": [
+        "des lanières de courge mûre de l'arrière-cour",
+        "des rondelles de radis gelé venues du champ",
+        "des rubans d'aubergine fendus sous la clôture",
+        "des lanières de gelée de glands de la colline",
+        "des tranches de patate douce sous l'avant-toit",
+        "des rubans de calebasse sur claies de la cour",
+        "des shiitakés et matsutakés tranchés du jardin noble",
+        "des rouleaux de jujube et kaki séché du grenier principal",
+        "des pousses de bambou et tiges de taro d'un grand cellier",
+        "neuf herbes montagnardes séchées pour les réserves du clan"
+      ],
+      "scene": {
+        "setup": "Pour passer le début du printemps sans verdure fraîche, il faut bien sécher {a} dès la récolte d'automne. Une coupe inégale ou la rosée du soir favorise la moisissure et ruine un dur labeur.",
+        "opts": [
+          {
+            "t": "Couper chaque morceau à épaisseur égale et les étaler sans les empiler sur des paniers de bambou",
+            "stat": "cra",
+            "ok": "Séchés à cœur avec une belle couleur, ils ont retrouvé un parfum frais une fois trempés au printemps.",
+            "ko": "Les tranches épaisses sont restées humides dedans et ont moisi en bleu une fois ensachées."
+          },
+          {
+            "t": "Choisir un coin ensoleillé et venteux, puis rentrer chaque panier avant le coucher du soleil",
+            "stat": "tac",
+            "ok": "Épargnées par la rosée du soir, les réserves sont restées sèches et sans insectes toute l'année.",
+            "ko": "Les corvées du souper ont retardé le ramassage après le gel, noircissant les tranches."
+          },
+          {
+            "t": "Répartir les provisions en sacs de papier étiquetés selon les bouches et la durée de la disette",
+            "stat": "biz",
+            "ok": "Un rationnement avisé a garni la table jusqu'à la pousse des jeunes herbes printanières.",
+            "ko": "Tout mettre dans un grand sac a poussé au gaspillage, vidant le cellier dès le printemps."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw08",
+      "m": "scene",
+      "title": "Tenir les clés du cellier et contrôler {a}",
+      "ladder": [
+        "la petite jarre d'orge au coin de la cuisine",
+        "le coffre d'un demi-sac de riz d'une chaumière",
+        "la jarre de céréales mêlées d'une famille de ruelle",
+        "la jarre de riz nouveau d'un paysan aisé",
+        "le hangar à grains de vingt bouches d'une maison en tuiles",
+        "le grenier intérieur de soixante sacs d'un domaine riche",
+        "le dépôt de riz rituel d'un clan lettré",
+        "le magasin des rations de la lignée et des serviteurs",
+        "le grand dépôt de riz nourrissant cent gens d'un ministre",
+        "le grand grenier de trois cents sacs d'une illustre lignée"
+      ],
+      "scene": {
+        "setup": "Le trousseau de clés à la taille, les réserves dans {a} passent sous stricte inspection. Éviter les pertes dues aux souris ou à l'humidité tout en équilibrant rations et repas d'hôtes préserve le foyer.",
+        "opts": [
+          {
+            "t": "Vérifier le registre ligne par ligne et raser chaque mesure à la règle pour stopper les fuites",
+            "stat": "biz",
+            "ok": "Les comptes embrouillés se sont alignés au grain près, laissant d'amples provisions au dépôt.",
+            "ko": "Puiser au jugé a vidé deux sacs de trop bien plus vite que prévu."
+          },
+          {
+            "t": "Mettre de côté une jarre d'épargne d'une cuillerée par repas pour parer aux coups durs",
+            "stat": "int",
+            "ok": "Ces cuillerées ont formé une réserve couvrant imprévus et remèdes sans aucune dette.",
+            "ko": "Trop réduire les bols de riz a fait gronder les valets de ferme et épuisé la maisonnée."
+          },
+          {
+            "t": "Servir des mesures généreuses aux fêtes et grands travaux pour allier discipline et bienveillance",
+            "stat": "cha",
+            "ok": "Même les domestiques ont veillé sur les réserves comme sur les leurs, sans perdre un seul grain.",
+            "ko": "Cadenasser par méfiance a miné le moral de la cour intérieure et ralenti les corvées."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw09",
+      "m": "scene",
+      "title": "Disposer {a} selon l'ordre rituel strict",
+      "ladder": [
+        "la modeste table de riz et soupe en chaumière",
+        "la table de thé ancestral du matin de l'An",
+        "la table d'offrandes funéraire du Jour des Mets Froids",
+        "la table d'offrandes à cinq rangs de la lune d'automne",
+        "l'autel des quatre générations d'une maison en tuiles",
+        "une grande table d'offrandes servie par trois officiants",
+        "la table du banquet rituel saisonnier du clan lettré",
+        "l'autel des tablettes perpétuelles de la maison mère",
+        "la table commémorative d'une noble dame en demeure capitale",
+        "le grand autel perpétuel observé par les lettrés du royaume"
+      ],
+      "scene": {
+        "setup": "À l'approche de l'encens, les offrandes préparées sont posées sur {a} devant le paravent. La moindre erreur dans les rites familiaux ou l'orientation des fruits, viandes séchées et brochettes attire le blâme sévère des anciens du clan.",
+        "opts": [
+          {
+            "t": "Suivre le manuel rituel et le plan de disposition pour aligner chaque rang et point cardinal",
+            "stat": "int",
+            "ok": "Fruits, poissons, viandes, soupes et brochettes étaient impeccables, valant un hochement de l'héritier.",
+            "ko": "L'est et l'ouest ont été inversés entre viande séchée et boisson sucrée, exigeant un échange hâtif."
+          },
+          {
+            "t": "Empiler fruits et pâtisseries au miel sur de hauts piédestaux avec un équilibre impeccable",
+            "stat": "cra",
+            "ok": "Les hautes offrandes sont restées dignes et stables tout au long des prosternations.",
+            "ko": "Poires et jujubes, empilés trop haut, ont chaviré d'un côté à l'entrée de la table."
+          },
+          {
+            "t": "Guider intendants et brus entre la cuisine et la salle d'un simple signe discret des yeux",
+            "stat": "tac",
+            "ok": "Soupe fumante et riz sont arrivés à point sans un bruit de pas, offrant une grâce solennelle.",
+            "ko": "Une servante pressée a trébuché au seuil et renversé du bouillon sur la nappe, retardant le rite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw10",
+      "m": "scene",
+      "title": "Former {a} aux manières de la cour intérieure et au ménage",
+      "ladder": [
+        "une jeune servante nouvellement affectée aux cuisines",
+        "une jeune mariée inexpérimentée du voisinage",
+        "une benjamine espiègle de parents de la ruelle",
+        "une jeune aide d'office non mariée du logis",
+        "une bru aînée entamant sa vie de femme mariée",
+        "la seconde bru d'une branche familiale fortunée",
+        "des demoiselles nobles se préparant au mariage",
+        "la jeune maîtresse héritière entrant dans la maison mère",
+        "les servantes et couturières d'un domaine ministériel",
+        "les brus du clan envoyées par les maisons nobles pour s'instruire"
+      ],
+      "scene": {
+        "setup": "Traditions familiales et saveurs se transmettent de main en main, alors former {a} aux règles du foyer commence aujourd'hui. Trop de dureté effraie et trop de laxisme sape l'ordre : il faut guider avec sagesse.",
+        "opts": [
+          {
+            "t": "Montrer soi-même pas à pas la maîtrise du feu, l'assaisonnement et le soin des plats",
+            "stat": "cha",
+            "ok": "Un enseignement doux mais ferme a vite aiguisé les regards et affermi les jeunes mains.",
+            "ko": "Multiplier les ordres d'un coup a tendu les nerfs et fait choir un plat au sol."
+          },
+          {
+            "t": "Consigner rites saisonniers, étiquette et secrets de sauces dans un livret en hangeul clair",
+            "stat": "int",
+            "ok": "Ces consignes claires ont réduit les erreurs et formé un précieux héritage familial.",
+            "ko": "Un style classique trop ardu a obscurci le sens et causé un fâcheux cafouillage en cuisine."
+          },
+          {
+            "t": "Confier tout un petit couvert, en louant les réussites et corrigeant les défauts avec tact",
+            "stat": "spe",
+            "ok": "La confiance acquise a porté ses fruits, inspirant un zèle matinal spontané sans rappel.",
+            "ko": "Des reproches cinglants en public pour sa maladresse l'ont fait pleurer dans un coin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw11",
+      "m": "scene",
+      "title": "Emballer soigneusement {a} pour la cérémonie d'un voisin",
+      "ladder": [
+        "des algues et du riz blanc pour la jeune mère voisine",
+        "une jarre de bouillie de haricots mungo pour une maison en deuil",
+        "un baquet de gâteaux de riz vapeur pour une fête de ruelle",
+        "un plateau de gâteaux de riz pilé pour un soixantième anniversaire",
+        "des plats en bois de friandises pour la majorité d'un parent",
+        "des coffrets de ginseng au miel pour un ancien du comté souffrant",
+        "des douceurs moulées aux cinq couleurs pour l'école du comté",
+        "des plateaux à neuf cases et viandes à fondue pour des noces alliées",
+        "des beignets tricolores et viandes séchées pour les obsèques d'un ministre",
+        "trente assortiments de gâteaux de riz en boîtes pour les rites du clan"
+      ],
+      "scene": {
+        "setup": "Peine partagée diminue de moitié et joie partagée double, alors il faut préparer et envoyer {a} avec soin. Un baluchon bien noué et de bonnes manières honorent autant l'hôte que le renom du foyer.",
+        "opts": [
+          {
+            "t": "Intercaler aiguilles de pin et papier huilé entre les plats et nouer le tissu avec netteté",
+            "stat": "cra",
+            "ok": "Après un long trajet, chaque mets est arrivé comme fraîchement dressé, touchant fort les hôtes.",
+            "ko": "Un nœud trop lâche a laissé le bouillon tacher le tissu en chemin, écornant la fierté du foyer."
+          },
+          {
+            "t": "Adapter avec tact les présents aux moyens et coutumes de l'autre foyer, sans excès",
+            "stat": "biz",
+            "ok": "Tout le quartier a loué la maîtresse généreuse qui avait su envoyer exactement ce qu'il fallait.",
+            "ko": "Un coffret laqué trop fastueux a éclipsé l'occasion et mis la famille destinataire mal à l'aise."
+          },
+          {
+            "t": "Répéter de chaleureux mots de deuil ou de félicitations avec le messager pour éviter tout impair",
+            "stat": "spe",
+            "ok": "Des salutations sincères et courtoises ont accompagné le don, resserrant l'amitié entre maisons.",
+            "ko": "Le commissionnaire a bredouillé le compliment d'usage, gâchant la moitié de l'attention."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw12",
+      "m": "scene",
+      "title": "Aérer et disposer {a} au frais pour les hôtes de passage",
+      "ladder": [
+        "un matelas de coton au sol pour un oncle en chambre latérale",
+        "une couette de coton piquée pour un passant de la ruelle",
+        "un oreiller de soie pour les aînés maternels en visite",
+        "une literie de soie bleu et pourpre pour les poètes du pavillon",
+        "des coussins de soie au sol pour un ancien du clan au pavillon",
+        "dix parures de literie en soie pour une riche salle d'apparat",
+        "des couettes à canards mandarins pour les hôtes du conseil clanique",
+        "des couettes de soie brodées pour l'inspecteur royal en visite",
+        "des tentures de lit en soie brodée pour les envoyés étrangers",
+        "des couches quatre-saisons pour cent lettrés en visite au logis"
+      ],
+      "scene": {
+        "setup": "Les voyageurs las abrités sous ce toit méritent des cols fraîchement bâtis et des housses nettes sur {a}. Odeurs de renfermé ou plis froissés ternissent la maîtresse, car même une couche révèle le rang du foyer.",
+        "opts": [
+          {
+            "t": "Bien sécher la literie au soleil, battre la poussière et bâtir de nets rebords blancs bien tendus",
+            "stat": "cra",
+            "ok": "Le parfum de soleil et le lin amidonné ont offert à l'hôte un doux sommeil et mille éloges.",
+            "ko": "Des points de bâti trop lâches ont laissé la housse glisser et se froisser avant l'aube."
+          },
+          {
+            "t": "Vérifier chaleur du sol et courants d'air avant de poser de l'eau de riz grillé tiède au chevet",
+            "stat": "tac",
+            "ok": "Cette eau prête au chevet pour apaiser la soif à l'aube a vivement touché le voyageur.",
+            "ko": "Poser le matelas juste sur un conduit surchauffé a fait suer et s'agiter l'hôte toute la nuit."
+          },
+          {
+            "t": "Garnir modérément la taie de pétales de chrysanthème et de cosses de sarrasin pour garder la tête fraîche",
+            "stat": "int",
+            "ok": "Un doux parfum de chrysanthème a effacé la fatigue et éclairé le visage de l'hôte au matin.",
+            "ko": "Trop bourrer les cosses de sarrasin a surélevé l'oreiller et laissé un torticolis."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw13",
+      "m": "scene",
+      "title": "Raccommoder proprement {a} près de la lampe à huile",
+      "ladder": [
+        "les pointes trouées des chausses en coton des enfants",
+        "les genoux élimés du pantalon de travail d'un valet",
+        "les poignets effilochés du manteau du maître",
+        "une couture fendue de la moustiquaire en chanvre",
+        "une boucle de bouton lâche sur une veste d'étude",
+        "un trou brûlé par une étincelle sur un manteau de soie",
+        "des cols décolorés sur les robes de parents âgés",
+        "les bordures de soie effilochées d'un paravent rituel du clan",
+        "le cordon de jade héréditaire d'une tenue de cour ancestrale",
+        "d'anciennes robes de mariée brodées chéries par le grand clan"
+      ],
+      "scene": {
+        "setup": "L'économie attire la fortune, alors la boîte à couture reste ouverte tard dans la nuit pour réparer l'usure sur {a}. Assortir le grain du tissu et la couleur du fil dissimule chaque reprise à la perfection.",
+        "opts": [
+          {
+            "t": "Choisir une chute au tissage et à la teinte identiques dans le ballot et coudre au point de surjet invisible",
+            "stat": "cra",
+            "ok": "Même de près, nul n'a pu déceler la reprise, rendant la pièce aussi impeccable qu'au premier jour.",
+            "ko": "Une teinte de fil légèrement dépareillée a sauté aux yeux une fois exposée en plein jour."
+          },
+          {
+            "t": "Appliquer des pièces de renfort en forme de pétale sur les coins fragiles pour allier solidité et charme",
+            "stat": "int",
+            "ok": "Les pièces décoratives ont masqué l'usure tels des ornements voulus, suscitant l'admiration pour ce goût ingénieux.",
+            "ko": "Un tissu de renfort trop épais a rendu le bord pliant rigide et saillant."
+          },
+          {
+            "t": "Relever la mèche de la lampe et vaincre la torpeur pour terminer avant le chant du coq matinal",
+            "stat": "str",
+            "ok": "Une attention tenace a achevé la réparation avant le départ matinal, permettant à la famille de s'habiller sans souci.",
+            "ko": "La somnolence a fait glisser l'aiguille qui a failli accrocher la fine étoffe, causant une belle frayeur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw14",
+      "m": "scene",
+      "title": "Faire bouillir de l'eau d'acore pour préparer {a} le jour de Dano",
+      "ladder": [
+        "la tresse à ruban d'une jeune fille",
+        "l'eau de toilette et l'armoise de trois enfants de chaumière",
+        "des épingles d'iris teintes au rouge pour épouses de ruelle",
+        "des épingles pourpres de longévité pour servantes du logis",
+        "des bracelets à cinq fils pour petits-enfants de maison à tuiles",
+        "des parures d'angélique pour parentes de la cour intérieure",
+        "des éventails peints et gâteaux d'armoise pour demoiselles nobles",
+        "le tonique au miel et le bain parfumé de la maison aînée",
+        "les tenues de fête pour trente dames d'un grand domaine",
+        "les gâteaux d'armoise et talismans pour cent foyers du clan"
+      ],
+      "scene": {
+        "setup": "En ce festival de la cinquième lune débordant d'énergie yang, infusions parfumées et mets de saison sont apprêtés pour {a}. Suivre les anciennes coutumes chasse chaleur et maladies tout en emplissant chaque recoin d'un arôme pur.",
+        "opts": [
+          {
+            "t": "Mijoter à feu doux feuilles et racines d'acore perlées de rosée pour préparer une eau lustrante pour les cheveux",
+            "stat": "cra",
+            "ok": "Les cheveux brillaient comme de la soie polie et gardaient un frais parfum d'herbes qui ravit toute la maisonnée.",
+            "ko": "Des flammes trop vives ont fait réduire la marmite et troublé le parfum d'herbes, exigeant de l'eau fraîche du puits."
+          },
+          {
+            "t": "Tailler finement des racines d'iris et peindre en rouge des caractères de longévité pour créer des épingles protectrices",
+            "stat": "int",
+            "ok": "Les épingles talismans finement sculptées ont attiré santé et fortune, faisant fleurir les sourires dans la maison.",
+            "ko": "Une taille hâtive sur une racine humide a cassé la pointe, laissant une forme maladroite."
+          },
+          {
+            "t": "Rassembler enfants et serviteurs pour partager les gâteaux de riz à l'armoise et de chaleureux vœux de fête",
+            "stat": "cha",
+            "ok": "Même la plus jeune servante rayonnait avec un ruban neuf, emplissant la cour intérieure d'harmonie.",
+            "ko": "Des mains débordées ont livré les parts des serviteurs tard, laissant des visages déçus aux communs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw15",
+      "m": "scene",
+      "title": "Mijoter des haricots rouges du solstice d'hiver pour {a}",
+      "ladder": [
+        "un petit bol de bouillie devant l'esprit du foyer",
+        "l'eau protectrice de haricots rouges près de la porte en fagots",
+        "la bouillie sucrée aux boulettes de riz pour la ruelle",
+        "la bouillie rituelle de la terrasse aux jarres et du puits",
+        "les bols aux boulettes comptées selon l'âge d'une maison à tuiles",
+        "de grandes jarres de bouillie jusqu'aux communs et étables",
+        "des bols d'offrande pourpres pour un sanctuaire ancestral noble",
+        "la bouillie aux pignons de pin pour les aînés de la maison mère",
+        "la bouillie de secours nourrissant un grand domaine et les mendiants",
+        "des chaudrons de bouillie du solstice pour les gens affamés du comté"
+      ],
+      "scene": {
+        "setup": "Lors de la plus longue nuit d'hiver, les haricots rouges mijotent au chaudron de fonte et les boulettes de riz gluant roulent pour préparer {a}. Remuer sans cesse au fond évite de brûler et révèle un riche éclat grenat.",
+        "opts": [
+          {
+            "t": "Balayer le fond du chaudron d'un mouvement régulier avec la longue spatule en bois malgré les bras endoloris",
+            "stat": "str",
+            "ok": "Une bouillie épaisse et veloutée couleur grenat a cuit sans trace de brûlé, fondant le froid d'hiver à chaque bol.",
+            "ko": "S'éloigner du foyer a laissé attacher le fond, gâtant le bouillon savoureux d'une âcre odeur de brûlé."
+          },
+          {
+            "t": "Pétrir la pâte de riz à l'eau chaude pour façonner des boulettes intactes selon l'âge de chaque membre",
+            "stat": "cra",
+            "ok": "Des sphères blanches comme neige flottaient sur la bouillie pourpre, offrant une texture moelleuse adorée de tous.",
+            "ko": "Une pâte trop ferme s'est fendue en mijotant et a troublé le bouillon."
+          },
+          {
+            "t": "Offrir des bols au sanctuaire et aux murs d'entrée d'abord, puis servir les voisins solitaires avant les autres",
+            "stat": "cha",
+            "ok": "Des rites justes et une généreuse chaleur ont enveloppé tout le quartier d'un réconfort à l'abri du mauvais sort.",
+            "ko": "Un ordre de service confus a renvoyé un voisin matinal bredouille, créant un malaise."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw16",
+      "m": "scene",
+      "title": "Récurer le vert-de-gris sur {a} avec de la poudre de tuile",
+      "ladder": [
+        "les bols à riz et cuillères en laiton des aînés",
+        "une petite cuvette en laiton près de la chambre intérieure",
+        "un service en laiton à sept plats pour invités",
+        "les brûle-encens et chandeliers en laiton des rites",
+        "un brasero en laiton forgé du cabinet extérieur",
+        "un service nuptial en laiton à neuf plats d'un domaine riche",
+        "un réchaud en laiton pour assemblées de clan noble",
+        "tous les vases rituels en laiton du sanctuaire principal",
+        "trente couverts de banquet en laiton forgé",
+        "plus de cent pièces rituelles en laiton d'un grand clan"
+      ],
+      "scene": {
+        "setup": "Des tampons de paille de riz et de la poudre de tuile reposent sur la véranda en bois pour décaper l'humidité sur {a}. Le gravier raye profondément, tandis qu'un frottage tiède laisse revenir les taches.",
+        "opts": [
+          {
+            "t": "Mélanger la poudre de tuile tamisée avec du vinaigre et lustrer en cercles à la paille",
+            "stat": "int",
+            "ok": "Le vert-de-gris tenace a disparu, révélant un éclat doré si chaud qu'il en est éblouissant.",
+            "ko": "La poudre mal tamisée cachait des grains de sable qui ont gravé de fines rayures sur le bol."
+          },
+          {
+            "t": "Rincer à l'eau froide et essuyer aussitôt à sec avec un linge de soie doux",
+            "stat": "str",
+            "ok": "Aucune trace d'eau n'est restée, rehaussant la dignité du foyer sitôt la table dressée.",
+            "ko": "Empiler des bols encore légèrement humides a laissé de sombres cernes d'eau réapparaître au matin."
+          },
+          {
+            "t": "Glisser des feuilles de papier de mûrier entre les pièces empilées et les ranger au fond d'un placard sec",
+            "stat": "cra",
+            "ok": "Le papier sec a écarté l'humidité, préservant le poli intact jusqu'au prochain festin de fête.",
+            "ko": "Empiler le laiton à nu a coincé les rebords l'un dans l'autre, rendant leur séparation pénible."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw17",
+      "m": "scene",
+      "title": "Sécher et garnir d'herbes répulsives {a} après la mousson",
+      "ladder": [
+        "les habits de coton d'un coffre en saule",
+        "les couettes d'hiver du coffre de la chambre",
+        "les jupes de soie de l'armoire en paulownia de la belle-mère",
+        "les manuels et liasses de livres du jeune écolier",
+        "les généalogies et coffrets d'actes du pavillon extérieur",
+        "les rouleaux de soie nuptiale d'un grenier fortuné",
+        "les portraits d'ancêtres et rouleaux d'une maison noble",
+        "les édits royaux et lettres du caveau de la maison aînée",
+        "les robes de cour et boîtes à chapeau d'un ministre",
+        "les classiques anciens et habits de cérémonie du grenier du clan"
+      ],
+      "scene": {
+        "setup": "Les nuages de mousson se sont enfin dissipés sous un franc soleil d'été, lançant l'aération pour {a} encore humides. Une brise ombragée évite la décoloration tandis que les herbes éloignent poissons d'argent et mites.",
+        "opts": [
+          {
+            "t": "Dérouler des nattes de roseau à l'ombre ventilée de l'avant-toit pour chasser l'humidité sans ternir les teintures",
+            "stat": "tac",
+            "ok": "L'odeur de moisi s'est dissipée tandis que les teintes de soie et fibres du papier restaient vives et nettes.",
+            "ko": "L'éclat direct de midi a blanchi la fine teinture avant que quiconque ne s'en aperçoive."
+          },
+          {
+            "t": "Glisser des sachets de soie d'acore, de cnidium et d'angélique séchés entre les plis contre les mites",
+            "stat": "int",
+            "ok": "Un subtil parfum médicinal a imprégné chaque couche, évitant tout trou de mite au fil des saisons.",
+            "ko": "Des sachets d'herbes un peu humides ont failli laisser des auréoles sur la doublure."
+          },
+          {
+            "t": "Brosser l'intérieur des coffres à sec, tapisser de papier de mûrier neuf et suspendre des étiquettes en bois",
+            "stat": "biz",
+            "ok": "Chaque étagère était lisible d'un coup d'œil, permettant de saisir l'essentiel sans tout fouiller.",
+            "ko": "Oublier l'ordre initial a mêlé les coffres et forcé une fouille complète plus tard."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw18",
+      "m": "scene",
+      "title": "Affiner {a} avec un juste équilibre de miel et de malt",
+      "ladder": [
+        "du sirop de prune verte pour les maux de ventre",
+        "un pot de poire au miel contre la toux d'une mère âgée",
+        "une boisson sucrée au riz malté pour rafraîchir la ruelle",
+        "du sirop de cédrat pour les hôtes du pavillon d'étude",
+        "du sirop au gingembre et cannelle contre le froid d'hiver",
+        "des coings confits au miel d'une cour intérieure fortunée",
+        "des jarres de punch au kaki et au riz doux pour fêtes nobles",
+        "du sirop aux cinq saveurs et poire pochée de la maison aînée",
+        "du punch doux au kaki pour les grands banquets de la capitale",
+        "sept sirops médicinaux aux fruits préparés par un clan noble"
+      ],
+      "scene": {
+        "setup": "Sans apothicaire entre ces murs, fruits de saison et malt d'orge servent à préparer {a} pour soulager les maux familiaux. Une seule goutte d'eau ou une chaleur inégale fait lever une mousse acide qui gâte tout.",
+        "opts": [
+          {
+            "t": "Ôter chaque tige avec soin, sécher toute humidité et doser fruits et miel avec exactitude",
+            "stat": "cra",
+            "ok": "L'extrait clair et ambré a mûri sans une bulle d'écume, apaisant aussitôt les maux d'estomac.",
+            "ko": "Une humidité cachée près des tiges a aigri la surface, obligeant à bouillir et refroidir en hâte."
+          },
+          {
+            "t": "Maintenir la chaleur des cendres du brasero jusqu'à ce que les grains de riz flottent après saccharification",
+            "stat": "tac",
+            "ok": "Une douceur profonde et suave est née sans sucre raffiné, vidant les bols des aînés aux enfants.",
+            "ko": "Des braises trop ardentes ont tué la force du malt tôt, laissant une douceur fade."
+          },
+          {
+            "t": "Nouer des étiquettes en papier de mûrier au col de chaque jarre à l'ombre fraîche avec date et remède",
+            "stat": "int",
+            "ok": "À la moindre indigestion ou gorge irritée, la bonne jarre s'ouvrait aussitôt pour soulager.",
+            "ko": "Des jarres sans étiquette ont mêlé vieux et nouveaux lots, faisant ouvrir un pot trop vert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw19",
+      "m": "scene",
+      "title": "Broder {a} au fil de soie fine pour une future mariée",
+      "ladder": [
+        "un étui à cuillère modeste orné de pivoines",
+        "des bourses porte-bonheur pour le jeune marié",
+        "un linge en feuille de lotus pour les dons à la belle-famille",
+        "des bouts d'oreiller aux deux grues pour la chambre nuptiale",
+        "une étoffe à motif d'oie sauvage pour le coffre nuptial",
+        "des couettes aux canards mandarins pour une riche dot",
+        "des coussins brodés de pruniers en fleur pour beaux-parents nobles",
+        "un paravent brodé de phénix pour la petite-fille aînée",
+        "un tissu de soie aux cent bénédictions pour la noce d'un ministre",
+        "des coffres de dot à fleurs et oiseaux pour une noce de sang royal"
+      ],
+      "scene": {
+        "setup": "Priant pour l'abondance et l'harmonie dans la nouvelle vie d'une fille, le tissu se tend sur le métier pour broder {a}. Un fil bien torsadé et des couleurs harmonieuses montrent l'éducation de la mariée à sa belle-famille.",
+        "opts": [
+          {
+            "t": "Diviser et tordre les brins de soie fins comme un cheveu, nuançant ombre et lumière point après point",
+            "stat": "cra",
+            "ok": "Pétales et plumes semblaient prêts à prendre vie, arrachant des cris d'admiration à la belle-mère.",
+            "ko": "Tirer le fil trop fort a fait plisser le fond de soie une fois détaché du métier."
+          },
+          {
+            "t": "Disposer les motifs fastes de fertilité, d'harmonie et de longévité selon les règles de cour",
+            "stat": "int",
+            "ok": "Un symbolisme digne éleva l'ouvrage bien au-delà du simple ornement, valant les louanges de tout le clan.",
+            "ko": "Mêler des motifs incompatibles attira une douce remarque des anciens et obligea à découdre en partie."
+          },
+          {
+            "t": "Asseoir la mariée près du métier pour broder ensemble et transmettre avec douceur la sagesse conjugale",
+            "stat": "cha",
+            "ok": "L'affection maternelle imprégna chaque point, séchant les larmes de la mariée et affermissant son cœur.",
+            "ko": "L'inquiétude vira aux reproches incessants et laissa un lourd silence entre mère et fille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw20",
+      "m": "scene",
+      "title": "Entretenir le conduit du foyer pour garder la chaleur dans {a}",
+      "ladder": [
+        "l'étroite chambrette d'une vieille mère en chaumière",
+        "le sol tiède de la chambre où dort un nouveau-né",
+        "le sol chauffé de trois frères et sœurs d'une ruelle",
+        "le cabinet d'étude chauffé d'un jeune lettré",
+        "la grande salle extérieure abritant de vieux parents",
+        "les conduits hivernaux des communs accueillant les hôtes",
+        "la chambre d'accouchement d'une bru de petite noblesse",
+        "les logis du sanctuaire réservés aux endeuillés du clan",
+        "les conduits glacés de six pavillons d'un domaine de la capitale",
+        "les vingt pièces chauffées du logis intérieur d'une grande maison battue des vents"
+      ],
+      "scene": {
+        "setup": "De rudes rafales du nord secouent les treillis de papier tandis qu'on veille sur les foyers et conduits pour garder la chaleur dans {a} jusqu'à l'aube. Entasser le bois à l'aveugle gaspille le combustible ; guider la flamme et couvrir les braises chasse le froid.",
+        "opts": [
+          {
+            "t": "Racler la suie des conduits, réduire l'évent du foyer et enfouir les braises sous une cendre épaisse",
+            "stat": "tac",
+            "ok": "Même peu de bois garda les pierres du sol doucement tièdes jusqu'à l'aube pour un sommeil paisible.",
+            "ko": "Fermer le foyer trop tôt étouffa les braises et laissa le sol glacé avant le jour."
+          },
+          {
+            "t": "Brûler d'abord des branches de pin sèches pour chauffer vite, puis des bûches de chêne avant la nuit",
+            "stat": "biz",
+            "ok": "La chaleur durable réduisit de moitié le bois d'hiver, prouvant une gestion économe du foyer.",
+            "ko": "Le bois vert humide refoula une fumée âcre dans la pièce et força à grand-ouvrir les fenêtres."
+          },
+          {
+            "t": "Coller des bandes de papier de mûrier sur les fentes et tendre d'épais rideaux contre les courants d'air",
+            "stat": "cra",
+            "ok": "Pas un souffle glacé ne s'infiltra, préservant aînés et enfants des rhumes d'hiver.",
+            "ko": "Les bandes à peine sèches se décollèrent au vent nocturne en claquant bruyamment."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw21",
+      "m": "scene",
+      "title": "Griller sans brûler {a} après lavage",
+      "ladder": [
+        "une mesure de graines de périlla du coin du potager",
+        "deux mesures de sésame nouveau de la cour",
+        "les graines de sésame noir d'une maison de ruelle",
+        "le sésame d'automne pour le sel aux légumes assaisonnés",
+        "le sésame blanc pour l'huile rituelle claire d'une maison à tuiles",
+        "les graines de périlla décortiquées pour confiseries d'un domaine riche",
+        "le sésame triplement lavé pour les mets d'une famille noble",
+        "le sésame nouveau choisi pour les gâteaux au miel du lignage",
+        "cinq boisseaux de sésame à huile pour une grande cour intérieure",
+        "dix sacs de sésame de récolte pour les rites et banquets du clan"
+      ],
+      "scene": {
+        "setup": "Après sept rinçages à l'eau claire au tamis de bambou, le chaudron de fonte chauffe pour griller {a}. Les minuscules graines noircissent à la moindre distraction ou gardent un goût cru si on les retire trop tôt.",
+        "opts": [
+          {
+            "t": "Chasser d'abord l'humidité à feu vif, puis baisser le feu et verser dès que les graines gonflent et éclatent",
+            "stat": "tac",
+            "ok": "Les graines dorèrent sans nulle amertume, embaumant toute la ruelle d'un riche parfum grillé.",
+            "ko": "Retirer le chaudron un peu tard laissa la chaleur de la fonte brûler et rendre amer le fond."
+          },
+          {
+            "t": "Manier sans relâche deux spatules de bois du bord au centre pour chauffer chaque graine également",
+            "stat": "cra",
+            "ok": "Pas un seul grain ne brûla ni ne resta cru, donnant au pressage une huile d'une limpidité pure.",
+            "ko": "Ralentir pour reposer un poignet endolori laissa un côté roussir et noircir."
+          },
+          {
+            "t": "Étaler les graines chaudes en couche fine sur de grands plateaux de bambou avant de sceller en jarres",
+            "stat": "int",
+            "ok": "Sans vapeur piégée, nulle rancissure ne gâta l'huile, préservant l'arôme frais jusqu'en été.",
+            "ko": "Mettre en jarre des graines encore tièdes piégea la buée et colla le fond dans l'humidité."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw22",
+      "m": "scene",
+      "title": "Mijoter doucement {a} pour un aîné affaibli",
+      "ladder": [
+        "un fin gruau de riz blanc pour apaiser un estomac matinal",
+        "une bouillie au sésame noir pour un beau-père sans appétit",
+        "une bouillie au ginkgo pour une vieille mère qui tousse",
+        "un bol de bouillie aux pignons aidant la convalescence",
+        "la bouillie lactée matin et soir d'un patriarche aisé",
+        "une bouillie fortifiante aux entrailles d'ormeau pour un vieux maître",
+        "une bouillie au ginseng et jujubes pour un aïeul de petite noblesse",
+        "un bouillon clair de carassin et bouillie de haricots mungo pour la douairière",
+        "un gruau d'holothurie et pignons pour une noble mère nonagénaire",
+        "des bouillies nourrissantes de banquet honorant les doyens octogénaires du clan"
+      ],
+      "scene": {
+        "setup": "Pour un aîné aux dents et à la digestion fragiles, on moud finement le riz trempé à l'aube pour mijoter {a}. Les grains grossiers irritent la gorge et un feu trop vif noie l'amidon, exigeant un soin filial.",
+        "opts": [
+          {
+            "t": "Moudre finement le grain trempé à la meule, filtrer deux fois au tamis fin et mijoter sur braises douces",
+            "stat": "cra",
+            "ok": "La texture soyeuse et la chaleur savoureuse décidèrent l'aîné réticent à vider tout le bol.",
+            "ko": "Un seul filtrage laissa des grains râpeux qui firent reposer la cuillère à l'aîné trop tôt."
+          },
+          {
+            "t": "Observer le teint de l'aîné et n'accompagner le bol que de mets légers et d'un bouillon vif de radis",
+            "stat": "int",
+            "ok": "La digestion resta légère et l'énergie revint, redonnant bonne mine aux joues âgées.",
+            "ko": "Des accompagnements gras troublèrent l'estomac et firent renvoyer le plateau du soir."
+          },
+          {
+            "t": "Couvrir le bol en laiton brûlant, porter soi-même le plateau et offrir de doux vœux matinaux",
+            "stat": "cha",
+            "ok": "Des paroles affectueuses et une chaleur idéale apaisèrent l'aîné, emplissant la maison de paix.",
+            "ko": "Envoyer une servante seule laissa le bol tiédir dans le couloir et se figer en peau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw23",
+      "m": "scene",
+      "title": "Mouler net au bouleau la pâte au miel pour {a}",
+      "ladder": [
+        "des friandises pressées au soja grillé pour le goûter des enfants",
+        "des douceurs pressées au sésame noir pour une fête en chaumière",
+        "des confiseries dorées au pollen de pin pour les invités de ruelle",
+        "des gâteaux d'amidon pressés pour les cercles de thé du pavillon",
+        "des douceurs florales cinq couleurs pour un grand anniversaire",
+        "des douceurs aux châtaignes et farine grillée pour les saluts nuptiaux",
+        "des douceurs de pollen de pin au chrysanthème pour les rites du thé",
+        "des confiseries cinq couleurs à l'angélique pour les salons de poésie",
+        "des plateaux de confiseries de longévité pour le banquet d'une noble dame",
+        "des douceurs royales à huit couleurs pour les hôtes d'État de la maison mère"
+      ],
+      "scene": {
+        "setup": "De fines poudres sont pétries ferme avec du sirop de riz et du miel afin de façonner {a} pour les hôtes de marque et les rites saisonniers. Des moules en bouleau huilés doivent imprimer net caractères et fleurs de prunier.",
+        "opts": [
+          {
+            "t": "Tamiser la poudre trois fois à travers la soie fine et doser le miel goutte à goutte sans qu'elle colle aux mains",
+            "stat": "cra",
+            "ok": "Chaque trait de longévité et pétale de prunier ressortit net comme un bas-relief, suscitant l'admiration.",
+            "ko": "Trop de miel rendit la pâte collante et brouilla les motifs gravés au démoulage."
+          },
+          {
+            "t": "Alterner pollen de pin jaune, teinte de baies cramoisie et sésame noir en harmonie à cinq couleurs",
+            "stat": "int",
+            "ok": "Des étages harmonieux à cinq couleurs ornèrent le plat sur pied et rehaussèrent la table de thé.",
+            "ko": "Regrouper les teintes sombres côte à côte ternit la finesse des motifs estampés."
+          },
+          {
+            "t": "Réunir jeunes brus et enfants pour huiler les moules et presser les pièces dans la joie",
+            "stat": "cha",
+            "ok": "Les usages s'apprirent et les miettes sucrées se partagèrent gaiement tandis que des centaines de pièces sortaient vite.",
+            "ko": "Un bambin heurta un plat achevé et le renversa, obligeant à repétrir toute une fournée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw24",
+      "m": "scene",
+      "title": "Teindre sans tache {a} en infusions florales claires",
+      "ladder": [
+        "du tissu jaune gardénia pour la veste du Nouvel An d'un enfant",
+        "des mouchoirs rose pâle à la balsamine pour une jeune mariée",
+        "un ruban de cheveux sobre au bois de sappan pour une jeune fille",
+        "de la ramie fraîche bleu indigo pour les couettes d'été du logis",
+        "de la soie or gardénia pour la majorité d'un jeune maître",
+        "de la soie pourpre à la noix de galle pour une riche matrone",
+        "de la soie cramoisie au carthame pour une jupe nuptiale noble",
+        "de l'étoffe bleu jade double teinture pour les rites du sanctuaire",
+        "de la soie de surjupe carthame foncé pour la salle d'un ministre",
+        "les soieries rituelles cinq couleurs à douze bains d'un grand clan"
+      ],
+      "scene": {
+        "setup": "Pétales et racines infusent en cuve pour teindre {a} en vue des tenues de fête et d'apparat. Une lessive de cendre inégale ou un pétrissage irrégulier laisse des traces ou délave dès le premier rinçage.",
+        "opts": [
+          {
+            "t": "Déplier l'étoffe dans la cuve, malaxer sans arrêt et aérer uniformément entre les bains répétés",
+            "stat": "str",
+            "ok": "Une teinte naturelle profonde et lumineuse imprégna chaque fil sans la moindre tache.",
+            "ko": "Reposer ses bras las laissa le tissu plié stagner en cuve, marquant des lignes sombres aux plis."
+          },
+          {
+            "t": "Doser avec précision lessive de cendre et mordant d'alun pour fixer des tons éclatants",
+            "stat": "int",
+            "ok": "Les lavages répétés ne ternirent jamais la teinte ; sa noble sobriété s'affirma au fil des saisons.",
+            "ko": "La lessive trop forte raidit la trame et vira la teinte bien plus terne que prévu."
+          },
+          {
+            "t": "Rincer l'excès de teinture en ruisseau clair et tendre ferme à la brise ombragée",
+            "stat": "cra",
+            "ok": "Aucun pigment ne déteignit sur le linge de corps et un doux lustre prépara le rouleau pour la couture.",
+            "ko": "Un rinçage incomplet fit déteindre du rouge sur une toile d'emballage blanche au foulage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw25",
+      "m": "scene",
+      "title": "Étirer le grain rare avec {a} en temps de disette",
+      "ladder": [
+        "une purée de fanes de radis dans la marmite d'une chaumière",
+        "une soupe de nouilles à la farine de gland d'un foyer de ruelle",
+        "un gruau d'orge à l'armoise cuit à la vapeur pour huit proches",
+        "une bouillie de courge aux aiguilles de pin pour vingt bouches",
+        "du riz de secours au millet et kudzu pour les gens du domaine",
+        "une bouillie d'herbes à l'okara pour des parents nobles démunis",
+        "des chaudrons de bouillon nourrissant cinquante serviteurs et hôtes",
+        "des rations de secours soutenant cent dépendants de la capitale",
+        "des marmites de secours du clan aidant la parenté affamée du comté",
+        "de grands chaudrons du lignage nourrissant trois cents voisins démunis"
+      ],
+      "scene": {
+        "setup": "Une grave sécheresse a réduit la récolte de moitié, chargeant les mains du logis intérieur de nourrir chacun grâce à {a}. Étirer le maigre grain tout en purgeant les toxines amères des herbes sauvages exige une calme sagesse.",
+        "opts": [
+          {
+            "t": "Purger les toxines âpres des herbes sauvages, glands et aiguilles de pin à l'eau cendrée et eau de riz",
+            "stat": "int",
+            "ok": "Des repas savoureux et nourrissants préservèrent chaque estomac et firent traverser la pénurie sans mal.",
+            "ko": "Un trempage trop court laissa une âpre amertume qui fit haut-le-cœur et pleurer les petits."
+          },
+          {
+            "t": "Servir des bols identiques de la grande salle jusqu'aux communs sans aucun luxe",
+            "stat": "cha",
+            "ok": "Voir la maîtresse manger ce gruau grossier la première unit toute la maison sans une plainte.",
+            "ko": "Servir des menus distincts entre logis intérieur et communs brisa le moral et sema la rancœur."
+          },
+          {
+            "t": "Vendre soieries et parures au marché pour acheter du grain ordinaire sans toucher aux semences",
+            "stat": "biz",
+            "ok": "Les semences préservées permirent au domaine de se relever vite dès la récolte suivante.",
+            "ko": "Puiser par panique dans les jarres de semence força de coûteux emprunts à fort intérêt au printemps."
+          }
+        ]
+      }
+    }
+  ]
+}

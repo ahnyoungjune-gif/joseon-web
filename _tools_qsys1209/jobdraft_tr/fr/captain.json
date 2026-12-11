@@ -1,0 +1,808 @@
+{
+  "job": "captain",
+  "name": "Capitaine",
+  "chapters": [
+    "Patron de petit bac",
+    "Patron de chaland fluvial",
+    "Chef de flottille côtière",
+    "Armateur sous contrat portuaire",
+    "Maître-marinier de mer de l'Ouest",
+    "Capitaine de navire tributaire des Trois Provinces",
+    "Maître de vaisseau marchand hauturier",
+    "Commodore de la grande flotte frumentaire",
+    "Premier capitaine du navire d'ambassade Tongsinsa",
+    "Grand capitaine des mers des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "cp01",
+      "m": "scene",
+      "title": "Observer {a} pour décider de lever l'ancre",
+      "ladder": [
+        "la brume d'estuaire à l'aube sous une demi-lune",
+        "l'étale de jusant calme au troisième jour de morte-eau",
+        "la pleine mer montante de vive-eau sous la pleine lune",
+        "le ciel nocturne de mer de l'Ouest sous la Grande Ourse",
+        "les mouettes rasant les flots avant un vent du sud",
+        "la brume marine trouble où tremble l'aiguille de boussole",
+        "les rafales mordantes du nord-ouest vers le solstice d'hiver",
+        "les passes de marée changeante au crépuscule en mer de Chilsan",
+        "la lueur nette de Canopus au sud après la tempête",
+        "les courants de grande vive-eau au large de Heuksan"
+      ],
+      "scene": {
+        "setup": "Les marchands pressent le départ sur-le-champ, mais hors du port on distingue nettement {a} sur les flots. Tenant le sort de tous entre ses mains, le capitaine doit trancher sans fléchir entre appareiller ou attendre la prochaine marée.",
+        "opts": [
+          {
+            "t": "Recouper les vieux journaux de bord avec les astres et les vents pour cibler la meilleure fenêtre de vent portant",
+            "stat": "int",
+            "ok": "Comme prévu, le chenal s'ouvrit sous un vent arrière constant qui porta le navire vite et sans péril jusqu'au port.",
+            "ko": "La bascule du vent tarda plus que prévu, imposant un bref mouillage juste à la sortie du port."
+          },
+          {
+            "t": "Rassembler marchands et matelots nerveux sur le pont pour exposer avec calme pourquoi attendre sauve vies et cargaison",
+            "stat": "cha",
+            "ok": "Ce sang-froid inébranlable convainquit jusqu'aux marchands inquiets, qui acquiescèrent et suivirent chaque ordre.",
+            "ko": "Un marchand emporté ronchonna jusqu'au départ et réclama des ménagements constants pour se calmer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp02",
+      "m": "voyage",
+      "title": "Convoyer grain fiscal et tribut sur {a}",
+      "ladder": [
+        "la voie maritime de Gongsegot en baie d'Asan",
+        "le chenal de Seongdang à l'embouchure du Geum",
+        "la route fluviale de Yeongsan depuis Naju",
+        "la voie tributaire de Beopseong au large de Yeonggwang",
+        "le passage fluvio-marin de Hamna à Hamyeol",
+        "la route maritime de Gasan depuis Jinju",
+        "le bras aval de Samnang sur le Nakdong depuis Miryang",
+        "la voie du Han du Sud à Gaheung depuis Chungju",
+        "le trajet fluvial de Heungwon via Wonju et Yeoju",
+        "la route directe vers la capitale depuis les neuf greniers du Sud"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "cp03",
+      "m": "scene",
+      "title": "Négocier fret et responsabilité avec {a}",
+      "ladder": [
+        "un maître potier des berges",
+        "un maître saunier du littoral",
+        "un marchand de ginseng et d'herbes de Gaeseong",
+        "un grand courtier en saumure de Ganggyeong",
+        "une guilde d'airain et de bronze d'Anseong",
+        "un facteur en soie des Six Échoppes de Hanyang",
+        "un commis aux recettes d'une intendance",
+        "un magnat du ginseng frontalier d'Uiju",
+        "un grand marchand de Dongnae chargeant au Waegwan",
+        "un officier du Bureau du Tribut mandaté par la cour"
+      ],
+      "scene": {
+        "setup": "Pour confier une grosse cargaison, le mandataire envoyé par {a} exige un rabais sur le fret tout en réclamant remboursement pour chaque ballot trempé par la tempête. Apposer son sceau à la légère ne laisserait que des dettes ruineuses.",
+        "opts": [
+          {
+            "t": "Détailler distance et prime de risque en inscrivant au contrat l'exonération de tempête et la moitié en acompte",
+            "stat": "biz",
+            "ok": "Des comptes rigoureux et des clauses justes convainquirent l'interlocuteur de signer à de généreuses conditions.",
+            "ko": "Discuter chaque clause trop sèchement échauffa les esprits jusqu'à ce qu'un médiateur du port scelle un compromis."
+          },
+          {
+            "t": "Mettre en avant un bilan sans avarie et des arrivées ponctuelles pour décrocher plutôt une prime avantageuse",
+            "stat": "spe",
+            "ok": "L'assurance du propos gagna d'emblée la confiance, assurant une prime en sus et la cargaison de la saison suivante.",
+            "ko": "Promettre une date serrée tint les nerfs à vif à chaque quart pour entrer au port à l'heure."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp04",
+      "m": "voyage",
+      "title": "Tenir les délais marchands sur {a}",
+      "ladder": [
+        "la voie fluviale intérieure de Yesan à Ganggyeong",
+        "la route du poisson séché de Boryeong à Wonsando",
+        "la route du céladon et du riz de Haenam et Gangjin",
+        "la côte marchande du Sud de Yeosu à Suncheon",
+        "la ligne des fruits de mer séchés de Tongyeong à Masan",
+        "la route commerciale du Waegwan entre Busan et Dongnae",
+        "la liaison côtière en mer de l'Est de Pohang à Gangneung",
+        "la route nordique du lieu de Wonsan à Dancheon",
+        "le chenal du fleuve Daedong de Jinnampo à Pyongyang",
+        "la grande ligne de mer de l'Ouest de Jemulpo à Uiju"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "cp05",
+      "m": "scene",
+      "title": "Mettre le cap sur {a} avant que l'orage n'éclate",
+      "ladder": [
+        "un bras mort abrité de roseaux au coude du fleuve",
+        "une anse étroite cernée de falaises",
+        "un mouillage de pêche isolé ceint de pins",
+        "un havre intérieur protégé par des bancs de sable",
+        "un abri naturel contre le vent entre deux îlots",
+        "une baie profonde sous un pic à fanal naval",
+        "un mouillage abrité au creux de Gunsando",
+        "une crique sous le vent derrière l'île de Wido",
+        "les eaux calmes encloses par les trois îles de Geomundo",
+        "le refuge à digue de pierre de Hwabukpo à Jeju"
+      ],
+      "scene": {
+        "setup": "Des nuages pourpre sombre meurtrissent l'horizon et des rafales humides se lèvent, mais le second, pressé par le délai, veut foncer tout droit. Ne pas gagner {a} sans tarder, c'est courir au désastre dès la nuit tombée.",
+        "opts": [
+          {
+            "t": "Évaluer vitesse et cap des nuages pour ordonner aussitôt le repli par la passe d'accès la plus sûre",
+            "stat": "tac",
+            "ok": "L'ancre mordait à peine le fond qu'un coup de tabac balayait le large, forçant l'admiration de tout l'équipage.",
+            "ko": "La passe étroite obligea à céder le tour aux barques déjà en fuite tandis que le premier grain fouettait le pont."
+          },
+          {
+            "t": "Assumer seul toute pénalité de retard et rallier les marins hésitants pour manœuvrer vers l'abri",
+            "stat": "cha",
+            "ok": "L'ordre tranchant fit taire les murmures, mettant navire et cargaison à l'abri sans une éraflure.",
+            "ko": "L'amour-propre froissé du second le laissa boudeur jusqu'à ce qu'un verre partagé à terre apaise les rancœurs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp06",
+      "m": "voyage",
+      "title": "Mener {a} vers une pêche saisonnière record",
+      "ladder": [
+        "la flottille printanière d'anchois de l'estuaire du Han",
+        "l'escadrille crevettière de Seongmodo à Ganghwa",
+        "la flotte de printemps des maigres à Yeonpyeongdo",
+        "la flottille de senneurs d'anchois des îles Gogunsan",
+        "la flotte aux grands maigres de Chilsan à Yeonggwang",
+        "l'escadrille maquereautière de Cheongsando à Wando",
+        "la flotte morutière d'hiver d'Oepo à Geoje",
+        "l'armada harenguière d'automne en baie de Yeongil",
+        "la flotte hivernale au lieu de Sokcho et Goseong",
+        "la flottille baleinière du grand large en mer de l'Est"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "cp07",
+      "m": "scene",
+      "title": "Tracer un détour pour éviter {a} où rôdent les pirates",
+      "ladder": [
+        "les passes brumeuses des îles externes de l'Ouest",
+        "les approches d'étale devant un grenier côtier",
+        "les détroits récifaux propices aux embuscades",
+        "les routes de mer Jaune guettées par les pillards",
+        "les confins de mer du Sud hantés par les Wokou",
+        "les chenaux déserts où s'embusquent des brigands",
+        "les eaux du Nord-Ouest mêlées de barques de contrebande",
+        "les passes de Chilsan où l'on guette les barges à grain",
+        "les abords peu gardés de Tsushima après gros temps",
+        "les confins de mer de Chine orientale bruissant de rumeurs d'or"
+      ],
+      "scene": {
+        "setup": "La sinistre nouvelle d'un navire marchand pillé plane sur {a} droit devant. Contourner par le large inconnu entamera l'eau douce, mais garder le raccourci expose cargaison et équipage.",
+        "opts": [
+          {
+            "t": "Recouper cartes marines et sondes pour tracer de nuit une route du large hors de vue des guetteurs",
+            "stat": "int",
+            "ok": "En contournant largement par des eaux sans guet, le navire passa inaperçu sans qu'une seule flèche ne vole.",
+            "ko": "Le grand détour étiola les rations d'eau, desséchant les lèvres avant que n'apparaisse la digue du port."
+          },
+          {
+            "t": "Gréer de vieux filets le jour en humble barque de pêche et ne hisser la toile que sous brume nocturne",
+            "stat": "tac",
+            "ok": "Les coques suspectes à l'horizon ignorèrent ce qui semblait une barque vide, laissant le navire filer librement.",
+            "ko": "Les lourds filets de camouflage coupaient le vent des voiles, tendant chaque quart durant la lente traversée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp08",
+      "m": "voyage",
+      "title": "Tenir le cap à la boussole sur {a}",
+      "ladder": [
+        "la traversée directe de mer de l'Ouest devant Anheung",
+        "le passage hauturier reliant Heuksando à Hongdo",
+        "le détroit de Jeju-Chuja depuis Haenam Gwanduryang",
+        "la traversée au large de Cheongsando à Jeju Sanjipo",
+        "la route maritime de Busanpo à Tsushima Izuhara",
+        "la ligne directe de mer de l'Est de Gangneung à Ulleungdo Dodong",
+        "le passage du cap Jangsangot vers l'embouchure du Yalu",
+        "le chenal nord de l'estuaire du Tumen devant Nokdundo",
+        "la route du grand large méridional par-delà Heuksan",
+        "la voie d'ambassade passant Tsushima vers Osaka"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "cp09",
+      "m": "scene",
+      "title": "Apaiser les griefs et partager équitablement entre {a}",
+      "ladder": [
+        "les jeunes matelots et les rameurs chevronnés",
+        "les haleurs de filets et barreurs d'un bateau plein",
+        "les équipes de pont se chamaillant sur les quarts de nuit",
+        "les porteurs du quai se disputant la prime de déchargement",
+        "les marins hauturiers tout juste sortis d'une tempête",
+        "les marins marchands achevant une lointaine traversée",
+        "les rameurs du tribut vainqueurs de détroits périlleux",
+        "des équipages d'escorte attendant le partage du butin",
+        "des partenaires maritimes partageant les gains du négoce",
+        "des marins de la grande flotte diplomatique rentrés sains et saufs"
+      ],
+      "scene": {
+        "setup": "À peine l'ancre jetée au port après une traversée exténuante, les voix s'élèvent parmi {a} pour savoir qui a peiné le plus. La moindre rumeur de solde injuste fera fuir les meilleurs marins avant le prochain départ.",
+        "opts": [
+          {
+            "t": "Ouvrir le registre de bord et les comptes des primes de risque devant tous pour régler chaque part au sou près",
+            "stat": "biz",
+            "ok": "Des comptes limpides ont satisfait tout l'équipage, chacun demandant déjà à rembarquer pour la prochaine traversée.",
+            "ko": "Un partage strict au règlement a déçu le plus jeune mousse, jusqu'à ce qu'un pécule de route lui rende le sourire."
+          },
+          {
+            "t": "Saluer d'abord ceux qui ont affronté les tâches les plus rudes et offrir à tous un festin sur la part du capitaine",
+            "stat": "cha",
+            "ok": "Cette générosité a aussitôt dissipé les rancœurs, soudant une loyauté sans faille au sein de l'équipage.",
+            "ko": "L'ambiance festive a fait grimper la note de la taverne, allégeant sensiblement la bourse du capitaine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp10",
+      "m": "voyage",
+      "title": "Escorter {a} pour mener à bon port des hôtes de marque",
+      "ladder": [
+        "la barge familiale d'un nouveau magistrat de district",
+        "le navire d'un chroniqueur royal aérant les Annales à Ganghwa",
+        "un bateau pour Hanyang chargé de lettrés allant aux examens",
+        "le bâtiment traversier du nouveau gouverneur de Jeju",
+        "la patrouilleuse secrète d'un inspecteur royal des îles",
+        "le vaisseau d'inspection insulaire du gouverneur du Jeolla",
+        "le navire officiel du commissaire en mission à Ulleungdo",
+        "la nef d'un interprète envoyé en mission à Tsushima",
+        "un navire officiel rapatriant des nobles naufragés des Ryukyu",
+        "le vaisseau amiral à pavillon du grand envoyé des Tongsinsa de Joseon"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "cp11",
+      "m": "scene",
+      "title": "Présenter les manifestes de bord devant {a} pour obtenir passage",
+      "ladder": [
+        "le poste du bac de Yanghwajin à l'embouchure du Han",
+        "le poste de garde du détroit de Chojijin à Ganghwa",
+        "l'avant-poste naval d'Anheungjin du Chungcheong",
+        "le mouillage d'inspection fiscale du grenier de Gunsan",
+        "la ligne de patrouille du Jeolla de gauche à Yeosu",
+        "la rade du quartier général naval des Trois Provinces à Tongyeong",
+        "le poste de veille portuaire de Busanjin Waegwan à Dongnae",
+        "la garnison de défense côtière de Seoncheon en Pyeongan",
+        "la porte maritime de Jocheonpo sous autorité de Jeju",
+        "la station frontalière de Yongampo à l'embouchure du Yalu"
+      ],
+      "scene": {
+        "setup": "Des vedettes armées barrent le chenal devant {a}, forçant le navire à stopper pour l'inspection. Le moindre écart entre le manifeste de cargaison et le rôle d'équipage sur le laissez-passer risque la saisie du vaisseau pour contrebande.",
+        "opts": [
+          {
+            "t": "Présenter sceaux officiels et manifestes avec assurance pour ne laisser planer aucun doute",
+            "stat": "spe",
+            "ok": "Impressionné par ces réponses nettes et cette tenue irréprochable, l'officier naval a souhaité bon vent et ouvert la voie.",
+            "ko": "Un greffier tatillon a comparé chaque trait de pinceau ligne par ligne, retardant le départ après la marée haute."
+          },
+          {
+            "t": "Ranger la cale à l'avance selon les règles de contrebande pour que les inspecteurs vérifient tout d'un coup d'œil",
+            "stat": "int",
+            "ok": "L'arrimage impeccable a accéléré le contrôle, permettant au navire d'appareiller bien avant les autres.",
+            "ko": "Un matelot a déclaré un baluchon sur le tard, obligeant à ajouter une mention au manifeste dans la sueur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp12",
+      "m": "voyage",
+      "title": "Sonder les fonds et ouvrir un chenal sûr à travers {a}",
+      "ladder": [
+        "l'estuaire du Han aux bancs de sable changeants",
+        "les chenaux de marée sinueux de la baie d'Asan",
+        "les passes rocheuses cachées d'Anmyeondo à Taean",
+        "le dédale des mille îles enchevêtrées de Sinan",
+        "les rapides tourbillonnants de Myeongnyang près de Jindo",
+        "les hauts-fonds hérissés de récifs au large de Sonjukdo",
+        "les houles croisées où le Nakdong rejoint Gadeokdo",
+        "les côtes escarpées battues par les vents autour d'Homigot",
+        "les eaux brumeuses entre Baengnyeongdo et Jangsangot",
+        "les courants marins contraires au sud vers Ieodo"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "cp13",
+      "m": "scene",
+      "title": "Ordonner de jeter {a} par-dessus bord pour sauver le navire",
+      "ladder": [
+        "les lourds tonneaux de denrées empilés au bastingage",
+        "les piles de sacs de sel gorgés d'eau",
+        "les ballots de poteries communes et de marmites en fonte",
+        "les grumes de charpente de réserve saisies au milieu",
+        "la moitié des jarres de poisson salé confiées par le courtier",
+        "vingt ballots de cotonnade sous contrat marchand",
+        "un mât de rechange brisé et une lourde ancre de secours",
+        "les coffres d'objets de luxe d'un notable local",
+        "une part des soieries et herbes médicinales destinées aux Qing",
+        "les sacs de grain fiscal du pont supérieur d'un lourd transport"
+      ],
+      "scene": {
+        "setup": "De violentes lames raclent la quille et font gîter la coque tandis que les marins blêmes attendent les ordres. Si l'on ne jette pas {a} par-dessus bord sur-le-champ, navire et équipage sombreront dans les abysses.",
+        "opts": [
+          {
+            "t": "Calculer froidement l'assiette et la flottabilité pour ne sacrifier que le strict poids nécessaire au redressement",
+            "stat": "tac",
+            "ok": "Cet allègement exact a aussitôt remis le pont d'aplomb, sauvant tout l'équipage et la précieuse cargaison en cale.",
+            "ko": "Les jets au compte-gouttes ont laissé une autre grosse lame balayer le pont avant que la coque ne se stabilise."
+          },
+          {
+            "t": "Engager sa fortune personnelle pour couvrir les pertes et crier que les vies priment pour ranimer les bras figés",
+            "stat": "cha",
+            "ok": "Remobilisés, les matelots ont agi d'un seul élan pour sauver le navire, et les marchands touchés ont partagé la perte.",
+            "ko": "Toutes les vies ont été sauvées, mais il fallut parlementer ferme à terre pour justifier l'urgence aux propriétaires."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp14",
+      "m": "voyage",
+      "title": "Convoyer du grain de secours aux affamés vers {a}",
+      "ladder": [
+        "les villages inondés du cours inférieur du fleuve Han",
+        "les hameaux côtiers assoiffés de Gyodongdo",
+        "les criques de pêche dévastées de Deokjeokdo",
+        "les ports d'Anmyeondo frappés par la disette printanière",
+        "les villages de pêcheurs isolés par la houle à Wido",
+        "les bourgades lointaines d'Heuksando ravagées par un raz-de-marée",
+        "les hameaux insulaires aux récoltes perdues au sud de Jindo",
+        "les cantons côtiers du Hamgyeong touchés par le gel",
+        "le port affamé de Jeongui-hyeon sur l'île de Jeju",
+        "les îles sinistrées de tout l'archipel méridional"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "cp15",
+      "m": "scene",
+      "title": "Maintenir {a} en formation dans un épais brouillard marin",
+      "ladder": [
+        "trois barques côtières de pêche à l'anchois",
+        "cinq barges de transport de sel de Ganggyeong",
+        "sept bateaux de pêche de la mer du Sud",
+        "un convoi marchand des courtiers de la mer de l'Ouest",
+        "une escadre de grain fiscal du grenier de Chungcheong",
+        "un convoi comble du grenier de Yeongsan en Honam",
+        "une flottille d'escorte ravitaillant la marine",
+        "un convoi d'État transportant les chevaux de tribut de Jeju",
+        "une escadre diplomatique d'interprètes en route pour Tsushima",
+        "la grande armada des envoyés Tongsinsa"
+      ],
+      "scene": {
+        "setup": "Une brume marine à couper au couteau s'abat sur les flots, dissimulant {a} à la poupe. Signaux sonores et éclats de fanaux doivent guider la colonne sans heurt pour éviter toute collision ou dérive.",
+        "opts": [
+          {
+            "t": "Fixer un code de coups de gong et de tambour pour la vitesse et les virages afin de guider chaque coque à intervalle régulier",
+            "stat": "tac",
+            "ok": "Lorsque la brume s'est levée, aucun navire n'avait dérivé, tous tenant fièrement leur rang côte à côte.",
+            "ko": "Le ressac a étouffé les tambours et le dernier navire a pris du retard avant d'entendre le gong et de recoller."
+          },
+          {
+            "t": "Calculer la dérive des marées et placer les coques plus lentes juste derrière le vaisseau amiral pour éviter tout retard",
+            "stat": "int",
+            "ok": "Caler l'allure sur le plus lent a écarté tout risque de collision et mené chaque bateau sain et sauf au port.",
+            "ko": "Réorganiser la ligne a ralenti l'avance, faisant mouiller l'escadre après la marée prévue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp16",
+      "m": "voyage",
+      "title": "Recruter un équipage d'élite : {a}",
+      "ladder": [
+        "le rassemblement des bateliers du bac de Mapo",
+        "le marché aux mariniers du port de Ganggyeong",
+        "le bureau de recrutement des rameurs de Gunsanpo",
+        "les tavernes de marins de l'estuaire du Yeongsan à Mokpo",
+        "la salle d'attente des hauturiers de Beopseongpo",
+        "le village des rameurs retraités près de l'amirauté de Yeosu",
+        "le hameau des barreurs chevronnés d'Hansando à Tongyeong",
+        "le quartier des pilotes du détroit de Tsushima à Busanpo",
+        "la guilde des maîtres navigateurs au long cours de Jemulpo",
+        "le comptoir de Seogang où se retrouvent les meilleurs marins des huit provinces"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "cp17",
+      "m": "scene",
+      "title": "Inspecter {a} en construction avec le maître charpentier",
+      "ladder": [
+        "un bac à fond plat pour traverser les fleuves",
+        "une barge fluviale en chêne blanc taillée pour les rapides",
+        "un bateau de pêche côtier fendant bien la lame",
+        "un grand cargo à fond plat pour la mer de l'Ouest",
+        "un vaisseau hauturier en bois de muscadier résistant au sel",
+        "un robuste transport de grain fiscal de mille boisseaux",
+        "un navire marchand en cèdre épais paré pour les tempêtes",
+        "un cotre d'escorte agile au gréement rapide",
+        "un vaisseau marchand océanique à double bordé de pin rouge",
+        "un navire d'apparat pour envoyé, taillé contre les typhons"
+      ],
+      "scene": {
+        "setup": "Avant une grande traversée, {a} dresse déjà sa membrure nue sur les tins du chantier. Si le capitaine ne vérifie pas lui-même le séchage du bois et les chevilles, des planches voilées mèneront au naufrage par grosse mer.",
+        "opts": [
+          {
+            "t": "Sonder chaque joint de quille et de coque à la main et faire remplacer tout bois noueux par du pin rouge dense",
+            "stat": "cra",
+            "ok": "Cet œil aguerri a impressionné les vieux charpentiers et offert au lancement une coque d'une tenue irréprochable.",
+            "ko": "Trier de nouvelles planches bien sèches a retardé le lancement, mais assuré une coque d'une solidité à toute épreuve."
+          },
+          {
+            "t": "Verser une large avance pour le bois et les gages en échange d'un délai strict et d'une garantie d'étanchéité",
+            "stat": "biz",
+            "ok": "Encouragés, les charpentiers ont soigné chaque assemblage et livré un bâtiment irréprochable à la date dite.",
+            "ko": "Les fortes avances ont tendu la trésorerie jusqu'aux premiers revenus du voyage inaugural."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp18",
+      "m": "voyage",
+      "title": "Décrocher {a} pour gérer en exclusivité les cales de la flotte",
+      "ladder": [
+        "les droits de fret de bois du Han Sud à Yangpyeong",
+        "la concession de déchargement de porcelaine à Yeoju Ipo",
+        "les lignes de sel et crevettes salées de Gapgot à Ganghwa",
+        "le transport exclusif de la guilde de ramie fine d'Hansan à Seocheon",
+        "les affrètements dédiés aux courtiers en grain de Naju Yeongsanpo",
+        "les droits fluviaux de chanvre et simples du Nakdong à Andong",
+        "les liaisons dédiées au colin séché du port de Wonsan",
+        "les trajets de transbordement des marchands d'Uiju en mer de l'Ouest",
+        "Chartes de fret exclusives cuivre et soufre pour le Waegwan de Dongnae",
+        "Charte maritime générale des boutiques agréées des marchands de Hanyang"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "cp19",
+      "m": "scene",
+      "title": "Dresser l'autel de proue pour {a} afin d'unir l'équipage",
+      "ladder": [
+        "une libation de vin de riz à l'embarcadère",
+        "un modeste rite de départ au sanctuaire côtier",
+        "une bénédiction des filets neufs au port de pêche",
+        "une offrande de hure au lancement d'une barge",
+        "un rite printanier de bonne pêche des courtiers du port",
+        "un premier rituel au Roi-Dragon de la mer de l'Ouest",
+        "une cérémonie de traversée sûre pour un navire du tribut",
+        "un grand rituel d'arbre sacré aux esprits de la mer du Sud",
+        "un grand office de cales pleines pour une flotte hauturière",
+        "un rite royal des mers pour un navire d'émissaires aux frontières"
+      ],
+      "scene": {
+        "setup": "Devant des eaux périlleuses, de sombres murmures de mauvais augure courent parmi les marins. Célébrer {a} avec solennité à l'autel de proue doit dissiper la peur et unir tout l'équipage d'un même cœur.",
+        "opts": [
+          {
+            "t": "Offrir la première coupe avec solennité et proclamer que tous à bord forment une seule famille sous votre garde",
+            "stat": "cha",
+            "ok": "Une confiance profonde gagna le pont, changeant les regards inquiets en résolution ferme.",
+            "ko": "Un ton trop grave fit raidir les épaules de plusieurs jeunes matelots gagnés par la nervosité."
+          },
+          {
+            "t": "Interpréter avec esprit les bons présages de vents favorables pour ramener le sourire sur les visages tendus",
+            "stat": "spe",
+            "ok": "Des vœux chaleureux détendirent l'atmosphère et le partage des offrandes accéléra le départ.",
+            "ko": "Des coupes rituelles trop généreuses obligèrent à réveiller les matelots à l'eau froide avant d'appareiller."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp20",
+      "m": "voyage",
+      "title": "Guider la flotte par signaux de lanternes à travers {a}",
+      "ladder": [
+        "les chenaux sans lune et noirs d'encre de la baie de Gyeonggi",
+        "les eaux du large voilées de nuages devant Taean",
+        "les pêcheries nocturnes de Chilsan constellées de lanternes",
+        "les passes nocturnes ombragées par les îles de Wando",
+        "les eaux nocturnes embrumées de Hallyeosudo au Sud",
+        "les routes nocturnes étoilées de la mer de l'Est",
+        "les eaux surveillées du nord-ouest en alerte aux pirates",
+        "les eaux de renverse à minuit devant Uldolmok",
+        "les traversées nocturnes à la belle étoile vers Jeju",
+        "les routes hauturières nocturnes des mers frontalières"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "cp21",
+      "m": "scene",
+      "title": "Gréer un gouvernail de fortune pour sauver {a} à la dérive",
+      "ladder": [
+        "un radeau-barge entraîné dans les rapides",
+        "une barque de fret prise sur un banc de sable",
+        "un bateau de pêche côtier frappé par un tourbillon",
+        "un transport de sel au safran fissuré",
+        "un paquebot du large à l'étambot brisé",
+        "un marchand chargé pris en travers par de forts courants",
+        "un navire à grain du Chungcheong cerné par les récifs",
+        "un navire marchand hauturier pris dans l'œil du cyclone",
+        "un vaisseau officiel égaré dans la brume nocturne",
+        "un navire amiral au grand gouvernail brisé en haute mer"
+      ],
+      "scene": {
+        "setup": "Une vague brutale brise le gouvernail, laissant {a} rouler par le travers au bord du chavirage. Des ordres clairs doivent aussitôt rallier les marins affolés pour remettre la proue face aux lames.",
+        "opts": [
+          {
+            "t": "Attacher deux longs avirons de rechange aux hanches arrière en gouvernails de fortune et barrer à la voile",
+            "stat": "int",
+            "ok": "Une vive ingéniosité rendit la manœuvre, fendant les flots déchaînés jusqu'au port sain et sauf.",
+            "ko": "Accorder les avirons de bâbord et tribord exigea plusieurs réglages tendus sous de rudes roulis."
+          },
+          {
+            "t": "Filer de lourdes aussières en traîne à l'arrière pour freiner la poupe et stabiliser le navire dans le creux des vagues",
+            "stat": "tac",
+            "ok": "La traîne redressa la poupe et ramena nettement la proue face au vent, loin du chavirage.",
+            "ko": "Les aussières accrochèrent d'épais bancs de varech qu'il fallut hisser à grand-peine ensuite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp22",
+      "m": "voyage",
+      "title": "Repérer et remorquer {a} à bon port",
+      "ladder": [
+        "un esquif de bac fluvial dérivant avirons brisés",
+        "un coquillier des vasières égaré dans le brouillard",
+        "un barquier côtier à la dérive sous voiles déchirées",
+        "une barge saunière de la mer de l'Ouest sans cap",
+        "un caboteur de la mer du Sud à la coque éraflée",
+        "un bateau de pêche hauturier perdu après la tempête",
+        "un navire marchand errant à court d'eau douce",
+        "un transport de tribut démâté par la houle",
+        "un navire de Ryukyu drossé loin au large",
+        "un navire d'escorte en détresse après un typhon"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "cp23",
+      "m": "scene",
+      "title": "Convaincre {a} dans un port inconnu de fournir eau et vivres",
+      "ladder": [
+        "un chef méfiant d'un village riverain isolé",
+        "une guilde de pêcheurs gardant les puits d'un îlot de l'Ouest",
+        "le conseil prudent des anciens d'un bourg côtier du Sud",
+        "un chef de courtiers portuaires fermé aux étrangers",
+        "un commandant naval côtier rationnant la garnison",
+        "le bureau du comté d'un port insulaire bondé de réfugiés",
+        "la garnison de patrouille gardant les côtes d'Ulleungdo",
+        "le strict bureau de liaison et d'interprètes du Waegwan",
+        "l'inspection côtière du port de Naha à Ryukyu",
+        "l'office de défense maritime de Dengzhou au Shandong"
+      ],
+      "scene": {
+        "setup": "Les vents contraires ont épuisé l'eau douce et le bois à bord, pourtant à terre {a} refuse aux équipages étrangers de débarquer. Obtenir des vivres légalement et sans heurts est le seul moyen de poursuivre la traversée.",
+        "opts": [
+          {
+            "t": "Expliquer avec courtoisie l'abri de tempête, promettre un prompt départ et partager des nouvelles du continent",
+            "stat": "spe",
+            "ok": "Des manières polies et de bonnes nouvelles dissipèrent la méfiance, amenant eau de source et bois sec à bord.",
+            "ko": "De longs interrogatoires précédèrent l'accord, limitant la corvée d'eau à deux émissaires."
+          },
+          {
+            "t": "Proposer un troc équitable de spécialités de bord contre des légumes frais, du grain et de l'eau",
+            "stat": "biz",
+            "ok": "Un échange profitable ravit les hôtes, emplissant la cale de fruits, de grain et d'eau douce.",
+            "ko": "Les tarifs élevés exigés sur place coûtèrent un ballot de cargaison de plus pour remplir les fûts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp24",
+      "m": "voyage",
+      "title": "Prendre fonction comme {a} pour l'ordre maritime",
+      "ladder": [
+        "chef d'une petite guilde de bateliers fluviaux",
+        "délégué en chef d'une ligue de trois ports",
+        "surintendant des barges du Namhangang",
+        "représentant des flottes saunières de Naepo",
+        "maître armateur de la ligue Ganggyeong-Gunsan",
+        "premier armateur des flottes marchandes du Jeolla",
+        "délégué général des capitaines du tribut",
+        "grand directeur de la guilde fluviale de Hanyang",
+        "commandant suprême du commerce de Waegwan et du Nord",
+        "grand commodore des mers des huit provinces"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "cp25",
+      "m": "scene",
+      "title": "Compiler toute une vie en mer dans {a}",
+      "ladder": [
+        "un folio illustré des roches de rapides fluviaux",
+        "un carnet de poche des marées côtières",
+        "un journal des chenaux de marée de l'Ouest",
+        "une carte sûre des détroits de l'archipel du Sud",
+        "un almanach des vents saisonniers de Chilsan",
+        "un manuel des routes périlleuses Chungcheong-Honam",
+        "une carte des courants et étoiles du détroit de Jeju",
+        "un registre au compas de la route d'Ulleungdo",
+        "un recueil hauturier pour la traversée Waegwan-Tsushima",
+        "une grande chronique des huit côtes et du grand large"
+      ],
+      "scene": {
+        "setup": "Les sondes, récifs cachés et vents saisonniers éprouvés au fil d'innombrables traversées périlleuses sont prêts à être réunis dans {a}. Fixer à l'encre ce qui ne vivait que dans la mémoire sauvera des générations de marins.",
+        "opts": [
+          {
+            "t": "Recouper les caps au compas, la hauteur des astres et la couleur des eaux en un système exact",
+            "stat": "int",
+            "ok": "Des relevés précis donnèrent un manuel précieux que les marins chérissaient plus que l'or.",
+            "ko": "Les doubles vérifications laissèrent les deux derniers biefs à sonder lors du prochain voyage."
+          },
+          {
+            "t": "Croquer les profils des sommets côtiers et les récifs avec netteté pour une lecture d'un coup d'œil",
+            "stat": "cra",
+            "ok": "Même les bateliers illettrés repéraient les passes sûres grâce aux croquis, évitant bien des échouages.",
+            "ko": "L'air marin humide fit baver l'encre fraîche, obligeant à redessiner au propre sur papier huilé."
+          }
+        ]
+      }
+    }
+  ]
+}

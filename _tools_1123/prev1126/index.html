@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고을 작업 11월 25일</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+/* VOICE work report — 끝낸 일을 한눈에, 장부처럼 또박또박
+   IDEA 고을 관아에 거는 공사 완료 방(榜): 한지 바탕, 먹 글씨, 붉은 도장
+   PICTURE 실제 게임 마을 화면 캡처에 산·강·빈민가 표시
+   COLOUR 한지 #f3ead7, 먹 #2a2118, 단청 붉은색 #b3361e, 소나무 초록 #3d6b46; 밤은 먹색 바탕
+   TYPE Gowun Batang 제목 + Gowun Dodum 본문
+   LAYOUT 노트북: 제목 위, 마을 그림 왼쪽 큰 칸 + 오른쪽 세 판 확인표 / 폰: 제목, 그림, 표 순서 */
+:root{color-scheme:light dark;--bg:light-dark(#f3ead7,#1b1713);--panel:light-dark(#fbf6ea,#26201a);--ink:light-dark(#2a2118,#efe6d4);--mute:light-dark(#6b5d4b,#b7a98f);--line:light-dark(#d6c7a8,#4a3f33);--red:light-dark(#b3361e,#e0674a);--pine:light-dark(#3d6b46,#7fb38a);--wood:light-dark(#8a5a2b,#c99560)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Gowun Dodum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding:clamp(22px,3.5vw,48px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:"Gowun Batang",serif;font-weight:700;letter-spacing:-.02em;line-height:1.12;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px);text-wrap:balance}
+h2{font-size:clamp(22px,2.6vw,28px);margin-bottom:14px}
+.lead{margin:10px 0 0;color:var(--mute);max-width:62ch}
+.seal{display:inline-grid;place-items:center;width:64px;height:64px;border:3px solid var(--red);color:var(--red);font:700 15px/1.1 "Gowun Batang",serif;text-align:center;transform:rotate(-6deg);border-radius:6px;flex:none}
+.head{display:flex;gap:20px;align-items:flex-start;justify-content:space-between}
+.first{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;margin-top:22px;align-items:start}
+.shot{position:relative;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#9fc0d6}
+.pin{position:absolute;transform:translate(-50%,-50%);background:var(--red);color:#fff;font:700 13px/1 "Gowun Dodum",sans-serif;padding:6px 9px;border-radius:14px;white-space:nowrap;box-shadow:0 1px 0 rgba(0,0,0,.25)}
+.cap{font-size:13px;color:var(--mute);padding:8px 12px;background:var(--panel);border-top:1px solid var(--line)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+table{border-collapse:collapse;width:100%}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:400}
+td.c{text-align:center;white-space:nowrap;width:4.2em}
+.ok{color:var(--pine);font-weight:700}
+.na{color:var(--mute)}
+.note{font-size:13px;color:var(--mute)}
+.scroll{overflow-x:auto}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px}
+.bld b{font-family:"Gowun Batang",serif;font-size:17px}
+.tag{display:inline-block;font-size:13px;padding:2px 8px;border-radius:12px;border:1px solid var(--line);margin:3px 4px 0 0;background:light-dark(#fff,#1f1a15)}
+.tag.in{border-color:var(--pine);color:var(--pine)}
+.tag.out{border-color:var(--red);color:var(--red);text-decoration:line-through}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.strip figure{margin:0}
+.strip img{border-radius:8px;border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover;width:100%}
+.strip figcaption{font-size:13px;color:var(--mute);margin-top:4px}
+.old img{filter:grayscale(.2);opacity:.85}
+.art{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px;align-items:end}
+.art figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.art figcaption{margin-top:8px;font-size:14px}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-family:"Gowun Batang",serif;font-size:clamp(24px,3vw,32px);line-height:1.1}
+.stat span{font-size:13px;color:var(--mute)}
+
+/* 11/26 직업 일대기 */
+.lf-ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:6px 0 14px}
+.lf-ctl select,.lf-ctl button{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:light-dark(#fff,#1f1a15);color:var(--ink)}
+.lf-ctl button.pri{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.lf-jobs{display:flex;flex-wrap:wrap;gap:6px}
+.lf-jobs button{font:14px "Gowun Dodum",sans-serif;padding:5px 10px;border:1px solid var(--line);border-radius:14px;background:light-dark(#fff,#1f1a15);color:var(--ink);cursor:pointer}
+.lf-jobs button.on{background:var(--ink);color:var(--bg)}
+.lf-jobs button.new{border-color:var(--pine)}
+.lf-grp{font-size:12px;color:var(--mute);margin:10px 0 4px}
+.lf-route{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
+.lf-route ol{margin:6px 0 0;padding-left:1.3em;font-size:14px}
+.lf-route li{margin:2px 0}
+#lfov{position:fixed;inset:0;background:rgba(10,8,6,.62);display:none;place-items:center;z-index:50;padding:16px}
+#lfov.on{display:grid}
+.lfwin{width:min(680px,100%);background:#1e1812;color:#f1e7d2;border:2px solid #8a6a3c;border-radius:12px;box-shadow:0 10px 40px rgba(0,0,0,.5);overflow:hidden}
+.lfwin .bar{display:flex;justify-content:space-between;align-items:center;padding:9px 14px;background:#2c2219;border-bottom:1px solid #5a4630;font:700 14px "Gowun Batang",serif;color:#e8c98a}
+.lfwin .bar button{background:none;border:0;color:#e8c98a;font-size:18px;cursor:pointer}
+.lfwin .tx{padding:18px 20px 8px;min-height:7.5em;font-size:17px;line-height:1.75;white-space:pre-wrap}
+.lfwin .res{padding:0 20px 8px;color:#9fd39a;min-height:1.6em;font-size:15px}
+.lfwin .op{display:flex;flex-wrap:wrap;gap:8px;padding:8px 20px 18px}
+.lfwin .op button{flex:1 1 180px;padding:10px 12px;border:1px solid #8a6a3c;background:#2c2219;color:#f1e7d2;border-radius:8px;font:15px "Gowun Dodum",sans-serif;cursor:pointer;text-align:left}
+.lfwin .op button:hover,.lfwin .op button:focus-visible{background:#4a3824}
+.lfwin .pg{height:4px;background:#3a2d20}.lfwin .pg i{display:block;height:100%;background:#d8a24a;width:0;transition:width .3s}
+[dir=rtl] .lfwin .tx,[dir=rtl] .lfwin .op button{text-align:right}
+@media(max-width:860px){.first{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.seal{width:52px;height:52px;font-size:13px}.pin{font-size:12px;padding:4px 7px}}
+</style>
+</head>
+<body>
+<section class="band">
+<div class="wrap">
+ <div class="head">
+  <div>
+   <h1>11월 25일 고을 작업: 웹·체험판·유니티 세 판 모두 들어감</h1>
+   <p class="lead">건물 단추 정리, 겹치는 기능 정리, 나무 디오라마 관아 영상, 마을 뒤 산·강, 빈민가 새 그림까지. 유니티 컴파일 오류 0, 체험판은 itch 한도 안.</p>
+  </div>
+  <div class="seal">완<br>료</div>
+ </div>
+
+ <div class="first">
+  <figure class="shot" style="margin:0">
+   <img src="town.webp" alt="한양 마을 화면: 뒤에 산, 왼쪽 위에 강, 왼쪽에 빈민가" width="803" height="710">
+   <span class="pin" style="left:52%;top:13%">디오라마 산</span>
+   <span class="pin" style="left:20%;top:29%">강 (강가 고을만)</span>
+   <span class="pin" style="left:14%;top:61%">빈민가 새 그림</span>
+   <figcaption class="cap">체험판 한국어판 한양 마을 화면 (실제 게임 캡처)</figcaption>
+  </figure>
+
+  <div class="panel">
+   <h2>세 판 적용 확인</h2>
+   <div class="scroll">
+   <table id="vt">
+    <thead><tr><th>작업</th><th>웹</th><th>체험판</th><th>유니티</th></tr></thead>
+    <tbody></tbody>
+   </table>
+   </div>
+   <p class="note">– 는 유니티에 그 건물이 없어서 해당 없음 · 유니티 특별 행동은 고을에 있는 대장간·포목점만</p>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel);border-block:1px solid var(--line)">
+<div class="wrap">
+ <h2>건물마다 할 수 있는 일, 이렇게 바뀌었습니다</h2>
+ <div class="cols" id="bl"></div>
+ <p class="note" style="margin-top:14px">초록 = 새로 들어옴 · 붉은 줄 = 이 건물에서 빠짐 (다른 건물로 옮김)</p>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel);border-block:1px solid var(--line)">
+<div class="wrap">
+ <h2>새 특별 행동</h2>
+ <div class="cols" id="sa"></div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <h2>나머지 14곳 실내 영상: 나무 디오라마 그림 42장 완료, 영상 만드는 중</h2>
+ <img src="sheet.webp" alt="제미나이가 그린 14개 건물 실내 장면 42장" style="border-radius:10px;border:1px solid var(--line)">
+ <p class="note" style="margin-top:10px">건물마다 3장면 · PC가 장면마다 5초 영상으로 바꾸는 중 (장면당 약 10분) · 끝나는 대로 세 판에 같은 이름으로 덮어씀. 시장 3번은 간판 글자가 보여 간판 없는 그림으로 다시 그림.</p>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+ <h2>관아 안 영상: 펠트 인형 → 나무 디오라마</h2>
+ <div class="strip">
+  <figure class="old"><img src="gold.webp" alt="예전 펠트풍 관아 영상"><figcaption>예전 (펠트풍)</figcaption></figure>
+  <figure><img src="g1.webp" alt="나무 관아 1"><figcaption>새 1</figcaption></figure>
+  <figure><img src="g2.webp" alt="나무 관아 2"><figcaption>새 2</figcaption></figure>
+  <figure><img src="g3.webp" alt="나무 관아 3"><figcaption>새 3</figcaption></figure>
+  <figure><img src="g4.webp" alt="나무 관아 4"><figcaption>새 4</figcaption></figure>
+  <figure><img src="g5.webp" alt="나무 관아 5"><figcaption>새 5</figcaption></figure>
+ </div>
+ <p class="note" style="margin-top:10px">5번도 진짜 5번째 장면 영상으로 바꿈. 옛 영상은 C:\이전판_보관\woodgwana_1125</p>
+</div>
+</section>
+
+<section class="band" style="background:var(--panel);border-block:1px solid var(--line)">
+<div class="wrap">
+ <h2>새로 넣은 그림 (제미나이 나무 디오라마)</h2>
+ <div class="art">
+  <figure><img src="mtn.webp" alt="디오라마 산"><figcaption><b>산</b> · 모든 고을, 마을 꼭대기 뒤</figcaption></figure>
+  <figure><img src="river.webp" alt="디오라마 강"><figcaption><b>강</b> · 강가 고을 17곳 (항구 아닌 곳), 왼쪽 위 뒤</figcaption></figure>
+  <figure><img src="slum.webp" alt="빈민가"><figcaption><b>빈민가</b> · 전엔 일반 초가집 그림을 빌려 씀</figcaption></figure>
+ </div>
+</div>
+</section>
+
+
+<section class="band" id="life">
+<div class="wrap">
+ <h2>11월 26일 추가: 직업 일대기 미리 보기</h2>
+ <p class="lead" style="margin-top:-6px">직업 하나를 고르고 ▶ 를 누르면 게임과 같은 사건 창이 차례로 뜹니다. 선택지를 누르거나 「자동」으로 영상처럼 흘려 볼 수 있습니다.</p>
+ <div class="lf-ctl">
+  <select id="lfLang" aria-label="언어"></select>
+  <select id="lfRoute" aria-label="갈림길"><option value="0">명인의 길</option><option value="1">관리의 길</option><option value="2">왕의 길</option><option value="3">왕의 길 (일제강점기 → 독립)</option></select>
+  <button class="pri" id="lfPlay">▶ 사건 창으로 보기</button>
+  <button id="lfAuto">자동 재생</button>
+ </div>
+ <div id="lfJobs"></div>
+ <div class="lf-route" id="lfList"></div>
+ <p class="note" style="margin-top:12px">40~70일마다 한 장면 · 11장면 · 웹·체험판·유니티 같은 글 · 18개 언어. 미리 보기에서 직업 이름·능력치 이름은 한국어/영어로만 나옴 (게임 안에서는 각 언어).</p>
+ <h2 style="margin-top:26px">새 직업 11 · 시대 제한 · 건물 일</h2>
+ <div class="scroll"><table id="lfNew"><thead><tr><th>직업</th><th>시대</th><th>전용 일 (건물)</th></tr></thead><tbody></tbody></table></div>
+ <p class="note">기관사·교사는 그 시대가 아니면 캐릭터 만들기에서 회색 · 철도역 「견습 기관사」, 신식학당 「교사 채용 시험」으로 사흘 걸려 전직. 건물 일이 없던 직업 31개에도 전용 일이 생김.</p>
+</div>
+</section>
+<div id="lfov" role="dialog" aria-modal="true" aria-labelledby="lfTag"><div class="lfwin"><div class="pg"><i id="lfPg"></i></div><div class="bar"><span id="lfTag"></span><button id="lfX" aria-label="닫기">✕</button></div><div class="tx" id="lfTx"></div><div class="res" id="lfRes"></div><div class="op" id="lfOp"></div></div></div>
+<section class="band">
+<div class="wrap">
+ <h2>체험판 itch 한도</h2>
+ <div class="files">
+  <div class="stat"><b>999</b><span>파일 수 / 한도 1,000</span></div>
+  <div class="stat"><b>408 MB</b><span>용량 / 한도 500 MB</span></div>
+  <div class="stat"><b>0</b><span>체험판 폴더에 남긴 백업</span></div>
+  <div class="stat"><b>0</b><span>유니티 컴파일 오류</span></div>
+ </div>
+ <p class="note" style="margin-top:12px">산·강·빈민가 그림은 새 파일 대신 기존 memo1123.js 안에 그림 데이터로 넣음. 백업: C:\이전판_보관 (smith_1125 · bld_1125 · towndeco_1125 · woodgwana_1125). 기록: 프로젝트 문서 「시간여행조선전_건물겹침정리_1125」</p>
+</div>
+</section>
+
+<script>
+{
+const Y='<span class="ok">✓</span>',N='<span class="na">–</span>';
+const V=[
+ ['대장간·공방 단추 정리',Y,Y,Y],
+ ['겹치는 기능 정리 (연구·팔기·대화·소문)',Y,Y,Y],
+ ['나루·조선소 나눔',Y,Y,N],
+ ['대장간·공방 설명 (18개 언어)',Y,Y,Y],
+ ['철도역 설명',Y,Y,N],
+ ['자택 투자 효과 글',Y,Y,Y],
+ ['관아 나무 디오라마 영상 5개',Y,Y,Y],
+ ['마을 뒤 산·강',Y,Y,Y],
+ ['빈민가 새 그림',Y,Y,Y],
+ ['새 건물·사람 그림',Y+' 44',Y+' 44',Y+' 24'],
+ ['건물 특별 행동 (10곳)',Y,Y,Y+' 2곳'],
+ ['새 직업 11 · 시대 제한 · 견습 전직',Y,Y,Y],
+ ['직업 31개 건물 전용 일',Y,Y,Y],
+ ['직업 54개 일대기 3갈래 (18개 언어)',Y,Y,Y],
+ ['나머지 14곳 나무 실내 영상','<span class="na">만드는 중</span>','<span class="na">만드는 중</span>','<span class="na">만드는 중</span>']
+];
+document.querySelector('#vt tbody').innerHTML=V.map(r=>`<tr><td>${r[0]}</td><td class="c">${r[1]}</td><td class="c">${r[2]}</td><td class="c">${r[3]}</td></tr>`).join('');
+const B=[
+ ['대장간',[['무기·갑옷 구입','in'],['풀무질 일','in'],['병사 무장','in'],['투자하기','']],'무기·갑옷 · 병사 무장'],
+ ['공방',[['제조',''],['제작 의뢰',''],['제작부대',''],['무기·갑옷 구입','out'],['풀무질 일','out'],['병사 무장','out']],'발명품 제조 · 대량생산'],
+ ['서원',[['기술 연구 (여기서만)',''],['독서',''],['서원 후원','']],''],
+ ['자택',[['휴식 (무료)',''],['소규모 제작',''],['저장',''],['연구','out']],'투자: 이 고을 연구 기간 −4%'],
+ ['사냥터',[['사냥',''],['나무하기',''],['약초 캐기',''],['가죽·약재 팔기','out']],''],
+ ['시장',[['특산물 소문',''],['교역',''],['가죽·약재 팔기','in'],['사람들과 대화','out']],''],
+ ['약방',[['약 구입',''],['약초 손질 일',''],['약재 팔기','in']],''],
+ ['주막',[['사람들과 대화',''],['인재 등용',''],['휴식 (5냥)',''],['특산물 소문','out']],''],
+ ['나루 · 조선소',[['나루: 해상이동·하역',''],['조선소: 배 짓기·승선',''],['나루 승선 (조선소 있는 고을)','out'],['조선소 해상이동','out']],'유니티는 조선소가 없어 나루 그대로'],
+ ['철도역',[['기차로 떠나기','']],'설명: 기차 · 먼 고을로']
+];
+document.getElementById('bl').innerHTML=B.map(([n,a,d])=>`<div class="bld"><b>${n}</b><div>${a.map(([t,k])=>`<span class="tag ${k}">${t}</span>`).join('')}</div>${d?`<div class="note" style="margin-top:6px">${d}</div>`:''}</div>`).join('');
+const SA=[['대장간','농기구 주문 (400냥 · 농업 +3)|무기 벼리기 (30냥 · 무력 수련)'],['포목점','옷 맞추기 (300냥 · 매력 +1, 5번까지)|비단 짜기 일'],['철도역','역 짐꾼 일'],['공연장','무대 서기 (명성 +3)|광대 고용 (500냥 · 민심 +4)'],['경찰서','현상수배범 잡기|순검 일'],['청소서','하수도 공사 (2,000냥 · 위생 +8)|청소 일'],['정보부','첩자 보내기 (300냥 · 미지 고을 2곳 드러남)'],['제중원','진료 받기 (60냥 · 체력 가득)'],['신식학당','신학문 수업 (100냥 · 지력 수련)|아이들 가르치기'],['공장','공장 일']];
+document.getElementById('sa').innerHTML=SA.map(([n,t])=>`<div class="bld"><b>${n}</b><div>${t.split('|').map(x=>`<span class="tag in">${x}</span>`).join('')}</div></div>`).join('');
+}
+</script>
+
+<script src="lifedata.js"></script>
+<script>
+{
+const LANGS=[['ko','한국어'],['en','English'],['ja','日本語'],['zh-CN','简体中文'],['zh-TW','繁體中文'],['es','Español'],['pt','Português'],['de','Deutsch'],['fr','Français'],['ru','Русский'],['vi','Tiếng Việt'],['id','Indonesia'],['tr','Türkçe'],['pl','Polski'],['it','Italiano'],['uk','Українська'],['th','ไทย'],['ar','العربية']];
+const ST={ko:{int:'지력',tac:'통솔',spe:'화술',cra:'제조',biz:'상업',str:'무력',cha:'매력',hp:'체력'},en:{int:'INT',tac:'TAC',spe:'Speech',cra:'Craft',biz:'Trade',str:'STR',cha:'CHA',hp:'HP'}};
+const MAIN={chem:'int',phys:'int',eng:'int',craft:'cra',physio:'int',bio:'int',animal:'int',agri:'int',doctor:'int',memory:'int',none:'hp',thug:'str',conman:'spe',parttime:'hp',housewife:'biz',hostess:'cha',martial:'str',tiger:'str',sword:'str',taoist:'int',boxer:'str',fighter:'str',wood:'hp',porter:'hp',peddler:'biz',sailor:'hp',captain:'tac',barowner:'biz',shop:'biz',gambler:'biz',lender:'biz',trainer:'cha',interp:'spe',cook:'cra',singer:'cha',painter:'cra',shaman:'cha',thief:'str',police:'tac',monk:'int',haenyeo:'hp',swordsman:'str',explorer:'int',farmer:'hp',blacksmith:'cra',scholar:'int',officer:'tac',clerk:'biz',spy:'spe',carpenter:'cra',seamstress:'cra',courtlady:'cha',teacher:'int',driver:'spe'};
+const D={};let lang='ko',job='farmer',auto=false,timer=0;
+const $=id=>document.getElementById(id);
+$('lfLang').innerHTML=LANGS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+async function load(lg){if(D[lg])return D[lg];try{D[lg]=await (await fetch('life_'+lg+'.json')).json();}catch(e){D[lg]=null;}return D[lg];}
+const jo=(w,t)=>{const c=w.charCodeAt(w.length-1);const has=c>=0xAC00&&c<=0xD7A3&&(c-0xAC00)%28>0;const rieul=has&&(c-0xAC00)%28===8;const m={'이':['이','가'],'을':['을','를'],'은':['은','는'],'과':['과','와'],'으로':[rieul?'로':'으로','로'],'라고':['이라고','라고']}[t];return m?(t==='라고'?(has?'이라고':'라고'):w+(has?m[0]:m[1])):w;};
+function fill(s,V){const KO=lang==='ko';return String(s).replace(/\{(\w+)(?::([^}]+))?\}/g,(m,k,pt)=>{let up=/^F\d+$/.test(k);if(up)k='f'+k.slice(1);let v=V[k];if(v==null)return m;v=String(v);if(up&&!KO)v=v.charAt(0).toUpperCase()+v.slice(1);if(pt&&KO)return jo(v,pt);return v;});}
+function jobName(id){const p=LIFEP.find(x=>x[0]===id);return p?(lang==='ko'?p[1]:p[2]):id;}
+function scenes(d,id,route){
+ const f=d.J[id];const st=ST[lang]||ST.en;const s=MAIN[id]||'int';
+ const V={stn:st[s],int:st.int,tac:st.tac,spe:st.spe,town:lang==='ko'?'한양':'Hanyang',job:jobName(id),n:11};f.forEach((x,i)=>V['f'+i]=x);
+ const T=(k,X)=>fill(d.t[k]||k,Object.assign({},V,X||{}));
+ const L=[['s0q',['s0a','s0b'],['s0ra','s0rb']],['s1q',['s1a','s1b'],['s1ok','s1sk']],['s2q',['s2a','s2b'],['s2ok','s2no'],{m:'240'}],['s3q',['s3a','s3b'],['s3ok','s3pay'],{cost:200}],['s4qm',['s4a','s4b'],['s4ok','s4no'],{m:'180'}],['s5',[],[]],['s6q',['s6m','s6o','s6k'],['s6rm','s6ro','s6rk'],null,true]];
+ const r=['m','o','k','k'][route];
+ const R={m:[['m0q',['m0a','m0b'],['m0ok','m0no'],{cost:300}],['m1q',['m1a','m1b'],['m1ok','m1sk']],['m2q',['m2a','m2b'],['m2ok','m2no']],['eM',[],[]]],
+  o:[['o0q',['o0a','o0b'],['o0ok','o0br'],{cost:500}],['o1q',['o1a','o1b'],['o1ok','o1no'],{m:'500'}],['o2q',['o2a','o2b'],['o2ok','o2no'],{m:'800'}],['eO',[],[]]],
+  k:[['k0q',['k0a','k0b'],['k0fe','k0ok'],{cost:300}],['k1q',['k1a','k1b'],['k1no','k1ok'],{own:1,need:3}],['k2q',['k2a','k2b'],['k2ok','k2no']],[route===3?'eInd':'eK',[],[]]]}[r];
+ return L.concat(R).map((x,i)=>{const X=Object.assign({i:i+1},x[3]||{});return{tag:T('tag',X).trim(),q:T(x[0],X),op:x[1].map(k=>T(k,X)),res:x[2].map(k=>T(k,X)),branch:!!x[4]};});
+}
+let SC=[],cur=0;
+function show(){clearTimeout(timer);const s=SC[cur];if(!s){close();return;}
+ $('lfTag').textContent=s.tag;$('lfPg').style.width=((cur+1)/SC.length*100)+'%';$('lfRes').textContent='';
+ const tx=$('lfTx');tx.textContent='';let i=0;const full=s.q;const step=()=>{i+=2;tx.textContent=full.slice(0,i);if(i<full.length)timer=setTimeout(step,18);else after();};step();
+ function after(){const op=$('lfOp');op.innerHTML='';
+  const pickDef=s.branch?Math.min(2,+$('lfRoute').value):0;
+  if(!s.op.length){op.innerHTML=`<button>${cur===SC.length-1?'끝 ✕':'다음 ▶'}</button>`;op.firstChild.onclick=()=>{cur++;show();};if(auto)timer=setTimeout(()=>{cur++;show();},2600);return;}
+  s.op.forEach((o,k)=>{const b=document.createElement('button');b.textContent=o;b.onclick=()=>pick(k);op.appendChild(b);});
+  if(auto)timer=setTimeout(()=>pick(pickDef),2200);}
+ function pick(k){clearTimeout(timer);$('lfRes').textContent=s.res[k]||'';$('lfOp').innerHTML='';
+  if(s.branch&&k!==Math.min(2,+$('lfRoute').value)){$('lfRoute').value=String(k);SC=SC.slice(0,cur+1).concat(scenes(D[lang],job,k).slice(cur+1));}
+  timer=setTimeout(()=>{cur++;show();},auto?1800:1300);}
+}
+function close(){clearTimeout(timer);$('lfov').classList.remove('on');}
+async function play(){const d=await load(lang);if(!d)return;SC=scenes(d,job,+$('lfRoute').value);cur=0;$('lfov').classList.add('on');$('lfov').dir=lang==='ar'?'rtl':'ltr';show();}
+async function list(){const d=await load(lang);if(!d)return;const g={};
+ const r=+$('lfRoute').value;const sc=scenes(d,job,r);
+ $('lfList').innerHTML=`<div class="panel"><b>${jobName(job)}</b> · ${$('lfRoute').selectedOptions[0].text}<ol>${sc.map(s=>`<li>${s.q.replace(/</g,'&lt;')}</li>`).join('')}</ol></div>`;}
+function jobs(){const G={};LIFEP.forEach(p=>(G[p[3]]=G[p[3]]||[]).push(p));
+ $('lfJobs').innerHTML=Object.entries(G).map(([g,ps])=>`<div class="lf-grp">${g}</div><div class="lf-jobs">${ps.map(p=>`<button data-j="${p[0]}" class="${p[0]===job?'on':''} ${g==='새 직업'?'new':''}">${lang==='ko'?p[1]:p[2]}</button>`).join('')}</div>`).join('');
+ $('lfJobs').querySelectorAll('[data-j]').forEach(b=>b.onclick=()=>{job=b.dataset.j;jobs();list();});}
+$('lfLang').onchange=e=>{lang=e.target.value;jobs();list();};$('lfRoute').onchange=list;
+$('lfPlay').onclick=()=>{auto=false;play();};$('lfAuto').onclick=()=>{auto=true;play();};$('lfX').onclick=close;
+$('lfov').addEventListener('click',e=>{if(e.target.id==='lfov')close();});document.addEventListener('keydown',e=>{if(e.key==='Escape')close();});
+const EN={early:'조선 초기',mid:'임진왜란',famine:'대기근',late:'조선 후기',end:'조선 말기',colonial:'일제강점기'};
+$('lfNew').querySelector('tbody').innerHTML=LIFEP.filter(p=>p[3]==='새 직업').map(p=>{const e=LIFEERA[p[0]];const a=LIFEACT[p[0]]||['',''];return`<tr><td><b>${p[1]}</b> <span class="note">${p[2]}</span></td><td>${e?e.map(x=>EN[x]).join('·'):'모든 시대'}</td><td>${a[0]} <span class="note">(${a[2]})</span></td></tr>`;}).join('');
+jobs();list();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,808 @@
+{
+  "job": "cook",
+  "name": "Chef de banquet",
+  "chapters": [
+    "Apprenti de découpe en office",
+    "Aide-cuisinier d'office noble",
+    "Cuisinier de banquet lettré",
+    "Chef d'accueil de relais local",
+    "Chef principal du palais provincial",
+    "Maître-queux renommé de la capitale",
+    "Chef des réceptions d'émissaires d'État",
+    "Chef attitré des cuisines royales",
+    "Maître chef du Sojubang royal",
+    "Grand chef suprême des festins royaux"
+  ],
+  "templates": [
+    {
+      "id": "ck01",
+      "m": "scene",
+      "title": "Cuire de fines crêpes à neuf garnitures pour {a}",
+      "ladder": [
+        "une table de lettrés conviviale",
+        "une table d'hôtes de salon noble",
+        "une grande table de relais provincial",
+        "un festin de noces d'or de notables",
+        "un banquet d'adieu pour le gouverneur",
+        "un festin d'hommage chez un ministre",
+        "une table d'accueil des envoyés d'État",
+        "un banquet festif de la famille royale",
+        "le banquet privé d'anniversaire du Roi",
+        "un grand banquet d'État à Gyeonghoeru"
+      ],
+      "scene": {
+        "setup": "Pour sublimer {a} devant d'illustres convives, vous posez une plaque en fonte sur des braises douces. Une pâte épaisse alourdit les huit garnitures, et un feu vif cloque et déchire les disques.",
+        "opts": [
+          {
+            "t": "Huiler légèrement la plaque au coton imbibé d'huile de pignon et étaler la pâte en disques réguliers",
+            "stat": "cra",
+            "ok": "Des crêpes translucides et égales s'empilent telle de la soie, arrachant des murmures admiratifs à toute l'office.",
+            "ko": "Des bords secs ont gâté trois crêpes, aussitôt écartées pour en cuire de nouvelles avec soin."
+          },
+          {
+            "t": "Répartir les braises cendrées sous la fonte pour maintenir une chaleur douce du centre aux bords",
+            "stat": "int",
+            "ok": "Sans la moindre suie, des crêpes pâles et tendres ont sublimé la finesse des huit viandes et légumes.",
+            "ko": "Une chaleur un peu vive au centre a doré la première fournée, exigeant un lit de cendre en plus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck02",
+      "m": "pact",
+      "title": "Garnir aux cinq couleurs et arroser de bouillon {a}",
+      "ladder": [
+        "un sinseollo d'hiver au tendron de bœuf",
+        "un sinseollo noble aux boulettes de viande",
+        "un sinseollo d'auberge au faisan sauvage",
+        "un sinseollo de banquet au concombre de mer",
+        "un sinseollo de ministre à l'ormeau",
+        "un sinseollo terre-mer de réception",
+        "un sinseollo festif au bouillon de pignons",
+        "un sinseollo royal aux matsutakés",
+        "un sinseollo du palais au faisan frais",
+        "un sinseollo du trône aux huit délices"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "ck03",
+      "m": "scene",
+      "title": "Trancher finement {a} sans meurtrir la chair",
+      "ladder": [
+        "une alose de rivière printanière",
+        "un ayu des rapides clairs",
+        "une alose côtière d'été",
+        "un fugu jaune de Ganghwa",
+        "un mulet gris du vent froid",
+        "une dorade rose du Sud",
+        "un faisan gras des monts d'hiver",
+        "une sériole géante des grands fonds",
+        "un maigre vivant du tribut royal",
+        "un grand flétan d'élite royale"
+      ],
+      "scene": {
+        "setup": "Vous déposez {a} sur le billot et saisissez un long couteau essuyé. Une arête oubliée ou un geste hésitant réchauffant la chair de votre paume ruinerait sa texture ferme.",
+        "opts": [
+          {
+            "t": "Suivre l'arête d'un trait net de la pointe et trancher finement à contre-fil",
+            "stat": "cra",
+            "ok": "Des tranches nacrées laissent deviner les motifs de la porcelaine, couronnant la table.",
+            "ko": "En retirant les arêtes ventrales, quelques tranches irrégulières ont fini en beignets poêlés."
+          },
+          {
+            "t": "Glacer vos mains à l'eau du puits et lever les filets d'un geste vif pour bloquer la chaleur",
+            "stat": "int",
+            "ok": "Tendres et fermes à la fois, ces bouchées ont disparu sitôt posées sur la table du banquet.",
+            "ko": "La minutie vous ayant ralenti, des assiettes en porcelaine fraîche ont ravivé le croquant."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck04",
+      "m": "pact",
+      "title": "Griller du neobiani sur braises de chêne : {a}",
+      "ladder": [
+        "tende de tranche marinée à la poire",
+        "pointe de surlonge au soja clair",
+        "rumsteck parfumé à l'huile de sésame",
+        "macreuse de bœuf glacée au miel",
+        "faux-filet pané aux pignons",
+        "plat-de-côtes mariné au gingembre",
+        "entrecôte affinée au vin de riz",
+        "filet tendre au soja vieilli trois ans",
+        "entrecôte persillée de rang royal",
+        "filet suprême de grand banquet"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ck05",
+      "m": "scene",
+      "title": "Choisir à l'aube les meilleurs mets dans {a} sous la brume",
+      "ladder": [
+        "un étal de légumes hors des portes",
+        "les halles aux poissons de Mapo",
+        "les viviers fluviaux de Noryangjin",
+        "le marché d'herbes de la porte Est",
+        "les comptoirs de poisson sec à Baeogae",
+        "les poissonneries des Six Guildes à Jongno",
+        "la criée de gros en marée de Chilpae",
+        "les quais des tributs près de la Glacière",
+        "les pêcheries royales du fleuve Han",
+        "la cour des tributs des huit provinces"
+      ],
+      "scene": {
+        "setup": "Au chant du coq, lanterne en main, vous filez vers {a} en pleine effervescence. Avant les grands festins, devancer les rivaux pour des branchies écarlates et des feuilles perlées de rosée décide de la moitié du banquet.",
+        "opts": [
+          {
+            "t": "Examiner au doigt et au nez l'éclat des branchies, les écailles et la fraîcheur des tiges",
+            "stat": "int",
+            "ok": "En ne prenant que des pièces sans défaut, vous assurez d'avance la moitié du triomphe du jour.",
+            "ko": "Un bouquet choisi au jugé cachait des feuilles fanées dessous, vite échangé sur place."
+          },
+          {
+            "t": "Gratifier pêcheurs et courtiers fidèles et promettre vos commandes de fête pour obtenir les primeurs",
+            "stat": "biz",
+            "ok": "Les mets rares cachés au fond des coffres ont tous garni vos paniers à juste prix.",
+            "ko": "L'enchère d'un autre intendant noble vous a coûté quelques pièces de cuivre en plus pour la caisse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck06",
+      "m": "pact",
+      "title": "Pétrir au miel et frire des yakgwa feuilletés pour {a}",
+      "ladder": [
+        "un plateau à thé de maison lettrée",
+        "une table de présents de fiançailles",
+        "un plateau d'anniversaire d'un notable",
+        "une table de thé d'accueil d'auberge",
+        "un plateau de fête provincial officiel",
+        "un festin nuptial chez un haut ministre",
+        "une table de thé pour envoyés d'État",
+        "un coffret de douceurs du palais intérieur",
+        "un plateau monté pour la Reine douairière",
+        "le banquet à neuf étages d'Injeongjeon"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ck07",
+      "m": "scene",
+      "title": "Dégraisser à la perfection pour clarifier {a}",
+      "ladder": [
+        "un premier bouillon de tendron de bœuf",
+        "un potage de jarret et radis d'automne",
+        "un bouillon de faisan des monts d'hiver",
+        "un consommé d'ormeau et concombre de mer",
+        "un bouillon clair de coquelet aux lichens",
+        "un fumet de vessie de maigre séchée",
+        "un bouillon fortifiant de tripes et jarret",
+        "un consommé royal de poule soie noire",
+        "un bouillon de faisan doré d'ambassade",
+        "un bouillon clair suprême dragon-phénix"
+      ],
+      "scene": {
+        "setup": "Vous soulevez le lourd couvercle du chaudron où mijote {a}. La moindre flambée troublerait sa limpidité cristalline, privant les mets nobles et royaux de leur raffinement.",
+        "opts": [
+          {
+            "t": "Écumer finement à la louche et filtrer deux fois sur coton humide froid pour un éclat ambré",
+            "stat": "cra",
+            "ok": "Limpide jusqu'au fond du bol et pourtant riche en bouche, un bouillon doré suprême est né.",
+            "ko": "Presser trop fort l'étamine a laissé passer un dépôt fin, obligeant à un second filtrage."
+          },
+          {
+            "t": "Cerner le foyer de charbon de chêne sans flamme plutôt que de bois pour un doux frémissement",
+            "stat": "int",
+            "ok": "La viande est restée intacte et son suc s'est libéré, offrant une profondeur exquise avec peu de soja.",
+            "ko": "Les braises ayant faibli, votre poignet vous fait mal à force d'éventer pour raviver le feu."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck08",
+      "m": "pact",
+      "title": "Dresser un festin officiel à douze plats pour {a}",
+      "ladder": [
+        "les repas solennels du patriarche du clan",
+        "une table d'honneur de notable rural",
+        "un banquet d'inspection du gouverneur",
+        "un festin d'alliance chez un ministre de la capitale",
+        "un banquet du Pavillon des Sages Doyens",
+        "le repas de midi du Prince héritier après ses leçons",
+        "la table matinale privée de la Reine",
+        "le banquet d'hommage à la Reine douairière",
+        "le sura du soir de Sa Majesté en ses appartements",
+        "une présentation royale de fête en salle du trône"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "ck09",
+      "m": "scene",
+      "title": "Servir un banquet d'État raffiné, pensé pour {a}",
+      "ladder": [
+        "des émissaires de courtoisie de Tsushima",
+        "une mission de gratitude de Ryukyu",
+        "des délégués tributaires des clans du Nord",
+        "des envoyés de comptoirs marchands d'Osaka",
+        "des messagers d'amitié des tribus des steppes",
+        "des commissaires officiels du shogunat d'Edo",
+        "des officiers ministériels venus de Shenyang",
+        "les envoyés adjoints de la mission d'hiver à Pékin",
+        "les commissaires en chef de la capitale impériale",
+        "une grande ambassade d'investiture d'État"
+      ],
+      "scene": {
+        "setup": "Vous dirigez le banquet d'accueil pour {a}, à l'appétit fragilisé par un long voyage. Épices inconnues ou mets trop gras laisseraient les baguettes immobiles et terniraient l'hospitalité du royaume.",
+        "opts": [
+          {
+            "t": "Consulter les interprètes sur les goûts du pays et marier avec finesse les saveurs pures de saison du Joseon",
+            "stat": "tac",
+            "ok": "Les envoyés vidèrent chaque bol, louant ces saveurs subtiles et profondes encore jamais goûtées.",
+            "ko": "L'assaisonnement léger ravit les chefs de mission, mais les officiers d'escorte demandèrent des condiments salés."
+          },
+          {
+            "t": "Couronner les plats de garnitures aux cinq couleurs et de fleurs de poirier sculptées pour éblouir d'emblée",
+            "stat": "cra",
+            "ok": "Charmé dès le lever des nappes, le premier envoyé composa un poème louant l'art du maître queux.",
+            "ko": "La sculpture minutieuse tiédit un peu les bouillons, obligeant à servir d'abord la marmite sur brasero."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck10",
+      "m": "pact",
+      "title": "Tailler l'omelette jaune et blanche en fils fins pour {a}",
+      "ladder": [
+        "les garnitures de nouilles chaudes en bouillon clair",
+        "les garnitures de tteokguk au faisan du Nouvel An",
+        "le sommet des gambas froides sauce pignons",
+        "les lanières cinq couleurs du japchae aux champignons",
+        "le cœur de la salade de gelée de mungo",
+        "le dessus du bouillon clair aux raviolis de poisson",
+        "le haut de la soupe froide aux raviolis carrés",
+        "les rubans du sinseollo de banquet diplomatique",
+        "les fils cinq couleurs des nouilles du banquet intérieur",
+        "la garniture centrale du grand plateau royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ck11",
+      "m": "scene",
+      "title": "Façonner et cuire à la vapeur de délicats raviolis avec {a} sans les déchirer",
+      "ladder": [
+        "des filets blancs de flet printanier",
+        "de fins filets de sole côtière",
+        "des filets frais de poisson-mandarin de rivière",
+        "des filets dorsaux de bar d'avant-été",
+        "des filets de maigre jaune de l'Ouest",
+        "des filets de ventre de daurade du Sud",
+        "de fins filets de thazard d'automne",
+        "des filets de maigre offerts à la Cour",
+        "des filets de grand flétan d'apparat",
+        "des filets de fugu pour la table royale"
+      ],
+      "scene": {
+        "setup": "Au lieu d'une pâte de blé, {a} saupoudrés d'amidon envelopperont la farce de bœuf haché, shiitakés et pignons. Des coups de maillet trop forts écrasent la chair délicate, et une vapeur trop vive fend les jointures en demi-lune.",
+        "opts": [
+          {
+            "t": "Aplatir doucement la chair au maillet en bois, saupoudrer un fin voile d'amidon et pincer fermement les bords en demi-lune",
+            "stat": "cra",
+            "ok": "En levant le couvercle du cuiseur, le jus savoureux luisait intact sous une peau translucide couleur de jade.",
+            "ko": "Deux jointures s'ouvrirent un peu, mais les faire flotter doucement en bouillon aux pignons sauva la présentation."
+          },
+          {
+            "t": "Tapisser la grille d'aiguilles de pin pour ôter l'odeur marine et cuire brièvement dès que la vapeur monte",
+            "stat": "int",
+            "ok": "Le parfum subtil de pin s'unit au poisson fondant, créant un chef-d'œuvre tendre pour les aînés.",
+            "ko": "Un lit d'aiguilles trop épais diffusa un vif arôme de résine, mais le soja vinaigré équilibra chaque bouchée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck12",
+      "m": "pact",
+      "title": "Évider le fruit et le mijoter doucement avec du miel et des herbes pour préparer {a}",
+      "ladder": [
+        "un punch de poire fraîche au poivre",
+        "un punch au kaki de Cheongdo et yuzu",
+        "des tranches de courge d'hiver au miel",
+        "une compote royale de poire d'automne au gingembre",
+        "un punch de poire à l'omija du mont Jiri",
+        "des douceurs aux jujubes de Boeun et pignons",
+        "un pot au miel, jujubes et ginseng de Geumsan",
+        "une compote de poire et grenade d'apparat",
+        "un yuzu farci en tribut des cuisines royales",
+        "une compote de poire aux cent fleurs de banquet royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "ck13",
+      "m": "scene",
+      "title": "Maintenir une fraîcheur glacée pour {a} en pleine canicule grâce aux blocs de la Glacière de l'Ouest",
+      "ladder": [
+        "une soupe froide de concombre au sésame grillé",
+        "un bouillon glacé de poulet à la moutarde",
+        "une soupe de poulet filtrée au sésame blanc",
+        "une salade froide de méduse à la poire",
+        "une salade froide de gambas sauce pignons",
+        "des nouilles de sarrasin au bouillon dongchimi",
+        "de l'ormeau cru du solstice pour les réceptions",
+        "du poisson cru tranché pour le festin caniculaire",
+        "du fugu cru du tribut de Dano au Sojubang",
+        "la soupe crémeuse au sésame blanc du roi"
+      ],
+      "scene": {
+        "setup": "Sous une chaleur torride, il faut préserver le croquant glacé et la salubrité pour {a} jusqu'au service du banquet. Le contact direct de la glace dilue l'assaisonnement avec l'eau fondue, tandis que sans froid les bols tournent vite.",
+        "opts": [
+          {
+            "t": "Garnir une large bassine de laiton de balle de riz et de glace, et y poser au sec la porcelaine blanche couverte",
+            "stat": "int",
+            "ok": "Sans une goutte d'eau fondue, le froid mordant et la richesse des noix demeurèrent intacts jusqu'à table.",
+            "ko": "Un peu de poussière de balle de riz s'était collée aux couvercles, vite essuyée au linge sec avant le service."
+          },
+          {
+            "t": "Coordonner les porteurs pour sortir les bols couverts à l'instant exact où les convives lèvent leur cuillère",
+            "stat": "tac",
+            "ok": "La rosée perlant sur le laiton glacé dissipa d'un coup la touffeur estivale de toute la salle.",
+            "ko": "Une brève attente au couloir mit le tempo à l'épreuve, mais l'épais laiton garda une fraîcheur généreuse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck14",
+      "m": "pact",
+      "title": "Préparer la gelée de haricot mungo et assaisonner le tangpyeongchae pour {a}",
+      "ladder": [
+        "les repas sobres des étudiants de l'Académie",
+        "les plateaux d'un cercle poétique de lettrés",
+        "les banquets printaniers d'entente du conseil local",
+        "les tables d'accueil d'un nouveau magistrat",
+        "les soupers de garde des érudits du Hongmungwan",
+        "les dîners amicaux des officiers des Six Ministères",
+        "les banquets réguliers du Conseil de Défense",
+        "les festins joyeux des doyens du Giroso",
+        "les tables offertes après la leçon royale",
+        "un grand banquet d'harmonie de toute la Cour"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ck15",
+      "m": "scene",
+      "title": "Dresser bien d'aplomb les hauts plateaux d'apparat pour {a}",
+      "ladder": [
+        "une tour de fruits de cinq pouces pour un riche banquet",
+        "un cylindre de friandises soufflées de jubilé noble",
+        "une tour de kakis séchés et jujubes de fête provinciale",
+        "une pile de confiseries de sept pouces chez un ministre",
+        "une tour de fruits aux huit couleurs pour les réceptions",
+        "une pile de yakgwa de neuf pouces du clan royal",
+        "une grande tour de noce pour le prince héritier",
+        "une pile assortie des soixante ans de la reine douairière",
+        "la tour fleurie de douze pouces d'Injeongjeon",
+        "la plus haute pagode de joyaux du pavillon Gyeonghoeru"
+      ],
+      "scene": {
+        "setup": "S'élevant d'étage en étage pour parer la grand-salle, {a} exige un équilibre exact et une symétrie aux cinq couleurs. Le moindre écart risque de faire s'écrouler tout l'édifice à l'entrée des porteurs, gâchant une fête faste.",
+        "opts": [
+          {
+            "t": "Trier des douceurs d'épaisseur et d'arête égales comme à la règle, en emboîtant serré dès la base",
+            "stat": "cra",
+            "ok": "Droite comme un fil à plomb, la tour majestueuse se dressa, couronnée de fleurs de soie.",
+            "ko": "Un léger dévers aux deux derniers anneaux exigea des brochettes de bambou cachées pour rétablir l'aplomb."
+          },
+          {
+            "t": "Badigeonner finement de sirop de malt et miel réduit entre les pièces pour souder les étages en secret",
+            "stat": "int",
+            "ok": "Portée sans un frémissement le long des vérandas, l'imposante pièce monta fièrement la garde jusqu'à la fin.",
+            "ko": "Le glaçage au malt bien pris colla ferme ensuite, exigeant la pointe du couteau pour garnir les coffrets."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck16",
+      "m": "pact",
+      "title": "Commander d'une seule voix les chaudrons de fonte et les feux pour {a}",
+      "ladder": [
+        "les cinq âtres d'une cuisine noble extérieure",
+        "l'office d'accueil d'un relais de comté",
+        "la grande cuisine de banquet du siège provincial",
+        "les tentes rituelles de l'Académie nationale",
+        "le pavillon de cuisine nuptiale d'un ministre",
+        "les salles de festin d'apparat des envoyés",
+        "les cuisines communes de fête du clan royal",
+        "les offices internes de contrôle du Saongwon",
+        "les douze braseros du Sojubang de Gyeongbokgung",
+        "le poste du chef suprême du Grand Banquet"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "ck17",
+      "m": "scene",
+      "title": "Inspecter {a} pour déceler toxines et mélanges nocifs avant les goûteuses de la Cour",
+      "ladder": [
+        "le goûter de midi après l'étude du prince",
+        "la bouillie de riz fortifiante de la princesse",
+        "les mets de vin offerts à un doyen ministre",
+        "les plats d'honneur d'un premier envoyé étranger",
+        "les accompagnements du soir de la reine",
+        "le plateau médicinal de la reine douairière",
+        "les neuf mets matinaux pour Sa Majesté",
+        "un souper nocturne de lecture royale",
+        "les mets du banquet d'alliance du clan royal",
+        "un grand sura royal de la salle du trône"
+      ],
+      "scene": {
+        "setup": "Juste avant que les plats couverts ne quittent la cuisine du palais, vous inspectez une dernière fois {a}. Outre le ternissement des cuillères d'argent, il faut repérer les accords incompatibles comme crabe et kaki ou porc et sarrasin.",
+        "opts": [
+          {
+            "t": "Vérifier de mémoire les traités d'interdits alimentaires tout en sondant chaque plat d'aiguilles et cuillères d'argent",
+            "stat": "int",
+            "ok": "Repérer tôt des kakis mûrs près des fruits de mer permit de les remplacer par du punch à la cannelle.",
+            "ko": "Le soufre d'un jaune d'œuf ternit à peine une pointe d'argent, causant des sueurs froides lors du double contrôle."
+          },
+          {
+            "t": "Goûter de concert l'assaisonnement et la chaleur, des bouillons brûlants aux herbes froides, avec les dames de cuisine",
+            "stat": "cra",
+            "ok": "Dès la première cuillerée, la goûteuse loua l'équilibre et la chaleur parfaits, ordonnant le service immédiat.",
+            "ko": "Un bouillon avait un peu trop réduit sur les braises, exigeant un trait de fond clair pour équilibrer le sel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck18",
+      "m": "pact",
+      "title": "Broyer finement pignons et sésame pour assaisonner {a}",
+      "ladder": [
+        "la salade de deodeok frais des monts",
+        "les pousses tendres d'angélique blanchies",
+        "la salade de pousses de bambou de Damyang",
+        "les tentacules de poulpe pochés en tranches",
+        "le coquelet effiloché à la moutarde",
+        "le plat de langue de bœuf sauce blanche",
+        "la salade froide de bigorneaux bouillis",
+        "la salade d'ormeaux vivants blanchis",
+        "Salade froide de gambas de la Cuisine royale",
+        "Plat royal de concombre de mer aux pignons"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ck19",
+      "m": "scene",
+      "title": "Dégorger et nettoyer {a} sans trace d'odeur forte",
+      "ladder": [
+        "feuillet et tripes de bœuf frais",
+        "poches d'œufs de mulet d'automne",
+        "côtes et abats tendres de cochon de lait",
+        "pieds de bœuf et jarrets gélatineux",
+        "rogue de silure et vessies de maigre",
+        "gésiers et cartilages de faisan sauvage",
+        "laitance de grande morue de la Cuisine royale",
+        "viscères médicinaux de poulet à os noirs",
+        "mets d'ailerons de requin du Protocole d'État",
+        "morceaux royaux pour bouillon de tripes"
+      ],
+      "scene": {
+        "setup": "Prisés comme mets fortifiants mais vite infects s'ils sont mal préparés, des paniers de {a} arrivent au cellier. Gros sel, farine de blé et jus de gingembre ne doivent laisser qu'une saveur pure et ferme.",
+        "opts": [
+          {
+            "t": "Frotter vigoureusement dans la farine et le gros sel égoutté avant de faire tremper dans du vin au gingembre",
+            "stat": "str",
+            "ok": "Vos avant-bras endoloris ont payé : toute odeur a disparu, ne laissant qu'une chair ferme et blanche comme neige.",
+            "ko": "Un frottage trop vif a déchiré le coin d'une fine membrane ; vous avez paré proprement les cœurs intacts."
+          },
+          {
+            "t": "Blanchir brièvement à l'eau bouillante avec poivre en grains et racines de ciboule pour fixer croquant et arôme",
+            "stat": "cra",
+            "ok": "Une cuisson croquante et tendre à souhait a poussé des ministres gourmets à quémander votre secret.",
+            "ko": "Sortir les pièces un demi-temps trop tard a légèrement recourbé les bords, vite assouplis par de fines entailles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck20",
+      "m": "pact",
+      "title": "Mijoter en marmite de stéatite sur braises de chêne : {a}",
+      "ladder": [
+        "shiitakés, tofu artisanal et légumes verts",
+        "poulpe vivant tendre et œnanthe aquatique",
+        "poitrine de bœuf et pleurotes",
+        "blanc de faisan sauvage et pignons",
+        "huîtres fraîches charnues et chou primeur",
+        "gambas géantes et ormeaux vivants",
+        "tripes de bœuf et champignons sauvages",
+        "matsutakés sauvages et faux-filet de choix",
+        "mets terre et mer du Protocole d'État",
+        "seunggiaktang d'hiver du palais"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "ck21",
+      "m": "scene",
+      "title": "Sauver {a} grâce aux mets de mer séchés quand l'averse coupe les livraisons",
+      "ladder": [
+        "un festin de lettrés après le rite d'école",
+        "un souper d'inspecteur secret au relais",
+        "une table d'accueil entre nobles alliés",
+        "un banquet de bienvenue pour l'inspecteur",
+        "une table de cercle poétique d'un ministre",
+        "un repas d'arrivée d'envoyés du Protocole",
+        "un banquet ordinaire du conseil clanique royal",
+        "un déjeuner du Conseil des Anciens",
+        "une table offerte au précepteur du prince",
+        "un souper royal nocturne urgent au palais"
+      ],
+      "scene": {
+        "setup": "Les crues ont bloqué les chevaux chargés de poisson frais, laissant vide le plat central pour {a} juste avant le service. Les mets séchés des coffres du cellier doivent rivaliser avec la pêche du jour.",
+        "opts": [
+          {
+            "t": "Réhydrater doucement concombres de mer et ormeaux séchés dans l'eau de lavage du riz pour un plat vapeur aux pignons raffiné",
+            "stat": "int",
+            "ok": "Une saveur plus profonde et ferme que le poisson cru a ravi les convives, louant une apparente spécialité maison.",
+            "ko": "Le cœur des ormeaux est resté un peu ferme, vite corrigé par un fin quadrillage au couteau."
+          },
+          {
+            "t": "Effilocher colin séché pilé et tripe de roche en effiloché tricolore servi avec un bouillon de boulettes de faisan",
+            "stat": "cra",
+            "ok": "L'effiloché de colin fondant et le riche bouillon ont élevé le repas au-dessus des menus habituels.",
+            "ko": "Effilocher le colin séché vous a couvert les doigts d'ampoules, mais le service est arrivé en salle à l'heure exacte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck22",
+      "m": "pact",
+      "title": "Hacher fin faisan et bœuf en boulettes tricolores : {a}",
+      "ladder": [
+        "bouchées de boulettes en bouillon clair",
+        "boulettes fleuries piquées de pignons",
+        "boulettes au tofu pour potage à l'œuf poché",
+        "galettes de viande poêlées en jujube",
+        "rouleaux farcis au concombre de mer réhydraté",
+        "beignets de chapeaux de shiitaké farcis",
+        "médaillons de faisan panés à l'œuf",
+        "galettes fil d'or du Protocole d'État",
+        "boulettes aux tripes de roche du Sojubang",
+        "grands plats terre-mer cinq couleurs de gala"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ck23",
+      "m": "scene",
+      "title": "Affûter {a} sur trois pierres graduées au fil rasoir",
+      "ladder": [
+        "un petit couteau d'office à légumes",
+        "un couteau à julienne manche bouleau",
+        "un couperet en fonte à écailler",
+        "un lourd couperet à os à dos épais",
+        "un couteau fin à poisson cru feuille de saule",
+        "un couteau fin à sculpter les décors",
+        "un large couteau à trancher la viande bouillie",
+        "un grand couteau royal forgé cent fois",
+        "un couteau ancien en acier bleu à poisson cru",
+        "un couteau-sabre de maître de la table royale"
+      ],
+      "scene": {
+        "setup": "Sous la lampe paisible après un grand festin, vous entretenez {a} usé par l'usage. Sans angle constant du grain épais à la pierre bleue fine, les coupes de demain écraseront les fibres délicates.",
+        "opts": [
+          {
+            "t": "Garder le poignet fixe de la pierre épaisse au grain moyen puis à la pierre fine pour un biseau miroir",
+            "stat": "cra",
+            "ok": "Assez tranchante pour fendre un cheveu au vol, la lame ravivée glisse légère comme une plume.",
+            "ko": "Un infime morfil persistait près de la pointe, exigeant quelques passes sur la pierre bleue fine."
+          },
+          {
+            "t": "Rincer la boue de fer, huiler légèrement au périlla et bien caler la soie dans le manche en bouleau",
+            "stat": "str",
+            "ok": "Protégée contre la rouille du cellier humide et bien équilibrée en main, la lame tient parfaitement.",
+            "ko": "Un huilage généreux a imposé un coup d'eau brûlante le lendemain matin avant de toucher la première planche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ck24",
+      "m": "pact",
+      "title": "Mijoter confiseries de fruits sculptés et confits limpides pour {a}",
+      "ladder": [
+        "un plateau à thé fleur de prunier de lettré",
+        "un coffret nuptial de fiançailles nobles",
+        "une boîte gigogne de soixantième anniversaire",
+        "un coffret laqué rouge d'accueil au relais",
+        "une boîte octogonale de fête provinciale",
+        "un plateau neuf cases incrusté de ministre",
+        "un coffret en porcelaine du Protocole d'État",
+        "une boîte bleu et blanc d'anniversaire royal",
+        "un coffret incrusté d'argent de la Reine Douairière",
+        "un grand pot en porcelaine blanche à neuf cases royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "ck25",
+      "m": "scene",
+      "title": "Compiler les canons culinaires nobles et royaux dans {a}",
+      "ladder": [
+        "un brouillon de recettes d'accueil quatre saisons",
+        "un registre de mets de banquet de relais local",
+        "un recueil culinaire de banquet provincial",
+        "un manuel secret de table noble de la capitale",
+        "un trésor de préparation des tributs marins",
+        "un registre de menus d'envoyés étrangers",
+        "un manuel d'expertise de la Cuisine royale",
+        "un grand livre du Sojubang des vingt-quatre termes",
+        "un manuel de dressage en pyramide des banquets",
+        "un grand recueil culinaire des Banquets royaux"
+      ],
+      "scene": {
+        "setup": "La maîtrise du feu, du fil et de l'assaisonnement acquise devant les foyers ardents est prête à entrer dans {a} pour les futurs chefs. Quantités et repères de flamme transmis à l'œil doivent être assez clairs pour être reproduits.",
+        "opts": [
+          {
+            "t": "Consigner les mesures exactes d'assaisonnement avec des croquis précis des braises et stades de cuisson",
+            "stat": "int",
+            "ok": "Un canon culinaire durable a vu le jour, permettant à tout chef de cour de recréer les mets du palais à l'identique.",
+            "ko": "Annoter les variations d'humidité saisonnières des légumes a doublé l'épaisseur prévue du manuscrit."
+          },
+          {
+            "t": "Placer les apprentis aînés devant les foyers vifs pour montrer ce toucher subtil que les mots ne rendent pas",
+            "stat": "cha",
+            "ok": "Touchés par le dévouement de leur maître, les disciples se sont exercés sans relâche pour perpétuer la lignée royale.",
+            "ko": "Un jeune apprenti impatient poussait encore trop le feu, exigeant votre main sûre près de la grille."
+          }
+        ]
+      }
+    }
+  ]
+}

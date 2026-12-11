@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>핵심 사건 삽화</title>
+<style>body{margin:0;background:#111;color:#eee;font-family:sans-serif;text-align:center}img{max-width:96vw;max-height:84vh;margin-top:10px}#t{font-size:22px;margin:10px}button{font-size:20px;padding:8px 24px;margin:6px}</style>
+<div id="t"></div><img id="i"><div><button onclick="go(-1)">◀ 이전</button><button onclick="go(1)">다음 ▶</button></div>
+<script>
+const L=[["ev_fall_fled","왕의 파천 · 행재소 이동"],["ev_fall_loyal","근왕병 집결 · 최후 항전"],["ev_fall_rising","의병 봉기 · 고을 탈환"],["ev_fall_captured","행재소 함락 · 임금 생포"],["ev_bf_imjin","대체역사 · 부산 대첩"],["ev_bf_famine","대체역사 · 경신대기근 극복"],["ev_bf_industry","대체역사 · 18세기 산업혁명"],["ev_bf_coalition","종반위기 · 열강 대연합 침공"],["ev_bf_plague","종반위기 · 전염병과 기후 대격변"],["ev_bf_timewarp","종반위기 · 미래 시간교란 세력"]];
+let k=0;function show(){i.src="img/"+L[k][0]+".webp";t.textContent=(k+1)+" / "+L.length+"  "+L[k][1]}
+function go(d){k=(k+d+L.length)%L.length;show()}document.onkeydown=e=>{if(e.key=="ArrowRight")go(1);if(e.key=="ArrowLeft")go(-1)};show();
+</script>

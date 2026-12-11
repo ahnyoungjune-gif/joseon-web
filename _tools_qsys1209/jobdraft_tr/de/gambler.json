@@ -1,0 +1,1018 @@
+{
+  "job": "gambler",
+  "name": "Spielplatzmeister",
+  "chapters": [
+    "Brettspieler in der Nachbargasse",
+    "Yut-Hüter am Dorfpavillon",
+    "Strohmattenleiter an der Fähre",
+    "Spielringführer auf dem Landmarkt",
+    "Festveranstalter der Kreisstadt",
+    "Oberleiter der großen Marktspiele",
+    "Ausrichter der Bezirksfestspiele",
+    "Großveranstalter der Südprovinzen",
+    "Spielaufseher an der Hauptstadtbrücke",
+    "Obermeister der Volksspiele aller Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "gm01",
+      "m": "scene",
+      "title": "Neue Strohmatte ausrollen und das Mannschafts-Yut eröffnen: {a}",
+      "ladder": [
+        "Schattenplatz unter der Dorfzelkove",
+        "Freier Platz am Unterdorfbrunnen",
+        "Weidenhügel an der Fährstelle",
+        "Weites Feld neben dem Getreidemarkt",
+        "Rasenfläche vor dem Südtor der Stadt",
+        "Versammlungsplatz vor dem Bezirksamt",
+        "Sandbank am Flussufer zum Frühlingsfest",
+        "Festwiese vor der Provinzgarnison",
+        "Hauptkreuzung am Glockenturm",
+        "Großer Festplatz vor dem Hauptstadttor"
+      ],
+      "scene": {
+        "setup": "{a} — Kaum wird am Festmorgen eine straffe Strohmatte mitten auf dem Platz ausgerollt, strömen Schaulustige dicht wie Wolken herbei. Vier Birkenholzstäbe fliegen hoch in die Luft, beide Lager feuern lautstark an, und der Spielleiter muss die Partie souverän lenken.",
+        "opts": [
+          {
+            "t": "Bei jedem Vierer- oder Fünferwurf mit kräftiger Stimme rhythmische Rufe anstimmen und Jubel entfachen",
+            "stat": "spe",
+            "ok": "Die klangvollen Anfeuerungsrufe ließen selbst eilige Passanten stehen bleiben und begeistert mitjubeln.",
+            "ko": "Vor lauter Stimmgewalt geriet das Zählen der Felder durcheinander und rief Protest auf beiden Seiten hervor."
+          },
+          {
+            "t": "Spielstärke und Wurfreihenfolge beider Seiten ausgewogen einteilen, damit es bis zum letzten Stein spannend bleibt",
+            "stat": "tac",
+            "ok": "Bis zum Zieleinlauf des allerletzten Spielsteins wogte das Duell hin und her und erntete tosenden Beifall.",
+            "ko": "Auf einer Seite sammelten sich zu viele Könner, sodass die Partie einseitig endete und die Spannung früh verflog."
+          },
+          {
+            "t": "Rings um die Matte Strohkissen und kühlen Süßreistrunk bereitstellen, damit Alte wie Kinder bequem zuschauen",
+            "stat": "cha",
+            "ok": "Dank der herzlichen Fürsorge verschmolz das ganze Viertel zu einem fröhlichen Nachbarschaftsfest.",
+            "ko": "Alles drängte zum Krug mit dem Süßreistrunk, wodurch der Wurfring in der Mitte arg eng wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm02",
+      "m": "scene",
+      "title": "Mit schlagfertigem Wortwitz Neugierige in den Wettkampfring locken: {a}",
+      "ladder": [
+        "Dorfburschen mit hölzernen Traggestellen",
+        "Frauen auf dem Weg vom Waschplatz",
+        "Reisende an der Fähranlegestelle",
+        "Marktbesucher mit geflochtenen Körben",
+        "Rastende Gelehrte auf Prüfungsreise",
+        "Auswärtige Hausierer im langen Zug",
+        "Stadtfamilien beim Festtagsausflug",
+        "Lebenslustige Müßiggänger aus vielen Orten",
+        "Passanten vor den Läden der Sechs Gilden",
+        "Festtagsmenge aus allen acht Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Matte und Spielgerät liegen bereit, doch die Vorübergehenden werfen nur verstohlene Blicke herüber, ohne näher zu treten. Also muss der Spielleiter zuerst Stimmung entfachen und den ersten mutigen Herausforderer gewinnen.",
+        "opts": [
+          {
+            "t": "Witzige Sprüche und Rätsel in die Runde werfen, Lachen wecken und ungezwungen zur ersten Partie einladen",
+            "stat": "spe",
+            "ok": "Tränen lachend krempelten die Umstehenden die Ärmel hoch und traten eifrig auf die Matte.",
+            "ko": "Ein gar zu kecker Scherz ließ einen würdevollen Passanten die Stirn runzeln und rasch weitergehen."
+          },
+          {
+            "t": "Vor aller Augen meisterhafte Würfe mit Yut-Stäben und Wurfpfeilen vorführen, um Ehrgeiz zu wecken",
+            "stat": "cra",
+            "ok": "Treffer um Treffer saß derart kunstvoll, dass lautes Staunen ausbrach und sich ein dichter Zuschauerring bildete.",
+            "ko": "Der Vorführpfeil prallte unglücklich vom Gefäßrand ab und erntete nur verlegenes Schmunzeln."
+          },
+          {
+            "t": "Den ersten Herausforderern das Startgeld erlassen und süße Malzstangen als Kostprobe reichen",
+            "stat": "biz",
+            "ok": "Angelockt von der süßen Gabe war die erste Runde rasch voll, und dahinter bildete sich eine lange Schlange.",
+            "ko": "Manch Schlitzohr steckte nur die Malzstange ein und schaute bloß zu, was etwas am Vorrat zehrte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm03",
+      "m": "scene",
+      "title": "Heimliche Mogelei aufdecken und ehrlichen Wettkampf sichern: {a}",
+      "ladder": [
+        "Einseitig abgeflachte Weiden-Yutstäbe",
+        "Unten mit Kiefernharz bestrichener Spielstein",
+        "Mit Eisenkern beschwerte Kupfermünze",
+        "Wurfpfeil mit absichtlich verdrehter Feder",
+        "An den Kanten beschliffener gezinkter Würfel",
+        "Heimlich mit Glaspulver bestrichene Drachenschnur",
+        "Im Kern mit Blei beschwerter Federfußball",
+        "Im Ärmel versteckter doppelter Spielstein",
+        "Bambuszählstab mit heimlich geänderten Kerben",
+        "Unten mit Magnetstein versehener Wurfpfeil"
+      ],
+      "scene": {
+        "setup": "{a} — Weil sich verdächtige Glückstreffer häufen, zeigt ein scharfer Blick, dass ein Teilnehmer heimlich manipuliertes Gerät eingeschleust hat. Sobald plumpe Tricks auf dem Volksplatz Fuß fassen, zerbricht das Vertrauen der gesamten Runde.",
+        "opts": [
+          {
+            "t": "Am abweichenden Rollklang und verschobenen Schwerpunkt sofort den Beweis sichern und offen vorzeigen",
+            "stat": "int",
+            "ok": "Überführt lief der Schummler rot an und gestand, während ringsum die Unbestechlichkeit des Leiters gelobt wurde.",
+            "ko": "Weil der Vorwurf fiel, ehe das Stück gefasst war, verschwand es flink im Ärmel und löste zähes Streiten aus."
+          },
+          {
+            "t": "Für alle folgenden Runden ruhig anordnen, dass ausschließlich frisch gestempeltes Spielgerät des Leiters gilt",
+            "stat": "tac",
+            "ok": "Ohne lautes Aufsehen war jeder Betrug im Keim erstickt, und das Turnier lief sauber bis zum Schluss.",
+            "ko": "Den übrigen Spielern den plötzlichen Gerätetausch zu erklären unterbrach kurzzeitig den Spielfluss."
+          },
+          {
+            "t": "Statt öffentlicher Bloßstellung mit einer spitzen, humorvollen Bemerkung erreichen, dass er das Stück selbst abgibt",
+            "stat": "cha",
+            "ok": "Die Zuschauer lachten gutmütig, der Ertappte senkte den Kopf, und die fröhliche Feststimmung blieb ungetrübt.",
+            "ko": "Auf den sanften Wink stellte sich der Dreiste taub und wollte unverfroren noch eine Runde erzwingen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm04",
+      "m": "scene",
+      "title": "Begehrten Siegerpreis aufstellen und Könner aus allen Gegenden rufen: {a}",
+      "ladder": [
+        "Korb voll Zuckermelonen samt Malzstangen",
+        "Frische Strohschuhe und ein Paar Hennen",
+        "Voller Scheffel duftender Neureis",
+        "Drei Ballen feines Hanftuch aus Andong",
+        "Vollständiges Messinggeschirr aus Anseong",
+        "Fünf Sack glänzend polierter Weißreis",
+        "Perlmuttlackiertes Schreibkästchen aus Tongyeong",
+        "Zehn Ballen edle Seide aus Jinju",
+        "Kräftiges Reitpferd von der Insel Jeju",
+        "Paar Silbermesser und ein stattlicher Gelbochse"
+      ],
+      "scene": {
+        "setup": "{a} — Hoch auf dem Podest prangt für alle sichtbar der Hauptpreis des großen Marktwettkampfs. Wenn sich die Kunde vom prächtigen Lohn herumspricht und Meister von weither anreisen, blüht zugleich der gesamte Marktplatz auf.",
+        "opts": [
+          {
+            "t": "Mit den Kaufmannsgilden gemeinsam werben und Startgelder sowie Zuschüsse sauber gegenrechnen",
+            "stat": "biz",
+            "ok": "Menschenmassen füllten den Platz, hoben den Umsatz aller umliegenden Läden und ließen satten Gewinn übrig.",
+            "ko": "Die Anschaffung der Preise fiel teurer aus als berechnet, sodass trotz vollen Platzes nur knapper Überschuss blieb."
+          },
+          {
+            "t": "Rote Seidenbanner spannen und große Anschläge bis in die Nachbarkreise aushängen",
+            "stat": "tac",
+            "ok": "Berühmte Könner nahmen weite Wege auf sich und sorgten für das stärkste Teilnehmerfeld überhaupt.",
+            "ko": "Weil die Anschläge zu spät hingen, erfuhren manche Meister aus fernen Orten erst verspätet davon."
+          },
+          {
+            "t": "Neben dem Hauptpreis auch zweite, dritte und Trostgaben reichlich verteilen, damit fast jeder froh heimkehrt",
+            "stat": "cha",
+            "ok": "Da kaum jemand leer ausging, blieben selbst Ausgeschiedene bis zuletzt und spendeten herzlichen Beifall.",
+            "ko": "Durch die feine Aufteilung auf viele Ränge wirkte der oberste Siegerpreis ein klein wenig bescheidener."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm05",
+      "m": "scene",
+      "title": "Streit um einen schräg verkanteten Würfel auf dem Spielbrett schlichten: {a}",
+      "ladder": [
+        "Alter Brettspielfreund und ehrwürdiger Dorflehrer",
+        "Müllermeister und kräftiger Dorfschmied",
+        "Oberfährmann und Schreiber des Handelshauses",
+        "Arzt der Kräuterapotheke und fahrender Buchhändler",
+        "Oberster Kreisschreiber und betagter Ortsvorsteher",
+        "Student der Königlichen Akademie und Provinzgelehrter",
+        "Ginsengkaufmann aus Gaeseong und Tuchgroßhändler",
+        "Berühmter Schöngeist und Herr aus königlicher Sippe",
+        "Meister des Südens und Vertreter des Westens",
+        "Würdenträger des Ältestenrats und Landesmeister"
+      ],
+      "scene": {
+        "setup": "{a} — Als ein Holzwürfel schräg an der Brettkante hängen bleibt, pochen beide Seiten lautstark auf die für sie günstige Augenzahl. Zwischen zwei ehrbewussten Herren braucht es kluge Schlichtung, damit die Partie nicht im Zorn zerbricht.",
+        "opts": [
+          {
+            "t": "Sich exakt auf überlieferte Spielregeln berufen, den schiefen Wurf für ungültig erklären und neu würfeln lassen",
+            "stat": "int",
+            "ok": "Vor der klaren klassischen Regelauslegung nickten beide Parteien ohne Widerrede und fügten sich.",
+            "ko": "Abweichende Ortsbräuche gerieten in die Erklärung, worauf eine Seite Einspruch erhob und alles aufhielt."
+          },
+          {
+            "t": "Die hohe Kunst beider Spieler rühmen und höflich zu einem neuen Wurf einladen, der eines echten Duells würdig ist",
+            "stat": "spe",
+            "ok": "In ihrer Ehre bestärkt lachten beide Herren herzlich und griffen bereitwillig wieder zum Würfelbecher.",
+            "ko": "Der Tonfall klang leicht zugunsten einer Seite, worauf der Gegner verschnupft die Arme verschränkte."
+          },
+          {
+            "t": "Künftigem Streit vorbeugen und ringsum eine saubere Holzleiste einsetzen, damit jeder Würfel flach aufliegt",
+            "stat": "cra",
+            "ok": "Dank der glatten Einfassung lag fortan jeder Wurf zweifelsfrei flach und ließ keinen Streit mehr aufkommen.",
+            "ko": "Die provisorische Leiste fiel etwas zu niedrig aus, sodass ein kräftig geworfener Würfel über den Rand sprang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm06",
+      "m": "scene",
+      "title": "Abstand gerecht abmessen und das Pfeilwerfen in die Vase leiten: {a}",
+      "ladder": [
+        "Enghalsiger Wasserkrug aus Ton",
+        "Zweihenkliger schlichter Irdenkrug",
+        "Dreifach gebundenes Bambusrohrziel",
+        "Klassische gegossene Bronzevase",
+        "Kupfergefäß mit Wolkenmuster und Seitenösen",
+        "Schmale Kleinvase vor dem Wandschirm",
+        "Schlanke weiße Porzellanvase",
+        "Klingendes Zielgefäß mit kleinen Glöckchen",
+        "Pflaumenblütenvase jenseits des Gartenteichs",
+        "Höfisches Messinggefäß mit Doppeldrachen"
+      ],
+      "scene": {
+        "setup": "{a} — Vor der großen Holzveranda steht das Gefäß lotrecht bereit, daneben zwölf rote und blaue Pfeile für einen formvollendeten Wettstreit. Sorgfältige Vorbereitung verhindert, dass Treffer wieder herausspringen oder Streit um die Schrittweite entsteht.",
+        "opts": [
+          {
+            "t": "Den Gefäßboden passend mit roten Bohnen füllen, damit treffende Pfeile satt einsinken statt herauszuprallen",
+            "stat": "cra",
+            "ok": "Jeder Treffer blieb mit hellem Klang kerzengerade stehen und entlockte den Werfern höchstes Lob.",
+            "ko": "Zu hoch eingefüllte Bohnen ließen den Schaft kaum eindringen, sodass Treffer seitlich über den Rand kippten."
+          },
+          {
+            "t": "Unabhängig von der Armlänge am Boden eine feste Bambuslatte für die Fußspitzen verankern",
+            "stat": "int",
+            "ok": "Die unbestechliche Abwurflinie schuf für jeden exakt gleiche Bedingungen und erstickte jeden Zweifel.",
+            "ko": "Ohne Blick auf den Wind gewählt, brachte plötzlicher Gegenwind Murren bei den späteren Werfern."
+          },
+          {
+            "t": "Bei Doppel- oder Ösentreffern feierlich die Trommel anschlagen, um vornehme Feststimmung zu wecken",
+            "stat": "cha",
+            "ok": "Zum satten Trommelklang jubelten Gelehrte und Bürger vereint auf einem heiteren Ehrenplatz.",
+            "ko": "Ein voreilig gehobener Schlägel mitten im Zielen ließ die Hand eines konzentrierten Werfers zucken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm07",
+      "m": "scene",
+      "title": "Hoch am Himmel den Schnurschnitt-Wettkampf der Drachen lenken: {a}",
+      "ladder": [
+        "Schlichter Nachbarschaftsdrachen aus Fensterpapier",
+        "Weißer Drachen mit schwarzem Tuschekreis",
+        "Rotgesäumter Halbmonddrachen",
+        "Mondsicheldrachen mit blauen Wellen",
+        "Straffer dreifarbiger Schilddrachen",
+        "Feldherrndrachen mit Kiefernzapfenschweif",
+        "Achteckiger Großdrachen mit Tigeraugen",
+        "Fledermausdrachen an porzellangehärteter Seidenschnur",
+        "Fünffarbig seidenbesetzter Doppeldrachen",
+        "Meisterhafter Phönix-Großschilddrachen vom Flussufer"
+      ],
+      "scene": {
+        "setup": "{a} — Im klaren Winterwind steigen zwei Drachen steil empor, bis sich ihre straffen Schnüre hoch am Himmel kreuzen und scharf aneinanderreiben. Während die Menge am Hang den Atem anhält, müssen Windbahn und Sicherheitsabstand klug geführt werden.",
+        "opts": [
+          {
+            "t": "Winddrehungen früh per Fahne anzeigen und beide Spieler weit genug trennen, damit sich keine Spulen verheddern",
+            "stat": "tac",
+            "ok": "Mit reichlich Platz konnten beide frei ablassen und einholen und boten ein atemberaubendes Himmelsduell.",
+            "ko": "Plötzlicher Seitenwind drückte die gespannte Schnur tief über die vordersten Zuschauer, die rasch zurückweichen mussten."
+          },
+          {
+            "t": "Vor Beginn beide Spulenschnüre mit bloßer Hand abstreifen, um verbotenes Eisenpulver oder unlauteren Belag auszuschließen",
+            "stat": "int",
+            "ok": "Nur ehrliche Porzellanstärke auf reiner Seide trat an, sodass allein wahre Spulenkunst den Sieg entschied.",
+            "ko": "Ein übersehener Verbindungsknoten löste sich mitten im Zugkampf von selbst und erzwang einen Neustart."
+          },
+          {
+            "t": "Dem abgetrennten, davonschwebenden Drachen laut nachrufen, er möge alles Unglück mit dem Wind davontragen",
+            "stat": "spe",
+            "ok": "Über den herzlichen Segensspruch lachte selbst der Unterlegene froh und klopfte dem Sieger auf die Schulter.",
+            "ko": "Allzu langes Preisen des Siegers neben dem enttäuschten Verlierer ließ kurz betretene Stille aufkommen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm08",
+      "m": "scene",
+      "title": "Bei plötzlichem Platzregen den Spielring rasch ins Trockene verlegen: {a}",
+      "ladder": [
+        "Geräumiger Schuppen an der Wassermühle",
+        "Schattenpavillon neben dem alten Dorfbaum",
+        "Langer Wandelgang der Fährherberge",
+        "Baumwollplane vor der Suppenschenke",
+        "Steingewölbe unter dem südlichen Stadttor",
+        "Großes Hanfzelt im Hof der Ortsversammlung",
+        "Breite Holzveranda neben dem Amtsgästehaus",
+        "Obergeschoss des Uferpavillons",
+        "Langer Ziegellaubengang der Seitengasse",
+        "Fünffarbiges Seidenzelt an der Hauptstadtbrücke"
+      ],
+      "scene": {
+        "setup": "{a} — Kurz vor dem Endspiel ziehen dunkle Wolken auf und dicke Tropfen prasseln herab, sodass sofort umgezogen werden muss. Weichen Spielpläne und Gerät im Regen auf, zerstiebt die mühsam aufgebaute Begeisterung im Nu.",
+        "opts": [
+          {
+            "t": "Mit den Helfern Matten und Holzbretter in einem Griff aufrollen, schultern und trocken unter Dach sprinten",
+            "stat": "str",
+            "ok": "Blitzschnell landete jedes einzelne Stück trocken im Schutz, und das Endspiel ging nahtlos weiter.",
+            "ko": "Beim eiligen Lauf durch den Matsch spritzte Schmutzwasser ans Mattenende und musste erst abgewischt werden."
+          },
+          {
+            "t": "Den aktuellen Stand sämtlicher Steine exakt auf einer Holztafel markieren und drinnen fehlerfrei wieder aufbauen",
+            "stat": "int",
+            "ok": "Die Stellung vor dem Schauer erstand bis auf den letzten Stein genau wieder und begeisterte beide Finalisten.",
+            "ko": "Bei einem einzigen Stein war das Feld unklar, sodass erst ein Abgleich beider Erinnerungen nötig wurde."
+          },
+          {
+            "t": "Unter der Traufe scherzen, selbst der Himmel wolle das Spitzenduell sehen, und die Menge bei Laune halten",
+            "stat": "cha",
+            "ok": "Zum Prasseln des Regens rückten alle noch enger zusammen und feuerten umso leidenschaftlicher an.",
+            "ko": "Beim tatenlosen Warten auf besseres Wetter trottete die Hälfte der gelangweilten Zuschauer vorzeitig heim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm09",
+      "m": "scene",
+      "title": "Klare Linien in die Steinplatte ziehen und ein Taktikduell starten: {a}",
+      "ladder": [
+        "Vierfeld-Brunnenbrett",
+        "Rundes Kürbisspielbrett",
+        "Zwölflinien-Feldspielbrett",
+        "Offenes Viereck-Radbrett",
+        "Doppelquadrat-Linienbrett",
+        "Vierundzwanzig-Punkte-Meisterbrett",
+        "Wagenrad-Taktikbrett",
+        "Achttore-Aufstellungsbrett",
+        "Festungsbelagerungs-Großbrett",
+        "Sechsunddreißig-Wege-Meisterfeld"
+      ],
+      "scene": {
+        "setup": "{a} — Auf schattigen Holzbänken und flachen Hofsteinen sind scharfe Linien gezogen, auf denen schwarze und weiße Kiesel zum Denkduell bereitliegen. Da schon ein einziger Fehlzug in die Falle führt, beugen sich Jung und Alt gebannt über das Feld.",
+        "opts": [
+          {
+            "t": "Mit Meißel und Ahle gleichmäßige Rillen ziehen und weißen Kalk einreiben, damit kein Windstoß die Linien tilgt",
+            "stat": "cra",
+            "ok": "Gestochen scharf hoben sich die Bahnen ab, sodass selbst Zuschauer aus der hinteren Reihe jeden Zug verfolgten.",
+            "ko": "Bloß oberflächlich aufgestreuter Kalk verwischte unter streifenden Ärmeln und musste neu gezogen werden."
+          },
+          {
+            "t": "Vorlaute Ratgeber am Rand witzig bremsen und die Bedenkzeit sauber nach der Kerbe eines Räucherstäbchens begrenzen",
+            "stat": "tac",
+            "ok": "Ohne Dreinreden vom Rand folgte Zug auf Zug in packendem Tempo voller scharfer Wendungen.",
+            "ko": "Redseligen Alten am Rand ließ sich der Mund nicht verbieten, bis ein Spieler genervt die Stirn runzelte."
+          },
+          {
+            "t": "Nach Spielende den entscheidenden Meisterzug anschaulich nachstellen und den Zuschauern erläutern",
+            "stat": "int",
+            "ok": "Die einleuchtende Erklärung begeisterte selbst Neulinge so sehr, dass sie sich sofort für die nächste Runde meldeten.",
+            "ko": "Gar zu verwickelte Nebenvarianten zogen sich in die Länge, bis die zuschauenden Kinder gelangweilt davonzogen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm10",
+      "m": "scene",
+      "title": "Zum Klang des Messinggongs jeden Tritt beim Federfußball zählen: {a}",
+      "ladder": [
+        "Einbeiniges Ausdauerhochhalten",
+        "Schwebendes Spiel ohne Absetzen",
+        "Wechselseitiges Beidfußspiel",
+        "Fersenschlag hinter dem Knöchel",
+        "Hohes Kniehebespiel",
+        "Rundspiel zu dritt im Kreis",
+        "Schlagwechsel über das gespannte Seil",
+        "Überkopf-Rückwärtsschlag",
+        "Staffelspiel von fünf Könnern",
+        "Landesmeisterschaft der hundert Tritte"
+      ],
+      "scene": {
+        "setup": "{a} — Eine gelochte Kupfermünze mit Fasanenfeder und Papierquasten schwirrt durch die Luft, während die Endrunde tobt. Bei den blitzschnellen Fußbewegungen führt jeder Zählfehler oder unklare Bodenkontakt sofort zu lautem Einspruch.",
+        "opts": [
+          {
+            "t": "Bei jedem zehnten Tritt das Bambusholz schlagen und vor aller Augen ein Zählstäbchen in den Krug legen",
+            "stat": "int",
+            "ok": "Hörbarer Schlag und sichtbare Stäbchen hielten selbst Hunderte Tritte ohne den geringsten Irrtum fest.",
+            "ko": "Im lauten Jubel ging ein Ruf unter, wurde doppelt gezählt und wich vom Stand des Hilfsrichters ab."
+          },
+          {
+            "t": "Eigenhändig gefertigte Einheitsstücke mit exakt gleichem Münzgewicht und gleicher Quastenlänge ausgeben",
+            "stat": "cra",
+            "ok": "Gleichmäßiger Schwebezug in der Luft erlaubte den Könnern, ihre kunstvollsten Fußtechniken voll auszuspielen.",
+            "ko": "Zu fein geschnittene Papierstreifen rissen mitten im hitzigen Ballwechsel ab und erzwangen eine Unterbrechung."
+          },
+          {
+            "t": "Kurz vor einer neuen Bestmarke Gong und Trommel immer rascher antreiben, bis der ganze Platz bebt",
+            "stat": "spe",
+            "ok": "Beflügelt vom mitreißenden Takt brach der Spieler den Rekord unter ohrenbetäubendem Jubel.",
+            "ko": "Der gar zu hastig angezogene Rhythmus brachte den Atem des Spielers kurz vor dem Ziel aus dem Tritt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm11",
+      "m": "scene",
+      "title": "Die Ämterlaufbahn-Tafel ausrollen und den Würfelstab kreisen lassen: {a}",
+      "ladder": [
+        "Mit Tusche gezeichnete einfache Papierkarte",
+        "Anfängertafel der Ämter für Dorfschüler",
+        "Holzdrucktafel der Provinzprüfungsränge",
+        "Fest kaschierte Ämterkarte aller acht Provinzen",
+        "Farbig bemalte Tafel der Zivil- und Militärränge",
+        "Seidengesäumte Aufstiegstafel der Sechs Ministerien",
+        "Von Meisterhand geschriebene große Hofrangtafel",
+        "Rangplan der Königlichen Gelehrtenhalle",
+        "Goldbeschriftete Großtafel des Staatsrats",
+        "Königliche Prachtausgabe aus altem Adelsbesitz"
+      ],
+      "scene": {
+        "setup": "{a} — Kaum liegt die breite Rolle auf der Holzveranda offen, scharen sich junge Gelehrte und Klosterschüler mit leuchtenden Augen darum. Jeder Wurf des fünfkantigen Holzstabs entscheidet über den Aufstieg bis zum Kanzler oder den Sturz in die Amtsenthebung.",
+        "opts": [
+          {
+            "t": "Alle Beförderungs- und Strafwege der inneren wie äußeren Ämter auswendig beherrschen und die Steine flüssig ziehen",
+            "stat": "int",
+            "ok": "Selbst betagte Gelehrte staunten über die souveräne Ämterkunde und priesen die Verbindung von Spiel und Bildung.",
+            "ko": "Bei einem Versetzungsfeld der Provinzaufsicht stockte das Gedächtnis, und das Nachschlagen bremste den Schwung."
+          },
+          {
+            "t": "Beim Erreichen hoher Würdenfelder den würdevollen Auftritt eines Ministers nachahmen und für Heiterkeit sorgen",
+            "stat": "spe",
+            "ok": "Als ein zum Kanzler aufgestiegener Knabe sich imaginär den Bart strich, lachten die Erwachsenen Tränen.",
+            "ko": "Ein auf dem Entlassungsfeld gelandeter Spieler wurde etwas zu spöttisch geneckt und schwieg fortan betreten."
+          },
+          {
+            "t": "Dem Ersten, der den ehrenvollen Ruhestand erreicht, edle Pinsel und Tusche als Preis zur Förderung des Lerneifers stiften",
+            "stat": "biz",
+            "ok": "Schullehrer brachten scharenweise ihre Schützlinge mit, sodass der Andrang bis in die Nachbarorte wuchs.",
+            "ko": "Das zähe Ringen zog sich bis zur Dämmerung hin und musste schließlich mit zwei gemeinsamen Siegern enden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm12",
+      "m": "scene",
+      "title": "Einbeinigen Hahnenkampf im weißen Kalkkreis sicher leiten: {a}",
+      "ladder": [
+        "Altersklasse der kecken Nachbarskinder",
+        "Spitzengruppe der örtlichen Dorfschule",
+        "Riege junger Lastenträger von der Fähre",
+        "Jugendmannschaft vom Getreidemarkt",
+        "Vergleichskampf Unterdorf gegen Oberdorf",
+        "Festtagsauswahl kräftiger Stadtburschen",
+        "Schnelle Läufergruppe der Poststation",
+        "Geladene Kraftmänner der Südprovinzen",
+        "Bezirksauswahl der fünf Hauptstadtviertel",
+        "Endrunde der stärksten Männer aller Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Im weiten Kalkkreis stehen einander die Kämpfer gegenüber, ein Fußgelenk fest mit beiden Händen gepackt. Da nur mit dem Knie gestoßen und ausgewichen wird, gilt es Regelverstöße klar zu ahnden und Verletzungen zu verhüten.",
+        "opts": [
+          {
+            "t": "Gelöste Hände oder Übertreten der Kalklinie sofort abpfeifen und Stürzende beherzt mit eigenem Körper abfangen",
+            "stat": "str",
+            "ok": "Kippende Kämpfer wurden sicher aufgefangen, sodass ein packendes Turnier ohne jede Schramme gelang.",
+            "ko": "Beim Trennen zweier ineinander verkeilter Hünen purzelte man kurzerhand gemeinsam in den Hofstaub."
+          },
+          {
+            "t": "Große Gewichtsunterschiede meiden und auf zwei Gewinnsätze spielen lassen, damit Technik und Gleichgewicht glänzen",
+            "stat": "tac",
+            "ok": "Wendige Leichtgewichte ließen wuchtige Angriffe ins Leere laufen und ernteten stürmischen Jubel.",
+            "ko": "Durch hastigen Einzelentscheid schied ein Favorit nach kurzem Straucheln früh aus und ließ Enttäuschung zurück."
+          },
+          {
+            "t": "Nach jedem Kampf beide Gegner einander den Staub abklopfen und sich höflich verneigen lassen",
+            "stat": "cha",
+            "ok": "Selbst beim hitzigen Dorfvergleich klopften sich alle kameradschaftlich auf den Rücken und teilten froh ihren Reiswein.",
+            "ko": "Zwei noch erhitzte Kämpfer sofort zum Handschlag zu drängen sorgte für einen steifen, verlegenen Moment."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm13",
+      "m": "scene",
+      "title": "Abgespieltes Spielgerät spiegelglatt schnitzen und frisch einölen: {a}",
+      "ladder": [
+        "Kleine Yut-Stäbe aus festem Buschklee",
+        "Scheitförmige Yut-Stäbe aus rotem Jujubenholz",
+        "Schwere kastaniengroße Birken-Yutstücke",
+        "Schwarze und weiße Flusskieselsteine",
+        "Aus Buchsbaum gedrechselte Brettspielsteine",
+        "Klangvolles Spielbrett aus Paulowniaholz",
+        "Sauber gekanteter fünfeckiger Bambuswürfelstab",
+        "Aus Rinderhorn geschnitzte Augenwürfel",
+        "Kameliengeölte alte Birken-Großstäbe",
+        "Rosenholzkasten mit feinen Perlmuttmarken"
+      ],
+      "scene": {
+        "setup": "{a} — Über zahllose Markttage abgenutzt und fein angerissen, liegt der Satz nun auf der Werkbank zur Überholung. Nur wenn Gewicht und Rollverhalten jedes Stücks völlig ausgeglichen sind, kann niemand das Gerät für eine Niederlage schelten.",
+        "opts": [
+          {
+            "t": "Die Maserung mit Schachtelhalm seidig glätten und hauchdünn Perillaöl einreiben, bis sanfter Glanz entsteht",
+            "stat": "cra",
+            "ok": "Mit hellem Klang fielen die Stücke auf die Matte und lagen geschmeidiger in der Hand als Neuware.",
+            "ko": "Eine Flachseite geriet minimal tiefer, verschob das Kippverhalten und machte neues Anpassen nötig."
+          },
+          {
+            "t": "Jedes Stück auf der Waage und schwimmend in der Wasserschale prüfen, um den Schwerpunkt exakt abzugleichen",
+            "stat": "int",
+            "ok": "Selbst bei hundert Probewürfen zeigte sich keinerlei Schlagseite, was selbst strengste Meister überzeugte.",
+            "ko": "Ein verborgener Astkern im Holz verschob das Gewicht, sodass ein Stab komplett neu geschnitzt werden musste."
+          },
+          {
+            "t": "Sauber gepflegte Ersatzsätze mit dem Brandzeichen des Spielleiters versehen und als Andenken an Zuschauer verkaufen",
+            "stat": "biz",
+            "ok": "Marktbesucher, die daheim weiterspielen wollten, rissen sich darum und bescherten einen hübschen Nebenverdienst.",
+            "ko": "Gemessen am Schnitzaufwand war der Preis zu niedrig, sodass alles rasch vergriffen war, aber Verlust blieb."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm14",
+      "m": "scene",
+      "title": "Zwielichtige Gestalten im Schutz des Jubels lautlos fernhalten: {a}",
+      "ladder": [
+        "Kleindieb mit Blick auf fremde Malzstangen",
+        "Boshafter Störenfried, der Beine stellt",
+        "Schwätzer, der mit falschen Ratschlägen Streit schürt",
+        "Beutelschneider mit Blick auf Münzgürtel",
+        "Krakeeler, der mit Gezänk den Ring stört",
+        "Lockvogel, der zu verbotenen Nebenwetten anstiftet",
+        "Schleicher mit Blick auf die Preisbündel",
+        "Halbstarker Trupp mit dreistem Platzanspruch",
+        "Flinke Taschendiebesbande im dichten Gedränge",
+        "Späher einer Bande mit Blick auf den Siegerochsen"
+      ],
+      "scene": {
+        "setup": "{a} — Während die Menge gebannt mitfiebert, streift im Schatten der hinteren Reihen eine verdächtige Gestalt umher. Ehe ein hässlicher Zwischenfall ausbricht, muss die Gefahr still beseitigt werden, ohne die Festfreude zu trüben.",
+        "opts": [
+          {
+            "t": "Kräftige Ordner an alle vier Ecken stellen und mit ruhiger Entschlossenheit herantreten, um sie hinauszudrängen",
+            "stat": "str",
+            "ok": "Eingeschüchtert von breiten Schultern und festem Blick wichen die Störenfriede still vom Marktplatz.",
+            "ko": "Ein zu heftiger Schulterrempler ließ die vorderen Zuschauer erschrocken herumfahren und sorgte kurz für Unruhe."
+          },
+          {
+            "t": "Getarnt als launiger Spielgesang eine scherzhafte Mahnung einflechten, gut auf den eigenen Geldbeutel zu achten",
+            "stat": "spe",
+            "ok": "Schmunzelnd zogen die Zuschauer ihre Gürtelbeutel fest, worauf die Diebe ohne Beute abzogen.",
+            "ko": "Der gar zu unverblümte Warnruf beunruhigte die Menge, sodass etliche ängstlich den Platz verließen."
+          },
+          {
+            "t": "Mit den Marktwächtern vorab ein Handzeichen vereinbaren und Verdächtige mit einem bloßen Blick übergeben",
+            "stat": "tac",
+            "ok": "Unbemerkt vom Publikum griff die Wache zu, und unser Platz gewann den Ruf vollkommener Sicherheit.",
+            "ko": "Ein missverstandenes Zeichen ließ den Wächter schrill pfeifen und zog alle Blicke vom Spielbrett weg."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm15",
+      "m": "scene",
+      "title": "Knapp Unterlegenen mit einem herzlichen Trostpreis das Lächeln zurückgeben: {a}",
+      "ladder": [
+        "Kind, das um einen einzigen Zug unterlag",
+        "Junger Knecht mit Fehltritt beim letzten Schuss",
+        "Dorflehrer mit Pechwurf beim Schlussstein",
+        "Landgelehrter, dem ein einziger Trefferpfeil fehlte",
+        "Nachbarszimmermann mit spät gerissener Drachenschnur",
+        "Tuchhändler in einer plötzlichen Brettspielfalle",
+        "Auswärtiger Kraftmann nach Ausrutscher vor dem Finale",
+        "Titelverteidiger nach gerissener Siegesserie",
+        "Weit angereister Südmeister nach knapper Niederlage",
+        "Landesgroßmeister, der im Endspiel hauchdünn verlor"
+      ],
+      "scene": {
+        "setup": "{a} — Den sicher geglaubten Sieg vor Augen verpasst, steht der Verlierer mit hängenden Schultern und betretener Miene da. Nur wenn auch der Unterlegene unter warmem Applaus abtritt, kehrt am nächsten Markttag jeder gern zurück.",
+        "opts": [
+          {
+            "t": "Kürbismalzbonbons und einen Krug Landwein als Trostgabe überreichen und ihn als Mithelden des Tages feiern",
+            "stat": "cha",
+            "ok": "Unter donnerndem Aufmunterungsapplaus kehrte sein strahlendes Lächeln zurück, samt Versprechen auf Revanche.",
+            "ko": "Die gar zu schlichte Trostgabe lehnte ein stolzer Könner höflich ab und ging wortlos davon."
+          },
+          {
+            "t": "In einer mitreißenden Würdigung betonen, dass erst ein ebenbürtiger Gegner ein unvergessliches Duell schafft",
+            "stat": "spe",
+            "ok": "Fast ebenso laut gefeiert wie der Sieger, umarmte der Zweitplatzierte gerührt seinen Kontrahenten.",
+            "ko": "Das nochmalige Erwähnen des unglücklichen Fehlers am Schluss rührte ungewollt frisch am wunden Punkt."
+          },
+          {
+            "t": "Alle knapp Gescheiterten zu einer eigenen Trostrunde sammeln und ihnen eine fröhliche zweite Chance bieten",
+            "stat": "tac",
+            "ok": "Die Zusatzrunde kochte vor Begeisterung fast wie das Hauptfinale und hielt die Menge bis zum Abend fest.",
+            "ko": "Im engen Zeitplan musste die Zusatzrunde gerafft werden, wodurch die Paarungen leicht unübersichtlich gerieten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm16",
+      "m": "scene",
+      "title": "Alters- und anfängergerechte Spielrunden für jedermann gestalten: {a}",
+      "ladder": [
+        "Lernanfänger aus der kleinen Dorfschule",
+        "Frauen aus der örtlichen Webgemeinschaft",
+        "Betagte Brettspielfreunde aus dem Pavillon",
+        "Junge Neulinge beim ersten Marktbesuch",
+        "Einsame Wanderhändler fern der Heimat",
+        "Amtsboten an ihrem freien Ruhetag",
+        "Freundschaftsabordnungen zweier Nachbarkreise",
+        "Kaufmannsfamilien beim gemeinsamen Festausflug",
+        "Betagte Gelehrte auf großer Landesreise",
+        "Bürger aller fünf Stadtviertel beim Einheitsfest"
+      ],
+      "scene": {
+        "setup": "{a} — Zum Festtag auf den Platz gekommen, möchten alle gern mitspielen, scheuen jedoch den großen Abstand zu abgebrühten Meistern. Eigens zugeschnittene Gruppen nehmen jede Scheu und machen jeden Gast zum strahlenden Mittelpunkt.",
+        "opts": [
+          {
+            "t": "Neulings-, Senioren- und Familienklassen sauber trennen und Abstände sowie Regeln passend abstimmen",
+            "stat": "int",
+            "ok": "Unter Gleichstarken wechselten Lachen und Jubel ohne Pause und schufen ein wahres Volksfest.",
+            "ko": "Durch gar zu viele Kleingruppen mussten spätere Teilnehmer ungeduldig auf ihren Aufruf warten."
+          },
+          {
+            "t": "Je einen erfahrenen Könner und einen Neuling als gemischtes Doppel zusammenspannen, damit sie voneinander lernen",
+            "stat": "tac",
+            "ok": "Jedes Mal, wenn ein Meister seinen Schützling zum Überraschungssieg führte, brandete herzlicher Beifall auf.",
+            "ko": "Manch überehrgeiziger Könner riss das ganze Spiel an sich und ließ seinen Partner bloß zuschauen."
+          },
+          {
+            "t": "Unabhängig vom Punktestand dem fröhlichsten und einträchtigsten Paar einen Sonderpreis der Harmonie verleihen",
+            "stat": "cha",
+            "ok": "Sieger wie Unterlegene tanzten vergnügt Schulter an Schulter und feierten den Festtag in bester Eintracht.",
+            "ko": "Leises Murren über vermeintlich willkürliche Bewertung wurde rasch durch eine geteilte Ehrung geglättet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm17",
+      "m": "scene",
+      "title": "Knifflige Denksportaufgaben mit Bambuszählstäben veranstalten: {a}",
+      "ladder": [
+        "Dreiecksumkehr durch Umlegen dreier Stäbe",
+        "Auflösen des fünfteiligen Brunnengitters",
+        "Neun Zahlen auf Summe fünfzehn ordnen",
+        "Fehlende Felder im magischen Quadrat füllen",
+        "Flugrichtung der Wildgänsereihe wenden",
+        "Zahlenfolge auf dem sechseckigen Schildkrötenpanzer",
+        "Acht-Trigramme-Rätsel zum Öffnen des Stadttores",
+        "Heeresproviantteilung nach der Hundert-Hühner-Rechnung",
+        "Anwendungsrätsel aus der klassischen Neun-Kapitel-Arithmetik",
+        "Große Himmelsgleichung für höchste Rechenmeister"
+      ],
+      "scene": {
+        "setup": "{a} — Dreißig schwarz und rot lackierte Bambusstäbe liegen auf dem Tisch bereit, um den schnellsten scharfen Kopf zu küren. Da weder Muskelkraft noch Würfelglück helfen, sondern reiner Scharfsinn zählt, drängen sich Gelehrte wie Kaufleute ans Brett.",
+        "opts": [
+          {
+            "t": "Tiefsinnige klassische Rechenrätsel mit verblüffender Auflösung auswählen und streng nach Schwierigkeit staffeln",
+            "stat": "int",
+            "ok": "Jede enthüllte Lösung entlockte der Runde bewunderndes Staunen und machte den Tisch zur edlen Denkerbühne.",
+            "ko": "Ein Rätsel ließ unerwartet zwei gültige Lösungen zu, deren Prüfung einiges Kopfzerbrechen bereitete."
+          },
+          {
+            "t": "Festgefahrenen Grüblern mit einem geistreichen Gleichnis einen feinen Wink geben, damit niemand vorschnell aufgibt",
+            "stat": "spe",
+            "ok": "Vom klugen Bild inspiriert legte ein junger Schüler die Stäbe blitzschnell richtig und erntete Beifall.",
+            "ko": "Der Hinweis geriet etwas zu durchsichtig, sodass drei Teilnehmer zugleich die Lösung riefen und neu gefragt werden musste."
+          },
+          {
+            "t": "Ein kleines Startgeld je Versuch erheben und Sofortlöser mit Büchern sowie edlem Schreibzeug belohnen",
+            "stat": "biz",
+            "ok": "Scharen von Studenten und Handelsschreibern versuchten ihr Glück und sorgten für trefflichen Ertrag.",
+            "ko": "Die Einstiegsfrage war gar zu schwer gewählt, sodass sich kaum jemand herantraute und manche weitergingen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm18",
+      "m": "scene",
+      "title": "Angesehene Handelshäuser als Förderer des Festspielplatzes gewinnen: {a}",
+      "ladder": [
+        "Großzügige Mühle aus dem Oberdorf",
+        "Beliebter Reiskuchenladen am Markteingang",
+        "Schiffseigner großer Küstenkähne am Hafen",
+        "Namhafter Tuchgroßhändler der Kreisstadt",
+        "Reicher Großgrundbesitzer der Gegend",
+        "Obermeister der Messinggilde aus Anseong",
+        "Fischmaklerverband vom Hafen Ganggyeong",
+        "Vorsteher eines Handelshauses aus Gaeseong",
+        "Kaufmannsrat des Sechs-Gilden-Marktes",
+        "Stammhaus der großen Flusshandelsflotte"
+      ],
+      "scene": {
+        "setup": "{a} — Um das nahende Festturnier reich auszustatten, wird bei einem angesehenen Haus um Unterstützung vorgesprochen. Es gilt sowohl den handfesten Kundenzustrom für die Geschäfte als auch den Gemeinsinn überzeugend darzulegen.",
+        "opts": [
+          {
+            "t": "Konkrete Besucherzahlen und Umsatzsprünge früherer Markttage vorlegen, um den Werbewert klar zu beweisen",
+            "stat": "biz",
+            "ok": "Überzeugt von der sauberen Rechnung übernahm das Haus bereitwillig sowohl Sachpreise als auch Zeltkosten.",
+            "ko": "Etwas zu rosig ausgemalte Erwartungen boten einem strengen Schreiber Anlass, den Zuschuss kleiner anzusetzen."
+          },
+          {
+            "t": "Mit vollendeter Höflichkeit zusichern, die Freigebigkeit des Hauses auf der Haupttafel und in der Eröffnungsrede zu ehren",
+            "stat": "spe",
+            "ok": "Erfreut über den ehrenvollen Dienst am Gemeinwohl sagte der Hausherr gleich regelmäßige Förderung zu.",
+            "ko": "Derbe Marktausdrücke inmitten des formellen Gesprächs hinterließen einen leicht ungehobelten Eindruck."
+          },
+          {
+            "t": "Auf den über lange Zeit erworbenen Ruf tadelloser, redlicher Turnierführung bauen und festes Vertrauen gewinnen",
+            "stat": "cha",
+            "ok": "Einem verlässlichen Spielleiter helfe man ohne viele Worte, hieß es, und reichlich Reissäcke wurden geschickt.",
+            "ko": "Über langen Höflichkeitsfloskeln blieb am Ende die genaue Liste der benötigten Sachgaben unbestimmt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm19",
+      "m": "scene",
+      "title": "Beim großen Endspiel mit kraftvollen Klängen höchste Feststimmung wecken: {a}",
+      "ladder": [
+        "Rhythmisches Händeklatschen und Zurufe",
+        "Bambusklapper und kleine Handtrommel",
+        "Wirbelnder Sanduhrtrommel-Galopptakt",
+        "Schmetternder schneller Messinggongschlag",
+        "Vierteiliges Schlagwerk der Dorfmusikanten",
+        "Dröhnende Großtrommel samt tiefem Gong",
+        "Kegeloboe und Erzklang fahrender Spielleute",
+        "Bauernkapelle mit langen Hutbandwirbeln",
+        "Doppeltrommelchor hauptstädtischer Künstler",
+        "Kammerensemble samt feierlicher Marschmusik"
+      ],
+      "scene": {
+        "setup": "{a} — Nach erbitterten Vorrunden treten die beiden besten Meister zum entscheidenden Endspiel an, während die Musikanten bereitstehen. Ohne die Konzentration zu stören, soll im rechten Augenblick jubelnder Klang den gesamten Marktplatz mitreißen.",
+        "opts": [
+          {
+            "t": "Während des Nachdenkens vollkommene Stille wahren und im Moment des Punktgewinns donnernden Klang entfesseln",
+            "stat": "tac",
+            "ok": "Der meisterhafte Wechsel aus atemloser Stille und Klanggewitter ließ alle Herzen höherschlagen.",
+            "ko": "Ein voreilig angeschlagener Takt mitten im Zug brachte die Konzentration eines Finalisten ins Wanken."
+          },
+          {
+            "t": "Eigenhändig vorn den Trommelschlägel führen und Hunderte Zuschauer zu gemeinsamem Jubelgesang vereinen",
+            "stat": "cha",
+            "ok": "Hunderte klatschten und sangen wie aus einer Kehle, bis der ganze Marktplatz vor Begeisterung bebte.",
+            "ko": "Vor lauter Trommeleifer hob sich die Wertungsfahne einen Augenblick zu spät."
+          },
+          {
+            "t": "Abwechselnd Heimatweisen beider Finalisten anstimmen, damit sich auch der Gast aus der Ferne getragen fühlt",
+            "stat": "spe",
+            "ok": "Gerührt vom Klang seiner Heimatmelodie wuchs der auswärtige Meister über sich hinaus.",
+            "ko": "Weil die Weise einer Gegend spürbar länger erklang, murrte der Anhang der Gegenseite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm20",
+      "m": "scene",
+      "title": "Absperrseile spannen und freie Durchfahrt für Passanten sichern: {a}",
+      "ladder": [
+        "Enge Gasseneinmündung am Dorfbrunnen",
+        "Bachübergang an der Reisigbrücke",
+        "Dreierkreuzung für schwere Ochsenkarren",
+        "Durchgang zwischen Korn- und Fischständen",
+        "Straßenrand an der Route der Kurierpferde",
+        "Wagenzufahrt vor dem Stadttorturm",
+        "Freifläche neben dem Entladeplatz am Hafen",
+        "Breite Prachtstraße vor der Provinzverwaltung",
+        "Belebte Geschäftsstraße vor den Gildenläden",
+        "Dicht gedrängter Brückenkopf der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "{a} — In drei und vier Reihen drängen die Zuschauer nach außen, bis Lastkarren und Fußgänger kaum noch durchkommen. Wer den Marktverkehr blockiert, ruft nicht nur die Amtswache auf den Plan, sondern verärgert auch die umliegenden Händler.",
+        "opts": [
+          {
+            "t": "Holzpfähle einschlagen, dicke Strohseile straff spannen und die vorderen Reihen der Größe nach hinsetzen lassen",
+            "stat": "tac",
+            "ok": "Sobald vorn alle saßen, hatten die Hinteren freie Sicht und die Fahrbahn lag offen, wofür alle applaudierten.",
+            "ko": "Zu flach eingeschlagene Pfähle gaben nach, als sich die hinteren Reihen dagegenlehnten, und mussten tiefer gerammt werden."
+          },
+          {
+            "t": "Dem Marktaufseher vorab einen klaren Ordnungsplan vorlegen und eine amtlich genehmigte Spielfläche sichern",
+            "stat": "int",
+            "ok": "Angetan von der vorbildlichen Ordnung unterstützte das Amt fortan zu jedem Festtag unseren offiziellen Spielplatz.",
+            "ko": "Im Vertrauen auf bloßes mündliches Nicken erweitert, wies ein Streifenbeamter die Linie prompt einen Schritt zurück."
+          },
+          {
+            "t": "Mit Humor und Höflichkeit alle Ladeneingänge freihalten, damit die Nachbarhändler vom Andrang mitprofitieren",
+            "stat": "cha",
+            "ok": "Freie Türen und steigender Umsatz freuten die Ladenbesitzer ringsum so sehr, dass sie kühle Getränke spendierten.",
+            "ko": "Begeisterte Zuschauer überhörten die Bitte kurz und verstellten einen Fischstand, wofür höflich um Nachsicht gebeten wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm21",
+      "m": "scene",
+      "title": "Den nächtlichen Wettkampfplatz im Mondschein taghell ausleuchten: {a}",
+      "ladder": [
+        "Kleine Fackelhalter mit harzigem Kiefernholz",
+        "Irdene Öllampen voll klarem Perillaöl",
+        "Windgeschützte vierkantige Papierlaternen",
+        "Bambusfackeln an allen vier Platzecken",
+        "Zweidochtige Standlampen mit Rizinusöl",
+        "Blaurote Seidenlaternen an hohen Stangen",
+        "Helle Beckenlampen mit kupfernem Spiegelblech",
+        "Fünffarbige Lotoslaternen an zwölf Pfosten",
+        "Große Prachtlaternen mit dicken Bienenwachskerzen",
+        "Taghelle Stangenreihe aus hundert Laternen"
+      ],
+      "scene": {
+        "setup": "{a} — Zwar steht der Vollmond am Himmel, doch das packende Duell zieht sich in den Abend und verlangt klares Licht über Brett und Matte. Weder dürfen Schatten die Augen verdecken noch Funken aufs trockene Stroh fliegen.",
+        "opts": [
+          {
+            "t": "Die Lampen hoch an allen vier Schrägecken anbringen, damit kein Handschatten aufs Spielfeld fällt",
+            "stat": "int",
+            "ok": "Im schattenfreien, taghellen Schein war selbst jede kleinste Würfelkerbe ohne jeden Zweifel erkennbar.",
+            "ko": "Einseitig gebündelte Lampen warfen gegenüber dunkle Schatten, sodass man sich tief hinabbeugen musste."
+          },
+          {
+            "t": "Unter jeden Lampenmast Wasserkübel sowie nassen Sand stellen und feste Windschirme gegen Funkenflug aufsetzen",
+            "stat": "cra",
+            "ok": "Selbst im Nachtwind brannten die Flammen ruhig, sodass das Abendturnier sicher und stimmungsvoll ausklang.",
+            "ko": "Bei einer Lampe wurde das Nachfüllen verpasst, sodass sie kurz vor einem wichtigen Zug flackernd erlosch."
+          },
+          {
+            "t": "Unter warmem Laternenschein ein stimmungsvolles Mondschein-Sonderturnier ausrichten und Abendspaziergänger anziehen",
+            "stat": "biz",
+            "ok": "Verzaubert vom Lichterglanz strömten Mondscheinschwärmer in Scharen herbei und bescherten einen vollen Erfolg.",
+            "ko": "Öl und Wachskerzen verschlangen spürbare Kosten, sodass trotz prächtiger Kulisse der Reinertrag schmaler ausfiel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm22",
+      "m": "scene",
+      "title": "Erhitzte Gemüter besänftigen und das Spiel auf gesellige Bewirtung lenken: {a}",
+      "ladder": [
+        "Zwei starrköpfige Burschen aus dem Viertel",
+        "Auf ihre Ehre pochende Flussfährleute",
+        "Markthändler nach bitterer Pechsträhne",
+        "Hausierertrupps im Streit um Heimatstolz",
+        "Großspurige Herausforderer aus dem Nachbarkreis",
+        "Heißblütige Anwärter der Militärprüfung",
+        "Eigensinnige Jungschreiber zweier Handelshäuser",
+        "Ruhmsüchtige Draufgänger aus dem Süden",
+        "Hauptstädtische Müßiggänger im Kräftemessen",
+        "Ehrgeizige Wettkämpfer aus allen Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Nach mehreren knappen Runden steigen den Kontrahenten Zorn und Trotz zu Kopf, bis sie leichtsinnig Hab und Gut verwetten wollen. Kippt frohes Volksspiel in hitzige Privatwetten, leidet die Freundschaft und die Amtswache schreitet ein.",
+        "opts": [
+          {
+            "t": "Klipp und klar betonen, dass hier allein Kunst und Frohsinn gelten, und den Einsatz in Reiskuchen für alle umwandeln",
+            "stat": "spe",
+            "ok": "Die besonnene Ansage erntete lauten Beifall, und als der Sieger Reiskuchen verteilte, feierte der ganze Platz mit.",
+            "ko": "Der gar zu strenge Tonfall ließ eine Seite brummend über verdorbene Laune vom Platz ziehen."
+          },
+          {
+            "t": "Eine geschnitzte Ehrentafel samt Gutschein über zwanzig Schalen Marktnudeln stiften, um gesunden Ehrgeiz zu wecken",
+            "stat": "tac",
+            "ok": "Angespornt von der Ehrentafel maßen sich beide Lager fair und mit reinem sportlichem Können.",
+            "ko": "Weil die Nudelküche nicht vorgewarnt war, mussten nach Spielende alle hungrig warten, bis das Wasser kochte."
+          },
+          {
+            "t": "Eine kurze Pause ausrufen und kühlen Zimt-Ingwer-Punsch reichen, damit erhitzte Köpfe wieder zur Ruhe kommen",
+            "stat": "cha",
+            "ok": "Ein kühler Schluck dämpfte den Übermut sofort, und beide Seiten lachten verlegen über ihren Hitzkopf.",
+            "ko": "Selbst in der Pause stichelten die Anhänger beider Lager weiter, bis man ihre Plätze räumlich trennen musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm23",
+      "m": "scene",
+      "title": "Hohe Turniertafel aufrichten und alle Paarungen übersichtlich zeigen: {a}",
+      "ladder": [
+        "Mit Kohle liniertes schlichtes Holzbrett",
+        "Kiefernholztafel für acht Teilnehmer",
+        "Klar beschriftete Sechzehner-Turniertafel",
+        "Siegestafel mit leuchtend roten Kreismarken",
+        "Mannschaftstafel mit blauroten Seidenbändern",
+        "Zweistufiges Gestell für zweiunddreißig Könner",
+        "Kreisvergleichstafel mit bunten Ortsfahnen",
+        "Große Holztafel für vierundsechzig Streiter",
+        "Wandschirmtafel der fünf Hauptstadtbezirke",
+        "Landesgroßtafel für über hundert Meister"
+      ],
+      "scene": {
+        "setup": "{a} — Bei Dutzenden Teilnehmern schwirren überall Fragen nach der Reihenfolge durcheinander, bis vorn am Platz das hohe Gestell aufragt. Nur wenn Auslosung und Aufstieg für jedermann auf einen Blick sichtbar sind, bleibt ein Großturnier frei von Argwohn.",
+        "opts": [
+          {
+            "t": "Bambuslose öffentlich aus dem Köcher ziehen und das Namensschild jedes Siegers sauber eine Stufe höher hängen",
+            "stat": "int",
+            "ok": "Offene Auslosung und klare Aufstiegslinien ließen Dutzende Partien reibungslos und geordnet ablaufen.",
+            "ko": "Bei zwei namensgleichen Spielern fehlte der Herkunftsort, was beinahe ihre nächsten Gegner vertauscht hätte."
+          },
+          {
+            "t": "Mit kräftigem Pinselstrich und rotem Zinnober weithin lesbare Linien ziehen und sturmfeste Haken schnitzen",
+            "stat": "cra",
+            "ok": "Unerschütterlich stand die stattliche Tafel im Wind und lockte schon von Weitem neugierige Reisende an.",
+            "ko": "Noch vor dem Trocknen der Tusche aufgehängt, färbten die Schilder leicht auf die Seidenschnüre ab."
+          },
+          {
+            "t": "Treffende Beinamen und Spezialkünste neben die Namen berühmter Könner schreiben, um die Vorfreude anzuheizen",
+            "stat": "biz",
+            "ok": "Die Aussicht auf legendäre Duelle verdoppelte den Andrang und trug die Spannung über den ganzen Markt.",
+            "ko": "Ein gar zu vollmundig gepriesener Beiname brachte einen Teilnehmer in Verlegenheit, als er gleich zu Beginn ausschied."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm24",
+      "m": "scene",
+      "title": "Abweichende Ortsbräuche vor Turnierbeginn einvernehmlich vereinheitlichen: {a}",
+      "ladder": [
+        "Wertung des Rückwärtsschritts beim Yut-Spiel",
+        "Regel zum Schlagen gestapelter Doppelsteine",
+        "Zugwiederholung bei Zwangslagen am Kieselbrett",
+        "Punktwertung für Pfeile in den Gefäßösen",
+        "Fehlergrenze bei leichter Fingerberührung am Federball",
+        "Schrittbegrenzung beim Einholen der Drachenspule",
+        "Sperrregel für heimkehrende Steine am Würfelbrett",
+        "Wiedereinstieg vom Entlassungsfeld der Ämtertafel",
+        "Ausgleich südlicher und zentraler Spielgewohnheiten",
+        "Einheitliche Satzung der landesweiten Volksspiele"
+      ],
+      "scene": {
+        "setup": "{a} — Wo Könner aus fernen Gegenden zusammentreffen, prallen schon vor dem ersten Wurf gewohnte Heimatregeln aufeinander. Bricht ein Regelstreit erst mitten im Spiel aus, hilft kein Schlichten mehr, weshalb vorab klare Einigkeit herrschen muss.",
+        "opts": [
+          {
+            "t": "Vorzüge und Schwächen aller Provinzbräuche abwägen und einen ausgewogenen Kompromiss ohne Schlagseite vorlegen",
+            "stat": "int",
+            "ok": "Überzeugt von der klugen Ausgewogenheit stimmten selbst auswärtige Meister anerkennend zu und unterzeichneten.",
+            "ko": "Ein seltener Sonderfall blieb vorab ungeregelt und erforderte mitten im Turnier einen Schiedsspruch nach Augenmaß."
+          },
+          {
+            "t": "Die vereinbarten Tagesregeln groß anschlagen und vor Beginn laut vor allen Spielern und Zuschauern verlesen",
+            "stat": "spe",
+            "ok": "Mit dem ganzen Platz als Zeugen verlief das gesamte Turnier ohne eine einzige Regelbeschwerde.",
+            "ko": "Im Marktlärm ging die Verlesung hinten unter, sodass späte Rückfragen noch einmal einzeln geklärt werden mussten."
+          },
+          {
+            "t": "Heimische und auswärtige Spielarten gerecht auf Vorrunde, Hauptrunde und Schaukampf verteilen",
+            "stat": "cha",
+            "ok": "Die Gäste aus der Fremde fühlten sich geehrt und machten unseren Platz zum beliebten Treffpunkt aller Provinzen.",
+            "ko": "Wechselnde Detailregeln zwischen den Runden verwirrten einen Hilfsrichter, bis der Leiter persönlich eingriff."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm25",
+      "m": "scene",
+      "title": "Das große Jahresendturnier feierlich krönen und die Siegertafel verleihen: {a}",
+      "ladder": [
+        "Großes Vollmondturnier am dörflichen Kieselbrett",
+        "Frühlingsfinale der dörflichen Yut-Gemeinschaft",
+        "Festliches Pfeilwurf-Meistertreffen an der Fähre",
+        "Sommerlicher Federfußball-Königswettkampf am Markt",
+        "Herbstliches Einladungsturnier der Würfelbrettmeister",
+        "Großer Zählstab-Denkwettstreit vor dem Bezirksamt",
+        "Winterliches Schilddrachen-Meisterduell am Flussufer",
+        "Vereintes Volksspielfest der südlichen Provinzen",
+        "Hauptstädtisches Turnier der Meister am Glockenturm",
+        "Landesweiter Wettstreit der besten Volksspielkünstler"
+      ],
+      "scene": {
+        "setup": "{a} — Aus allen Kreisen treten die gefeierten Sieger zusammen, als sich der Vorhang zum großen Höhepunkt hebt. Gelingt vor riesiger Kulisse und den Ältesten des Ortes ein würdiges, mitreißendes Fest, bleibt der Ruhm des Spielmeisters unvergessen.",
+        "opts": [
+          {
+            "t": "Eröffnungsmusik, Vorrunden, Finale und Ehrung nach festem Plan lenken, damit das Großfest wie aus einem Guss abläuft",
+            "stat": "tac",
+            "ok": "Trotz Tausender Zuschauer herrschte vollendete Ordnung, und das bewegende Finale wurde im ganzen Land gerühmt.",
+            "ko": "Spannende Verlängerungen zogen sich bis in die Dämmerung, sodass die Ehrung eilig bei Fackelschein stattfinden musste."
+          },
+          {
+            "t": "Den Sieger mit Blumenhut und Ehrentafel schmücken und sämtliche Teilnehmer mit Festreiskuchen und Suppe bewirten",
+            "stat": "cha",
+            "ok": "Sieger, Unterlegene und Zuschauer feierten einträchtig miteinander und wünschten einander Glück und Segen.",
+            "ko": "Weit mehr Besucher als erwartet strömten herbei, sodass schwitzend zusätzliche Reiskuchen gedämpft werden mussten."
+          },
+          {
+            "t": "Die schönsten Partien samt allen Siegernamen als Holzdruckheft herausgeben und auf den Märkten des Landes verbreiten",
+            "stat": "biz",
+            "ok": "Die Turnierhefte fanden reißenden Absatz, und schon jetzt trafen Förderzusagen für das nächste Fest ein.",
+            "ko": "Die Auflage fiel zu klein aus, sodass leer ausgegangene Liebhaber aus anderen Orten enttäuscht nachfragten."
+          }
+        ]
+      }
+    }
+  ]
+}

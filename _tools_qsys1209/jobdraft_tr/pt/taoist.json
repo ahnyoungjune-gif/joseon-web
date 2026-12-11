@@ -1,0 +1,1018 @@
+{
+  "job": "taoist",
+  "name": "Adepto Taoísta",
+  "chapters": [
+    "Atendente de Ermida Serrana",
+    "Aprendiz Taoísta da Choupana",
+    "Discípulo da Respiração Serrana",
+    "Eremita do Desfiladeiro",
+    "Geomante Rural",
+    "Sábio do Pico Sagrado",
+    "Recluso do Vale do Grou Azul",
+    "Oficial da Repartição Taoísta Real",
+    "Sacerdote Estelar do Salão Três-Puros",
+    "Mestre Transcendente das Oito Províncias"
+  ],
+  "templates": [
+    {
+      "id": "ta01",
+      "m": "scene",
+      "title": "Posicionar {a} com serra atrás e rio à frente",
+      "ladder": [
+        "uma cabana de lavrador no sopé",
+        "um estúdio de palha junto ao riacho",
+        "uma casa de família na aldeia baixa",
+        "uma estalagem de balsa na margem",
+        "um pavilhão de cumeada na vila postal",
+        "um salão de estudos de clã da escola",
+        "um grande salão de magistrado distrital",
+        "um celeiro militar da guarnição externa",
+        "um retiro de ministro no bairro norte",
+        "uma vila apartada do clã real"
+      ],
+      "scene": {
+        "setup": "Antes de assentar as pedras de fundação para {a}, chega um pedido para avaliar se as serras atrás e as águas à frente se harmonizam. Ventos de vale ou qi terrestre disperso deixam os moradores inquietos, exigindo a leitura exata do ponto vital.",
+        "opts": [
+          {
+            "t": "Comparar a agulha da bússola e as curvas do riacho para achar o ponto central de energia vital",
+            "stat": "int",
+            "ok": "Um terreno nobre, bem resguardado atrás e aberto à frente, revelou-se de imediato, gerando admiração enquanto as estacas eram cravadas.",
+            "ko": "O magnetismo dos rochedos próximos desviou a agulha do centro, forçando novas medições sob o sol poente."
+          },
+          {
+            "t": "Subir a pé os picos ao redor para confirmar como as encostas protegem o local do vento",
+            "stat": "str",
+            "ok": "Olhando do topo, revelou-se uma baixada aconchegante protegida do vento, e todos concordaram com um aceno.",
+            "ko": "As subidas íngremes tiraram seu fôlego, turvando a leitura atenta dos veios das serras distantes."
+          },
+          {
+            "t": "Explicar com clareza a orientação do terreno aos moradores e carpinteiros até todos concordarem sobre os pilares",
+            "stat": "cha",
+            "ok": "Explicações claras sobre sol e vento uniram todas as opiniões, iniciando a primeira escavação com alegria.",
+            "ko": "Cada um insistiu em sua direção preferida, custando suor para conciliar tantas opiniões."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta02",
+      "m": "scene",
+      "title": "Achar local de poço de água doce para {a}",
+      "ladder": [
+        "uma borda de lavoura inclinada em Bakseok",
+        "uma eira serrana ressequida",
+        "um trecho de tabernas na estrada",
+        "uma entrada de forno de cerâmica",
+        "um estábulo postal na rota de feira",
+        "um pátio de alojamento de academia local",
+        "um acampamento íngreme de fortaleza",
+        "um posto de auxílio distrital na seca",
+        "uma horta nos fundos de mansão ao sul",
+        "o pátio de água ritual da Repartição Taoísta"
+      ],
+      "scene": {
+        "setup": "Onde fica {a}, fontes potáveis escasseiam, e várias escavações só renderam cascalho seco. Ler a geada da alvorada e o vigor da relva é essencial para achar um veio subterrâneo perene.",
+        "opts": [
+          {
+            "t": "Ler as camadas do solo e rastrear onde a névoa da alva demora mais para marcar o veio oculto",
+            "stat": "int",
+            "ok": "A três palmos de fundo, água cristalina e gelada jorrou da rocha, arrancando vivas dos presentes.",
+            "ko": "Guiar-se só pela umidade superficial deu em rocha maciça, forçando nova busca por perto."
+          },
+          {
+            "t": "Testar a umidade do chão com gotas de orvalho sob tigelas emborcadas e varas de salgueiro",
+            "stat": "cra",
+            "ok": "Gotas límpidas dentro de uma tigela apontaram o veio com precisão, transbordando água doce da fonte.",
+            "ko": "Brisas noturnas entraram sob a borda da tigela, apagando os sinais de umidade antes do amanhecer."
+          },
+          {
+            "t": "Rastrear a junção das águas do vale para definir o ângulo e a menor profundidade de escavação",
+            "stat": "tac",
+            "ok": "Você atingiu o veio raso mais farto logo na primeira tentativa, recebendo gratidão dos escavadores poupados.",
+            "ko": "O fluxo subterrâneo desviou junto a lajes ocultas, exigindo abrir um segundo poço."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta03",
+      "m": "scene",
+      "title": "Lançar hexagramas de milefólio para {a}",
+      "ladder": [
+        "um mascate de sal prestes a partir longe",
+        "um vizinho solteiro em tratativas de casamento",
+        "um estudante rural a caminho dos exames reais",
+        "um armador do porto lançando um grande navio",
+        "um lavrador de guarnição abrindo novas terras",
+        "um magistrado distrital recém-nomeado",
+        "um assessor partindo para a fronteira norte",
+        "um intérprete rumando em missão a Pequim",
+        "um ministro ponderando pedido de demissão",
+        "o Secretário-Chefe Real pedindo conselho de Estado"
+      ],
+      "scene": {
+        "setup": "Diante de uma encruzilhada decisiva, {a} chegou trazendo cinquenta hastes de milefólio bem preparadas para pedir a leitura de um hexagrama. O conselho sábio deve indicar quando avançar e quando recuar, sem augúrios precipitados.",
+        "opts": [
+          {
+            "t": "Dividir e contar as hastes segundo o cânone, avaliando com calma o hexagrama e as linhas mutantes",
+            "stat": "int",
+            "ok": "As linhas mutantes refletiram com precisão a situação do visitante, iluminando o caminho e rendendo reverências.",
+            "ko": "Várias linhas mutantes divergiram na leitura, dificultando um conselho conciso."
+          },
+          {
+            "t": "Explicar com parábolas simples o alerta do hexagrama da Modéstia contra excessos",
+            "stat": "spe",
+            "ok": "As imagens tocantes serenaram o semblante ansioso, levando o visitante a moderar a pressa por si só.",
+            "ko": "As parábolas sutis soaram enigmáticas, gerando olhares confusos e perguntas repetidas."
+          },
+          {
+            "t": "Apontar os riscos da pressa imprudente e sugerir cautelas práticas enquanto espera o momento",
+            "stat": "tac",
+            "ok": "Chegou depois a boa notícia de que suas precauções livraram o plano de graves perigos.",
+            "ko": "Conselhos prudentes deixaram o visitante impaciente insatisfeito sem um sim ou não direto."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta04",
+      "m": "scene",
+      "title": "Cozinhar nove vezes e secar ao sol {a}",
+      "ladder": [
+        "bolinhos de soja e agulhas de pinho",
+        "pastéis de amoreira e gergelim preto",
+        "pílulas de goji e mel para o espírito",
+        "esferas tônicas de inhame e jujuba",
+        "pílulas antiumidade de óleo de pinho e raiz",
+        "pílulas vitais de pinhão e polígono",
+        "pasta longeva de pólen de pinho e poria",
+        "pílulas de elixir nônuplo de selo-de-salomão",
+        "esferas de mel silvestre e crisântemo",
+        "pílulas supremas de aspargo e âmbar"
+      ],
+      "scene": {
+        "setup": "Nove cozimentos a vapor e nove secagens ao sol devem ocorrer em harmonia para preparar {a} que nutre o corpo com suavidade. Qualquer desvio no vapor ou na brisa turva o efeito, exigindo atenção plena.",
+        "opts": [
+          {
+            "t": "Manter o fogo firme e espalhar porções finas em esteiras de bambu sob brisa fresca de pinheiros",
+            "stat": "cra",
+            "ok": "Surgiram esferas âmbar lustrosas com leve aroma de pinho, aquecendo a vitalidade na primeira mordida.",
+            "ko": "Camadas grossas demais nas esteiras formaram casca por fora enquanto ficaram moles por dentro."
+          },
+          {
+            "t": "Vigiar a fornalha sem descanso e socar os ingredientes até ficarem finos no pilão de pedra",
+            "stat": "str",
+            "ok": "Batidas firmes no pilão deixaram o pó sedoso, gerando esferas consistentes e brilhantes.",
+            "ko": "Os pulsos doloridos de tanto socar deixaram o último lote amassado de modo um pouco grosso."
+          },
+          {
+            "t": "Medir a umidade do ar para ajustar o tempo de vapor e a medida de xarope de grãos",
+            "stat": "int",
+            "ok": "Você acertou a proporção áurea que resiste ao mofo mesmo durante chuvas úmidas.",
+            "ko": "O excesso de xarope de grãos fez as esferas grudarem, exigindo mais farinha seca por cima."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta05",
+      "m": "scene",
+      "title": "Realizar rito estelar noturno sobre {a}",
+      "ladder": [
+        "um altar das Sete Estrelas em rocha da serra",
+        "um altar menor da Estrela Espiritual no pinhal",
+        "um altar da Estrela da Longevidade no vale",
+        "um altar estelar de chuva em condado seco",
+        "um altar de Vênus no pico protetor da vila",
+        "um altar da Ursa do Sul no cume sagrado",
+        "um altar menor Três-Puros do Monte Bugak",
+        "o altar das Vinte e Oito Mansões da Repartição",
+        "o grande altar da Ursa Maior do Salão Três-Puros",
+        "o grande altar estelar da Unidade Suprema real"
+      ],
+      "scene": {
+        "setup": "Sob o céu noturno límpido, água pura e frutas frescas repousam sobre {a} na hora de suplicar às estrelas. A fumaça firme do incenso e a postura impecável devem levar a devoção aos céus.",
+        "opts": [
+          {
+            "t": "Alinhar os vasos rituais e a água pura com precisão rumo ao astro em culminância",
+            "stat": "int",
+            "ok": "Constelações celestes e vasos terrenos se alinharam em perfeita harmonia, envolvendo o pico em silêncio solene.",
+            "ko": "Nuvens errantes ocultaram o ângulo dos astros, forçando um realinhamento apressado das oferendas."
+          },
+          {
+            "t": "Entoar a escritura taoísta de invocação com voz clara e profunda na noite silenciosa",
+            "stat": "spe",
+            "ok": "O cântico cristalino ecoou suave pelas serras escuras, unindo em reverência todos os presentes.",
+            "ko": "O frio cortante da noite apertou sua garganta, falhando levemente a voz no verso final."
+          },
+          {
+            "t": "Ritmar a respiração e os passos dos demais oficiantes para manter a austera disciplina ritual",
+            "stat": "cha",
+            "ok": "Sem um único pigarro quebrando o silêncio, as três libações e saudações fluíram com majestade.",
+            "ko": "Passos arrastados entre os acólitos de trás exigiram um olhar severo de soslaio no meio do rito."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta06",
+      "m": "scene",
+      "title": "Traçar {a} com cinábrio reluzente",
+      "ladder": [
+        "um talismã de calma para fogo de fogão",
+        "um talismã de paz para choro noturno infantil",
+        "um talismã contra peste bovina no estábulo",
+        "um talismã contra roedores no celeiro",
+        "um talismã de bons ventos para navio no mar",
+        "um talismã de firmeza para viga de casa nova",
+        "um talismã contra incêndio em biblioteca",
+        "um talismã para raios em torre de portão",
+        "um talismã oficial das Três Calamidades anuais",
+        "um talismã guardião contra fogo no palácio real"
+      ],
+      "scene": {
+        "setup": "Cinábrio fino moído em orvalho matinal aguarda para traçar {a} sobre papel amarelo de acácia num golpe contínuo. Qualquer hesitação ou borrão dispersa a intenção concentrada.",
+        "opts": [
+          {
+            "t": "Prender a respiração e traçar a caligrafia antiga com firmeza e regularidade sem tremer",
+            "stat": "cra",
+            "ok": "Traços vermelhões vigorosos ganharam vida no papel amarelo, tranquilizando quem os via.",
+            "ko": "Um leve tremor no arremate final obrigou a pegar outra folha e recomeçar do zero."
+          },
+          {
+            "t": "Calcular direções dos Cinco Elementos e horas dos termos solares para instruir onde afixar",
+            "stat": "int",
+            "ok": "Orientações precisas sobre direção e hora de fixação renderam plena confiança e gratidão cortês.",
+            "ko": "Regras de direção complexas deixaram o portador confundindo os umbrais esquerdo e direito."
+          },
+          {
+            "t": "Escolher cinábrio puro e papel amarelo encorpado para o vermelhão brilhar por muitas estações",
+            "stat": "biz",
+            "ok": "O vermelhão resistente à umidade, brilhando sem esmaecer após o inverno, conquistou amplos elogios pela cidade.",
+            "ko": "Um papel com pouca goma passou despercebido na inspeção, deixando o pigmento vermelho vazar de leve para o verso."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta07",
+      "m": "scene",
+      "title": "Praticar respiração embrionária da aurora em {a}",
+      "ladder": [
+        "uma fenda rochosa musgosa junto a um pinhal",
+        "uma gruta de corrente de vento na encosta",
+        "uma caverna de terra silenciosa além do bambuzal",
+        "uma ampla gruta de laje plana sobre a cachoeira",
+        "um patamar Vento-de-Pinho em penhasco entre nuvens",
+        "uma caverna Orvalho-Doce num vale profundo",
+        "uma gruta Fonte-Fria ao pé de monte nevado",
+        "um terraço Aurora-Primordial em pico escarpado",
+        "uma câmara Névoa-Púrpura no Vale Grou-Azul",
+        "uma caverna Clareza-Suprema no cume sagrado"
+      ],
+      "scene": {
+        "setup": "Antes do amanhecer, a energia primordial pura circula por {a} enquanto você se senta de pernas cruzadas para esvaziar o qi interior turvo. Ignorando correntes frias e pensamentos dispersos, a respiração nas narinas deve ficar mais silenciosa que plumas.",
+        "opts": [
+          {
+            "t": "Suportar o frio cortante da aurora com a coluna ereta e manter a postura sentada sem vacilar",
+            "stat": "str",
+            "ok": "Quando os raios da manhã tocaram o patamar, um qi vital morno circulou suavemente e limpou sua mente como cristal.",
+            "ko": "A geada sorrateira da aurora entorpeceu ambos os joelhos, forçando você a descruzar as pernas cedo para aquecê-los."
+          },
+          {
+            "t": "Soltar pensamentos mundanos e ajustar a profundidade de inspiração e expiração ao ritmo taoista medido",
+            "stat": "int",
+            "ok": "Entrar na quietude embrionária mais silenciosa que o fôlego contido lavou a fadiga visceral profunda.",
+            "ko": "Lembranças passageiras do mundo resistiram ao corte limpo, perturbando a cadência da respiração várias vezes."
+          },
+          {
+            "t": "Cobrir as frestas contra o vento com ramos de pinheiro para conservar o calor corporal durante a meditação",
+            "stat": "tac",
+            "ok": "As correntes gélidas desviaram-se com firmeza enquanto o aroma fresco de pinho entrava, aprofundando o recolhimento sereno.",
+            "ko": "Uma rajada derrubou seu biombo de ramos de pinheiro com estrondo, arrancando você da quietude profunda."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta08",
+      "m": "scene",
+      "title": "Escolher data e direção auspiciosas para {a}",
+      "ladder": [
+        "a troca de palha num telhado da aldeia serrana",
+        "a instalação de novos potes de molho na vila baixa",
+        "o casamento que une dois jovens da vizinhança",
+        "o lançamento de uma nova barca fluvial",
+        "o traslado do túmulo ancestral de um nobre local",
+        "a retelhagem do santuário da escola do condado",
+        "o erguimento da cumeeira principal na hospedaria",
+        "a partida inaugural de uma frota de tributo de grãos",
+        "o início dos reparos na torre do sino em Hanyang",
+        "a grande cerimônia nupcial do clã real"
+      ],
+      "scene": {
+        "setup": "Os organizadores que preparam {a} discutem acaloradamente sobre dias livres de espíritos e direções vitais. Comparar os troncos do almanaque aos rumos cósmicos deve render uma ocasião tranquila e sem contratempos.",
+        "opts": [
+          {
+            "t": "Cruzar com cuidado os termos solares e os choques dos ciclos para escolher a melhor hora auspiciosa",
+            "stat": "int",
+            "ok": "Céus limpos e sem vento agraciaram a data escolhida, conduzindo a grande ocasião sem nenhum contratempo.",
+            "ko": "Pesar tabus direcionais menores com rigor excessivo empurrou as datas disponíveis para bem mais tarde."
+          },
+          {
+            "t": "Levar em conta a agenda prática de anfitriões e trabalhadores para construir consenso cordial num dia viável",
+            "stat": "cha",
+            "ok": "O agendamento atencioso que respeitou as necessidades de cada lado iniciou os preparativos em alegre harmonia.",
+            "ko": "Ambos os lados preferiam meses lunares distintos, tornando difícil convencê-los de um meio-termo."
+          },
+          {
+            "t": "Incluir uma data auspiciosa reserva contra mau tempo para que os planos jamais parem",
+            "stat": "biz",
+            "ok": "Quando a chuva súbita caiu, sua data reserva antecipada manteve todos calmos e concluiu os ritos sem falhas.",
+            "ko": "Listar várias datas reservas carregou o bilhete, levando o anfitrião a pedir novo esclarecimento."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta09",
+      "m": "scene",
+      "title": "Abrigar a brecha de vento exposta em {a}",
+      "ladder": [
+        "um passo aberto atrás de uma cabana serrana isolada",
+        "uma entrada da aldeia de balsa à beira do rio",
+        "um cascalhal estéril na boca de uma ravina",
+        "uma encruzilhada escarpada perto de uma estação postal",
+        "uma entrada da rua do mercado varrida pelo vento norte",
+        "uma planície fluvial aberta diante de um solar de clã",
+        "um acesso ao portão sul voltado ao brilho do pico ígneo",
+        "um desembarque de confluência rápida na sede do condado",
+        "uma sela ventosa fora das muralhas da capital",
+        "uma colina externa aberta além dos túmulos reais"
+      ],
+      "scene": {
+        "setup": "Cumeadas baixas e partidas em {a} deixam ventos cortantes entrar direto, dispersando a vitalidade da terra. Sem forçar a natureza, plantar árvores de abrigo ou erguer montes de pedra deve acolher de volta o qi suave.",
+        "opts": [
+          {
+            "t": "Medir ângulos de desvio do vento e curvas da saída de água para marcar as linhas exatas do bosque de abrigo",
+            "stat": "int",
+            "ok": "Pinheiros e zelkovas em crescimento domaram as rajadas do vale e enriqueceram visivelmente o solo ao redor.",
+            "ko": "Subestimar a largura da cheia forçou você a replantar as mudas externas mais para o interior após chuva forte."
+          },
+          {
+            "t": "Convencer os aldeões de como bosques e marcos de pedra detêm geadas e tempestades para reunir mutirão",
+            "stat": "cha",
+            "ok": "Jovens e idosos carregaram pedras e plantaram mudas com vigor, erguendo quebra-ventos firmes num instante.",
+            "ko": "As tarefas urgentes da lavoura causaram atrasos entre os vizinhos, prolongando a conclusão."
+          },
+          {
+            "t": "Alinhar perenifólias de raízes fundas atrás de muros baixos de pedra para deter rajadas ferozes de imediato",
+            "stat": "tac",
+            "ok": "Protegidas atrás dos muros de pedra, todas as árvores jovens venceram os ventos duros do inverno e enraizaram firme.",
+            "ko": "Construir o muro de pedra um pouco baixo deixou as rajadas ferozes do norte fustigarem os galhos altos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta10",
+      "m": "scene",
+      "title": "Partilhar discurso sobre o não agir natural com {a}",
+      "ladder": [
+        "um jovem mascate que perdeu seu capital",
+        "um estudante abatido após reprovar nos exames estatais",
+        "um proprietário local exausto por disputas de bens",
+        "um escrivão local que perde o sono por aparências",
+        "um letrado esquálido preso em processos intermináveis",
+        "um erudito da Academia Real cansado de rixas entre facções",
+        "um comandante idoso recém-voltado do serviço na fronteira",
+        "um ministro retirado lamentando o poder fugaz da corte",
+        "um secretário real exaurido por deveres implacáveis",
+        "um preceptor do Príncipe Herdeiro que indaga sobre bom governo"
+      ],
+      "scene": {
+        "setup": "Exausto dos pesares mundanos e pesados deveres, {a} subiu ao seu eremitério entre pinheiros para desafogar o coração aflito. Em vez de sermões rígidos, a brisa dos pinheiros e a água corrente devem revelar o vazio e o fluxo natural.",
+        "opts": [
+          {
+            "t": "Contar parábolas de Laozi e Zhuangzi com fala clara e calorosa para desatar preocupações presas",
+            "stat": "spe",
+            "ok": "Ao ouvir como uma árvore retorcida e inútil vive todos os seus anos naturais, o visitante bateu no joelho e riu alegremente.",
+            "ko": "Os paradoxos taoistas abstrusos foram fundos demais, deixando o visitante mirando em silêncio a xícara de chá."
+          },
+          {
+            "t": "Preparar com esmero um chá aromático de agulhas de pinheiro enquanto ouve calado cada suspiro reprimido",
+            "stat": "cha",
+            "ok": "Aquecido pelo chá perfumado e pelo olhar gentil, o visitante desceu a encosta com passos leves.",
+            "ko": "Conter seus comentários deixou o visitante pedindo em voz alta uma orientação prática mais clara."
+          },
+          {
+            "t": "Apontar o nó de prestígio e interesse próprio que prende o visitante para que os fardos caiam sozinhos",
+            "stat": "int",
+            "ok": "Vendo preocupações emaranhadas resolvidas numa percepção nítida, o visitante grato fez uma reverência profunda.",
+            "ko": "Apontar falhas com franqueza excessiva enrijeceu o rosto do visitante até que palavras mais brandas suavizassem o tom."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta11",
+      "m": "scene",
+      "title": "Corrigir a orientação predial com bússola geomântica em {a}",
+      "ladder": [
+        "uma choupana serrana de taipa sem sol",
+        "um galpão úmido de moinho à beira do riacho",
+        "um alojamento de beira de estrada que retém fumaça",
+        "um armazém de arroz ventoso no mercado",
+        "uma sala sombreada de escola na aldeia",
+        "um celeiro de socorro do condado com janelas trêmulas",
+        "um salão principal abafado numa hospedaria urbana",
+        "um arquivo real externo que umedece livros guardados",
+        "um anexo ritual do Ministério dos Ritos",
+        "um acesso ao portão principal do Salão Três-Puros"
+      ],
+      "scene": {
+        "setup": "Frio persistente e ar estagnado ao redor de {a} motivaram um novo levantamento de bússola nos vinte e quatro rumos. Mantendo o ferro longe para firmar a agulha magnética, você deve marcar ângulos de porta por onde sol e brisa circulem.",
+        "opts": [
+          {
+            "t": "Comparar com precisão os anéis interno e externo da bússola para achar a face exata que acolhe o qi yang morno",
+            "stat": "int",
+            "ok": "Pequenos ajustes nos ângulos do portão e das treliças banharam o pátio de sol morno e baniram a umidade.",
+            "ko": "Pedaços de pregos enferrujados enterrados sob os pés desviaram a agulha, exigindo visadas repetidas pelo pátio."
+          },
+          {
+            "t": "Nivelar o pátio com tábua reta e cordel de tinta enquanto verifica de perto o empenamento dos batentes",
+            "stat": "cra",
+            "ok": "Identificar o desnível da fundação e as frestas das portas cortou por completo as correntes frias internas.",
+            "ko": "O cascalho irregular do pátio tornou o nivelamento da prancha de visada um trabalho inesperadamente árduo."
+          },
+          {
+            "t": "Redirecionar o ar com economia mudando vãos no muro e o portão interno sem demolir salões",
+            "stat": "tac",
+            "ok": "As brisas limparam o ar depressa com gasto e esforço mínimos, alegrando todos os responsáveis.",
+            "ko": "Rebaixar o muro externo apenas um pouco não conseguiu desviar de todo a umidade densa das monções."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta12",
+      "m": "scene",
+      "title": "Dominar o fogo em {a} para decoctar pasta de elixir",
+      "ladder": [
+        "uma panela de barro medicinal selada com argila",
+        "uma chaleira de ferro e pedra-sabão sob o beiral",
+        "um braseiro de barro com carvão de carvalho",
+        "um vaporizador de tônico aquecido com pinhas",
+        "um tripé de cobre em câmara pétrea vedado com barro",
+        "um fogareiro medicinal de bronze com brasa branca",
+        "um caldeirão de templo trípode de duas asas",
+        "um fogão jade de banho-maria do Vale Grou-Azul",
+        "uma fornalha de ouro-púrpura da Repartição Taoista",
+        "uma fornalha real de elixir de nove ciclos"
+      ],
+      "scene": {
+        "setup": "A preciosa base do elixir repousa dentro de {a}, chegando ao ponto delicado entre chama forte e branda. Fogo em excesso queima a potência, enquanto calor fraco não engrossa a essência, proibindo até um piscar distraído.",
+        "opts": [
+          {
+            "t": "Modular abanadas e aberturas de ar com delicadeza para sustentar chama civil e marcial equilibrada",
+            "stat": "cra",
+            "ok": "A essência fragrante, límpida como pérola, condensou suavemente sem queimar uma só gota.",
+            "ko": "Deixar a entrada de ar um pouco aberta fez as chamas subirem brevemente, chamuscando as ervas do fundo."
+          },
+          {
+            "t": "Permanecer firme ao lado do fogareiro sem se afastar, repondo carvão fresco por igual até o fim",
+            "stat": "str",
+            "ok": "A vigília inabalável junto às brasas vivas gerou uma pasta de elixir suprema e sem mácula.",
+            "ko": "A sonolência pesada perto da aurora deixou as brasas esfriarem por um instante, exigindo reaquecimento paciente."
+          },
+          {
+            "t": "Ler o aroma e a cor do vapor que escapam pela fresta da tampa para captar o instante exato de maturação",
+            "stat": "int",
+            "ok": "Afastar as brasas no auge da fragrância selou toda a potência medicinal lá dentro com precisão.",
+            "ko": "Confiar só na cor do vapor fez abrir a tampa um pouco cedo, exigindo nova vedação e cozimento extra."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta13",
+      "m": "scene",
+      "title": "Compor e queimar {a} em súplica aos céus",
+      "ladder": [
+        "uma prece em papel azul pela safra serrana",
+        "uma folha votiva contra tigres no vale",
+        "um rolo invocatório pela calmaria no porto",
+        "uma petição azul do condado por chuva",
+        "um memorial rural para afugentar a peste",
+        "uma prece estelar contra grandes incêndios",
+        "uma súplica azul a Vênus pela paz na fronteira",
+        "um memorial aos quatro cantos contra geadas",
+        "uma prece de longevidade da Repartição Taoista à Ursa Maior",
+        "uma grande súplica dos Três Puros pela paz do reino"
+      ],
+      "scene": {
+        "setup": "Traçar caracteres de cinábrio em papel azul de amoreira marca a oferenda solene de {a}. Frases impecáveis, sem um traço errado, devem subir limpas nas chamas do incensário até as estrelas.",
+        "opts": [
+          {
+            "t": "Redigir prosa fluida e solene conforme os cânones litúrgicos taoistas clássicos",
+            "stat": "int",
+            "ok": "O sentido sincero uniu-se à forma clássica impecável, despertando silenciosa admiração nos oficiantes.",
+            "ko": "Escolher alusões arcaicas complicou o texto, exigindo várias revisões do rascunho."
+          },
+          {
+            "t": "Moer bem a tinta de cinábrio e copiar cada caractere em caligrafia regular sem um borrão",
+            "stat": "cra",
+            "ok": "Os caracteres vermelhos brilharam como estrelas no papel azul, inspirando imediata reverência.",
+            "ko": "Fibras ásperas prenderam a ponta do pincel no meio da folha, exigindo recomeçar em papel azul novo."
+          },
+          {
+            "t": "Entoar a súplica ao céu noturno com voz clara e sincera antes de entregá-la às chamas do incenso",
+            "stat": "spe",
+            "ok": "Ao fim do canto sincero, cinzas azuis subiram retas ao céu e os rostos tensos relaxaram visivelmente.",
+            "ko": "O nervosismo acelerou sua respiração, fazendo a voz oscilar nas longas cláusulas finais."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta14",
+      "m": "scene",
+      "title": "Guiar {a} para fora dos picos enevoados",
+      "ladder": [
+        "um garoto da vila colhendo ervas na serra",
+        "um lenhador perdido com seu carregador de lenha",
+        "um mascate surpreso por um aguaceiro",
+        "um poeta retido em busca de belos penhascos",
+        "um pintor da corte esboçando paisagens serranas",
+        "um velho confucionista perdido atrás de fontes",
+        "um escrivão do condado medindo o terreno",
+        "um grupo de nobres visitando picos famosos",
+        "um secretário dos Ritos inspecionando terras",
+        "a comitiva de um inspetor real nos desfiladeiros"
+      ],
+      "scene": {
+        "setup": "Nuvens densas e neblina engoliram o cume de repente, retendo {a} em uma bifurcação no penhasco. Ler o musgo das pedras e o eco dos riachos deve guiar todos longe dos abismos até o sopé seguro.",
+        "opts": [
+          {
+            "t": "Ler ecos da água corrente e a direção do musgo para achar o desvio mais suave",
+            "stat": "tac",
+            "ok": "Mesmo sob neblina cega, você evitou cada precipício e saiu em segurança pelo portão da montanha.",
+            "ko": "Um tronco antigo caído bloqueava a velha trilha, alongando o desvio pela crista vizinha."
+          },
+          {
+            "t": "Seguir à frente pelas encostas escorregadias, testando apoios com o cajado e dividindo fardos",
+            "stat": "str",
+            "ok": "Abrir caminho com firmeza e dar apoio seguro levou todos ao terreno plano sem exaustão.",
+            "ko": "Um escorregão na rocha úmida de musgo deixou a barra da sua túnica coberta de lama."
+          },
+          {
+            "t": "Acalmar os viajantes assustados com palavras brandas e manter passos regulares na descida",
+            "stat": "cha",
+            "ok": "Acalmados pela sua voz serena, todos desceram em ordem até as luzes da vila brilharem à frente.",
+            "ko": "Retardatários em pânico se acotovelavam à frente, forçando você a erguer a voz para impor ordem."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta15",
+      "m": "scene",
+      "title": "Ler estrelas e nuvens para prever {a}",
+      "ladder": [
+        "geada precoce ameaçando o trigo-sarraceno serrano",
+        "chuvas súbitas rumo a um pátio de secar ervas",
+        "nevoeiro denso no rio cobrindo as balsas",
+        "rajadas secas erguendo-se pelos desfiladeiros",
+        "chuva bendita para encerrar a seca primaveril",
+        "céu limpo após as chuvas da colheita",
+        "ressaca de tempestade rumo a um porto costeiro",
+        "nevascas precoces varrendo os planaltos do norte",
+        "ventos de poeira amarela soprando para a capital",
+        "frio e umidade sazonais moldando as safras locais"
+      ],
+      "scene": {
+        "setup": "Observar a espessura do halo lunar, o tremor das estrelas e as névoas da alvorada revela sinais próximos de {a}. Ler indícios sutis do céu e da terra poupa os vizinhos de graves perdas.",
+        "opts": [
+          {
+            "t": "Comparar o halo lunar e o tremor estelar com antigos manuais celestes para calcular a hora",
+            "stat": "int",
+            "ok": "O tempo mudou no dia e hora previstos, deixando os moradores maravilhados com sua clarividência.",
+            "ko": "O relevo do vale atrasou a virada do vento, desviando levemente sua previsão."
+          },
+          {
+            "t": "Combinar a altura do voo das aves com a umidade nas rochas para confirmar a leitura",
+            "stat": "tac",
+            "ok": "Unir presságios do céu a sinais da terra garantiu preparo exato e evitou grandes perdas.",
+            "ko": "Tomar névoa local da crista por temporal fez cobrir as esteiras de secagem cedo demais."
+          },
+          {
+            "t": "Explicar mudanças climáticas e cuidados práticos com clareza aos vizinhos e escrivães",
+            "stat": "spe",
+            "ok": "Conselhos claros protegeram grãos e barcos a tempo, guiando todos em paz pelo mau tempo.",
+            "ko": "Céticos deram de ombros sob o céu claro, exigindo muita insistência até guardarem os bens."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta16",
+      "m": "scene",
+      "title": "Copiar e preservar folhas gastas de {a}",
+      "ladder": [
+        "notas manuscritas de jejum de grãos da ermida",
+        "registro antigo das veias de fontes minerais",
+        "fascículos restantes de uma glosa do Daodejing",
+        "rolos manuscritos de parábolas sobre Zhuangzi",
+        "álbum ilustrado de geomancia do Corvo Azul",
+        "comentário do Livro das Mutações sobre varetas",
+        "versos de respiração do Cânone da Corte Amarela",
+        "manual secreto de alquimia do Parentesco dos Três",
+        "registros da Antologia Garça Azul de linhagens Joseon",
+        "protocolos litúrgicos mestres dos ritos dos Três Puros"
+      ],
+      "scene": {
+        "setup": "Gastas pela umidade e pelas traças ao longo de gerações, folhas preciosas de {a} ameaçam esfarelar ao toque. Escritas e diagramas desbotados exigem decifração fiel em papel novo com ervas repelentes.",
+        "opts": [
+          {
+            "t": "Restaurar escrita de selo apagada e versos arcaicos pelo contexto e saber taoista",
+            "stat": "int",
+            "ok": "Trechos esotéricos partidos ligaram-se sem falhas, revivendo um texto mestre para futuros discípulos.",
+            "ko": "Variantes difíceis exigiram cotejo entre várias edições, retardando o ritmo da cópia."
+          },
+          {
+            "t": "Reforçar as folhas frágeis com hanji fino e guardá-las em caixas de paulônia com sachês de ervas",
+            "stat": "cra",
+            "ok": "Folhas firmes e sem vincos com aroma sutil de ervas prometem preservação segura por gerações.",
+            "ko": "Cola um pouco espessa enrugou um canto, exigindo umedecer e alisar com cuidado."
+          },
+          {
+            "t": "Obter hanji tingido com cortiça antitraça e tinta densa de fuligem de pinho para a edição",
+            "stat": "biz",
+            "ok": "A trama lustrosa do papel e a tinta profunda elevaram o valor do precioso manual esotérico.",
+            "ko": "Garantir bom estoque de papel fino tingido com cortiça apertou seu modesto orçamento."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta17",
+      "m": "scene",
+      "title": "Resolver disputa de geomancia sobre {a} pelas cristas",
+      "ladder": [
+        "a divisa de uma lavoura na encosta sob a vila",
+        "a altura do muro entre dois pátios vizinhos",
+        "o fluxo da vala entre terras de irmãos na serra",
+        "a vista bloqueada entre duas estalagens fluviais",
+        "as veias de entrada dos morros de dois clãs rivais",
+        "o corte de árvores entre uma academia local e casas",
+        "as rochas da nascente no passo entre dois condados",
+        "as cristas da veia do dragão atrás do altar do clã",
+        "a vista frontal diante de uma mansão nobre",
+        "os limites da mata protegida do santuário real"
+      ],
+      "scene": {
+        "setup": "Acusando-se de cortar o qi vital, os dois lados discutem com rispidez sobre {a}. Em vez de favorecer um lado, mostrar a harmonia mútua entre crista e água deve beneficiar a ambos.",
+        "opts": [
+          {
+            "t": "Reunir representantes e mostrar com calma como os dois locais nutrem a mesma energia vital",
+            "stat": "cha",
+            "ok": "Postura imparcial e mediação acolhedora levaram ambos a apertar as mãos e esquecer rixas.",
+            "ko": "Ânimos exaltados reviveram mágoas antigas, exigindo duas sessões antes que esfriassem."
+          },
+          {
+            "t": "Medir no local a veia do dragão e a entrada de água para traçar um limite que não fira ninguém",
+            "stat": "int",
+            "ok": "Números claros da bússola e das linhas de drenagem provaram o equilíbrio e calaram objeções.",
+            "ko": "Termos técnicos de geomancia quase deixaram cada lado distorcer suas palavras em proveito próprio."
+          },
+          {
+            "t": "Contar a parábola de um mestre ensinando que a fortuna da terra nasce da harmonia entre vizinhos",
+            "stat": "spe",
+            "ok": "Lembrados de que rixas tornam estéril até boa terra, ambos coraram e cederam meio passo.",
+            "ko": "Todos admiraram a parábola, mas fincar as estacas da divisa reacendeu novas brigas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta18",
+      "m": "scene",
+      "title": "Acender incenso de pinho e tocar cítara em {a}",
+      "ladder": [
+        "um banco de madeira sob a sombra dos pinheiros",
+        "um pavilhão de bambu e palha junto ao riacho",
+        "um terraço Purifica-Coração no vale enluarado",
+        "um pavilhão quadrado roçado por nuvens brancas",
+        "uma laje do riacho das ameixeiras onde pousam garças",
+        "um mirante Eco da Flauta na névoa da cascata",
+        "um pavilhão Brisa Clara entre bordos outonais",
+        "um pavilhão Nuvem Branca das Garças no Vale Garça Azul",
+        "um retiro sacerdotal de purificação no Monte Bugak",
+        "um pavilhão Acolhe-Vento lunar atrás dos Três Puros"
+      ],
+      "scene": {
+        "setup": "Sentado onde o ar noturno encontra a brisa dos pinheiros em {a}, você queima incenso e afina o geomungo para limpar pensamentos dispersos. Notas simples em sintonia com a natureza devem dissipar a poeira mundana.",
+        "opts": [
+          {
+            "t": "Ajustar a tensão das cordas e dedilhar harmônicos fundos e longos com toques comedidos",
+            "stat": "cra",
+            "ok": "Notas puras como o vento nos pinheiros espalharam-se, lavando os ouvidos e corações dos ouvintes.",
+            "ko": "O orvalho noturno afrouxou as cordas de seda no meio da peça, exigindo um leve ajuste de afinação."
+          },
+          {
+            "t": "Ajustar o ritmo suavemente à respiração dos ouvintes, envolvendo o grupo em serena quietude",
+            "stat": "cha",
+            "ok": "Mesmo após a última corda calar, ninguém falou em meio à ressonância serena e luminosa.",
+            "ko": "Sussurros de passantes na trilha distraíram seu ouvido, encurtando ligeiramente as pausas."
+          },
+          {
+            "t": "Ponderar cinco tons e seis alturas diante do ar noturno da estação para escolher a afinação",
+            "stat": "int",
+            "ok": "O qi da estação e o som uniram-se tanto que pássaros da serra e garças pousaram por perto.",
+            "ko": "Seguir à risca afinações arcaicas destoou levemente da acústica viva do vento serrano."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta19",
+      "m": "scene",
+      "title": "Colher {a} sem ferir o vigor da montanha",
+      "ladder": [
+        "jovem poria de raiz de pinho sob um toco antigo",
+        "cálamo-da-rocha orvalhado na sombra do penhasco",
+        "selo-de-salomão silvestre antigo num vale fundo",
+        "resina âmbar límpida da casca nodosa de pinho",
+        "raiz-de-lã branca aromática numa fenda da rocha",
+        "cogumelos lingzhi roxos num tronco milenar",
+        "mel silvestre de rocha curado no alto do pico",
+        "poria branca milenar num cume envolto em nuvens",
+        "líquen de rocha preso a precipícios nevados",
+        "sândalo-vermelho de cinco matizes em vale oculto"
+      ],
+      "scene": {
+        "setup": "Você encontrou exemplares de {a}, vitais para elixires e incensos, mas arrancar tudo pela raiz corta o vigor da serra. Firme nos penhascos, colha apenas o necessário e restaure o solo.",
+        "opts": [
+          {
+            "t": "Prender a corda de cânhamo nas bordas íngremes e firmar bem as botas ao se aproximar",
+            "stat": "str",
+            "ok": "Mantendo firme equilíbrio sobre abismos, você colheu apenas as partes mais potentes e desceu em paz.",
+            "ko": "Cascalho solto rolou sob os pés, esfolando as palmas ao agarrar firme a corda de cânhamo."
+          },
+          {
+            "t": "Usar cinzéis de bambu e pás de madeira em vez de ferro para extrair tudo sem perder potência",
+            "stat": "cra",
+            "ok": "Sem contato com ferro, as ervas preciosas preservaram todo o aroma e seiva originais.",
+            "ko": "Ao soltar raízes presas à madeira dura com a pá de pau, uma ponta quebrou."
+          },
+          {
+            "t": "Cubra brotos e raízes-semente com húmus de folhas para renovar a força da serra todo ano",
+            "stat": "tac",
+            "ok": "Coberto sem vestígios, o canteiro escapou das feras e brotou ervas raras toda primavera.",
+            "ko": "Uma chuva súbita caiu, exigindo bordas de pedra rápidas para segurar a terra fresca."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta20",
+      "m": "scene",
+      "title": "Enterrar carvão e sal torrado contra umidade sob {a}",
+      "ladder": [
+        "o piso de uma cabana isolada na sombra",
+        "um canto úmido de varanda de terra",
+        "um paiol de fundos propenso a mofo",
+        "um quarto frio de tábuas em vila de posta",
+        "o assoalho de um estudo ribeirinho enevoado",
+        "as pedras da base de um armazém de seda",
+        "um arquivo baixo de registros do condado",
+        "o chão frio do arsenal de uma fortaleza serrana",
+        "os plintos do santuário de uma casa nobre",
+        "as câmaras sob o pavilhão dos anais reais"
+      ],
+      "scene": {
+        "setup": "A umidade yin fria que brota sob {a} deixa a madeira úmida e os moradores tremendo. Enterrar sal marinho torrado e carvão branco nos rumos certos deve sugar a água e acalmar o qi turvo do solo.",
+        "opts": [
+          {
+            "t": "Encha jarros de barro com camadas alternadas de sal marinho torrado e carvão de carvalho, selando com cânhamo",
+            "stat": "cra",
+            "ok": "Os jarros enterrados sugaram a umidade e o mofo, deixando o ar interno seco e agradável.",
+            "ko": "O lacre frouxo de cânhamo deixou entrar terra, obrigando a desenterrar um jarro para reatar."
+          },
+          {
+            "t": "Calcule os bolsões yin dos quatro cantos e o centro para pôr os jarros sem abalar a estrutura",
+            "stat": "int",
+            "ok": "Selar os veios de umidade exatos eliminou o frio pegajoso sem tocar em um só pilar.",
+            "ko": "Antigas pedras de fundação cruzavam a marca, deslocando a escavação um palmo ao lado."
+          },
+          {
+            "t": "Obtenha cal apagada e areia grossa com economia para reforçar a drenagem externa dos jarros",
+            "stat": "biz",
+            "ok": "A dupla de drenagem externa e captura interna impediu todo mofo na época das monções.",
+            "ko": "Fornecer bastante carvão branco fino e sal torrado deixou o orçamento apertado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta21",
+      "m": "scene",
+      "title": "Calcular os astros dos Nove Palácios para orientar {a} contra desastres",
+      "ladder": [
+        "uma aldeia de roça no sopé com nove casas",
+        "um pequeno vilarejo de balsa além do riacho",
+        "uma rua de estafetas cheia de mascates",
+        "uma colônia pesqueira batida pelo vento",
+        "um conselho local de condado agrícola",
+        "uma grande prefeitura na confluência de três rios",
+        "uma sede provincial do leste sujeita a incêndios",
+        "uma guarnição estratégica da fronteira norte",
+        "os bairros densos da Magistratura de Hanseong",
+        "o Conselho de Defesa das oito províncias"
+      ],
+      "scene": {
+        "setup": "Antes do Ano-Novo, o cálculo dos astros da Unidade Suprema revela presságios de cheia, fogo ou peste rumo a {a}. Precauções práticas e regras calmas de higiene devem guiar o preparo sem gerar pânico.",
+        "opts": [
+          {
+            "t": "Calcule ciclos da Unidade Suprema e fases sazonais com rigor para apontar meses e rumos vulneráveis",
+            "stat": "int",
+            "ok": "Cheias e calor seco vieram no mês lunar previsto, mas passaram sem danos graças ao preparo.",
+            "ko": "Tabelas extensas sobrecarregaram os escribas, que imploraram por um resumo de uma página."
+          },
+          {
+            "t": "Foque a orientação na limpeza de poços e tonéis contra fogo, não em profecias sombrias",
+            "stat": "spe",
+            "ok": "Regras práticas do dia a dia uniram oficiais e moradores com calma, sem sinal de pânico.",
+            "ko": "O tom brando deixou ouvintes descuidados até um aviso mais firme redobrar a atenção."
+          },
+          {
+            "t": "Sinalize primeiro valas baixas e becos de risco para evitar grandes males com pouco esforço",
+            "stat": "tac",
+            "ok": "Corrigir os pontos críticos primeiro ergueu sólida defesa poupando mão de obra e recursos.",
+            "ko": "Deixar passar um terreno baldio externo exigiu enviar reforços de reparo depois."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta22",
+      "m": "scene",
+      "title": "Misturar agulhas de pinheiro e grãos para repartir rações com {a}",
+      "ladder": [
+        "lenhadores isolados pela neve nas trilhas da crista",
+        "famílias da encosta na escassez da primavera",
+        "eruditos viajantes sem dinheiro de jornada",
+        "viajantes de balsa ilhados pelas enchentes",
+        "mensageiros cruzando árduos passos de serra",
+        "errantes famintos do sul deslocados pela má safra",
+        "trabalhadores recrutados nas muralhas da fortaleza",
+        "soldados dos faróis patrulhando cristas de fronteira",
+        "aldeões das margens de Gyeonggi atingidos por cheias",
+        "moradores provinciais reunidos nos postos de socorro"
+      ],
+      "scene": {
+        "setup": "Sem poder cozinhar refeições comuns, {a} precisam com urgência de rações concentradas que acalmem a fome. Pó de pinheiro cozido ao vapor, sovado com feijão torrado e mel, deve nutrir sem azedar o estômago.",
+        "opts": [
+          {
+            "t": "Lave a resina adstringente do pinheiro em água limpa antes de sovar bolinhos com farinha de soja torrada",
+            "stat": "cra",
+            "ok": "O aroma suave de pinho e o sabor amendoado devolveram o vigor a crianças e idosos sem mal-estar.",
+            "ko": "Restos de resina em um lote fizeram todos franzirem o rosto e buscarem água sem parar."
+          },
+          {
+            "t": "Reúna grãos grossos, pinhões e jujubas dos retiros da serra com zelo para ninguém passar falta",
+            "stat": "biz",
+            "ok": "Até os atrasados receberam saquinhos justos nas mãos, segurando lágrimas de gratidão.",
+            "ko": "A multidão superou o previsto, exigindo reduzir um pouco os bolinhos por pessoa para dar a todos."
+          },
+          {
+            "t": "Sirva chá morno de pinheiro com as rações, acalmando os corações e ensinando a mastigar devagar",
+            "stat": "cha",
+            "ok": "Seguindo seu conselho gentil de mastigar devagar, todos recobraram as forças sem dor de estômago.",
+            "ko": "Famintos engoliram tudo depressa no início, ocupando você a distribuir tigelas de água."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta23",
+      "m": "scene",
+      "title": "Alinhar fileiras de lamparinas estelares e aparar pavios em {a}",
+      "ladder": [
+        "um suporte das Três Terras no pátio de sapé",
+        "um estrado da Ursa Maior no altar de pedra",
+        "um pedestal da Concha do Sul no altar dos pinhos",
+        "um suporte das Sete Mansões do Dragão Azul no altar da chuva",
+        "um estrado das Sete Mansões do Tigre Branco no pico guardião",
+        "um pedestal das Sete Mansões da Ave Vermelha no pátio do templo",
+        "um suporte das Sete Mansões da Tartaruga Negra no Monte Bugak",
+        "o estrado estelar do Recinto Púrpura na Secretaria Taoista",
+        "o grande suporte das Vinte e Oito Mansões no Salão Três Puros",
+        "o arranjo celeste de trezentas e sessenta luzes da Unidade Suprema"
+      ],
+      "scene": {
+        "setup": "Antes do rito estelar noturno, óleo puro de perila e pavios de papel aparados devem encher {a}, moldado segundo as constelações. Uma só taça apagada pelo vento distorce a figura celeste, exigindo espaço exato e anteparos.",
+        "opts": [
+          {
+            "t": "Confira as cartas astrais de perto para ajustar azimutes e o brilho de cada chama sem erro",
+            "stat": "int",
+            "ok": "Ao cair da noite, a Via Láctea parecia espelhada na terra em majestosa luz de constelações.",
+            "ko": "Dois ângulos de estrelas auxiliares estavam tortos, exigindo mover suportes antes da acensão."
+          },
+          {
+            "t": "Filtre óleo ritual claro de baixa fuligem e torça pavios de papel uniformes para luz estável",
+            "stat": "cra",
+            "ok": "Chamas limpas e firmes brilharam até o amanhecer, rendendo elogios dos demais sacerdotes.",
+            "ko": "Vários pavios grossos demais consumiram o óleo rápido, pedindo reposição discreta à meia-noite."
+          },
+          {
+            "t": "Encaixe cúpulas de papel oleado nos corredores de vento para as chamas arderem firmes",
+            "stat": "tac",
+            "ok": "Rajadas geladas da alvorada sopraram na crista, mas os anteparos mantiveram cada luz acesa.",
+            "ko": "Um cordão solto bateu forte na brisa até você apertar o nó do anteparo novamente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta24",
+      "m": "scene",
+      "title": "Afastar {a} invadindo as terras puras da montanha",
+      "ladder": [
+        "vadios locais barulhentos agitando garrafas de licor",
+        "coletores errantes pisoteando canteiros medicinais",
+        "grupos de caça rudes tocando cervos morro acima",
+        "especuladores de fora tentando tomar jazigos nobres",
+        "servos de magnatas exigindo elixires de imortalidade",
+        "lenhadores particulares cobiçando pinheirais protegidos",
+        "escribas embriagados tomando um pavilhão da crista",
+        "um mordomo influente exigindo datas auspiciosas à força",
+        "guardas de ronda bisbilhotando ruidosos perto das oferendas",
+        "jovens nobres cavalgando além dos marcos do santuário"
+      ],
+      "scene": {
+        "setup": "Ao pisar sem cuidado o santuário sereno onde garças e corças passeiam, a presença de {a} pode arruinar terraços de treino e a flora rara. Fiel à postura taoista, dignidade clara como geada, sem punhos nem raiva, deve fazer os intrusos recuarem.",
+        "opts": [
+          {
+            "t": "Poste-se calmo diante deles com olhar firme e majestade serena para conter o alarde",
+            "stat": "cha",
+            "ok": "Intimidados pela postura serena e sublime, os invasores recuaram em silêncio pelo portão.",
+            "ko": "Alguns bêbados demoraram a notar o recado, resmungando baixo antes de enfim dar meia-volta."
+          },
+          {
+            "t": "Admoeste com rigor que profanar montes puros e limites sagrados converte sorte em desgraça",
+            "stat": "spe",
+            "ok": "Tocado pela repreensão solene, o bando corou, pediu desculpas corteses e voltou atrás.",
+            "ko": "Falas refinadas passaram batido pelo líder no início, exigindo repeti-las de modo direto."
+          },
+          {
+            "t": "Aponte trilhas perigosas e leis dos marcos de limite, alertando sobre severa censura oficial",
+            "stat": "tac",
+            "ok": "Pesando o terreno íngreme e as penas claras da lei, os invasores recuaram sem protesto.",
+            "ko": "Só depois de levá-los para ver a pedra esculpida do limite é que viraram os cavalos a contragosto."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta25",
+      "m": "scene",
+      "title": "Reunir {a} para transmitir a autêntica geomancia e o cultivo da respiração",
+      "ladder": [
+        "jovens noviços recém-chegados ao eremitério",
+        "acólitos da choça sovando rações de pinheiro",
+        "jovens alunos aprendendo os anéis da bússola",
+        "aprendizes do vale estudando talos de milefólio",
+        "geomantes novatos do campo avaliando terrenos",
+        "reclusos das oito províncias visitando picos",
+        "discípulos seletos da linhagem Vale Garça Azul",
+        "oficiais recém-nomeados da Secretaria Taoista",
+        "aprendizes do Observatório Real e dos Três Puros",
+        "discípulos principais da linhagem taoista do reino"
+      ],
+      "scene": {
+        "setup": "Diante de {a} cheios de fervor, é hora de transmitir o domínio da leitura do relevo e do cultivo respiratório. Acima de truques que iludem multidões, vem primeiro o coração reto a serviço do céu, da terra e do povo.",
+        "opts": [
+          {
+            "t": "Explique versos secretos árduos com clareza usando analogias vivas de serras e águas correntes",
+            "stat": "spe",
+            "ok": "Trechos travados das escrituras se abriram num instante, acendendo clareza no olhar dos alunos.",
+            "ko": "Derramar ensinos profundos de uma só vez gerou uma longa fila de perguntas sinceras dos novatos."
+          },
+          {
+            "t": "Disponha maquetes de areia ao lado de hexagramas de milefólio para ensinar métodos comprováveis",
+            "stat": "int",
+            "ok": "Modelos de areia e visadas claras gravaram sem dúvida os princípios dos veios de dragão e nós.",
+            "ko": "Contas finas de rumo confundiram alunos mais lentos, exigindo revisão paciente dos fundamentos."
+          },
+          {
+            "t": "Lidere pelo exemplo com postura frugal e íntegra, inabalável diante de moedas ou poder da corte",
+            "stat": "cha",
+            "ok": "Inspirados por sua retidão, os discípulos curvaram-se fundo e juraram manter conduta taoista pura.",
+            "ko": "Regras rígidas de frugalidade tiraram suspiros discretos de noviços ainda presos a hábitos mundanos."
+          }
+        ]
+      }
+    }
+  ]
+}

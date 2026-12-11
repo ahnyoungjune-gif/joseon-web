@@ -1,0 +1,808 @@
+{
+  "job": "monk",
+  "name": "Mönch",
+  "chapters": [
+    "Postulant im Bergkloster",
+    "Herdhütender Novize",
+    "Vorbeter der Tempelhalle",
+    "Sutrenschüler der Klosterschule",
+    "Klausurmönch der Meditationshalle",
+    "Dharma-Prediger des Tempels",
+    "Bauaufseher des Hauptklosters",
+    "Sutrengelehrter der Großabtei",
+    "Ehrwürdiger Abt des Großtempels",
+    "Großpatriarch der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "mk01",
+      "m": "scene",
+      "title": "Morgengeläut im Klosterhof: {a}",
+      "ladder": [
+        "Kleine Handholzschelle der Bergklause",
+        "Bronzenes Windglöckchen am Mönchsquartier",
+        "Eiserner Wolkengong vor der Klosterküche",
+        "Geschnitzter Holzfisch im inneren Wandelgang",
+        "Lederne Dharma-Trommel am Wächtertor",
+        "Mittlere Bronzeglocke im Glockenpavillon",
+        "Schwere Hauptglocke im Turm des Stammklosters",
+        "Vier heilige Klanginstrumente einer alten Abtei",
+        "Kostbare Heiligtumsglocke des Großklosters",
+        "Erhabene Brahma-Großglocke zur Staatszeremonie"
+      ],
+      "scene": {
+        "setup": "Morgendämmerung — {a}: Unter verblassendem Sternenlicht stehst du mit gefalteten Händen ehrfürchtig bereit, um alle Geschöpfe der Berge sanft zu wecken. Ein hastiger oder dumpfer erster Schlag würde die Morgenandacht der ganzen Gemeinschaft stören.",
+        "opts": [
+          {
+            "t": "Den Atem tief im Unterbauch sammeln und das volle Körpergewicht in den Schlagbalken legen",
+            "stat": "str",
+            "ok": "Ein klarer, erhabener Klang rollt durch alle Bergtäler und weckt den schlummernden Wald samt der Mönchsgemeinschaft.",
+            "ko": "Steif gefrorene Handgelenke lassen den ersten Anschlag dumpf abbrechen, sodass du deinen Atem beim zweiten Schlag neu ordnen musst."
+          },
+          {
+            "t": "Sanft beginnen und die Abstände streng nach überlieferter Läuteordnung gleichmäßig weiten",
+            "stat": "cra",
+            "ok": "Makelloses Maß und reiner Nachhall entlocken den älteren Mönchen schon vor der Andacht anerkennendes Lob.",
+            "ko": "Den letzten Nachklang schließt du einen halben Takt zu früh, sodass der Bergwind den Schlussklang verweht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk02",
+      "m": "pact",
+      "title": "Feierliche Sutrenrezitation: {a}",
+      "ladder": [
+        "Kleiner Altar in der Felsenhöhle",
+        "Abgelegener Berggeistschrein im Waldtal",
+        "Halle des Medizin-Buddha am Kiefernrand",
+        "Stille Guanyin-Halle eines Landtempels",
+        "Weihrauchverhangene Halle des Totengerichts",
+        "Frisch bemalte Paradieshalle",
+        "Zentrale Haupthalle des Stammklosters",
+        "Geiergipfel-Halle der fünfhundert Arhats",
+        "Vairocana-Halle eines Drei-Juwelen-Klosters",
+        "Große Buddha-Halle voll Mönchen aller Provinzen"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "mk03",
+      "m": "scene",
+      "title": "Sitzmeditation mit festem Rätselwort: {a}",
+      "ladder": [
+        "Erste Sitzübung eines jungen Novizen",
+        "Einsame Bergversenkung bei Herbstregen",
+        "Kühle Abendmeditation zum Winterbeginn",
+        "Ununterbrochene entschlossene Wachmeditation",
+        "Verschlossene Klausurzelle zur Sommermitte",
+        "Schneesturmumtoste Winterklausur vor dem Abschluss",
+        "Versiegelte Einzelklausur hinter verriegelter Tür",
+        "Große Meditationshalle versammelter Wandermönche",
+        "Schlaflose Versenkung an der Schwelle des Daseins",
+        "Höchste Patriarchenversenkung zur großen Erleuchtung"
+      ],
+      "scene": {
+        "setup": "Stille Einkehr — {a}: Im Lotussitz stellst du dich mitten in tiefer Lautlosigkeit der entscheidenden Schwelle. Die Beine schmerzen taub, Trugbilder und Müdigkeit branden heran, und vor dem Schlag des Bambusholzes musst du deinen Geist aus eigener Kraft sammeln.",
+        "opts": [
+          {
+            "t": "Das Rückgrat aufrichten, ganz auf die Bauchatmung achten und Schmerz wie Müdigkeit durchbrechen",
+            "stat": "str",
+            "ok": "Wie schmelzender Schnee weicht jede Pein, und kristallklare Samadhi-Ruhe hüllt deinen ganzen Körper ein.",
+            "ko": "Verkrampftes Durchhalten zieht deine Schultern steif hoch und bringt dir einen mahnenden Schlag des Hallenwächters ein."
+          },
+          {
+            "t": "Abschweifende Gedanken wie ziehende Wolken betrachten und den Geist auf einen einzigen Zweifelspunkt bündeln",
+            "stat": "int",
+            "ok": "Der festgefahrene Knoten des Zweifels springt auf, und ein alter Patriarchenspruch trifft dich unmittelbar ins Herz.",
+            "ko": "Zwar legen sich die Trugbilder, doch die Dringlichkeit der Frage verblasst beinahe zu schaler, leerer Stille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk04",
+      "m": "pact",
+      "title": "Sutrendruck von Holzplatten: {a}",
+      "ladder": [
+        "Einzelne Holzplatte des kurzen Herz-Sutras",
+        "Einsteigerplatte des Tausend-Hände-Sutras",
+        "Lehrplatte mit Mahnworten für Postulanten",
+        "Sutra-Druckplatte über elterliche Güte",
+        "Überlieferte Diamant-Sutra-Altplatte des Tempels",
+        "Amitabha-Sutra-Platte zum Seelengeleit",
+        "Vollständiger siebenteiliger Lotos-Sutra-Plattensatz",
+        "Fein geschnitzte Buchplatten des Zen-Spiegels",
+        "Gehütete Großplatten des Blumengirlanden-Sutras",
+        "Echte Tripitaka-Holzplatten der Schatzhalle"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "mk05",
+      "m": "scene",
+      "title": "Hingebungsvolle Sutrenabschrift: {a}",
+      "ladder": [
+        "Vierzeiliger Lehrvers auf schlichtem Maulbeerpapier",
+        "Guanyin-Hymne auf blaugefärbtem Büttenpapier",
+        "Dhammapada-Sinnsprüche auf gelbem Schirmpapier",
+        "Samantabhadra-Gelübde in feiner Silbertusche",
+        "Diamant-Sutra auf tiefblauem Indigopapier",
+        "Ksitigarbha-Sutra zum Seelenfrieden der Mutter",
+        "Medizin-Buddha-Sutra für das Wohl des Landes",
+        "Lotos-Sutra-Andachtsbild in reinem flüssigem Gold",
+        "Gesamtausgabe des Blumengirlanden-Sutras in Feinschrift",
+        "Königliches Goldschrift-Tripitaka zur Statuenweihe"
+      ],
+      "scene": {
+        "setup": "Reine Hingabe — {a}: Nach einer Waschung in klarem Wasser sitzt du aufrecht am Schreibpult zur heiligen Abschrift. Ein einziger schiefer Strich oder verlaufener Tropfen verlangt einen völligen Neubeginn auf frischem Papier.",
+        "opts": [
+          {
+            "t": "Den Atem in die Pinselspitze lenken und Tusche wie Goldfarbe mit gleichmäßiger Dichte ziehen",
+            "stat": "cra",
+            "ok": "Über tausend Schriftzeichen leuchten makellos wie Edelsteine, sodass jeder Betrachter ehrfürchtig die Hände faltet.",
+            "ko": "In der letzten Spalte spaltet sich die Pinselspitze leicht, und das Nachbessern eines feinen Strichs treibt dir Schweiß auf die Stirn."
+          },
+          {
+            "t": "Mehr auf den tiefen Sinn jeder Zeile als auf Zierkunst achten und unerschütterlichen Gleichmut wahren",
+            "stat": "int",
+            "ok": "Reine Geisteskraft und tiefe Andacht in jedem Zeichen bewegen selbst einen hohen Lehrmeister zu seltenem Lob.",
+            "ko": "In den Sinn eines Verses versunken hältst du kurz inne, sodass fast ein Tuschetropfen fällt und eilig abgetupft werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk06",
+      "m": "pact",
+      "title": "Bettelgang um milde Gaben: {a}",
+      "ladder": [
+        "Einsame Brandrodungshütte am Berghang",
+        "Unterdorf neben der klappernden Wassermühle",
+        "Fährsiedlung der versammelten Schiffer",
+        "Belebter Marktplatz der Kreisstadt",
+        "Ziegelgedecktes Dorf wohlhabender Bauern",
+        "Fischmarktgasse und Herbergsviertel am Hafen",
+        "Geschäftige Straßen rund um die Festungsstadt",
+        "Großes Handelsviertel voller Waren des Südens",
+        "Vorstädte Wangsimni und Mapo-Fähre vor Hanyang",
+        "Breite Kaufmannsstraße Unjongga der Hauptstadt"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "mk07",
+      "m": "scene",
+      "title": "Armenspeisung mit warmem Reisbrei: {a}",
+      "ladder": [
+        "Hungernde Bergkinder in magerer Frühlingsnot",
+        "Brandrodungsbauern ohne Korn nach bitterem Frost",
+        "Obdachlose Flutopfer vom überschwemmten Flussufer",
+        "Geschwächte Dorfälteste nach schwerer Seuche",
+        "Umherziehende Bauern aus ausgedörrten Reisfeldern",
+        "Frierende Marktbettler ohne Obdach im Winterfrost",
+        "Geflüchtete Hungernde jenseits der Gebirgspässe",
+        "Erschöpfte Grenzbewohner nach Krieg und Frondienst",
+        "Vom Hungertod bedrohte Notleidende der Südprovinzen",
+        "Tausende Hilfesuchende vor leeren Kornspeichern"
+      ],
+      "scene": {
+        "setup": "Dampfende Kessel — {a}: Weißer Schwaden steigt über den Eisenkesseln auf, während Entkräftete mit Kellen und Schüsseln in langer Reihe herandrängen. Gerät die Ausgabe ins Stocken oder fehlt am Ende Brei, drohen Geschrei und Handgemenge.",
+        "opts": [
+          {
+            "t": "Kiefernnadelmehl und Bergkräuter klug untermischen und Schwache sowie Alte geordnet zuerst bedienen",
+            "stat": "biz",
+            "ok": "Bis zum Letzten in der Reihe reicht eine warme Schüssel Brei, und tränenreicher Dank erfüllt den Klosterhof.",
+            "ko": "Vom Gerücht angelockte Nachzügler zwingen dich, den Kesselboden auszukratzen und dünnen Reisschleim auszuteilen."
+          },
+          {
+            "t": "Jede Schüssel mit mildem Lächeln und Gruß reichen, um auch beschämte Herzen liebevoll aufzurichten",
+            "stat": "cha",
+            "ok": "Würdevoll empfangen preisen die Menschen Buddhas Erbarmen und geloben die erste Gerstengabe nach der Ernte.",
+            "ko": "Dein freundlicher Zuspruch bei jedem Einzelnen bremst die Schlange, bis der Aufseher zwei weitere Helfer dazustellt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk08",
+      "m": "pact",
+      "title": "Lotoslaternen zum Buddha-Fest aufhängen: {a}",
+      "ladder": [
+        "Kiefernweg vor dem Einsäulentor",
+        "Brückengeländer über dem Erlösungsbach",
+        "Bambusleinen im Hof der Mönchsquartiere",
+        "Vier Ecken rund um die dreistöckige Steinpagode",
+        "Wandelgang vom Wächtertor bis zum Innenhof",
+        "Weiter Festhof vor der großen Buddha-Halle",
+        "Zugangsweg zum Unterdorf vor dem Bergtor",
+        "Große Kreuzung vor dem Amtssitz der Kreisstadt",
+        "Fünffarbiges Lichtermeer zwischen allen Abteihallen",
+        "Glockenturmstraße und vier Stadttore der Hauptstadt"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "mk09",
+      "m": "scene",
+      "title": "Feierlicher Pagodenumgang mit Laternen: {a}",
+      "ladder": [
+        "Bemooste dreistöckige Pagode einer alten Tempelstätte",
+        "Schlichte Blausteinpagode der abgelegenen Bergklause",
+        "Schützende fünfstöckige Pagode am Dorfeingang",
+        "Schlanke siebenstöckige Granitpagode eines alten Klosters",
+        "Diamant-Ordinationsaltar mit geheiligten Reliquien",
+        "Mondbeschienener Klosterhof mit zwei Zwillingspagoden",
+        "Große Steinpagode vor Landrat und versammeltem Volk",
+        "Erhabene Bergpagode auf altem Holzpagodengrund",
+        "Großpagode der Abtei inmitten tausender Gläubiger",
+        "Wahre Reliquienpagode des Staatsklosters für Landesfrieden"
+      ],
+      "scene": {
+        "setup": "Abendlicher Lichterkreis — {a}: Im dunklen Tempelhof scharen sich Jung und Alt mit leuchtenden Laternen dicht um das Heiligtum. Verheddern sich die Schritte oder stoßen Laternen zusammen, schlägt die Andacht rasch in Unruhe um.",
+        "opts": [
+          {
+            "t": "Mit klarem Holzschellentakt und ruhigem Shakyamuni-Gesang hunderte Schritte in einen Atemzug lenken",
+            "stat": "tac",
+            "ok": "Gleich der Milchstraße zieht der Lichterstrom still und geordnet dahin und entfaltet eine erhabene Feier.",
+            "ko": "Neugierige Kinder drängen vorn rascher voran, sodass die Mitte kurz stockt und neu geordnet werden muss."
+          },
+          {
+            "t": "Mit kräftiger, gütiger Stimme den wahren Sinn von Läuterung und Nächstenliebe verkünden",
+            "stat": "spe",
+            "ok": "Wer eben nur eigenes Glück erbat, betet nun auch für den Nachbarn, und tiefe Rührung erfasst den ganzen Hof.",
+            "ko": "Der Bergwind trägt deine Worte seitwärts fort, sodass die hinteren Reihen nur dem Takt der Holzschelle folgen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk10",
+      "m": "pact",
+      "title": "Dachziegelspenden gegen Regenschäden sammeln: {a}",
+      "ladder": [
+        "Undichtes Dach des kleinen Einsiedlerschreins",
+        "Schuppen beim Sojakrughof hinter der Klosterküche",
+        "Altes Wohnquartier des betagten Altmeisters",
+        "Abortbau und Gaststube für rastende Wanderer",
+        "Dachsparren der Lehrhalle lesender Sutrenschüler",
+        "Verwitterter Eckfirst am alten Glockenturm",
+        "Vom Sturm geneigtes Satteldach der Haupthalle",
+        "Nach Brandschaden im Aufbau stehende Arhat-Halle",
+        "Altes geschwungenes Walmdach der Großabtei",
+        "Firstbalken der erneuerten Haupthalle des Schutzklosters"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "mk11",
+      "m": "scene",
+      "title": "Verirrte stärken mit warmem Grüntee: {a}",
+      "ladder": [
+        "Im Bergnebel verirrter junger Holzsammler",
+        "Von der Dunkelheit überraschter Kräutersucher",
+        "Zitternder Hausierer abseits des Gebirgspasses",
+        "Auf steilem Schleichweg gestrandeter Prüfling",
+        "Im dichten Schneetreiben festsitzender Meldereiter",
+        "Vor Raubwild geflohener Jäger aus der Schlucht",
+        "Vom Platzregen durchnässte alte Gelehrtengruppe",
+        "Auf dunklem Pfad abgekommene Provinzgefolgsleute",
+        "Vor Sturmfluten ins Bergkloster geflüchtete Seeleute",
+        "Im Schneesturm eingeschlossener geheimer Königsbote"
+      ],
+      "scene": {
+        "setup": "Spätes Klopfen — {a}: Nach Verschluss des Bergtors steht der Gast mit blauen Lippen vor Kälte und Schrecken an der Klosterpforte. Erst müssen starre Glieder erwärmt und das klopfende Herz beruhigt werden, damit keine schwere Krankheit ausbricht.",
+        "opts": [
+          {
+            "t": "Den wärmsten Platz auf dem geheizten Boden anbieten und selbstgerösteten Tee behutsam aufgießen",
+            "stat": "cra",
+            "ok": "Vom duftenden, warmen Tee kehrt Farbe in die Wangen zurück, und der Gast dankt dir mit gefalteten Händen als Lebensretter.",
+            "ko": "In der Eile gerät der Aufguss zu heiß, sodass du rasch kühles Quellwasser nachschenken musst."
+          },
+          {
+            "t": "Weder nach Stand noch Reiseziel fragen und die sichere Ankunft freundlich als gutes Schicksalsband begrüßen",
+            "stat": "cha",
+            "ok": "Berührt von der Güte des Bergklosters ruht der Gast friedlich aus und hinterlässt am Morgen eine Spende am Altar.",
+            "ko": "Dein allzu wortkarger Rückzug lässt den Gast in der fremden Dunkelheit des Bergklosters unruhig schlummern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk12",
+      "m": "pact",
+      "title": "Stille Zen-Versenkung fortsetzen: {a}",
+      "ladder": [
+        "Breiter Felsblock im Kiefernwind am Hinterberg",
+        "Bambuspavillon am rauschenden Gebirgsbach",
+        "Kleine Erdhöhle hoch an wolkenverhangener Felswand",
+        "Stille Ahnenhalle mit glimmendem Räucherstäbchen",
+        "Mondheller Meditationsraum der östlichen Bergklause",
+        "Verriegelte Übungshalle der geschlossenen Klausur",
+        "Schneebedeckte Felsgrottenstätte nahe dem Hochgipfel",
+        "Schweigsame Versenkungshalle einer berühmten Südabtei",
+        "Großes Zen-Zentrum für Pilgermönche aller Provinzen",
+        "Oberste Meisterstube voll überlieferter Erleuchtungskraft"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "mk13",
+      "m": "scene",
+      "title": "Weltlichen Kummer durch Dharma-Worte lösen: {a}",
+      "ladder": [
+        "Trauernde Mutter voll unstillbarer Tränen um ihr Kind",
+        "Unter erdrückender Schuldenlast verzweifelter Pächter",
+        "Über den Verrat eines Freundes erzürnter Kaufmann",
+        "Nach Prüfungsmisserfolgen verbitterter Gelehrter",
+        "Wegen Erbstreit unter Brüdern schlafloser Gutsherr",
+        "Von Schuldgefühlen um gefallene Kameraden geplagter Soldat",
+        "Nach Machtverlust in Leere gefallener Altbeamter",
+        "Vor Missgunst und Anhaftung erkrankte Edelfrau",
+        "Vom Parteienstreit ernüchterter aufrechter Hofzensor",
+        "Um das Wohl des ganzen Volkes ringender Kanzler"
+      ],
+      "scene": {
+        "setup": "Schweres Herz — {a}: Mit tiefem Gram und Groll im Gesicht hat der Besucher den steilen Pfad zum Bergtor erklommen. Schwierige klassische Schriftzitate prallen an verschlossenen Ohren ab; hier hilft nur lebensnahe Einsicht.",
+        "opts": [
+          {
+            "t": "Am fließenden Bach und einer leeren Teeschale anschaulich zeigen, wie man starres Festhalten loslässt",
+            "stat": "spe",
+            "ok": "Ein treffendes Gleichnis löst einen tiefen Seufzer, und erleichterten Schrittes steigt der Besucher talwärts.",
+            "ko": "Das milde Bild tröstet zwar, doch die frische Wunde schmerzt noch zu stark, sodass der Gast bald wiederkommen will."
+          },
+          {
+            "t": "Die Wurzel des Leids ruhig aus Ursache und Bedingung herleiten, bis der Gast die Antwort selbst erkennt",
+            "stat": "int",
+            "ok": "Wie nach gelichtetem Nebel klärt sich der Blick des Gastes, der sich dreimal tief verneigt und Einkehr gelobt.",
+            "ko": "Die Lehre klingt etwas streng und hoch, sodass der Gast zwar nickt, doch ein Schatten um seine Augen bleibt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk14",
+      "m": "pact",
+      "title": "Strenge Almosenschalen-Mahlordnung wahren: {a}",
+      "ladder": [
+        "Ulmenholzplatz der ersten Postulantenschulung",
+        "Speisestube der Novizen nach früher Morgenarbeit",
+        "Großer Gemeinschaftssaal zum Beginn der Sommerklausur",
+        "Stiller Lehrsaal versammelter Sutrenschüler",
+        "Reine Speisetafel zum Abschluss eines Gebetsgelübdes",
+        "Speisereihe der Meditationshalle in der Winterklausur",
+        "Ordenssaal der streng nach Regeln lebenden Mönche",
+        "Große Speisehalle einer gemeinsamen Ordinationsfeier",
+        "Tausend-Mönche-Schalenmahl einer versammelten Großabtei",
+        "Staatsklostertafel unter Aufsicht des obersten Patriarchen"
+      ],
+      "n": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "mk15",
+      "m": "scene",
+      "title": "Feuchte Sutrendruckplatten wenden und lüften: {a}",
+      "ladder": [
+        "Alte Holzplatten im Wandschrank einer kleinen Klause",
+        "Lehrredenplatten auf dem Dachboden des Mönchshauses",
+        "Vierfach-Schulplatten im unteren Regal des Archivs",
+        "Mantra-Druckplatten eines Klosters in feuchter Schlucht",
+        "Volkssprachliche Auslegungsplatten eines Nonnenklosters",
+        "Zen-Spruchplatten in der Schatzhalle des Stammklosters",
+        "Alte Sutrenplatten eines Küstentempels im Seewind",
+        "Wertvolle Werkplatten früherer großer Ordensmeister",
+        "Auf Königserlass geschnitzte buddhistische Hofplatten",
+        "Uralte Nationalschatz-Druckplatten des großen Tripitaka"
+      ],
+      "scene": {
+        "setup": "Schimmelgefahr — {a}: Nach schwerem Regenwetter kriecht klamme Feuchte durch die Regale und droht die Hölzer anzugreifen. Pralles Sonnenlicht verzieht und spaltet das Holz sofort, während Untätigkeit die feinen Schriftzüge verfaulen lässt.",
+        "opts": [
+          {
+            "t": "Die Luftwege zwischen den Gestellen berechnen und die Platten versetzt im kühlen Schattenwind stapeln",
+            "stat": "int",
+            "ok": "Ohne jeden Verzug trocknen alle Hölzer sauber durch und verströmen wieder zarten Kiefern- und Tuscheduft.",
+            "ko": "Auf zu eng gesetzten Innenregalen bleibt Restfeuchte hängen, sodass du jene Platten nochmals umsetzen musst."
+          },
+          {
+            "t": "Jede schwere Birkenplatte beidhändig abstauben und am Boden frische Holzkohle samt Salz auslegen",
+            "stat": "str",
+            "ok": "Stille Ausdauer beim Umschichten hunderter Platten bewahrt den kostbaren Schriftschatz ohne jeden Schaden.",
+            "ko": "Von der schweren Hebearbeit schmerzen Rücken und Arme, sodass Mitbrüder bei der letzten Reihe aushelfen müssen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk16",
+      "m": "pact",
+      "title": "Ullambana-Seelengeleitritual leiten: {a}",
+      "ladder": [
+        "Schlichter Geisteraltar am Berghang für namenlose Tote",
+        "Gedenkaltar eines Dorfes für Opfer schwerer Fluten",
+        "Offener Kreisaltar zum Trost verstorbener Seuchenopfer",
+        "Wasser-und-Land-Altar an der Küste für ertrunkene Fischer",
+        "Totengerichtsaltar des Stammklosters für verstorbene Eltern",
+        "Sühnealtar für unschuldig im Kerker Umgekommene",
+        "Großes Seelenritual auf altem Schlachtfeld für Gefallene",
+        "Gemeinsamer Ullambana-Großaltar der Südprovinzen",
+        "Königliches Gedenkritual im Hofkloster für verstorbene Herrscher",
+        "Staatliches Großritual für gefallene Schutzkriegermönche"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "mk17",
+      "m": "scene",
+      "title": "Erschöpften Lasten abnehmen und mitanpacken: {a}",
+      "ladder": [
+        "Junger Postulant mit schwerem Brennholz am Steilhang",
+        "Novize mit Maulbeerpapierbündeln für das Kreisamt",
+        "Zum Bergbrückenbau aufgebotene Bauern des Unterdorfs",
+        "Küchenmönch mit Feuerholz und Salzsäcken auf dem Rücken",
+        "Bergmönche beim Sammeln edler Pilze für den Königshof",
+        "Schutzklostermönche beim Lüften königlicher Reichsannalen",
+        "Festungsarbeiter beim Steinetragen zum Signalfeuerturm",
+        "Wehrmönche beim Mauersetzen auf schroffem Gebirgskamm",
+        "Aufgebotene Freiwilligenmönche beim Bau der Bergfestung",
+        "Hunderte entkräftete Arbeitsmönche einer großen Staatsbaustelle"
+      ],
+      "scene": {
+        "setup": "Steiler Gebirgspass — {a}: Schweißgebadet keucht der Trupp bergan und droht unter drückenden Traggestellen einzuknicken. Die Frist drängt, und wenn niemand entschlossen vorangeht, bleiben bald die Ersten entkräftet zurück.",
+        "opts": [
+          {
+            "t": "Das schwerste Traggestell auf die eigenen Schultern laden und schweigend an der Spitze festen Tritt bahnen",
+            "stat": "str",
+            "ok": "Dein standhafter Rücken gibt allen neuen Mut; gemeinsam rücken sie ihre Lasten zurecht und schaffen das Werk vor Sonnenuntergang.",
+            "ko": "Unter doppelter Traglast knickt dein Knöchel kurz vor dem Kamm leicht um, was eine rasche Atempause erzwingt."
+          },
+          {
+            "t": "Mit rhythmischem Arbeitsgesang den Gleichschritt lenken und im Schatten kühles Getreidewasser reichen",
+            "stat": "tac",
+            "ok": "Der klangvolle Gesang macht schwere Schritte leicht und verwandelt harte Fron in einträchtige Gemeinschaft.",
+            "ko": "Etwas zu großzügige Schattenpausen dehnen den Aufstieg bis zur Dämmerung, sodass Fackeln den Weg leuchten müssen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk18",
+      "m": "pact",
+      "title": "Steinmauern und Treppenstufen richten: {a}",
+      "ladder": [
+        "Bemooste Trittsteine hinab zur Klosterquelle",
+        "Schmale Steinstufen am Waldpfad zur inneren Klause",
+        "Vom Starkregen ausgespülte Schwellen vor dem Einsäulentor",
+        "Gewölbte Steinbrücke über den Bach am Klostereingang",
+        "Altes Natursteinfundament unter dem Glockenpavillon",
+        "Neunundneunzig Felsstufen hinauf zur Steilwandklause",
+        "Lange Quaderstützmauer unter dem Hof des Stammklosters",
+        "Vom Sturm geneigte Steinlaterne samt Verbeugungsstein",
+        "Große Lotos- und Wolkensteintreppen der alten Großabtei",
+        "Mächtiger Felswall rings um das wehrhafte Festungskloster"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "mk19",
+      "m": "scene",
+      "title": "Lehrgespräch in der Klosterschule bestreiten: {a}",
+      "ladder": [
+        "Mahnschrift Chimun über die Wurzel der Ordensregeln",
+        "Briefsammlung Seojang über die Haltung des Übenden",
+        "Lehrschrift Doseo zur Einheit von Zen und Sutrenlehre",
+        "Zen-Vorwortsammlung über die Leerheit aller Dinge",
+        "Abhandlung vom Erwachen des Glaubens im Mahayana",
+        "Sutra der vollkommenen Erleuchtung über Urnatur",
+        "Fünf Meisterkommentare zum Mittelweg des Diamant-Sutras",
+        "Einführung ins Blumengirlanden-Sutra vom All-Geist",
+        "Überlieferung der Leuchte mit hundert klassischen Rätselfällen",
+        "Große Blumengirlanden-Lehrversammlung hoher Meister"
+      ],
+      "scene": {
+        "setup": "Scharfes Streitgespräch — {a}: Mitten im dicht besetzten Lehrsaal fliegt dir eine messerscharfe Frage zum Kernsatz entgegen. Starres Kleben am Buchstaben bleibt totes Wort, doch Rede ohne Schriftgrund verkommt zu leerer Spitzfindigkeit.",
+        "opts": [
+          {
+            "t": "Urtext und klassische Auslegungen lückenlos anführen und die rechte Lehre folgerichtig darlegen",
+            "stat": "int",
+            "ok": "Deine bestechende Beweisführung lässt selbst den strengen Lehrmeister begeistert aufhorchen und dich als Stütze der Schule preisen.",
+            "ko": "Die Auslegung sitzt tadellos, doch ein Meditationsmönch hakt nach, wo darin deine gelebte Erfahrung stecke."
+          },
+          {
+            "t": "Gelehrtes Wortgeplänkel entschlossen beiseitefegen und mit einer lebendigen Gegenfrage aus der Übung antworten",
+            "stat": "spe",
+            "ok": "Dein kraftvoller Löwenruf lässt den ganzen Saal ehrfürchtig verstummen und weckt Bewunderung für deinen klaren Blick.",
+            "ko": "Dein Auftreten schneidet scharf wie Reif, doch eine ausgelassene Wortdeutung lässt junge Schüler fragend blicken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk20",
+      "m": "pact",
+      "title": "Lebensfreilassungs-Feier am Wasser leiten: {a}",
+      "ladder": [
+        "Klares Bachbecken vor dem Eingang des Bergklosters",
+        "Eisfreie seichte Uferstelle unter Frühlingsweiden",
+        "Hafenbucht beim Einholen der Fischernetze",
+        "Breite Flussfähre nahe den Fischständen am Markt",
+        "Großer mit Lotosblüten bedeckter Kreisteich",
+        "Von Jägerschlingen gesäubertes tiefes Waldtal",
+        "Weite Anlegestelle am Zusammenfluss dreier Ströme",
+        "Ruhige saubere Gezeitenbucht an der Südküste",
+        "Große Freilassungsplätze Noryangjin und Dumopo am Han-Fluss",
+        "Berühmte Ströme des Landes voll tausender Gläubiger"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "mk21",
+      "m": "scene",
+      "title": "Verunglückte mit Klosterheilmitteln versorgen: {a}",
+      "ladder": [
+        "Im Dornengestrüpp am Schienbein zerkratzter Hütejunge",
+        "Von Wespenstichen arg geschwollener Kräutersammler",
+        "Auf Geröll am Knöchel verstauchter alter Wurzelsucher",
+        "Von Giftpflanzensaft an den Händen verätzte Sammlerin",
+        "An der Felswand ausgerutschter Wildhonigsammler",
+        "Von einer Giftschlange in die Ferse gebissener Ginsengsucher",
+        "Vor einem Keiler gestürzter Wachsoldat auf Streife",
+        "Durch Steinschlag am Bein verletzter Wandergelehrter",
+        "Auf schroffem Grat gestürzter Beamter mit Knochenbruch",
+        "Nach Reitunfall auf der Jagd hergebrachter Hofwürdenträger"
+      ],
+      "scene": {
+        "setup": "Dringende Nothilfe — {a}: Stöhnend wird der Verletzte auf dem Rücken ins Kloster getragen, und die Wunde erweist sich als bedrohlich tief. Da weit und breit kein Stadtarzt erreichbar ist, müssen bewährte Tempelarzneien und ruhige Hände helfen.",
+        "opts": [
+          {
+            "t": "Korkrinden- und Kiefernharzsalbe aus der Klosterapotheke regelrecht anrühren, die Wunde säubern und verbinden",
+            "stat": "cra",
+            "ok": "Hitze und Schwellung klingen rasch ab; neu gestärkt verneigt sich der Geheilte tief und preist dich als lebendigen Buddha.",
+            "ko": "Beim Trocknen zieht das Harz die Binde zu straff zusammen, sodass du das Tuch behutsam lockern und neu anlegen musst."
+          },
+          {
+            "t": "Nach alten medizinischen Klosterschriften das genaue Rezept gegen Gift und Blutstau wählen und abkochen",
+            "stat": "int",
+            "ok": "Der treffsichere Kräutersud stillt den kalten Schweiß rasch und bringt den Puls wieder in ruhigen Takt.",
+            "ko": "Die bittere Arznei reizt den schwachen Magen, sodass du erst milden Reisschleim und danach kleine Schlucke gibst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk22",
+      "m": "pact",
+      "title": "Junge Teeblätter pflücken und im Kessel rösten: {a}",
+      "ladder": [
+        "Wildes Teefeld neben dem hinteren Bambushain",
+        "Nebelverhangener Hangteegarten tief im Waldtal",
+        "Sonniges Teebeet unter der Steinmauer der Klause",
+        "Frisch sprießender Teehain vor dem Frühlingsregen",
+        "Taubenetzter geheimer Klostergarten des Südens",
+        "Kiefernduftender Wald alter Teebäume beim Bergkloster",
+        "Von früheren Meistern gepflegter oberer Bergteegarten",
+        "Edler Teehang zwischen Meeresbrise und Bergnebel",
+        "Teegarten der ersten Pflückung für das Hofzeremoniell",
+        "Berühmter Stammgarten des Zen-Tees aller Teemeister"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "mk23",
+      "m": "scene",
+      "title": "Dreiste Plünderer von Tempelgaben zurechtweisen: {a}",
+      "ladder": [
+        "Hungriger Streunerjunge mit gestohlener Reiskruste",
+        "Nächtlicher Herumtreiber am Schloss des Vorratsschuppens",
+        "Am Opferstock der Gebetshalle ertappter Würfelspieler",
+        "Taugenichts beim Ausreißen von Gemüse im Klostergarten",
+        "Streitsüchtige Bande beim Erpressen von Opferreis",
+        "Unter Amtsvorwand Klostergut fordernder Unterbeamter",
+        "Holzeinschlag im Tempelwald erzwingender Gutsknecht",
+        "Mönche verachtende und randalierende Raufbolde",
+        "Pachtzins von Tempelfeldern unterschlagender Verwalter",
+        "Unter Adelsnamen Baugelder begehrende korrupte Beamte"
+      ],
+      "scene": {
+        "setup": "Auf frischer Tat — {a}: Direkt vor dem Speicher mit den mühsam ersparten Opfergaben der Gläubigen wird der Übeltäter gestellt. Eine Übergabe an die Büttel schürt nur blinden Groll, doch bloßes Wegsehen untergräbt die Ordnung des Klosterguts.",
+        "opts": [
+          {
+            "t": "Mit strenger Dharma-Mahnung an den Schweiß in jedem Reiskorn und das Gewicht von Tat und Folge erinnern",
+            "stat": "spe",
+            "ok": "Wie vom Donner gerührt sinkt der Ertappte weinend auf die Knie, legt die Beute nieder und sühnt durch Hofarbeit.",
+            "ko": "Von deiner strengen Würde eingeschüchtert weicht der Täter zwar sofort zurück, flieht aber mehr aus Furcht als aus Reue."
+          },
+          {
+            "t": "Echten Hunger zuerst mit einer warmen Mahlzeit stillen, zugleich aber Bücher und Schlösser lückenlos sichern",
+            "stat": "biz",
+            "ok": "Beschämt von gütiger Bewirtung und abgeschreckt durch strenge Speicherordnung wagt sich niemand mehr ans Klostergut.",
+            "ko": "Satt gegessen heuchelt der Täter Einsicht, schleicht jedoch bald mit Kumpanen herbei und muss streng verjagt werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk24",
+      "m": "pact",
+      "title": "Farbgebälk und Altäre festlich erneuern: {a}",
+      "ladder": [
+        "Alter Rollbildrahmen und Leuchter im Berggeistschrein",
+        "Neu vergoldeter Holzbuddha-Sockel der kleinen Klause",
+        "Verblasste Namenstafel und Säulenköpfe am Einsäulentor",
+        "Lotosverzierte Kassettendecke im Glockenpavillon",
+        "Baldachin und fünffarbige Goldmalerei der Guanyin-Halle",
+        "Throne der Zehn Könige und Banner der Gerichtshalle",
+        "Geschnitzter Sumeru-Altarsockel der großen Haupthalle",
+        "Brokatgemusterte Konsolen einer dreistöckigen Halle",
+        "Altarwandgemälde und Goldbaldachin einer alten Großabtei",
+        "Feinste Goldblumenmalerei der erneuerten Staatstempelhalle"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "mk25",
+      "m": "scene",
+      "title": "Abschiedsvers eines scheidenden Meisters bewahren: {a}",
+      "ladder": [
+        "Greiser Küchenmönch voll stiller Hingabe am Klosterherd",
+        "Genügsamer Altmönch einer einsam gehüteten Bergklause",
+        "Für tiefe Gebetsversenkung berühmter Bergmönch",
+        "Betagter Schnitzmeister heiliger Sutrendruckplatten",
+        "Reiner Ordenslehrer von unbeugsamer Regeltreue",
+        "Ehrwürdiger Schulmeister hunderter junger Gelehrter",
+        "Besitzloser Zen-Meister in schlichter Flickenkutte",
+        "Für Armenfürsorge und Güte verehrter greiser Abt",
+        "Geistliches Oberhaupt einer blühenden Großabtei",
+        "Im ganzen Land als Vorbild verehrter Großpatriarch"
+      ],
+      "scene": {
+        "setup": "Stiller Übergang — {a}: Ruhig im Lotussitz aufgerichtet wird der Atem immer leiser, und der Moment für das letzte Lehrwort naht. Zittert die Pinselspitze vor Trauer oder bricht Unruhe unter den Schülern aus, trübt das den friedlichen Weg ins Nirwana.",
+        "opts": [
+          {
+            "t": "Aufsteigende Tränen hinunterschlucken und jedes leise gesprochene Abschiedswort mit ruhigem Pinsel festhalten",
+            "stat": "tac",
+            "ok": "Zeichen für Zeichen bewahrt bleibt das klare Abschiedsgedicht als leuchtendes Vermächtnis für kommende Schüler erhalten.",
+            "ko": "Bei kaum hörbarem Hauch musst du die letzten zwei Silben behutsam erfragen, bis der Meister nochmals bestätigend nickt."
+          },
+          {
+            "t": "Erschütterte junge Schüler mit gefalteten Händen und ruhigem Amitabha-Gesang zu gefasster Andacht führen",
+            "stat": "cha",
+            "ok": "Statt Schluchzen erfüllt reiner Gebetsklang den Raum, und mit friedlichem Lächeln geht der Meister sanft hinüber.",
+            "ko": "Einem überwältigten Aufwärter entfährt ein kurzes Schluchzen, das sich jedoch rasch im ruhigen Gesang löst."
+          }
+        ]
+      }
+    }
+  ]
+}

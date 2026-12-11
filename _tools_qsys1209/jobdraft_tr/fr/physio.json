@@ -1,0 +1,1018 @@
+{
+  "job": "physio",
+  "name": "Physiologiste",
+  "chapters": [
+    "Coursier du Pavillon de Vitalité",
+    "Disciple du Qi et du Sang",
+    "Étudiant en régime du comté",
+    "Chercheur des Quatre Constitutions",
+    "Guide d'exercices et souffle Daoyin",
+    "Compilateur de l'Atlas des Méridiens",
+    "Érudit provincial en vitalité",
+    "Lecteur en physiologie de Sungkyunkwan",
+    "Conseiller en régime de la Clinique royale",
+    "Grand Érudit du Régime Vital"
+  ],
+  "templates": [
+    {
+      "id": "ps01",
+      "m": "scene",
+      "title": "Identifier les quatre constitutions chez {a}",
+      "ladder": [
+        "les élèves d'une école de ruelle",
+        "les villageoises réunies près du puits",
+        "les bateliers du débarcadère",
+        "les colporteurs d'étoffes du marché",
+        "les coursiers d'un relais de poste",
+        "les moines en méditation d'un temple",
+        "les commis de garde d'un bureau local",
+        "les lettrés du dortoir est de Sungkyunkwan",
+        "les compilateurs du Gyujanggak",
+        "les anciens du clan royal au Jongchinbu"
+      ],
+      "scene": {
+        "setup": "En observant la stature et le tempérament chez {a}, vous cherchez à distinguer les types Grand Yang, Grand Yin, Petit Yang et Petit Yin. L'apparence seule brouille les cas limites, exigeant des repères physiologiques plus fins.",
+        "opts": [
+          {
+            "t": "Mesurer le rapport thorax-taille et le comparer aux sueurs quotidiennes",
+            "stat": "int",
+            "ok": "Les proportions du torse s'accordent nettement à l'équilibre des organes, séparant les quatre constitutions sans l'ombre d'un doute.",
+            "ko": "Confondre embonpoint et large ossature vous oblige à jeter le tableau et tout reclasser."
+          },
+          {
+            "t": "Révéler naturellement les tempéraments vifs ou posés par un dialogue calme",
+            "stat": "spe",
+            "ok": "La cadence de la voix et le regard trahissent l'élan du qi natal, tranchant même les cas ambigus.",
+            "ko": "Un interrogatoire rigide met les gens sur la défensive, masquant leur vraie nature sous la politesse."
+          },
+          {
+            "t": "Offrir tour à tour thé chaud et eau fraîche pour voir ce qui apaise l'estomac",
+            "stat": "tac",
+            "ok": "Le teint et les renvois divergent nettement après la prise, confirmant chaleur ou froid des viscères.",
+            "ko": "Négliger d'unifier l'état de jeûne au préalable brouille les réactions digestives à la température de l'eau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps02",
+      "m": "scene",
+      "title": "Établir un régime alimentaire pour {a}",
+      "ladder": [
+        "une veuve sous toit de chaume",
+        "un couple de meuniers",
+        "des pensionnaires d'une académie",
+        "des élèves officiers d'un sanctuaire",
+        "des soldats en garnison à la forteresse",
+        "des rameurs d'une barge à grain",
+        "des notables conseillers du comté",
+        "des commis des Six Ministères à Hanyang",
+        "des précepteurs du Prince héritier",
+        "des dames de la Cuisine royale"
+      ],
+      "scene": {
+        "setup": "En choisissant des céréales et légumes de saison adaptés à {a}, vous dressez une table diététique quotidienne. Accorder la nature des mets au froid ou au chaud interne préserve la digestion.",
+        "opts": [
+          {
+            "t": "Évaluer force et faiblesse des cinq viscères pour équilibrer grains chauds et frais",
+            "stat": "int",
+            "ok": "Millet, riz gluant et sarrasin s'harmonisent avec chaque constitution, laissant les ventres apaisés.",
+            "ko": "Surcharger le menu de grains rafraîchissants attire des plaintes de bas-ventre glacés."
+          },
+          {
+            "t": "Bâtir un menu quotidien abordable avec légumes de saison et pâtes fermentées du marché",
+            "stat": "biz",
+            "ok": "Herbes du marché et pâtes de soja maison forment un excellent régime sans remèdes coûteux, ravissant chacun.",
+            "ko": "Inscrire des mets rares rend le tableau inapplicable et attire les grognements plutôt que l'adhésion."
+          },
+          {
+            "t": "Écouter d'abord les goûts habituels avec bienveillance et tracer de doux échanges par étapes",
+            "stat": "cha",
+            "ok": "Respecter les saveurs familières tout en introduisant de nouveaux plats ancre le régime naturellement.",
+            "ko": "Imposer l'arrêt brutal des plats favoris fait retomber tout le monde dans ses vieilles habitudes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps03",
+      "m": "scene",
+      "title": "Illustrer les méridiens pour {a}",
+      "ladder": [
+        "un carnet manuscrit de chaumière",
+        "un rouleau mural d'école villageoise",
+        "un livret d'initiation d'apothicaire",
+        "un manuel de cours d'hygiène du comté",
+        "un album illustré de bibliothèque",
+        "une édition xylographique provinciale",
+        "un recueil d'échanges des médecins du Sud",
+        "un traité illustré de Jeonju",
+        "un ouvrage imprimé à caractères mobiles",
+        "un paravent illustré en couleur pour le roi"
+      ],
+      "scene": {
+        "setup": "En traçant les douze voies majeures du qi et du sang et les points clés pour {a}, le moindre écart de proportion osseuse de face, de dos ou de profil induira le lecteur à presser le mauvais endroit.",
+        "opts": [
+          {
+            "t": "Varier l'épaisseur du trait d'encre et les pigments vermillon et indigo pour distinguer voies montantes et descendantes",
+            "stat": "cra",
+            "ok": "Voies yin et yang se détachent au premier regard, offrant une planche limpide même aux novices.",
+            "ko": "L'encre humide bave aux croisements, noyant deux voies voisines en une tache sombre."
+          },
+          {
+            "t": "Recouper les mesures osseuses classiques pour espacer les points entre repères du squelette",
+            "stat": "int",
+            "ok": "Les unités proportionnelles permettent à grands et petits de repérer les points avec leurs propres phalanges.",
+            "ko": "Une erreur d'un chi dans les mesures décale des points majeurs sur les mauvais tendons."
+          },
+          {
+            "t": "Inscrire des vers mnémotechniques rythmés en marge pour réciter l'ordre des points de mémoire",
+            "stat": "spe",
+            "ok": "Des vers rimés entraînants permettent de réciter sans peine les douze séquences de méridiens.",
+            "ko": "Surcharger les vers de termes savants obscurs rend les gloses plus ardues que les dessins."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps04",
+      "m": "scene",
+      "title": "Enseigner le Daoyin matinal à {a}",
+      "ladder": [
+        "des voisins âgés en promenade matinale",
+        "de jeunes tisserandes d'atelier",
+        "des artisans laqueurs à l'établi",
+        "des moines novices d'un temple montagnard",
+        "des débardeurs du port chargés de ballots",
+        "des ordonnances d'un relais d'auberge",
+        "des copistes d'échoppe de la capitale",
+        "des lettrés de garde du Hongmungwan",
+        "des serviteurs de garde dans la cour",
+        "des doyens d'État du bureau Giroso"
+      ],
+      "scene": {
+        "setup": "En guidant {a} dans les mouvements matinaux de Daoyin pour délier les articulations et faire circuler le qi, le rythme doit préserver les dos raides des spasmes soudains.",
+        "opts": [
+          {
+            "t": "Passer devant et montrer avec assurance extensions complètes des membres et torsions de taille",
+            "stat": "str",
+            "ok": "Votre posture assurée capte tous les regards, guidant chacun jusqu'au bout des doigts et des orteils.",
+            "ko": "Des flexions trop profondes intimident les débutants raides qui abandonnent et s'assoient tôt."
+          },
+          {
+            "t": "Donner un décompte doux et rythmé sur de lentes expirations pour bouger ensemble sans effort",
+            "stat": "cha",
+            "ok": "Le rythme posé unit souffle et étirement, fondant la raideur des épaules en rires détendus.",
+            "ko": "Une cadence irrégulière fait retenir le souffle en forçant maladroitement sur des jointures raides."
+          },
+          {
+            "t": "Progresser étape par étape, des rotations de poignets et nuque aux flexions complètes du dos",
+            "stat": "tac",
+            "ok": "Échauffer les petites jointures avant les grands muscles revigore chacun sans la moindre crampe.",
+            "ko": "Prolonger à l'excès l'échauffement laisse peu de temps pour les étirements clés de la taille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps05",
+      "m": "scene",
+      "title": "Corriger le souffle du champ d'élixir chez {a}",
+      "ladder": [
+        "un jeune voisin de santé fragile",
+        "un candidat aux examens de l'école",
+        "un jeune cueilleur d'herbes des monts",
+        "des disciples lecteurs d'un sanctuaire",
+        "des apprentis archers du champ de tir",
+        "des sentinelles d'une forteresse",
+        "des scribes du Secrétariat royal",
+        "des maîtres d'une salle d'étude royale",
+        "des officiers montés de l'Agence militaire",
+        "des princes étudiant à l'Académie royale"
+      ],
+      "scene": {
+        "setup": "Un souffle court reste bloqué dans le haut du thorax chez {a}, soulevant les épaules et épuisant l'endurance au moindre effort. Des exercices de maîtrise doivent ramener le qi vital sous le nombril.",
+        "opts": [
+          {
+            "t": "Poser les paumes sous le nombril et rythmer côte à côte inspirations profondes et pauses calmes",
+            "stat": "str",
+            "ok": "Calquer leur respiration sur la vôtre apaise les poitrines haletantes et éveille une douce chaleur au bas-ventre.",
+            "ko": "Forcer les élèves à retenir leur souffle trop longtemps leur empourpre le visage et oppresse le thorax."
+          },
+          {
+            "t": "Comparer le souffle à l'éventail sur les braises d'un brasero pour expliquer inspiration et expiration égales",
+            "stat": "spe",
+            "ok": "Comprenant qu'un souffle brutal éteint les braises, tous ralentissent jusqu'à ne plus faire aucun bruit aux narines.",
+            "ko": "S'attarder sur de belles métaphores laisse les dos voûtés sans correction sur les nattes."
+          },
+          {
+            "t": "Graduer un fin bâtonnet d'encens allumé comme repère visuel pour allonger l'expiration sans à-coup",
+            "stat": "cra",
+            "ok": "Suivre les volutes calmes chasse la hâte, approfondissant le souffle cran après cran à chaque séance.",
+            "ko": "L'air vicié de la pièce s'épaissit de fumée d'encens, déclenchant des quintes de toux qui brisent le rythme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps06",
+      "m": "scene",
+      "title": "Étudier le sommeil et la vigueur à l'aube chez {a}",
+      "ladder": [
+        "deux frères valets de ferme",
+        "des ouvriers d'un four à poterie",
+        "une famille d'essarteurs des monts",
+        "des marchands de papier du marché",
+        "des sauniers bouilleurs de la côte",
+        "des coursiers de justice du comté",
+        "des veilleurs de nuit de la capitale",
+        "des annalistes du Bureau des Annales",
+        "des comptables du Trésor royal",
+        "des dames au service de la Princesse"
+      ],
+      "scene": {
+        "setup": "En comparant la profondeur du sommeil et la vigueur matinale au fil des saisons chez {a}, vous cherchez à montrer comment le qi yang se concentre quand les jours rallongent face aux longues nuits d'hiver.",
+        "opts": [
+          {
+            "t": "Consigner heures de coucher et de réveil face au pouls matinal et à la clarté du regard",
+            "stat": "int",
+            "ok": "La preuve s'impose que se lever au soleil de chaque saison préserve au mieux le qi yang vital.",
+            "ko": "Omettre les collations nocturnes et durs labeurs du registre brouille les effets propres au sommeil."
+          },
+          {
+            "t": "Uniformiser literie sans courants d'air et oreillers bas de sarrasin avant de comparer le sommeil",
+            "stat": "tac",
+            "ok": "Couper les courants d'air à la nuque sur oreillers bas de sarrasin limite les retournements et révèle les écarts saisonniers.",
+            "ko": "Une chauffe inégale de l'ondol réveille l'un en sueur et glace l'autre, faussant la comparaison."
+          },
+          {
+            "t": "Enseigner le soir un rituel apaisant pour réchauffer les pieds et calmer l'esprit avant le coucher",
+            "stat": "cha",
+            "ok": "Apaisés jusque dans leurs rêves, les participants remplissent avec zèle leur journal de sommeil chaque matin.",
+            "ko": "Trouvant le rituel du soir fastidieux, plusieurs participants sautent des notes et laissent des pages blanches."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps07",
+      "m": "scene",
+      "title": "Noter les repas de longévité chez {a}",
+      "ladder": [
+        "une aïeule octogénaire du bas-village",
+        "un ermite aux cheveux blancs du piémont",
+        "un vieux couple gris du village fluvial",
+        "les vaillants aînés du val de Cheonghak",
+        "les vieux maîtres du thé du mont Jiri",
+        "les vieux pêcheurs d'un port du Sud",
+        "les nonagénaires des collines de Danyang",
+        "les villageois centenaires de la côte de Tamna",
+        "les vénérables sages réputés des provinces du Sud",
+        "les anciens hauts ministres retirés de la cour"
+      ],
+      "scene": {
+        "setup": "En notant les portions et accompagnements quotidiens chez {a}, vous cherchez les secrets d'une verte vieillesse cachés dans leurs habitudes de table plutôt que dans de rares toniques.",
+        "opts": [
+          {
+            "t": "Partager leurs repas modestes à table en demandant chaleureusement dans quel ordre ils mangent bouillon et légumes blanchis",
+            "stat": "cha",
+            "ok": "Poser la cuillère rassasié aux huit dixièmes et privilégier les herbes sauvages blanchies s'imposent comme des clés évidentes de longévité.",
+            "ko": "Les hôtes dressent un festin copieux pour leur invité, dissimulant ainsi leur véritable ordinaire."
+          },
+          {
+            "t": "Analyser les pâtes de soja fermentées de saison et les céréales rustiques selon la théorie des cinq viscères",
+            "stat": "int",
+            "ok": "La pâte de soja affinée et les herbes de montagne de saison se révèlent idéales pour fortifier la rate et l'estomac des aînés.",
+            "ko": "Plier les observations aux moules des manuels fait oublier les écarts locaux d'eau et de climat."
+          },
+          {
+            "t": "Peser avec soin les portions quotidiennes en mesures doe et hop pour établir des repères de sobriété",
+            "stat": "biz",
+            "ok": "Les tables de portions selon l'âge et l'activité forment un précieux repère chiffré pour les manuels de vitalité.",
+            "ko": "Planer au-dessus des bols avec des gobelets gradués agace les anciens, qui se renferment aussitôt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps08",
+      "m": "scene",
+      "title": "Mesurer le retour du pouls après la course chez {a}",
+      "ladder": [
+        "un jeune bûcheron hors de l'entrée du village",
+        "les jeunes commissionnaires du marché",
+        "les tireurs de charrette d'un embarcadère",
+        "les rabatteurs agiles de fauconnerie",
+        "les coursiers à pied des sentiers montagnards",
+        "les rameurs des galères au camp naval",
+        "les candidats aux épreuves martiales initiales",
+        "les fantassins de la Garde royale",
+        "les gardes montés de la cavalerie du palais",
+        "les commandants d'élite de la Garde intérieure"
+      ],
+      "scene": {
+        "setup": "En évaluant le souffle court et le pouls au poignet juste après un sprint chez {a}, vous mesurez à quelle vitesse les battements s'apaisent afin de distinguer un qi cardiaque robuste d'une déficience.",
+        "opts": [
+          {
+            "t": "Compter chaque battement du pouls sans manquer une pulsation au rythme régulier des gouttes de la clepsydre",
+            "stat": "cra",
+            "ok": "Les intervalles réguliers des gouttes tracent des courbes nettes prouvant que les corps entraînés récupèrent en douceur.",
+            "ko": "Les poitrines haletantes font trembler les poignets et vous font perdre le compte en pleine poussée."
+          },
+          {
+            "t": "Faire courir chacun sur le même parcours puis les asseoir côte à côte à l'ombre pour comparer le retour du souffle",
+            "stat": "tac",
+            "ok": "À conditions égales, les carrures imposantes mais longues à récupérer se repèrent au premier coup d'œil.",
+            "ko": "Une vive rivalité transforme la course cadencée en sprint effréné et fausse les niveaux d'effort."
+          },
+          {
+            "t": "Associer la sueur perlant sur le front et le dos à la force du pouls pour classer l'endurance vitale",
+            "stat": "int",
+            "ok": "La sueur froide au pouls dispersé se distingue nettement d'une saine sueur en perles suivie d'un prompt répit.",
+            "ko": "Relever les mesures dans un courant d'air sèche aussitôt la peau et fausse les notes de sudation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps09",
+      "m": "scene",
+      "title": "Repérer les mets incompatibles : {a}",
+      "ladder": [
+        "la table de riz en soupe d'une auberge",
+        "le festin de tofu d'une noce montagnarde",
+        "le banquet d'anniversaire d'un magistrat",
+        "la cuisine commune d'un monastère",
+        "la cuisine des rations d'un camp armé",
+        "la table d'hôtes d'une guilde marchande",
+        "le réfectoire des lettrés de Sungkyunkwan",
+        "un banquet d'envoyés du Bureau des Rites",
+        "la cuisine diététique du Dispensaire royal",
+        "une table de banquet du palais royal"
+      ],
+      "scene": {
+        "setup": "Concernant {a}, vous examinez les plats servis à la recherche d'accords savoureux qui sapent secrètement le qi viscéral ou incommodent les convives au ventre froid ou sujets aux excès de chaleur.",
+        "opts": [
+          {
+            "t": "Croiser les natures froide, chaude, tiède et fraîche des ingrédients pour signaler les paires incompatibles",
+            "stat": "int",
+            "ok": "Cartographier le choc entre viandes grasses et fruits de nature froide donne un tableau limpide des incompatibilités.",
+            "ko": "Se fier sans recul aux rumeurs populaires range à tort d'inoffensifs mélanges d'herbes parmi les interdits."
+          },
+          {
+            "t": "Expliquer avec tact aux cuisiniers les indigestions selon les tempéraments et proposer des épices d'équilibre",
+            "stat": "spe",
+            "ok": "Montrer comment une pincée de gingembre ou de cannelle tempère les plats froids force l'admiration de toute la cuisine.",
+            "ko": "Paraître critiquer des recettes chéries déclenche une vive riposte des maîtres queux chevronnés."
+          },
+          {
+            "t": "Retirer un à un les accompagnements suspects aux digestions lentes pour vérifier quand le ventre s'apaise",
+            "stat": "tac",
+            "ok": "Écarter un seul mets froid coupe net les crampes d'après-repas et prouve l'antagonisme par les faits.",
+            "ko": "Changer plusieurs plats à la fois empêche d'identifier lequel a provoqué le malaise."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps10",
+      "m": "scene",
+      "title": "Comparer l'enduit lingual et l'éclat des yeux chez {a}",
+      "ladder": [
+        "des voyageurs devant une apothicairerie",
+        "les élèves récitant les classiques",
+        "les charbonniers des fours de montagne",
+        "les poissonniers d'un étal portuaire",
+        "les geôliers de garde en prison locale",
+        "les potiers d'un four à céramique d'État",
+        "les calculateurs du Bureau des Finances",
+        "les musiciens à vent et cordes de la cour",
+        "les interprètes du Bureau des Traducteurs",
+        "les érudits des leçons royales à la cour"
+      ],
+      "scene": {
+        "setup": "En inspectant la teinte de l'enduit lingual et la clarté des pupilles chez {a}, vous rassemblez des cas visuels montrant comment l'humidité-chaleur interne ou l'épuisement des liquides affleure à travers les cinq viscères.",
+        "opts": [
+          {
+            "t": "Associer l'épaisseur d'enduit blanc ou jaune à la rougeur des vaisseaux oculaires pour classer le qi de la rate et du foie",
+            "stat": "int",
+            "ok": "Relier pointe de langue écarlate et yeux injectés au feu du cœur et à la chaleur du foie définit neuf types précis.",
+            "ko": "Confondre une tache de thé sombre sur la langue avec un enduit jaune d'humidité-chaleur gâche une part du registre."
+          },
+          {
+            "t": "Peindre fidèlement les nuances subtiles dans un album en couleurs à la lumière vive du jour",
+            "stat": "cra",
+            "ok": "Les dégradés délicats du gris cendré au rose vif prennent vie sur papier en un précieux atlas de diagnostic.",
+            "ko": "Des lavis trop chargés teintent de saines langues roses d'un violet meurtri maladif."
+          },
+          {
+            "t": "Mettre les timides à l'aise avec des propos chaleureux et respectueux avant de leur faire tirer la langue",
+            "stat": "cha",
+            "ok": "Des sourires bienveillants dissipent la gêne et obtiennent la franche coopération des jeunes comme des anciens.",
+            "ko": "Dévisager sans un mot les dignes officiers les froisse et les pousse à tourner les talons."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps11",
+      "m": "scene",
+      "title": "Mesurer le réchauffement des mains et pieds en plein hiver chez {a}",
+      "ladder": [
+        "les lavandières au bord d'un ruisseau gelé",
+        "les bûcherons descendus des crêtes enneigées",
+        "les pêcheurs sur glace regagnant la berge",
+        "les voyageurs réfugiés en auberge de col",
+        "les tailleurs de glace de la Glacière de l'Est",
+        "les sentinelles de la frontière du Nord",
+        "les cavaliers messagers du Hamgyeong",
+        "les capitaines frontaliers du Pyeongan",
+        "l'escorte de la mission du solstice d'hiver",
+        "les gardes du palais patrouillant dans la neige"
+      ],
+      "scene": {
+        "setup": "En mesurant la vitesse à laquelle les doigts et orteils glacés retrouvent leur chaleur chez {a}, vous comparez les tempéraments dont le qi yang gagne vite les extrémités à ceux dont la chaleur se replie à l'intérieur.",
+        "opts": [
+          {
+            "t": "Installer les sujets transis sur un plancher ondol tiède et suivre le rouge qui revient des phalanges aux ongles",
+            "stat": "tac",
+            "ok": "Le chronométrage direct révèle de nets écarts d'ordre de réchauffement entre types Yin mineur et Yin majeur.",
+            "ko": "Les sujets tendent d'abord leurs mains glacées sur les braseros, faussant le retour naturel du sang."
+          },
+          {
+            "t": "Relier la chaleur habituelle du bas-ventre au froid chronique des membres pour prouver la circulation centrale",
+            "stat": "int",
+            "ok": "Des preuves claires montrent qu'un feu vigoureux du champ de cinabre inférieur porte la chaleur jusqu'aux doigts et orteils.",
+            "ko": "Négliger les écarts de manteaux matelassés et de bottes rend les comparaisons thermiques imprécises."
+          },
+          {
+            "t": "Placer de fines feuilles de hanji cirées dans les paumes closes pour mesurer la chaleur aux auréoles fondues",
+            "stat": "cra",
+            "ok": "Les auréoles translucides rendent la chaleur des paumes visible à tous telle une échelle indiscutable.",
+            "ko": "Une couche de cire trop épaisse laisse à peine une trace dans des paumes chaudes, imposant un second essai."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps12",
+      "m": "scene",
+      "title": "Comparer la sudation des jours caniculaires chez {a}",
+      "ladder": [
+        "les désherbeurs des rizières sur les digues",
+        "les forgerons actionnant les soufflets",
+        "les chauffeurs des fours à tuiles",
+        "les cuisiniers de nouilles devant leurs chaudrons",
+        "les marteleurs de laiton d'un atelier",
+        "les mineurs sortant des puits profonds",
+        "les fondeurs de pièces de la Monnaie royale",
+        "les poudriers de l'Arsenal royal",
+        "les potiers des fours royaux de Bunwon",
+        "les jardiniers des serres royales"
+      ],
+      "scene": {
+        "setup": "En observant la sueur estivale perler sur le front, le torse et le dos chez {a}, vous distinguez ceux que la transpiration abondante soulage de ceux qu'une perte de qi affaiblit.",
+        "opts": [
+          {
+            "t": "Croiser les zones de sueur et la soif d'eau fraîche pour séparer l'excès de chaleur interne du déficit de qi",
+            "stat": "int",
+            "ok": "Ceux qui suent du nez et du torse se séparent nettement de ceux qui transpirent de tout le corps selon leur constitution.",
+            "ko": "Ignorer la chaleur différente des fourneaux en comparant le volume brut de sueur brouille les profils."
+          },
+          {
+            "t": "Infuser de grandes cruches de schisandra et d'herbe mondo pour comparer l'entrain avant et après réhydratation",
+            "stat": "biz",
+            "ok": "Servir une infusion fraîche qui rétablit le pouls ravit les travailleurs tout en livrant des données nettes.",
+            "ko": "Les cruches d'infusion sont à sec avant midi, laissant vides les colonnes de l'après-midi."
+          },
+          {
+            "t": "Noter la sensibilité au froid en séchant la sueur à l'ombre, sous un éventail rapide ou en air calme",
+            "stat": "tac",
+            "ok": "L'expérience confirme qu'un éventail vif sur des pores ouverts refroidit la peau tout en piégeant la chaleur dedans.",
+            "ko": "Accablés de chaleur, les ouvriers s'arrosent aussitôt d'eau de puits glacée et ruinent l'essai à l'ombre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps13",
+      "m": "scene",
+      "title": "Comparer la portée vocale et le souffle chez {a}",
+      "ladder": [
+        "les écoliers psalmodiant les Mille Caractères",
+        "les vendeurs de caramel claquant des ciseaux",
+        "les bateliers entonnant des chants de rame",
+        "les chanteurs de pansori d'une troupe errante",
+        "les moines de montagne chantant les sûtras à l'aube",
+        "les sentinelles criant la garde aux portes",
+        "des instructeurs d'ordres de Hullyeonwon",
+        "des officiants rituels du sanctuaire Jongmyo",
+        "des chanteurs de cour du Bureau de la Musique",
+        "des hérauts de cour ouvrant l'audience royale du matin"
+      ],
+      "scene": {
+        "setup": "En mesurant la résonance thoracique et la tenue vocale sur un souffle chez {a}, vous étudiez comment le qi des poumons et l'appui du bas-ventre préservent une voix claire et sans effort.",
+        "opts": [
+          {
+            "t": "Faire souffler régulièrement dans un bol d'eau via des tubes de bambou pour jauger la constance de l'expiration",
+            "stat": "cra",
+            "ok": "Un flot continu de bulles distingue aussitôt un solide appui du qi pulmonaire des cris forcés de la gorge.",
+            "ko": "Le calibre inégal des tubes de bambou fausse toute comparaison juste de la force du souffle."
+          },
+          {
+            "t": "Analyser l'expansion thoracique et la sangle abdominale des chanteurs dont la voix reste claire",
+            "stat": "int",
+            "ok": "Porter le son du bas-ventre vers le palais dur épargne toute fatigue aux cordes vocales.",
+            "ko": "Se focaliser uniquement sur le timbre naturel fait manquer l'appui essentiel des flancs et du ventre."
+          },
+          {
+            "t": "Réciter vous-même un long passage d'une seule traite pour montrer l'appui abdominal juste",
+            "stat": "str",
+            "ok": "Votre récitation ample et fluide encourage les participants à donner toute leur voix et leur plein souffle.",
+            "ko": "Forcer une note trop aiguë vous enroue la gorge et met un terme gênant à la démonstration."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps14",
+      "m": "scene",
+      "title": "Posture assise et flux du qi dorsal chez {a}",
+      "ladder": [
+        "un vieux tresseur de sandales d'une ruelle",
+        "des couturières penchées sur leur ouvrage",
+        "des lettrés copistes d'école locale",
+        "des commis d'archives triant les registres",
+        "des artisans incrusteurs de nacre sur banc bas",
+        "des moines copiant des soutras à l'or",
+        "des élèves peintres du Bureau de Peinture",
+        "des scribes diplomatiques de Seungmunwon",
+        "des compilateurs du Bureau des Annales",
+        "des éditeurs d'ouvrages royaux de Gyujanggak"
+      ],
+      "scene": {
+        "setup": "En examinant la posture assise au sol chez {a}, vous repérez où le dos s'arrondit et où le qi des épaules se noue, et mesurez comment les tables basses et l'agenouillement bloquent le Vaisseau Gouverneur.",
+        "opts": [
+          {
+            "t": "Palper vertèbre par vertèbre de la nuque au coccyx pour cartographier les blocages du dos",
+            "stat": "int",
+            "ok": "Pencher la tête en avant noue systématiquement les points d'acupuncture Dazhui et Gaohuang.",
+            "ko": "Palper à la hâte à travers d'épaisses robes fait manquer une légère déviation du milieu du dos."
+          },
+          {
+            "t": "Tester diverses hauteurs de table basse et coussins inclinés pour trouver l'angle où le dos se redresse",
+            "stat": "cra",
+            "ok": "Un coussin légèrement rehaussé à l'arrière et une table à bonne hauteur libèrent le flux dorsal sans effort.",
+            "ko": "Un support bancal agace les scribes pressés, qui retournent aussitôt à leur ancien bureau."
+          },
+          {
+            "t": "Montrer un bref étirement assis rapprochant les omoplates entre deux tâches",
+            "stat": "cha",
+            "ok": "Facile à faire sans quitter sa natte, ce court étirement détend les dos raides et ravit chacun.",
+            "ko": "Insister pour faire lever souvent les copistes avant une échéance vous attire des regards agacés."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps15",
+      "m": "scene",
+      "title": "Lunules des ongles et teint des paumes chez {a}",
+      "ladder": [
+        "des enfants gambadant dans une ruelle",
+        "des porteurs de grain d'un moulin à eau",
+        "des montagnardes séchant leurs herbes",
+        "des pêcheurs du port ravaudant des filets",
+        "des courtiers en riz des foires rurales",
+        "des palefreniers de relais de poste",
+        "des charpentiers d'entretien du magistrat",
+        "des internes de l'aile ouest de Sungkyunkwan",
+        "des eunuques de garde au palais",
+        "des généalogistes royaux de Jongbusi"
+      ],
+      "scene": {
+        "setup": "En croquant les lunules blanches des dix doigts et la teinte rosée des paumes chez {a}, vous étudiez les signes périphériques d'un sang du foie et d'un qi originel abondants.",
+        "opts": [
+          {
+            "t": "Relever au pinceau fin la taille des lunules et les stries verticales face aux notes d'endurance",
+            "stat": "cra",
+            "ok": "Des planches précises relient les lunules nettes sur tous les doigts à une forte résistance au froid et à la fatigue.",
+            "ko": "Dessiner des ongles non lavés fait confondre traces d'encre ou de terre et vraies stries."
+          },
+          {
+            "t": "Presser puis relâcher la paume pour chronométrer le retour du sang et jauger le qi",
+            "stat": "int",
+            "ok": "Le retour rapide de la couleur après pression du pouce correspond exactement à la force du pouls.",
+            "ko": "Appuyer tantôt doucement tantôt fort fausse les comparaisons de recoloration des paumes."
+          },
+          {
+            "t": "Deviner la régularité du sommeil et des repas d'après la teinte des ongles pour susciter l'intérêt",
+            "stat": "spe",
+            "ok": "Vos diagnostics justes émerveillent les curieux, qui font la queue et remplissent votre carnet avant le soir.",
+            "ko": "Vous prenant pour un chiromancien, la foule réclame des présages et bloque vos recherches."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps16",
+      "m": "scene",
+      "title": "Confort digestif selon la mastication chez {a}",
+      "ladder": [
+        "des voyageurs pressés d'une auberge de col",
+        "des repiqueurs de riz mangeant sur la digue",
+        "des écoliers prenant leur bol de midi",
+        "des colporteurs d'une échoppe de soupe",
+        "des moines prenant leur repas rituel au bol",
+        "des soldats de garnison mangeant par tours",
+        "des commis provinciaux à leur repas de midi",
+        "des officiers des Six Ministères au petit déjeuner",
+        "des licenciés dînant à Sungkyunkwan",
+        "des ministres du cabinet au déjeuner royal"
+      ],
+      "scene": {
+        "setup": "En faisant varier les mastications par cuillerée de riz chez {a}, vous comparez la lourdeur épigastrique après le repas pour tester comment la salive adoucit le qi des céréales.",
+        "opts": [
+          {
+            "t": "Séparer les convives entre trente mastications et rythme habituel pour noter somnolence et renvois",
+            "stat": "tac",
+            "ok": "Ceux qui mâchent longuement ressentent nettement moins de ballonnements et de torpeur l'après-midi.",
+            "ko": "Les convives avalant le riz trempé dans le bouillon sans mâcher brouillent les résultats des groupes."
+          },
+          {
+            "t": "Rédiger des notes claires montrant comment la salive Source de Jade soulage la rate et l'estomac",
+            "stat": "int",
+            "ok": "Les maximes classiques sur la préservation de la salive prouvent que la digestion commence en bouche.",
+            "ko": "Négliger l'effet des accompagnements salés et pimentés sur la salive laisse une lacune."
+          },
+          {
+            "t": "Inviter les mangeurs pressés à poser la cuillère entre chaque bouchée pour goûter la douceur du riz",
+            "stat": "cha",
+            "ok": "Poser sa cuillère en silence procure une satiété profonde avec peu de riz, sous les hochements admiratifs.",
+            "ko": "Faire compter les mastications à voix haute gâche le repas et suscite des grognements à table."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps17",
+      "m": "scene",
+      "title": "Émotions et rougeurs du visage chez {a}",
+      "ladder": [
+        "des rivaux acharnés penchés sur un janggi",
+        "des marchands marchandant âprement les prix",
+        "des étudiants d'académie en débat doctrinal",
+        "des candidats abattus après les résultats",
+        "des marins revenus de mers déchaînées",
+        "des gardes de grenier attendant l'audit fiscal",
+        "des clercs inquiets d'un inspecteur secret",
+        "des censeurs s'affrontant sur des requêtes",
+        "des candidats à l'oral du palais royal",
+        "de hauts lettrés débattant devant le trône"
+      ],
+      "scene": {
+        "setup": "En observant la chaleur monter aux joues et aux lobes d'oreille et le souffle varier dans la colère, le souci ou la joie chez {a}, vous recueillez la preuve vivante que les Sept Émotions agitent le qi du foie et le feu du cœur.",
+        "opts": [
+          {
+            "t": "Relier le pouls battant au cou sous le coup de l'émotion au qi des cinq viscères qui monte et se noue",
+            "stat": "int",
+            "ok": "La colère empourprant les oreilles et le souci nouant le souffle en soupirs se classent en signes clairs.",
+            "ko": "Confondre la chaleur du brasero et la rougeur émotionnelle brouille vos notes d'observation."
+          },
+          {
+            "t": "Apaiser les esprits agités autour d'un thé parfumé en suivant le retour d'un souffle calme",
+            "stat": "cha",
+            "ok": "L'arôme du thé et des mots doux rafraîchissent les tempes, prouvant que la modération apaise le qi.",
+            "ko": "Donner un conseil brutal à un mauvais perdant ravive sa colère et gâche la mesure."
+          },
+          {
+            "t": "Noter le teint juste après un vif débat puis après le repos pour comparer la récupération",
+            "stat": "tac",
+            "ok": "Les tempéraments Yang s'échauffent et refroidissent vite, tandis que les Grand Yin gardent la chaleur.",
+            "ko": "Arriver trop tard, une fois les esprits calmés, fait manquer le pic de rougeur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps18",
+      "m": "scene",
+      "title": "Bain de pieds chaud et circulation chez {a}",
+      "ladder": [
+        "des lavandières sortant du ruisseau glacé",
+        "des colporteurs arrivant de routes enneigées",
+        "des lettrés aux yeux las de lectures nocturnes",
+        "des aides de forge las d'actionner le soufflet",
+        "des cueilleurs d'herbes revenus des crêtes",
+        "des passeurs ayant porté des sacs de riz fiscal",
+        "des commis de comté quittant la garde de nuit",
+        "des patrouilleurs nocturnes de Hanseong",
+        "des lettrés de Hongmungwan après l'étude du soir",
+        "des sages aînés du Bureau des Hauts Anciens"
+      ],
+      "scene": {
+        "setup": "En invitant {a} à tremper leurs pieds las dans l'eau tiède tout en suivant l'apaisement de la chaleur crânienne, vous testez le principe Eau montante, Feu descendant qui garde les pieds chauds et la tête fraîche.",
+        "opts": [
+          {
+            "t": "Comparer des baquets jusqu'aux chevilles ou aux mollets en notant la sueur au front et la légèreté de la tête",
+            "stat": "tac",
+            "ok": "Chauffer au-dessus du point Sanyinjiao de la cheville dégage au plus vite les têtes lourdes et fixe la hauteur idéale.",
+            "ko": "L'eau trop chaude rougit les pieds et emballe les cœurs, interrompant l'essai avant terme."
+          },
+          {
+            "t": "Poser d'épais baquets de cèdre sur des réchauds doux pour maintenir la chaleur de l'eau",
+            "stat": "cra",
+            "ok": "Une douce chaleur constante monte des plantes le long du dos et donne des relevés circulatoires continus.",
+            "ko": "Les douves de cèdre fuient, inondant le sol tandis que le bain tiédit vite."
+          },
+          {
+            "t": "Tracer le méridien du rein depuis le point Yongquan plantaire attirant vers le bas la chaleur vide",
+            "stat": "int",
+            "ok": "Des planches claires expliquent comment réchauffer la plante des pieds ramène la chaleur haute vers le bas.",
+            "ko": "Absorbé par la théorie, vous oubliez les serviettes sèches et les courants d'air glacent les pieds humides."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps19",
+      "m": "scene",
+      "title": "Mesure de flexion articulaire chez {a}",
+      "ladder": [
+        "des enfants jouant au jegi dans une cour",
+        "de jeunes lutteurs sur un cercle de sable",
+        "des laboureurs d'âge mûr des champs secs",
+        "des maîtres menuisiers quinquagénaires",
+        "des chasseurs de montagne passés soixante ans",
+        "des anciens septuagénaires d'un pavillon",
+        "des archers aguerris d'un stand de tir",
+        "des généraux retraités de Hullyeonwon",
+        "des doyens docteurs de Sungkyunkwan",
+        "de vieux parents royaux de Jongchinbu"
+      ],
+      "scene": {
+        "setup": "En mesurant à la règle la flexion des épaules, de la taille et des genoux chez {a}, vous suivez quelles articulations se raidissent d'abord lorsque les fluides tendineux déclinent avec l'âge.",
+        "opts": [
+          {
+            "t": "Utiliser rapporteurs en bambou et fils à plomb pour noter flexion lombaire et portée des bras",
+            "stat": "cra",
+            "ok": "Des tables de flexion par âge fixent un repère objectif pour juger si les tendons restent souples ou raides.",
+            "ko": "Une discrète flexion des genoux lors de la mesure lombaire passe inaperçue et fausse les chiffres."
+          },
+          {
+            "t": "Montrer une prise des mains dans le dos sans forcer pour comparer les épaules gauche et droite",
+            "stat": "str",
+            "ok": "L'épaule droite dominante se révèle plus raide que l'autre, révélant une nette asymétrie due au travail.",
+            "ko": "Forcer un étirement trop loin froisse un tendon d'épaule et vous oblige à présenter de plates excuses."
+          },
+          {
+            "t": "Comparer la souplesse articulaire entre les métiers aux gestes variés et les travaux statiques.",
+            "stat": "int",
+            "ok": "La variété des gestes quotidiens préserve bien mieux les fascias que l'âge, prouvant ce principe du Daoyin.",
+            "ko": "Mélanger les relevés raides de l'aube et ceux de midi réchauffés par le soleil fausse la comparaison."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps20",
+      "m": "scene",
+      "title": "Étudier le regain de lucidité après veille chez {a}",
+      "ladder": [
+        "les jeunes lettrés préparant les examens d'État",
+        "les commis d'auberge bouclant les comptes nocturnes",
+        "les porteurs de cercueil veillant une maison en deuil",
+        "les soldats des feux à signaux veillant la nuit",
+        "les copistes du comté bouclant les dépêches de nuit",
+        "les guetteurs de garnison descendant de tour",
+        "les astronomes de l'Observatoire royal",
+        "les secrétaires de nuit du Seungjeongwon",
+        "les rédacteurs d'édits du Yemungwan",
+        "les commandants de la garde nocturne du palais"
+      ],
+      "scene": {
+        "setup": "En suivant les yeux brouillés et les gestes lourds après des nuits blanches parmi {a}, vous vérifiez si un court repos à midi, au basculement yin-yang, ranime l'ardeur de l'esprit.",
+        "opts": [
+          {
+            "t": "Comparer le repérage de caractères entre ceux qui font une sieste à midi et ceux qui tiennent au thé.",
+            "stat": "tac",
+            "ok": "Même une brève sieste à midi double presque la vitesse de relecture et la concentration.",
+            "ko": "Laisser les dormeurs sombrer dans un lourd sommeil les rend plus engourdis au réveil qu'avant."
+          },
+          {
+            "t": "Consigner comment le sang du cœur et le qi du foie usés sous les lampes se refont au pivot de midi.",
+            "stat": "int",
+            "ok": "Des règles horaires montrent que de calmes pauses à minuit et à midi dénouent le qi bloqué.",
+            "ko": "Des collations nocturnes et des lampes inégales faussent le niveau de fatigue initial."
+          },
+          {
+            "t": "Enseigner une douce acupression sur les tempes et les sourcils pour soulager la fatigue oculaire.",
+            "stat": "cha",
+            "ok": "Presser Cuanzhu et Taiyang éclaircit vite la vue, ralliant des veilleurs avides d'apprendre.",
+            "ko": "Laisser des doigts tachés d'encre frotter les paupières irrite et rougit plusieurs yeux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps21",
+      "m": "scene",
+      "title": "Classer l'éclat cutané et la sueur chez {a}",
+      "ladder": [
+        "les jeunes du village jouant dans le ruisseau",
+        "les tisserandes de chanvre du bas village",
+        "les charbonniers sortant des fours de montagne",
+        "les élégants de Hanyang hantant les soieries",
+        "les jeunes insulaires élevés dans l'air salin",
+        "les potiers de Gwangju tournant la porcelaine",
+        "les courtisanes chanteuses de province",
+        "les censeurs enquêteurs du Saheonbu",
+        "les couturières de la Garde-robe royale",
+        "les dames d'honneur de la Cour intérieure"
+      ],
+      "scene": {
+        "setup": "En triant peaux rêches et teints souples et perlés parmi {a}, vous dressez des profils liant pores serrés peu suants et pores ouverts au qi défensif.",
+        "opts": [
+          {
+            "t": "Classer la sensibilité aux gerçures du vent selon la maîtrise du Poumon sur peau et duvet.",
+            "stat": "int",
+            "ok": "La densité des pores reflète directement la force du qi défensif face au vent, fixant de clairs critères.",
+            "ko": "Négliger l'usage d'huile de camélia ou de poudre masque la sécheresse naturelle de la peau."
+          },
+          {
+            "t": "Presser papier huilé fin et bandes de hanji sec sur l'avant-bras pour mesurer l'humidité.",
+            "stat": "cra",
+            "ok": "Des peaux semblables à l'œil se distinguent nettement sur les auréoles du papier, offrant des preuves nettes.",
+            "ko": "Tester le dos des mains tanné par les intempéries fausse l'humidité réelle des pores."
+          },
+          {
+            "t": "Expliquer simplement comment adapter chaleur du bain et friction entre peaux sèches et humides.",
+            "stat": "spe",
+            "ok": "L'eau tiède pour préserver les fluides secs et les bains ouverts pour peaux humides convainquent chacun.",
+            "ko": "Un jargon médical trop dense éclipse les conseils de bain pratiques que chacun voulait retenir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps22",
+      "m": "scene",
+      "title": "Vérifier les bienfaits de la marche post-repas chez {a}",
+      "ladder": [
+        "un vieux maître achevant son déjeuner au salon",
+        "les lettrés confucéens sortant du repas d'académie",
+        "les marchands itinérants logés à l'auberge",
+        "les notables finissant leur repas au Hyangcheong",
+        "les vieux moines quittant le réfectoire du temple",
+        "les magistrats de comté après le repas d'audience",
+        "les étudiants du Myeongnyundang à Sungkyunkwan",
+        "les parents royaux quittant un banquet du Donnyeongbu",
+        "les hauts conseillers après le dîner du Conseil d'État",
+        "les officiers de suite après un repas au palais"
+      ],
+      "scene": {
+        "setup": "En comparant la somnolence quand vous voyez {a} s'allonger aussitôt après manger ou faire cent pas lents dans la cour, vous testez si la marche aide la rate et l'estomac à descendre.",
+        "opts": [
+          {
+            "t": "Diviser l'allure en trois rythmes pour trouver le pas doux qui évite les points de côté.",
+            "stat": "tac",
+            "ok": "Flâner sans hâte les mains dans le dos s'avère idéal pour apaiser le qi de l'estomac.",
+            "ko": "Imposer une allure trop vive juste après manger déclenche points de côté et indigestion."
+          },
+          {
+            "t": "Montrer comment masser le nombril en cercle dans le sens horaire en arpentant la cour.",
+            "stat": "cha",
+            "ok": "Les cercles chauds sur le ventre libèrent renvois et esprit clair, ancrant ce rituel quotidien.",
+            "ko": "Appuyer trop fort sur un ventre plein provoque des plaintes de nausée chez les marcheurs."
+          },
+          {
+            "t": "Rédiger la pathologie montrant pourquoi s'étendre aussitôt après manger oppresse le qi thoracique.",
+            "stat": "int",
+            "ok": "Les vieux dictons vantant cent pas après le repas trouvent un appui clair dans la théorie des organes.",
+            "ko": "Oublier l'exception des aînés fragiles ayant besoin d'un repos assis attire de vives critiques."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps23",
+      "m": "scene",
+      "title": "Comparer la capacité vitale des habitants entre {a}",
+      "ladder": [
+        "un hameau sur brûlis et un bac de ruisseau",
+        "les huttes du Daegwallyeong et les criques de Gangneung",
+        "les hameaux du Sobaeksan et les ports du Nakdonggang",
+        "les villages d'herbes du Jirisan et les ports de Namhae",
+        "les vallons du Songnisan et les bacs du Geumgang",
+        "les hauts villages du Myohyangsan et les salines de l'Ouest",
+        "les crêtes du Taebaek et les bourgs côtiers de l'Est",
+        "les hameaux du plateau de Gaema et le port de Wonsan",
+        "les pentes du Hallasan et les criques côtières de Tamna",
+        "les comtés montagnards et les comtés côtiers de Joseon"
+      ],
+      "scene": {
+        "setup": "En mesurant tour de poitrine et volume d'air expiré en une fois chez les habitants entre {a}, vous étudiez comment l'air vif et rare des cimes et les vents marins humides entraînent les poumons.",
+        "opts": [
+          {
+            "t": "Retourner des jarres vernissées dans des baquets et souffler par des roseaux pour mesurer l'eau déplacée.",
+            "stat": "cra",
+            "ok": "D'ingénieuses jauges à eau révèlent une capacité pulmonaire remarquable chez montagnards et plongeurs.",
+            "ko": "L'air fuyant par un raccord de roseau lâche indique un volume d'eau bien inférieur au vrai souffle."
+          },
+          {
+            "t": "Relier l'essoufflement en côte et les joues rouges à l'altitude et à l'humidité côtière.",
+            "stat": "int",
+            "ok": "La respiration profonde des monts et l'apnée côtière s'imposent comme des adaptations distinctes du qi.",
+            "ko": "Des âges et métiers disparates brouillent la part du relief et celle du labeur dans la force du souffle."
+          },
+          {
+            "t": "Gravir des sentiers escarpés avec des habitants des deux régions pour observer leur souffle sur le vif.",
+            "stat": "str",
+            "ok": "Deux inspirations nasales suivies d'une longue expiration buccale s'imposent en sagesse d'alpiniste.",
+            "ko": "À bout de souffle à mi-pente, vous regardez les habitants disparaître derrière la crête."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps24",
+      "m": "scene",
+      "title": "Observer l'amplitude de pas et l'équilibre chez {a}",
+      "ladder": [
+        "les jeunes filles portant des jarres d'eau sur la tête",
+        "les jeunes bûcherons portant leur hotte sur une épaule",
+        "un courtier de marché s'appuyant toujours sur une jambe",
+        "les archers bandant de lourds arcs au pavillon",
+        "les passeurs godillant sur des barques à rame unique",
+        "les porteurs de palanquin trottant sous les brancards",
+        "les apprentis guerriers maniant de lourdes vouges",
+        "les coursiers à pied portant les sacs de dépêches",
+        "les gardes d'honneur tenant les bannières rituelles",
+        "les porteurs de cour escortant le sceau royal"
+      ],
+      "scene": {
+        "setup": "En examinant semelles usées et empreintes laissées sur du sable lissé par {a}, vous décelez comment l'effort unilatéral fausse le bassin et les méridiens dorsaux.",
+        "opts": [
+          {
+            "t": "Râteler du sable jaune fin pour mesurer avec précision l'enfoncement du talon et l'angle du pied.",
+            "stat": "cra",
+            "ok": "Talon plus creusé et pointe plus ouverte côté charge révèlent nettement le déséquilibre caché.",
+            "ko": "Une humidité inégale du sable vous trompe sur la profondeur réelle des empreintes fermes ou molles."
+          },
+          {
+            "t": "Comparer l'usure des talons de paille et de cuir pour lire la tension des vaisseaux Yin-Yang.",
+            "stat": "int",
+            "ok": "Lire la traction des méridiens d'après l'usure asymétrique des souliers fonde une méthode inédite.",
+            "ko": "Négliger la différence entre pavés rudes et sentiers de terre fausse l'usure des semelles."
+          },
+          {
+            "t": "Prescrire l'alternance d'épaule et des étirements Daoyin correctifs pour réaligner la posture.",
+            "stat": "tac",
+            "ok": "Des exercices alternés réguliers remettent visiblement d'aplomb les épaules penchées.",
+            "ko": "Basculer d'un coup toute la charge sur l'épaule inhabituelle fait trébucher et râler les porteurs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps25",
+      "m": "scene",
+      "title": "Corriger les erreurs des planches de qi et sang dans {a}",
+      "ladder": [
+        "un album usé de vitalité d'un vieux bouquiniste",
+        "un manuel Daoyin copié à la main d'école rurale",
+        "une chronique d'hygiène moisie de temple local",
+        "un précieux rouleau de souffle d'un temple montagnard",
+        "un livre familial de méridiens d'un médecin lettré",
+        "une planche de vitalité d'une académie du Yeongnam",
+        "un vieux xylographe d'hygiène d'archives locales",
+        "un rare atlas manuscrit du Jongyeonggak à Sungkyunkwan",
+        "une planche de figurine de bronze de la Clinique royale",
+        "le Grand Compendium royal de Vitalité du Gyujanggak"
+      ],
+      "scene": {
+        "setup": "En repérant des mesures d'acupoints contradictoires et des versets respiratoires inversés copiés dans {a}, vous devez vérifier les proportions humaines sur le vif pour ne pas égarer les futurs disciples.",
+        "opts": [
+          {
+            "t": "Collationner plusieurs éditions caractère par caractère pour déceler chiffres et mentions yin-yang inversés.",
+            "stat": "int",
+            "ok": "La collation révèle trois chi échangés contre cinq chi, corrigeant une faute répétée d'édition en édition.",
+            "ko": "Prendre d'anciens changements d'étalon de mesure pour des fautes de copie mène à une correction hâtive."
+          },
+          {
+            "t": "Exécuter vous-même postures et souffles notés pour vérifier si le qi circule librement ou se bloque.",
+            "stat": "str",
+            "ok": "Rétablir inspirations et expirations inversées dégage la poitrine en un flux fluide et vivifiant.",
+            "ko": "Forcer une contorsion mal recopiée vous froisse douloureusement un muscle du flanc."
+          },
+          {
+            "t": "Réunir un colloque savant pour présenter mesures réelles et citations classiques à l'appui.",
+            "stat": "spe",
+            "ok": "Mesures anatomiques claires et preuves textuelles convainquent les maîtres d'approuver une nouvelle édition.",
+            "ko": "Des traditionalistes rigides s'offusquent de retoucher d'anciens textes, reportant l'adoption officielle."
+          }
+        ]
+      }
+    }
+  ]
+}

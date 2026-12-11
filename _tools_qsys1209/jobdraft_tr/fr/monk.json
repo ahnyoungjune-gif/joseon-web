@@ -1,0 +1,808 @@
+{
+  "job": "monk",
+  "name": "Moine bouddhiste",
+  "chapters": [
+    "Postulant de temple montagnard",
+    "Novice préposé à l'âtre",
+    "Moine chantre du sanctuaire",
+    "Disciple des soutras au séminaire",
+    "Moine en retraite méditative",
+    "Prédicateur du Dharma au temple",
+    "Intendant des travaux du grand temple",
+    "Maître lecteur d'un grand monastère",
+    "Abbé d'un grand temple",
+    "Patriarche suprême des huit provinces"
+  ],
+  "templates": [
+    {
+      "id": "mk01",
+      "m": "scene",
+      "title": "Faire résonner {a} à l'aube pour éveiller le monastère",
+      "ladder": [
+        "la clochette en bois d'un ermitage de montagne",
+        "la clochette en bronze sous l'auvent du monastère",
+        "le gong-nuage en fer devant la cuisine du temple",
+        "le poisson de bois sculpté du cloître intérieur",
+        "le tambour du Dharma en cuir du Portail des Gardiens",
+        "la cloche moyenne en bronze du pavillon des cloches",
+        "la grande cloche de mille livres du temple principal",
+        "les quatre percussions sacrées d'une antique abbaye",
+        "la précieuse cloche sacrée d'un grand complexe monastique",
+        "la grande cloche de Brahma d'une assemblée royale du Dharma"
+      ],
+      "scene": {
+        "setup": "Sous les dernières étoiles avant l'aube, vous joignez les mains devant {a}, en pensant à chaque être des montagnes. Un premier coup hâtif ou sourd troublerait la pratique matinale de toute la communauté.",
+        "opts": [
+          {
+            "t": "Calmer votre souffle abdominal et appuyer tout votre poids sur le maillet pour tirer un écho profond",
+            "stat": "str",
+            "ok": "Des ondes pures et majestueuses roulèrent dans chaque vallon, éveillant avec sérénité forêts et moines.",
+            "ko": "Vos poignets raidis par le froid ont étouffé le premier coup, vous obligeant à reprendre votre souffle dès le deuxième."
+          },
+          {
+            "t": "Commencer doucement puis espacer régulièrement les coups selon le canon traditionnel de la cloche",
+            "stat": "cra",
+            "ok": "Votre cadence sans faille et une résonance cristalline ont valu les éloges des anciens sur votre maîtrise.",
+            "ko": "Fermer la cadence finale un demi-temps trop tôt a laissé les rafales disperser le dernier écho."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk02",
+      "m": "pact",
+      "title": "Réciter des soutras liturgiques dans {a}",
+      "ladder": [
+        "une grotte en falaise au petit autel",
+        "un sanctuaire isolé d'un ravin",
+        "un pavillon du Bouddha médecin en pinède",
+        "un paisible pavillon d'Avalokiteshvara rural",
+        "un pavillon du Jugement voilé d'encens",
+        "un pavillon du Paradis fraîchement peint",
+        "le pavillon central Daeungjeon d'un grand temple",
+        "un pavillon du Pic des Vautours à cinq cents arhats",
+        "le pavillon de Vairocana des Trois Joyaux",
+        "un grand sanctuaire bondé de moines des huit provinces"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "mk03",
+      "m": "scene",
+      "title": "Tenir fermement un hwadu durant {a}",
+      "ladder": [
+        "la première séance assise d'un jeune novice",
+        "une méditation solitaire sous la pluie d'automne",
+        "une veillée hivernale sous le vent glacial",
+        "une veille acharnée de trois jours et trois nuits",
+        "une réclusion à mi-parcours de la retraite d'été",
+        "une assise dans le blizzard avant la fin de l'hiver",
+        "une méditation recluse derrière des portes closes",
+        "une grande salle rassemblant maints pratiquants",
+        "une veille sans sommeil face à la vie et la mort",
+        "une quête suprême des patriarches vers le grand éveil"
+      ],
+      "scene": {
+        "setup": "Assis en tailleur dans un profond silence, vous affrontez de front l'épreuve décisive qu'impose {a}. Vos jambes s'engourdissent tandis que pensées vaines et torpeur déferlent par vagues, exigeant une ferme résolution avant le claquement du bambou.",
+        "opts": [
+          {
+            "t": "Redresser le dos et ancrer toute votre attention sur le souffle du bas-ventre pour percer douleur et sommeil",
+            "stat": "str",
+            "ok": "La douleur s'est dissipée comme neige au soleil tandis qu'une quiétude cristalline de samadhi vous enveloppait.",
+            "ko": "Crisper vos genoux engourdis a raidi vos épaules, vous valant un vif coup de bâton d'avertissement du surveillant."
+          },
+          {
+            "t": "Observer les pensées errantes passer comme des nuages sans les chasser, en concentrant l'esprit sur un seul doute aigu",
+            "stat": "int",
+            "ok": "Un nœud de doutes s'est brusquement dénoué, éclairant au cœur la parole d'un ancien patriarche.",
+            "ko": "Les pensées vaines se sont tues, mais votre élan relâché a failli vous plonger dans un vide inerte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk04",
+      "m": "pact",
+      "title": "Tirer des estampes sacrées avec {a}",
+      "ladder": [
+        "une planche unique du Soutra du Cœur",
+        "une planche d'initiation aux Mille Mains",
+        "des planches d'Avis aux débutants pour novices",
+        "des planches du Soutra de la piété filiale",
+        "des planches anciennes du Soutra du Diamant",
+        "des planches du Soutra d'Amitabha pour les défunts",
+        "les sept rouleaux gravés du Soutra du Lotus",
+        "les planches finement gravées du Miroir du Seon",
+        "les précieuses grandes planches du Soutra de la Guirlande",
+        "les planches authentiques du Tripitaka Koreana"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "mk05",
+      "m": "scene",
+      "title": "Copier pieusement {a} en saluant chaque caractère",
+      "ladder": [
+        "un quatrain sacré sur simple papier de mûrier",
+        "un hymne à Avalokiteshvara sur papier bleuté",
+        "des versets du Dhammapada sur papier jaune",
+        "les Vœux de Samantabhadra peints à l'argent",
+        "le Soutra du Diamant sur papier indigo sombre",
+        "le Soutra de Kshitigarbha pour la paix d'une mère",
+        "le Soutra du Bouddha médecin pour la paix du pays",
+        "les frontispices du Soutra du Lotus à l'encre d'or",
+        "les rouleaux complets du Soutra de la Guirlande au pinceau fin",
+        "un Tripitaka royal en lettres d'or pour consacrer une statue"
+      ],
+      "scene": {
+        "setup": "Après vous être lavé à l'eau claire, vous vous asseyez bien droit pour copier {a}. Un seul trait de travers ou une tache d'encre oblige à tout reprendre sur une feuille neuve dans cette pratique exigeante.",
+        "opts": [
+          {
+            "t": "Guider un souffle régulier vers la pointe du pinceau en gardant l'encre et le pigment d'or uniformes à chaque trait",
+            "stat": "cra",
+            "ok": "Plus de mille caractères luisaient tels des joyaux, suscitant des mains jointes pleines de révérence.",
+            "ko": "Des poils fendus sur la dernière colonne ont imposé de délicates retouches sur un fin trait final."
+          },
+          {
+            "t": "Graver le sens de chaque verset en soi plutôt que de chercher l'effet calligraphique, avec calme et maîtrise",
+            "stat": "int",
+            "ok": "La ferveur pure imprégnant chaque caractère a valu à votre œuvre rare l'approbation d'un maître ancien.",
+            "ko": "Votre méditation sur un verset profond a failli laisser tomber une goutte d'encre, vite absorbée par le buvard."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk06",
+      "m": "pact",
+      "title": "Parcourir {a} pour quêter l'aumône",
+      "ladder": [
+        "les chaumières isolées d'essarteurs à flanc de colline",
+        "un hameau en contrebas près d'un moulin à eau",
+        "un village de passeurs autour d'un embarcadère",
+        "une place de marché animée le jour de foire",
+        "un village aux toits de tuiles de paysans aisés",
+        "une ruelle portuaire aux poissons et auberges",
+        "les rues animées d'une ville fortifiée et ses faubourgs",
+        "un grand quartier marchand du Sud riche en denrées",
+        "Wangsimni et le bac de Mapo hors des remparts",
+        "la grande avenue marchande d'Unjongga dans la capitale"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "mk07",
+      "m": "scene",
+      "title": "Servir du gruau de secours pour {a} affamés",
+      "ladder": [
+        "les enfants des montagnes en disette printanière",
+        "les essarteurs privés de grain après le gel",
+        "les sinistrés des crues sans abri au bord du fleuve",
+        "les anciens du village affaiblis par l'épidémie",
+        "les paysans errants chassés par la sécheresse",
+        "les mendiants sans logis grelottant au cœur de l'hiver",
+        "les réfugiés venus de loin par les cols en famine",
+        "les frontaliers épuisés par la guerre et les corvées",
+        "les sinistrés du Sud au bord de l'inanition",
+        "les milliers de gens affluant aux portes du temple"
+      ],
+      "scene": {
+        "setup": "Une vapeur blanche monte des chaudrons tandis que {a}, épuisés, se pressent en foule avec calebasses et bols. Des files emmêlées ou des portions trop courtes en fin de queue provoqueraient clameurs et bousculades.",
+        "opts": [
+          {
+            "t": "Allonger le gruau avec de la poudre d'aiguilles de pin et des herbes en plaçant d'abord les anciens fragiles",
+            "stat": "biz",
+            "ok": "Jusqu'au dernier, chacun reçut un bol chaud à son tour, emplissant la cour de remerciements en larmes.",
+            "ko": "Les retardataires attirés par la rumeur vous ont forcé à racler les chaudrons pour servir une claire bouillie."
+          },
+          {
+            "t": "Tendre chaque bol avec un doux sourire et les mains jointes pour réconforter les cœurs honteux autant que les ventres",
+            "stat": "cha",
+            "ok": "Traités avec dignité, les villageois louèrent la merci du Bouddha et promirent les prémices de l'orge.",
+            "ko": "Prendre des nouvelles de chacun a ralenti la file jusqu'à ce que l'intendant vous adjoigne deux aide-louches."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk08",
+      "m": "pact",
+      "title": "Orner {a} de lanternes de lotus pour la fête du Bouddha",
+      "ladder": [
+        "le sentier de pins vers la Porte à un Pilier",
+        "les parapets du pont de la Libération",
+        "les tiges de bambou tendues dans la cour",
+        "les quatre angles de la pagode à trois niveaux",
+        "les cloîtres du Portail des Gardiens à la cour",
+        "le vaste parvis de fête devant Daeungjeon",
+        "l'accès au hameau en contrebas de la grande porte",
+        "le grand carrefour devant le tribunal du magistrat",
+        "les passages reliant les pavillons d'une grande abbaye",
+        "les avenues de Jongno et des quatre portes royales"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "mk09",
+      "m": "scene",
+      "title": "Mener une procession votive encerclant {a}",
+      "ladder": [
+        "une pagode moussue à trois niveaux d'un ancien temple",
+        "une modeste pagode en pierre bleue d'un ermitage",
+        "une pagode protectrice à cinq niveaux à l'orée du village",
+        "une gracieuse pagode en granit à sept niveaux d'un temple millénaire",
+        "l'Autel d'ordination de Diamant abritant des reliques",
+        "une cour de temple au clair de lune aux pagodes jumelles",
+        "une grande pagode de pierre réunissant magistrat et habitants",
+        "une grande pagode de montagne sur le site d'une flèche à neuf étages",
+        "une grande pagode monastique entourée de milliers de fidèles",
+        "une pagode royale aux vraies reliques dédiée à la paix nationale"
+      ],
+      "scene": {
+        "setup": "Lanterne en main, hommes et femmes de tout âge affluent dans la cour sombre et encerclent {a}. Des pas emmêlés ou des lanternes qui s'entrechoquent plongeraient aussitôt ce lieu de prière solennel dans le chaos.",
+        "opts": [
+          {
+            "t": "Accorder des centaines de pas d'un même souffle au rythme net de la cloche de bois et des chants à Shakyamuni",
+            "stat": "tac",
+            "ok": "Des flots de lanternes ont glissé avec sérénité telle la Voie lactée, déployant une assemblée nocturne majestueuse.",
+            "ko": "Des enfants curieux ont pressé le pas en plein cercle, tassant les rangs du milieu jusqu'à ce que vous rétablissiez les distances."
+          },
+          {
+            "t": "Proclamer d'une voix vibrante et compatissante le vrai sens du karma purifié et des vœux pour autrui",
+            "stat": "spe",
+            "ok": "Les fidèles qui ne priaient que pour leur chance ont béni leurs voisins inconnus, émouvant toute la cour.",
+            "ko": "La brise de montagne a dispersé vos paroles loin des derniers rangs, laissant la cloche de bois porter la cadence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk10",
+      "m": "pact",
+      "title": "Quêter des tuiles pour réparer {a} contre les fuites",
+      "ladder": [
+        "le toit d'un petit sanctuaire de l'ermite",
+        "l'abri aux jarres derrière la cuisine du temple",
+        "le logis de méditation usé d'un vieux moine",
+        "les latrines et la chambre d'hôtes des voyageurs",
+        "les chevrons de la salle d'étude des novices",
+        "les avant-toits d'angle du vieux pavillon de cloche",
+        "le toit à pignon incliné du sanctuaire principal",
+        "un pavillon des Arhats rebâti après un incendie",
+        "l'antique toiture à croupe d'une grande abbaye",
+        "la faîtière centrale d'un hall protecteur du royaume"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "mk11",
+      "m": "scene",
+      "title": "Réchauffer {a} avec du thé vert fraîchement torréfié",
+      "ladder": [
+        "un garçon pris dans le brouillard en coupant du bois",
+        "un herboriste surpris par la nuit sur la crête",
+        "un colporteur transi ayant manqué le col de montagne",
+        "un lettré bloqué en cherchant un raccourci de montagne",
+        "un courrier postal enneigé sur un sentier escarpé",
+        "un chasseur fuyant des bêtes sauvages dans la gorge",
+        "de vieux lettrés surpris par une averse en excursion",
+        "des aides d'escorte provinciale égarés de nuit",
+        "des marins naufragés réfugiés loin des mers déchaînées",
+        "un inspecteur secret royal pris dans un blizzard"
+      ],
+      "scene": {
+        "setup": "Bien après la fermeture nocturne du portail, on frappe d'urgence à l'entrée du monastère : {a}, les lèvres bleuies par le froid et la peur. Réchauffer aussitôt ces membres glacés et apaiser les cœurs ébranlés évite un mal grave.",
+        "opts": [
+          {
+            "t": "Offrir la place la plus chaude du sol chauffé et infuser doucement des feuilles torréfiées à la main pour réchauffer le corps",
+            "stat": "cra",
+            "ok": "Les couleurs sont revenues sous cette chaleur parfumée, et l'hôte reconnaissant a joint les paumes en saluant son sauveur.",
+            "ko": "Dans la hâte, vous avez versé une infusion brûlante et ajouté vite de l'eau fraîche de source avant que les lèvres ne brûlent."
+          },
+          {
+            "t": "Ne demander ni rang ni destination, et accueillir cette venue comme un lien karmique pour dissiper la méfiance",
+            "stat": "cha",
+            "ok": "Ému par la miséricorde du temple de montagne, l'hôte a dormi en paix et laissé une offrande sincère sur l'autel.",
+            "ko": "Votre retrait trop silencieux a laissé l'obscurité montagnarde inhabituelle troubler le sommeil de l'hôte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk12",
+      "m": "pact",
+      "title": "Poursuivre la méditation assise : {a}",
+      "ladder": [
+        "un large rocher plat balayé par la brise des pins",
+        "un pavillon de bambou près d'un torrent de vallée",
+        "une petite grotte de terre sur une falaise brumeuse",
+        "un sanctuaire paisible où brûle un bâton d'encens",
+        "une cellule baignée de lune à l'ermitage de l'est",
+        "une salle de retraite close durant la réclusion",
+        "un sanctuaire rupestre au sommet enneigé",
+        "une salle silencieuse d'une célèbre abbaye du sud",
+        "un grand centre de méditation prisé des moines errants",
+        "la chambre du patriarche empreinte d'éveil ancestral"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "mk13",
+      "m": "scene",
+      "title": "Apaiser par le dharma l'angoisse qui ronge {a}",
+      "ladder": [
+        "une mère pleurant sans fin son enfant disparu",
+        "un pauvre métayer désespéré par des dettes écrasantes",
+        "un marchand furieux d'être trahi par un ami sûr",
+        "un lettré aigri par ses échecs répétés aux examens",
+        "un riche propriétaire hanté par des querelles d'héritage",
+        "un soldat rongé par la perte de ses frères d'armes",
+        "un ancien dignitaire perdu dans le vide après sa disgrâce",
+        "une dame noble consumée par la jalousie et l'attachement",
+        "un censeur intègre désabusé par les luttes de factions",
+        "un vieux premier ministre tourmenté pour le peuple"
+      ],
+      "scene": {
+        "setup": "Après avoir gravi le sentier avec une peine nouée au cœur, {a} garde le visage assombri par le chagrin et la rancœur. Réciter des sûtras classiques obscurs glissera sur des oreilles fermées ; l'éveil doit toucher le vécu.",
+        "opts": [
+          {
+            "t": "Montrer le ruisseau courant et une tasse vide devant vous pour expliquer simplement comment lâcher prise",
+            "stat": "spe",
+            "ok": "Touché par cette parabole limpide, le visiteur a exhalé sa peine et redescendu la montagne d'un pas plus léger.",
+            "ko": "Votre douce image a réconforté son cœur, mais ses plaies vives l'ont poussé à promettre de revenir au prochain sermon."
+          },
+          {
+            "t": "Remonter calmement à la racine de la souffrance par les causes et la coproduction conditionnée pour révéler la réponse",
+            "stat": "int",
+            "ok": "Le brouillard de l'illusion dissipé, le visiteur au regard clair s'est incliné trois fois, jurant de garder cette leçon à vie.",
+            "ko": "D'un ton un peu austère et élevé, l'enseignement a reçu des hochements de tête sans effacer toute ombre du regard."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk14",
+      "m": "pact",
+      "title": "Observer le rite strict des quatre bols : {a}",
+      "ladder": [
+        "un banc de zelkova du noviciat lors du premier apprentissage",
+        "le réfectoire des novices après les corvées de l'aube",
+        "la grande salle à l'ouverture de la retraite d'été",
+        "une salle d'étude silencieuse réunissant les séminaristes",
+        "une table d'offrande pure clôturant un vœu de prière",
+        "la rangée du réfectoire pendant la retraite d'hiver",
+        "une assemblée de l'institut Vinaya aux préceptes stricts",
+        "un grand réfectoire lors d'une ordination tripartite",
+        "une grande offrande de bols pour mille moines du monastère",
+        "un repas rituel d'État sous l'œil du Patriarche suprême"
+      ],
+      "n": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "mk15",
+      "m": "scene",
+      "title": "Retourner et aérer {a} encore humides",
+      "ladder": [
+        "de vieux bois gravés dans un placard d'ermitage",
+        "des planches de sermons dans le grenier des quartiers",
+        "des planches d'étude sur les rayonnages bas du séminaire",
+        "des bois de mantras d'un vieux temple en gorge humide",
+        "des bois commentés en langue vernaculaire chez les nonnes",
+        "des planches d'entretiens Seon au dépôt du temple mère",
+        "d'anciens bois de sûtras dans un temple côtier humide",
+        "de précieux bois d'anthologies de maîtres anciens",
+        "des planches bouddhiques gravées par décret royal",
+        "des bois millénaires du Tripitaka, trésor national"
+      ],
+      "scene": {
+        "setup": "Après les longues pluies saisonnières, l'humidité qui gagne {a} annonce un début de moisissure. Un soleil direct et brutal fendrait le vieux bois, tandis que la négligence rongerait les caractères gravés.",
+        "opts": [
+          {
+            "t": "Calculer les couloirs d'air entre les rayonnages et réempiler les bois espacés en ordre alterné à la brise ombragée",
+            "stat": "int",
+            "ok": "Chaque planche a séché bien droite sans se voiler, ravivant de subtils parfums de pin et d'encre ancienne.",
+            "ko": "Des étagères intérieures trop serrées sont restées humides, exigeant une rotation de plus le lendemain matin."
+          },
+          {
+            "t": "Soulever chaque lourd bloc de bouleau à deux mains pour l'épousseter et disposer dessous du charbon et du sel frais",
+            "stat": "str",
+            "ok": "Cette endurance silencieuse à déplacer des centaines de blocs a préservé ce trésor du dharma sans abîmer un seul trait.",
+            "ko": "Le dos et les bras raidis au dernier niveau, il a fallu l'aide des confrères moines pour achever l'ouvrage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk16",
+      "m": "pact",
+      "title": "Célébrer un rite d'Ullambana pour les âmes : {a}",
+      "ladder": [
+        "un autel de colline pour les morts oubliés des chemins",
+        "un autel de village pour les victimes des inondations",
+        "un autel en plein air pour les victimes de l'épidémie",
+        "un autel côtier Terre-et-Eau pour les pêcheurs noyés",
+        "un autel des enfers du temple mère pour les défunts",
+        "un autel d'apaisement pour les victimes de procès injustes",
+        "un grand rite de champ de bataille pour les soldats sans nom",
+        "un grand autel Ullambana des quatre assemblées du sud",
+        "un rite de temple votif royal en mémoire des rois défunts",
+        "un grand rite d'État Terre-et-Eau pour les moines martyrs"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "mk17",
+      "m": "scene",
+      "title": "Alléger les fardeaux et épauler {a} dans l'effort",
+      "ladder": [
+        "un jeune novice hissant du bois de chauffe sur la pente",
+        "des novices portant en ville des ballots de papier de mûrier",
+        "des paysans réquisitionnés pour bâtir un pont en montagne",
+        "des moines cuisiniers montant du bois et des sacs de sel",
+        "des moines cueillant des champignons royaux sur les falaises",
+        "des moines gardiens aérant les archives des annales royales",
+        "des ouvriers hissant des pierres vers un fanal effondré",
+        "des moines-soldats posant des pierres sur un rempart escarpé",
+        "des moines volontaires fortifiant les murs de Namhansanseong",
+        "des centaines de moines épuisés sur un grand chantier royal"
+      ],
+      "scene": {
+        "setup": "En nage au sommet d'un col escarpé, la colonne comprenant {a} halète bruyamment et chancelle au bord de l'épuisement. Le délai presse et les épaules plient : sans meneur pour ouvrir la voie, les traînards s'effondreront.",
+        "opts": [
+          {
+            "t": "Charger le plus lourd portoir sur vos propres épaules et tasser des appuis fermes en silence à l'avant",
+            "stat": "str",
+            "ok": "Raffermie par votre dos solide devant elle, la troupe a hissé les charges et fini avant le crépuscule.",
+            "ko": "Porter double charge vous a légèrement tordu la cheville avant la crête, imposant une brève pause."
+          },
+          {
+            "t": "Lancer un chant rythmé pour accorder les pas et servir de l'eau fraîche de céréales grillées à chaque replat ombragé",
+            "stat": "tac",
+            "ok": "Le chant entraînant a allégé les pas lourds, muant la rude corvée en un lieu de pratique harmonieux.",
+            "ko": "De longues pauses à l'ombre ont prolongé la marche passé la nuit, exigeant des torches pour décharger les derniers colis."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk18",
+      "m": "pact",
+      "title": "Redresser murets et degrés de pierre : {a}",
+      "ladder": [
+        "des pierres de gué moussues menant à la source",
+        "des gradins de pierre montant vers un ermitage",
+        "des dalles creusées par la pluie devant le portail",
+        "le pont de pierre voûté enjambant le ruisseau d'entrée",
+        "les fondations en pierre brute du pavillon de cloche",
+        "les quatre-vingt-dix-neuf marches d'une falaise abrupte",
+        "les longs murs de soutènement en pierre de la cour",
+        "les socles inclinés des lanternes et pierres d'hommage",
+        "de grands escaliers du Lotus et des Nuages blancs d'une grande abbaye",
+        "des remparts rocheux de mille pieds ceignant un monastère-forteresse"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "mk19",
+      "m": "scene",
+      "title": "Débattre du sens fondamental au séminaire : {a}",
+      "ladder": [
+        "les Admonestations aux moines éveillant aux préceptes de base",
+        "les Lettres de Dahui sur la résolution du pratiquant",
+        "la Préface du Chan unissant méditation et doctrine",
+        "le Recueil des préfaces Seon sur la vacuité de tous les dharmas",
+        "l'Éveil de la foi fondant l'Esprit unique et les Deux Portes",
+        "le Soutra de l'Éveil complet sondant l'éveil inné",
+        "les Cinq Commentaires du Soutra du Diamant sur la voie médiane",
+        "l'Exposé de la Guirlande de fleurs ouvrant les mondes du Dharma créés par l'esprit",
+        "la Transmission de la lampe mettant cent cas Seon à l'épreuve",
+        "un grand conclave national de la Guirlande de fleurs entre maîtres éminents"
+      ],
+      "scene": {
+        "setup": "Entouré de moines étudiants et de vénérables anciens, des questions acérées fusent sur {a}. S'accrocher aveuglément aux lettres ne laisse que des mots morts, tandis que parler sans appui textuel glisse vers de purs sophismes.",
+        "opts": [
+          {
+            "t": "Citer avec aisance les soutras sources et les commentaires classiques pour établir la logique orthodoxe du Dharma",
+            "stat": "int",
+            "ok": "Ce raisonnement rigoureux et sans faille fit se frapper le genou au maître interrogateur, saluant un pilier du séminaire.",
+            "ko": "La logique doctrinale était irréprochable, mais un moine méditant insista en s'enquérant de l'éveil vécu."
+          },
+          {
+            "t": "Balayer les jeux de mots pédants et répliquer par la vérité vivante de la pratique quotidienne pour surprendre l'assemblée",
+            "stat": "spe",
+            "ok": "Un rugissement de lion vibrant fit taire la salle, arrachant des soupirs admiratifs devant cette vraie vision du Dharma.",
+            "ko": "Cette ardeur impressionna l'assemblée, bien que l'omission d'une glose textuelle laissât les novices perplexes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk20",
+      "m": "pact",
+      "title": "Présider un rite du Dharma de libération : {a}",
+      "ladder": [
+        "un clair bassin de ruisseau hors du portail du temple",
+        "des hauts-fonds bordés de saules dégelés au printemps",
+        "une anse de bac où les bateliers halent leurs filets",
+        "un large embarcadère près d'un étal à poissons de marché",
+        "un vaste réservoir cantonal fleuri de lotus",
+        "une profonde vallée boisée purgée des collets de chasse",
+        "un large appontement au confluent de trois rivières",
+        "une baie calme et pure à marée sur la côte sud",
+        "les grands quais de libération de Noryangjin et Dumopo",
+        "de célèbres fleuves du pays devant des milliers de fidèles"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "mk21",
+      "m": "scene",
+      "title": "Porter secours à {a} avec les remèdes traditionnels du temple",
+      "ladder": [
+        "un jeune bûcheron du village griffé profondément par des ronces",
+        "un herboriste du hameau en bas enflé par des piqûres de guêpes",
+        "un vieux chercheur de campanules à la cheville foulée sur un éboulis",
+        "une cueilleuse d'herbes de montagne cloquée par une sève toxique",
+        "un récolteur de miel de falaise à l'épaule démise",
+        "un chercheur de ginseng chevronné mordu au talon par une vipère",
+        "un garde de patrouille ayant dévalé la pente devant un sanglier",
+        "un lettré confucéen en excursion meurtri par une chute de pierre",
+        "un fonctionnaire provincial victime d'une fracture sur des pics abrupts",
+        "un ministre de la capitale monté en hâte après une chute à la chasse"
+      ],
+      "scene": {
+        "setup": "On vient de franchir le portail en portant {a} qui gémit : ses blessures sont plus profondes que prévu et ne souffrent aucun délai. Loin des médecins de la ville, les herbes d'urgence du temple et des mains calmes doivent écarter tout danger.",
+        "opts": [
+          {
+            "t": "Préparer un onguent d'écorce de phellodendron et de résine de pin selon le canon, laver la plaie et bander avec soin",
+            "stat": "cra",
+            "ok": "Fièvre et enflure refluèrent à vue d'œil, et le patient rétabli s'inclina maintes fois en saluant un Bouddha vivant.",
+            "ko": "En séchant, la résine resserra le bandage après minuit, obligeant à desserrer puis refaire le pansement."
+          },
+          {
+            "t": "Comparer les symptômes aux anciens traités médicaux du monastère pour décocter une tisane chassant toxine et stase",
+            "stat": "int",
+            "ok": "La décoction juste coupa les sueurs froides, rétablissant un pouls calme et régulier dès l'aube.",
+            "ko": "Le remède amer heurta un estomac fragile, exigeant d'abord un fin bouillon de riz avant de petites doses fractionnées."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk22",
+      "m": "pact",
+      "title": "Cueillir de tendres feuilles et torréfier le thé à {a}",
+      "ladder": [
+        "un carré de thé sauvage près de la bambouseraie arrière",
+        "un jardin de thé en pente nappé de brume dans le ravin",
+        "une parcelle ensoleillée sous le mur de pierre d'un ermitage",
+        "un vieux bosquet de thé bourgeonnant avant les pluies de printemps",
+        "un carré de thé secret perlé de rosée dans un monastère du Sud",
+        "une forêt ancestrale de théiers imprégnée d'arôme de pin",
+        "une plantation de haute montagne choyée par d'anciens maîtres",
+        "un coteau d'élite où brise marine et brume montagnarde s'unissent",
+        "un jardin de prime récolte voué au thé d'offrande royale",
+        "l'illustre berceau du thé Seon vénéré des maîtres de thé"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "mk23",
+      "m": "scene",
+      "title": "Réprimander et amender {a} pour vol d'offrandes du temple",
+      "ladder": [
+        "un garçon errant affamé dérobant du riz grillé en cuisine",
+        "un désœuvré du coin forçant une serrure de réserve la nuit",
+        "un joueur glissant la main dans le tronc aux offrandes",
+        "un débauché arrachant les cultures du potager du temple",
+        "des voyous de rue cherchant querelle pour extorquer du riz d'offrande",
+        "un petit commis exigeant les biens du temple sous prétexte officiel",
+        "un valet de notable local intimidant au sujet des droits de coupe",
+        "des malandrins semant le trouble en méprisant les moines",
+        "un intendant véreux détournant les fermages des terres du temple",
+        "des officiers corrompus convoitant les fonds du temple sous de grands noms"
+      ],
+      "scene": {
+        "setup": "Devant le grenier abritant les aumônes nées de la sueur des dévots, on a surpris {a} en flagrant délit. Livrer les coupables aux gardes sème de vives rancœurs, mais fermer les yeux ruine la discipline sur les biens des Trois Joyaux.",
+        "opts": [
+          {
+            "t": "Adresser une réprimande du Dharma cinglante sur les larmes contenues dans chaque grain offert et le poids du karma",
+            "stat": "spe",
+            "ok": "Foudroyé, le fautif tomba à genoux en pleurs, restitua tout et expia sa faute par les corvées du temple.",
+            "ko": "Maté par cette sévère autorité, le fautif s'enfuit par peur plutôt que par vrai repentir."
+          },
+          {
+            "t": "Apaiser d'abord la vraie faim par un repas chaud tout en révisant registres et serrures pour ne laisser aucune faille",
+            "stat": "biz",
+            "ok": "Honteux devant tant de mansuétude et dissuadés par l'ordre strict des réserves, nul ne convoita plus les biens du temple.",
+            "ko": "Feignant le repentir pour du riz gratuit, le fautif revint rôder avec des complices et dut être chassé fermement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk24",
+      "m": "pact",
+      "title": "Restaurer avant-toits peints et autels : {a}",
+      "ladder": [
+        "cadres usés et chandeliers d'un sanctuaire des esprits",
+        "socles de Bouddha en bois redorés d'un petit ermitage",
+        "panneaux fanés et chapiteaux de la Porte à Un Pilier",
+        "plafonds à caissons ornés de lotus du pavillon des cloches",
+        "dais et pigments d'or pentacolores du Hall d'Avalokitesvara",
+        "trônes des Dix Rois et bannières du Hall du Jugement",
+        "panneaux sculptés de l'autel Sumeru du grand sanctuaire",
+        "consoles à motifs de brocart ceignant un pavillon à trois étages",
+        "peintures d'arrière-autel et dais dorés d'une antique abbaye",
+        "plafonds floraux peints à l'or couronnant un temple d'État restauré"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "mk25",
+      "m": "scene",
+      "title": "Assister {a} vers le nirvana et consigner le poème d'adieu",
+      "ladder": [
+        "un vieux moine cuisinier ayant pratiqué toute sa vie près de l'âtre",
+        "un vieil ascète frugal gardien d'un ermitage solitaire",
+        "un moine psalmodiant des monts renommé pour sa pure attention",
+        "un vieux maître graveur de planches d'écritures sacrées",
+        "un pur maître du Vinaya gardant les préceptes comme sa vie",
+        "un vieux conférencier du séminaire ayant formé cent érudits",
+        "un maître Seon détaché ne possédant qu'une robe rapiécée",
+        "un vieil abbé vénéré pour ses secours de famine et sa miséricorde",
+        "un maître spirituel de monastère ayant élevé toute une époque",
+        "un grand patriarche vénéré des moines et laïcs de tout le pays"
+      ],
+      "scene": {
+        "setup": "Assis paisiblement en posture du lotus, {a} voit son souffle faiblir à l'heure de léguer un ultime verset du Dharma. Un pinceau tremblant ou des pleurs bruyants troubleraient un passage serein vers le nirvana.",
+        "opts": [
+          {
+            "t": "Ravaler les larmes montantes et transcrire net d'un pinceau ferme chaque caractère d'adieu murmuré",
+            "stat": "tac",
+            "ok": "Recueilli sans un trait manquant, le lumineux poème du nirvana demeura un phare éveillant les générations futures.",
+            "ko": "Le souffle ténu obligea à redemander doucement les deux derniers mots, arrachant un ultime hochement de tête."
+          },
+          {
+            "t": "Apaiser les jeunes disciples ébranlés par de graves paumes jointes et le chant d'Amitabha pour préserver le recueillement",
+            "stat": "cha",
+            "ok": "Un chant pur remplaça les sanglots étouffés dans la salle tandis que le maître s'éteignait en paix, un sourire calme aux lèvres.",
+            "ko": "Un servant submergé laissa échapper un bref sanglot avant de se fondre à nouveau dans la psalmodie égale."
+          }
+        ]
+      }
+    }
+  ]
+}

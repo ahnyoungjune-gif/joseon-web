@@ -1,0 +1,43 @@
+﻿
+=== function intelScopes
+corps2.js:58: function intelScopes(){return new Set(corpsList().filter(e=>e.k==='intel').map(e=>e.scope||'home'));}
+=== function corpsMen
+corps.js:26: function corpsMen(k){if(k==='army')return armyTotal();return corpsList().filter(c=>c.k===k).reduce((a,c)=>a+c.men,0);}
+corps_before_scope.js:26: function corpsMen(k){if(k==='army')return armyTotal();return corpsList().filter(c=>c.k===k).reduce((a,c)=>a+c.men,0);}
+=== function intelLv
+corps.js:60: function intelLv(){return corpsMen('intel')/CORPS_UNIT;}
+corps_before_scope.js:60: function intelLv(){return corpsMen('intel')/CORPS_UNIT;}
+=== intel:\{n:
+estate.js:571: Object.assign(MGR_KINDS,{academy:{n:'서원',stat:'int'},market:{n:'시장',stat:'biz'},gwana:{n:'관아',stat:'spe'},workshop:{n:'공방',stat:'cra'},pharmacy:{n:'약방',stat:'int'},dojo:{n:'무술도장',stat:'str'},tavern:{n:'주막',stat:'cha'},cloth:{n:'포목점',stat:'c
+lifestyle.js:8: intel:{n:'정보부',d:'팔도의 소식과 적의 움직임을 모은다'},
+=== 외교
+data.js:346: [1905,11,'을사년, 외교권을 빼앗기는 조약이 강요되었다...'],
+estate.js:942: {const _ow3=openWin;openWin=function(title,html,bind){const r=_ow3(title,html,bind);const w=document.getElementById('win');if(w)w.classList.toggle('wide',/운송|장터 · 운송|상단|무역|외교|회의/.test(title));return r;};}
+estate.js:1147: /* ==================== 외교 ==================== */
+estate.js:1157: function diploWin(){const p=G.p;if(!owned().length){openWin('외교',`<p class="sub">영지가 있어야 다른 세력과 외교를 할 수 있다.</p>`);return;}const draw=()=>{const L=diploNations();
+estate.js:1158: openWin('외교',`<p class="sub">세력마다 관계(-100~100)가 있다. 친선으로 관계를 올리고, 무역 협정을 맺으면 그 나라 고을과의 운송 이익이 오른다. 힘이 세면 특산물·도시를 요구하거나 항복을 받아낼 수 있다. 내 힘 약 ${fmt(Math.round(myPow()))} · 소지금 ${fmt(p.money)}냥</p>
+estate.js:1173: else if(owned().length){(G.westOffer=G.westOffer||[]).push({n,k:ev<0.7?'tech':'trade',y:G.y,m:G.m});G.news.push(`!${nationName(n)} 사절이 ${ev<0.7?'기술 거래':'무역'}를 청한다 (외교 · 「서양 사절」)`);}}
+=== function takeCity|function capture|owner=.player.|owner = .player.
+army.js:84: if(win){const lossF=clamp(0.55*def/atk,0.05,0.8);splitArmy(lossF);const lost=before-armyTotal();const prev=dst.owner;dst.owner='player';dst.soldiers=0;dst.soldiers=Math.max(50,splitArmy(0.25));dst.mind=clamp(dst.mind-15,0,100);if(dst.gov===
+corps.js:245: if(r.win){const prev=dst.owner;dst.owner='player';dst.soldiers=Math.max(50,splitArmy(0.25));dst.mind=clamp(dst.mind-15,0,100);applyTech(dst);p.fame+=10+dst.size*5;p.city=dst.id;UI.layout=null;voice('win');
+corps_before_scope.js:230: if(r.win){const prev=dst.owner;dst.owner='player';dst.soldiers=Math.max(50,splitArmy(0.25));dst.mind=clamp(dst.mind-15,0,100);applyTech(dst);p.fame+=10+dst.size*5;p.city=dst.id;UI.layout=null;voice('win');
+estate.js:1132: function captureGens(c,how){const L=(G.gens||{})[c.id]||[];if(!L.length)return;const hasPrison=owned().some(x=>x.bld.includes('prison'));const got=[],gone=[];for(const g of L)(hasPrison||Math.random()<0.3?got:gone).push(g);delete G.gens[c.i
+estate.js:1167: else if(k==='city'){const cs=natCities(n).sort((a,b)=>a.size-b.size);if(cs.length>1&&(ratio>2.5||(ratio>1.5&&r>50))){const c=cs[0];c.owner='player';c.soldiers=Math.max(100,Math.round(c.soldiers*0.3));applyTech(c);addRel(n,-20);captureGens(c
+estate.js:1168: else if(k==='sur'){const cs=natCities(n);if(ratio>4||(ratio>3&&r>30)){for(const c of cs){c.owner='player';c.soldiers=Math.round(c.soldiers*0.5);applyTech(c);captureGens(c,'항복');}G.wars[n]=false;p.fame+=50;await say(`${nm}이 항복했다! 고을 ${cs.len
+=== function relWin|rel\[|G\.rel
+estate.js:1151: function rel(n){if(!G.rel)G.rel={};if(G.rel[n]==null)G.rel[n]=n==='joseon'?(G.rebel?-40:20):0;return G.rel[n];}
+estate.js:1152: function addRel(n,d){rel(n);G.rel[n]=clamp(G.rel[n]+d,-100,100);}
+=== population|pop:
+cityinfo8.js:5: const CI={"aizu": {"hist": null, "name": "아이즈", "kind": "eup", "km": "1.52", "real": null, "gates": 4, "towers": 0, "gov": 12, "house": 935, "water": [], "scale": null}, "akita": {"hist": null, "name": "아키타", "kind": "eup", "km": "0.87", "r
+cityinfo8.js:27: const ST={ko:["내 영지","인구","병력","특산","항구","민원","없음"],en:["My domain","Population","Troops","Specialties","Port","Petitions","None"],ja:["自領","人口","兵力","特産","港","陳情","なし"],"zh-CN":["我的领地","人口","兵力","特产","港口","民怨","无"],"zh-TW":["我的領地","人口","兵力
+cityinfo8.js:28: const STK={mine:0,pop:1,sol:2,goods:3,port:4,iss:5,none:6};const st=k=>(ST[lang()]||ST.en)[STK[k]];
+data.js:233: disease:{n:'질병',t:['{c}에 마마가 돌아 아이들이 죽어 나간다오...','{c}에 돌림병이 돌아 사람들이 픽픽 쓰러져요.'],o:[{l:'직접 진료 (지력 판정, 의술 직업)',st:'int',df:45,prof:['doctor','physio','taoist','memory']},{l:'종두법 시행',tech:'smallpox'},{l:'페니실린 투여',tech:'penicillin'},{l:'비누·소독 보급
+memo1123.js:642: for (const a of ADD) { if (have.has(a[0])) continue; const c = { id: a[0], n: nm(a[1]), lon: a[2], lat: a[3], pop: a[4], rg: a[7], o: a[8], g: a[9], dm: a[10] }; if (a[5]) c.port = 1; if (a[6]) c.f = a[6]; WCITIES.push(c); try { if (typeof 
+navy.js:365: {id:'hoian',n:'호이안',lon:108.33,lat:15.88,pop:20,port:1,rg:'sea',o:[[0,'cha'],[1471,'dvt'],[1883,'fra']],g:['비단','설탕'],dm:['도자기','은']},
+=== c\.pop\b
+army.js:19: function recruitCap(c){if(!c.recruitM||c.recruitM!==G.y*12+G.m){c.recruitM=G.y*12+G.m;c.recruited=0;}return Math.max(0,Math.round(c.pop/POPK*0.04*(1+G.p.fame/200)*(c.owner==='player'?1.5:1))-c.recruited);}
+army.js:26: w.querySelectorAll('[data-r]').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.r;if(recruitCap(c)<n||p.money<n*RECRUIT_COST)return;p.money-=n*RECRUIT_COST;army().raw+=n;c.recruited+=n;c.pop=Math.max(200,c.pop-n);sfx('march');g
+corps.js:36: p.money-=k.hire*u;c.recruited+=men;c.pop=Math.max(200,c.pop-men);if(k.k==='army'){army().raw+=men;p.armySup=(p.armySup||0)+men;p.armyMedN=(p.armyMedN||0)+5*u;p.armySupN=(p.armySupN||0)+5*u;}else{const e=corpsList().find(x=>x.k===k.k&&x.city
+corps.js:46: case'trade':{const v=Math.round(u*(40+c.biz*1.2+c.pop/POPK/400)*(1+eff('biz')/200));inc+=v;c.biz=clamp(c.biz+0.2*u,0,100);lines.push(`${c.name} 상단 +${fmt(v)}냥`);break;}
+corps.js:108: else if(th.k==='tiger'){c.pop=Math.max(200,c.pop-R(5,30));c.mind=clamp(c.mind-3,0,100);msg=`!${c.name} 고을에 호랑이가 내려와 사람을 해쳤다`;}
+corps.js:112: else{c.soldiers=Math.max(0,Math.round(c.soldiers-atk*0.5));c.pop=Math.max(200,Math.round(c.pop*0.97));c.biz=clamp(c.biz-5,0,100);c.mind=clamp(c.mind-6,0,100);msg=`!${jo(T.n,'이')} ${jo(c.name,'을')} 약탈했다 (인구·상업·민심 감소)`;

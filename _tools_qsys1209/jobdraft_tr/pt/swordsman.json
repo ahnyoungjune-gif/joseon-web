@@ -1,0 +1,1018 @@
+{
+  "job": "swordsman",
+  "name": "Espadachim Místico",
+  "chapters": [
+    "Acólito do Retiro Serrano",
+    "Aprendiz de Espada de Madeira",
+    "Iniciado nos Passos Místicos",
+    "Andarilho de Lâmina Encantada",
+    "Adepto Errante da Feira",
+    "Cavaleiro Corta-Névoa",
+    "Mestre das Sete Estrelas",
+    "Justiceiro Fantasma",
+    "Imortal das Oito Províncias",
+    "Sábio Celestial Incomparável"
+  ],
+  "templates": [
+    {
+      "id": "sm01",
+      "m": "scene",
+      "title": "Infundir energia das sete estrelas: {a}",
+      "ladder": [
+        "espada cega de madeira de bétula",
+        "adaga velha de ferro forjado",
+        "espada curta de aço temperado",
+        "espada longa de bronze azulado",
+        "lâmina de cintura de aço dobrado",
+        "espada preciosa com fios de prata",
+        "espada protetora de ferro meteórico",
+        "lâmina astral gravada em fio de ouro",
+        "espada sagrada com escamas de dragão",
+        "suprema espada preciosa do equilíbrio"
+      ],
+      "scene": {
+        "setup": "Lâmina — {a}: sob o céu estrelado, repousa diante dos joelhos pronta para receber o sopro místico. Qualquer leve falha na respiração espalhará pelo ar toda a força concentrada no metal.",
+        "opts": [
+          {
+            "t": "Molhar a ponta do dedo em cinábrio e traçar runas retas ao longo do fio",
+            "stat": "cra",
+            "ok": "A inscrição rubra brilhou suave e espalhou um tinido cristalino pela lâmina. Empunhar o cabo envolveu o pulso num vigor fresco e firme.",
+            "ko": "Um tremor mínimo na ponta do dedo partiu o traço no meio do aço. Foi preciso limpar o pigmento e serenar a mente outra vez."
+          },
+          {
+            "t": "Calcular o rumo das estrelas do norte e o fluxo vital condensando o sopro com calma",
+            "stat": "int",
+            "ok": "Luz estelar e fôlego profundo uniram-se num só fio, firmando aura nítida na ponta da espada.",
+            "ko": "Um leve desvio no cálculo astral deixou a energia solta na superfície, exigindo meditação serena até o alvorecer."
+          },
+          {
+            "t": "Entoar um mantra límpido vindo do baixo-ventre para despertar a alma adormecida do aço",
+            "stat": "spe",
+            "ok": "Respondendo ao canto claro, a lâmina vibrou alegre e soltou um brilho azul auspicioso.",
+            "ko": "Forçar demais a garganta quebrou a cadência do canto e o refluxo da força só deixou rouquidão."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm02",
+      "m": "scene",
+      "title": "Prender invasores em névoa mística: {a}",
+      "ladder": [
+        "bando de ladrões miúdos da ladeira",
+        "valentões de uma taverna isolada",
+        "saqueadores de carroças do cais",
+        "salteadores noturnos do pé da serra",
+        "espadachins ameaçando a estrada real",
+        "guardas privados visando o celeiro",
+        "piratas fluviais atacando navios mercantes",
+        "bandoleiros montados rondando aldeias",
+        "tropas furtivas subindo ao facho de sinal",
+        "vanguarda inimiga forçando a passagem"
+      ],
+      "scene": {
+        "setup": "Ameaça — {a}: de armas em punho para ferir inocentes, avançam com fúria bruta. Para detê-los sem derramar sangue, cumpre erguer uma formação de neblina densa que os faça girar sem sair do lugar.",
+        "opts": [
+          {
+            "t": "Ler os ventos nas oito direções e inverter com precisão as portas de saída e bloqueio",
+            "stat": "int",
+            "ok": "A bruma fechou o vale num instante e fez o bando rodar em volta da mesma árvore até recuar exausto.",
+            "ko": "A mudança tardia na leitura do vento afinou um canto do cerco, exigindo colar talismãs extras às pressas."
+          },
+          {
+            "t": "Riscar marcas no chão com a ponta da espada e espalhar sons falsos pela cerração",
+            "stat": "tac",
+            "ok": "Zunidos de lâmina ecoaram dos quatro lados juntos, pondo a turba em pânico aos trombões na fuga.",
+            "ko": "Sinais falsos em excesso quase entregaram a posição real, exigindo agachar sem respirar."
+          },
+          {
+            "t": "Lançar um brado severo através da névoa fingindo terra guardada por espíritos antigos",
+            "stat": "spe",
+            "ok": "Assombrado pelo eco trovejante em toda parte, o grupo baixou as armas e fugiu sem olhar atrás.",
+            "ko": "O vento espalhou o grito tirando parte da imponência, sendo preciso cortar um galho alto para espantá-los."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm03",
+      "m": "scene",
+      "title": "Desarmar rivais com grous de papel encantados: {a}",
+      "ladder": [
+        "arruaceiros de beco armados de porrete",
+        "capataz cruel erguendo uma foice",
+        "agiota girando mangual de ferro",
+        "capangas ferozes apontando lanças",
+        "vigarista da feira sacando facas duplas",
+        "guardas arrogantes batendo no sabre",
+        "chefes do covil serrano com maças",
+        "escoltas armando arcos pesados",
+        "lanceiros de elite em fila cerrada",
+        "capitão rebelde em armadura pesada"
+      ],
+      "scene": {
+        "setup": "Inimigo — {a}: exalando violência, fecha a rua brandindo ferro frio. Lançar grous de papel dobrado carregados de sopro cortante permite afrouxar as mãos armadas sem abrir um único ferimento.",
+        "opts": [
+          {
+            "t": "Carregar as asas dobradas com energia fina para roçar apenas o pulso de cada mão",
+            "stat": "cra",
+            "ok": "Os grous brancos voaram feito borboletas e tocaram os pulsos, derrubando todas as armas no chão.",
+            "ko": "A energia irregular rasgou o papel no voo e obrigou a bater a bainha direto no dorso das mãos."
+          },
+          {
+            "t": "Prender os olhares nos grous suspensos no ar e entrar rápido varrendo tudo com a bainha",
+            "stat": "tac",
+            "ok": "Enquanto olhavam pasmos para cima, a bainha passou feito raio e limpou todas as mãos.",
+            "ko": "Um rival esperto saltou para trás a tempo e exigiu rápida perseguição para completar o desarme."
+          },
+          {
+            "t": "Sorrir sereno e erguer um redemoinho de grous com um só gesto quebrando a vontade de lutar",
+            "stat": "cha",
+            "ok": "Dominados por aquele porte sobrenatural, largaram as armas no chão e curvaram-se pedindo perdão.",
+            "ko": "A pose tranquila convidou um bote brusco que raspou a barra da veste antes do recuo ágil."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm04",
+      "m": "scene",
+      "title": "Levar mensagem urgente com passo encurta-terra: {a}",
+      "ladder": [
+        "trilha pedregosa do morro de trás",
+        "ladeira íngreme tomada de cipós",
+        "passo rochoso sob vento cortante",
+        "serra sinuosa de nove curvas",
+        "beira vertiginosa de abismo nas nuvens",
+        "pico escarpado sob chuva e vendaval",
+        "cordilheira férrea sobre vale fundo",
+        "serra altíssima onde águias recuam",
+        "fortaleza natural dos grandes picos",
+        "espinha dorsal montanhosa do reino"
+      ],
+      "scene": {
+        "setup": "Travessia — {a}: com despacho urgente guardado no peito, é preciso vencer a serra de um só fôlego. Passos comuns jamais chegariam a tempo, exigindo concentrar poder na ponta dos pés para voar sobre o chão.",
+        "opts": [
+          {
+            "t": "Somar força das pernas e vigor interno saltando direto sobre pedras e copas",
+            "stat": "str",
+            "ok": "Saltos que rasgaram o vento venceram o terreno bravio e entregaram a carta antes do ocaso.",
+            "ko": "Forçar demais as pernas travou a panturrilha no caminho e obrigou a diminuir o passo."
+          },
+          {
+            "t": "Ler as veias da montanha e os atalhos de vento favorável cortando os passos pela metade",
+            "stat": "int",
+            "ok": "Deslizando a favor das correntes da crista, cruzou o monte inteiro sem gastar fôlego.",
+            "ko": "A crista escolhida como atalho terminou num precipício e deu trabalho para contornar."
+          },
+          {
+            "t": "Atar talismãs de leveza nos tornozelos marcando o compasso no solo com a ponta da bainha",
+            "stat": "cra",
+            "ok": "Leve feito pluma, mal roçou o chão com as pontas dos pés até pousar suave no destino.",
+            "ko": "O orvalho descolou a ponta do talismã e bagunçou a cadência dos saltos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm05",
+      "m": "scene",
+      "title": "Abalar o cerco com dança de miragens da espada: {a}",
+      "ladder": [
+        "quintal velho fechado dos quatro lados",
+        "casebre isolado cercado de estacas",
+        "pousada do cais rodeada de tochas",
+        "rua da feira com saídas trancadas",
+        "abrigo serrano sitiado em várias filas",
+        "pátio externo da sede de portão fechado",
+        "posto fluvial bloqueado por soldados",
+        "praça da muralha sob mira de arcos",
+        "pátio central cercado pela cavalaria",
+        "quartel da ronda em cerco triplo"
+      ],
+      "scene": {
+        "setup": "Sítio — {a}: inocentes acuados sem justiça não têm por onde escapar do cordão armado. Erguer múltiplos vultos ilusórios na fumaça de talismãs junto com uma dança faiscante de lâmina confundirá todos os vigias.",
+        "opts": [
+          {
+            "t": "Abrir dança vistosa de vultos a leste atraindo os olhos e retirar o grupo pela saída oeste",
+            "stat": "tac",
+            "ok": "Enquanto os guardas corriam atrás de sombras vazias, todos os sitiados saíram salvos sem faltar um.",
+            "ko": "Só metade correu atrás da isca, obrigando a aparar ferro com as sentinelas restantes na saída."
+          },
+          {
+            "t": "Sobrepor brilho de aço e chamas de papel até tornar impossível distinguir corpo e miragem",
+            "stat": "cra",
+            "ok": "Sete vultos idênticos repetiram o mesmo golpe e fizeram os sitiantes recuar atordoados.",
+            "ko": "O vento empurrou a fumaça de lado revelando a sombra real e exigiu esquiva por um triz."
+          },
+          {
+            "t": "Recitar um poema sereno bailando com a lâmina para esmagar o ânimo da tropa",
+            "stat": "cha",
+            "ok": "Intimidados pela calma extraordinária, ninguém ousou avançar e todos saíram caminhando livres.",
+            "ko": "Desviar de uma pedrada no meio do verso cortou o poema e forçou soltar fumaça às pressas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm06",
+      "m": "scene",
+      "title": "Lapidar o voo da espada sob a luz das estrelas: {a}",
+      "ladder": [
+        "laje plana atrás do templo serrano",
+        "pinheiral varrido pela brisa na colina",
+        "margem do riacho banhada pelo luar",
+        "clareira úmida de orvalho no bambuzal",
+        "mirante aberto a meia encosta",
+        "poço fundo sob névoa da cachoeira",
+        "ponta rochosa à beira do abismo",
+        "cume alto embebido de ar celeste",
+        "altar estelar acima do mar de nuvens",
+        "margem do lago sagrado no topo nevado"
+      ],
+      "scene": {
+        "setup": "Retiro — {a}: na noite silenciosa começa o treino de erguer a espada no ar e guiá-la só pela respiração. Rumo das estrelas e vigor do ventre devem casar sem desvio para o aço cortar o vazio firme.",
+        "opts": [
+          {
+            "t": "Desenhar na mente a órbita das constelações alinhando a rota da energia sem falha",
+            "stat": "int",
+            "ok": "Banhada de luz estelar, a espada suspensa traçou arcos lisos de meteoro seguindo cada gesto.",
+            "ko": "Um pensamento solto entortou a rota e deixou a lâmina cair cravada no chão."
+          },
+          {
+            "t": "Mover com fineza o selo de dois dedos domando até o menor tremor na ponta suspensa",
+            "stat": "cra",
+            "ok": "Firmou-se controle tão fino nos dedos que partiria ao meio uma folha caindo no ar.",
+            "ko": "Prender o foco só nos dedos acelerou o fôlego do ventre e fez o aço oscilar."
+          },
+          {
+            "t": "Manter base inabalável nas pernas empurrando aura densa desde o fundo do ventre",
+            "stat": "str",
+            "ok": "Sustentada por vigor sólido até o fim, a espada nem tremeu contra o vento forte da noite.",
+            "ko": "Segurar só na força endureceu os ombros e impediu giros macios no ar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm07",
+      "m": "scene",
+      "title": "Desmascarar farsa de assombração: {a}",
+      "ladder": [
+        "casa abandonada com fama de fantasma",
+        "entrada do cemitério com luzes azuis",
+        "velho moinho d'água que chora à noite",
+        "altar da ladeira dito encantador",
+        "mina fechada cheia de boatos",
+        "barco podre no cais com rumor de almas",
+        "santuário local envolto em falatório",
+        "antigo mosteiro acusado de névoa ruim",
+        "jardim de palácio com sombras estranhas",
+        "pavilhão de túmulo real assustando o povo"
+      ],
+      "scene": {
+        "setup": "Mistério — {a}: prodígios sinistros seguidos assustam os moradores e esvaziam o caminho. Dissipar a fumaça enganosa com talismã puro e cortar fios ocultos com a lâmina revelará o rabo dos vigaristas.",
+        "opts": [
+          {
+            "t": "Rastrear pó fosforescente e marcas de fios desvendando toda a engrenagem do truque",
+            "stat": "int",
+            "ok": "Provado que o fogo-fátuo eram pavios de óleo e espelhos, os golpistas escondidos caíram presos.",
+            "ko": "Correr atrás da sombra atrasou a vista do fio rasteiro e deixou o chefe escapar pelos fundos."
+          },
+          {
+            "t": "Lançar talismã limpando a fumaça e cortar num só golpe cordas e bonecos no escuro",
+            "stat": "str",
+            "ok": "Um único sopro de aço partiu máscaras e roldanas ao meio expondo a farsa diante de todos.",
+            "ko": "O excesso de força quebrou também objetos vizinhos e deu trabalho para juntar as provas."
+          },
+          {
+            "t": "Repetir o truque às claras diante do povo reunido para enterrar de vez os boatos",
+            "stat": "spe",
+            "ok": "A explicação cristalina devolveu o riso aos moradores, que voltaram a passar sem receio.",
+            "ko": "A fala longa deixou céticos em dúvida até verem o culpado trazido preso pelas mãos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm08",
+      "m": "scene",
+      "title": "Retirar riqueza injusta sem deixar rastro: {a}",
+      "ladder": [
+        "arca secreta no sótão do agiota",
+        "cova sob o curral do capataz cruel",
+        "cofre de ferro do chefe mercantil desonesto",
+        "armário embutido do escrivão cobiçoso",
+        "adega subterrânea do senhorio explorador",
+        "depósito oculto do magistrado ladrão",
+        "câmara de pedra de propinas na vila",
+        "cofre clandestino do comandante corrupto",
+        "sala secreta no jardim do fidalgo venal",
+        "tesouro blindado do ministro usurpador"
+      ],
+      "scene": {
+        "setup": "Alvo — {a}: bens arrancados do suor do povo escondem-se atrás de trancas dobradas. Apagando a presença com talismã furtivo e cortando só a tranca interna sem ruído, tudo voltará às mãos dos pobres.",
+        "opts": [
+          {
+            "t": "Infiltrar um fio finíssimo de energia pelo buraco da fechadura cortando só a barra interna",
+            "stat": "cra",
+            "ok": "O cadeado abriu sem um estalo, trocando a fortuna suja por uma única pinha deixada no lugar.",
+            "ko": "A barra grossa exigiu dois pulsos e tilintou de leve, forçando esconderijo rápido na sombra."
+          },
+          {
+            "t": "Separar rápido livros sujos de bens legítimos levando apenas o que foi extorquido",
+            "stat": "biz",
+            "ok": "Conferindo cadernos secretos e recibos, recolheu só o fruto de injustiça e devolveu aos donos.",
+            "ko": "Ler cifras às pressas no escuro deixou passar um pacote escondido no canto baixo."
+          },
+          {
+            "t": "Soltar luzes flutuantes lá fora atraindo os guardas enquanto retira os fardos com calma",
+            "stat": "tac",
+            "ok": "Enquanto vigias corriam atrás de chamas azuis no fundo do pátio, saltou o muro feito brisa.",
+            "ko": "A luz de isca apagou cedo e obrigou a rolar pelo telhado evitando a ronda que voltava."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm09",
+      "m": "scene",
+      "title": "Iluminar emboscada oculta com runa de fogo: {a}",
+      "ladder": [
+        "curva do dique fechada de juncos",
+        "trilha noturna do cais entre capim alto",
+        "beco musgoso das ruínas do templo",
+        "garganta estreita coberta de sombra",
+        "passagem alta de pinheiros retorcidos",
+        "passarela de tábuas na sombra do cânion",
+        "subida erma do antigo facho em ruínas",
+        "desfiladeiro florestal da linha de fronteira",
+        "caminho do fosso rondado por batedores",
+        "acesso do palácio visado por sicários"
+      ],
+      "scene": {
+        "setup": "Breu — {a}: na escuridão fechada espreita intenção hostil pronta a fechar laços sobre passos descuidados. Riscar uma runa ígnea no ar com a ponta da espada acenderá clarão alto revelando tocaias e cordas.",
+        "opts": [
+          {
+            "t": "Concentrar vigor na ponta do aço e riscar a runa no ar disparando clarão intenso",
+            "stat": "cra",
+            "ok": "A luz clara feito meio-dia revelou todos os homens deitados no mato e os fios no chão.",
+            "ko": "A umidade da névoa enfraqueceu a centelha e iluminou apenas o laço rente aos pés."
+          },
+          {
+            "t": "Notar primeiro onde vento e grilos silenciaram jogando o facho bem sobre o ninho oculto",
+            "stat": "int",
+            "ok": "A chama caiu justo onde os insetos calaram e cegou os emboscados, que saltaram gritando.",
+            "ko": "O sopro do vento confundiu o ouvido e iluminou a rocha errada alertando o bando."
+          },
+          {
+            "t": "Estourar o clarão varrendo junto uma rajada cortante de espada para quebrar o ímpeto rival",
+            "stat": "tac",
+            "ok": "Ofuscados pelo brilho e açoitados pelo vento da lâmina, fugiram dispersos sem sequer lutar.",
+            "ko": "Saltar antes de a luz abrir quase prendeu a barra da roupa numa rede rasteira."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm10",
+      "m": "scene",
+      "title": "Cortar amarras à distância com agulhas de pinho: {a}",
+      "ladder": [
+        "jovem lenhador amarrado sem culpa",
+        "lavrador preso por cobrança de dívida",
+        "colhedor de ervas atado ao poste",
+        "mascate trancado e amarrado no galpão",
+        "vendedor ambulante detido por valentões",
+        "letrados presos em cárcere clandestino",
+        "barqueiros amarrados no porão pirata",
+        "cativos presos em fila nas estacas",
+        "mensageiros retidos por conspiradores",
+        "família leal capturada por guardas corruptos"
+      ],
+      "scene": {
+        "setup": "Resgate — {a}: atado em cordas grossas sob olhares atentos, ninguém ali consegue mover um dedo. Soprar energia afiada em agulhas verdes de pinheiro permite cortar só os nós de longe sem alarde.",
+        "opts": [
+          {
+            "t": "Carregar por igual as agulhas entre os dedos mirando apenas o centro exato de cada nó",
+            "stat": "cra",
+            "ok": "As folhas verdes voaram mudas e partiram o cânhamo grosso sem rasgar um fio de roupa.",
+            "ko": "O vento desviou uma folha de leve e pediu segundo disparo imediato para soltar tudo."
+          },
+          {
+            "t": "Aproveitar a troca de olhar das sentinelas lançando agulhas e talismã de fumaça juntos",
+            "stat": "tac",
+            "ok": "A cortina densa subiu no exato instante em que as cordas caíram, tirando todos sem serem vistos.",
+            "ko": "A fumaça abriu cedo demais e gerou gritaria, exigindo correr para abrir a saída."
+          },
+          {
+            "t": "Sair de peito aberto, partir todas as cordas num só arco e espantar os guardas no grito",
+            "stat": "str",
+            "ok": "Um golpe gélido picou as amarras e a presença imponente fez os vigias abrirem caminho.",
+            "ko": "Assustados, bateram o sino de alarme e obrigaram a conter reforços na retirada."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm11",
+      "m": "scene",
+      "title": "Cruzar as águas deslizando sobre a superfície: {a}",
+      "ladder": [
+        "riacho da aldeia com pedras submersas",
+        "vau serrano cheio de redemoinhos",
+        "afluente barrento inchado pelas chuvas",
+        "cais ventoso com barcas amarradas",
+        "corredeira brava entre paredões de pedra",
+        "rio largo coberto de bruma ao alvorecer",
+        "rio fronteiriço levando placas de gelo",
+        "canal costeiro açoitado pelas ondas",
+        "estreito marítimo de correnteza feroz",
+        "passagem costeira do sul sob temporal"
+      ],
+      "scene": {
+        "setup": "Travessia — {a}: sem ponte nem barco à vista, é preciso passar para a outra margem sem demora. Lançando bainha e varas de bambu na água como apoio e aliviando o peso, cruza-se a correnteza feito andorinha.",
+        "opts": [
+          {
+            "t": "Tocar de leve a ponta da bainha flutuante esvaziando o fôlego para deslizar nas ondas",
+            "stat": "cra",
+            "ok": "Com leveza de folha de salgueiro, pousou na margem oposta sem molhar uma única gota.",
+            "ko": "Endurecer o pé no meio molhou a barra da meia, mas recolheu a bainha e subiu salvo."
+          },
+          {
+            "t": "Ler o rumo da água e dos galhos flutuantes calculando cada ponto de apoio em sequência",
+            "stat": "int",
+            "ok": "Pisando com astúcia em troncos soltos e cristas de onda, poupou força e cruzou limpo.",
+            "ko": "Um redemoinho oculto obrigou a girar o corpo inteiro no ar para retomar o equilíbrio."
+          },
+          {
+            "t": "Concentrar vigor intenso no ventre vencendo a largura em poucos impulsos largos sobre a água",
+            "stat": "str",
+            "ok": "Deixando só círculos na água, subiu feito garça e pousou direto no barranco oposto.",
+            "ko": "Faltou um passo no último salto e levantou grande borrifo d'água ao subir na beira."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm12",
+      "m": "scene",
+      "title": "Travar perseguidores com formação das oito portas: {a}",
+      "ladder": [
+        "atalho fechado de bambus na encosta",
+        "leito seco de riacho cheio de pedras",
+        "garganta de pinheiros fora da muralha",
+        "boca de vale ladeada de rochas altas",
+        "trilha bifurcada de floresta secular",
+        "fenda estreita entre dois penhascos",
+        "portal natural de pedra no vale brumoso",
+        "caminho derrocado da velha fortaleza",
+        "gargalo da estrada atrás dos refugiados",
+        "entrada do cânion seguida por ginetes"
+      ],
+      "scene": {
+        "setup": "Bloqueio — {a}: enquanto os indefesos fogem na frente, cumpre armar a rede das oito portas para prender quem vem atrás. Cravar bainha e estacas de talismã nos rumos certos faz qualquer um perder o norte.",
+        "opts": [
+          {
+            "t": "Casar sombras do relevo com os oito rumos formando um labirinto natural sem emendas",
+            "stat": "int",
+            "ok": "Os perseguidores rodaram a poucos passos da saída, dando ampla folga para a retirada.",
+            "ko": "A pressa na conta deixou um canto frouxo, logo fechado com talismãs suplementares."
+          },
+          {
+            "t": "Deixar pegadas falsas e marcas de corte dentro da rede guiando todos a becos sem saída",
+            "stat": "tac",
+            "ok": "Enganados pelos cortes convincentes, meteram-se em grotas duras até caírem exaustos.",
+            "ko": "Um rastreador veterano desconfiou da pista e exigiu rajada direta de vento para cegar a vista."
+          },
+          {
+            "t": "Esticar fios invisíveis de energia entre as estacas erguendo redemoinhos ao menor toque",
+            "stat": "cra",
+            "ok": "Cada estaca esbarrada levantou nuvem brava de poeira, estancando a vanguarda no ato.",
+            "ko": "Um nó frouxo soprou fraco na entrada, mas a segunda barreira interna cumpriu o papel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm13",
+      "m": "scene",
+      "title": "Quebrar feitiçaria enganosa com golpe rompe-círculo: {a}",
+      "ladder": [
+        "mesa de talismãs falsos da tenda de beco",
+        "falso altar da serra que extorque grãos",
+        "barraca enfumaçada de charlatão",
+        "salão de truques que engana aldeões",
+        "santuário oculto de falsas profecias",
+        "pavilhão ilusório armado para tomar bens",
+        "casa de seita que enredou o magistrado",
+        "roda de incenso tóxico entorpecente",
+        "altar sombrio protegido por poderoso",
+        "círculo sedicioso agitando a capital"
+      ],
+      "scene": {
+        "setup": "Altar — {a}: deixar intacta a armadilha do embusteiro custará fazenda e juízo a inúmeras famílias. Cumpre enxergar a peça central que sustenta a farsa e parti-la num só golpe para varrer o ar viciado.",
+        "opts": [
+          {
+            "t": "Desvendar o jogo de espelhos e incensos achando com exatidão o núcleo oculto do truque",
+            "stat": "int",
+            "ok": "Achou o queimador e os ímãs atrás das cortinas vistosas e estilhaçou tudo na ponta do aço.",
+            "ko": "Enfeites falsos confundiram a vista de início e custaram suor até achar o eixo real."
+          },
+          {
+            "t": "Encher a lâmina de energia límpida e rasgar de frente a cortina enganosa num só talho",
+            "stat": "str",
+            "ok": "O lampejo frio abriu a fumaça turva ao meio e derrubou o charlatão sentado no chão.",
+            "ko": "Uma peça grossa de ferro rebateu o primeiro fio, mas o segundo golpe partiu tudo."
+          },
+          {
+            "t": "Desmascarar ponto por ponto cada truque diante da multidão até a vergonha expulsá-lo",
+            "stat": "spe",
+            "ok": "A palavra firme despertou os enganados, que cercaram o impostor dando-lhe boa lição.",
+            "ko": "O farsante teimou em desculpas tortas até um corte abrir-lhe a manga soltando as peças."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm14",
+      "m": "scene",
+      "title": "Cravar aviso justiceiro com passo invisível: {a}",
+      "ladder": [
+        "quarto do chefe que cobra taxa na feira",
+        "alcova do mercador que fraudava balanças",
+        "saleta do rico que dobrou o arrendamento",
+        "gabinete do escrivão vendido por propina",
+        "salão do fiscal que maltrata trabalhadores",
+        "aposento guardado do magistrado corrupto",
+        "pilar anexo da mansão de muros duplos",
+        "tenda do general cercada de guardas",
+        "salão central do fidalgo sob ronda",
+        "batente do escritório do ministro tirano"
+      ],
+      "scene": {
+        "setup": "Recinto — {a}: infiltrar-se sem som pela guarda cerrada para deixar carta severa gelará a alma dos maus. Ocultando o fôlego nas sombras e cravando o aviso na madeira bem à vista, freia-se a soberba sem sangue.",
+        "opts": [
+          {
+            "t": "Medir o intervalo das passadas da ronda deslizando de sombra em sombra sem ruído",
+            "stat": "tac",
+            "ok": "Nem o vigia que passou a um palmo notou antes de o aviso ficar cravado na brisa noturna.",
+            "ko": "Quase pisar num galho seco obrigou a pendurar-se sob o beiral prendendo a respiração."
+          },
+          {
+            "t": "Arremessar lâmina silenciosa cravando carta e talismã bem no centro da tábua de cabeceira",
+            "stat": "cra",
+            "ok": "Cravado sem sequer tremer a chama da vela, fez o culpado empalidecer e reparar o mal ao amanhecer.",
+            "ko": "O veio duro da madeira segurou raso e exigiu chegar perto para afundar com a mão."
+          },
+          {
+            "t": "Escrever os crimes em prosa severa e elevada abalando consciência e temor de uma só vez",
+            "stat": "spe",
+            "ok": "Os versos cortantes correram de boca em boca e forçaram a devolução sem coragem de vingança.",
+            "ko": "As frases eruditas custaram a ser entendidas de imediato, mas logo impuseram medo e recuo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm15",
+      "m": "scene",
+      "title": "Abrir caminho entre as chamas com tufão de espada: {a}",
+      "ladder": [
+        "depósito de palha incendiado na vila",
+        "galpão de lenha fumegando no beco",
+        "fileira de bancas de pano em chamas",
+        "varal portuário de peixe seco sob fagulhas",
+        "forno de carvão varrido pelo vento",
+        "arquivo da magistratura tomado pelo fogo",
+        "ala das baias ardendo no posto de muda",
+        "pátio do templo cercado por fogo de mata",
+        "oficina do arsenal vizinha ao paiol",
+        "armazém externo do palácio sob incêndio"
+      ],
+      "scene": {
+        "setup": "Incêndio — {a}: o calor feroz alastra-se por todos os lados prendendo quem não conseguiu fugir a tempo. Cumpre soltar talismãs de vento virando a corrente e rasgar o fogo ao meio com golpe giratório para abrir saída.",
+        "opts": [
+          {
+            "t": "Despejar todo o vigor no aço erguendo um tufão frontal que parte o mar de fogo em dois",
+            "stat": "str",
+            "ok": "A rajada potente abriu as labaredas feito águas partidas e tirou todos lá de dentro ilesos.",
+            "ko": "O bafo ardente travou o ar e balançou o giro uma vez, mas dentes cerrados seguraram a brecha."
+          },
+          {
+            "t": "Ler corrente de ar e rota de fuga estourando talismãs de vento em cadeia para ligar o corredor",
+            "stat": "tac",
+            "ok": "O sopro místico empurrou a fuligem negra para o alto e retirou todos sem uma só queimadura.",
+            "ko": "Um retorno súbito de vento obrigou a derrubar o muro lateral no aço abrindo desvio."
+          },
+          {
+            "t": "Guiar com voz firme e serena a multidão apavorada garantindo retirada em plena ordem",
+            "stat": "cha",
+            "ok": "Acalmados pelo comando seguro, cobriram o rosto com panos molhados e saíram em fila.",
+            "ko": "O tumulto repentino deixou a manga chamuscada ao cobrir a retaguarda contra brasas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm16",
+      "m": "scene",
+      "title": "Despistar caçadores com bonecos de palha e fintas: {a}",
+      "ladder": [
+        "captores privados armados de bordão",
+        "rastreadores trazendo cães farejadores",
+        "bando atraído por prêmio de captura",
+        "espiões noturnos soltos por corrupto",
+        "escolta armada caçando justiceiros",
+        "soldados de busca empunhando tochas",
+        "patrulha fechando cerco com mandado",
+        "tropa particular bloqueando a serra",
+        "grupo secreto misturado a assassinos",
+        "meirinhos reais barrando as estradas"
+      ],
+      "scene": {
+        "setup": "Perseguição — {a}: farejando nossos passos sem trégua, precisam ser atraídos a rumo falso para os colegas escaparem. Animar bonecos de palha com talismãs correndo ao longe e fustigar flancos com cortes engana todo o bando.",
+        "opts": [
+          {
+            "t": "Trançar bonecos de palha perfeitos imitando até som de passos rumo à colina oposta",
+            "stat": "cra",
+            "ok": "Enganada pelas passadas vivas, a turba disparou para o morro vazio enquanto todos sumiam.",
+            "ko": "Um talismã úmido fez o boneco mancar e exigiu um estalo de espada para afastar desconfiados."
+          },
+          {
+            "t": "Soltar iscas em cada encruzilhada e riscar o chão aos pés dos últimos espalhando a fila",
+            "stat": "tac",
+            "ok": "Sem saber qual rastro valia, dividiram-se em três pontas batendo cabeça em vão até clarear.",
+            "ko": "A fila cerrada obrigou a mostrar o vulto de relance antes de sumir na cortina de fumaça."
+          },
+          {
+            "t": "Rir alto no topo da rocha agitando o manto para atrair olhares e sumir em passo leve",
+            "stat": "cha",
+            "ok": "Hipnotizados pela figura altiva, ficaram olhando a pedra vazia enquanto todo rastro sumia.",
+            "ko": "Uma corda atirada cortou a risada e exigiu talhar o laço correndo mais longe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm17",
+      "m": "scene",
+      "title": "Dar lição em opressores com feras pintadas a tinta: {a}",
+      "ladder": [
+        "bêbado arruaceiro quebrando casa de sopa",
+        "valentões virando bancas na feira",
+        "chefes do cais roubando frete de barqueiros",
+        "bandidos cobrando pedágio na garganta",
+        "senhores tomando escrituras de lavradores",
+        "escrivães saqueando sob pretexto de tributo",
+        "servos armados de família poderosa",
+        "oficiais soberbos tomando cavalos do posto",
+        "guardas privados desfilando na capital",
+        "escoltas abusando do povo no cortejo"
+      ],
+      "scene": {
+        "setup": "Castigo — {a}: pisoteando os fracos com arrogância, merecem lição inesquecível. Soprar vigor em feras desenhadas no rolo para saltarem vivas no ar junto a golpes velozes porá todos em fuga.",
+        "opts": [
+          {
+            "t": "Pintar tigre e falcão vivos a nanquim no rolo e invocá-los no ar pelo sopro místico",
+            "stat": "cra",
+            "ok": "O tigre de tinta saltou rugindo entre lampejos de aço e dobrou os joelhos dos valentões.",
+            "ko": "A tinta ainda fresca borrou de leve o traço, mas a aura cortante gelou todos mesmo assim."
+          },
+          {
+            "t": "Enquanto a miragem prende os olhos, expor os abusos com sátira afiada humilhando-os",
+            "stat": "spe",
+            "ok": "As gargalhadas da rua deixaram o bando rubro de vergonha, fugindo sob jura de não voltar.",
+            "ko": "Feridos no brio, tentaram avançar à toa e levaram palmadas do dorso da lâmina nos pulsos."
+          },
+          {
+            "t": "Combinar o bote das feras de tinta com vento de espada partindo pedras ao lado sem tocar",
+            "stat": "str",
+            "ok": "Ao verem a borda do pilão de pedra cortada lisa à distância, curvaram a testa pálidos.",
+            "ko": "O grito forte demais assustou até curiosos e pediu deixar moedas na mesa como desculpa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm18",
+      "m": "scene",
+      "title": "Desobstruir passagem bloqueada com golpe de trovão: {a}",
+      "ladder": [
+        "pedra redonda rolada sobre a ladeira",
+        "árvore secular caída fechando a trilha",
+        "camada rochosa arriada na grota",
+        "rocha imensa prendendo mineiros no túnel",
+        "pilha de toras travando a comporta",
+        "parede de granito caída sobre o cais",
+        "grande queda de pedras na rota serrana",
+        "pesada barreira de madeira dura no portão",
+        "bloco azul colossal na rampa do facho",
+        "rochedo gigante fechando rota de grãos"
+      ],
+      "scene": {
+        "setup": "Barreira — {a}: parada maciça no caminho, deixa viajantes aflitos sem poder seguir. Enrolar talismã de trovão na lâmina e descer o fio pelo veio natural em potência máxima parte o bloco em dois.",
+        "opts": [
+          {
+            "t": "Juntar explosão do talismã e força inteira num só ponto da lâmina rachando de frente",
+            "stat": "str",
+            "ok": "Um estrondo de trovão em céu limpo partiu o obstáculo ao meio e escancarou a estrada.",
+            "ko": "O recuo brutal adormeceu o braço, mas o segundo talho terminou de abrir a fenda."
+          },
+          {
+            "t": "Achar antes a fissura mais fraca do veio abrindo a massa limpa feito cunha precisa",
+            "stat": "int",
+            "ok": "Cravado num único fio rachado, o raio interno abriu tudo reto sem voar um estilhaço.",
+            "ko": "A trinca visível era rasa na casca e obrigou a sondar novo veio pela lateral."
+          },
+          {
+            "t": "Colar vários talismãs em intervalos certos detonando todos juntos em corte encadeado",
+            "stat": "cra",
+            "ok": "Faíscas azuis estouraram em fila quebrando blocos iguais fáceis para o povo remover.",
+            "ko": "O último papel queimou atrasado e deixou uma ponta teimosa cortada direto no ferro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm19",
+      "m": "scene",
+      "title": "Varrer miasma venenoso com dança da brisa pura: {a}",
+      "ladder": [
+        "pântano estagnado atrás da aldeia",
+        "vale termal vazando vapor de enxofre",
+        "antiga adega úmida tomada de mofo",
+        "grota fechada do sul cheia de vapores",
+        "bacia serrana coberta de ervas tóxicas",
+        "poço de acampamento sob sombra de peste",
+        "boca de mina velha soltando ar escuro",
+        "baixada costeira coberta de névoa ruim",
+        "pátio de forte envenenado por incenso",
+        "jardim real contaminado com fumaça sonífera"
+      ],
+      "scene": {
+        "setup": "Névoa — {a}: ar pesado e nocivo acumula-se fundo, causando tontura em quem chega perto. Cumpre abrir a cabaça soltando sopro limpo e girar largo a espada para renovar toda a corrente de vento.",
+        "opts": [
+          {
+            "t": "Travar a respiração e encadear giros largos de espada empurrando o ar sujo às alturas",
+            "stat": "str",
+            "ok": "O vendaval da lâmina varreu a bruma amarelada e trouxe cheiro fresco de pinho ao vale.",
+            "ko": "Prender o ar além da conta apertou o peito e pediu recuar tomando pílula calmante."
+          },
+          {
+            "t": "Ler desníveis do solo e corredores de vento soltando talismãs puros nos gargalos certos",
+            "stat": "int",
+            "ok": "Pouca energia bastou para puxar vento cruzado natural que lavou até os cantos fundos.",
+            "ko": "O fundo estreito demorou a escoar e pediu mais duas lufadas de espada para limpar."
+          },
+          {
+            "t": "Gravar runas finas na boca da cabaça espalhando névoa purificadora igual orvalho",
+            "stat": "cra",
+            "ok": "A brisa limpa pousou suave em toda parte e devolveu cor saudável aos rostos tontos.",
+            "ko": "Destampar depressa demais jogou o sopro num só lado, exigindo espalhar o resto a pé."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm20",
+      "m": "scene",
+      "title": "Revelar intruso oculto com reflexo lunar da lâmina: {a}",
+      "ladder": [
+        "beiral cheio de sacas do celeiro local",
+        "telhado do acervo da escola comarcal",
+        "muro da sede mercantil guardando prata",
+        "anexo de cartas secretas do posto",
+        "galeria de tratados do arsenal provincial",
+        "torre do depósito de grãos da fortaleza",
+        "jardim traseiro com cartas diplomáticas",
+        "tenda-mestra de mapas da fronteira",
+        "pavilhão serrano dos anais históricos",
+        "muro de pedra que guarda os selos reais"
+      ],
+      "scene": {
+        "setup": "Vigia — {a}: veio aviso de passos furtivos na calada da noite espalhando tensão nos guardas. Polir o aço como espelho e dobrar o luar com energia mística não deixa sombra onde um invasor se esconda.",
+        "opts": [
+          {
+            "t": "Ergue a lâmina límpida feito espelho d'água varrendo de prata cada canto escuro",
+            "stat": "cra",
+            "ok": "O facho prateado cruzou o vigamento e fez um mascarado saltar assustado às claras.",
+            "ko": "Uma nuvem cobriu a lua no meio e obrigou a guiar o rumo pelo roçar de mangas."
+          },
+          {
+            "t": "Abrir brecha falsa do outro lado como isca e fechar a fuga com clarão e laço místico",
+            "stat": "tac",
+            "ok": "Saindo confiante pela falsa brecha, ficou cego no facho e caiu preso nos fios.",
+            "ko": "Desconfiado, não saiu da toca até uma faísca nas telhas fazê-lo saltar fora."
+          },
+          {
+            "t": "Deduzir a rota pelos sinais leves e apontar o reflexo num único esconderijo certeiro",
+            "stat": "int",
+            "ok": "Seguindo o orvalho varrido, a luz bateu em cheio sobre o espião encolhido.",
+            "ko": "Pegadas de gato confundiram o primeiro foco, logo corrigido para a sombra vizinha."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm21",
+      "m": "scene",
+      "title": "Salvar isolados lançando espada presa a corda: {a}",
+      "ladder": [
+        "degrau rochoso liso de musgo no morro",
+        "cratera funda aberta por desmoronamento",
+        "ponta partida da ponte pênsil do vale",
+        "ilhota de pedra cercada pela corredeira",
+        "saliência estreita a meio paredão",
+        "penhasco da pedreira com cabos rompidos",
+        "crista gelada cortada por avalanche",
+        "rochedo marítimo isolado pelas ondas",
+        "margem oposta do fosso de ponte queimada",
+        "plataforma precária sobre abismo fundo"
+      ],
+      "scene": {
+        "setup": "Socorro — {a}: pessoas presas sem saída aguardam resgate em posição arriscada. Atar fio forte de seda e talismã fixador ao punho da espada e cravá-la longe na rocha estica na hora um cabo salva-vidas.",
+        "opts": [
+          {
+            "t": "Mirar fenda sólida da rocha oposta cravando fundo a lâmina lançada à distância",
+            "stat": "cra",
+            "ok": "O aço entrou firme na fenda e o talismã travou na pedra criando ponte inabalável.",
+            "ko": "O primeiro lance pegou rocha mole, pedindo puxar de volta e cravar no granito ao lado."
+          },
+          {
+            "t": "Sustentar com braços e vigor interno o peso de todos os que atravessam puxando-os",
+            "stat": "str",
+            "ok": "Os braços firmes seguraram a linha tesa até idosos e crianças pisarem em terra firme.",
+            "ko": "No último resgate as palmas ardiam esfoladas, mas os dedos não largaram um fio."
+          },
+          {
+            "t": "Ensinar com voz mansa e confiante como segurar o cabo a quem travou de medo",
+            "stat": "cha",
+            "ok": "Reanimados pelo tom seguro, acertaram o fôlego e cruzaram todos sem um tropeço.",
+            "ko": "Alguém gelou ao olhar para baixo e exigiu cruzar sobre a corda para trazê-lo amparado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm22",
+      "m": "scene",
+      "title": "Proteger acampamento noturno com cinco adagas: {a}",
+      "ladder": [
+        "fogueira de viajantes detidos ao anoitecer",
+        "pouso aberto de mascates com fardos soltos",
+        "cabana de colhedores no fundo da mata",
+        "pátio de ruínas abrigando gente da chuva",
+        "colina com tendas de vítimas da cheia",
+        "alto da serra onde descansam carroças",
+        "refúgio serrano de famílias em tempo ruim",
+        "acampamento fronteiriço de emissários",
+        "vila de tendas cuidando de feridos",
+        "arredores do pouso serrano do cortejo real"
+      ],
+      "scene": {
+        "setup": "Guarda — {a}: caída a noite, é preciso impedir que feras ou ladrões cheguem perto de quem dorme. Cravar cinco adagas com talismãs nos cinco rumos liga uma barreira que soa cristalina ao primeiro passo estranho.",
+        "opts": [
+          {
+            "t": "Medir distância e fundura das cinco lâminas na ordem justa dos elementos fechando o anel",
+            "stat": "int",
+            "ok": "O véu sutil fechou sem brecha e fez sombras rondando recuarem sozinhas sob a pressão.",
+            "ko": "O chão irregular desalinhou dois pontos e pediu novo ajuste no meio da madrugada."
+          },
+          {
+            "t": "Prender guizos de bronze e selos sensíveis em cada cabo soando claro ao menor vulto",
+            "stat": "cra",
+            "ok": "Um ladrão chegando antes da aurora fugiu sem tocar nos fardos ao ouvir o tinido vivo.",
+            "ko": "Folhas levadas pelo vento tocaram um guizo em falso fazendo alguns abrirem os olhos."
+          },
+          {
+            "t": "Rondar antes os acessos externos armando selos duplos que barram a chegada de longe",
+            "stat": "tac",
+            "ok": "Com defesa dupla lá fora, todos dormiram em paz absoluta sem ouvir um único ruído.",
+            "ko": "A volta larga molhou toda a roupa de orvalho, pedindo velar sentado junto às brasas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm23",
+      "m": "scene",
+      "title": "Cortar só o cinto do provocador com elegância: {a}",
+      "ladder": [
+        "valentão bêbado gabando punhos na feira",
+        "homem forte tumultuando a roda de luta",
+        "espadachim vadio assustando com madeira",
+        "lutador errante quebrando placas de escolas",
+        "chefe de capangas humilhando mercadores",
+        "fidalgo arrogante agitando campo marcial",
+        "instrutor vendido dando sentença torta",
+        "oficial da fronteira intimidando o povo",
+        "chefe de escolta gabando-se invencível",
+        "oficial estrangeiro desdenhando nossa arte"
+      ],
+      "scene": {
+        "setup": "Duelo — {a}: exibindo força bruta em público, puxa briga cheio de soberba. Sem sequer desembainhar, lançar uma folha de bambu carregada de corte para partir só o cinto dobrará tanta pose sem uma gota de sangue.",
+        "opts": [
+          {
+            "t": "Disparar nos dedos uma folha verde partindo só o nó do pano sem encostar na pele",
+            "stat": "cra",
+            "ok": "Num sopro o cinto caiu e o fanfarrão segurou as calças sob gargalhadas de toda a rua.",
+            "ko": "O giro brusco dele aparou primeiro a ponta da manga e exigiu segunda folha no cinto."
+          },
+          {
+            "t": "Abanar o leque com sorriso calmo e gracejo fino desmontando antes a frieza rival",
+            "stat": "cha",
+            "ok": "Vermelho diante da calma espirituosa, golpeou o vazio várias vezes e ajoelhou vencido.",
+            "ko": "Irritado com a piada, investiu cego e caiu sozinho após leve passo lateral."
+          },
+          {
+            "t": "Escorrer a investida em passos circulares fazendo o rival tropeçar no próprio peso",
+            "stat": "tac",
+            "ok": "Socos e ferro rasgaram o ar até o valentão rolar estatelado de cinto solto no pátio.",
+            "ko": "O giro curto só o fez cambalear, pedindo leve toque de bainha para completar o tombo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm24",
+      "m": "scene",
+      "title": "Acalmar animal enfurecido com talismã e bainha: {a}",
+      "ladder": [
+        "boi de carga solto do cabresto na feira",
+        "matilha feroz saída pela cerca quebrada",
+        "javali fêmea ferida de raspão na encosta",
+        "corcel do posto disparado com o trovão",
+        "bando faminto de cães-selvagens na vila",
+        "urso negro rugindo ferido por armadilha",
+        "leopardo das rochas acuando colhedores",
+        "lince da montanha rondando os bezerros",
+        "enorme urso pardo fechando a trilha",
+        "grande tigre real apavorando a comarca"
+      ],
+      "scene": {
+        "setup": "Fúria — {a}: descontrolado de repente, espalha pavor e correria por toda a vizinhança. Cobrir-lhe a vista com talismã calmante e tocar de leve o ponto vital da nuca com a bainha amansa a fera sem ferir.",
+        "opts": [
+          {
+            "t": "Acender aroma calmante diante do focinho e tocar exato o ponto da nuca com a bainha",
+            "stat": "cra",
+            "ok": "Perfume suave e energia branda acalmaram o fôlego bravio, fazendo-o voltar manso ao mato.",
+            "ko": "O sacolejo forte desviou o primeiro toque, exigindo novos talismãs até baixar a fúria."
+          },
+          {
+            "t": "Aparar o bote de frente num escudo de energia impedindo que alcance quem foge atrás",
+            "stat": "str",
+            "ok": "Barrado seco pela guarda imóvel da bainha, sentiu a firmeza superior e recuou quieto.",
+            "ko": "O choque arrastou os pés dois passos atrás, mas segurou o posto sem ninguém sair ferido."
+          },
+          {
+            "t": "Enviar vibração grave e pacífica de mantra no sopro serenando o instinto assustado",
+            "stat": "spe",
+            "ok": "Ao som profundo feito sino de mosteiro, perdeu a braveza e sumiu calmo na floresta.",
+            "ko": "Gritos agudos em volta turvaram a onda sonora até afastarem primeiro os curiosos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm25",
+      "m": "scene",
+      "title": "Reanimar o povo com voo celeste de espadas: {a}",
+      "ladder": [
+        "pátio do poço serrano abatido pela seca",
+        "cais pesqueiro oprimido por cobranças",
+        "centro da feira sob sombra de má safra",
+        "largo do porto cheio de braços exaustos",
+        "cruzamento calado sob mando corrupto",
+        "rua sob a fortaleza inquieta com guerra",
+        "campo de socorro fora do governo",
+        "praça do portão revoltada com injustiça",
+        "avenida do sino travada por cortejos",
+        "grande avenida real lotada diante do paço"
+      ],
+      "scene": {
+        "setup": "Praça — {a}: ombros caídos de preocupação apagaram todo riso das ruas. Subir ao ar feito sobre nuvens exibindo talismãs de cinco cores e espadas voadoras abrirá os peitos aflitos devolvendo coragem de viver.",
+        "opts": [
+          {
+            "t": "Subir ao céu de manto esvoaçante encantando a todos com bailado de aço e chuva de flores",
+            "stat": "cha",
+            "ok": "Espadas no céu e flores coloridas de papel arrancaram vivas trovejantes reanimando a rua.",
+            "ko": "O vento forte jogou as pétalas de lado, mas riso largo e salto mortal ganharam aplausos."
+          },
+          {
+            "t": "Casar sem erro talismãs coloridos e rotas de espada gravando votos de paz em pleno céu",
+            "stat": "cra",
+            "ok": "Diante das letras claras de bonança no alto, velhos e crianças fizeram pedidos sorrindo.",
+            "ko": "Um papel queimou cedo no traço final e pediu um risco de luz da lâmina para fechar a letra."
+          },
+          {
+            "t": "Encerrar a exibição com fala vibrante consolando o suor do povo e condenando a injustiça",
+            "stat": "spe",
+            "ok": "As palavras francas desataram mágoas antigas, trazendo olhos marejados e palmas calorosas.",
+            "ko": "Guardas locais aproximaram-se desconfiados, pedindo fechar curto o voto e sumir nas nuvens."
+          }
+        ]
+      }
+    }
+  ]
+}

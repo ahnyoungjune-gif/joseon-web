@@ -1,0 +1,808 @@
+{
+  "job": "haenyeo",
+  "name": "Meertaucherin",
+  "chapters": [
+    "Junge Muschelsammlerin im Watt",
+    "Atemlehrling in flachen Untiefen",
+    "Jüngste Feuerhüterin am Steinherd",
+    "Jungtaucherin am Küstenriff",
+    "Gezeitenlesende Mitteltaucherin",
+    "Erfahrene Tiefenriff-Taucherin",
+    "Voraustaucherin der Floßfahrten",
+    "Vorsteherin der Hafentaucherinnenzunft",
+    "Berühmte Meistertaucherin der Südsee",
+    "Oberste Meistertaucherin des Königstributs"
+  ],
+  "templates": [
+    {
+      "id": "hn01",
+      "m": "scene",
+      "title": "Auftrieb an {a} abstimmen und Seile vertäuen",
+      "ladder": [
+        "einem kleinen Flaschenkürbis-Schwimmer",
+        "einer sonnengetrockneten runden Kürbisboje",
+        "einem Übungs-Kürbisschwimmer mit Hanfnetzbeutel",
+        "einem mit Kiefernharz gedichteten Mittelkürbis",
+        "einem robusten Schwimmer mit dicken Netzleinen",
+        "einem lackierten wasserdichten Profischwimmer",
+        "einem großen Tiefsee-Expeditionsschwimmer",
+        "einem mit rotem Tuch markierten Anführerkürbis",
+        "einem meergestählten Meister-Vollkürbisschwimmer",
+        "der Flaggschiff-Kürbisboje der Tribut-Haupttaucherin"
+      ],
+      "scene": {
+        "setup": "Vor dem Gang in die Brandung verlangt jede Naht und Leine an {a} genaue Prüfung. Löst sich ein Knoten im rauen Wellengang, könnte das schwere Fangnetz darunter geradewegs zum Meeresgrund sinken.",
+        "opts": [
+          {
+            "t": "Bienenwachs in trockene Schalennähte reiben und den Netzkragen doppelt festzurren",
+            "stat": "cra",
+            "ok": "Kein Tropfen drang ein und die Boje trug die Brust vom ersten bis zum letzten Tauchgang leicht über die Wellen.",
+            "ko": "Durch zu straffes Ziehen der Leine verengte sich die Netzöffnung und das Verstauen der Beute wurde umständlich."
+          },
+          {
+            "t": "Das erwartete Fanggewicht abschätzen und Schwimmhöhe sowie Leinenlänge passend einstellen",
+            "stat": "int",
+            "ok": "Selbst als das Netz schwerer wurde, lag der Schwimmer ruhig im Wasser und bremste beim Schwimmen kaum.",
+            "ko": "Eine zu lange Leine verfing sich bei jedem Tauchgang an den Knien, bis sie eingeholt und neu geknotet wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn02",
+      "m": "pact",
+      "title": "Seeohren aus Felsspalten an {a} lösen",
+      "ladder": [
+        "flachen Kiesbänken neben der Sandbank",
+        "bei Ebbe freiliegenden Küstenfelsen",
+        "tangreichen geschützten Innenbuchten",
+        "ruhigen Riffen vor der Hafeneinfahrt",
+        "einsamen schwarzen Tiefwasserbänken",
+        "strömungsumspülten Unterwasser-Kliffstufen",
+        "schattigen Inselriffen fernab der Fährrouten",
+        "Tiefseegräben mit eisigen Quellschloten",
+        "brandungsumtosten südlichsten Außenriffen",
+        "verborgenen Riffen im königlichen Tributsperrgebiet"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hn03",
+      "m": "scene",
+      "title": "Klinge schleifen und Griff an {a} umwickeln",
+      "ladder": [
+        "einem stumpfen kurzen Eisenstecher",
+        "einem alten geerbten Seeohren-Eisen",
+        "einem geschliffenen Anfänger-Hebeeisen",
+        "einer krummen Tangsichel-Hacke",
+        "einem Schmiedeeisen mit Handschlaufe",
+        "einem langen geschmiedeten Stahleisen",
+        "einem schweren Gusseisenheber für dicke Schalen",
+        "einem schnurumwickelten Profi-Hebewerkzeug",
+        "einem doppelschneidigen Meister-Hebeeisen",
+        "einer edlen königlichen Tribut-Seeohrenklinge"
+      ],
+      "scene": {
+        "setup": "Festsitzende Muscheln mit einem Ruck vom Fels zu lösen erfordert den exakten Schliff an {a}. Eine zu scharfe Schneide verletzt das Fleisch, während eine stumpfe Spitze die Schale nicht löst, bevor die Luft knapp wird.",
+        "opts": [
+          {
+            "t": "Einen feinen Wetzstein anfeuchten und eine runde Fase für kräftige Hebelwirkung schleifen",
+            "stat": "cra",
+            "ok": "Ein leichtes Einschieben brach den Saugdruck sauber und brachte makellose Spitzen-Seeohren.",
+            "ko": "Die zu dünn geschliffene Spitze bekam schon beim ersten Hebeln am harten Fels eine kleine Scharte."
+          },
+          {
+            "t": "Hanfschnur straff um den Schaft wickeln und eine feste Handschlaufe gegen Abrutschen flechten",
+            "stat": "tac",
+            "ok": "Selbst im klirrend kalten Wasser blieb der Griff bombenfest und übertrug volle Hebelkraft.",
+            "ko": "Ein harter Knoten scheuerte über den Handrücken und zwang an Land zum glatteren Neuwickeln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn04",
+      "m": "pact",
+      "title": "Dichte Algenfelder an {a} abernten",
+      "ladder": [
+        "knöcheltiefen Geröllbänken",
+        "sonnendurchfluteten seichten Sandbänken",
+        "grün wogenden Küstensteinfeldern",
+        "sanft umströmten Riffen östlich des Hafens",
+        "dunkel bewachsenen mittleren Unterwasserfelsen",
+        "dünungsumspülten breiten Außenbänken",
+        "Nordgewässern einer unbewohnten Floßlande-Insel",
+        "tiefen Grabengründen mit Kreuzströmungen",
+        "unberührten küstenfernen Tangwäldern",
+        "besten Stammgründen für Tribut-Wakame"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "hn05",
+      "m": "scene",
+      "title": "An {a} einen sicheren Einstieg ablesen",
+      "ladder": [
+        "reißender Flut zur Vollmond-Springtide",
+        "trägem Ebbstrom bei mondloser Nipptide",
+        "Kreuzströmungen durch drehenden Wind",
+        "enger Stromschnelle in schmaler Meerenge",
+        "trübem Küstenabfluss nach abziehendem Regen",
+        "Strudeln zwischen zwei kleinen Nachbarinseln",
+        "tückischem Grundsog unter spiegelglatter See",
+        "gespanntem Flutwasser kurz vor dem Stillwasser",
+        "steilen Doppelwellen durch kräftigen Südwind",
+        "der großen Tagundnachtgleiche-Springebbe"
+      ],
+      "scene": {
+        "setup": "Auf dem äußeren Felsvorsprung stehend mustern scharfe Blicke das Wogen von {a} tief unten. Ein vorschneller Sprung droht mit hartem Aufprall an zackigen Steinwänden oder Abdrift aufs offene Meer.",
+        "opts": [
+          {
+            "t": "Den sich lösenden Schaum und die Neigung des Tangs abpassen, um ruhige Taschen zu finden",
+            "stat": "int",
+            "ok": "Müheloses Hinabgleiten durch die ruhige Rinne erreichte das Zielriff und sparte wertvollen Atem.",
+            "ko": "Was ruhig schien, entpuppte sich als starker Sog nach draußen und kostete heftige Beinarbeit."
+          },
+          {
+            "t": "Gefährtinnen zuerst in die windgeschützte Bucht führen und den Abstand entlang des Riffs vergrößern",
+            "stat": "tac",
+            "ok": "Der geordnete Abstand verhinderte Zusammenstöße und ließ jede ihr Netz reichlich füllen.",
+            "ko": "Sich strikt an geschützte Winkel zu halten brachte magere Ausbeute und erzwang einen Platzwechsel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn06",
+      "m": "pact",
+      "title": "Turbanschnecken und Seegurken bei {a} sammeln",
+      "ladder": [
+        "Wellenbrecher-Felsenhaufen",
+        "kieselbedeckten geschützten Buchten",
+        "tangbehangenen inneren Uferfelsen",
+        "schattigen Meereshöhleneingängen",
+        "gemischten Sand- und Felsriffen",
+        "fünf Faden tiefen Felsrinnen",
+        "Riffgürteln um eine kleine Nebeninsel",
+        "kaltumströmten Unterwasserhügeln",
+        "rauen Zwillingsriffen vor der Küste",
+        "Tiefsee-Schatzbänken für Erfahrene"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hn07",
+      "m": "scene",
+      "title": "Glut in {a} entfachen und klamme Glieder wärmen",
+      "ladder": [
+        "einem niedrigen Strand-Steinfeuerkreis",
+        "einer einfachen Feuerstelle mit trockenem Kiefernholz",
+        "einer windgeschützten Halbmond-Feuergrube",
+        "einem gut belüfteten Ufer-Kohlenbeckenkreis",
+        "einer strohgedeckten Taucher-Wärmehütte",
+        "dem steinernen Hauptwärmekreis der Hafenzunft",
+        "einem weiten Feuerplatz neben dem Floßanleger",
+        "einer doppelwandigen Winter-Windschutzfeuerstelle",
+        "einer großen Hafenfeuerstelle für drei Dörfer",
+        "dem Stammfeuer-Pavillon der Königstribut-Truppe"
+      ],
+      "scene": {
+        "setup": "Mit blauen Lippen vom wiederholten Tauchen im Eiswasser drängen sich die Taucherinnen Schulter an Schulter in {a}. Rasch neue Körperwärme zu schöpfen ist lebenswichtig, bevor es mit dem Gezeitenwechsel wieder hinausgeht.",
+        "opts": [
+          {
+            "t": "Feuchtes Reisig meiden und trockene Scheite über Anzündholz zu einer ruhigen, langen Glut schichten",
+            "stat": "cra",
+            "ok": "Saubere Strahlungswärme breitete sich ohne beißenden Rauch aus und löste steife Finger in der Runde.",
+            "ko": "Feuchte Küstenkiefern-Zweige hüllten den Kreis in stechenden Rauch und trieben Tränen in die Augen."
+          },
+          {
+            "t": "Die jüngste Anfängerin und die ältesten Frauen zuerst auf die wärmsten Innenplätze an der Glut setzen",
+            "stat": "cha",
+            "ok": "Geteilte geröstete Süßkartoffeln weckten herzliches Lachen und stärkten den Bund in der Zunft.",
+            "ko": "Jeden warmen Platz abzutreten ließ die eigenen Waden beim nächsten Tauchgang steif und kühl."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn08",
+      "m": "pact",
+      "title": "Mit {a} zu fernen Tauchgründen rudern",
+      "ladder": [
+        "einem kleinen Zweiruder-Einbaum",
+        "einem Küstenfloß aus Tannenstämmen",
+        "einem Dorffloß für fünf Taucherinnen",
+        "einem Schilfsegelboot für Inselquerungen",
+        "einem mittleren Hochseefloß mit Wasserkrügen",
+        "einem großen Profifloß samt Feuerstelle",
+        "einem robusten Holzboot für raue Meerengen",
+        "dem Führungsboot einer Dreihafen-Tauchflotte",
+        "einem Flaggschiff-Floß für ferne Südinseln",
+        "einem von Behörden eskortierten Tributschiff"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn09",
+      "m": "scene",
+      "title": "Nach {a} den Sumbisori-Atemruf ausstoßen",
+      "ladder": [
+        "einem ersten Zwei-Faden-Grundtauchgang",
+        "einem Tiefgleiten durch rasche Untiefen",
+        "raschen Tauchgängen durch Felsspalten",
+        "dem Seetangschnitt in drei Faden Tiefe",
+        "einer Querung durch einen kalten Tiefseegraben",
+        "dem Aufstieg an einer Fünf-Faden-Felswand",
+        "dem Erkunden einer dunklen Meereshöhle",
+        "Grundsuche an Riffstufen in starker Strömung",
+        "Tiefmuschel-Ernte in sieben Klaftern Tiefe",
+        "Meistertauchgang bis an die Tiefengrenze"
+      ],
+      "scene": {
+        "setup": "Dem erdrückenden Brustdruck trotzend, taucht sie nach {a} endlich auf. Die bis zum Hals gestaute Luft muss sofort sauber herausströmen, bevor Schwindel einsetzt.",
+        "opts": [
+          {
+            "t": "Die Lippen spitzen und mit klarem Pfeifatem alte Luft restlos ausstoßen, bevor frischer Atem folgt",
+            "stat": "str",
+            "ok": "Ein heller Pfiff hallte über die Wellen und beruhigte den Puls rasch ohne jede Spur von Schwindel.",
+            "ko": "Hastiges Luftschnappen zog Meerwasser in die Kehle und löste am Kürbisfloß einen Hustenanfall aus."
+          },
+          {
+            "t": "Gier beiseitelegen und entspannt auf der Dünung treiben, bis der Herzschlag zwischen den Tauchgängen ruht",
+            "stat": "int",
+            "ok": "Ein gleichmäßiger Atemrhythmus erhielt frische Kraft und eine stetige Ernte bis zum Sonnenuntergang.",
+            "ko": "Beim Treibenlassen trug die Strömung das Floß weit an der markierten Riffmulde vorbei."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn10",
+      "m": "pact",
+      "title": "{a} für den Hof-Tribut dörren und zurichten",
+      "ladder": [
+        "in Lake gewaschene kleine Seeohren",
+        "pralle Frühlings-Riesenseeohren",
+        "gesäuberte mittelgroße Muschelstücke",
+        "im Kessel kurz blanchierte rötliche Seeohren",
+        "auf Bambusmatten halbgetrocknete Seeohren",
+        "in Meeresbrise gereifte goldene Trockenseeohren",
+        "nach Größe sortierte erstklassige Hafengaben",
+        "auf Bambusspießen gereihte Zehnerbündel",
+        "extragroße Seeohr-Bündel nach Amtsmaß",
+        "bernstein schimmernde königliche Edel-Seeohren"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hn11",
+      "m": "scene",
+      "title": "Eine in {a} verfangene Mittaucherin befreien",
+      "ladder": [
+        "langen treibenden Tangranken",
+        "zähen Seetang-Stängeln",
+        "treibenden Resten eines Fischernetzes",
+        "einer im Felsriss verkeilten Ankerleine",
+        "wirbelnden dichten Riementang-Feldern",
+        "einer verhedderten schweren Seilschlinge",
+        "einem Tangvorhang vor einer Meeresgrotte",
+        "einer eingestürzten Felsfalle am Grund",
+        "einem alten eisernen Ankerhaken am Riff",
+        "netzartigem Kiemengarn in einer Riffschlucht"
+      ],
+      "scene": {
+        "setup": "Eine Tauchpartnerin taucht nicht rechtzeitig auf. Beim Hinabtauchen zeigt sich ihr Knöchel fest in {a} verwickelt. Da beiden kaum noch Atem bleibt, zählt jeder Herzschlag.",
+        "opts": [
+          {
+            "t": "Die Fesseln mit dem Brecheisen durchtrennen und die Partnerin an den Armen kräftig nach oben stoßen",
+            "stat": "str",
+            "ok": "Ein einziger Hieb kappte die Schlinge und ließ beide sicher an die Luft emporschießen.",
+            "ko": "Die zähen Fasern hielten drei Hieben stand, sodass vor dem Auftauchen Salzwasser geschluckt wurde."
+          },
+          {
+            "t": "Ihren Blick fassen, um das Strampeln zu beruhigen, und die Schlinge sauber rückwärts vom Knöchel streifen",
+            "stat": "tac",
+            "ok": "Als die Panik wich, blieb der Atem ruhig und die Schlinge glitt ohne einen Kratzer ab.",
+            "ko": "Das fest zugezogene Seil trotzte bloßen Fingern, sodass zur Flucht der Fangbeutel gekappt werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn12",
+      "m": "pact",
+      "title": "Seeigelbestände rund um {a} ausdünnen",
+      "ladder": [
+        "flache Felsbänke vor dem Dorfstrand",
+        "die Ränder junger Wakame-Felder",
+        "ausbleichende Küstenfelsplatten",
+        "Violettigel-Bänke westlich des Hafens",
+        "Tangwurzeln zernagende Stachelnester",
+        "breite Grenzsteine mittlerer Gründe",
+        "Kurzstacheligel-Bänke südlich der Insel",
+        "Riffhänge nahe den Gemeinschaftsfeldern",
+        "den Meereswaldboden der Hauptgründe",
+        "Schutzgründe für königliche Wakame"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "hn13",
+      "m": "scene",
+      "title": "{a} im Flachwasser-Abtauchen unterweisen",
+      "ladder": [
+        "eine scheue fünfzehnjährige Anfängerin am Wasser",
+        "eine Nachbarstochter mit ihrem ersten Kürbisfloß",
+        "eine vom Ohrendruck verschreckte Jungtaucherin",
+        "eine Hafen-Novizin mit unbeholfenem Beinschlag",
+        "eine junge Unterrang-Taucherin mit hastigem Atem",
+        "eine eifrige Jungtaucherin auf tieferen Stufen",
+        "eine Mittelrang-Anwärterin beim Strömungslesen",
+        "eine talentierte Gasttaucherin der Nachbarbucht",
+        "eine für künftige Trupps erwählte Musterschülerin",
+        "die erwählte Nachfolgerin der Gildenvorsteherin"
+      ],
+      "scene": {
+        "setup": "Anspannung und Vorfreude mischen sich im Blick, als {a} dir am Riffrand folgt. Greift Gier schon zu Beginn um sich, droht lebenslange Gefahr, also haben die Grundlagen Vorrang.",
+        "opts": [
+          {
+            "t": "Schlucken für den Druckausgleich und sauberes Abknicken kopfüber zum Grund vormachen",
+            "stat": "spe",
+            "ok": "Klare Anleitung vertrieb die Angst, und sie tauchte stolz mit einer eigenen Grundmuschel auf.",
+            "ko": "Langes Erklären im Wind kühlte beide aus und verkürzte die Übung im flachen Wasser."
+          },
+          {
+            "t": "Sanft, aber bestimmt das eiserne Gesetz einprägen, rechtzeitig vor Atemnot aufzutauchen",
+            "stat": "cha",
+            "ok": "Sie nahm sich das Gebot von Leben vor Beute zu Herzen und wurde eine ruhige, verlässliche Partnerin.",
+            "ko": "Sanfte Worte luden zum Planschen ein, was mit Meerwasser in der Nase und einer Standpauke endete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn14",
+      "m": "pact",
+      "title": "Wilden Fels-Wakame zum Trocknen ausbreiten: {a}",
+      "ladder": [
+        "flache Steinmauern vor der Hütte",
+        "vom Seewind durchwehte Kieshöfe",
+        "gefegte flache Ufer-Felsplatten",
+        "sonnige Hügelhänge mit Schilfmatten",
+        "Bambus-Trockengestelle am Hafenplatz",
+        "süßwassergespülte Blauwakame-Bretter",
+        "sauber gelegte Markt-Wakame-Matten",
+        "glänzender erster Frühlings-Wakame",
+        "edler Stärkungs-Wakame für Wöchnerinnen",
+        "höchster Hof-Wakame für das Palastlazarett"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "hn15",
+      "m": "scene",
+      "title": "{a} trotzen und Riesenmuscheln unterm Sims lösen",
+      "ladder": [
+        "einer eiskalten Frühjahrs-Sprungschicht",
+        "einer sonnenlosen düsteren Unterwasserschlucht",
+        "einer eiskalten Süßwasserquelle am Meeresgrund",
+        "tiefen Felsschatten fast ohne Tageslicht",
+        "einer knochenkalten Tiefen-Kaltwasserblase",
+        "einem von Schwebstoffen getrübten Schluchtgrund",
+        "einer stockfinsteren Höhle mit starkem Tiefendruck",
+        "aufsteigender Tiefenkälte nach Monsunwechsel",
+        "einem kalten Klippengraben, den selbst Profis meiden",
+        "einer Tiefengrotte voller uralter Riesenmuscheln"
+      ],
+      "scene": {
+        "setup": "Jeder Beinschlag führt tiefer in die betäubende Kälte von {a}. Unten schimmert eine gewaltige Prachtmuschel unter dem Überhang, doch steife Muskeln machen langes Zögern gefährlich.",
+        "opts": [
+          {
+            "t": "Den tiefen Atem halten, pfeilschnell abtauchen und die Riesenmuschel mit einem Ruck lösen",
+            "stat": "str",
+            "ok": "Ehe die Kälte durch Mark und Bein drang, löste sich die schwere Beute und stieg mit kräftigem Stoß ans Licht.",
+            "ko": "Taube Finger rutschten vom Rand ab, schrammten nur die Schale und zwangen zum leeren Auftauchen."
+          },
+          {
+            "t": "Alleingang meiden, oben eine Späherin postieren und abwechselnd zu zweit zügig abtauchen",
+            "stat": "tac",
+            "ok": "Der erste Tauchgang markierte und lockerte das Scharnier, die Partnerin hob den Fang sauber.",
+            "ko": "Die Beinschläge beim Wechsel wirbelten Schlick auf und erzwangen Rückzug bis zur nächsten klaren Flut."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn16",
+      "m": "pact",
+      "title": "Fangpreise mit {a} aushandeln",
+      "ladder": [
+        "einer Korbträger-Händlerin aus dem Unterdorf",
+        "einem Stamm-Packhändler vom Fünftagemarkt",
+        "einer Fischhaus-Aufkäuferin am Hafensteg",
+        "einem Schreiber eines Kreisstadt-Handelshofs",
+        "einem Festland-Trockenfischgroßhändler per Frachtboot",
+        "einem Provinzmarkt-Großhändler für Meereswaren",
+        "einem Schiffsmakler der südlichen Häfen",
+        "einem Oberfaktor der lizenzierten Hanyang-Läden",
+        "einem Dongnae-Großkaufmann für Waegwan-Waren",
+        "einem Hauptstadt-Flusskaufmann für Reichstribut"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn17",
+      "m": "scene",
+      "title": "Vor Böen alle Taucherinnen bei Sichtung von {a} an Land rufen",
+      "ladder": [
+        "dunkelroten Gewittertürmen am fernen Horizont",
+        "tief fliegenden Möwenschwärmen auf Landkurs",
+        "schwerer Dünung auf windstiller See",
+        "plötzlich feuchtsalzigem Südostwind",
+        "fernen Schaumkronen, die rückwärts kippen",
+        "einer dichten Wolkenkappe über dem Inselgipfel",
+        "jäh zu Blei-Indigo dunkler werdendem Wasser",
+        "irren Strömungen, die das Floß-Ankertau straffen",
+        "einer schwarzen Böenwand am halben Himmel",
+        "unheimlichem Dröhnen in den Küstenhöhlen"
+      ],
+      "scene": {
+        "setup": "Mitten in einer reichen Ernte zeigen sich draußen Vorzeichen von {a}. Wer zögert, um Netze noch ganz zu füllen, riskiert abgeschnitten zu werden, sobald Sturmböen die Küste treffen.",
+        "opts": [
+          {
+            "t": "Dem geschulten Wettergespür trauen und sofort mit der Pfeife alle an Land rufen",
+            "stat": "int",
+            "ok": "Kaum erreichte die Letzte das Ufer, brach eine heftige Böe los und alle blieben unverletzt.",
+            "ko": "Als die Böe weit an der Bucht vorbeizog, murrten einige über den frühen Ausstieg."
+          },
+          {
+            "t": "Zögernde ruhig überzeugen und die äußersten Schwimmerinnen zuerst für geordnete Rückkehr aufs Floß holen",
+            "stat": "spe",
+            "ok": "Ruhiges Zureden einte jedes Ruder und brachte das Floß sicher hinter den Wellenbrecher.",
+            "ko": "Das Überreden zweier Dickköpfe verzögerte die Abfahrt, bis Brecher alle vor dem Ankern durchnässten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn18",
+      "m": "pact",
+      "title": "Gesperrte Gilden-Schonzone pflegen: {a}",
+      "ladder": [
+        "Bachmündung mit junger Muschelbrut",
+        "inneres Hafen-Aufzuchtriff zur Laichzeit",
+        "Frühjahrs-Marksteinbänke für Tangsporen",
+        "per Dorfpakt geschonte Küstenwasser",
+        "Schutzbuchten im Inselschatten",
+        "Laichriffgürtel dreier Weiler",
+        "gegen Raubbau gesperrte Tiefenbänke",
+        "sich nach Taifun erholende Tangwälder",
+        "erstklassige Brutbänke unter Aufsicht der Obertaucherin",
+        "dauerhaft geschützte Tributgewässer des Königshauses"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn19",
+      "m": "scene",
+      "title": "Für volle Netze und sichere Heimkehr {a} darbringen",
+      "ladder": [
+        "eine Schale reinen Quellwassers auf einer Küstenklippe",
+        "gedämpften Reis und Würzgemüse am Meerschrein-Altar",
+        "gedämpfte Reiskuchen-Stufen für die Windgöttin im zweiten Mond",
+        "Ritualwein unter dem fünffarbig geschmückten Dorfbaum",
+        "den gemeinsamen Opfertisch der Hafengilde für den Drachenkönig",
+        "ein Segensmahl zum Stapellauf eines neuen Holzfloßes",
+        "klaren Reiswein und Früchte zum ersten Tauchgang der Saison",
+        "ein inselweites Frühlingsfest zu Ehren der Windgöttin",
+        "ein gemeinsames Meeresgeist-Fest von neun Südsee-Häfen",
+        "ein großes Drachenkönig-Ritual für Frieden und Fülle im Beisein des Vogts"
+      ],
+      "scene": {
+        "setup": "Da jeder Tauchgang das Leben ungestümen Wassern anvertraut, blicken alle ehrfürchtig auf {a} und falten die Hände. Dieses Ritual bringt den Meeresgeistern Hingabe dar und verbindet alle Taucherinnen in gegenseitiger Fürsorge.",
+        "opts": [
+          {
+            "t": "Für vergangene sichere Heimkehr danken und herzliche Gelübde tauschen, einander an jedem Riff zu schützen",
+            "stat": "cha",
+            "ok": "Selbst einst ferne Nachbarinnen ergriffen herzlich die Hände und schweißten die Tauchcrew zu fester Einheit zusammen.",
+            "ko": "Lange Gebete bei steifen Seeböen löschten die Altarkerzen immer wieder und hielten die Helfer auf Trab."
+          },
+          {
+            "t": "Die Opferspeisen gleichmäßig an alleinstehende Dorfälteste und die Haushalte junger Taucherinnen verteilen",
+            "stat": "biz",
+            "ok": "Dankbare Dorfbewohner feuerten die Gilde an und hüteten gern die Kinder der Taucherinnen, sobald die Flöße ausliefen.",
+            "ko": "Durch die großzügigen Anteile fürs Dorf fiel der Proviant an Bord des Tauchfloßes spürbar knapp aus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn20",
+      "m": "pact",
+      "title": "Sorgsam {a} spülen und in der Sonne zu Agar bleichen",
+      "ladder": [
+        "einen Korb vom Sand befreiter roter Gelidium-Algen",
+        "dreimal in Süßwasser gespülte frische Agaralgen",
+        "im Steinmörser von winzigen Schalen befreite Algenhaufen",
+        "sonnengebleichte elfenbeinfarbene trockene Agarwedel",
+        "im Tau gewendete erstklassige weiße Agarbündel",
+        "fest verschnürte Säcke für den Marktversand",
+        "im Kessel gekochte feste Agar-Geleeblöcke",
+        "frostgehärtete durchscheinende Agarstreifen",
+        "von Apothekern und Palastköchen begehrten weißen Agar erster Güte",
+        "kristallklaren Spitzen-Agar für den königlichen Tribut"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hn21",
+      "m": "scene",
+      "title": "Nähte flicken und Bänder für {a} verstärken",
+      "ladder": [
+        "ein ausgefranstes Baumwoll-Kopftuch",
+        "an den Knien geflickte Hanf-Tauchhosen",
+        "eine von Salzböen gegerbte Hüftschärpe",
+        "eine dicke ungebleichte Baumwoll-Tauchjacke mit geplatzten Nähten",
+        "ein eng um die Stirn gebundenes Tauchtuch",
+        "einen gefütterten Winterumhang gegen Küstenwinde",
+        "doppellagige Baumwoll-Tauchkleidung gegen Seepocken-Kratzer",
+        "ein frisch gefärbtes Arbeitsgewand für erfahrene Taucherinnen",
+        "schwer gewebte Baumwollkleidung für Fahrten zu äußeren Inseln",
+        "zeremonielle Tauchtracht für königliche Tributvorführungen"
+      ],
+      "scene": {
+        "setup": "Gezeichnet von beißendem Salz und scharfen Seepocken fransen alte Fäden am Saum aus und lassen {a} weiter aufreißen. Loser Stoff flattert unter Wasser, bremst jeden Schwimmzug und verfängt sich gefährlich an Felszacken.",
+        "opts": [
+          {
+            "t": "Starkes Baumwollgarn doppelt nehmen und stark beanspruchte Schulter- sowie Seitennähte im engen Steppstich vernähen",
+            "stat": "cra",
+            "ok": "Selbst beim Zwängen durch zerklüftete Felsspalten löste sich kein einziger Faden, und alles saß straff und eng.",
+            "ko": "Zu dicke Flicken sogen sich schwer mit Meerwasser voll und ließen die Schulterzüge träge werden."
+          },
+          {
+            "t": "Stoffreste aufbewahren, um auch den jüngeren Taucherinnen neue Tücher und Handgelenkschützer zu nähen",
+            "stat": "cha",
+            "ok": "Gerührte Neulinge stapelten vor der Morgendämmerung der nächsten Flut bergehoch Feuerholz neben der Wärmefeuerstelle.",
+            "ko": "Da die Ausrüstung der Jüngeren Vorrang hatte, brannte die Lampe leer, sodass der eigene Saum bis zum Morgen warten musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn22",
+      "m": "pact",
+      "title": "Versteckte Kraken aufspüren und aus {a} ziehen",
+      "ladder": [
+        "mit leeren Turbanschneckenhäusern übersäten Sandbänken",
+        "kieselgesäumten Löchern unter Uferfelsen",
+        "mit Krabbenschalen bedeckten Riffhöhlen",
+        "tiefen Steinhöhlen im Schatten des Tangs",
+        "Felsspalt-Verstecken in drei Faden Tiefe",
+        "Felshöhlungen neben reißenden Meerengen",
+        "küstenfernen Felsgrotten voller kräftiger Riffkraken",
+        "versunkenen Felsbänken vor unbewohnten Ankerinseln",
+        "tiefen Steingrotten mit unterarmdicken Riesenkraken",
+        "verborgenen Grotten voller begehrter Opfer-Königskraken"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn23",
+      "m": "scene",
+      "title": "Einen Riffgrenzstreit um {a} schlichten",
+      "ladder": [
+        "ein kleines Mittelriff zwischen zwei Dörfern",
+        "ein nur bei tiefer Ebbe erreichbares Sandbank-Felsfeld",
+        "eine neu von Tang bewachsene Felsbank in der Rinnenmitte",
+        "einen verlagerten Rinnenrand vor dem Hafenpier",
+        "ein Meerengen-Riff gegenüber einem Nachbar-Inseldorf",
+        "Tauchgründe, deren Grenzsteine Sturmwellen fortspülten",
+        "ein reiches Außenriff, an dem sich Boote dreier Gemeinden treffen",
+        "erstklassige Bänke im Visier gieriger Festland-Schiffsmakler",
+        "goldene Tanggründe über den Grenzen zweier Kreise",
+        "die Hauptgrenzlinie der größten Riffgründe der Südsee"
+      ],
+      "scene": {
+        "setup": "Zur Haupternte stehen sich verfeindete Hafencrews rund um {a} Nase an Nase gegenüber und beanspruchen lautstark alleinige Rechte. Schlagen die Gemüter in Handgreiflichkeiten um, sperrt der Vogt beiden Dörfern das Meer.",
+        "opts": [
+          {
+            "t": "Althergebrachte Berggipfel-Peillinien und alte Gildenurkunden anführen, um die rechtmäßige Grenze ruhig nachzuzeichnen",
+            "stat": "spe",
+            "ok": "Unwiderlegbare Landmarken und verbrieftes Brauchtum überzeugten beide Seiten, sodass alle friedlich abzogen.",
+            "ko": "Da eine alte Orientierungskiefer gefällt worden war, zog sich die Einigung auf eine neue Peillinie in die Länge."
+          },
+          {
+            "t": "Abwechselnde Nutzung der Überlappung bei ungeraden und geraden Gezeiten sowie gemeinsame Brutpflege vorschlagen",
+            "stat": "biz",
+            "ok": "Ein gemeinsames Abkommen beendete die Fehde und steigerte die Erträge beider Nachbarhäfen.",
+            "ko": "Starrköpfe daheim murrten über zu viel Nachgeben, bis geduldige Abendgespräche sie umstimmten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn24",
+      "m": "pact",
+      "title": "Als Windschutz aus Strandsteinen {a} neu aufbauen",
+      "ladder": [
+        "von Wellen eingestürzte Eck-Geröllmauern",
+        "lückendurchsetzte niedrige Küstensteinzäune",
+        "doppelte Basaltmauern zum Schutz des Umkleideunterstands",
+        "die östliche Hafenmauer gegen beißenden Flugsand",
+        "geschwungene Steinwälle rund um den Feuerholzschuppen",
+        "schwere Steinböschungen gegen Sturmfluten",
+        "windgeschützte Steinkais zum Vertäuen der Holzflöße",
+        "lange Seesteinmauern rund um den gemeinsamen Trockenplatz",
+        "starke Umfassungsmauern zum Schutz der Tauchergildenhalle",
+        "schützende Steinwälle rund um das königliche Tributlager"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn25",
+      "m": "scene",
+      "title": "Erträge prüfen und {a} versiegeln",
+      "ladder": [
+        "Frühlings-Meeresfrüchtepakete für den Kreisvogt",
+        "Trockentangballen als Zusatzration für die Marinegarnison",
+        "handverlesene Abalone-Kisten für das Amt des Inselgouverneurs",
+        "erstklassige Trockenseegurken-Bündel für den Provinztribut",
+        "erlesene Trockenabalone-Truhen für das Königliche Küchenamt",
+        "makellose Riesen-Trockenabalone-Kästen für Ahnenschrein-Riten",
+        "seltene Meeresdelikatessen-Schalen für Gesandtenbankette",
+        "besondere Meeresfrüchte-Schatullen zum Geburtstag der Königinmutter",
+        "höchste Tributtruhen für die königliche Tafel direkt im Palast",
+        "die von der besten Provinztaucherin versiegelte Reichstribut-Truhe"
+      ],
+      "scene": {
+        "setup": "Nur die feinsten Stücke aus dem hart erkämpften Fang der Schwestern werden ausgewählt, um sie in {a} zu verpacken. Schon eine einzige feuchte Stelle oder abgesplitterte Kante darunter könnte dem gesamten Hafen amtlichen Tadel einbringen.",
+        "opts": [
+          {
+            "t": "Jedes Stück wiegen, auf Glanz prüfen und trockene Kiefernnadeln sowie Maulbeerpapier gegen Feuchtigkeit schichten",
+            "stat": "cra",
+            "ok": "Selbst am Ende der Hauptstadtstraße blieben frisches Aroma und Glanz erhalten, was reiche Belohnung einbrachte.",
+            "ko": "Strenge Auslese ließ die Truhe unvollzählig bleiben, sodass eine weitere Gezeit draußen am Riff nötig war."
+          },
+          {
+            "t": "Bücher und amtliche Quoten vor dem prüfenden Schreiber offen abgleichen, um unrechtmäßige Zusatzforderungen abzuwehren",
+            "stat": "biz",
+            "ok": "Makellose Bücher und Spitzenqualität ließen dem Schreiber keinen Raum für Kleinlichkeit und sicherten den gerechten Anteil der Taucherinnen.",
+            "ko": "Vom entschiedenen Gegenwind gekränkt, bestand ein kleinlicher Schreiber darauf, die äußeren Schnüre zweimal neu zu binden."
+          }
+        ]
+      }
+    }
+  ]
+}

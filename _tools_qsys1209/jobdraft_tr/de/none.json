@@ -1,0 +1,1018 @@
+{
+  "job": "none",
+  "name": "Ungelernt",
+  "chapters": [
+    "Mittelloser Gassen-Kostgänger",
+    "Laufbursche für Kleinkram",
+    "Marktplatz-Laufbursche",
+    "Vertrauter Nachbarschaftsbote",
+    "Wegweiser an der Fähre",
+    "Bestens vernetzter Kreishelfer",
+    "Stammbote der Sechs Hofgilden",
+    "Vertrauensbote der Adelshäuser",
+    "Alleskönner der Hauptstadt",
+    "Bester Universalhelfer der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "no01",
+      "m": "scene",
+      "title": "Flinker Botengang ohne Fehler: {a}",
+      "ladder": [
+        "Abendgruß der Nachbarin",
+        "Zechschuld-Mahnung der Schenkenwirtin",
+        "Mündliche Preisabrede des Reishändlers",
+        "Hochzeitstermin-Zettel der Verwandtschaft im Unterdorf",
+        "Abfahrtsmeldung des Hafenmaklers",
+        "Dringender Wechselbrief eines reichen Gutsherrn",
+        "Geheimer Preiszettel eines Gildengroßhändlers",
+        "Förmlicher Grußbrief eines Hofministers",
+        "Eildepesche eines südlichen Handelsvorstehers",
+        "Landesrundschreiben der Hausierergilde aller Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Botengang — {a}: Auch ohne erlerntes Handwerk sichern zwei gesunde Beine diesen Auftrag. Wer unterwegs Worte hinzudichtet oder das Tor verwechselt, verspielt jedes Vertrauen, also gilt selbst im vollen Lauf höchste Konzentration.",
+        "opts": [
+          {
+            "t": "Mit sicherem Gespür für Gassen und Schleichwege doppelt so flink querfeldein sprinten",
+            "stat": "tac",
+            "ok": "Die Ankunft weit vor Sonnenuntergang brachte warmes Lob und zwei zusätzliche Kupfermünzen ein.",
+            "ko": "Die vermeintliche Abkürzung endete vor einer blinden Lehmmauer und kostete auf dem Rückweg nur unnötig Schweiß."
+          },
+          {
+            "t": "Jeden Kernpunkt der Botschaft an den Fingergliedern abzählen und zehnmal leise vor sich hin sprechen",
+            "stat": "int",
+            "ok": "Keine einzige Silbe wich ab, sodass beide Seiten staunten, wie scharf dieses Gedächtnis ohne Buchgelehrsamkeit arbeitet.",
+            "ko": "Abschweifende Gedanken im Lauf verdrehten eine Zahl und erzwangen einen erschöpfenden Hin- und Rückweg zur Nachfrage."
+          },
+          {
+            "t": "Strenge Torwächter mit höflicher Verbeugung und gewinnendem Lächeln bis zum Innenhof umstimmen",
+            "stat": "cha",
+            "ok": "Selbst der mürrischste Pförtner trat lächelnd beiseite, was die persönliche Übergabe samt Dankesgabe ermöglichte.",
+            "ko": "Zaudern am Tor führte zur Übergabe an einen nachlässigen Knecht und drückte prompt den Botenlohn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no02",
+      "m": "scene",
+      "title": "Abkürzung an der Weggabelung weisen gegen kleines Trinkgeld: {a}",
+      "ladder": [
+        "Ortsfremder Landhausierer",
+        "Verwandte suchende Großmutter aus der Fremde",
+        "Zur Staatsprüfung reisender Landgelehrter",
+        "Zum Bergtempel pilgernde betagte Dame",
+        "Heilkräuter suchender auswärtiger Heilkundiger",
+        "Ortsunkundiger neu ernannter Amtsdiener",
+        "Hauptstadtgilden suchender Handelsvorsteher aus der Provinz",
+        "Berühmte Gipfel bereisender königlicher Sippenherr",
+        "Königliche Weisung tragende Gesandtschaft eines Hofinspektors",
+        "Nach Postrouten fragender Dolmetscher einer Gesandtschaft"
+      ],
+      "scene": {
+        "setup": "Weggabelung — {a}: An einer kaum beschilderten Kreuzung steht das Gepäck im Staub, während ratloses Seufzen die Weiterreise bremst. Wer jeden Schleichweg im Viertel kennt und den Umweg erspart, verdient sich mühelos eine warme Reissuppe.",
+        "opts": [
+          {
+            "t": "Mit einem Zweig Bachläufe und Dorfbäume in den Sand zeichnen und die Route anschaulich erklären",
+            "stat": "spe",
+            "ok": "Die glasklare Erklärung hellte besorgte Mienen auf und brachte eine stattliche Handvoll Reisemünzen ein.",
+            "ko": "Wildes Fuchteln mit Händen und Füßen stiftete nur noch mehr Verwirrung, sodass kopfschüttelnd weitergezogen wurde."
+          },
+          {
+            "t": "Bis über den steilen Bergpass persönlich vorausgehen und dabei ein leichtes Bündel abnehmen",
+            "stat": "str",
+            "ok": "Bequem an der Passschenke angelangt, spendierte der dankbare Gast großzügig ein gemeinsames Mittagsmahl.",
+            "ko": "Auf nüchternen Magen gaben vorauslaufend die Knie nach, sodass am Ende sogar der Gast stützen musste."
+          },
+          {
+            "t": "Vor Gerüchten über Bergräuber und Hochwasser warnen und rechtzeitig einen sicheren Umweg empfehlen",
+            "stat": "tac",
+            "ok": "Dankbar für die Rettung vor großem Ungemach gab es reichen Lohn samt fester Zusage für die Rückreise.",
+            "ko": "Veraltetes Gerede leitete die Gruppe trotz intakter Brücke unnötig auf einen weiten Umweg."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no03",
+      "m": "scene",
+      "title": "Frisches Quellwasser vor Morgengrauen schöpfen und einfüllen: {a}",
+      "ladder": [
+        "Küchenschüssel eines alleinstehenden Greises",
+        "Dämpftopf-Krug der Reiskuchenstube in der Gasse",
+        "Großer Salzlakenbottich der Tofuküche im Unterdorf",
+        "Gusseiserner Suppenkessel der Straßenschenke",
+        "Waschschalen und Wasserkrug im Innenhof eines reichen Hauses",
+        "Speisesaal-Wasserfass der konfuzianischen Kreisakademie",
+        "Sauberes Färbebecken eines Seidenladens der Sechs Hofgilden",
+        "Quellwasserkanne im Teezimmer eines Hofministers",
+        "Gartenteich und Küchenkrug eines mächtigen Adelshauses",
+        "Eigene Heilquell-Lieferkrüge für zehn vornehme Hauptstadthäuser"
+      ],
+      "scene": {
+        "setup": "Morgendlicher Wasserdienst — {a}: Wer vor allen anderen aufsteht und zur klarsten Quelle eilt, füllt das Gefäß bis zum Rand. Allein durch Fleiß fließt beständige Arbeit, solange das frische Erstwasser ankommt, bevor sich am Brunnen eine Schlange bildet.",
+        "opts": [
+          {
+            "t": "Die Tragstange sauber auf beiden Schultern ausbalancieren und mit kurzen Schritten keinen Tropfen verschütten",
+            "stat": "str",
+            "ok": "Ohne Saum oder Hofpflaster zu benetzen stieg der Pegel randvoll, was den Hausherrn hochzufrieden stimmte.",
+            "ko": "Ein Stolpern an der Türschwelle schüttete den halben Eimer in den Hof und erzwang einen weiteren Gang in eisiger Luft."
+          },
+          {
+            "t": "Den Schöpfeimer flach über den Wasserspiegel neigen, damit kein Bodensatz vom Quellgrund aufwirbelt",
+            "stat": "cra",
+            "ok": "Kristallklares Wasser ohne jedes Stäubchen begeisterte so sehr, dass ein fester Dauerauftrag vereinbart wurde.",
+            "ko": "Zu tiefes Eintauchen wirbelte feinen Grundsand auf, der sich erst wieder mühsam setzen musste."
+          },
+          {
+            "t": "Die Reihenfolge des morgendlichen Anfeuerns beachten und zuerst jene Küchen beliefern, deren Herd gleich brennt",
+            "stat": "biz",
+            "ok": "Jede wartende Küche erhielt rechtzeitig Wasser, sodass in einem einzigen Rundgang drei Häuserlöhne zusammenkamen.",
+            "ko": "Ein Langschläferhaus zuerst anzusteuern ließ den Boten vor verschlossenem Tor warten und verzögerte eilige Lieferungen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no04",
+      "m": "scene",
+      "title": "Bei plötzlichem Platzregen Regenzeug und Ölschirm beschaffen: {a}",
+      "ladder": [
+        "Unter einer Marktplane festsitzende Frau",
+        "Im Fährpavillon vom Regen überraschter Gelehrter",
+        "In der Dorfschule feststeckende Schulkinder",
+        "Vor dem Amtstor mit einer Eingabe wartender Dorfältester",
+        "Um seine Seidenbündel bangender Hausierer",
+        "Frisch vom Ausflugsboot gestiegene Müßiggänger",
+        "Unter dem Vordach der Hofgilden gefangener Hausverwalter",
+        "Vor dem Aussteigen aus der Sänfte zögernde edle Hausherrin",
+        "Vom Wolkenbruch überraschter Schreiber des Königlichen Sekretariats",
+        "Auf offener Straße vom Schauer getroffener Hauptstadt-Adelszug"
+      ],
+      "scene": {
+        "setup": "Wolkenbruch — {a}: Aus heiterem Himmel bricht dichter Starkregen los und hält die Wartenden hilflos unter dem Traufdach fest. Wer jetzt blitzschnell zum Strohflechter und Papierladen spurtet, um Strohmäntel, Binsenhüte und Ölpapierschirme zu holen, bestimmt den Botenlohn selbst.",
+        "opts": [
+          {
+            "t": "Heranziehende Regenwolken frühzeitig deuten und vorab günstige Strohmäntel samt Binsenhüten auf Borg holen",
+            "stat": "biz",
+            "ok": "Kaum fielen die ersten Tropfen, lagen die Regensachen bereit und brachten dankbar den doppelten Kaufpreis ein.",
+            "ko": "Die Wolken zogen trocken weiter, sodass das Abbezahlen der auf Borg geholten Hüte bitteren Schweiß kostete."
+          },
+          {
+            "t": "Ohne Rücksicht auf durchnässte eigene Kleider durch den Guss sprinten und trockene Ölpapierschirme unter dem Gewand bergen",
+            "stat": "str",
+            "ok": "Selbst klatschnass wie eine Maus, doch die Schirme staubtrocken bewahrt zu haben brachte extra Münzen für warmen Reiswein.",
+            "ko": "Ein Ausrutscher im Schlamm verbog die Bambusstreben des Papierschirms und ließ kaum die Auslagen übrig."
+          },
+          {
+            "t": "Stand und Kleidung auf einen Blick abschätzen, Adligen feine Ölschirme und Händlern robuste Strohmäntel anbieten",
+            "stat": "tac",
+            "ok": "Scharfes Gespür für Würde wie Nutzen beeindruckte tief und machte den Namen als Stammbote unvergesslich.",
+            "ko": "Einem stolzen Edelmann einen groben Strohmantel hinzuhalten brachte nur scharfen Tadel wegen Unhöflichkeit ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no05",
+      "m": "scene",
+      "title": "Am Markttag lautstark Laufkundschaft herbeirufen: {a}",
+      "ladder": [
+        "Scherengeklapper des Malzzuckerverkäufers am Gasseneingang",
+        "Handgemachter Tofustand einer Großmutter in der Marktecke",
+        "Frischer Makrelenkorb am Ende der Fischgasse",
+        "Baumwollreste-Ausverkauf vor dem Tuchladen",
+        "Versteigerungshof für neues Steingut",
+        "Direktstand für frische Heilkräuter am Tor des Kräutermarkts",
+        "Neu eröffnete Reissuppenschenke unter der Gwangtong-Brücke",
+        "Neuer Seidenband-Laden in der Jongno-Marktgasse",
+        "Großes Handelshaus für Regionalwaren vor dem Südtor",
+        "Hauptstand des großen Jahrmarkts der Hausierer aller Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Marktruf — {a}: Die Ware ist erstklassig, doch der schüchterne Besitzer wartet vergeblich auf Käufer und bittet um kräftiges Anpreisen. Auch ohne eigenes Startkapital fällt bei herzhaftem Wortwitz und lustigen Gesten ein satter Anteil vom Umsatz ab.",
+        "opts": [
+          {
+            "t": "Gewitztes Warenlob in einen schwungvollen Marktgesang kleiden, der alle Vorbeigehenden fesselt",
+            "stat": "spe",
+            "ok": "Vom Lied angelockt strömten Scharen herbei, und im Handumdrehen zeigten sämtliche Körbe den leeren Boden.",
+            "ko": "Bloßes Brüllen ohne Takt machte die Kehle heiser und trieb Passanten wegen des Krachs eher in die Flucht."
+          },
+          {
+            "t": "Neugierige Blicke von Frauen und Alten auffangen und gutgelaunt ein kleines Kosthäppchen reichen",
+            "stat": "cha",
+            "ok": "Warmes Lächeln und leckere Kostprobe öffneten die Herzen, sodass statt eines Bündels gleich zwei gekauft wurden.",
+            "ko": "Einen eiligen Edelmann unbedacht am Ärmel zu zupfen erntete nur ein barsches Donnerwetter und betretenen Rückzug."
+          },
+          {
+            "t": "Windrichtung und Laufstrom prüfen und an der sichtbarsten Ecke rufen, ohne Nachbarstände zu bedrängen",
+            "stat": "tac",
+            "ok": "Ohne jeden Streit mit Nachbarhändlern strömte die Laufkundschaft gezielt herbei, wofür der Besitzer den Daumen hob.",
+            "ko": "Zu dicht vor den Nachbarladen zu treten brachte eine blamable Vertreibung mit dem Kehrbesen ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no06",
+      "m": "scene",
+      "title": "In allen Gassen herumfragen und Ausreißer wohlbehalten heimbringen: {a}",
+      "ladder": [
+        "Gefleckter gelber Hund der Großmutter von gegenüber",
+        "Fleißige Legehenne eines Gassenkindes",
+        "Von der Leine gerissenes Ferkel des Mühlenhofs",
+        "Aus dem Stall entlaufenes Kalb eines Bauern im Unterdorf",
+        "Geliebtes weißes Kaninchen eines reichen Jungjunkers",
+        "Halfterloses Pony aus dem Schenkenstall",
+        "Sprechender Papagei aus dem Haus eines Kreisbeamten",
+        "Abgerichteter Jagdfalke eines Militärwürdenträgers",
+        "Gehüteter zottiger Hofhund einer vornehmen Altmeisterin",
+        "Aus dem Garten eines Königssippenherrn verschwundener weißer Hirsch"
+      ],
+      "scene": {
+        "setup": "Suchauftrag — {a}: Durch eine Zaunlücke ist der Ausreißer entschlüpft und lässt das ganze Haus vor Sorge keinen Bissen anrühren. Ohne Jagdkunst oder Kampftechnik helfen nun weite Verbindungen zu Gassenkindern und Bettlern samt scharfem Blick auf jede Spur.",
+        "opts": [
+          {
+            "t": "Spielenden Kindern in jeder Gasse eine Stange Malzzucker versprechen und sämtliche Sichtungen zusammentragen",
+            "stat": "cha",
+            "ok": "Die ausgeschwärmten Kinder meldeten rasch ein Versteck im Uferschilf, sodass der Ausreißer sofort gefunden war.",
+            "ko": "Übermütige Kinder zeigten zum Spaß auf den falschen Hügel und bescherten vergebliche Wege bis zur Dämmerung."
+          },
+          {
+            "t": "Pfotenabdrücke im Schlamm, Futterkrümel und geknickte Halme ruhig verfolgen, um die Fluchtroute zu erschließen",
+            "stat": "int",
+            "ok": "Dem Futtergeruch unter einen Hinterhofschuppen folgend ließ sich das Tier völlig unverletzt auf den Arm nehmen.",
+            "ko": "Die Spur eines ähnlichen Tieres führte direkt vor einen bissigen fremden Hofhund, der ins Hosenbein schnappte."
+          },
+          {
+            "t": "Lieblingsfutter auf die flache Hand legen und geduckt mit sanfter Stimme locken, damit keine Panik ausbricht",
+            "stat": "tac",
+            "ok": "Die Scheu verflog von selbst, und das Tier schmiegte sich unversehrt zur glücklichen Heimkehr in die Arme.",
+            "ko": "Ein hastiger Griff schreckte den Ausreißer über eine Mauer und erzwang eine atemlose Jagd durch die Gassen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no07",
+      "m": "scene",
+      "title": "Mit vorangetragener Laterne sicher durch dunkle Wege geleiten: {a}",
+      "ladder": [
+        "Von später Näharbeit heimkehrende Witwe aus dem Unterdorf",
+        "Nach dem Abendunterricht heimgehender kleiner Klosterschüler",
+        "Nach Marktschluss allein wandernde betagte Frau",
+        "Aus der Kräuterapotheke heimkehrende schwächliche junge Ehefrau",
+        "Vom Reiswein schwankender Landgelehrter",
+        "Soeben vom späten Fährboot gestiegener fremder Seidenhändler",
+        "Auf dem Heimweg vom Elternbesuch in Dunkelheit geratene reiche Tochter",
+        "Von einer späten Dichtrunde heimkehrender Akademiegelahrter",
+        "Nach spätem Höflichkeitsbesuch heimkehrende betagte Hausdame",
+        "Kurz vor der Sperrstunde heimwärts eilendes Gefolge eines Ministers"
+      ],
+      "scene": {
+        "setup": "Laternengeleit — {a}: Wolken verdecken den Mond in stockfinsterer Dunkelheit, sodass vor düsterem Pass und verwinkelter Gasse jeder Schritt stockt. Wer ohne Kampfkunst eine Ölpapierlaterne hochhält und freundlich plaudernd vorausgeht, verdient soliden Begleitlohn.",
+        "opts": [
+          {
+            "t": "Bei jedem Stein und jeder Pfütze einen Schritt voraus die Laterne senken und den Tritt hell ausleuchten",
+            "stat": "tac",
+            "ok": "Ohne einen einzigen Schmutzfleck auf den Strümpfen bis vors Tor geleitet, gab es herzlichen Dank und reichen Lohn.",
+            "ko": "Nur den eigenen Tritt auszuleuchten ließ den nachfolgenden Gast mitten in den Matsch treten."
+          },
+          {
+            "t": "Mit gemütlichen alten Dorfgeschichten und heiteren Scherzen die Furcht vertreiben und den Schritt anpassen",
+            "stat": "spe",
+            "ok": "Unter Lachen verflog die Angst vor dem dunklen Weg im Nu, und am Tor wartete obendrein eine Schale heißer Tee.",
+            "ko": "Taktlos eine Gespenstergeschichte anzuschneiden ließ den erschrockenen Gast aufschreien und in die Knie sinken."
+          },
+          {
+            "t": "Bei streunenden Hunden oder Betrunkenen kräftig räuspern und laut so tun, als grüße man die Wachpatrouille",
+            "stat": "cha",
+            "ok": "Vor so gelassenem Auftreten wichen verdächtige Schatten lautlos zurück, sodass der Weg friedlich endete.",
+            "ko": "Beim Bellen eines Streuners selbst zusammenzuzucken ließ die Laterne zu Boden fallen und erstickte die Flamme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no08",
+      "m": "scene",
+      "title": "Hinter der Schulmauer lauschend nützliche Schriftzeichen einprägen: {a}",
+      "ladder": [
+        "Zahlzeichen zum Zählen von eins bis zehn",
+        "Richtungszeichen für Ost, West, Süd und Nord",
+        "Zwanzig häufige Familiennamen aus der Nachbarschaft",
+        "Münzeinheiten im Anschreibebuch der Schenke",
+        "Grundlegende Kräuternamen auf Umschlägen der Kräuterapotheke",
+        "Tuch- und Getreidezeichen auf Warenanhängern der Marktläden",
+        "Häufige Verbotsformeln an der Anschlagtafel des Bezirksamts",
+        "Bezirks- und Viertelnamen der fünf Hauptstadtbezirke",
+        "Ehrentitel und Amtsnamen auf Briefumschlägen vornehmer Häuser",
+        "Schlüsselformeln aus Poststationsbüchern und Reisepässen"
+      ],
+      "scene": {
+        "setup": "Lauschposten — {a}: Für Schulgeld reichte es nie, doch vor dem Fenster der Dorfschule dem lauten Vorlesen des Lehrmeisters zu lauschen vermeidet Botenfehler. Wer die Striche mit dem Finger in die Erde zieht und behält, entkommt der Unwissenheit und erhält größere Aufträge.",
+        "opts": [
+          {
+            "t": "Klang und Bedeutung im Chor der Schüler lautlos mitformen und jedes Zeichen dutzendfach mit einem Zweig in den Boden schreiben",
+            "stat": "int",
+            "ok": "Form und Sinn prägten sich messerscharf ein, sodass das mühelose Lesen eines Briefumschlags den Auftraggeber verblüffte.",
+            "ko": "Ein falsch gemerkter Strich bei einem ähnlichen Zeichen hätte beinahe zum Klopfen am falschen Haustor geführt."
+          },
+          {
+            "t": "Einem freundlichen Schüler in der Pause eine Graspfeife basteln und beiläufig nach zwei kniffligen Zeichen fragen",
+            "stat": "cha",
+            "ok": "Begeistert schrieb der Junge saubere Vorlagen auf Restpapier und wurde so ein kostenloser Lehrmeister.",
+            "ko": "Vom strengen Lehrer am Zaun ertappt, zwangen geschwungene Rute und lauter Tadel zur hastigen Flucht."
+          },
+          {
+            "t": "Das Gelernte direkt mit echten Ladenschildern und Warenanhängern auf dem Marktplatz abgleichen und sofort anwenden",
+            "stat": "biz",
+            "ok": "Sobald Buchzahlen und Warenschilder lesbar waren, vertrauten Markthändler sogar Botengänge mit Bargeld an.",
+            "ko": "Flüchtige Konzeptschrift auf alten Schildern wollte partout nicht zur Druckform passen und sorgte für ratloses Grübeln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no09",
+      "m": "scene",
+      "title": "Am Festplatz sauber aufräumen gegen warme Reissuppe: {a}",
+      "ladder": [
+        "Strohdeckenplatz im Gassenhof nach einem ersten Wiegenfest",
+        "Hinterhof nach dem Nudelbankett einer Nachbarhochzeit",
+        "Tischspuren nach dem Ehrenbankett eines Dorfältesten",
+        "Feierhof eines reichen Hauses nach bestandener Staatsprüfung",
+        "Hinterplatz nach der Eröffnungsfeier eines Marktlagerhauses",
+        "Erfrischungsveranda nach dem Dichterwettstreit der Kreisschule",
+        "Außenhof nach dem Antrittsbankett des neuen Landrats",
+        "Gesinde-Tafelreihe beim Ehrenfest eines Hofgildenvorstehers",
+        "Gästezeltplatz nach der großen Hochzeit im Haus eines Ministers",
+        "Hintergarten-Pavillon nach dem großen Bankett des Ältestenrats"
+      ],
+      "scene": {
+        "setup": "Aufräumdienst — {a}: Die Festmusik verklingt, die Gäste strömen davon, und zwischen verstreuten Matten und Schüsseln fehlen helfende Hände. Wer beherzt die Ärmel hochkrempelt und das Aufräumen übernimmt, geht mit dampfender Fleischbrühsuppe, Siedefleisch und Reiskuchenbündel heim.",
+        "opts": [
+          {
+            "t": "Zerbrechliches Porzellan und Messinggeschirr zuerst nach Sorten stapeln und sicher zum Spülplatz tragen",
+            "stat": "cra",
+            "ok": "Kein einziger Rand splitterte ab, der Hof war blitzschnell leer, und die Köchin schöpfte reichlich Fleisch in die Suppe.",
+            "ko": "Aus Übermut drei kleine Tischchen zugleich zu stapeln ließ einen Haufen Löffel scheppernd über den Hof rollen."
+          },
+          {
+            "t": "Schwere Strohmatten und Sonnensegel allein straff aufrollen und trocken unter dem Schuppendach aufstellen",
+            "stat": "str",
+            "ok": "Matten, an denen zwei kräftige Männer ächzten, allein wegzuräumen brachte ein pralles Bündel Pfannkuchen und Reiskuchen.",
+            "ko": "Obstschalen in der Matte mit einzurollen lockte Ameisen an, sodass alles nochmals ausgerollt und ausgeschüttelt werden musste."
+          },
+          {
+            "t": "Liegengebliebene Fächer und Beutel der Gäste gesondert sammeln und ehrlich dem Hausherrn übergeben",
+            "stat": "cha",
+            "ok": "Der wiedergefundene kostbare Jademesser-Beutel brachte zum Festessen obendrein ein stattliches Finderlohn-Geldstück.",
+            "ko": "Einen gefundenen Fächer verspätet abzugeben weckte beinahe falschen Verdacht und erforderte schwitzendes Erklären."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no10",
+      "m": "scene",
+      "title": "In langer Warteschlange ausharren und begehrte Ware ergattern: {a}",
+      "ladder": [
+        "Dampfend frisches erstes Brett Morgentofu",
+        "Frisch geschmiedete Jäthacke aus der Marktschmiede",
+        "Schnur rogenreicher Gelbkräcker frisch vom Fischerboot",
+        "Frisch gestampfte Neujahrs-Reiskuchenstangen aus der Mühle",
+        "Abgetropftes Meersalz direkt vom eingelaufenen Salzschiff",
+        "Jeonju-Bambusfaltfächer am Vorabend des Dano-Fests",
+        "Begrenzt hergestellte Beruhigungspillen einer berühmten Apotheke",
+        "Frisch gedruckter volkstümlicher Roman aus dem Hauptstadtladen",
+        "Frisch geöffneter feinster Ramie-Stoff der Baumwollgilde",
+        "Nach der Hofabgabe freigegebener edler Stockfisch und Oktopus"
+      ],
+      "scene": {
+        "setup": "Schlangestehen — {a}: Um die rasch vergriffene Ware zu ergattern, drängen sich Käufer bis ans Ende der Gasse. Wer für unabkömmliche Stammkunden im kalten Morgenwind den Platz hält und das Gewünschte sicher überbringt, streicht verlässlichen Wartelohn ein.",
+        "opts": [
+          {
+            "t": "Deutlich vor der Menge losziehen, den vordersten Platz besetzen und trotz schneidendem Wind standhaft bleiben",
+            "stat": "str",
+            "ok": "Das prächtigste erste Stück stolz heimzubringen zauberte dem Auftraggeber ein breites Strahlen ins Gesicht.",
+            "ko": "Steife Beine kurz am Schenkenherd zu wärmen kostete den Platz in der Reihe und endete mit leeren Händen."
+          },
+          {
+            "t": "Mit Vorder- und Hinterleuten herzlich plaudern und dreiste Vordrängler durch gemeinsame strenge Blicke abwehren",
+            "stat": "spe",
+            "ok": "Die Reihe blieb friedlich geordnet, die Ware gelangte sicher in die Hand, und Nachbarn vergaben gleich weitere Botengänge.",
+            "ko": "Lautes Gezänk mit einem Vordrängler artete fast in Handgreiflichkeiten aus und warf beide ans Ende zurück."
+          },
+          {
+            "t": "Beim Entgegennehmen jedes Stück mit Adleraugen auf Macken oder Untergewicht prüfen und beste Güte auswählen",
+            "stat": "biz",
+            "ok": "Bessere Ware auszusuchen als der Auftraggeber selbst brachte zum Grundlohn einen treuen Stammkunden-Zuschlag.",
+            "ko": "In der Eile eine angeschlagene Ecke zu übersehen erzwang einen atemlosen Rücklauf zum Umtauschen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no11",
+      "m": "scene",
+      "title": "Mit langer Bambusstange naschende Vögel verscheuchen: {a}",
+      "ladder": [
+        "Auf Strohmatten ausgebreitete rote Sonnenchilis am Strohdachhaus",
+        "Vor der Mühle ausgelegte ungeschälte Herbstgerste",
+        "Unter dem Dachvorsprung aufgereihte geschälte Kakifrüchte",
+        "Im Hof der Tofuküche trocknende frische Sojabohnen",
+        "Auf Gestellen der Fischgasse hängender halbtrockener Pollack",
+        "Im Brauereihof zum Abkühlen ausgebreiteter Dämpfreis",
+        "Zehn Matten frischer Rohreis auf dem Dreschplatz eines Gutsherrn",
+        "Frische Jujuben und Wolfsbeeren im Hof einer Kräuterapotheke",
+        "Für Opfergaben der Kreisschule trocknende Kastanien und Ginkgonüsse",
+        "Vor dem Hofspeicher gelüfteter Tribut-Trockenfisch samt Getreide"
+      ],
+      "scene": {
+        "setup": "Vogelwache — {a}: Vom warmen Sonnenduft angelockt lauern Scharen von Spatzen und Elstern gierig über dem Hof. Wer ohne schwere Muskelarbeit im Schatten Gong und Bambusstange schwingt, damit kein einziges Korn fehlt, erhält zum Abend ein volles Maß Getreide.",
+        "opts": [
+          {
+            "t": "Leere Kalebassen und Stöcke im wechselnden Takt schlagen und Stoffwindräder schwenken, damit sich kein Vogel daran gewöhnt",
+            "stat": "int",
+            "ok": "Keine einzige schlaue Elster wagte die Landung, sodass beim Einsammeln zur Dämmerung kein einziges Korn fehlte.",
+            "ko": "Stets derselbe eintönige Schlag machte freche Spatzen mutig genug, direkt vor den Füßen draufloszupicken."
+          },
+          {
+            "t": "Unter träger Sonnenglut tapfer gegen das Einnicken ankämpfen und alle vier Ecken wachsam abgehen",
+            "stat": "str",
+            "ok": "Neben Vögeln blieben auch streunende Katzen fern, wofür der Hausherr großzügig ein weiteres Maß Getreide drauflegte.",
+            "ko": "Kurzes Wegdösen im warmen Sonnenschein ließ Krähen eine Ecke zerwühlen und brachte ein kräftiges Donnerwetter ein."
+          },
+          {
+            "t": "Mit wanderndem Sonnenstand beschattete Körbe behutsam ins helle Licht rücken, damit alles gleichmäßig trocknet",
+            "stat": "tac",
+            "ok": "Nicht nur Vögel verjagt, sondern auch mustergültig getrocknet zu haben sicherte sofort die Bestellung für die nächste Runde.",
+            "ko": "Ein Fehltritt beim Umstellen eines Flechtkorbs verstreute die äußeren Körner mitten in den Staub."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no12",
+      "m": "scene",
+      "title": "Beim Ausflug Pfeifenglut und Klappstuhl bereithalten: {a}",
+      "ladder": [
+        "Hinkender alter Schulmeister aus der Hintergasse",
+        "Über den Marktplatz schlendernder reicher Großbauer vom Nachbardorf",
+        "Zur Frühlingsblütenschau aufbrechende Ältestenrunde des Viertels",
+        "Zu einer Dichtrunde ziehender Gelehrter aus dem Herrenhaus",
+        "Zum Bergtempel pilgernde Altmeisterin aus dem Ziegelhaus",
+        "Zum Brettspiel im Pavillon erscheinender Ruhestands-Beirat",
+        "Zur Besichtigung in die Hauptstadt gereister südlicher Großgrundbesitzer",
+        "Eine Bootsfahrt am Fluss genießender Vorsteher der Sechs Hofgilden",
+        "Zum Landhaus vor der Stadtmauer fahrender betagter Staatsminister",
+        "Berühmte Landschaften bereisender Würdenträger des Königssippenamts"
+      ],
+      "scene": {
+        "setup": "Begleitdienst — {a}: Gemächlicher Schritt und vornehme Etikette verlangen jemanden, der mit langer Pfeife, Feuerstein und Klappstuhl aufmerksam folgt. Wer ohne Sänftenträger-Kraft schon am bloßen Blick jeden Wunsch abliest, streicht einen stattlichen Lohn ein.",
+        "opts": [
+          {
+            "t": "Schon einen halben Atemzug vor jeder Rast den Klappstuhl aufklappen und mit dem Feuerstein Pfeifenglut schlagen",
+            "stat": "tac",
+            "ok": "Noch vor dem ersten Wort wie Hand und Fuß zu dienen weckte helles Lob und den Wunsch nach dauerhafter Anstellung.",
+            "ko": "Gegen den Wind geschlagene Funken erloschen immer wieder und brachten ungeduldige Seitenblicke ein."
+          },
+          {
+            "t": "Unterwegs Sehenswürdigkeiten und Ortsneuigkeiten unterhaltsam und respektvoll schildern, damit keine Langeweile aufkommt",
+            "stat": "spe",
+            "ok": "Herzhaftes Lachen belohnte die weltkundige Plauderei, die steife Gelehrte übertraf, und brachte ein reiches Trinkgeld.",
+            "ko": "Übermütige Besserwisserei klang nach Widerrede gegenüber Älteren und zog eine strenge Standpauke nach sich."
+          },
+          {
+            "t": "Kühles Quellwasser in der Kalebasse samt trockenem Tuch stets griffbereit halten, um Schweiß und Durst sofort zu lindern",
+            "stat": "cha",
+            "ok": "Fürsorglicher als eigene Kinder gelobt, gab es auf dem Heimweg sogar eine üppig gedeckte Schenkentafel.",
+            "ko": "Ein locker sitzender Stöpsel am Wassergefäß nässte im Bündel ausgerechnet den Saum des Übergewands."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no13",
+      "m": "scene",
+      "title": "Mit Hakenstange Versunkenes aus tiefem Wasser bergen: {a}",
+      "ladder": [
+        "Hölzerner Schöpfeimer mit gerissenem Seil im Dorfbrunnen",
+        "Hartholz-Waschkeule und Bohnenschotensack vom Waschplatz",
+        "Silberne Pflaumenblüten-Haarnadel einer jungen Frau aus der Gasse",
+        "Schweres Kupfermünzen-Bündel eines fahrenden Händlers",
+        "Edler Reibstein samt Tuschekästchen eines reichen Jungjunkers",
+        "Massives Messingvorhängeschloss des Fährwirts",
+        "Buchsbaum-Ausweistafel eines Akademieschülers",
+        "Hölzerne Schuldschein-Marke einer Handelsgilde",
+        "Paarweise getragene Jaderinge einer Minister-Altmeisterin",
+        "Weißer Jadeanhänger des Oberdolmetschers einer Gesandtschaft"
+      ],
+      "scene": {
+        "setup": "Wasserbergung — {a}: In einem unachtsamen Augenblick versank das gute Stück im tiefen kalten Wasser, während am Ufer verzweifelt getrippelt wird. Wer Drahtkrallen und Netzbeutel fest an eine Bambusstange bindet und geduldig fischt, kassiert einen wahren Glückslohn.",
+        "opts": [
+          {
+            "t": "Kleinen Eisenhaken und Hanfbeutel straff an die Bambusspitze binden und gegen die Strömung behutsam den Grund abtasten",
+            "stat": "cra",
+            "ok": "Der spürbare Widerstand an der Spitze saß sicher, sodass der Fund sauber abgetrocknet in dankbare Hände zurückkehrte.",
+            "ko": "Ein schlecht gezurrter Knoten löste sich unter Wasser, ließ auch noch den Haken sinken und verdoppelte die Mühe."
+          },
+          {
+            "t": "Den Einfallswinkel der Sonne nutzen, die Spiegelung abschirmen und erst das Aufblitzen am Grund genau ausmachen",
+            "stat": "int",
+            "ok": "Ohne Schlamm aufzuwirbeln traf ein einziger Stangenstoß exakt das Ziel und entlockte den Zuschauern lauten Jubel.",
+            "ko": "Blindes Stochern im Grund wirbelte dichten Schlamm auf und nahm jede Sicht unter Wasser."
+          },
+          {
+            "t": "Trotz lahmer Arme und klammer Kälte den Atem ruhig halten und dutzende Male beharrlich mit der Stange nachsetzen",
+            "stat": "str",
+            "ok": "Gerade als alle die Hoffnung aufgaben, hob das Netz den Schatz empor und brachte Finderlohn samt Aufschlag.",
+            "ko": "Hastiges Hochreißen ließ das fast schon an die Oberfläche gehobene Stück im letzten Moment wieder abgleiten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no14",
+      "m": "scene",
+      "title": "Hitzigen Streit geschickt schlichten gegen eine Schale Reiswein: {a}",
+      "ladder": [
+        "Wegen einer Schale Borgwein einander am Kragen packende Zecher",
+        "Um den Standplatz lautstark streitende Wildkräuterhändlerinnen",
+        "Wegen der Messmarke zankender Reiskäufer und Hausierer",
+        "Nach gestreiftem Wagenrad rot anlaufender Fuhrmann und Träger",
+        "Um Kleingeld beim Würfelspiel hadernde Hintergassen-Tagediebe",
+        "Beim Feilschen um Fährgeld das Ruder hebender Fährmann und Reisender",
+        "Wegen eines Grenzpfahls brüllende zwei Bauernhöfe im Unterdorf",
+        "Über die Lieferfolge aneinandergeratenes Gesinde der Sechs Hofgilden",
+        "Um das Ausweichen ihrer Sänften ringende Verwalter zweier Adelshäuser",
+        "Zum Jahrmarktauftakt um Standviertel verfeindete zwei Handelsgilden"
+      ],
+      "scene": {
+        "setup": "Streitschlichtung — {a}: Fliegen erst die Fäuste, rücken Büttel vom Bezirksamt an und alle zahlen drauf, doch keine Seite weicht einen Zoll. Ganz ohne Kampfkraft sollen nun schlagfertiger Witz und gesichtswahrende Worte Frieden stiften und Schlichterwein einbringen.",
+        "opts": [
+          {
+            "t": "Mit scheinbar treuherziger Miene dazwischentreten und durch einen zündenden Scherz der Wut schlagartig die Luft nehmen",
+            "stat": "cha",
+            "ok": "Aus grimmigen Gesichtern platzte Gelächter heraus, der Streit war vergessen, und die eigene Weinschale wurde randvoll gefüllt.",
+            "ko": "Der platte Scherz ging daneben und brachte von beiden Seiten nur einen unsanften Klaps auf den Rücken ein."
+          },
+          {
+            "t": "Beiden Seiten scheinbar recht geben, ihr Ansehen loben und unvermerkt einen ehrenvollen Vorwand zum Nachgeben bauen",
+            "stat": "spe",
+            "ok": "Dankbar für das Ende ohne Gesichtsverlust drückten beide Parteien abwechselnd Suppengeld und Trinkgeld in die Hand.",
+            "ko": "Ein minimal parteiischer Unterton brachte die Gegenseite erst recht in Rage und ließ die Ärmel hochkrempeln."
+          },
+          {
+            "t": "Leise auf herannahende Wachbüttel hinweisen und beiden vorrechnen, welchen Schaden Prügelstrafe jetzt anrichtet",
+            "stat": "tac",
+            "ok": "Der nüchterne Blick auf drohenden Verlust ließ beide sofort loslassen, und erleichterte Marktleute sammelten Dankesmünzen.",
+            "ko": "Vom Wort Büttel aufgeschreckt rannten beide ohne Zeche davon und brachten stattdessen den Zorn der Wirtin ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no15",
+      "m": "scene",
+      "title": "Zwischen geschäftiger Arbeit quengelnde Kinder auf dem Rücken wiegen: {a}",
+      "ladder": [
+        "Jüngstes Kleinkind der Müllerin",
+        "Quengelndes Knirpslein der Reissuppenwirtin",
+        "Während der Bachwäsche zurückgelassene Nachbarszwillinge",
+        "Trotziges Nesthäkchen aus der Nähstube",
+        "Beim Vorbereiten der Ahnenopferspeisen weinender kleiner Enkel",
+        "Nach abgeklungenem Fieber quengelnder kleiner Sohn des Heilkundigen",
+        "Während eines Gästebanketts unruhige Geschwister des Gildenvorstehers",
+        "Beim Fest im Damenhof schmollendes jüngstes Adelsfräulein",
+        "Anstelle der Amme zu hütender kleiner Stammhalter eines Ministers",
+        "Bei der großen Sippenfeier versammelte Kinderschar dutzender Häuser"
+      ],
+      "scene": {
+        "setup": "Kinderhüten — {a}: Gerade wenn den Erwachsenen zehn Hände kaum reichen, bricht bitterliches Weinen los und bringt alle Arbeit ins Stocken. Ohne Buchwissen, doch mit Borstenhirse-Spielzeug und sanftem Wiegenlied wird der geduldige Tröster zum wahren Segen fürs Haus.",
+        "opts": [
+          {
+            "t": "Behaglich ins Tragetuch auf den Rücken binden, im Hofschatten auf und ab wiegen und ein warmes Schlaflied summen",
+            "stat": "cha",
+            "ok": "Unter sanftem Klopfen kehrte rasch tiefer Schlummer ein, sodass die Großen ihre Arbeit schafften und Reiskuchen samt Lohn einpackten.",
+            "ko": "Ein zu lockerer Knoten am Tragetuch saß unbequem und ließ das Geschrei nur noch lauter anschwellen."
+          },
+          {
+            "t": "Aus Strohhalmen und Weidenblättern fix Grashüpfer und Windräder falten und vor verweinten Augen tanzen lassen",
+            "stat": "cra",
+            "ok": "Mit Tränen an den Wimpern perlte helles Kichern hervor, das Grasspielzeug fesselte ganz, und Ruhe kehrte ein.",
+            "ko": "Die ungeschickt gefaltete Halmpfeife gab keinen Ton von sich und flog prompt im Trotz zu Boden."
+          },
+          {
+            "t": "Rasch prüfen, ob Hunger oder nasse Windeln drücken, und mit lauwarmem Reisbrei samt trockenem Tuch Abhilfe schaffen",
+            "stat": "tac",
+            "ok": "Den Grund des Weinens sofort zu treffen und zu stillen brachte begeistertes Lob ein, geschickter als die eigene Mutter zu sein.",
+            "ko": "Einem bloß schläfrigen Kind beharrlich den Breilöffel hinzuhalten kleckerte nur das ganze Gewand voll."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no16",
+      "m": "scene",
+      "title": "Vor dicht umlagerter Anschlagtafel als Erster nachsehen und melden: {a}",
+      "ladder": [
+        "Amtsbekanntmachung über gesenkte Marktstandabgaben",
+        "Aushang zur Wiederfreigabe der Fährüberfahrt",
+        "Preisträgerliste des Dichterwettstreits im Kreis",
+        "Erfolgsliste der provinziellen Vorprüfung",
+        "Verteilungsplan für Hilfsreis des Fürsorgeamts",
+        "Hauptstadt-Erfolgsliste der klassischen Lizentiatenprüfung",
+        "Bekanntmachung der bestandenen Militärprüfung des Kriegsamts",
+        "Aushang der ausgewählten Hoflieferanten der Sechs Hofgilden",
+        "Staatsprüfungsliste der Spitzen- und Erfolgsabsolventen des Ritenamts",
+        "Große Ernennungsliste des Personalamts der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "Eilmeldung — {a}: Vor der Straßentafel drängt sich eine dichte Menschenmenge, sodass hinten selbst auf Zehenspitzen nichts zu erkennen ist. Wer sich flink in die erste Reihe schlängelt, Namen samt Inhalt genau prüft und als Erster losrennt, kassiert reiches Botengeld.",
+        "opts": [
+          {
+            "t": "Schlank wie ein Schlammpeitzger unter den Armen der Großen hindurchschlüpfen und direkt aus erster Reihe ablesen",
+            "stat": "tac",
+            "ok": "Als Allererster den Namen erkannt und im Sturmlauf überbracht zu haben entlockte Freudenrufe und reiches Belohnungsgeld.",
+            "ko": "Im Gedränge einem Hut tragenden Edelmann auf den Fuß zu treten erzwang Entschuldigungen und kostete den Platz vorn."
+          },
+          {
+            "t": "Stammsitz und Wohnortzeichen gründlich gegen Namensvettern abgleichen, damit keine peinliche Falschmeldung entsteht",
+            "stat": "int",
+            "ok": "Auf Familiennamen und Stammsitz buchstabengenau geprüft zu melden begründete den Ruf als verlässlichster Bote weit und breit.",
+            "ko": "Bloß nach gleichem Familiennamen loszustürmen weckte falsche Hoffnung und endete in tiefer Beschämung."
+          },
+          {
+            "t": "Trotz brennender Kehle ohne Pause durch die Gassen jagen und vor allen rivalisierenden Läufern ans Tor klopfen",
+            "stat": "str",
+            "ok": "Sämtliche Konkurrenten abzuhängen und als Erster einzutreffen sicherte die volle Erstboten-Prämie ganz allein.",
+            "ko": "Am letzten Anstieg ging die Puste aus, sodass ein anderer Läufer die Erstnachricht knapp wegschnappte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no17",
+      "m": "scene",
+      "title": "Lebende Glut in aschebedeckter Schale ohne Erlöschen überbringen: {a}",
+      "ladder": [
+        "Herdglut für das Nachbarhaus ohne Feuerstein",
+        "Kohlenbecken-Glut für eine vom Regen klamme Altenstube",
+        "Eichenglut für den morgendlichen Suppenkessel der Schenke",
+        "Handwärmer-Holzkohle für die erloschene Dorfschulstube",
+        "Kräuterofen-Glut zum Abkochen im Haus des Heilkundigen",
+        "Bügeleisen-Holzkohle für späte Arbeit in der Nähstube",
+        "Reine Weißkohlenglut für das Weihrauchgefäß der Kreisschule",
+        "Glühende Eichenkohle für das Glätteisen im Seidenladen der Hofgilden",
+        "Silberbecken-Glut für die Teerunde eines vornehmen Herrenhauses",
+        "Große Messingbecken-Glut für den winterlichen Gesandtschaftssaal"
+      ],
+      "scene": {
+        "setup": "Gluttransport — {a}: Sturm oder Unachtsamkeit ließen das Feuer ausgehen, sodass kaltes Haus und leerer Topf drohen, falls nicht rasch Nachbarglut herbeikommt. Zu dünne Asche bläst der Wind aus, zu dicke erstickt den Funken — hier zählen flinker Tritt und feines Fingerspitzengefühl.",
+        "opts": [
+          {
+            "t": "Trockene Asche auf den Schalenboden betten, rote Glut auflegen und locker mit feiner Asche samt Luftspalt abdecken",
+            "stat": "cra",
+            "ok": "Selbst nach dem Lauf durch schneidenden Wind glühte innen helles Rot und entzündete trockene Kiefernzweige auf Anhieb.",
+            "ko": "Zu fest angedrückte Deckasche raubte die Luft, sodass beim Aufstochern am Ziel nur schwarze Kohle lag."
+          },
+          {
+            "t": "Den Rücken gegen den Wind drehen, die Schale dicht vor der Brust bergen und ohne Funkenflug im Trippelschritt eilen",
+            "stat": "tac",
+            "ok": "Kein einziger Funke traf Traufe oder Saum, der Herd flammte rasch wieder auf und brachte knusprigen Topfreis als Dank.",
+            "ko": "Eine heftige Böe an der Gassenecke trieb beißende Asche mitten ins Gesicht und presste Tränen in die Augen."
+          },
+          {
+            "t": "Dem spendenden Haus statt leerer Hände ein kleines Bündel Kiefernzapfen überreichen, um gutgelaunt beste Glut zu erhalten",
+            "stat": "cha",
+            "ok": "Selbst abergläubische Nachbarn, die ungern Hausfeuer teilen, tauten beim artigen Gruß auf und gaben dicke Eichenkohle.",
+            "ko": "Am frühen Morgen mit leeren Händen nach Feuer zu verlangen brachte aus Furcht vor schwindendem Hausglück eine zugeschlagene Tür."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no18",
+      "m": "scene",
+      "title": "Rastende Reit- und Tragtiere sicher anbinden und tränken: {a}",
+      "ladder": [
+        "Erschöpfter Esel eines Steinguthändlers",
+        "Beladenes Maultier eines Markthausierers",
+        "Reitpony eines Landarztes",
+        "An der Fährschenke rastendes Postpferd eines Eilboten",
+        "Weißes Ausflugspferd eines reichen Gutsherrnsohns",
+        "Lastochse eines Großhändlers vom Kräutermarkt",
+        "Edles Dienstpferd eines Militärbeamten auf Amtsreise",
+        "Fünf abladende Packpferde vor dem Lagerhaus der Hofgilden",
+        "Gesattelte Reitpferde vor dem Bankett eines Hofministers",
+        "Dutzende Reittiere von Gesandtschaften und Karawanen aller Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Rastplatz — {a}: Während drinnen Geschäfte erledigt oder Speisen eingenommen werden, darf das Tier im Hof weder scheuen noch losreißen. Auch ohne Hufschmiedekunst bringt sicheres Anbinden im Schatten samt lauwarmem Bohnenwasser im Trog leicht verdiente Münzen.",
+        "opts": [
+          {
+            "t": "Einen schattigen Pfosten außerhalb fremder Schlagweite wählen und einen festen, rasch lösbaren Schleifknoten binden",
+            "stat": "cra",
+            "ok": "Das Tier ruhte friedlich, der Zügel löste sich beim Aufbruch mit einem Griff, und lobend flogen Kupfermünzen herüber.",
+            "ko": "Ein schlampiger Knoten glitt los, als Bremsen zustachen, sodass das Tier beinahe mitten in den Markt gestürmt wäre."
+          },
+          {
+            "t": "Nach starkem Schwitzen kein eiskaltes Brunnenwasser, sondern lauwarmes Futterwasser gegen den Durst reichen",
+            "stat": "int",
+            "ok": "Beeindruckt von solch klugem Stallverstand versprach der Besitzer, bei jedem Schenkenhalt wieder nachzufragen.",
+            "ko": "Eiskaltes Brunnenwasser direkt in den Trog zu schütten löste Bauchgrimmen beim Tier und scharfe Schelte aus."
+          },
+          {
+            "t": "Bremsen und Fliegen mit einem Grasbesen sacht verjagen und den Hals beruhigend streicheln",
+            "stat": "cha",
+            "ok": "Das schnaubende Tier wurde lammfromm, und nach ruhiger Mahlzeit zahlte der zufriedene Gast großzügig.",
+            "ko": "Sorglos dicht hinter der Kruppe zu stehen hätte beinahe einen schmerzhaften Hufstreifer am Schienbein eingebracht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no19",
+      "m": "scene",
+      "title": "Atemlos hinrennen, Hilfe holen und Krankheitszeichen schildern: {a}",
+      "ladder": [
+        "Im Moxa-Brennen geübter Akupunktur-Großvater aus dem Unterdorf",
+        "Betagter Kräuterkundiger vom Laden am Gasseneingang",
+        "Erfahrene Hebamme hinter dem Bergkamm",
+        "Auf dem Marktplatz berühmter Knochenrichter",
+        "Diensthabender Heilschüler der Kreisapotheke",
+        "Auf auswärtigem Hausbesuch weilender Meisterarzt",
+        "Bereitschaftsarzt der öffentlichen Heilbehörde",
+        "Namhafter Gelehrtenarzt aus der Kupferhügel-Apothekengasse",
+        "Für ein Ministerhaus tätiger betagter Hofmedikus",
+        "In allen Acht Provinzen umworbener ehemaliger Königlicher Leibarzt"
+      ],
+      "scene": {
+        "setup": "Notruf — {a}: Plötzlicher Zusammenbruch oder einsetzende Wehen verlangen flinke Füße, um unverzüglich Beistand ins Haus zu holen. Ohne eigene Heilkunst gilt es dennoch, Gesichtsfarbe und Beschwerden exakt zu behalten und schon unterwegs zu melden, damit der Arzneikasten schneller bereitsteht.",
+        "opts": [
+          {
+            "t": "Vor dem Loslaufen Fieber, Schmerzstelle und letzte Speise knapp erfragen und unterwegs ruhig vortragen",
+            "stat": "int",
+            "ok": "Dank genauer Vorabmeldung kamen exakt passende Nadeln und Kräuter mit, sodass die akute Gefahr rasch gebannt war.",
+            "ko": "Bloß kopflos Lebensgefahr zu rufen ließ wichtige Kräuter zurück und zwang zu einem zweiten Sprint in die Apotheke."
+          },
+          {
+            "t": "Den schweren Arzneikasten samt Nadelköcher selbst schultern und den betagten Heilkundigen unterwegs stützen",
+            "stat": "str",
+            "ok": "Geschonte Kräfte erlaubten rasches Eintreffen, wofür sich die Familie des Kranken tief als Lebensretter verneigte.",
+            "ko": "Ungestümes Rennen ließ die Arzneifläschchen im Kasten klirren und zwang zu langsamerem Schritt."
+          },
+          {
+            "t": "Vor einer Schlange wartender Besucher die akute Not herzlich und eindringlich schildern, damit andere den Vortritt lassen",
+            "stat": "spe",
+            "ok": "Das aufrichtige Flehen rührte die Wartenden zum Ausweichen, sodass Hilfe ohne jede Verzögerung eintraf.",
+            "ko": "Ungestümes Lärmen an der Schwelle führte dazu, dass der Apothekengehilfe den Zutritt vor der Tür abblockte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no20",
+      "m": "scene",
+      "title": "Hoch im Geäst Verfangenes unversehrt herunterholen: {a}",
+      "ladder": [
+        "Rochenförmiger Schilddrachen eines Gassenkindes",
+        "Zartrosa Seidentuch einer jungen Ehefrau",
+        "Von der Wäscheleine gewehtes weißes Gelehrtengewand",
+        "Einzelblatt aus dem Anschreibebuch des Reishändlers",
+        "Mit Fasanenfeder geschmückter Federball eines Dorfschülers",
+        "Pfingstrosen-Seideneinschlagtuch einer reichen Hausherrin",
+        "Dringende Amtsrolle eines Kreisbediensteten",
+        "Kostbarer Ballen Karmesinsatin eines Tuchhändlers der Hofgilden",
+        "Bestickter Schleierumhang einer Ministertochter",
+        "Blumengeschmückte Beamtenkappe eines Prüfungsbesten"
+      ],
+      "scene": {
+        "setup": "Hoch im Geäst — {a}: Eine jähe Windböe riss das gute Stück empor, wo es nun bedenklich zwischen Zweigen und Dachziegeln hängt. Auch ohne Dachsprünge eines Kampfkünstlers bringt geduldiges Lösen mit langer Stange und Augenmaß dankbares Kleingeld.",
+        "opts": [
+          {
+            "t": "Weiche Stoffstreifen um die Bambusspitze wickeln, den Zweig leicht anheben und das Stück gegen die Wuchsrichtung lösen",
+            "stat": "cra",
+            "ok": "Ohne einen einzigen gezogenen Faden schwebte es leicht wie ein Schmetterling herab und ließ den Besitzer freudig klatschen.",
+            "ko": "Zerren mit blanker Stangenspitze blieb an feinen Reisern hängen und riss eine kleine Ecke ein."
+          },
+          {
+            "t": "Die Windrichtung abpassen und beim Biegen des Astes unten ein breites Einschlagtuch zum Auffangen aufspannen",
+            "stat": "tac",
+            "ok": "Direkt mitten ins gespannte Tuch gefallen, berührte das Stück keinen Erdboden und blieb frei von jedem Staubkorn.",
+            "ko": "Falsch eingeschätzter Wind trug das fallende Stück erst recht über die Mauer in den Nachbarhof."
+          },
+          {
+            "t": "Strohschuhe ausziehen, nur tragfähige dicke Äste wählen und behutsam hinaufklettern, um es von Hand zu lösen",
+            "stat": "str",
+            "ok": "Ruhiger Aufstieg in schwindelnde Höhe barg das Stück unversehrt, und beeindruckte Zuschauer sammelten Kupfermünzen.",
+            "ko": "Auf halber Höhe ließ ein Blick nach unten die Knie zittern und zwang zum kleinlauten Ruf nach der Stange."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no21",
+      "m": "scene",
+      "title": "Abgerissene Verbindung durch unermüdliche Laufarbeit wiederfinden: {a}",
+      "ladder": [
+        "Ins Nachbardorf verzogene frühere Näherin",
+        "Im Marktgewühl getrennte Geschwister aus der Fremde",
+        "In vergangener Hungersnot zerstreuter Haushalt des Onkels",
+        "In einen fremden Bezirk gezogener jüngster Sohn einer Witwe",
+        "Zur Schuldentilgung seinen alten Wohltäter suchender Hausierer",
+        "In der Kindheit verlobter Spross einer verarmten Adelsfamilie",
+        "In Kriegswirren verschollener Seitenzweig einer Sippe",
+        "Von einem Gildenmakler sehnsüchtig gesuchter einstiger Geschäftspartner",
+        "Von einem kranken Altminister herbeigesehnter alter Studienfreund",
+        "Über alle Acht Provinzen verstreuter nachgeborener Blutsverwandter"
+      ],
+      "scene": {
+        "setup": "Spurensuche — {a}: Mit kaum mehr als einem Namen und blassen Heimaterinnerungen bittet ein Auftraggeber inständig um Auskunft über den Verbleib. Ohne Zugriff auf Amtsregister gilt es nun, das weite Netz aus Schenkenwirtinnen, Wasserträgern und Kurzwarenhändlerinnen voll auszuspielen.",
+        "opts": [
+          {
+            "t": "Brunnenplätze, Schenken und alte Kurzwarenhändlerinnen der Reihe nach aufsuchen und nach Aussehen sowie Mundart fragen",
+            "stat": "cha",
+            "ok": "Die scharfe Erinnerung einer alten Hausiererin wies direkt über den Bergkamm zum neuen Wohnort und ermöglichte ein tränenreiches Wiedersehen.",
+            "ko": "Einen geschwätzigen Tagedieb zu befragen brachte bloß leere Gerüchte und vergeudetes Zechgeld ein."
+          },
+          {
+            "t": "Heimatmundart, früheres Gewerbe und Sippennamenssilben wie Puzzleteile verknüpfen, um wahrscheinliche Siedlungen einzugrenzen",
+            "stat": "int",
+            "ok": "In einem Uferdorf gleicher Handwerker fand sich die gesuchte Person auf Anhieb, was reichen Dankeslohn einbrachte.",
+            "ko": "Einen häufigen Namensvetter versehentlich herbeizuführen stellte sich als Irrtum heraus und endete mit verlegenen Entschuldigungen."
+          },
+          {
+            "t": "Mit blasigen Sohlen vom Unterdorf bis ins Oberdorf ziehen und unverdrossen an jedes einzelne Hoftor klopfen",
+            "stat": "str",
+            "ok": "Drei Paar durchgelaufene Strohschuhe zahlten sich aus, als am letzten abgelegenen Haus endlich sichere Kunde wartete.",
+            "ko": "Rücksichtsloses Marschieren über nasse Bergpfade zog heftigen Schüttelfrost samt Fieber nach sich."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no22",
+      "m": "scene",
+      "title": "In drückender Hochsommerglut erfrischend Luft zufächeln: {a}",
+      "ladder": [
+        "Mit Hitzeschwäche im Schatten ruhende Dorfgroßmutter",
+        "Auf der Schulveranda schwitzend lesender Lehrmeister",
+        "Neben dem Blasebalg verschnaufender Marktschmied",
+        "In stickiger Nähstube Seide bügelnde Näherinnen",
+        "In der Außenhalle Mittagsruhe haltender reicher Hausherr",
+        "Unermüdlich für die Staatsprüfung büffelnder Landgelehrter",
+        "Auf der Halle der Kreisschule Schriften prüfende konfuzianische Älteste",
+        "Im Lagerhaus der Hofgilden das Rechenbrett schlagender Großvorsteher",
+        "Im Gartenpavillon Kühlung suchende vornehme Ministersgattin",
+        "Von Regierungsgeschäften erschöpfte Würdenträgerrunde im Sommerpavillon"
+      ],
+      "scene": {
+        "setup": "Sommerglut — {a}: Selbst im Stillstehen rinnt der Schweiß in Strömen, weshalb kräftige Hände gefragt sind, um breite Blatt- und Faltfächer zu schwingen. Wer ohne besondere Kunst unermüdlich kühlen Kiefernhauch fächelt und eiskaltes Brunnenwasser reicht, entgeht der Hitze und verdient guten Lohn.",
+        "opts": [
+          {
+            "t": "Keinen scharfen Luftstoß direkt ins Gesicht schlagen, sondern sanften, stetigen Hauch über Schultern und Füße lenken",
+            "stat": "cra",
+            "ok": "Angenehm wie eine natürliche Bergbrise glitt der Gast in süßen Schlummer und spendierte gekühlte Wassermelone samt Lohn.",
+            "ko": "Zu heftiges Wedeln dicht vor der Nase wirbelte Papiere und Schriften vom Tisch quer durch den Raum."
+          },
+          {
+            "t": "Bei lahmem rechtem Arm lautlos auf links wechseln und gleichmäßig weiterfächeln, bis die pralle Mittagsglut nachlässt",
+            "stat": "str",
+            "ok": "Ohne jedes Zeichen von Ermüdung kühle Frische zu wahren sicherte feste Anstellung für die gesamte Hitzeperiode.",
+            "ko": "Eigene Schläfrigkeit in der Schwüle ließ die Fächerkante unversehens an die Stirn des Herrn tippen."
+          },
+          {
+            "t": "In frisch geschöpftes tiefes Brunnenwasser Gurkenstreifen oder Röstkornpulver rühren und genau beim ersten Durst reichen",
+            "stat": "tac",
+            "ok": "Der erfrischend kühle Trunk vertrieb jede Schwüle auf einen Schlag und erntete überschwängliches Lob.",
+            "ko": "Ungleichmäßig verrührtes Röstkornpulver ließ Klümpchen zurück und brachte den Trinkenden peinlich zum Husten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no23",
+      "m": "scene",
+      "title": "Beim Abendausverkauf Restware mit flinkem Mundwerk losschlagen: {a}",
+      "ladder": [
+        "Im Korb der Kräuterfrau verbliebener Spinat und Adlerfarn",
+        "Weiche Reiskuchen auf dem Boden des Händlerzubers",
+        "Auf schmelzendem Eis der Fischgasse liegende Makrelen und Gelbkräcker",
+        "Leicht angestoßene frische Herbstäpfel und Birnen vom Obststand",
+        "Zwei letzte kleine Tonkrüge auf der Kraxe des Steinguthändlers",
+        "Buntgestreifte Stoffreste ganz unten im Tuchhändlerbündel",
+        "Kräftiges Kopffleisch aus dem Kessel der Marktschenke",
+        "Frische Glockenwindenwurzeln eines Sammlers vor dem Heimweg in die Berge",
+        "Kurz vor Marktschluss angebotenes edles Frischobst und Fisch der Hauptstadt",
+        "Am Abschlusstag des Großmarkts im Maklerspeicher verbliebene Südwaren"
+      ],
+      "scene": {
+        "setup": "Abendausverkauf — {a}: Über den Marktplatz senkt sich die Dämmerung, während unverkaufte Ware dem Händler Sorgen vor dem schweren Heimweg bereitet. Wer heimkehrende Passanten geschickt überzeugt und den Korb restlos leert, nimmt Abendbeilage und ehrliche Kupfermünzen mit nach Hause.",
+        "opts": [
+          {
+            "t": "Drei Bündel zum Preis von zweien vorschlagen und so die Börsen von Frauen öffnen, die Abendzutaten suchen",
+            "stat": "biz",
+            "ok": "Verderbliche Ware war im Nu vergriffen, der Händler rettete seinen Einsatz, und ein reichliches Abendessen sprang heraus.",
+            "ko": "Ohne Rücksprache den Preis zu drastisch zu drücken brachte vom Händler nur Schelte wegen geschwundener Spanne."
+          },
+          {
+            "t": "Herzhafte Rezepte zum Kochen oder Würzen für das Abendmahl ausrufen, sodass eilige Schritte unwillkürlich anhalten",
+            "stat": "spe",
+            "ok": "Das mundwässernde Anpreisen fesselte hungrige Ohren, bis auch das allerletzte Stück sauber verkauft war.",
+            "ko": "Große Worte stockten jäh, als ein genauer Käufer die Frische aus der Nähe prüfte, und der Handel platzte."
+          },
+          {
+            "t": "Flink zur bekannten Köchin eines reichen Hauses oder zur Schenkenwirtin eilen und die günstige Restware als Gesamtpaket vermitteln",
+            "stat": "tac",
+            "ok": "Ein Großabnehmer leerte den ganzen Korb auf einmal, sodass sowohl Verkäufer als auch Käufer dankbar Botenlohn zahlten.",
+            "ko": "Die Wirtin hatte bereits fertig eingekauft, und bei der Rückkehr vom Umweg war der Marktplatz schon geräumt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no24",
+      "m": "scene",
+      "title": "Bei aufziehendem Sturmwind loses Gut sturmfest verzurren: {a}",
+      "ladder": [
+        "Knarrende Brettertür der Küche einer alleinstehenden Großmutter",
+        "Tonkrugdeckel und Beschwersteine auf der Sojaterrasse einer Witwe",
+        "Im Hof der Dorfschule zum Lüften ausgelegte Buchblätter",
+        "Flatternde Sonnensegel-Leinen am Tuchstand des Marktplatzes",
+        "Im Wind schlagende Bambusvorhänge und Laternen der Fährschenke",
+        "Bienenkorbdeckel und Strohmatten hinter einem reichen Anwesen",
+        "Vom Schlagregen getroffene Klappladen-Riegel der Kreisschul-Bücherei",
+        "Ölpapier-Warenplanen unter dem Vordach der Sechs Hofgilden",
+        "Blumentopfgestelle und Seidenrollos im Hintergarten eines Ministers",
+        "Abdeckplanen über hunderten Getreidesäcken im sturmgepeitschten Hafen"
+      ],
+      "scene": {
+        "setup": "Sturmsicherung — {a}: Urplötzlich peitschen heftige Böen und Regentropfen los, während am Haus ohne helfende Hände alles gefährlich klappert. Auch ohne Zimmermannskunst verwandeln rasch verzurrte Strohseile und schwere Beschwersteine dankbare Nachbarschaftshilfe in verlässliches Brot.",
+        "opts": [
+          {
+            "t": "Dem Schlagregen trotzen und feste Strohseile kreuzweise straff um Pflöcke und Pfosten zurren",
+            "stat": "str",
+            "ok": "Selbst orkanartigen Sturmböen hielt jede Verschnürung stand, was eine warme Mahlzeit und reichen Lohn einbrachte.",
+            "ko": "In der Hast gegriffenes morsches Altseil riss in einer scharfen Böe und erzwang einen erneuten Lauf in den Regen."
+          },
+          {
+            "t": "Zuerst die dem Wind zugewandte Kante niederdrücken und die Abdeckung schräg spannen, damit kein Regenwasser steht",
+            "stat": "int",
+            "ok": "Kein Windstoß griff darunter, das Wasser floss sauber seitlich ab, und alles Darunterliegende blieb staubtrocken.",
+            "ko": "Eine Kuhle in der Mitte sammelte schweres Regenwasser, bis die Abdeckung unter dem Gewicht nachgab."
+          },
+          {
+            "t": "Ungefragt als Erster herbeieilen, kräftig mit anpacken und ohne Prahlerei nur mit hellem Lächeln grüßen",
+            "stat": "cha",
+            "ok": "Der Ruf von unübertroffenem Fleiß und gutem Herzen sprach sich herum und brachte Aufträge aus dem ganzen Kreis.",
+            "ko": "Beim hastigen Helfen im dunklen Hof einen Blumentopf umzustoßen sorgte für tiefe Verlegenheit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "no25",
+      "m": "scene",
+      "title": "Entlang dicht umlagerter Festzüge besten Aussichtsplatz sichern: {a}",
+      "ladder": [
+        "Zum Seiltanz der fahrenden Spielleute gekommene alte Nachbarin",
+        "Den Ringkampf zum Dano-Fest neugierig suchende kleine Kinder",
+        "Den Einzug des neuen Landrats erwartende Familie aus dem Unterdorf",
+        "Auf den Festzug eines Prüfungsbesten wartende Verwandte vom Land",
+        "Das Vollmondfeuer zum Jahresbeginn besuchende reiche Gutsherrnfamilie",
+        "Zum Fischerfest für reichen Fang angereiste auswärtige Hafenmakler",
+        "Das Hauptstadt-Maskenspiel besuchende Gattinnen der Markthändler",
+        "Den Aufbruch der Gesandtschaft verabschiedende Landadels-Älteste",
+        "Den Königszug auf der Jongno-Straße erwartende betagte Adelsdamen",
+        "Zum großen Staatszug in der Hauptstadt angereiste Ehrengäste aller Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Aussichtsplatz — {a}: Zum großen Schauspiel strömt der ganze Kreis auf die Straßen, sodass im Gedränge kaum freie Sicht bleibt. Wer frühzeitig eine schattige, erhöhte Steinmauer besetzt und eine Matte auslegt, verdient mit diesem Platzdienst beachtliches Geld.",
+        "opts": [
+          {
+            "t": "Noch vor Morgengrauen eine erhöhte Mauerstufe mit Sonne im Rücken besetzen, wo der Zug an einer Biegung langsamer zieht",
+            "stat": "tac",
+            "ok": "Der erstklassige Überblick aus nächster Nähe entlockte den Gästen helle Bewunderung und ein üppiges Trinkgeld.",
+            "ko": "Ein Platz direkt gegen das grelle Sonnenlicht brachte nur Klagen über geblendete Augen ein."
+          },
+          {
+            "t": "Saubere Binsenmatte samt kühler Flasche süßem Reisgetränk sorgsam vorbereiten und während des Schauspiels bequem bewirten",
+            "stat": "biz",
+            "ok": "Nicht bloß ein guter Platz, sondern vollendete Bewirtung beeindruckte sogar den Edelmann nebenan zur Vorbestellung fürs nächste Fest.",
+            "ko": "Die leere Matte kurz unbeaufsichtigt zu lassen lud eine fremde Gruppe zum Vordrängeln ein und löste Zank aus."
+          },
+          {
+            "t": "Großgewachsene Zuschauer davor höflich und schlagfertig um Rücksicht bitten, damit Ältere und Gäste freie Sicht behalten",
+            "stat": "spe",
+            "ok": "Ohne ein einziges böses Wort ordnete sich die vordere Reihe freundlich, sodass alle das Schauspiel ungetrübt genossen.",
+            "ko": "Vorstehenden schroff das Ausweichen abzuverlangen entfachte Wortgefechte genau in dem Moment, als der Zug vorbeizog."
+          }
+        ]
+      }
+    }
+  ]
+}

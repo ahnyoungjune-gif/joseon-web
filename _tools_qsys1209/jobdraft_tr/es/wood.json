@@ -1,0 +1,886 @@
+{
+  "job": "wood",
+  "name": "Leñador",
+  "chapters": [
+    "Recogedor de ramillas",
+    "Mozo novato de armazón",
+    "Leñador del monte trasero",
+    "Vendedor de leña del mercado",
+    "Operario de carbonera",
+    "Hachero de campamento maderero",
+    "Piloto de balsas madereras",
+    "Maderero del maestro carpintero",
+    "Guarda forestal de la comarca",
+    "Capataz mayor maderero del reino"
+  ],
+  "templates": [
+    {
+      "id": "w01",
+      "m": "scene",
+      "title": "Despejar árbol caído del camino: {a}",
+      "ladder": [
+        "castaño en la senda del monte trasero",
+        "paulonia caída junto al pozo aldeano",
+        "vieja zelkova a la entrada de la aldea",
+        "pino grueso en el alto del embarcadero",
+        "roble atravesado en el paso de carretas",
+        "dos troncos gigantes en la vía de postas",
+        "abeto sobre la ruta de abasto del fuerte",
+        "árboles viejos derribados en el camino real",
+        "troncos de alud en la ruta del gobernador",
+        "árbol vetusto caído en la calzada del sepulcro real"
+      ],
+      "scene": {
+        "setup": "Urgencia — {a}: tras un recio temporal, el tronco partido cierra el paso por completo. Caminantes y carretas detenidos aguardan la acción de tu hacha y tu sierra.",
+        "opts": [
+          {
+            "t": "Trozar las ramas gruesas con hacha y tronzador para rodar el tronco a un lado de un tirón",
+            "stat": "str",
+            "ok": "Con un grito potente apartas de lleno el pesado tronco y la vía bloqueada queda abierta de par en par.",
+            "ko": "La madera verde pesa más de lo previsto y acabas con los riñones molidos tras abrir apenas un paso estrecho."
+          },
+          {
+            "t": "Hallar el centro de peso y desplazar el tronco con soltura mediante palancas y cuerdas",
+            "stat": "tac",
+            "ok": "Calzando bien el punto de apoyo y tirando con maña, se desliza sin esfuerzo el madero que varios hombres no movían.",
+            "ko": "El taco de apoyo resbala, el tronco gira en falso y debes volver a atar las sogas desde el principio."
+          },
+          {
+            "t": "Prometer buena leña de regalo a los viajeros retenidos para sumar brazos a la faena",
+            "stat": "cha",
+            "ok": "Ante la promesa de llevarse un atado de leña cada uno, los mirones se lanzan a ayudar y despejan el camino al instante.",
+            "ko": "Por miedo a mancharse la ropa muchos miran con las manos atrás y terminas serrando casi todo tú solo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w02",
+      "m": "scene",
+      "title": "Elegir madera para viga maestra: {a}",
+      "ladder": [
+        "cenador a la entrada del pueblo",
+        "molino grande del caserío bajo",
+        "pabellón exterior de la posada del puerto",
+        "cuerpo principal de una casona rica",
+        "aula magna de la escuela confuciana",
+        "salón mayor de una academia histórica",
+        "sala central de la hospedería oficial",
+        "pabellón mayor de un templo célebre",
+        "torreón de una puerta de la capital",
+        "reconstrucción del salón del trono real"
+      ],
+      "scene": {
+        "setup": "Encargo — {a}: el maestro carpintero de la obra acude al monte pidiendo maderos macizos y sin alabeo para pilares y vigas maestras. Talar un árbol sano por fuera pero hueco por dentro sería un fiasco.",
+        "opts": [
+          {
+            "t": "Golpear el tronco con el lomo del hacha para juzgar su corazón por la resonancia y la veta",
+            "stat": "int",
+            "ok": "Señalas un pino rojo recto de sonido limpio y firme; el maestro carpintero aplaude su solidez incomparable.",
+            "ko": "Fiar del porte exterior deja al descubierto un nudo oculto al talarlo y te obliga a buscar otro gigante."
+          },
+          {
+            "t": "Clavar cuñas a favor de la fibra y abatir el árbol derecho sin un solo rasguño",
+            "stat": "cra",
+            "ok": "El tronco se posa con suavidad en el punto previsto sin dañar la corteza y los carpinteros alaban tu pulso.",
+            "ko": "Al caer roza una peña lateral y se raja un costado de la base, obligando a recortar parte del largo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w03",
+      "m": "scene",
+      "title": "Velar el fuego de la carbonera: {a}",
+      "ladder": [
+        "horno pequeño de tierra del monte trasero",
+        "choza aislada en lo hondo de la cañada",
+        "patio carbonero común de la aldea baja",
+        "cabaña montés proveedora del mercado",
+        "horno dedicado a las fraguas de la villa",
+        "carbonera tributaria de la oficina comarcal",
+        "horno propio de un taller de latón de Anseong",
+        "carbonera de la armería del cuartel",
+        "horno de abasto de la porcelana real de Bunwon",
+        "puesto tributario de la Intendencia Real"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: tras llenar la cámara con roble alcornoqueño y prender la brasa, toca vigilar el tiro. Si no lees el color del humo para sellar con barro los respiraderos a punto, solo quedará ceniza o tizón crudo.",
+        "opts": [
+          {
+            "t": "Leer el instante en que el humo pasa de azulado a transparente para tapar los tiros con arcilla",
+            "stat": "int",
+            "ok": "Sale carbón de roble supremo que suena como hierro limpio y se vende al momento al precio que pides.",
+            "ko": "Cierras los respiraderos un punto antes de la cuenta y salen varios sacos con trozos a medio cocer."
+          },
+          {
+            "t": "Acarrear leña y barro húmedo sin relevo frente a la boca ardiente del horno",
+            "stat": "str",
+            "ok": "Aguantas con firmeza el bochorno sin dejar abrir ni una grieta y salvas intacta toda la hornada.",
+            "ko": "El cansancio al clarear el alba te vence un instante, se abre una fisura arriba y un rincón se vuelve ceniza."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w04",
+      "m": "scene",
+      "title": "Cortar el avance de un incendio: {a}",
+      "ladder": [
+        "loma baja tras los linderos",
+        "cresta de carrizos tras el caserío",
+        "ladera de robles al otro lado del valle",
+        "puerto de pinos detrás de la academia",
+        "corta maderera pasando el collado",
+        "bosque de abetos que rodea el templo antiguo",
+        "pinar vedado de la comarca",
+        "cumbre trasera del granero del fuerte",
+        "espeso pinar del puerto de Daegwallyeong",
+        "bosque sagrado protector de la tumba real"
+      ],
+      "scene": {
+        "setup": "Alerta — {a}: el viento seco de primavera arrastra chispas hacia el monte y levanta densas columnas de humo. Si no cortas el paso a las llamas antes de que arrecie el vendaval, toda la cumbre será ceniza.",
+        "opts": [
+          {
+            "t": "Talar deprisa maleza y hojarasca viento abajo para abrir una franja cortafuegos",
+            "stat": "tac",
+            "ok": "La franja despejada a tiempo impide que el fuego salte y lo apaga justo antes de alcanzar la arboleda mayor.",
+            "ko": "Una racha cambia de rumbo y salta dos veces tu zanja, obligándote a retroceder antes de contenerlo."
+          },
+          {
+            "t": "Entrar a través del humo con ramas mojadas y azadas para golpear de frente la cabeza del fuego",
+            "stat": "str",
+            "ok": "Cubierto de hollín a fuerza de golpear sin tregua, quiebras la llama principal y salvas bosque y aldea.",
+            "ko": "El humo acre te corta el aliento y te hace ceder un paso; arde una falda antes de que logres dominarlo."
+          },
+          {
+            "t": "Tocar el gong para convocar a los vecinos de abajo y formar una cadena de cántaros de agua",
+            "stat": "cha",
+            "ok": "Jóvenes y mayores pasan los cántaros con orden impecable y apagan hasta el último rescoldo.",
+            "ko": "El susto desordena al principio a la gente y cuesta formar la fila, aunque logras frenar la llama mayor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w05",
+      "m": "scene",
+      "title": "Bajar balsas de troncos por el río: {a}",
+      "ladder": [
+        "arroyo manso frente a las huertas",
+        "vado somero de un afluente",
+        "recodo fluvial junto al embarcadero",
+        "rápidos bravos de una garganta serrana",
+        "ribera del Soyang cerca de Chuncheon",
+        "confluencia de dos ríos en Auraji",
+        "angostura rápida del río Namhan",
+        "curso fronterizo alto del río Yalu",
+        "canal inferior rumbo al muelle de Mapo",
+        "cauce mayor del Han hacia Obras de Palacio"
+      ],
+      "scene": {
+        "setup": "Encargo — {a}: los troncos talados y atados con bejucos de kudzu ya flotan sobre el agua. Si tomas mal las peñas o los remolinos del recodo, la balsa se deshará y perderás toda la madera.",
+        "opts": [
+          {
+            "t": "Afirmar con fuerza la pértiga larga para apartar de frente remolinos y escollos",
+            "stat": "str",
+            "ok": "Con las venas de los brazos tensas al máximo superas el tramo más bravo sin perder un solo tronco.",
+            "ko": "La corriente quiebra la pértiga y el roce contra una roca suelta varios maderos de la orilla."
+          },
+          {
+            "t": "Leer el color y el fondo del agua para guiar con suavidad la proa por la corriente interior",
+            "stat": "tac",
+            "ok": "Dejándote llevar con maña por el cauce doblas las curvas sin tropiezo y llegas a puerto antes que nadie.",
+            "ko": "La balsa encalla en un banco de arena somero y acabas empapado hasta la cintura empujándola a flote."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w06",
+      "m": "scene",
+      "title": "Suministrar leña seca de invierno: {a}",
+      "ladder": [
+        "casa de una anciana sola del callejón",
+        "taberna solitaria en lo alto del puerto",
+        "aulas caldeadas de la escuela vecinal",
+        "cinco fondas de caldo de la feria comarcal",
+        "pabellones interior y exterior de casa hidalga",
+        "alojamiento y caballerizas de la posta",
+        "barracones de la guarnición del fuerte",
+        "salones y estancias de la sede provincial",
+        "casa gremial de mercaderes de la capital",
+        "almacén de leña de la Intendencia Real"
+      ],
+      "scene": {
+        "setup": "Encargo — {a}: con las primeras escarchas llega un pedido urgente de abundante leña seca de roble antes del crudo invierno. Solo pagarán buen precio si da llama viva y poco humo.",
+        "opts": [
+          {
+            "t": "Rajar sin descanso troncos duros y nudosos de roble en piezas parejas y atarlas en haces",
+            "stat": "str",
+            "ok": "Cada hachazo abre el tronco de cuajo y apilas dos cargas completas por encima de la cantidad pactada.",
+            "ko": "Los nudos duros traban la hoja una y otra vez; con los brazos doloridos apenas completas el cupo al ocaso."
+          },
+          {
+            "t": "Armar lotes combinados de ramilla de encendido y leños gruesos duraderos para subir su valor",
+            "stat": "biz",
+            "ok": "Encantados con lo fácil que prende el fogón, te dan propina extra y dejan contratado el abasto venidero.",
+            "ko": "Por pedir un precio demasiado alto pierdes la mitad del pedido frente a otro tratante y solo entregas el resto."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w07",
+      "m": "scene",
+      "title": "Afilar herramientas melladas: {a}",
+      "ladder": [
+        "pandilla de zagales leñadores del cerro",
+        "cuadrilla de jornaleros del caserío bajo",
+        "mozos de un tratante de leña del mercado",
+        "operarios de una carbonera del barranco",
+        "cuadrilla ribereña de balseros",
+        "partida de corta del monte comarcal",
+        "aserradores de un maderero del puerto",
+        "carpinteros de ribera del astillero naval",
+        "artesanos del taller de obras comarcal",
+        "cuerpo mayor de carpinteros de Palacio"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: de tanto abatir troncos duros, las hachas están romas y los dientes de sierra torcidos solo sueltan serrín. Hay que dejar todo bien afilado hoy mismo para no frenar la corta venidera.",
+        "opts": [
+          {
+            "t": "Alternar piedras de grano grueso y fino para levantar al milímetro el filo del hacha y la traba de sierra",
+            "stat": "cra",
+            "ok": "Los filos vivos como escarcha muerden el roble grueso cual cuajada tierna y duplican el ritmo de tala.",
+            "ko": "Abres demasiado la traba de los dientes y la hoja se atasca al tirar, obligándote a repasarla de nuevo."
+          },
+          {
+            "t": "Entregar buen carbón de roble a tu herrero de confianza para caldear acero nuevo en los filos gastados",
+            "stat": "biz",
+            "ok": "El refuerzo de acero templado a cambio de un saco de carbón resiste hasta los nudos pétreos sin mellarse.",
+            "ko": "El retraso de encargos en la fragua impide recogerlas a punto y sales del paso con un afilado provisional."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w08",
+      "m": "scene",
+      "title": "Bajar tronco trabado en un risco: {a}",
+      "ladder": [
+        "abedul duro en el ribazo trasero",
+        "fresno sobre la falda de la cañada",
+        "pino rojo grueso a media ladera",
+        "abeto tras el templo serrano",
+        "olmo junto al claro de roza",
+        "tronco enorme bajo la cresta del puerto",
+        "pino coreano sobre la cascada",
+        "gran roble al pie del muro del fuerte",
+        "pino diamante de garganta honda en Seorak",
+        "pino real de corazón rubio en cumbre vedada"
+      ],
+      "scene": {
+        "setup": "Urgencia — {a}: tras la tala, la base del tronco resbaló y quedó detenida al borde mismo de un saliente escarpado. Un mal toque puede aplastar a la cuadrilla o despeñar y hacer añicos la madera.",
+        "opts": [
+          {
+            "t": "Pasar cuerda gruesa por una peña superior a modo de polea para arriar el peso poco a poco",
+            "stat": "tac",
+            "ok": "El roce controlado de la soga doma el peso enorme y deposita el tronco intacto sobre la senda llana.",
+            "ko": "La arista viva de la roca corta la cuerda y el madero rueda barranco abajo rajándose por la punta."
+          },
+          {
+            "t": "Afianzar bien los pies y apalancar con brío la base para encauzarla por una vaguada segura",
+            "stat": "str",
+            "ok": "De un solo empuje certero desvías el tronco hacia el canal limpio, salvando sin daño a hombres y madera.",
+            "ko": "La hojarasca húmeda resbala bajo tus botas; tras un susto mayúsculo llamas a más compañeros para bajarlo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w09",
+      "m": "scene",
+      "title": "Ahuyentar taladores furtivos: {a}",
+      "ladder": [
+        "pinar protegido a la entrada de la aldea",
+        "pinar ancestral del linaje",
+        "bosque reservado detrás de la academia",
+        "vivero maderero de la oficina comarcal",
+        "pinar costero cortavientos del puerto",
+        "bosque naval para buques de guerra",
+        "monte vedado bajo sello provincial",
+        "pinar naval de ribera en Anmyeondo",
+        "reserva real de pino rubio en Gangwon",
+        "monte sagrado vedado de una tumba real"
+      ],
+      "scene": {
+        "setup": "Alerta — {a}: aprovechando la bruma nocturna, una banda furtiva se ha colado en el monte y aplica la sierra a pinos gigantes protegidos por ley. Debes cerrarles el paso al instante.",
+        "opts": [
+          {
+            "t": "Plantarte delante apoyado en el astil del hacha e imponer respeto para que suelten las herramientas",
+            "stat": "str",
+            "ok": "Acobardados por tu porte imponente, abandonan troncos y sierras y huyen a todo correr.",
+            "ko": "Superado en número, logras echarlos tras un forcejeo, aunque ya habían derribado dos pinos grandes."
+          },
+          {
+            "t": "Gritar la grave pena que acarrea talar pinos reales y anunciar que los guardias cercan la falda",
+            "stat": "spe",
+            "ok": "Aterrados al oír que la guardia cierra la bajada del monte, se dispersan dejando toda la madera cortada.",
+            "ko": "El cabecilla astuto huele el farol y se planta hasta que acudes con los demás guardas del monte."
+          },
+          {
+            "t": "Cruzar de antemano troncos en el paso estrecho de bajada para cortarles la retirada",
+            "stat": "tac",
+            "ok": "Atrapados sin salida en el desfiladero, entregas a la banda entera y la madera robada ante la alcaldía.",
+            "ko": "Escapan por una vereda lateral en la oscuridad, aunque recuperas íntegros los troncos abatidos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w10",
+      "m": "scene",
+      "title": "Plantar renuevos en monte pelado: {a}",
+      "ladder": [
+        "ladera desmoronada tras las casas",
+        "cerro trasero pelado por sacar leña",
+        "cuesta desgajada sobre el arroyo",
+        "borde erosionado del pastizal común",
+        "falda quemada de una antigua roza",
+        "terreno de monte recién talado",
+        "dunas costeras batidas por el viento",
+        "lomas calvas fuera de la muralla",
+        "faldas de Namsan y Bugak en Hanyang",
+        "zonas de repoblación de montes reales"
+      ],
+      "scene": {
+        "setup": "Encargo — {a}: con la tierra roja al descubierto, cada lluvia arrastra torrentes de lodo pendiente abajo. Hay que plantar pinos y robles jóvenes de raíz firme para sujetar el suelo.",
+        "opts": [
+          {
+            "t": "Estudiar sol y hondura del suelo para alternar pinos y robles donde se abriguen mutuamente",
+            "stat": "int",
+            "ok": "Calculando drenaje y resguardo del viento, cada plantón recibe la lluvia primaveral y prende con vigor.",
+            "ko": "Varias hileras puestas sin abono en arena pobre se marchitan pronto y exigen replantar huecos."
+          },
+          {
+            "t": "Cargar sin pausa el armazón de plantones y los cubos de agua hasta cubrir toda la cuesta",
+            "stat": "str",
+            "ok": "Empapado en sudor de arriba abajo, conviertes la ladera desnuda en un tierno bosque reverdecido.",
+            "ko": "Por abrir demasiados hoyos de golpe cae el sol antes de terminar y la cresta alta queda pendiente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w11",
+      "m": "scene",
+      "title": "Regatear el precio justo de madera: {a}",
+      "ladder": [
+        "vigas cuadradas de roble en puesto de feria",
+        "abedul duro para taller de vajilla de madera",
+        "zelkova destinada a la fábrica de carros",
+        "tablones de pino apilados en el muelle",
+        "troncos de pilar para casona nueva",
+        "cabrios curados para reparar la escuela",
+        "vigas selectas para talleres provinciales",
+        "lotes de troncos en el muelle de Mapo",
+        "madera de obra al por mayor en la capital",
+        "tablones de primera para caravana fronteriza"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: ante la partida lograda con tu sudor, el corredor de la posada busca pretextos en nudos y humedad para tirar el precio por los suelos. Debes demostrar su calidad y cobrar lo justo.",
+        "opts": [
+          {
+            "t": "Pasar el cepillo al corte para mostrar una veta sedosa y bien curada a la sombra sin alabeo",
+            "stat": "cra",
+            "ok": "Al brillar la fibra limpia como seda bajo el cepillo, el corredor calla toda queja y paga la mejor tarifa.",
+            "ko": "En el madero cepillado de muestra asoma un pequeño nudo interno y debes rebajar un poco el precio."
+          },
+          {
+            "t": "Invocar la escasez en plena época de obras y amagar con vender el lote a otra compañía",
+            "stat": "biz",
+            "ok": "Temiendo quedarse sin género, el comprador ofrece sobreprecio y adelanto en plata para cerrar el trato.",
+            "ko": "Por tensar demasiado la cuerda se rompe el acuerdo y debes arrastrar la carreta hasta el mercado vecino."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w12",
+      "m": "scene",
+      "title": "Guiar a perdidos entre la niebla: {a}",
+      "ladder": [
+        "muchacha recolectora de brotes en el cerro",
+        "joven estudiante rural que cruzaba el puerto",
+        "anciano buscador de hierbas en la quebrada",
+        "cuadrilla de buhoneros en lo alto del collado",
+        "peregrinos de visita al templo montés",
+        "cortejo nupcial camino del otro valle",
+        "escribanos que llevaban tributo serrano",
+        "agrimensores oficiales en labor de mapa",
+        "oficial fronterizo en patrulla de montaña",
+        "enviados reales rumbo a un templo sagrado"
+      ],
+      "scene": {
+        "setup": "Urgencia — {a}: en medio de una niebla cerrada donde no se ve a un paso, han perdido el rumbo a media cumbre. Solo quien conoce cada cresta como la palma de su mano puede bajarlos antes del ocaso.",
+        "opts": [
+          {
+            "t": "Orientarse por el musgo de las peñas y el rumor del agua para guiar por la loma más tendida",
+            "stat": "int",
+            "ok": "Sin errar un solo cruce entre la bruma espesa, los dejas sanos y salvos ante la posada del camino real con buena paga.",
+            "ko": "Te desvías una vez en una cañada parecida y llegáis ya cerrada la oscuridad alumbrándoos con teas."
+          },
+          {
+            "t": "Serenar a los asustados con voz firme y cargar tú mismo sobre la espalda sus bultos más pesados",
+            "stat": "cha",
+            "ok": "Tu paso seguro y tu trato considerado tranquilizan a todos y forjan una amistad duradera en el descenso.",
+            "ko": "Un tropiezo asusta a uno del grupo y detenerse a calmarlo demora la bajada de la montaña."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w13",
+      "m": "scene",
+      "title": "Defender el tajo ante jabalíes: {a}",
+      "ladder": [
+        "linde del cerro donde recogen bellotas",
+        "patio de una carbonera solitaria al pie del monte",
+        "cañada honda frecuentada por verduleras",
+        "ribera de arroyo donde almuerzan leñadores",
+        "explanada de acopio de troncos del monte",
+        "tajo de corta tras las chozas de roza",
+        "patio mayor de hornos con guardia nocturna",
+        "orilla alta donde se atan balsas madereras",
+        "campamento serrano de corta de pino diamante",
+        "barracones de un gran campamento maderero estatal"
+      ],
+      "scene": {
+        "setup": "Alerta — {a}: una piara de jabalíes furiosos merodea junto al lugar y amenaza a los trabajadores. Embestir a lo loco causará heridos, pero huir sin más dejará destrozados aperos y maderas.",
+        "opts": [
+          {
+            "t": "Encender grandes teas resinosas y entrechocar gongs y hojas de hacha para espantarlos con estruendo",
+            "stat": "tac",
+            "ok": "Asustada por las llamas y el fragor del hierro, la piara huye tras la loma sin que nadie sufra un rasguño.",
+            "ko": "El viento echa el humo de las teas hacia la cuadrilla causando breve revuelo, aunque los jabalíes se retiran."
+          },
+          {
+            "t": "Plantarse al frente con un grueso garrote de roble y el hacha para dar margen de repliegue a todos",
+            "stat": "str",
+            "ok": "Ante tu temple inamovible, el jabalí guía tuerce el rumbo y se pierde entre la maleza.",
+            "ko": "Al esquivar una embestida se te rasga la ropa en las zarzas, pero pones a salvo a toda la cuadrilla."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w14",
+      "m": "scene",
+      "title": "Labrar mangos resistentes de madera: {a}",
+      "ladder": [
+        "cuarto comunal de aperos de la aldea baja",
+        "molino vecinal y pisón de grano",
+        "cuadrilla maderera del monte vecino",
+        "fragua de hierro de la feria comarcal",
+        "taller portuario de reparación de barcas",
+        "cuadrilla de canteros de la pedrera local",
+        "taller de carretas de la estación de posta",
+        "armería de reparo de la guarnición serrana",
+        "taller provincial de lanzas y alabardas",
+        "armería especial del Comando de Instrucción"
+      ],
+      "scene": {
+        "setup": "Encargo — {a}: piden madera curada y tenaz de abedul duro y fresno para encabar mazos, hachas, lanzas y aperos. Usar fibra torcida o madera verde hará que se quiebren al golpear y provoquen desgracias.",
+        "opts": [
+          {
+            "t": "Desbastar con azuela y cepillo siguiendo la veta recta para que ciñan suaves a la mano",
+            "stat": "cra",
+            "ok": "Salen mangos soberbios que ni ceden bajo el golpe ni levantan ampollas, atrayendo pedidos en cadena.",
+            "ko": "Algunas piezas quedan rebajadas de más y debes labrar troncos nuevos para completar la entrega."
+          },
+          {
+            "t": "Escoger fresno elástico para impacto y abedul denso para carga según el oficio de cada pieza",
+            "stat": "int",
+            "ok": "Al casar cada herramienta con su especie ideal duplicas su aguante y cosechas elogios de los artesanos.",
+            "ko": "Por usar solo abedul pesado se quejan del cansancio en la muñeca y debes cambiar parte por madera ligera."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w15",
+      "m": "scene",
+      "title": "Sacar troncos atascados del cauce: {a}",
+      "ladder": [
+        "acequia de la pequeña presa del arrozal alto",
+        "pasaderas del lavadero del pueblo",
+        "bocatoma del canal del molino hidráulico",
+        "pilares del puente del arroyo bajo",
+        "embarcadero de atraque de la barca de paso",
+        "compuerta del embalse de la comarca",
+        "arcos bajo el puente de piedra del mercado",
+        "bocana portuaria de barcazas tributarias",
+        "pilares del puente Supyogyo en Cheonggyecheon",
+        "puntales del puente de barcas sobre el río Han"
+      ],
+      "scene": {
+        "setup": "Urgencia — {a}: ramas y troncos arrastrados por el aguacero se han trabado en el paso y el agua amenaza con desbordar. Si no los sacas ya cederá el dique, y además darán buena leña.",
+        "opts": [
+          {
+            "t": "Enganchar pértigas con garfio y sogas para tirar con fuerza desde tierra firme",
+            "stat": "str",
+            "ok": "Al arrancar el tronco mayor del fondo se deshace todo el tapón y la corriente vuelve a fluir despejada.",
+            "ko": "El peso empapado hace resbalar la cuerda y caes sentado en el barro antes de lograr arrastrarlo fuera."
+          },
+          {
+            "t": "Destrabar primero con la pértiga la rama clave que sujeta el nudo para sacar el resto en orden",
+            "stat": "tac",
+            "ok": "Igual que al soltar un lazo, basta mover la pieza maestra para que la pila derive mansa hacia la orilla.",
+            "ko": "Tocas el madero equivocado y la pila entera se suelta río abajo, obligándote a recogerla más adelante."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w16",
+      "m": "scene",
+      "title": "Reunir teas resinosas de pino: {a}",
+      "ladder": [
+        "fogón de cocina de choza campesina",
+        "grupo de caminantes en ruta nocturna",
+        "aula nocturna de una escuela rural humilde",
+        "puesto de farol guía para barcas del puerto",
+        "cuartos de candil de una posada serrana",
+        "puesto de ronda nocturna de la villa",
+        "galería profunda de una mina de mineral",
+        "atalaya costera de almenaras nocturnas",
+        "guardia nocturna de las murallas del fuerte",
+        "campo real de instrucción militar nocturna"
+      ],
+      "scene": {
+        "setup": "Encargo — {a}: como el aceite de lámpara escasea, llueven pedidos urgentes de astillas luminosas para alumbrar y prender fuego. Debes hallar nudos viejos de pino saturados de resina que resistan viento y lluvia.",
+        "opts": [
+          {
+            "t": "Extraer de tocones secos de pino viejo solo el corazón donde la resina cuajó como ámbar",
+            "stat": "int",
+            "ok": "Basta acercar una chispa para que ardan claras y fragantes; tu carga entera recibe grandes alabanzas.",
+            "ko": "Mezclas ramas verdes rojizas por fuera que echan demasiado hollín y te obligan a volver a escogerlas."
+          },
+          {
+            "t": "Rajar piezas de largo uniforme cómodas de empuñar y atarlas con corteza de kudzu para vender mejor",
+            "stat": "cra",
+            "ok": "Los haces pulcros arden con llama pareja, se manejan sin esfuerzo y se agotan enseguida en el mercado.",
+            "ko": "La resina pegajosa pringa manos y mangas dejando atados toscos a la vista, aunque de llama vigorosa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w17",
+      "m": "scene",
+      "title": "Curar tablones recién aserrados: {a}",
+      "ladder": [
+        "tablas de pino para alacenas sencillas",
+        "madera dura para telares y ruecas",
+        "tablones de tilo para arcas nupciales",
+        "tablas de paulonia para estantes de academia",
+        "madera de paulonia para cítaras de taller",
+        "bloques de cerezo montés para planchas de sutra",
+        "tablones de ginkgo para rótulos de hospedería",
+        "tablas de caqui negro para cómodas nobles",
+        "abedul para restaurar el templo Haeinsa",
+        "troncos de abedul duro para vasos del Santuario Real"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: la partida conseguida para obra fina aún guarda mucha savia y humedad. Al sol directo se agrieta de cuajo y en sombra húmeda se pudre, así que todo depende de tu arte de secado.",
+        "opts": [
+          {
+            "t": "Descortezar parejo y apilar en entramado cruzado bajo alero ventilado para un secado pausado",
+            "stat": "cra",
+            "ok": "Secan derechas y firmes sin una sola fisura, y los maestros ebanistas pujan con sobreprecio por llevárselas.",
+            "ko": "Los calzos bajos quedan cortos de altura y la humedad del suelo mancha algunas tablas de la fila inferior."
+          },
+          {
+            "t": "Untar barro y aceite de perilla en ambos cortes para evitar que el agua escape de golpe y raje las puntas",
+            "stat": "int",
+            "ok": "Los extremos quedan intactos y el interior seca por igual, ganando la aprobación inmediata del taller.",
+            "ko": "La capa fina de barro se desprende en un extremo y abre leves grietas que debes recortar antes de entregar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w18",
+      "m": "scene",
+      "title": "Proveer maderos curvos de ribera: {a}",
+      "ladder": [
+        "barca pequeña de paso fluvial",
+        "chalupa costera de pesca de bajura",
+        "barco mediano de acarreo de salinas",
+        "barcaza fluvial de grano tributario",
+        "mercante de altura para oleaje bravo",
+        "navío de caballos tributarios de la ruta de Jeju",
+        "embarcación ligera de exploración naval",
+        "galera principal panokseon contra piratas",
+        "buque tortuga acorazado del Mando Naval",
+        "nave capitana de la embajada a Tsushima"
+      ],
+      "scene": {
+        "setup": "Encargo — {a}: un carpintero de ribera acude en busca de madera para construir el casco. A diferencia de los pilares rectos, la quilla y las cuadernas exigen pinos curvos moldeados de forma natural por el viento.",
+        "opts": [
+          {
+            "t": "Elegir pinos costeros curtidos por la brisa marina cuya fibra densa siga la curva exacta del casco",
+            "stat": "int",
+            "ok": "Las piezas curvas naturales encajan en el costillaje sin forzarlas y dan vida a una embarcación recia.",
+            "ko": "El arco difiere un poco del plano y el maestro de ribera debe rebajar bastante más con la azuela."
+          },
+          {
+            "t": "Bajar los pesados troncos hasta el muelle sobre rodillos de madera sin dañar la superficie",
+            "stat": "tac",
+            "ok": "Alternando los rodillos con fluidez entregas toda la madera en el astillero mucho antes del plazo.",
+            "ko": "Los rodillos se hunden en un tramo fangoso y gastas plata extra en alquilar dos bueyes de tiro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w19",
+      "m": "scene",
+      "title": "Mediar disputa de lindes madereros: {a}",
+      "ladder": [
+        "loma trasera entre la aldea alta y la baja",
+        "cañada de robles de dos cuadrillas carboneras",
+        "cumbre donde lindan dos montes de linaje",
+        "bosque hondo disputado por dos compañías",
+        "linde entre monte monástico y bosque vecinal",
+        "pinar frondoso en la raya de dos comarcas",
+        "falda compartida por cuadrillas reales y leñadores",
+        "raya entre reserva naval y monte provincial",
+        "gran bosque de los gremios madereros del sur",
+        "selva de Daegwallyeong con capataces del reino"
+      ],
+      "scene": {
+        "setup": "Urgencia — {a}: en plena cresta dos cuadrillas se encaran empuñando los mangos del hacha y reclamando la zona de corta. Si estalla la pelea habrá heridos y la alcaldía clausurará todo el monte.",
+        "opts": [
+          {
+            "t": "Cotejar juntos viejos planos del monte y las piedras divisorias de aguas para clavar mojones justos",
+            "stat": "int",
+            "ok": "El deslinde claro por crestas y vertientes convence a ambos bandos sin queja y acaban brindando con vino de arroz.",
+            "ko": "Las líneas borrosas del mapa mantienen la porfía, pero aceptan dejar el barranco central como franja común."
+          },
+          {
+            "t": "Advertir que si acaban presos ambos perderán todo y proponer compartir el camino de saca",
+            "stat": "spe",
+            "ok": "Tu cálculo certero de pérdidas y ganancias hace bajar las hachas y pactar una senda común de arrastre.",
+            "ko": "Los mozos más exaltados tardan en ceder y debes llamar aparte a los mayores para apaciguar los ánimos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w20",
+      "m": "scene",
+      "title": "Abrir senda nevada de acarreo: {a}",
+      "ladder": [
+        "entrada al cerro tras la aldea",
+        "caserío serrano aislado por la nieve",
+        "collado hacia la carbonera del barranco",
+        "puerto de Bakdal rumbo a la feria",
+        "cuesta de la cañada del tajo superior",
+        "paso cerrado de postas tras la estación",
+        "senda de ofrendas de arroz al templo alto",
+        "camino cuesta arriba de abasto al fuerte",
+        "noventa y nueve curvas de Daegwallyeong",
+        "ruta de víveres de los seis fuertes norteños"
+      ],
+      "scene": {
+        "setup": "Urgencia — {a}: una gran nevada cubre el paso hasta la cintura y deja inmovilizados a cargadores y trineos de bueyes. Antes de que hiele duro debes abrir carril para transportar la leña invernal.",
+        "opts": [
+          {
+            "t": "Calzar raquetas de nieve al frente para apisonar el firme y trazar un carril liso para los trineos",
+            "stat": "tac",
+            "ok": "Los trineos de madera se deslizan veloces sobre la nieve compactada y acarrean la leña con el doble de soltura.",
+            "ko": "Se suelta una correa de la raqueta y te hundes en la nieve, pero antes del ocaso dejas abierto un paso estrecho."
+          },
+          {
+            "t": "Palear sin tregua los ventisqueros con anchas palas de madera hasta despejar un camino amplio",
+            "stat": "str",
+            "ok": "Echando vaho por los hombros abres una senda holgada por la que cruzan seguros leñadores y vecinos.",
+            "ko": "El vendaval vuelve a cegar lo paleado arriba y hoy solo consigues despejar el tramo bajo más urgente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w21",
+      "m": "scene",
+      "title": "Apaciguar quejas por humo de horno: {a}",
+      "ladder": [
+        "labrador de un sembrado de soja valle abajo",
+        "lavanderas de las piedras del arroyo",
+        "dueño del huerto de perales de la falda",
+        "maestro de la escuela al pie de la colina",
+        "anciano propenso a toser de la casona vecina",
+        "posaderos y taberneros de la entrada ferial",
+        "abad y monjes de un templo cercano",
+        "letrados confucianos y hacendados de la zona",
+        "ministro alojado en su quinta de recreo",
+        "guardián oficial del recinto de la tumba real"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: el viento empuja hacia sus tierras el humo de la carbonera y de la quema de ramaje, desatando airadas protestas. Si no calmas pronto su enojo, tendrás que apagar el fuego del horno.",
+        "opts": [
+          {
+            "t": "Elevar la chimenea según el viento y obsequiar ceniza fina para abono junto con buen carbón de roble",
+            "stat": "cha",
+            "ok": "El regalo de ceniza fértil para la labranza y carbón cálido disipa el enfado y los vuelve aliados tuyos.",
+            "ko": "Aceptan el presente a regañadientes e imponen bajar el fuego cada vez que sople viento hacia su lado."
+          },
+          {
+            "t": "Apartar toda leña verde húmeda y quemar solo roble bien seco para reducir el hollín a menos de la mitad",
+            "stat": "cra",
+            "ok": "Al ver subir aire limpio y trémulo en vez de humo negro por la chimenea, quienes protestaban asienten conformes.",
+            "ko": "Escoger cada tronco a mano reduce un poco la producción, pero apaga de raíz toda disputa vecinal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w22",
+      "m": "scene",
+      "title": "Talar árbol viejo con avispero: {a}",
+      "ladder": [
+        "albaricoquero viejo tras el establo",
+        "olmo hueco junto al alero de la escuela",
+        "sauce podrido junto al pozo",
+        "sófora inclinada junto al altar aldeano",
+        "roble seco en mitad de la corta",
+        "castaño añoso en la cerca del huerto",
+        "almez ahuecado junto a la cuadra de posta",
+        "abeto herido por rayo junto al portal monástico",
+        "ginkgo agrietado tras la alcaldía comarcal",
+        "zelkova carcomida junto al muro trasero real"
+      ],
+      "scene": {
+        "setup": "Urgencia — {a}: hay que abatir el tronco hueco antes de que se desplome, pero dentro de su oquedad zumba un enorme nido de avispones. Dar un hachazo a ciegas atraerá picaduras feroces por todo el cuerpo.",
+        "opts": [
+          {
+            "t": "Aprovechar el fresco del alba cuando dormitan para soplar humo de artemisa y retirar antes el nido",
+            "stat": "tac",
+            "ok": "Aturdidos por el humo espeso, los avispones ni se mueven mientras retiras limpio el panal y talas el tronco.",
+            "ko": "El humo aún ralo deja salir algunos avispones y debes cubrirte con una estera de paja para rematar la faena."
+          },
+          {
+            "t": "Envolverse de pies a cabeza con cáñamo grueso y bejucos para derribar la base de una tanda rápida",
+            "stat": "str",
+            "ok": "Aun rodeado de zumbidos furiosos, tus hachazos firmes abaten el tronco peligroso y sales ileso.",
+            "ko": "Un avispón se cuela por la bocamanga y te hincha el dorso de la mano, aunque logras quitar el árbol."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w23",
+      "m": "scene",
+      "title": "Rehacer puente de madera caído: {a}",
+      "ladder": [
+        "zanja de paso de carretas del arrozal alto",
+        "cruce del vado a la entrada del pueblo bajo",
+        "riachuelo ancho frente al mercado",
+        "paso de barranco en subida al templo serrano",
+        "río encajonado de ruta de buhoneros",
+        "afluente que corta el camino real comarcal",
+        "cauce rápido que cruzan los caballos de posta",
+        "foso hondo ante la puerta del fuerte serrano",
+        "río caudaloso extramuros de la sede provincial",
+        "gran cauce suburbano de la comitiva real"
+      ],
+      "scene": {
+        "setup": "Urgencia — {a}: la crecida brava hundió pilotes y tablero, cortando de cuajo el paso de caminantes y carros. Debes elegir troncos recios, hincar nuevos puntales y tender cubierta firme.",
+        "opts": [
+          {
+            "t": "Clavar hondo pilotes de castaño resistentes al agua y ensamblar sin holgura el tablero ranurado",
+            "stat": "cra",
+            "ok": "Ni siquiera cruje al pasar carretas cargadas de bueyes, ganándose la gratitud de cuantos cruzan a diario.",
+            "ko": "Un costado del tablero queda un pelo desnivelado y traquetea hasta que lo calzas a nivel con cuñas."
+          },
+          {
+            "t": "Entrar en persona al agua fría cargando postes pesados y gran mazo para plantar los puntales",
+            "stat": "str",
+            "ok": "Aguantando la corriente brava hincas gruesos pilares que dejan el puente mucho más sólido que antes.",
+            "ko": "El agua helada acalambra tus piernas y os turnáis por relevos hasta unir ambas orillas al caer el sol."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w24",
+      "m": "scene",
+      "title": "Adiestrar novatos en el hacha: {a}",
+      "ladder": [
+        "recadero menor de la cabaña del monte",
+        "mozo despeinado de la aldea",
+        "aprendiz torpe del patio de leña",
+        "tres jóvenes recién sumados a la corta",
+        "forasteros venidos a aprender en la carbonera",
+        "cinco taladores noveles de la cuadrilla",
+        "mozos reclutados por primera vez en faena comunal",
+        "nuevos cortadores del astillero naval",
+        "veinte aprendices de madererías capitalinas",
+        "jóvenes aspirantes a capataz de ocho provincias"
+      ],
+      "scene": {
+        "setup": "Encargo — {a}: al subir al monte con ellos, solo tensan los hombros, yerran los golpes y jadean sin tino. Para que rindan sin herirse debes corregir desde la raíz su postura.",
+        "opts": [
+          {
+            "t": "Mostrar cómo dejar caer el filo con giro de cintura y el propio peso del hacha en vez de puro brazo",
+            "stat": "cra",
+            "ok": "En cuanto comprenden cómo entra hondo el acero al soltar tensión, crece deprisa una pila alta de leña rajada.",
+            "ko": "Tu demostración luce impecable, pero tardan en soltar la muñeca y acaban con ampollas en las palmas."
+          },
+          {
+            "t": "Inculcar primero el control de caída del tronco y los gritos claros de aviso entre compañeros",
+            "stat": "cha",
+            "ok": "Se asienta la costumbre de avisarse y cuidarse unos a otros, y todo el monte trabaja ágil y sin accidentes.",
+            "ko": "Uno toma tus consejos a broma e intenta tumbar un pino sin avisar, hasta que tu reprimenda lo espabila."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w25",
+      "m": "scene",
+      "title": "Cumplir medidas de madera oficial: {a}",
+      "ladder": [
+        "taller de obras del concejo local",
+        "obra de reparo de la hospedería",
+        "obra del almacén de la alcaldía",
+        "reforma del establo de la posta",
+        "ampliación del granero fluvial",
+        "restauración del salón del gobernador",
+        "reparo de la armería del fuerte serrano",
+        "astillero del Mando Naval",
+        "taller capitalino de Obras Públicas",
+        "Dirección Real de Obras de Palacio"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: vence la entrega oficial y un inspector quisquilloso aguarda vara en mano para revisar medidas y recuento al detalle. Debes clavar dimensiones y cantidades sin dar pie a tacha alguna.",
+        "opts": [
+          {
+            "t": "Medir cada pieza dos veces antes, retirar tablas cortas y apilar piezas extra de margen",
+            "stat": "int",
+            "ok": "Medidas y cuentas cuadran al milímetro con el libro oficial, y el severo inspector estampa su sello al instante.",
+            "ko": "Olvidas calcular la merma al secar y debes aserrar sobre la marcha varias tablas nuevas para completar el lote."
+          },
+          {
+            "t": "Explicar con orden las condiciones del monte al inspector y obsequiarle carbón selecto de cortesía",
+            "stat": "biz",
+            "ok": "Complacido por tu pulcritud y tu trato generoso, el inspector aprueba la entrega y te confía la siguiente obra.",
+            "ko": "Das con un inspector inflexible que rechaza obsequios, aunque tu recuento honrado supera la revisión."
+          }
+        ]
+      }
+    }
+  ]
+}

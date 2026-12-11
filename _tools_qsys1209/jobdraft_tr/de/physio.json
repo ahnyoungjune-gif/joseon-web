@@ -1,0 +1,1018 @@
+{
+  "job": "physio",
+  "name": "Physiologe",
+  "chapters": [
+    "Laufbursche der Lebenspflegestube",
+    "Schüler der Lehre von Qi und Blut",
+    "Gesundheitsschüler der Kreisstadt",
+    "Forscher der Vier Konstitutionen",
+    "Lehrer für Atem- und Dehnübungen",
+    "Verfasser von Leitbahntafeln",
+    "Lebenspflegegelehrter der Provinz",
+    "Dozent für Körperlehre an der Akademie",
+    "Lebenspflegeberater der Hofapotheke",
+    "Großgelehrter der Lebenspflege im Reich"
+  ],
+  "templates": [
+    {
+      "id": "ps01",
+      "m": "scene",
+      "title": "Vier Konstitutionstypen bestimmen: {a}",
+      "ladder": [
+        "Schüler der kleinen Gassenschule",
+        "Frauen am Dorfbrunnen",
+        "Flussschiffer an der Fähre",
+        "Tuchhausierer auf dem Marktplatz",
+        "Eilboten der Poststation",
+        "Übende Mönche des Bergklosters",
+        "Amtsdiener der Provinzverwaltung",
+        "Gelehrte des Ostflügels der Akademie",
+        "Schriftprüfer der Hofbibliothek",
+        "Würdenträger des Königlichen Sippenamts"
+      ],
+      "scene": {
+        "setup": "{a} — Anhand von Knochenbau und Wesensart sollen Großes Yang, Großes Yin, Kleines Yang und Kleines Yin unterschieden werden. Da das äußere Erscheinungsbild allein manche Grenzfälle verschwimmen lässt, braucht es verlässliche Maßstäbe.",
+        "opts": [
+          {
+            "t": "Das Verhältnis von Brustumfang zu Taille messen und mit der gewohnten Schweißbildung abgleichen",
+            "stat": "int",
+            "ok": "Körpermaße und Stärke der inneren Organe fügen sich schlüssig zusammen und scheiden alle vier Typen glasklar.",
+            "ko": "Fülliger Leib und kräftiger Knochenbau werden verwechselt, sodass die Übersichtstafel von Grund auf neu angelegt werden muss."
+          },
+          {
+            "t": "Im ruhigen Gespräch behutsam herauslocken, ob das Gemüt eher rasch oder bedächtig schwingt",
+            "stat": "spe",
+            "ok": "Tonfall und Blick verraten die natürliche Richtung der Lebenskraft und klären selbst zweifelhafte Fälle eindeutig.",
+            "ko": "Steife Fragen machen die Befragten verschlossen, sodass ihre wahre Wesensart hinter höflicher Zurückhaltung verborgen bleibt."
+          },
+          {
+            "t": "Abwechselnd warmen Tee und kühles Wasser reichen, um zu prüfen, was dem Magen besser bekommt",
+            "stat": "tac",
+            "ok": "Gesichtsfarbe und Aufstoßen unterscheiden sich nach dem Trinken deutlich und bestätigen Kälte- oder Hitzenatur der Organe.",
+            "ko": "Da vorab nicht auf nüchternen Magen geachtet wurde, lassen sich die Reaktionen auf die Wassertemperatur kaum vergleichen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps02",
+      "m": "scene",
+      "title": "Passenden Ernährungsplan aufstellen: {a}",
+      "ladder": [
+        "Verwitwete Mutter in der Strohhütte",
+        "Arbeiterehepaar aus der Getreidemühle",
+        "Internatsschüler einer Landakademie",
+        "Vorsteher der konfuzianischen Kreisschule",
+        "Wachsoldaten des Garnisonslagers",
+        "Ruderertrupp der Steuergetreidekähne",
+        "Beiräte der örtlichen Ratsstube",
+        "Schreiber der Sechs Ministerien",
+        "Beamte des Kronprinzen-Lehramtes",
+        "Hofdamen der Königlichen Hofküche"
+      ],
+      "scene": {
+        "setup": "{a} — Aus passenden Getreidesorten und Gemüsen der Jahreszeiten soll ein ausgewogener Speiseplan zusammengestellt werden. Nur wenn die Kost auf Kälte und Wärme des Körpers abgestimmt ist, bleibt die Verdauung beschwerdefrei.",
+        "opts": [
+          {
+            "t": "Stärke und Schwäche der fünf Speicherorgane abwägen und eine ausgeglichene Getreidemischung verordnen",
+            "stat": "int",
+            "ok": "Hirse, Klebreis und Buchweizen greifen je nach Konstitution harmonisch ineinander und stärken spürbar die Mitte.",
+            "ko": "Ein Übermaß an kühlendem Getreide führt prompt zu Klagen über ein kaltes Gefühl im Unterleib."
+          },
+          {
+            "t": "Den Speiseplan sparsam aus frischen Marktkräutern und heimischen Würzpasten der jeweiligen Jahreszeit aufbauen",
+            "stat": "biz",
+            "ok": "Ganz ohne teure Arzneien entsteht aus Marktgemüse und Sojapaste eine treffliche Kost, die überall Beifall findet.",
+            "ko": "Seltene und kostspielige Zutaten auf der Liste ernten bloß Murren, weil niemand sie im Alltag beschaffen kann."
+          },
+          {
+            "t": "Vertraute Essgewohnheiten aufmerksam anhören und eine sanfte schrittweise Umstellung vorschlagen",
+            "stat": "cha",
+            "ok": "Weil der gewohnte Geschmack geachtet und Beilagen behutsam getauscht werden, schlägt der Plan mühelos im Alltag Wurzeln.",
+            "ko": "Das schroffe Verbot beliebter Speisen bewirkt nur, dass alsbald wieder zu den alten Gewohnheiten zurückgekehrt wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps03",
+      "m": "scene",
+      "title": "Leitbahntafel anschaulich zeichnen: {a}",
+      "ladder": [
+        "Handgeschriebenes Heft der Studierklause",
+        "Wandrollbild für die Dorfschulstube",
+        "Einführungsheft der Landapotheke",
+        "Lehrbuch für Gesundheitskurse der Stadt",
+        "Bildband der Akademiebibliothek",
+        "Holzdruckausgabe der Provinzverwaltung",
+        "Austauschband südlicher Heilkundiger",
+        "Illustrierter Druckband aus Jeonju",
+        "Letternsatzdruck des Hofdruckamtes",
+        "Farbiges Faltbuch für den König"
+      ],
+      "scene": {
+        "setup": "{a} — Die zwölf Hauptleitbahnen von Qi und Blut sowie die wichtigsten Punkte werden bildlich dargestellt. Stimmen die Knochenproportionen in Vorder-, Rück- und Seitenansicht nicht genau, greifen Lernende leicht an die falsche Stelle.",
+        "opts": [
+          {
+            "t": "Strichstärke der Tusche sowie rote und blaue Farben abstufen, um auf- und absteigende Bahnen klar zu trennen",
+            "stat": "cra",
+            "ok": "Yin- und Yang-Bahnen heben sich auf einen Blick voneinander ab, sodass selbst Anfänger keinen Verlauf verwechseln.",
+            "ko": "An einer Kreuzung läuft feuchte Tusche ineinander und lässt zwei benachbarte Bahnen zu einem Klecks verschwimmen."
+          },
+          {
+            "t": "Das Knochenmaß klassischer Heilschriften abgleichen, um die Punktabstände zwischen den Gelenken exakt festzulegen",
+            "stat": "int",
+            "ok": "Verlässliche Proportionsmaße entstehen, mit denen Groß und Klein jeden Punkt am eigenen Fingerglied abmessen können.",
+            "ko": "Ein Rechenfehler bei den Gliedmaßen verschiebt wichtige Punkte um Fingerbreite an die falsche Sehne."
+          },
+          {
+            "t": "An die Bildränder kurze, klangvolle Merkverse setzen, die sich leicht auswendig aufsagen lassen",
+            "stat": "spe",
+            "ok": "Dank des eingängigen Rhythmus prägt sich die verwickelte Reihenfolge aller zwölf Leitbahnen mühelos ein.",
+            "ko": "Zu viele entlegene Fachwörter in den Versen machen die Merksprüche schwerer verständlich als die Zeichnung selbst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps04",
+      "m": "scene",
+      "title": "Morgendliche Dehn- und Leitübungen lehren: {a}",
+      "ladder": [
+        "Ältere Nachbarn beim Morgenspaziergang",
+        "Weberinnen aus der Webstube",
+        "Lackhandwerker der Kunstwerkstatt",
+        "Novizen eines Bergklosters",
+        "Lastenträger vom Hafenplatz",
+        "Dienstleute des amtlichen Gästehauses",
+        "Abschreiber der Hauptstadt-Pinselläden",
+        "Nachtdienst-Gelehrte des Berateramtes",
+        "Hofdiener im Palastdienst",
+        "Greise Staatsmänner des Ehrenamtes"
+      ],
+      "scene": {
+        "setup": "{a} — Am Morgen sollen steife Gelenke gelöst und Qi sowie Blut durch sanfte Leitübungen in Fluss gebracht werden. Damit ungelenke Teilnehmer sich durch Übereifer keine Zerrung zuziehen, muss der Ablauf wohlüberlegt aufgebaut sein.",
+        "opts": [
+          {
+            "t": "Vorn vortreten und das Strecken der Glieder sowie das Drehen der Hüfte in vorbildlicher Haltung vorführen",
+            "stat": "str",
+            "ok": "Die ruhige, sichere Ausführung zieht alle Blicke an, sodass sämtliche Teilnehmer bis in Zehen- und Fingerspitzen sauber mitgehen.",
+            "ko": "Übertrieben tiefe Beugen schrecken Ungeübte ab, sodass mehrere vorzeitig aufgeben und sich niedersetzen."
+          },
+          {
+            "t": "Sanfte Zählrufe genau auf das Ausatmen abstimmen, damit alle mühelos im selben Schwung folgen",
+            "stat": "cha",
+            "ok": "Zu gelassenen Zurufen verschmelzen Atem und Bewegung, verspannte Schultern lösen sich, und heiteres Lächeln macht die Runde.",
+            "ko": "Schwankendes Zähltempo verleitet viele dazu, die Luft anzuhalten und den steifen Leib ruckartig zu verbiegen."
+          },
+          {
+            "t": "Vom leichten Kreisen der Handgelenke und des Nackens Schritt für Schritt bis zur Rumpfbeuge aufbauen",
+            "stat": "tac",
+            "ok": "Erst kreist Wärme durch die kleinen Gelenke, dann dehnen sich die großen Muskeln, sodass sich alle gelöst und frisch fühlen.",
+            "ko": "Das allzu ausgedehnte Aufwärmen lässt kaum noch Raum für die eigentlichen Kernübungen von Hüfte und Rücken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps05",
+      "m": "scene",
+      "title": "Tiefe Unterbauchatmung schulen: {a}",
+      "ladder": [
+        "Schwächlicher Junggeselle von nebenan",
+        "Prüfungsschüler der Dorfschule",
+        "Junger Kräutersammler aus dem Bergtal",
+        "Leseschüler der Kreisschule",
+        "Bogenschützen auf dem Übungsplatz",
+        "Wachposten auf der Bergfestung",
+        "Protokollschreiber der Hofkanzlei",
+        "Vortragsgelehrte der Studienhalle",
+        "Reiteroffiziere des Truppenübungsamtes",
+        "Prinzen der Königlichen Sippschaftsschule"
+      ],
+      "scene": {
+        "setup": "{a} — Der Atem bleibt flach oben in der Brust hängen, sodass schon bei geringer Mühe die Schultern zucken und die Kraft schwindet. Durch gezielte Atemschulung soll die Lebenskraft ruhig tief unter den Nabel sinken.",
+        "opts": [
+          {
+            "t": "Die flache Hand unter den Nabel legen lassen und gemeinsam tiefes Einatmen sowie ruhiges Halten üben",
+            "stat": "str",
+            "ok": "Im Gleichklang mit deinem ruhigen Vorbild glättet sich die hastige Brust, und im Unterbauch breitet sich satte Wärme aus.",
+            "ko": "Zu strenges Drängen auf tiefes Luftanhalten treibt bloß Röte ins Gesicht und schnürt die Brust noch enger zu."
+          },
+          {
+            "t": "Am Gleichnis glimmender Holzkohle im Becken anschaulich erklären, wie Ein- und Ausatmen gleichmäßig fließen",
+            "stat": "spe",
+            "ok": "Wer begreift, dass hastiges Blasen die Glut erstickt, atmet fortan so sanft, dass an der Nasenspitze kein Laut mehr hörbar ist.",
+            "ko": "Über dem ausgiebigen Reden in Bildern bleibt unbemerkt, wie mehrere Übende krumm im Rücken zusammensacken."
+          },
+          {
+            "t": "An den Kerben eines dünnen Räucherstäbchens ein sichtbares Maß setzen, um den Ausatem Zug um Zug zu vertiefen",
+            "stat": "cra",
+            "ok": "Der ruhige Rauchfaden vertreibt jede Ungeduld und lässt den Atem von Übung zu Übung spürbar tiefer werden.",
+            "ko": "In der stickigen Stube reizt dichter Räucherqualm zum Husten und bringt die Atemruhe durcheinander."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps06",
+      "m": "scene",
+      "title": "Schlaftiefe im Wandel der Jahreszeiten prüfen: {a}",
+      "ladder": [
+        "Knechtsbrüder aus der Feldhütte",
+        "Brenner der Tonkrugwerkstatt",
+        "Brandrodungsfamilie im Bergdorf",
+        "Papierhändler vom städtischen Markt",
+        "Salzsieder an der Meeresküste",
+        "Gerichtsdiener der Kreisverwaltung",
+        "Nachtwächter der Hauptstadtstreife",
+        "Chronisten des Geschichtsamtes",
+        "Rechnungsbeamte der Hofschatzkammer",
+        "Wachdamen im Palast der Kronprinzessin"
+      ],
+      "scene": {
+        "setup": "{a} — Schlaftiefe und morgendliche Frische werden über die verschiedenen Abschnitte des Jahreskreises hinweg verglichen. Es gilt zu klären, wie der Körper seine Yang-Kraft bei hellem Sommerlicht gegenüber dunklen Winternächten bewahrt.",
+        "opts": [
+          {
+            "t": "Einschlaf- und Aufwachzeit tabellarisch mit Morgenpuls sowie Klarheit der Augen gegenüberstellen",
+            "stat": "int",
+            "ok": "Deutlich zeigt sich, dass ein Aufstehen im Einklang mit dem jeweiligen Sonnenaufgang die Yang-Kraft am besten schützt.",
+            "ko": "Abendliche Mahlzeiten und schwere körperliche Arbeit blieben unvermerkt, wodurch der reine Schlafeinfluss verschwimmt."
+          },
+          {
+            "t": "Zugluft im Schlafraum und Höhe der Buchweizenkissen vereinheitlichen, ehe die Schlafruhe verglichen wird",
+            "stat": "tac",
+            "ok": "Ohne Nackenzug und auf flachem Buchweizenkissen lässt das nächtliche Wälzen nach und zeigt den wahren Jahreszeitenunterschied.",
+            "ko": "Ungleich beheizte Fußböden wecken die einen vor Hitze und die anderen vor Kälte, was den Vergleich verdirbt."
+          },
+          {
+            "t": "Eine abendliche Pflege mit warmem Fußbad und stiller Sammlung vor dem Zubettgehen empfehlen",
+            "stat": "cha",
+            "ok": "Mit beruhigtem Geist schlafen die Beteiligten friedlich durch und füllen ihre Beobachtungsblätter gewissenhaft aus.",
+            "ko": "Manche empfinden das abendliche Vorgehen als lästig, lassen Einträge aus und hinterlassen Lücken im Heft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps07",
+      "m": "scene",
+      "title": "Tischgewohnheiten Rüstiger aufzeichnen: {a}",
+      "ladder": [
+        "Rüstige Greisin aus dem Unterdorf",
+        "Weißhaariger Einsiedler am Bergfuß",
+        "Ergrautes Ehepaar aus dem Flussdorf",
+        "Betagte Dorfälteste im Kranichtal",
+        "Alte Teemeister am Fuß des Jirisan",
+        "Hochbetagte Fischer vom Südhafen",
+        "Greise Bergbewohner aus Danyang",
+        "Hundertjährige Küstenbewohner von Tamna",
+        "Berühmte greise Gelehrte des Südens",
+        "Ruhestandsminister des Königshofes"
+      ],
+      "scene": {
+        "setup": "{a} — Speisemengen und Auswahl der Beilagen werden genau festgehalten, um das Geheimnis ungebrochener Rüstigkeit zu ergründen. Ganz ohne seltene Stärkungsmittel verbirgt sich die Quelle ihrer Kraft in schlichten Gewohnheiten bei Tisch.",
+        "opts": [
+          {
+            "t": "Gemeinsam am Tisch speisen und herzlich nach der Reihenfolge von Brühe und Wildkräutern fragen",
+            "stat": "cha",
+            "ok": "Den Löffel bei acht Zehnteln Sättigung niederzulegen und blanchierte Kräuter zu bevorzugen, erweist sich als wahrer Schlüssel.",
+            "ko": "Dem Gast zuliebe wird ein üppiges Festmahl aufgetragen, sodass die schlichte Alltagskost verborgen bleibt."
+          },
+          {
+            "t": "Das Zusammenspiel gereifter Würzpasten und grober Mischgetreide nach der Lehre der fünf Speicherorgane deuten",
+            "stat": "int",
+            "ok": "Gut gereifte Bohnenpaste und frisches Berggemüse stützen Milz und Magen und bewahren Qi sowie Blut im hohen Alter.",
+            "ko": "Vor lauter Buchgelehrsamkeit geraten die örtlichen Unterschiede von Quellwasser und Klima aus dem Blick."
+          },
+          {
+            "t": "Die täglichen Speisemengen genau in Hohlmaßen abwiegen, um einen Richtwert maßvollen Essens aufzustellen",
+            "stat": "biz",
+            "ok": "Eine nach Alter und Bewegung abgestufte Mengentafel entsteht und liefert Gesundheitsbüchern einen kostbaren Maßstab.",
+            "ko": "Das nüchterne Nachmessen jeder Reisschale verstimmt die Alten, sodass sie einsilbig werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps08",
+      "m": "scene",
+      "title": "Pulserholung nach schnellem Lauf messen: {a}",
+      "ladder": [
+        "Junger Holzfäller vor dem Dorftor",
+        "Laufburschen vom großen Marktplatz",
+        "Handkarrenzieher an der Flussfähre",
+        "Flinke Treiber der Falkenjagd",
+        "Fußboten auf steilen Bergpfaden",
+        "Ruderer des Küstenflottenlagers",
+        "Anwärter der Militärvorprüfung",
+        "Fußsoldaten des Garderegiments",
+        "Reiterwachen der Palastkavallerie",
+        "Elitehauptleute der Inneren Leibgarde"
+      ],
+      "scene": {
+        "setup": "{a} — Unmittelbar nach einem raschen Lauf wird gemessen, wie stark Atem und Handgelenkspuls hochschnellen und wie rasch sie sich wieder glätten. Daran soll sich ablesen lassen, wer über kräftiges Herz-Qi verfügt und wem es an innerer Reserve mangelt.",
+        "opts": [
+          {
+            "t": "Zum gleichmäßigen Tropfen der Wasseruhr jeden einzelnen Pulsschlag ohne Aussetzer mitzählen",
+            "stat": "cra",
+            "ok": "Am festen Tropfentakt zeichnet sich eine klare Kurve ab, die zeigt, wie geschmeidig sich ein geübter Puls beruhigt.",
+            "ko": "Vom heftigen Keuchen zittert das Handgelenk, sodass die Zählung mitten im schnellsten Puls abreißt."
+          },
+          {
+            "t": "Alle dieselbe Strecke laufen lassen und nebeneinander im Schatten beobachten, in welcher Folge sich der Atem glättet",
+            "stat": "tac",
+            "ok": "Unter gleichen Bedingungen fallen kräftig gebaute, aber innerlich rasch erschöpfte Konstitutionen sofort ins Auge.",
+            "ko": "Angestachelter Ehrgeiz macht aus dem Probelauf ein Wettrennen, sodass jeder mit völlig verschiedenem Einsatz stürmt."
+          },
+          {
+            "t": "Schweißperlen auf Stirn und Rücken mit der Pulskraft verknüpfen, um Stufen der Lebenskraft einzuteilen",
+            "stat": "int",
+            "ok": "Kalter Schweiß bei flatterndem Puls lässt sich klar von kräftigem Perlenschweiß mit frischer Erholung abgrenzen.",
+            "ko": "An einem windigen Platz trocknet der Schweiß sofort auf der Haut und verfälscht das Bild der Schweißbildung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps09",
+      "m": "scene",
+      "title": "Unverträgliche Speisenpaare aufspüren: {a}",
+      "ladder": [
+        "Reissuppentisch einer Landschenke",
+        "Tofutafel einer Berghochzeit",
+        "Festtafel zum Ehrentag des Landrats",
+        "Speiseküche eines großen Klosters",
+        "Feldküche des Heerlagers",
+        "Gästetafel einer Kaufmannsherberge",
+        "Speisesaal der Akademie Sungkyunkwan",
+        "Gesandtenbankett des Ritenministeriums",
+        "Diätküche der Königlichen Hofapotheke",
+        "Hofbanketttafel im Königspalast"
+      ],
+      "scene": {
+        "setup": "{a} — Unter den aufgetragenen Gerichten werden Zusammenstellungen gesucht, die Menschen mit kaltem Magen oder innerer Hitze schaden. Es gilt aufzudecken, welche wohlschmeckenden Paare gemeinsam verzehrt die Organstärke schwächen.",
+        "opts": [
+          {
+            "t": "Kälte-, Hitze-, Wärme- und Kühlenatur aller Zutaten abgleichen und widersprüchliche Paare herausfiltern",
+            "stat": "int",
+            "ok": "Warum fettes Fleisch zusammen mit kalten Früchten Leibschmerzen weckt, wird in einer übersichtlichen Warntafel zusammengefasst.",
+            "ko": "Blindes Vertrauen auf bloßes Volksgerede setzt auch völlig harmlose Wildkräuterpaare fälschlich auf die Verbotsliste."
+          },
+          {
+            "t": "Den Köchen einleuchtend darlegen, warum manche Gäste Beschwerden bekommen, und ausgleichende Gewürze empfehlen",
+            "stat": "spe",
+            "ok": "Der Rat, kalte Speisen mit etwas Ingwer oder Zimt abzumildern, ruft in der ganzen Küche offene Bewunderung hervor.",
+            "ko": "Ein belehrender Tonfall verletzt den Stolz erfahrener Köche und stößt auf geschlossenen Widerstand."
+          },
+          {
+            "t": "Bei Gästen mit träger Verdauung verdächtige Beilagen einzeln weglassen, um zu prüfen, wann Ruhe im Leib einkehrt",
+            "stat": "tac",
+            "ok": "Kaum fällt eine stark kühlende Beilage weg, verschwindet das Bauchdrücken nach dem Mahl und beweist die Unverträglichkeit.",
+            "ko": "Mehrere Beilagen werden gleichzeitig ausgetauscht, sodass unklar bleibt, welche Speise den Magen verstimmt hat."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps10",
+      "m": "scene",
+      "title": "Zungenbelag und Augenglanz vergleichen: {a}",
+      "ladder": [
+        "Wanderer an der Tür der Kräuterapotheke",
+        "Leseschüler einer kleinen Studierstube",
+        "Köhler von den Holzkohlenmeilern",
+        "Fischhändler auf dem Hafenmarkt",
+        "Wachleute des Kreisgefängnisses",
+        "Töpfer der staatlichen Porzellanmanufaktur",
+        "Rechenschreiber des Finanzministeriums",
+        "Spielleute des Hofmusikamtes",
+        "Dolmetscher des Übersetzungsamtes",
+        "Vortragsgelehrte der Königlichen Vorlesung"
+      ],
+      "scene": {
+        "setup": "{a} — An Farbe des Zungenbelags und Klarheit der Pupillen soll der Zustand der fünf Speicherorgane abgelesen werden. Gesammelt werden anschauliche Beispiele dafür, wie sich feuchte Hitze oder Säftemangel nach außen abzeichnen.",
+        "opts": [
+          {
+            "t": "Dicke von weißem und gelbem Belag mit feinen Äderchen im Augenweiß verknüpfen, um Milz- und Leberkraft zu ordnen",
+            "stat": "int",
+            "ok": "Neun klare Erscheinungsbilder werden festgelegt, die rote Zungenspitzen und gerötete Augen mit Herz- und Leberhitze verbinden.",
+            "ko": "Dunkle Teespuren auf der Zunge werden fälschlich für gelben Belag gehalten und machen Teile der Aufzeichnung unbrauchbar."
+          },
+          {
+            "t": "Im hellen Tageslicht feinste Farbabstufungen naturgetreu in ein farbiges Studienalbum übertragen",
+            "stat": "cra",
+            "ok": "Kaum in Worte zu fassende Nuancen zwischen Blassgrau und Hellrot treten lebendig hervor und ergeben ein kostbares Bestimmungsbuch.",
+            "ko": "Zu dunkel angerührte Farbe lässt selbst gesunde Zungen auf dem Papier krankhaft violett erscheinen."
+          },
+          {
+            "t": "Befangene Teilnehmer mit freundlichen Worten beruhigen, ehe sie den Mund öffnen und den Blick heben",
+            "stat": "cha",
+            "ok": "Warmes Lächeln und höflicher Zuspruch lösen jede Scheu, sodass Jung und Alt bereitwillig mitwirken.",
+            "ko": "Stummes Anstarren aus nächster Nähe verstimmt würdevolle Herren so sehr, dass sie unwillig davongehen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps11",
+      "m": "scene",
+      "title": "Wiedererwärmung kalter Hände und Füße messen: {a}",
+      "ladder": [
+        "Wäscherinnen vom vereisten Bachufer",
+        "Holzfäller aus dem verschneiten Bergwald",
+        "Eisfischer vom winterlichen Flussufer",
+        "Wanderer in der Schenke auf der Passhöhe",
+        "Eisschneider vom Östlichen Eiskeller",
+        "Grenzposten an der Nordgrenze",
+        "Meldereiter der Provinz Hamgyeong",
+        "Grenzkommandanten in Pyeongan",
+        "Begleiter der Wintergesandtschaft",
+        "Palastwachen der nächtlichen Schneestreife"
+      ],
+      "scene": {
+        "setup": "{a} — In strenger Winterkälte wird geprüft, wie rasch erstarrte Finger- und Zehenspitzen ihre Wärme zurückgewinnen. Dadurch soll der Unterschied zwischen Konstitutionen mit kräftig ausstrahlendem Yang und solchen mit nach innen weichender Wärme geklärt werden.",
+        "opts": [
+          {
+            "t": "Nach kaltem Windgang in der warmen Stube beobachten, in welcher Folge die Röte von den Knöcheln bis zu den Nägeln kehrt",
+            "stat": "tac",
+            "ok": "Die Messung belegt eindeutig, wie verschieden rasch Kleines Yin und Großes Yin bis in die Fingerspitzen auftauen.",
+            "ko": "Einige halten die klammen Hände sofort dicht über das Kohlenbecken und vereiteln so die Beobachtung der natürlichen Erwärmung."
+          },
+          {
+            "t": "Den Zusammenhang zwischen beständiger Wärme im Unterbauch und chronischer Kälte der Glieder systematisch herleiten",
+            "stat": "int",
+            "ok": "Klar bestätigt sich, dass nur ein kräftiges Lebensfeuer im Unterbauch die Wärme zuverlässig bis in Hände und Füße treibt.",
+            "ko": "Unterschiedlich dicke Wintermäntel und Stiefel bleiben unberücksichtigt und machen die Auswertung unscharf."
+          },
+          {
+            "t": "Dünn mit Bienenwachs getränktes Papier in die Handflächen legen, um an der Schmelzspur die Handwärme abzulesen",
+            "stat": "cra",
+            "ok": "Die durchscheinende Schmelzfläche macht die Handwärme für jedermann sichtbar und schafft einen überzeugenden Maßstab.",
+            "ko": "Zu dick aufgetragenes Wachs hinterlässt selbst in warmen Händen kaum eine Spur und erzwingt einen neuen Durchgang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps12",
+      "m": "scene",
+      "title": "Schweißbildung in der größten Sommerglut vergleichen: {a}",
+      "ladder": [
+        "Jäter auf den sommerlichen Reisfelddämmen",
+        "Schmiede am fauchenden Blasebalg",
+        "Heizer vor den Dachziegelöfen",
+        "Köche der Garküche auf dem Marktplatz",
+        "Messingschmiede der Metallwerkstatt",
+        "Bergleute aus tiefen Erzstollen",
+        "Münzgießer der staatlichen Prägestätte",
+        "Pulvermischer der Waffenmanufaktur",
+        "Porzellantöpfer der Hofbrennöfen",
+        "Gewächshauswächter der Königlichen Gärten"
+      ],
+      "scene": {
+        "setup": "{a} — In drückender Hochsommerhitze wird verglichen, wie der Schweiß auf Stirn, Brust und Rücken ausbricht. Unterschieden werden sollen jene, die sich nach kräftigem Schwitzen leicht fühlen, von jenen, denen dabei alle Kraft entweicht.",
+        "opts": [
+          {
+            "t": "Schweißstellen am Leib und das Verlangen nach kaltem Wasser verknüpfen, um innere Füllehitze von Qi-Mangel zu trennen",
+            "stat": "int",
+            "ok": "Schwitzen nur an Nase und Brust lässt sich sauber vom gleichmäßigen Ganzkörperschweiß je nach Konstitution scheiden.",
+            "ko": "Abweichende Ofenhitze an den Arbeitsplätzen bleibt unbeachtet, sodass der bloße Mengenvergleich die Typen vermengt."
+          },
+          {
+            "t": "Reichlich Sud aus Spaltkörbchenbeeren und Schlangenbartkraut bereithalten, um die Kraft vor und nach dem Trinken zu prüfen",
+            "stat": "biz",
+            "ok": "Der kühle, säftespendende Trunk löscht den Durst, beruhigt den Puls und bringt neben klaren Daten auch Jubel der Arbeiter ein.",
+            "ko": "Der bereitgestellte Krug ist noch vor Mittag leer, sodass die Nachmittagswerte unausgefüllt bleiben."
+          },
+          {
+            "t": "Beim Abkühlen im Schatten festhalten, wie unterschiedlich rasches Fächeln gegenüber ruhender Luft Kälteschauer auslöst",
+            "stat": "tac",
+            "ok": "Der Versuch beweist, dass hastiger Wind auf offenen Poren die Haut frösteln lässt und die Hitze im Inneren einsperrt.",
+            "ko": "Erschöpfte Arbeiter übergießen sich kurzerhand mit eiskaltem Brunnenwasser und machen den Schattenvergleich zunichte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps13",
+      "m": "scene",
+      "title": "Stimmkraft und Atemtragweite messen: {a}",
+      "ladder": [
+        "Schüler beim lauten Lesen der Zeichenfibel",
+        "Malzzuckerverkäufer mit klappernder Schere",
+        "Fährleute beim Singen der Ruderlieder",
+        "Sänger einer fahrenden Künstlertruppe",
+        "Mönche beim morgendlichen Sutrengesang",
+        "Torwächter vor dem Kreisamt",
+        "Exerziermeister der Truppenübungsstätte",
+        "Zeremonienrufer am Ahnentempel Jongmyo",
+        "Hofsänger des Königlichen Musikamtes",
+        "Ausrufer der morgendlichen Hofaudienz"
+      ],
+      "scene": {
+        "setup": "{a} — Klangfülle der Stimme und die Fähigkeit, auf einen einzigen Atemzug einen langen, klaren Ton zu tragen, werden miteinander verglichen. Untersucht wird, wie Lungenkraft und Halt aus dem Unterbauch die Reinheit der Stimme stützen.",
+        "opts": [
+          {
+            "t": "Durch ein Bambusrohr gleichmäßig Luft in eine Wasserschale blasen lassen, um an den Blasen die Ausatemspanne zu messen",
+            "stat": "cra",
+            "ok": "Am ununterbrochenen Perlenstrom scheiden sich kräftige Lungenstütze und bloßes Pressen aus der Kehle auf einen Blick.",
+            "ko": "Ungleich weit geschnittene Bambusröhrchen verhindern einen gerechten Vergleich der Blaskraft."
+          },
+          {
+            "t": "Brustkorbweite und Bauchspannung bei jenen untersuchen, deren Stimme auch nach kräftigem Rufen niemals heiser wird",
+            "stat": "int",
+            "ok": "Eine schlüssige Stimmlehre entsteht: Vom Unterbauch getragener Klang, der am Gaumen schwingt, schont die Kehle vollkommen.",
+            "ko": "Der Blick bleibt allein an der angeborenen Stimmhöhe haften und übersieht das entscheidende Stützspiel von Flanken und Bauch."
+          },
+          {
+            "t": "Selbst einen langen Abschnitt in einem einzigen Atemzug kraftvoll vortragen, um die richtige Bauchstütze vorzuführen",
+            "stat": "str",
+            "ok": "Dein volltönender, müheloser Vortrag spornt alle Beteiligten an, ihre ganze Stimmfülle und Atemweite zu zeigen.",
+            "ko": "Beim erzwungenen Halten eines allzu hohen Tons versagt die eigene Kehle und beendet die Vorführung verlegen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps14",
+      "m": "scene",
+      "title": "Sitzhaltung und Wirbelsäulenfluss untersuchen: {a}",
+      "ladder": [
+        "Greiser Strohschuhflechter in der Gasse",
+        "Näherinnen in der Nähstube",
+        "Abschreibeschüler der Kreisschule",
+        "Aktenschreiber der Kreisverwaltung",
+        "Perlmuttmeister der Kunstwerkstatt",
+        "Sutrenschreiber eines Bergklosters",
+        "Malschüler des Königlichen Malamtes",
+        "Urkundenschreiber des Außenamtes",
+        "Chronisten der Reichsannalenbehörde",
+        "Gelehrte der Hofbibliothek Gyujanggak"
+      ],
+      "scene": {
+        "setup": "{a} — An der Haltung beim Sitzen am Boden wird untersucht, wo sich das Rückgrat krümmt und sich Qi sowie Blut in den Schultern stauen. Geklärt werden soll, wie Tischhöhe und Sitzweise den Fluss in der Rückenleitbahn hemmen.",
+        "opts": [
+          {
+            "t": "Vom Nacken bis zum Steißbein Wirbel für Wirbel mit den Fingerspitzen abtasten und Stauungspunkte aufzeichnen",
+            "stat": "int",
+            "ok": "Je nach Neigungswinkel des Kopfes zeigt sich eine feste Gesetzmäßigkeit verhärteter Stellen zwischen Nacken und Schulterblättern.",
+            "ko": "Flüchtiges Tasten durch dicke Obergewänder übersieht feine seitliche Abweichungen der mittleren Rückenwirbel."
+          },
+          {
+            "t": "Niedrige Schreibpulte und Sitzkissen stufenweise verändern, um den Winkel zu messen, bei dem sich das Kreuz von selbst aufrichtet",
+            "stat": "cra",
+            "ok": "Ein hinten leicht erhöhtes Kissen samt augengerechtem Pult öffnet den Fluss entlang der Wirbelsäule am geschmeidigsten.",
+            "ko": "Ein wackeliger Probeaufsatz stört beim Schreiben so sehr, dass die Schreiber sofort wieder zum alten Tisch greifen."
+          },
+          {
+            "t": "Eine schlichte Lockerungsübung im Sitzen empfehlen, bei der zwischendurch die Schulterblätter zusammengezogen werden",
+            "stat": "cha",
+            "ok": "Da sich die kurze Bewegung direkt auf dem Sitzkissen ausführen lässt, machen alle gern mit und loben den spürbar freieren Nacken.",
+            "ko": "Der Rat zu häufigem Aufstehen mitten in dringender Schreibarbeit bringt bloß unwillige Blicke ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps15",
+      "m": "scene",
+      "title": "Nagelmonde und Handflächenfarbe erfassen: {a}",
+      "ladder": [
+        "Spielende Kinder auf dem Dorfweg",
+        "Kornträger an der Wassermühle",
+        "Kräutertrocknerinnen im Bergdorf",
+        "Netzflicker am Fischereihafen",
+        "Reismakler auf dem Jahrmarkt",
+        "Pferdeknechte der Poststation",
+        "Zimmerleute vom Bauhof des Kreisamtes",
+        "Schüler des Westflügels der Akademie",
+        "Diensthabende Hofdiener des Palastes",
+        "Stammbaumbeamte des Sippenamtes"
+      ],
+      "scene": {
+        "setup": "{a} — Die hellen Halbmonde an allen zehn Fingernägeln sowie die Röte der Handflächen werden sorgfältig verzeichnet. Daran soll erkannt werden, welche Zeichen kräftiges Leberblut und volle Ursprungskraft an den äußersten Gliedern hinterlassen.",
+        "opts": [
+          {
+            "t": "Größe der Nagelmonde und feine Längsrillen mit dem Feinpinsel abzeichnen und mit der Alltagskraft abgleichen",
+            "stat": "cra",
+            "ok": "Ein feines Tafelwerk entsteht und belegt, dass klare Halbmonde bis zu den äußeren Fingern mit hoher Widerstandskraft einhergehen.",
+            "ko": "Ungewaschene Nägel mit Erd- oder Tuscheresten lassen Schmutzstreifen und echte Längsrillen durcheinandergeraten."
+          },
+          {
+            "t": "Auf die Handfläche drücken und beim Loslassen messen, wie rasch die rosige Farbe zurückkehrt",
+            "stat": "int",
+            "ok": "Die sofortige Rückkehr der Röte in den hell gedrückten Fleck erweist sich als genaues Abbild der Pulskraft.",
+            "ko": "Ungleichmäßiger Fingerdruck von Person zu Person lässt den Vergleich der Durchblutung schwanken."
+          },
+          {
+            "t": "Allein aus der Farbe der Fingerspitzen treffsicher auf Schlaf und Appetit schließen, um Neugier zu wecken",
+            "stat": "spe",
+            "ok": "Verblüffend genaue Deutungen begeistern die Umstehenden, sodass alle ihre Hände hinstrecken und das Heft noch vor Abend füllen.",
+            "ko": "Man hält dich für einen Handleser, bedrängt dich mit Fragen nach Glück und Reichtum und hält die Aufzeichnung auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps16",
+      "m": "scene",
+      "title": "Verdauungswohl nach Kauzahl vergleichen: {a}",
+      "ladder": [
+        "Eilige Reisende in der Passschenke",
+        "Reispflanzer bei der Feldvesper",
+        "Schulkinder beim Mittagsmahl",
+        "Wanderhändler in der Suppenküche am Markt",
+        "Mönche beim stillen Schalenmahl",
+        "Wachsoldaten beim Schichtessen im Lager",
+        "Schreiber der Provinzstube beim Mittagstisch",
+        "Beamte der Ministerien beim Dienstfrühstück",
+        "Gelehrte beim Abendmahl der Akademie",
+        "Minister beim Hofmahl im Kabinett"
+      ],
+      "scene": {
+        "setup": "{a} — Durch unterschiedliche Kauzahlen je Löffel Reis wird verglichen, wie oft nach dem Essen Völlegefühl unter der Magengrube auftritt. Geprüft werden soll, wie wirksam reichlicher Speichel die Kraft des Getreides aufschließt.",
+        "opts": [
+          {
+            "t": "Eine Gruppe gründlich kauen und die andere wie gewohnt schlucken lassen, um Müdigkeit und Aufstoßen nach dem Mahl zu notieren",
+            "stat": "tac",
+            "ok": "In der gründlich kauenden Gruppe gehen Blähbauch und Mattigkeit nach dem Essen deutlich zurück.",
+            "ko": "Viele schlürfen ihren in Brühe gerührten Reis ungekaut hinunter und verwischen so die Trennung beider Gruppen."
+          },
+          {
+            "t": "Schlüssig darlegen, wie der kostbare Mundspeichel sich mit dem Korn verbindet und Milz sowie Magen entlastet",
+            "stat": "int",
+            "ok": "Die alte Gesundheitsregel, Speichel zu hüten und innig mit der Speise zu mischen, erhält ein klares theoretisches Fundament.",
+            "ko": "Unbedacht bleibt, wie stark salzige und scharfe Beilagen den Speichelfluss verändern, was eine Lücke in der Deutung lässt."
+          },
+          {
+            "t": "Hastige Esser freundlich anleiten, den Löffel zwischendurch abzulegen und die feine Süße des Reiskorns auszukosten",
+            "stat": "cha",
+            "ok": "Wer den Löffel ruhig ablegt und schweigend kaut, spürt schon bei kleinerer Menge tiefe Sättigung und nickt beeindruckt.",
+            "ko": "Das sture Mitzählen bei Tisch verdirbt die Essensfreude und ruft bloß mürrisches Gemurmel hervor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps17",
+      "m": "scene",
+      "title": "Gefühlswallungen und Gesichtsröte beobachten: {a}",
+      "ladder": [
+        "Spieler vor dem spannenden Schachbrett",
+        "Feilschende Kaufleute auf dem Markt",
+        "Streitende Schüler im Lehrgespräch",
+        "Niedergeschlagene Prüflinge nach der Absage",
+        "Heimgekehrte Seeleute nach schwerem Sturm",
+        "Speicherwächter vor der Steuerkornprüfung",
+        "Amtsleute nach Gerüchten über geheime Prüfer",
+        "Zensoren im hitzigen Anklagestreit",
+        "Prüflinge bei der mündlichen Palastprüfung",
+        "Gelehrte im Wortstreit vor dem Königsthron"
+      ],
+      "scene": {
+        "setup": "{a} — Wenn Zorn, Sorge oder Freude aufwallen, werden aufsteigende Hitze an Wangen und Ohrläppchen sowie der Wechsel des Atems beobachtet. Gesammelt werden Belege dafür, wie die Sieben Gefühle Leber-Qi und Herzfeuer bewegen.",
+        "opts": [
+          {
+            "t": "Das Anschwellen der Halsadern bei Erregung aus dem Steigen und Stocken der fünf Organenergien erklären",
+            "stat": "int",
+            "ok": "Zorn treibt Hitze bis in rote Ohren empor, während Kummer den Atem zu Seufzern schnürt — beide Zeichen lassen sich klar scheiden.",
+            "ko": "Die Glut des Kohlenbeckens im Raum lässt sich nicht sauber von der Gefühlsröte im Gesicht trennen und verwirrt die Notizen."
+          },
+          {
+            "t": "Bei duftendem Tee und ruhigem Gespräch das Gemüt besänftigen und verfolgen, wie der Atem ins Gleichmaß zurückkehrt",
+            "stat": "cha",
+            "ok": "Zarter Teeduft und milde Worte lassen gerötete Schläfen abklingen und beweisen den Nutzen innerer Mäßigung.",
+            "ko": "Ein vorschneller Ratschlag an einen Gekränkten schürt erst recht dessen Unmut und macht die Beobachtung zunichte."
+          },
+          {
+            "t": "Die Gesichtsfarbe direkt nach hitzigem Wortwechsel und nach stiller Ruhe festhalten, um das Abklingen zu vergleichen",
+            "stat": "tac",
+            "ok": "Deutlich zeigt sich: Bei Yang-Typen steigt und weicht die Hitze rasch, während sie beim Großen Yin hartnäckig anhält.",
+            "ko": "Der rechte Augenblick wird verpasst, sodass erst nach völliger Beruhigung hingeschaut wird und der Umschlag entgeht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps18",
+      "m": "scene",
+      "title": "Wärmekreislauf durch warmes Fußbad prüfen: {a}",
+      "ladder": [
+        "Frauen nach der Wäsche im kalten Bach",
+        "Hausierer nach dem Marsch durch Schnee",
+        "Übermüdete Leseschüler mit schweren Augen",
+        "Erschöpfte Blasebalggehilfen der Schmiede",
+        "Kräutersammler nach steilem Abstieg",
+        "Hafenarbeiter nach dem Tragen von Steuersäcken",
+        "Amtsdiener nach der Nachtwache",
+        "Wachoffiziere der Hauptstadtstreife",
+        "Gelehrte nach der Nachtlektüre im Amt",
+        "Hochbetagte Gelehrte des Ehrenamtes"
+      ],
+      "scene": {
+        "setup": "{a} — Während die Füße in warmes Wasser tauchen, wird geprüft, wie das heiße Schweregefühl im Kopf nachlässt. Bestätigt werden soll der Grundsatz, dass kühler Kopf über warmen Füßen Qi und Blut geschmeidig kreisen lässt.",
+        "opts": [
+          {
+            "t": "Knöcheltiefe und wadentiefe Zuber vergleichen und daran messen, wann leichter Stirnschweiß und freier Kopf eintreten",
+            "stat": "tac",
+            "ok": "Reicht das Wasser bis über den Punkt oberhalb des Innenknöchels, weicht die Kopfschwere am raschesten — die beste Höhe ist gefunden.",
+            "ko": "Zu heißes Wasser brüht die Füße rot und lässt Herzen klopfen, sodass der Versuch abgebrochen werden muss."
+          },
+          {
+            "t": "Dicke Zedernholzzuber auf milde Kohlenwärmer setzen, damit das Badewasser während des Versuchs nicht auskühlt",
+            "stat": "cra",
+            "ok": "Gleichmäßige milde Wärme hält an und erlaubt es, den aufsteigenden Wärmestrom von den Sohlen bis in den Rücken lückenlos zu messen.",
+            "ko": "Durch undichte Dauben sickert warmes Wasser auf den Boden, während das Bad rasch lauwarm wird."
+          },
+          {
+            "t": "Die Leitbahnverbindung vom Quellpunkt der Fußsohle aufzeichnen, über die aufsteigende Leerehitze herabgezogen wird",
+            "stat": "int",
+            "ok": "Eine jedermann verständliche Lehrtafel entsteht und zeigt, wie das Wärmen der Nierenwurzel überschüssige Hitze sanft absenkt.",
+            "ko": "Ganz in die Theorie vertieft vergisst du das rasche Abtrocknen, sodass kalte Zugluft die feuchten Füße auskühlt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps19",
+      "m": "scene",
+      "title": "Beugewinkel von Gelenken und Sehnen messen: {a}",
+      "ladder": [
+        "Kinder beim Federballtritt auf dem Hof",
+        "Junge Ringer vom Sandplatz",
+        "Ackerleute mittleren Alters",
+        "Erfahrene Tischlermeister der Werkstatt",
+        "Ergraute Jäger aus dem Bergland",
+        "Betagte Dorfälteste im Rastpavillon",
+        "Geübte Bogenschützen der Schießhalle",
+        "Verabschiedete Generäle des Übungsamtes",
+        "Altgelehrte der Akademie Sungkyunkwan",
+        "Betagte Herren des Königlichen Sippenamts"
+      ],
+      "scene": {
+        "setup": "{a} — Der Bewegungsbogen von Schultern, Hüfte und Knien wird mit dem Maßstab vermessen und mit dem Lebensalter verglichen. Geklärt werden soll, welche Gelenke zuerst versteifen, wenn Sehnensäfte mit zunehmendem Alter abnehmen.",
+        "opts": [
+          {
+            "t": "Mit Bambuswinkelmesser und Lotschnur Rumpfbeuge sowie Armhebung exakt in Maßzahlen festhalten",
+            "stat": "cra",
+            "ok": "Eine Durchschnittstafel nach Altersstufen entsteht und zeigt verlässlich, ob Sehnen und Knochen jugendlich geschmeidig geblieben sind.",
+            "ko": "Leicht gebeugte Knie beim Vorbeugen bleiben unbemerkt und verfälschen die gemessenen Werte."
+          },
+          {
+            "t": "Behutsames Händefassen hinter dem Rücken vorführen und innerhalb schmerzfreier Grenzen Links und Rechts vergleichen",
+            "stat": "str",
+            "ok": "Deutlich tritt hervor, dass die ständig beanspruchte rechte Schulter früher versteift als die Gegenseite.",
+            "ko": "Übertriebener Ehrgeiz beim Nachgreifen zerrt an einer Schultersehne und sorgt für Schreck und Schweiß."
+          },
+          {
+            "t": "Die Gelenkgeschmeidigkeit zwischen vielseitig bewegten Gewerken und einseitig sitzenden Berufen gegenüberstellen",
+            "stat": "int",
+            "ok": "Alltägliche Bewegungsvielfalt erweist sich weitaus entscheidender für geschmeidige Sehnen als das bloße Lebensalter.",
+            "ko": "Werte aus kühler Morgenfrühe und warmer Mittagsstunde geraten durcheinander und trüben den Vergleich."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps20",
+      "m": "scene",
+      "title": "Geistige Erholung nach Nachtwachen prüfen: {a}",
+      "ladder": [
+        "Prüfungsschüler vor dem Staatsexamen",
+        "Herbergsschreiber nach nächtlicher Abrechnung",
+        "Sargträger nach der Totenwache",
+        "Wachsoldaten vom Signalfeuerturm",
+        "Nachtschreiber der Kreisverwaltung",
+        "Turmwachen des Garnisonslagers",
+        "Sternbeobachter der Hofsternwarte",
+        "Nachtdienst-Sekretäre der Hofkanzlei",
+        "Urkundenverfasser der Königlichen Akademie",
+        "Nachtwachkommandanten im Königspalast"
+      ],
+      "scene": {
+        "setup": "{a} — Nach durchwachter Nacht wird beobachtet, wie trübe Augen und schwerfällige Hände durch eine kurze Mittagsruhe wieder aufleben. Bewiesen werden soll die erfrischende Kraft des kurzen Innehaltens am mittäglichen Umschlagpunkt von Yin und Yang.",
+        "opts": [
+          {
+            "t": "Einer Gruppe kurze Mittagsruhe gönnen, die andere nur mit Tee wachhalten und beide an einer Zeichenprobe messen",
+            "stat": "tac",
+            "ok": "Schon ein kurzes Schließen der Augen am Mittag verdoppelt Tempo und Treffsicherheit beim Auffinden von Schreibfehlern.",
+            "ko": "Aus kurzem Ruhen wird bleierner Tiefschlaf, nach dem die Geweckten benommener sind als zuvor."
+          },
+          {
+            "t": "Aufzeichnen, wie nächtlich verbrauchtes Herzblut und Leber-Qi genau zur Mittagsstunde am Wendepunkt regenerieren",
+            "stat": "int",
+            "ok": "Eine geordnete Lehre der Tageszeiten zeigt, wie kurze Stille um Mitternacht und Mittag gestaute Kräfte löst.",
+            "ko": "Unterschiedliche Nachtkost und Lampenhelligkeit verzerren die Ausgangsmüdigkeit der Beteiligten."
+          },
+          {
+            "t": "Sanften Fingerdruck auf Punkte an Schläfen und Augenbrauen zeigen, um müde Augen selbst zu klären",
+            "stat": "cha",
+            "ok": "Nach sanftem Streichen um Brauen und Schläfen klärt sich der Blick spürbar, und alle Wachleute lernen den Griff begierig.",
+            "ko": "Mehrere reiben sich mit tuschefleckigen Fingern die Lider und stehen danach mit geröteten Augen da."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps21",
+      "m": "scene",
+      "title": "Hautglanz und Porenbeschaffenheit ordnen: {a}",
+      "ladder": [
+        "Dorfburschen am kühlen Bachufer",
+        "Hanfweberinnen aus dem Unterdorf",
+        "Köhler aus den Bergwäldern",
+        "Stutzer aus den Seidenläden von Hanyang",
+        "Inselburschen aus rauem Seewind",
+        "Weißporzellantöpfer aus Gwangju",
+        "Tanzkünstlerinnen der Provinzhalle",
+        "Untersuchungsbeamte des Zensorats",
+        "Näherinnen des Königlichen Gewandamtes",
+        "Hofdamen der Inneren Palastgemächer"
+      ],
+      "scene": {
+        "setup": "{a} — Raue, trockene Haut und glatte, taufrische Haut werden verglichen, um Musterkarten der Konstitution anzulegen. Geordnet wird der Unterschied zwischen dicht geschlossenen, schweißarmen Poren und offenen, leicht schwitzenden Poren.",
+        "opts": [
+          {
+            "t": "Aus der Herrschaft der Lunge über Haut und Körperhaar ableiten, wie stark Jahreszeitenwinde die Haut aufspringen lassen",
+            "stat": "int",
+            "ok": "Porendichte und Stärke des schützenden Abwehr-Qi gegen Außenwind fügen sich zu einem klaren Unterscheidungsmerkmal.",
+            "ko": "Gewohnheitsmäßig aufgetragenes Kamelienöl oder Puder bleibt unbemerkt und täuscht über die wahre Hautnatur hinweg."
+          },
+          {
+            "t": "Dünnes Ölpapier und trockenes Maulbeerpapier an die Innenseite des Unterarms legen, um feine Feuchtespuren zu messen",
+            "stat": "cra",
+            "ok": "Für das bloße Auge kaum unterscheidbare Hauttypen trennen sich auf dem Papier klar nach ihrem Feuchtigkeitsabdruck.",
+            "ko": "Gemessen wird nur am windgegerbten Handrücken, was den wahren Porenzustand des Körpers verfehlt."
+          },
+          {
+            "t": "Anschaulich erläutern, wie Badewasserwärme und Abreiben mit dem Tuch je nach Hautnatur abgewandelt werden müssen",
+            "stat": "spe",
+            "ok": "Lauwarmes, säfteschonendes Waschen für trockene Haut und porenöffnende Wärme für feuchte Haut leuchten allen sofort ein.",
+            "ko": "Schwierige Fachbegriffe häufen sich derart, dass sich kaum jemand die eigentlichen Baderegeln für den Alltag merkt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps22",
+      "m": "scene",
+      "title": "Nutzen des Lustwandelns nach dem Mahl prüfen: {a}",
+      "ladder": [
+        "Betagter Hausherr nach dem Mittagsmahl",
+        "Gelehrte nach dem Mahl in der Akademie",
+        "Fernhändler in der Kaufmannsherberge",
+        "Beiräte nach dem Mahl in der Ratsstube",
+        "Alte Mönche nach dem Klostermahl",
+        "Landräte nach dem Essen in der Amtshalle",
+        "Studenten der Lehrhalle Myeongnyundang",
+        "Fürstenverwandte nach einem Sippenbankett",
+        "Staatsräte nach dem Mahl im Staatsrat",
+        "Kammerherren nach der Tafel im Innenpalast"
+      ],
+      "scene": {
+        "setup": "{a} — Verglichen wird die Mattigkeit nach dem Essen, wenn man sich sofort anlehnt, gegenüber hundert gemächlichen Schritten über den Hof. Geprüft werden soll, ob ruhiges Schreiten die Bewegung von Milz und Magen fördert und Trübes absenkt.",
+        "opts": [
+          {
+            "t": "Das Schritttempo in drei Stufen teilen, um die gemächliche Gangart ohne jedes Seitenstechen zu bestimmen",
+            "stat": "tac",
+            "ok": "Nur langsames Schlendern mit auf dem Rücken verschränkten Händen senkt das Magen-Qi sanft und mühelos ab.",
+            "ko": "Ein zu flotter Marsch unmittelbar nach Tisch ruft Seitenstechen und Magendrücken hervor."
+          },
+          {
+            "t": "Beim Hofrundgang vorführen, wie die warme Handfläche sanft im Kreise um den Nabel streicht",
+            "stat": "cha",
+            "ok": "Das warme Streichen im Gehen löst befreiendes Aufstoßen, klärt den Kopf und wird freudig zur festen Gewohnheit erhoben.",
+            "ko": "Zu kräftiges Drücken auf den vollen Bauch beim Gehen löst Klagen über flaues Unwohlsein aus."
+          },
+          {
+            "t": "Schriftlich begründen, warum sofortiges Hinlegen nach dem Mahl das Magen-Qi aufwärts drückt und die Brust beengt",
+            "stat": "int",
+            "ok": "Das alte Sprichwort von den hundert Schritten nach Tisch erhält durch die Lehre vom Auf- und Absteigen der Organe klaren Rückhalt.",
+            "ko": "Die nötige Ausnahme für stark geschwächte Greise, die kurz angelehnt ruhen müssen, fehlt und ruft Widerspruch hervor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps23",
+      "m": "scene",
+      "title": "Atemfülle von Berg- und Küstenbewohnern vergleichen: {a}",
+      "ladder": [
+        "Brandrodungsweiler und Bachfähre",
+        "Passhütten am Daegwallyeong und Küstendorf",
+        "Köhlersiedlung am Sobaeksan und Flusshafen",
+        "Kräuterdorf am Jirisan und Fischerbucht",
+        "Bergtal am Songnisan und Fähre am Geumgang",
+        "Hochdorf am Myohyangsan und Salzsiederdorf",
+        "Hochkamm des Taebaek und Ostseeküste",
+        "Bergdorf auf dem Gaema-Plateau und Wonsan",
+        "Mittelhang des Hallasan und Küste von Tamna",
+        "Berggemeinden und Küstenkreise des Reiches"
+      ],
+      "scene": {
+        "setup": "{a} — Brustumfang und das auf einen Zug ausgeatmete Luftvolumen der Bewohner beider Gegenden werden nebeneinander erfasst. Untersucht wird, wie klare, dünne Höhenluft gegenüber feuchter Meeresbrise die Atmung formt.",
+        "opts": [
+          {
+            "t": "Mit einem wassergefüllten Tonkrug und einem Schilfrohr genau abmessen, wie viel Wasser ein tiefer Ausatem verdrängt",
+            "stat": "cra",
+            "ok": "Das kluge Wassermaß belegt in klaren Zahlen das außergewöhnliche Lungenvolumen von Bergbewohnern und Meerestauchern.",
+            "ko": "An einer undichten Rohrfuge entweicht Atemluft, sodass viel zu wenig verdrängtes Wasser angezeigt wird."
+          },
+          {
+            "t": "Atemnot am Steilhang und Wangenröte beider Gruppen im Zusammenhang mit Höhenlage und Küstenklima deuten",
+            "stat": "int",
+            "ok": "Überzeugend zeigt sich, dass tiefer Bergatem und langes Luftanhalten am Meer zwei verschiedene Anpassungen von Qi und Blut sind.",
+            "ko": "Ungleiches Alter und verschiedene Gewerbe verwischen, ob die Lungenkraft der Landschaft oder der Tagesarbeit entspringt."
+          },
+          {
+            "t": "Gemeinsam einen steilen Pfad erklimmen, um die Atemtechnik der Leute aus beiden Landstrichen am eigenen Leib zu erfahren",
+            "stat": "str",
+            "ok": "Zweimal durch die Nase einziehen und lang durch den Mund ausstoßen — diese bewährte Bergatemweise wird lebendig erfasst.",
+            "ko": "Dir selbst geht auf halbem Hang die Puste aus, sodass du den Einheimischen nur noch hinterherschauen kannst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps24",
+      "m": "scene",
+      "title": "Schrittweite und Körperbalance untersuchen: {a}",
+      "ladder": [
+        "Mädchen mit Wasserkrug auf dem Kopf",
+        "Holzsammler mit einseitiger Traglast",
+        "Einseitig stehender Makler auf dem Markt",
+        "Bogenschützen der örtlichen Schießhalle",
+        "Fährleute am einzelnen Heckruder",
+        "Sänftenträger im Laufschritt",
+        "Kampfkunstschüler mit schwerer Glefe",
+        "Boten mit geschultertem Aktenbündel",
+        "Ehrengardisten mit hohen Prunkbannern",
+        "Träger des königlichen Siegelzuges"
+      ],
+      "scene": {
+        "setup": "{a} — Abgelaufene Schuhsohlen und Fußabdrücke im glatten Sandbett werden untersucht, um einseitige Körperlast abzulesen. Geklärt werden soll, wie stete Einseitigkeit von Arm oder Bein Beckenstellung und Rückenleitbahnen verzieht.",
+        "opts": [
+          {
+            "t": "Feinen gelben Sand eben glattstreichen und Tiefe der Fersenabdrücke sowie Öffnungswinkel der Fußspitzen genau messen",
+            "stat": "cra",
+            "ok": "Tiefere Fersenspuren und stärker auswärts gedrehte Zehen auf der Lastseite liefern einen untrüglichen Nachweis der Schiefhaltung.",
+            "ko": "Ungleich feuchter Sand lässt feste und weiche Stellen verwechseln und führt zu falscher Deutung der Abdrucktiefe."
+          },
+          {
+            "t": "Abgeriebene Absätze von Stroh- und Lederschuhen vergleichen, um Spannungsunterschiede der Fersenleitbahnen zu deuten",
+            "stat": "int",
+            "ok": "Aus Außen- und Innenabrieb der Sohlen den Zug der Fersenleitbahnen abzulesen, begründet ein eigenständiges Prüfverfahren.",
+            "ko": "Steinige Pfade und weiche Feldwege werden nicht unterschieden, sodass die Deutung des Sohlenabriebs fehlgeht."
+          },
+          {
+            "t": "Wechselseitiges Tragen der Last sowie ausgleichende Dehnübungen für die Gegenseite verordnen und die Wirkung verfolgen",
+            "stat": "tac",
+            "ok": "Durch beständiges Wechseltraining beider Seiten richtet sich die zuvor schiefe Schulterlinie sichtbar wieder ins Lot.",
+            "ko": "Schwere Last unvermittelt auf die ungewohnte Schulter zu legen, lässt Träger fast stolpern und weckt lauten Unmut."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps25",
+      "m": "scene",
+      "title": "Abschreibfehler in alten Leitbahnschriften berichtigen: {a}",
+      "ladder": [
+        "Beschädigtes Gesundheitsheft aus dem Buchladen",
+        "Abgeschriebene Übungsfibel einer Dorfschule",
+        "Alte Lebenspflegechronik der Kreisschule",
+        "Geheime Atemschrift eines Bergklosters",
+        "Erbheft der Leitbahnen eines Landarztes",
+        "Gesundheitstafel einer Akademie in Yeongnam",
+        "Alter Holzdruckband aus dem Provinzarchiv",
+        "Seltene Bildhandschrift der Akademiebibliothek",
+        "Überliefertes Bronzefigurenheft der Hofapotheke",
+        "Königliches Sammelwerk der Hofbibliothek"
+      ],
+      "scene": {
+        "setup": "{a} — Unter den abgeschriebenen Punktmaßen und Atemversen finden sich widersprüchliche Stellen. Durch Abgleich am lebenden Körperbau müssen Fehlschreibungen alter Kopisten berichtigt werden, damit künftige Schüler nicht irregehen.",
+        "opts": [
+          {
+            "t": "Mehrere überlieferte Ausgaben Zeichen für Zeichen vergleichen, um vertauschte Yin-Yang-Angaben und Maßzahlen aufzuspüren",
+            "stat": "int",
+            "ok": "Der Textvergleich entlarvt eine Verwechslung von drei und fünf Zoll und berichtigt einen in alten Drucken mitgeschleppten Fehler.",
+            "ko": "Abweichende historische Maßstäbe werden vorschnell für Schreibfehler gehalten und voreilig abgeändert."
+          },
+          {
+            "t": "Die überlieferten Atemfolgen und Haltungen am eigenen Leib erproben, um zu prüfen, ob die Kraft frei strömt",
+            "stat": "str",
+            "ok": "Als bei einer beklemmenden Vorschrift Ein- und Ausatem getauscht werden, löst sich die Stockung sofort in freien Fluss.",
+            "ko": "Das erzwungene Nachahmen einer fehlerhaft abgeschriebenen Verrenkung zieht einen schmerzhaften Krampf in der Flanke nach sich."
+          },
+          {
+            "t": "Eine Gelehrtenrunde einberufen und die Berichtigungen mit Messwerten am Körper sowie klassischen Quellen untermauern",
+            "stat": "spe",
+            "ok": "Angesichts klarer Körpermaße und Textbelege stimmen auch würdige Altgelehrte der Herausgabe einer bereinigten Fassung zu.",
+            "ko": "Strenge Traditionalisten wettern gegen Eingriffe in alte Schriften und schieben die Annahme der Berichtigung hinaus."
+          }
+        ]
+      }
+    }
+  ]
+}

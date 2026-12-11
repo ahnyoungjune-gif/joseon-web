@@ -1,0 +1,868 @@
+{
+  "job": "hostess",
+  "name": "Hôtesse de salon",
+  "chapters": [
+    "Serveuse de thé d'auberge",
+    "Apprentie de thé au bac",
+    "Hôtesse de thé du marché",
+    "Compagne de salon marchand",
+    "Hôtesse de salon du district",
+    "Préposée au thé de banquet",
+    "Artiste de maison provinciale",
+    "Chanteuse de vers du Sud",
+    "Hôtesse de grand banquet noble",
+    "Première artiste des banquets royaux"
+  ],
+  "templates": [
+    {
+      "id": "ho01",
+      "m": "scene",
+      "title": "Disposer {a} et offrir la première tasse",
+      "ladder": [
+        "un simple plateau de bois sur un porche",
+        "un modeste plateau sculpté à l'abri du bac",
+        "une table de laiton dans un salon du marché",
+        "un plateau à thé en nacre à l'auberge du port",
+        "une table de banquet saisonnière en salon de bourg",
+        "une table laquée rouge à pieds de tigre au district",
+        "une grande table de réception chez le gouverneur",
+        "un plateau de porcelaine blanche au pavillon de poésie",
+        "une table octogonale incrustée chez un ministre",
+        "la grande table royale aux festivités du palais"
+      ],
+      "scene": {
+        "setup": "Devant un hôte d'honneur, il est temps de présenter {a} et d'offrir le salut initial. Même l'espacement des plats et le bout des doigts tenant la tasse révèlent la vraie grâce de l'hôte.",
+        "opts": [
+          {
+            "t": "Alignez avec soin le grain de chaque plat et levez la première tasse à deux mains",
+            "stat": "cra",
+            "ok": "Votre maintien assuré et votre mise impeccablement soignée ont aussitôt adouci tous les regards.",
+            "ko": "En repliant votre manche, la soucoupe a tremblé ; vous avez essuyé quelques gouttes en silence avant de servir."
+          },
+          {
+            "t": "Offrez avec la tasse un vœu saisonnier raffiné célébrant cette heureuse assemblée",
+            "stat": "spe",
+            "ok": "Un souhait chaleureux et gracieux a fondu la gêne comme neige de printemps, emplissant la salle de joie.",
+            "ko": "À force de vouloir trop de solennité, votre salut s'est étiré, vous forçant à conclure avant que le thé ne tiédisse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho02",
+      "m": "scene",
+      "title": "Tenir compagnie à {a} gagné par le mal du pays",
+      "ladder": [
+        "un jeune colporteur loin de chez lui",
+        "un vieux batelier en route pour un port lointain",
+        "un voyageur las trempé par les routes pluvieuses",
+        "un marchand d'herbes inquiet de son négoce",
+        "un jeune interprète isolé à son nouveau poste",
+        "un lettré revenant d'un lointain exil",
+        "un officier épuisé de retour des frontières",
+        "un écrivain de province las d'errer",
+        "un groupe d'émissaires revenu d'une longue mission",
+        "un vieux ministre se retirant à la campagne"
+      ],
+      "scene": {
+        "setup": "Une théière chaude en main, vous rejoignez {a} qui regarde par la fenêtre avec un lourd soupir. Cette table appelle une oreille douce plutôt que des mots de réconfort hâtifs.",
+        "opts": [
+          {
+            "t": "Écoutez en silence sans interrompre, hochant doucement la tête tandis que l'hôte épanche sa nostalgie",
+            "stat": "cha",
+            "ok": "Ayant confié des peines tues partout ailleurs, l'invité vous a remercié avec un visage rasséréné.",
+            "ko": "Trop ému par ce récit, vos yeux ont rougi, poussant l'invité confus à retenir le reste de ses mots."
+          },
+          {
+            "t": "Évoquez de doux souvenirs des monts, rivières et gens chaleureux de sa région pour apaiser sa peine",
+            "stat": "int",
+            "ok": "Les coutumes familières de son pays ont illuminé son visage, lançant une causerie chaleureuse jusqu'à la nuit.",
+            "ko": "Citer un ancien nom de lieu a semé un bref trouble, vite dissipé par un rire doux qui a relancé l'échange."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho03",
+      "m": "scene",
+      "title": "Répondre à {a} par un vers classique improvisé",
+      "ladder": [
+        "un jeune moniteur d'école de village",
+        "un étudiant rural en voyage d'agrément",
+        "un jeune licencié sortant d'une réunion d'école",
+        "un lettré raffiné au sommet d'un pavillon lunaire",
+        "un maître prosateur d'un cercle poétique local",
+        "un poète classique venu d'une ville voisine",
+        "un érudit secrétaire des lettres provinciales",
+        "un poète célèbre renommé dans tout le Sud",
+        "un cercle de disciples sévères du grand lettré royal",
+        "le vénérable doyen des cercles poétiques de la capitale"
+      ],
+      "scene": {
+        "setup": "Alors que l'entrain monte, {a} vous lance une rime délicate et réclame un sijo en réponse. Un sens creux attire la moquerie, mais trop de pédantisme fige l'ambiance.",
+        "opts": [
+          {
+            "t": "Comparant le clair de lune et les reflets du thé à la grâce naturelle, récitez un vers limpide et profond",
+            "stat": "int",
+            "ok": "Se frappant les genoux devant votre symétrie fluide, les lettrés ont applaudi et tracé des poèmes en réponse.",
+            "ko": "Vous avez suivi la rime avec justesse, mais un dernier vers banal n'a valu que des applaudissements polis."
+          },
+          {
+            "t": "Honorez avec finesse le premier vers de l'hôte en déclamant une réponse alliant modestie et esprit vif",
+            "stat": "spe",
+            "ok": "Votre réplique digne et votre voix claire comme le cristal ont ravi l'assemblée, rehaussant toute la soirée.",
+            "ko": "Peser des mots courtois a retardé votre entrée, laissant flotter un bref silence gêné."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho04",
+      "m": "scene",
+      "title": "Pincer {a} pour rehausser l'élégance du soir",
+      "ladder": [
+        "un simple gayageum usé en bois de paulownia",
+        "un vieux gayageum à douze cordes reçu d'un maître",
+        "un noble gayageum de cour aux cordes de soie neuves",
+        "un geomungo à six cordes à la caisse profonde",
+        "un clair tympanon yanggeum frappé au bambou",
+        "un gayageum sanjo gravé de grues par un maître",
+        "un geomungo à cordes de soie prisé des musiciens",
+        "une précieuse cithare taillée dans un vieux sterculier",
+        "un gayageum orné de prunus d'un salon noble",
+        "une cithare de cour suprême de l'Institut royal"
+      ],
+      "scene": {
+        "setup": "Alors que les voix s'apaisent, vous posez {a} avec soin sur vos genoux et accordez les cordes. Chaque vibrato et chaque pincement doit se fondre dans l'air et le souffle de la salle.",
+        "opts": [
+          {
+            "t": "Commencez doucement comme le vent dans les pins, puis enveloppez la salle de nobles airs de cour",
+            "stat": "cra",
+            "ok": "Des notes claires et profondes ont glissé sous l'auvent, faisant taire jusqu'à la salle voisine.",
+            "ko": "L'air humide a détendu une corde en plein morceau, coupant un peu l'élan le temps de réaccorder."
+          },
+          {
+            "t": "Observez les visages et le rythme des coupes pour accorder leur souffle à un air lent et poignant",
+            "stat": "tac",
+            "ok": "Émus par cette musique qui semblait lire en eux, les hôtes ont fermé les yeux pour savourer l'écho.",
+            "ko": "Prolonger ce passage calme a fini par agacer légèrement un convive au tempérament fougueux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho05",
+      "m": "scene",
+      "title": "Servir les douceurs adaptées retenues pour {a}",
+      "ladder": [
+        "un chef de village voisin qui évite le sucré",
+        "un marchand de soie qui fuit les mets froids",
+        "un maître d'école locale friand de gingembre",
+        "un aubergiste du port incommodé par la cannelle",
+        "un peintre exigeant qui tient au parfum de cédrat",
+        "un commis du district évitant les fritures grasses",
+        "un vieux lettré amateur de pignons et de noix",
+        "un inspecteur royal de passage chaque printemps",
+        "un ministre de la capitale au palais très fin",
+        "un parent royal versé dans les douceurs de cour"
+      ],
+      "scene": {
+        "setup": "Alors que le groupe d'{a} reprend place à son retour, ses goûts notés lors d'une visite passée vous reviennent. Prévenir les désirs sans qu'on les formule est le sommet de l'hospitalité.",
+        "opts": [
+          {
+            "t": "Écartez les ingrédients déplaisants retenus jadis et dressez avec soin ses friandises préférées",
+            "stat": "int",
+            "ok": "Émerveillé par votre mémoire si précise de ses goûts, l'hôte vous a vivement loué devant sa suite.",
+            "ko": "Ignorant les goûts d'un accompagnateur, vous avez vite ajouté une assiette de douceurs classiques."
+          },
+          {
+            "t": "Déposez un pétale de saison sur le plateau dédié pour exprimer votre joie de ces retrouvailles",
+            "stat": "cha",
+            "ok": "Profondément touché par cet accueil dévoué, l'hôte a promis de vous confier son prochain grand banquet.",
+            "ko": "Votre attention a brillé, mais le dressage lent a contraint les convives à boire leur premier thé nature."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho06",
+      "m": "scene",
+      "title": "Infuser {a} pour apaiser corps et esprit las",
+      "ladder": [
+        "une infusion d'orge grillée et sceau-de-Salomon",
+        "un thé doux au chrysanthème séché d'automne",
+        "un thé doré au cédrat confit au miel sauvage",
+        "un thé vert primeur baigné de rosée matinale",
+        "une décoction chaude de jujube et gingembre",
+        "un thé rubis aux baies cinq-saveurs du mont Jiri",
+        "un thé parfumé aux fleurs de prunier blanc",
+        "une rare tisane tonique au cornouiller et goji",
+        "un thé au lotus blanc séché en bouton clos",
+        "un thé suprême de printemps digne des rites royaux"
+      ],
+      "scene": {
+        "setup": "Pour ranimer des hôtes épuisés par la route et les charges, vous tempérez l'eau et infusez {a} avec soin. L'ébullition disperse l'arôme, tandis qu'une eau tiède ne libère pas la saveur.",
+        "opts": [
+          {
+            "t": "Jugez la braise et le frémissement de l'eau avec précision pour servir la première infusion la plus odorante",
+            "stat": "cra",
+            "ok": "En soulevant les couvercles, un riche parfum a empli la pièce, dénouant aussitôt les épaules tendues.",
+            "ko": "La chaleur a monté pendant le refroidissement, laissant une pointe d'amertume en fin de bouche."
+          },
+          {
+            "t": "Expliquez doucement la nature du thé et ses vertus réparatrices en invitant chacun à le savourer lentement",
+            "stat": "spe",
+            "ok": "Charmés par le récit et le breuvage, les hôtes ont vidé deux tasses chacun, l'esprit soudain léger.",
+            "ko": "Absorbé par vos explications, vous avez trop laissé infuser les feuilles, fonçant la seconde tasse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho07",
+      "m": "scene",
+      "title": "Calmer avec grâce les esprits échauffés entre {a}",
+      "ladder": [
+        "deux équipes de porteurs se disputant la priorité",
+        "un drapier et un grainetier s'opposant sur les prix",
+        "des nobles voisins vantant chacun leur lignée",
+        "de jeunes lettrés échauffés par des débats rituels",
+        "un armateur et un courtier disputant le fret fluvial",
+        "des archers oisifs contestant un tir indécis",
+        "des greffiers locaux se disputant le mérite",
+        "deux auteurs blessés par des critiques de vers",
+        "des lettrés de la capitale s'opposant sur la cour",
+        "des suivants de ministres briguant le rang d'hôte"
+      ],
+      "scene": {
+        "setup": "Après plusieurs tournées, des mots aigres fusent entre {a}, haussant le ton et glaçant la salle. Prendre parti froisserait l'autre camp ; une médiation habile s'impose.",
+        "opts": [
+          {
+            "t": "Apportez des mets frais et un thé clair tout en louant avec malice la clairvoyance des deux camps",
+            "stat": "tac",
+            "ok": "Un à-propos parfait et un éloge malicieux ont brisé la tension, laissant place aux rires et aux coupes de paix.",
+            "ko": "Vous avez calmé l'éclat, mais un camp boudait encore et il fallut espacer un peu les places."
+          },
+          {
+            "t": "Rappelez la dignité du lieu par une étiquette douce mais ferme pour faire baisser les voix d'elles-mêmes",
+            "stat": "cha",
+            "ok": "Rappelés à l'ordre par votre courtoisie posée, les convives querelleurs rajustèrent leurs robes et rétablirent les convenances.",
+            "ko": "Votre ton solennel mit fin à la dispute, mais la gaieté de la table s'éteignit avec elle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho08",
+      "m": "scene",
+      "title": "Remonter le moral d'{a} après un amer revers",
+      "ladder": [
+        "un jeune colporteur accablé par des affaires ruinées",
+        "un étudiant rural recalé au premier examen",
+        "un armateur pleurant un navire perdu en mer",
+        "un apprenti peintre menacé de renvoi par son maître",
+        "un élève martial désarçonné lors de l'épreuve équestre",
+        "un noble provincial épuisé par un procès injuste",
+        "un éternel petit commis déplorant son avancement bloqué",
+        "un vieux lettré recalé trois fois à l'examen final",
+        "un censeur intègre rétrogradé par des calomnies",
+        "un ministre patriote quittant sa charge"
+      ],
+      "scene": {
+        "setup": "Les épaules basses, {a} broie du noir, peinant à avaler une gorgée de thé. Plutôt qu'une vaine pitié, cette table exige des paroles donnant le courage d'affronter demain.",
+        "opts": [
+          {
+            "t": "Raconter l'histoire d'un ancien sage accompli après l'épreuve, en lui souhaitant un bel essor",
+            "stat": "int",
+            "ok": "Le regard soudain ranimé, l'invité vida sa tasse et se leva d'un air résolu.",
+            "ko": "L'apologue parut noble, mais trop lointain face à une peine si vive, n'arrachant qu'un sourire amer."
+          },
+          {
+            "t": "Témoigner un respect sincère et assurer qu'un faux pas n'amoindrit jamais la vraie valeur",
+            "stat": "spe",
+            "ok": "Ému jusqu'au cœur, l'invité jura de revenir ici en premier dès son futur triomphe.",
+            "ko": "Craignant que trop d'éloges sonnent creux, vous vous êtes tu à mi-phrase et avez resservi le thé."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho09",
+      "m": "scene",
+      "title": "Attribuer les places d'honneur selon le rang lors d'{a}",
+      "ladder": [
+        "une réunion d'entraide des anciens du quartier",
+        "une assemblée de chefs et syndics colporteurs",
+        "un thé de bourgade des officiers du pacte local",
+        "un premier banquet entre deux futures familles alliées",
+        "un festin d'entente des six bureaux du comté",
+        "un concile confucéen de trois écoles comtales",
+        "un banquet provincial d'officiers civils et militaires",
+        "une grande assemblée des lignées nobles du Sud",
+        "un banquet mondain de hauts dignitaires des ministères",
+        "un grand banquet réunissant sang royal et doyens d'État"
+      ],
+      "scene": {
+        "setup": "Des puristes de l'étiquette entrent tour à tour pour {a}. Le moindre écart de placement selon l'âge, la génération ou le rang devient un affront avant même l'arrivée des plats.",
+        "opts": [
+          {
+            "t": "Déterminer les places d'honneur selon le paravent et les joints de porte, puis placer les coussins avec précision",
+            "stat": "int",
+            "ok": "Ce placement irréprochable arracha un hochement satisfait au doyen le plus sévère de la salle.",
+            "ko": "Les grades étaient justes, mais l'ordre lignager complexe obligea à inverser vite deux coussins."
+          },
+          {
+            "t": "Guider avec tact et esprit les anciens hésitant au seuil afin que chacun s'installe naturellement",
+            "stat": "tac",
+            "ok": "Ce qui menaçait de tourner en assaut de politesse au seuil se résolut vite dans la bonne humeur.",
+            "ko": "Un doyen s'obstina à prendre une place modeste, vous forçant à reculer le coussin d'honneur d'un demi-pas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho10",
+      "m": "scene",
+      "title": "Dissuader {a} de trop boire grâce à un thé dégrisant",
+      "ladder": [
+        "un bûcheron voisin tout excité par le jour de marché",
+        "un batelier fêtant son retour sain et sauf sur le fleuve",
+        "un chef colporteur grisé par un pari gagné",
+        "un commis enchaînant les coupes avec un vieil ami",
+        "un noble déchu noyant son chagrin dans l'alcool fort",
+        "un intendant dépassant sa limite pour fêter sa promotion",
+        "un officier martial réclamant fièrement un grand bol",
+        "un maître calligraphe enivré d'élan poétique",
+        "un vieux vice-ministre emporté par la liesse du banquet",
+        "un ministre hôte à bout de forces devant ses invités d'honneur"
+      ],
+      "scene": {
+        "setup": "La voix pâteuse et le port vacillant, la main d'{a} se tend encore vers la bouteille d'alcool. Lui arracher la coupe froisserait son orgueil, mais le laisser faire serait risqué sur la route sombre.",
+        "opts": [
+          {
+            "t": "Servir un thé miellé aux fleurs de kudzu en porcelaine blanche, rare spécialité maison, au lieu d'alcool",
+            "stat": "tac",
+            "ok": "Séduit par ce breuvage frais et parfumé au kudzu, l'invité repoussa la bouteille avec soulagement.",
+            "ko": "Le thé fini, l'invité réclama encore une demi-coupe pour la route, apaisé par un vin coupé d'eau."
+          },
+          {
+            "t": "Rappeler avec tact sa famille qui l'attend et ses devoirs de demain en préparant palanquin et escorte",
+            "stat": "cha",
+            "ok": "Ramené à la raison par votre sollicitude, l'invité sourit d'un air penaud et accepta l'escorte.",
+            "ko": "Se prétendant parfaitement lucide, l'invité dut être retenu par une douce causerie avant de partir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho11",
+      "m": "scene",
+      "title": "Tisser une conversation chaleureuse entre {a}",
+      "ladder": [
+        "deux colporteurs faisant route ensemble pour la première fois",
+        "des célibataires du haut et du bas village attablés ensemble",
+        "un papetier et un marchand de pinceaux ouvrant négoce",
+        "deux jeunes lettrés timides venus d'autres provinces",
+        "un greffier nouvellement nommé et un édile du cru",
+        "deux peintres du Nord et du Sud aux styles opposés",
+        "un magistrat civil et un commandant naval de garnison",
+        "deux savants de Yeongnam et de Giho face à face",
+        "des entremetteurs de deux fières maisons nobles",
+        "les interprètes des deux camps avant une audience d'envoyés"
+      ],
+      "scene": {
+        "setup": "Assis à la même table, {a} ne font que manipuler leurs tasses sans briser un silence gêné. Trouver un terrain d'entente accueilli des deux parts ouvrira la voie aux échanges.",
+        "opts": [
+          {
+            "t": "Repérer à leurs tenues et accents des attaches régionales ou loisirs communs pour lancer le dialogue",
+            "stat": "tac",
+            "ok": "Ravis de connaître mêmes contrées et connaissances, ils se lièrent vite comme de vieux amis.",
+            "ko": "Votre premier sujet favorisait un seul côté, vous amenant à glisser vers des nouvelles de saison."
+          },
+          {
+            "t": "Raconter l'anecdote amusante derrière les douceurs du jour pour susciter un sourire partagé",
+            "stat": "spe",
+            "ok": "Un rire franc dérida les visages, et bientôt les deux hôtes se servaient mutuellement le thé.",
+            "ko": "L'histoire leur plut, mais il fallut encore une tournée de thé avant qu'ils ne se parlent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho12",
+      "m": "scene",
+      "title": "Déclamer {a} sur un air raffiné de saison",
+      "ladder": [
+        "un sijo sur les pruniers annonçant le printemps",
+        "un chant des gâteaux fleuris pour Samjinnal",
+        "un air riverain louant les saules de Cheongmyeong",
+        "une ode classique parfumée à l'iris de Dano",
+        "un poème des monts verts louant les eaux de Yudu",
+        "un sijo sobre d'attente céleste à Chilseok",
+        "un chant lunaire célébrant la pleine lune d'automne",
+        "un air d'automne louant les chrysanthèmes de Jungyang",
+        "une ballade des pruniers sous la neige au solstice",
+        "une ode de fin d'année priant pour la grande paix"
+      ],
+      "scene": {
+        "setup": "À la tombée du soir, la salle réclame {a} plutôt que des chansons à boire tapageuses. La vraie grâce naît d'un souffle posé et d'une voix sobre plutôt que d'ornements outrés.",
+        "opts": [
+          {
+            "t": "Poser une respiration profonde pour filer des notes pures roulant comme des perles de cristal",
+            "stat": "cra",
+            "ok": "La mélodie limpide et vibrante baigna le salon, laissant chaque convive retenir son souffle.",
+            "ko": "Votre souffle vacilla un peu sur la note finale, mais votre maintien calme préserva la grâce."
+          },
+          {
+            "t": "Soutenir le regard des hôtes avec chaleur et chanter avec cœur pour animer le paysage de saison",
+            "stat": "cha",
+            "ok": "Charmés par cette douce émotion, les invités battirent doucement la mesure du plat de la main.",
+            "ko": "L'émotion l'emporta un peu sur la retenue, rapprochant l'air savant d'un tendre chant populaire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho13",
+      "m": "scene",
+      "title": "Aider {a} à sécher et défroisser les habits trempés",
+      "ladder": [
+        "un cueilleur d'herbes fuyant une averse soudaine",
+        "un courrier de relais battu par le grésil",
+        "un marchand forain trempé par la bruine froide",
+        "un lettré rural au manteau éclaboussé de boue",
+        "un commis portuaire bravant une pluie glacée",
+        "un maître d'école montagnard affrontant la tourmente",
+        "un magistrat voisin arrivé sous une pluie battante",
+        "un officier de ronde chevauchant sous la pluie d'hiver",
+        "un assistant provincial pressé sous d'épais flocons",
+        "des dignitaires de la capitale arrivés malgré le blizzard"
+      ],
+      "scene": {
+        "setup": "Grelottant sous l'intempérie, l'escorte accompagnant {a} franchit le seuil, chapeaux et robes ruisselants. Il faut sécher les tissus fins sans les brûler tout en chassant vite le froid.",
+        "opts": [
+          {
+            "t": "Régler la distance au brasero pour sécher manteaux et chapeaux sans rétrécir la soie ni la ramie",
+            "stat": "cra",
+            "ok": "Enfilant un manteau sec et sans un pli, l'invité admira la perfection de vos soins.",
+            "ko": "Par prudence face aux braises, le bord des manches épaisses resta légèrement humide."
+          },
+          {
+            "t": "Offrir aussitôt serviettes chaudes et thé au gingembre brûlant pour dégeler les mains et le corps",
+            "stat": "tac",
+            "ok": "Cette attention prompte et chaleureuse réchauffa chacun, ramenant le sourire avant de s'asseoir.",
+            "ko": "La première serviette était un peu trop brûlante, aussi en avez-vous essoré vite une plus tiède."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho14",
+      "m": "scene",
+      "title": "Accomplir une cérémonie d'offrande de thé devant {a}",
+      "ladder": [
+        "une fête de village honorant un fils dévoué",
+        "un thé suivant le rite printanier de l'école comtale",
+        "un dévoilement d'enseigne pour un nouveau pavillon",
+        "un banquet comtal en l'honneur des aînés aux cheveux blancs",
+        "un colloque du thé entre un grand moine et des lettrés",
+        "un thé d'accueil solennel pour un nouveau magistrat",
+        "un rite du thé provincial accueillant le gouverneur",
+        "un sommet du Sud des maîtres en poésie et peinture",
+        "une réception officielle du thé pour des envoyés étrangers",
+        "un rite royal du thé priant pour la longévité souveraine"
+      ],
+      "scene": {
+        "setup": "Au cœur d'{a}, vous avez la charge solennelle de manier les ustensiles et d'offrir le premier thé rituel. Tous les regards braqués sur vous, chaque pas et rotation du bol doivent suivre la règle.",
+        "opts": [
+          {
+            "t": "Déplier le linge, chauffer les bols et verser le thé en parfait accord avec la tradition classique",
+            "stat": "cra",
+            "ok": "Seul le pur filet d'eau résonna dans le silence, émouvant l'assistance d'un respect solennel.",
+            "ko": "Vous avez plié le linge d'un demi-temps trop tôt, mais poursuivi avec calme sans que nul ne le voie."
+          },
+          {
+            "t": "Garder un souffle régulier et un port digne à travers pas à genoux et posture assise jusqu'au bout",
+            "stat": "str",
+            "ok": "Votre calme imperturbable durant tout le rite valut les éloges des anciens sur la pureté du geste.",
+            "ko": "Des fourmis piquèrent vos jambes après le salut final, ralentissant un peu votre pas par équilibre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho15",
+      "m": "scene",
+      "title": "Rattraper un impair pour sauver la face d'{a}",
+      "ladder": [
+        "un jeune valet de ferme parlant trop fort sans tact",
+        "un colporteur mal compris à cause de son patois",
+        "un écolier écorchant un titre honorifique devant les anciens",
+        "un galant oisif glaçant la salle par une plaisanterie lourde",
+        "un lettré de passage confondant la lignée d'un clan rival",
+        "un petit commis lâchant l'ancien surnom d'un supérieur",
+        "un jeune peintre novice lançant une critique crue",
+        "un vieux lettré citant à tort la source d'un vers",
+        "un jeune fonctionnaire effleurant un sujet tabou",
+        "un hôte de marque tenant des propos déplacés au banquet"
+      ],
+      "scene": {
+        "setup": "En pleine causerie, une maladresse échappe à {a}, figeant tous les visages du salon. Pâle de honte, l'orateur risque l'opprobre si personne n'arrondit les angles.",
+        "opts": [
+          {
+            "t": "Détourner le bon fond du propos en un compliment chaleureux grâce à un vers classique ou un proverbe",
+            "stat": "spe",
+            "ok": "Votre habile réinterprétation a mué l'impair en éloge affectueux, sauvant l'honneur de chacun.",
+            "ko": "La tension est retombée, mais l'auditoire n'a opiné que du chef jusqu'à l'arrivée des douceurs."
+          },
+          {
+            "t": "Resservir le thé avec aisance pour détourner les regards et laisser l'hôte troublé se reprendre",
+            "stat": "tac",
+            "ok": "Profitant de ce répit, l'invité s'est aussitôt excusé avec grâce, relançant l'entretien sans heurt.",
+            "ko": "Le service a tardé d'un battement, laissant d'abord le fautif suer à force de courbettes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho16",
+      "m": "scene",
+      "title": "Partager des nouvelles fiables des huit provinces avec {a}",
+      "ladder": [
+        "un potier sondant l'état des marchés par-delà les monts",
+        "un courtier en poisson séché vérifiant la météo du sud",
+        "un herboriste s'informant du ginseng sauvage du Gangwon",
+        "un grand marchand de grains suivant l'orge du sud",
+        "un candidat aux examens s'enquérant des dates à Hanyang",
+        "un officier en poste inquiet des crues dans son pays",
+        "un général retraité soucieux de la paix au nord",
+        "un lettré rural s'informant des académies provinciales",
+        "un inspecteur secret évaluant les prix et le moral local",
+        "un vieux ministre s'informant des envoyés et du monde"
+      ],
+      "scene": {
+        "setup": "Sachant que les voyageurs se croisent ici en tous sens, {a} s'enquiert des routes et des contrées lointaines. Trier les faits sûrs des vains ragots est vital pour gagner une confiance durable.",
+        "opts": [
+          {
+            "t": "Exposer uniquement les rapports de route et de récoltes vérifiés auprès des marchands et courriers",
+            "stat": "int",
+            "ok": "Rassuré par la réouverture des bacs et les bonnes moissons, l'hôte vous a remercié avec chaleur.",
+            "ko": "En vous en tenant aux faits avérés, vous n'avez pu répondre au sujet d'un modeste hameau natal."
+          },
+          {
+            "t": "Taire les rumeurs douteuses et partager de beaux récits d'entraide pour apaiser l'inquiétude de l'hôte",
+            "stat": "biz",
+            "ok": "Votre discrétion et votre jugement sûr ont fait votre renom, attirant une clientèle distinguée.",
+            "ko": "La prudence a payé, bien qu'un invité friand d'indiscrétions ait paru légèrement déçu."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho17",
+      "m": "scene",
+      "title": "Orner le brûle-parfum et le vase du salon avec {a}",
+      "ladder": [
+        "une tige de chrysanthème sauvage cueillie au sentier",
+        "des rameaux de pin vert et une claire fumée d'armoise",
+        "des branches d'azalée rose pâle en vase céladon",
+        "du prunier rouge en porcelaine blanche et santal",
+        "des nénuphars flottants et un frais encens de pin",
+        "un plateau de rocs miniatures au doux parfum de casse",
+        "un pot d'orchidées gracieuses près d'un bois d'agar",
+        "des tiges de bambou vert droit et un musc raffiné",
+        "des pivoines de cour et un ambre gris précieux",
+        "du prunier blanc devant un paravent et du bois kyara"
+      ],
+      "scene": {
+        "setup": "Avant une noble réception, vous aérez le salon en le décorant avec {a}. Un parfum trop fort gâte le thé et les mets, tandis qu'une senteur trop faible manque d'élever l'âme du lieu.",
+        "opts": [
+          {
+            "t": "Incliner les branches avec sobriété et couvrir l'encensoir juste avant l'arrivée pour laisser un sillage subtil",
+            "stat": "cra",
+            "ok": "À l'ouverture de la porte coulissante, un calme céleste a saisi et charmé les hôtes dès le seuil.",
+            "ko": "Le treillis laissé trop ouvert a permis à la brise de dissiper vos subtiles notes parfumées."
+          },
+          {
+            "t": "Sécher et doser avec économie aromates rares et fleurs de saison pour allier grâce et mesure",
+            "stat": "biz",
+            "ok": "Tenir des salons raffinés toute l'année sans gâchis a valu des éloges à votre goût et votre gestion.",
+            "ko": "Un copeau d'encens trop chiche s'est consumé tôt, laissant la fin du repas au seul parfum floral."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho18",
+      "m": "scene",
+      "title": "Former les jeunes apprentis à maîtriser {a}",
+      "ladder": [
+        "l'ouverture silencieuse des portes sans fouler le seuil",
+        "l'art de verser le thé sans mouiller les longues manches",
+        "le salut respectueux, mains jointes, devant les aînés",
+        "le rangement soigné des souliers tournés vers le dehors",
+        "le port des petits plateaux bien droits sans saisir les bords",
+        "l'art discret de remplir les tasses sans couper la parole",
+        "la mémorisation sans faille des noms et surnoms des hôtes",
+        "l'esquive gracieuse face aux écarts d'un hôte ivre",
+        "l'ordre complet du service et des offrandes aux festins",
+        "le protocole suprême des banquets royaux pour ministres"
+      ],
+      "scene": {
+        "setup": "Alignés et tendus, les nouveaux apprentis vous regardent démontrer {a}. Gronder raidit leurs gestes, mais trop de douceur entraîne des impairs impardonnables aux grands banquets.",
+        "opts": [
+          {
+            "t": "Expliquer pas à pas le respect derrière chaque geste pour qu'ils suivent avec une vraie prestance",
+            "stat": "cha",
+            "ok": "Ayant saisi l'esprit du rite, les jeunes ont rayonné d'une courtoisie naturelle et non figée.",
+            "ko": "Un encadrement trop doux a tant détendu l'atmosphère qu'un apprenti a réprimé un petit bâillement."
+          },
+          {
+            "t": "Poser des coupes pleines d'eau sur des plateaux et exercer souffle et posture sans qu'une goutte ne tremble",
+            "stat": "str",
+            "ok": "Endurcis par ces exercices sévères, vos apprentis ont servi à l'unisson sans la moindre faute.",
+            "ko": "Les bras engourdis, deux novices ont fait pencher leur plateau, imposant une pause avant de reprendre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho19",
+      "m": "scene",
+      "title": "Protéger le secret d'une réunion à huis clos réunissant {a}",
+      "ladder": [
+        "des colporteurs négociant les meilleurs étals d'un marché",
+        "des marieuses pesant de délicates conditions de mariage",
+        "des marchands de Gaeseong fixant les cours du ginseng",
+        "des héritiers de clan partageant les biens ancestraux",
+        "des lettrés locaux rédigeant une requête sur les abus",
+        "des prévôts et commis recoupant des indices de trafic",
+        "des inspecteurs royaux sondant en secret le pouvoir local",
+        "de hauts lettrés tâtant le terrain d'une trêve de clans",
+        "des chefs de ministère délibérant sur des nominations",
+        "des ministres débattant de stratégies vitales du royaume"
+      ],
+      "scene": {
+        "setup": "Derrière les portes closes, des débats feutrés s'animent parmi {a}. La moindre indiscrétion des valets causerait un désastre et une seule oreille indiscrète ruinerait toute l'assemblée.",
+        "opts": [
+          {
+            "t": "Faire entrer force théières, sortir et éloigner sans bruit curieux et flâneurs du couloir",
+            "stat": "tac",
+            "ok": "Rassurés par ce secret absolu, les hôtes ont témoigné leur confiance et promis leur fidélité.",
+            "ko": "En veillant au couloir, vous avez tardé d'un pas à entendre qu'on réclamait de l'eau chaude."
+          },
+          {
+            "t": "Enfouir les bribes entendues par hasard et rester muet face aux questions des clients curieux",
+            "stat": "biz",
+            "ok": "Réputé plus sûr que l'or, votre salon devint le lieu attitré des entretiens capitaux.",
+            "ko": "Votre refus sec a froissé un curieux, jusqu'à ce qu'une tasse de thé offerte apaise la moue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho20",
+      "m": "scene",
+      "title": "Présenter un plateau de saison avec {a}",
+      "ladder": [
+        "des galettes fleuries garnies de pétales d'azalée",
+        "des boulettes moelleuses d'armoise au parfum vert",
+        "un punch acidulé aux cinq saveurs et baies d'argent",
+        "une boisson glacée aux pêches et fins cristaux",
+        "des douceurs d'automne aux châtaignes et miel pur",
+        "des jujubes dénoyautés farcis aux pignons croquants",
+        "des crêpes parfumées aux pétales de chrysanthème",
+        "des poires pochées entières au poivre et au miel",
+        "des friandises en cinq couleurs au sésame et pollen",
+        "un plateau royal à neuf mets, pignons et lichen"
+      ],
+      "scene": {
+        "setup": "Pour saisir la saison d'un coup d'œil, vous servez une assiette maison avec {a} près des tasses. Un dressage fin ravit la vue, et un sucre discret laisse briller l'arôme du thé.",
+        "opts": [
+          {
+            "t": "Accorder les teintes des pétales comme un tableau en dosant le miel avec retenue pour la finesse",
+            "stat": "cra",
+            "ok": "Trop beaux pour être mangés mais irrésistibles, tous les mets ont conquis baguettes et louanges.",
+            "ko": "Le dressage minutieux a un peu ralenti le service, arrivé juste avant que le premier thé tiédisse."
+          },
+          {
+            "t": "Acheter tôt les produits de saison aux producteurs pour servir à bon compte des mets généreux",
+            "stat": "biz",
+            "ok": "Offrir avec largesse des mets fins à moindre coût a ravi les hôtes et enrichi les comptes.",
+            "ko": "Les plats bien garnis ont comblé les appétits, mais certains lettrés sobres ont jugé cela un peu rustique."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho21",
+      "m": "scene",
+      "title": "Préparer pinceau, encre et papier pour {a} pris d'inspiration",
+      "ladder": [
+        "un scribe du marché écrivant des lettres à façon",
+        "un jeune peintre de cour croquant des monts",
+        "un calligraphe rural ornant des éventails",
+        "un lettré itinérant notant ses vers de voyage",
+        "un maître calligraphe du bourg peignant des paravents",
+        "un peintre lettré approchant l'encrier pour des orchidées",
+        "un artiste provincial calligraphiant une enseigne",
+        "un grand auteur compilant un recueil de vers du sud",
+        "un érudit du palais copiant un recueil pour le trône",
+        "le plus grand maître du royaume en encre et pinceau"
+      ],
+      "scene": {
+        "setup": "Transporté par une ferveur créatrice, {a} retrousse ses manches et réclame aussitôt papier, pinceau et encre. Une encre fade ou un papier gondolé briserait sur-le-champ ce rare élan.",
+        "opts": [
+          {
+            "t": "Verser l'eau goutte à goutte pour broyer une encre luisante et tendre le papier aux quatre coins",
+            "stat": "cra",
+            "ok": "Le pinceau a volé sur la feuille tendue pour créer un chef-d'œuvre, salué près du sceau rouge.",
+            "ko": "Un broyage vif a formé de fines bulles sur la pierre, vite écumées avant de tremper le pinceau."
+          },
+          {
+            "t": "Se pencher pour tirer chaque longue feuille avec régularité jusqu'au terme de la grande œuvre",
+            "stat": "str",
+            "ok": "Soutenir sans trembler les dix pans du paravent vous a valu les éloges dus à un aide sans égal.",
+            "ko": "Les avant-bras raidis ont ralenti votre geste sur le dernier pan, laissant une marge plus large."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho22",
+      "m": "scene",
+      "title": "Souhaiter bonne route et adieux chaleureux à {a}",
+      "ladder": [
+        "un colporteur en route pour le marché de l'aube",
+        "un garde-frontière rentrant chez lui après son service",
+        "des candidats du comté partant aux examens à Hanyang",
+        "un armateur mettant les voiles vers des eaux lointaines",
+        "un jeune magistrat partant pour un nouveau comté",
+        "de jeunes nobles de Hanyang rentrant d'excursion",
+        "un magistrat estimé regagnant la cour après son mandat",
+        "de vénérables lettrés partant visiter de célèbres monts",
+        "des envoyés du solstice d'hiver en route vers Pékin",
+        "un vieux ministre gagnant le sud pour une retraite paisible"
+      ],
+      "scene": {
+        "setup": "Bagages sanglés, voici {a} au-delà du seuil, en partance pour un long trajet. Des adieux aussi sincères que le premier accueil garantissent des retrouvailles chaleureuses.",
+        "opts": [
+          {
+            "t": "Glisser un sachet de tisane sèche dans le bagage contre la soif en souhaitant une route paisible",
+            "stat": "cha",
+            "ok": "Ému par cette attention inattendue, le voyageur s'est retourné en saluant jusqu'au tournant.",
+            "ko": "Le sac étant déjà plein sans attache libre, vous avez glissé le sachet de thé dans un revers."
+          },
+          {
+            "t": "Signaler les cols escarpés et les gîtes propres sur le parcours pour adoucir les peines du voyage",
+            "stat": "int",
+            "ok": "Touchés par vos conseils d'itinéraire si utiles, les voyageurs ont promis de repasser au retour pour vous remercier.",
+            "ko": "Vous avez omis un bac au pont fraîchement réparé, mais toutes vos bornes sur la grand-route étaient exactes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho23",
+      "m": "scene",
+      "title": "Organiser une table de réconciliation pour apaiser la querelle entre {a}",
+      "ladder": [
+        "deux amis paysans brouillés pour les tours d'irrigation",
+        "deux marchands divisés par les comptes d'une société",
+        "deux amis d'enfance refroidis par une mesquine rumeur",
+        "un aîné et un cadet calligraphes froissés par une critique",
+        "deux grands clans voisins en litige pour une borne",
+        "deux condisciples fonctionnaires divisés par une nomination",
+        "deux vieux lettrés confucéens brouillés sur la doctrine",
+        "deux commandants rancuniers sur l'autorité des troupes",
+        "deux nobles lignées éloignées après des fiançailles rompues",
+        "deux hauts ministres divisés après un vif débat à la cour"
+      ],
+      "scene": {
+        "setup": "Autrefois inséparables avant qu'un différend ne divise {a}, ces deux clients brouillés arrivent ici le même jour. L'orgueil freine le premier pas : une rare occasion de renouer le lien en douceur.",
+        "opts": [
+          {
+            "t": "Servir le thé et les mets qu'ils aimaient jadis ensemble pour raviver sans bruit leurs bons souvenirs",
+            "stat": "cha",
+            "ok": "Émus par ce parfum de thé d'autrefois, tous deux tendirent leur coupe pour effacer les vieilles rancunes.",
+            "ko": "La nostalgie adoucit leurs traits, mais une gêne subsista et ils promirent de se revoir à la prochaine pleine lune."
+          },
+          {
+            "t": "Replier le paravent à moitié pour ménager leur fierté tout en laissant les salutations s'échanger",
+            "stat": "tac",
+            "ok": "Un salut spontané par-delà le paravent dénoua la tension, laissant place aux rires jusque tard dans la nuit.",
+            "ko": "Surpris par un bruit derrière le paravent, un hôte faillit se lever avant que des mots courtois ne le retiennent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho24",
+      "m": "scene",
+      "title": "Raisonner en douceur {a} grâce à une vieille parabole",
+      "ladder": [
+        "un palefrenier emporté exigeant de passer devant tous",
+        "un oisif réclamant des mets hors saison",
+        "un jeune maître fortuné aboyant ses ordres aux valets",
+        "un lettré arrogant rabaissant les vers d'autrui",
+        "un commis de comté usant de son rang pour la place d'honneur",
+        "un riche courtier bafouant l'étiquette à sa guise",
+        "un ancien mandarin rigide réputé pour son entêtement",
+        "un fils de noble de la capitale raillant l'élégance locale",
+        "un érudit inflexible glaçant la salle par ses dogmes",
+        "un puissant magnat colérique que nul n'ose contredire"
+      ],
+      "scene": {
+        "setup": "Par son entêtement déraisonnable, {a} met toute la salle sur des charbons ardents. Le contredire de front déchaînerait sa fureur : il faut user de finesse pour l'inciter à se remettre en question.",
+        "opts": [
+          {
+            "t": "Conter l'anecdote d'un grand premier ministre dont l'indulgence envers ses cadets lui valut une gloire immortelle",
+            "stat": "int",
+            "ok": "Saisissant la leçon du récit, le client s'éclaircit la gorge, abandonna son obstination et éclata de rire.",
+            "ko": "Applaudissant gaiement l'histoire, l'hôte ne comprit l'allusion qu'en voyant les regards obliques autour de lui."
+          },
+          {
+            "t": "Louer d'abord la stature et le discernement du client, puis implorer une magnanimité digne de son rang",
+            "stat": "spe",
+            "ok": "Flatté d'être traité comme un grand esprit, l'hôte céda de bonne grâce sous l'admiration générale.",
+            "ko": "Les éloges adoucirent son humeur, mais il tint bon sur une dernière exigence et il fallut transiger poliment."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ho25",
+      "m": "scene",
+      "title": "Superviser {a} sans accroc, de l'accueil aux adieux",
+      "ladder": [
+        "un modeste festin sous la véranda pour la moisson du village",
+        "une fête dans la cour de l'auberge pour une pleine pêche",
+        "une assemblée printanière de poésie d'un cercle local",
+        "un banquet de salon pour les soixante ans d'un notable local",
+        "un grand banquet honorant le retour du premier lauréat",
+        "un banquet d'amitié des magistrats voisins à la préfecture",
+        "un grand banquet d'automne au palais du gouverneur",
+        "un grand rassemblement méridional de cent poètes et artistes",
+        "un jubilé nuptial de la capitale unissant deux nobles clans",
+        "une grandiose fête au palais royal devant toute la cour"
+      ],
+      "scene": {
+        "setup": "Au milieu de la foule d'hôtes et de serviteurs, vous dirigez le protocole et le rythme durant {a}. Du premier service de thé à la cadence des plats jusqu'aux révérences finales, rien ne doit faillir.",
+        "opts": [
+          {
+            "t": "Planifier plateaux et trajets des serviteurs à l'avance afin que chaque service coule de source",
+            "stat": "biz",
+            "ok": "Des dizaines de tables furent servies sans un seul heurt de porcelaine, valant les plus vifs éloges de l'hôte.",
+            "ko": "Des convives imprévus réclamèrent des plateaux en plein banquet, pressant le pas dans le couloir."
+          },
+          {
+            "t": "Veiller sur chaque table avec grâce et constance, de la première coupe au rite du thé d'adieu",
+            "stat": "str",
+            "ok": "Touchés par ce dévouement sans faille du début à la fin, les convives saluèrent une élégance suprême.",
+            "ko": "Le banquet s'acheva sans fausse note, mais l'effort soutenu fit fléchir vos jambes une fois la salle vide."
+          }
+        ]
+      }
+    }
+  ]
+}

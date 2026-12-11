@@ -1,0 +1,808 @@
+{
+  "job": "haenyeo",
+  "name": "Plongeuse des mers",
+  "chapters": [
+    "Novice des coquillages de l'estran",
+    "Apprentie d'apnée des bas-fonds",
+    "Plongeuse gardienne du foyer de pierre",
+    "Jeune plongeuse des récifs côtiers",
+    "Plongeuse confirmée lisant les marées",
+    "Plongeuse aguerrie des récifs profonds",
+    "Plongeuse d'avant-garde des expéditions en radeau",
+    "Cheffe de la guilde des plongeuses du port",
+    "Maîtresse plongeuse renommée de la mer du Sud",
+    "Grande maîtresse plongeuse des tributs royaux"
+  ],
+  "templates": [
+    {
+      "id": "hn01",
+      "m": "scene",
+      "title": "Régler la flottabilité et les cordes sur {a}",
+      "ladder": [
+        "une petite gourde-flotteur",
+        "une bouée ronde en calebasse séchée au soleil",
+        "un flotteur d'essai à filet de chanvre",
+        "une calebasse moyenne scellée à la poix de pin",
+        "un solide flotteur gréé d'épaisses cordes à filet",
+        "une gourde laquée étanche d'aînée plongeuse",
+        "un grand flotteur d'expédition en eaux profondes",
+        "une calebasse de cheffe marquée d'un tissu rouge",
+        "un flotteur maître en calebasse patiné par la mer",
+        "la bouée amirale de la cheffe des tributs royaux"
+      ],
+      "scene": {
+        "setup": "Avant d'entrer dans les vagues, chaque joint et corde sur {a} exige un examen attentif. Si un nœud cède dans la houle, le lourd filet dessous risque de couler droit au fond.",
+        "opts": [
+          {
+            "t": "Frotter de la cire d'abeille dans les joints secs et serrer le col du filet d'un double nœud",
+            "stat": "cra",
+            "ok": "Pas une goutte ne s'infiltra, soutenant la poitrine avec légèreté sur les vagues de la première à la dernière plongée.",
+            "ko": "Serrer la corde trop fort a rétréci l'ouverture du filet et gêné le rangement des prises."
+          },
+          {
+            "t": "Estimer le poids des prises prévues et ajuster en conséquence la flottaison et la longueur du lien",
+            "stat": "int",
+            "ok": "Même une fois le filet alourdi, la bouée resta droite et réduisit la traînée à la nage.",
+            "ko": "Un lien laissé trop long accrochait les genoux à chaque plongée, forçant à le remonter et le renouer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn02",
+      "m": "pact",
+      "title": "Extraire les ormeaux des failles de {a}",
+      "ladder": [
+        "bancs de gravier peu profonds près du haut-fond",
+        "rochers côtiers découverts à marée basse",
+        "criques abritées tapissées de varech",
+        "récifs aux eaux calmes devant le port",
+        "roches noires isolées en eaux profondes",
+        "corniches immergées balayées par de forts courants",
+        "récifs ombragés d'îles lointaines hors des routes",
+        "fosses profondes nourries par des sources glacées",
+        "récifs extérieurs du sud battus par les vagues",
+        "récifs secrets dans l'enclos du tribut royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hn03",
+      "m": "scene",
+      "title": "Aiguiser la lame et gainer le manche sur {a}",
+      "ladder": [
+        "un court pic en fer émoussé",
+        "un vieux ciseau à ormeaux hérité",
+        "un fer de novice affûté à la pierre",
+        "une faucille à algues au crochet courbé",
+        "un levier forgé muni d'une dragonne",
+        "un long fer à ormeaux en acier forgé",
+        "une lourde barre en fonte pour coquilles épaisses",
+        "un ciseau d'aînée au manche gainé de corde",
+        "un fer à double biseau d'un maître forgeron",
+        "une lame suprême à ormeaux des tributs royaux"
+      ],
+      "scene": {
+        "setup": "Détacher d'un geste les coquillages agrippés au roc exige un biseau exact sur {a}. Trop tranchant, il entaille la chair ; trop émoussé, il n'ébranle pas la coquille avant le manque d'air.",
+        "opts": [
+          {
+            "t": "Mouiller une pierre fine et façonner un biseau arrondi conçu pour un levier ferme",
+            "stat": "cra",
+            "ok": "Une légère glissée brisa net la succion, livrant des ormeaux intacts de premier choix.",
+            "ko": "Affiner la pointe à l'excès l'ébrécha contre la roche dure dès le premier essai."
+          },
+          {
+            "t": "Enrouler serré la corde de chanvre sur le manche et tresser une solide dragonne contre les glissades",
+            "stat": "tac",
+            "ok": "Même dans l'eau glacée, la prise resta infaillible, assurant un levier net à chaque prise.",
+            "ko": "Un nœud raide irrita le dos de la main, obligeant à refaire le gainage à terre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn04",
+      "m": "pact",
+      "title": "Faucher d'épais bancs d'algues à travers {a}",
+      "ladder": [
+        "des bancs de galets à hauteur de cheville",
+        "des hauts-fonds sableux baignés de soleil",
+        "des lits de blocs côtiers aux ondes vertes",
+        "des récifs au courant doux à l'est du port",
+        "des pitons immergés à mi-profondeur aux algues sombres",
+        "de larges plateaux du large balayés par la houle",
+        "les eaux au nord d'un îlot désert où accostent les radeaux",
+        "des fosses profondes où se croisent les courants",
+        "des forêts de varech immaculées du large",
+        "les meilleurs fonds de wakamé destinés au tribut"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "hn05",
+      "m": "scene",
+      "title": "Lire {a} pour choisir une entrée sûre à l'eau",
+      "ladder": [
+        "le flot vif d'une grande marée de pleine lune",
+        "le jusant lent d'une morte-eau sans lune",
+        "des courants croisés agités par un vent tournant",
+        "des rapides resserrés entre deux détroits",
+        "des eaux côtières troubles après l'averse",
+        "des tourbillons brassés entre deux îlots",
+        "un ressac sournois sous une surface d'huile",
+        "une marée montante tendue avant l'étale haute",
+        "de hautes doubles vagues poussées par un vent du sud",
+        "la grande basse mer de vive-eau d'équinoxe"
+      ],
+      "scene": {
+        "setup": "Depuis le récif extérieur, des yeux aguerris scrutent les remous soulevés par {a} en contrebas. Plonger à la hâte risque de projeter contre les rocs ou d'emporter au large.",
+        "opts": [
+          {
+            "t": "Observer la mousse et la courbure du varech pour repérer la poche où faiblit la force de l'eau",
+            "stat": "int",
+            "ok": "Glisser sans effort dans la veine calme permit d'atteindre le récif visé en économisant son souffle.",
+            "ko": "La zone calme cachait un courant sortant, exigeant de rudes battements pour s'en dégager."
+          },
+          {
+            "t": "Guider d'abord les compagnes vers l'anse abritée et élargir l'espacement le long du récif",
+            "stat": "tac",
+            "ok": "L'espacement ordonné évita les chocs et permit à chaque plongeuse de remplir son filet.",
+            "ko": "Rester cantonnée aux recoins abrités donna peu de prises et força à bouger à mi-marée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn06",
+      "m": "pact",
+      "title": "Cueillir turbans et holothuries autour de {a}",
+      "ladder": [
+        "blocs rocheux formant brise-lames",
+        "criques abritées à fond de galets",
+        "rochers côtiers drapés de varech",
+        "bouches ombragées de grottes marines",
+        "récifs médians mêlant sable et roche",
+        "ravins rocheux profonds de cinq brasses",
+        "ceintures récifales entourant un îlot isolé",
+        "buttes sous-marines baignées de courants froids",
+        "récifs jumeaux du large aux eaux agitées",
+        "bancs précieux des grands fonds réservés aux aînées"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hn07",
+      "m": "scene",
+      "title": "Ranimer le feu dans {a} pour réchauffer ses membres",
+      "ladder": [
+        "un bas foyer de pierres sur la plage",
+        "un simple foyer garni de brindilles de pin sèches",
+        "un âtre commun en demi-lune à l'abri du vent",
+        "un grand brasero côtier bien ventilé",
+        "un abri de chauffe douillet au toit de chaume",
+        "l'enclos de pierre principal de la guilde du port",
+        "une large aire de feu près du quai des radeaux",
+        "un foyer hivernal coupe-vent à double muret",
+        "un grand âtre portuaire partagé par trois villages",
+        "le pavillon du foyer central du corps des tributs royaux"
+      ],
+      "scene": {
+        "setup": "Les lèvres bleues après leurs plongées glacées, les plongeuses se serrent épaule contre épaule dans {a}. Retrouver vite sa chaleur interne est vital avant la renverse de marée.",
+        "opts": [
+          {
+            "t": "Écarter les broussailles humides et empiler du bois sec sur le petit bois pour un feu vif et durable",
+            "stat": "cra",
+            "ok": "Une chaleur pure rayonna sans fumée âcre, dénouant les doigts engourdis tout autour du cercle.",
+            "ko": "Jeter des branches de pin côtières humides emplit l'âtre d'une fumée piquante qui fit pleurer."
+          },
+          {
+            "t": "Installer d'abord la plus jeune novice et les aînées aux places les plus chaudes près des braises",
+            "stat": "cha",
+            "ok": "Partager des patates douces grillées fit naître les rires et resserra les liens de la guilde.",
+            "ko": "Céder toutes les bonnes places laissa les mollets raides et glacés à la plongée suivante."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn08",
+      "m": "pact",
+      "title": "Mener {a} à la rame vers des fonds lointains",
+      "ladder": [
+        "une petite pirogue à deux rames",
+        "un radeau côtier en troncs de sapin",
+        "un radeau villageois pour cinq plongeuses",
+        "une barque à voile de roseau pour traverser vers l'île",
+        "un radeau de haute mer moyen chargé de jarres d'eau",
+        "un grand radeau d'aînées doté d'un brasero",
+        "une solide barque en bois pour détroits agités",
+        "le navire de tête d'une flottille de trois ports",
+        "un radeau amiral sillonnant les îles du Sud",
+        "un navire-mère de tribut escorté par une patrouille"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn09",
+      "m": "scene",
+      "title": "Exhaler le sifflement sumbisori après {a}",
+      "ladder": [
+        "une première descente au fond à deux brasses",
+        "une longue glissée en eaux peu profondes",
+        "une série de plongées dans les crevasses",
+        "une coupe de varech à trois brasses",
+        "une traversée immergée d'une fosse froide",
+        "une remontée le long d'une paroi de cinq brasses",
+        "l'exploration d'une caverne marine obscure",
+        "un ratissage des fonds face au vif courant",
+        "une récolte de gros coquillages à sept brasses",
+        "une plongée extrême de maîtresse plongeuse"
+      ],
+      "scene": {
+        "setup": "Après {a}, la plongeuse brise enfin la surface, la poitrine écrasée. L'air vicié qui lui monte à la gorge doit jaillir d'un coup avant le vertige.",
+        "opts": [
+          {
+            "t": "Pincer les lèvres pour siffler une longue expiration et vider l'air vicié avant d'inspirer",
+            "stat": "str",
+            "ok": "Un sifflement clair retentit sur les vagues, calmant le pouls sans aucun vertige.",
+            "ko": "Une inspiration trop hâtive fit avaler de l'eau salée, causant une quinte de toux sur la calebasse."
+          },
+          {
+            "t": "Mettre l'avidité de côté et flotter sur la houle jusqu'à ce que le cœur se calme entre les plongées",
+            "stat": "int",
+            "ok": "Un souffle régulier maintint son élan et assura une récolte constante jusqu'au crépuscule.",
+            "ko": "En dérivant au repos, le courant entraîna la bouée bien au-delà du récif repéré."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn10",
+      "m": "pact",
+      "title": "Sécher et parer {a} pour le tribut royal",
+      "ladder": [
+        "de petits ormeaux frais lavés en saumure",
+        "de gros ormeaux charnus du printemps",
+        "des chairs de coquillages moyens nettoyées",
+        "des ormeaux rougeâtres blanchis au chaudron",
+        "des ormeaux mi-séchés au soleil sur bambou",
+        "des ormeaux dorés affinés par la brise marine",
+        "des chairs de premier choix triées au port",
+        "des brochettes de dix pièces sur bambou fendu",
+        "des lots géants calibrés pour le gouvernorat",
+        "des ormeaux ambrés suprêmes pour la table royale"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hn11",
+      "m": "scene",
+      "title": "Libérer une compagne prise dans {a}",
+      "ladder": [
+        "de longues lianes de sargasse",
+        "de dures tiges de varech",
+        "des lambeaux de filet rompu",
+        "un câble d'ancre coincé dans une faille",
+        "des massifs d'algues tourbillonnants",
+        "une boucle de cordage tordue par le courant",
+        "un rideau de varech devant une grotte marine",
+        "un éboulis rocheux au fond de l'eau",
+        "une vieille patte d'ancre en fer sur un récif profond",
+        "des mailles de filet maillant tendues dans une gorge"
+      ],
+      "scene": {
+        "setup": "Une équipière ne remonte pas à temps. En plongeant, on découvre sa cheville prise dans {a}. Avec si peu d'air dans chaque poitrine, chaque seconde compte.",
+        "opts": [
+          {
+            "t": "Trancher les liens avec le levier en fer et la propulser vers le haut par les bras d'un battement puissant",
+            "stat": "str",
+            "ok": "Sectionner le piège d'un seul coup fit jaillir les deux plongeuses saines et sauves à l'air libre.",
+            "ko": "Les fibres tenaces résistèrent à trois coups, forçant à avaler de l'eau salée avant de percer la surface."
+          },
+          {
+            "t": "Croiser son regard pour la calmer, puis dégager doucement la boucle emmêlée de sa cheville",
+            "stat": "tac",
+            "ok": "La panique apaisée, le souffle tint bon et la boucle glissa sans la moindre égratignure.",
+            "ko": "Le lien trop serré résista aux doigts nus, obligeant à couper le filet de prise pour fuir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn12",
+      "m": "pact",
+      "title": "Éclaircir les oursins sur {a}",
+      "ladder": [
+        "les bas-fonds rocheux devant le village",
+        "les bordures de jeunes champs de wakamé",
+        "les dalles côtières qui blanchissent",
+        "les corniches à oursins violets à l'ouest du port",
+        "les zones épineuses rongeant les crampons d'algues",
+        "les roches plates aux limites de la zone médiane",
+        "les bancs d'oursins verts au sud de l'île",
+        "les pentes récifales bordant les algues communes",
+        "le fond de la forêt marine des grands bancs",
+        "le sanctuaire protégé du wakamé destiné au roi"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "hn13",
+      "m": "scene",
+      "title": "Initier {a} au plongeon en eau peu profonde",
+      "ladder": [
+        "une timide novice de quinze ans au bord de l'eau",
+        "la fille du voisin portant sa première calebasse",
+        "une recrue effrayée par la pression aux oreilles",
+        "une jeune du port aux battements maladroits",
+        "une jeune plongeuse pressant trop son souffle",
+        "une cadette zélée visant les récifs plus profonds",
+        "une aspirante intermédiaire étudiant les courants",
+        "une prometteuse visiteuse d'une crique voisine",
+        "une élève d'élite formée à guider les radeaux",
+        "l'héritière choisie pour succéder à la doyenne"
+      ],
+      "scene": {
+        "setup": "Le trac et l'entrain brillent chez {a} au bord du récif. Laisser l'avidité s'ancrer tôt met sa vie en péril ; les bases doivent passer avant tout.",
+        "opts": [
+          {
+            "t": "Montrer comment déglutir pour équilibrer les oreilles et basculer tête la première vers le fond",
+            "stat": "spe",
+            "ok": "Des conseils clairs chassèrent sa peur, et elle remonta fièrement avec son propre coquillage.",
+            "ko": "Trop parler dans la brise refroidit les deux plongeuses, écourtant l'exercice en eaux basses."
+          },
+          {
+            "t": "Inculquer avec douceur mais fermeté la règle d'or : remonter bien avant d'être à bout de souffle",
+            "stat": "cha",
+            "ok": "Retenant que la vie prime sur la prise, elle devint une équipière calme et fiable sur le récif.",
+            "ko": "Trop de douceur invita aux éclaboussures, finissant en eau dans le nez et sévère réprimande."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn14",
+      "m": "pact",
+      "title": "Étendre du wakamé sauvage à sécher : {a}",
+      "ladder": [
+        "murets de pierre plats devant la chaumière",
+        "cours de gravier balayées par la brise",
+        "dalles côtières balayées au bord de l'eau",
+        "coteaux ensoleillés couverts de nattes de roseau",
+        "claies en bambou du séchoir commun du port",
+        "planches de wakamé bleu lavé à l'eau douce",
+        "feuilles de wakamé marchand bien alignées",
+        "frondes luisantes de primeur printanière",
+        "wakamé séché de choix prisé pour les jeunes mères",
+        "wakamé suprême destiné à l'infirmerie royale"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "hn15",
+      "m": "scene",
+      "title": "Braver {a} pour déloger des bénitiers sous la corniche",
+      "ladder": [
+        "une thermocline glaciale de début de printemps",
+        "une sombre gorge sous-marine privée de soleil",
+        "une source d'eau douce glacée jaillissant du fond",
+        "les ombres d'une paroi profonde presque sans jour",
+        "une poche d'eau froide qui glace jusqu'aux os",
+        "un canyon limoneux voilé de sédiments dérivants",
+        "une caverne marine noire où la pression pèse",
+        "un courant glacé remonté après le vent de mousson",
+        "une fosse froide au pied de la falaise redoutée",
+        "une grotte abyssale cachant des coquilles géantes"
+      ],
+      "scene": {
+        "setup": "Chaque battement plonge dans le froid engourdissant à travers {a}. Un énorme coquillage brille sous le surplomb, mais les muscles raidis rendent tout retard mortel.",
+        "opts": [
+          {
+            "t": "Bloquer un souffle profond, filer tout droit en bas et décoller le géant d'un seul coup de levier",
+            "stat": "str",
+            "ok": "Avant que le froid n'atteigne les os, la lourde prise céda et remonta d'un puissant battement vers le soleil.",
+            "ko": "Les doigts gourds glissèrent du rebord, rayant la coquille et forçant à remonter bredouille."
+          },
+          {
+            "t": "Éviter le risque en solo en plaçant une guetteuse au-dessus et en plongeant en relais à deux",
+            "stat": "tac",
+            "ok": "La première plongée repéra et desserra la charnière, puis la relayeuse hissa la prise sans heurt.",
+            "ko": "Les battements du relais soulevèrent la vase sur la corniche, imposant un repli jusqu'à la prochaine marée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn16",
+      "m": "pact",
+      "title": "Négocier le prix des prises avec {a}",
+      "ladder": [
+        "une colporteuse à panier du hameau d'en bas",
+        "un colporteur habitué du marché aux poissons",
+        "un acheteur de la halle aux poissons du port",
+        "un commis envoyé par un comptoir du bourg",
+        "un grossiste en produits secs venu par caboteur",
+        "un gros négociant en produits marins du chef-lieu",
+        "un courtier maritime écumant les ports du sud",
+        "un grand agent des boutiques agréées de Hanyang",
+        "un grand marchand de Dongnae fournissant Waegwan",
+        "un riche marchand fluvial gérant les tributs royaux"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn17",
+      "m": "scene",
+      "title": "Rappeler les plongeuses avant le grain après avoir repéré {a}",
+      "ladder": [
+        "de sombres nuages d'orage cramoisis à l'horizon",
+        "des nuées de mouettes rasant l'eau vers la terre",
+        "une lourde houle de fond sur une mer sans vent",
+        "une brise du sud-est soudain humide et salée",
+        "des moutons lointains retournés en écume blanche",
+        "une épaisse chape nuageuse coiffant le sommet",
+        "l'eau virant brusquement au bleu plombé",
+        "des courants fous tendant le câble du radeau",
+        "un rideau de pluie noir masquant la moitié du ciel",
+        "d'étranges grondements dans les grottes côtières"
+      ],
+      "scene": {
+        "setup": "En pleine récolte abondante, des signes funestes s'amassent au large : {a}. S'attarder à remplir les filets risque de couper la retraite dès que la rafale frappera la côte.",
+        "opts": [
+          {
+            "t": "Se fier à son instinct marin et siffler aussitôt le rappel pour ordonner à toutes de sortir",
+            "stat": "int",
+            "ok": "À peine le dernier pied posé à terre, un grain violent éclata, épargnant toute l'équipe.",
+            "ko": "La bourrasque ayant contourné la crique, quelques plongeuses râlèrent d'être sorties tôt."
+          },
+          {
+            "t": "Persuader les réticentes avec calme et embarquer d'abord les plus éloignées sur le radeau",
+            "stat": "spe",
+            "ok": "Son calme rallia toutes les rames, ramenant le radeau à l'abri derrière la digue.",
+            "ko": "Convaincre deux têtues retarda le départ, et les vagues trempèrent l'équipage avant l'ancrage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn18",
+      "m": "pact",
+      "title": "Veiller sur le sanctuaire interdit de la guilde : {a}",
+      "ladder": [
+        "l'estuaire du ruisseau ensemencé de naissain",
+        "le récif nourricier du port en période de frai",
+        "les rochers bornés captant les spores au printemps",
+        "les eaux côtières en jachère par pacte du village",
+        "les criques ombragées nourrissant les jeunes coquillages",
+        "les récifs de frai cogérés par trois hameaux",
+        "les corniches profondes fermées contre la surpêche",
+        "les forêts d'algues se rétablissant après un typhon",
+        "des bancs de naissain d'élite supervisés par la cheffe plongeuse",
+        "les eaux permanentes du sanctuaire marin du tribut royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn19",
+      "m": "scene",
+      "title": "Offrir {a} pour des filets pleins et un retour sain et sauf",
+      "ladder": [
+        "un bol d'eau de source pure sur un rocher côtier",
+        "le riz vapeur et les herbes sur l'autel marin de pierre",
+        "des gâteaux de riz de la déesse du Vent à la deuxième lune",
+        "le vin rituel sous l'arbre sacré du village aux cinq couleurs",
+        "la table d'offrandes commune au Roi-Dragon de la guilde",
+        "un banquet de bénédiction pour le lancement d'un radeau",
+        "un vin de riz clair et des fruits pour la première plongée",
+        "un grand rite printanier de la déesse du Vent sur toute l'île",
+        "une fête commune des esprits marins de neuf ports du Sud",
+        "un grand rite du Roi-Dragon pour la paix devant le magistrat"
+      ],
+      "scene": {
+        "setup": "Comme chaque plongée confie nos vies aux eaux indociles, les mains se joignent pieusement devant {a}. Ce rite témoigne notre dévotion aux esprits marins tout en unissant chaque sœur plongeuse dans un soutien mutuel.",
+        "opts": [
+          {
+            "t": "Rendre grâce pour les retours sains et saufs et jurer de veiller les unes sur les autres sur chaque récif",
+            "stat": "cha",
+            "ok": "Même des voisines autrefois distantes se serrèrent chaleureusement la main, soudant l'équipe.",
+            "ko": "Sous de longues prières, les rafales marines éteignaient sans cesse les bougies de l'autel."
+          },
+          {
+            "t": "Partager les mets rituels équitablement entre les anciens isolés et les familles des apprenties",
+            "stat": "biz",
+            "ok": "Reconnaissants, les villageois encouragèrent la guilde et gardèrent volontiers les enfants.",
+            "ko": "À force de servir de généreuses parts au village, les vivres sur le radeau devinrent bien maigres."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn20",
+      "m": "pact",
+      "title": "Rincer et blanchir {a} au soleil pour en tirer de l'agar",
+      "ladder": [
+        "un panier d'algues gélidium rouges secouées du sable",
+        "des algues fraîches rincées trois fois à l'eau douce",
+        "des tas nettoyés au mortier de pierre sans coquillages",
+        "des frondes séchées ivoire blanchies au soleil",
+        "des bottes blanches de choix retournées à la rosée",
+        "des sacs solidement ficelés prêts pour le marché",
+        "des blocs de gelée ferme mijotés au chaudron",
+        "des lanières d'agar translucides affinées par le gel",
+        "l'agar blanc de premier choix prisé des apothicaires et du palais",
+        "l'agar suprême cristallin réservé au tribut royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "hn21",
+      "m": "scene",
+      "title": "Recoudre les coutures et renforcer les attaches sur {a}",
+      "ladder": [
+        "un bandeau de coton usé",
+        "un pantalon de chanvre rapiécé aux genoux",
+        "une ceinture d'étoffe usée par les embruns",
+        "une veste épaisse en coton écru aux coutures fendues",
+        "un foulard de plongée ajusté au front",
+        "un châle d'hiver doublé contre le vent marin",
+        "une tenue de plongée doublée en coton anti-balanes",
+        "une tenue de travail fraîchement teinte d'aînée",
+        "un vêtement en coton dense pour les expéditions lointaines",
+        "une tenue d'apparat pour les démonstrations de tribut royal"
+      ],
+      "scene": {
+        "setup": "À force de subir le sel âcre et les balanes tranchantes, les fils s'effilochent sur {a}. Le tissu flottant sous l'eau freine la nage et risque fort de s'accrocher aux pointes rocheuses.",
+        "opts": [
+          {
+            "t": "Doubler un fil de coton robuste et piquer au point arrière les coutures des épaules et des flancs",
+            "stat": "cra",
+            "ok": "En se faufilant entre les failles dentelées, aucun fil ne céda et la tenue resta bien ajustée.",
+            "ko": "Les pièces trop épaisses s'imbibèrent d'eau de mer et alourdirent les mouvements des épaules."
+          },
+          {
+            "t": "Garder les chutes de tissu pour coudre aussi des foulards et protège-poignets aux apprenties",
+            "stat": "cha",
+            "ok": "Émues, les apprenties empilèrent une montagne de petit bois près du foyer avant l'aube.",
+            "ko": "Finir d'abord l'équipement des cadettes assécha la lampe, reportant ses propres ourlets au matin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn22",
+      "m": "pact",
+      "title": "Repérer et attraper un poulpe caché dans {a}",
+      "ladder": [
+        "des replis sableux jonchés de coquilles de turbos vides",
+        "des trous cerclés de galets sous les rochers côtiers",
+        "des tanières récifales trahies par des carapaces de crabe",
+        "de profonds abris de pierre sous l'ombre du varech",
+        "des crevasses de roche stratifiée à trois brasses",
+        "des creux rocheux près des passes aux courants vifs",
+        "des grottes du large abritant de robustes poulpes",
+        "des failles submergées au large d'îlots déserts",
+        "de profondes cavernes abritant des poulpes géants",
+        "des grottes cachées recelant de précieux poulpes royaux"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn23",
+      "m": "scene",
+      "title": "Arbitrer un différend de limites récifales concernant {a}",
+      "ladder": [
+        "un petit récif médian coincé entre deux hameaux",
+        "un banc rocheux accessible uniquement à marée basse",
+        "un haut-fond rocheux soudain couvert de varech",
+        "la bordure déplacée du chenal hors de la jetée",
+        "un récif du détroit face à un village insulaire voisin",
+        "des fonds où les vagues ont emporté les bornes",
+        "un riche récif du large où se croisent trois cantons",
+        "de riches bancs convoités par des courtiers du continent",
+        "des champs d'algues dorées à cheval sur deux districts",
+        "la limite majeure des plus vastes récifs de la mer du Sud"
+      ],
+      "scene": {
+        "setup": "À la pleine récolte, des équipages rivaux se font face sur {a}, chacun réclamant à grands cris l'exclusivité. Si les esprits s'échauffent jusqu'aux coups, le magistrat interdira la mer aux deux villages.",
+        "opts": [
+          {
+            "t": "Citer les repères ancestraux des sommets et les anciennes chartes pour tracer calmement la limite légale",
+            "stat": "spe",
+            "ok": "Les repères irréfutables et la coutume écrite mirent tout le monde d'accord dans le calme.",
+            "ko": "Un vieux pin repère ayant été abattu, convenir d'une nouvelle ligne de mire prolongea les débats."
+          },
+          {
+            "t": "Proposer d'alterner marées paires et impaires sur la zone commune en partageant l'ensemencement",
+            "stat": "biz",
+            "ok": "Une charte d'entraide remplaça la querelle et augmenta les récoltes des deux ports voisins.",
+            "ko": "Les plus inflexibles râlèrent d'avoir trop cédé jusqu'à ce que de patientes discussions les rallient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hn24",
+      "m": "pact",
+      "title": "Rebâtir les brise-vent côtiers : {a}",
+      "ladder": [
+        "des murets d'angle éboulés par les vagues",
+        "de bas murets côtiers percés de brèches",
+        "des doubles murs de basalte abritant le vestiaire",
+        "le mur est du port bloquant le sable cinglant",
+        "des enclos de pierre courbes protégeant le bûcher",
+        "de solides digues de pierre contre les raz-de-marée",
+        "des quais coupe-vent en pierre où s'amarrent les radeaux",
+        "de longs murs marins ceignant le séchoir commun",
+        "de robustes murs d'enceinte gardant la guilde des plongeuses",
+        "des remparts de pierre protégeant l'entrepôt du tribut royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "hn25",
+      "m": "scene",
+      "title": "Trier les prises et sceller {a}",
+      "ladder": [
+        "des colis de fruits de mer printaniers pour le magistrat",
+        "des ballots de varech séché pour la garnison navale",
+        "des coffrets d'ormeaux choisis pour le gouverneur de l'île",
+        "des paquets d'holothuries séchées pour le tribut provincial",
+        "des coffres d'ormeaux séchés de choix pour la Cuisine royale",
+        "des caisses de grands ormeaux parfaits pour les rites ancestraux",
+        "des plateaux de mets marins rares pour les banquets d'envoyés",
+        "des coffrets d'offrandes marines pour la Reine douairière",
+        "des coffres de tribut suprême envoyés droit au palais",
+        "le grand coffre du tribut national scellé par la doyenne"
+      ],
+      "scene": {
+        "setup": "Seules les plus belles pièces de la pêche des sœurs sont choisies pour être rangées dans {a}. La moindre trace d'humidité ou d'éclat mêlée au lot attirerait un blâme officiel sur tout le port.",
+        "opts": [
+          {
+            "t": "Peser et vérifier l'éclat de chaque pièce en intercalant aiguilles de pin sèches et papier de mûrier",
+            "stat": "cra",
+            "ok": "Même au bout de la route de la capitale, l'arôme et l'éclat restèrent intacts, valant de belles récompenses.",
+            "ko": "Un tri trop sévère laissa le coffre incomplet, imposant une sortie supplémentaire sur le récif."
+          },
+          {
+            "t": "Confronter registres et quotas officiels face au greffier pour bloquer toute exigence abusive",
+            "stat": "biz",
+            "ok": "Des comptes impeccables et une qualité irréprochable privèrent le greffier de tout prétexte.",
+            "ko": "Piqué au vif par cette fermeté, le petit greffier exigea de refaire deux fois les nœuds externes."
+          }
+        ]
+      }
+    }
+  ]
+}

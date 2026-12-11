@@ -1,0 +1,1018 @@
+{
+  "job": "parttime",
+  "name": "Jornalero",
+  "chapters": [
+    "Mozo de recados del barrio",
+    "Bracero eventual de labranza",
+    "Peón de recados en día de feria",
+    "Mozo contratado para banquetes",
+    "Jornalero de posada fluvial",
+    "Peón estacional de gran hacienda",
+    "Ayudante de cocina en licorería",
+    "Sustituto de prestación comunal",
+    "Subcapataz de obras de la capital",
+    "Maestro jornalero de ocho provincias"
+  ],
+  "templates": [
+    {
+      "id": "pa01",
+      "m": "scene",
+      "title": "Plantar brotes de arroz al compás de la cuerda: {a}",
+      "ladder": [
+        "pequeño arrozal trasero de una viuda",
+        "tres bancales de arroz en la aldea baja",
+        "arrozal pedregoso junto a la acequia",
+        "parcela ancha de un labrador acomodado",
+        "cinco tablas regadas de la escuela comarcal",
+        "fértiles arrozales llanos de la casa troncal",
+        "diez parcelas estatales de la posta militar",
+        "veinte arrozales dotados de la academia",
+        "treinta tablas públicas de la magistratura",
+        "cincuenta arrozales reales del erario palaciego"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: inundado el terreno, hay que clavar todos los plantones tiernos antes del ocaso para cobrar el jornal íntegro. Con la espalda doblada y los pies hundidos en el fango, debes retroceder alineado junto a los demás.",
+        "opts": [
+          {
+            "t": "Atender al pregón de los cabos de cuerda y hundir tres tallos a profundidad uniforme con pulgar e índice",
+            "stat": "cra",
+            "ok": "Las hileras quedaron rectas como trazadas a regla y el amo sirvió un cuenco extra de vino de arroz en la merienda.",
+            "ko": "En un tramo de lodo somero flotaron un par de matas sueltas y tocó volver atrás para replantarlas."
+          },
+          {
+            "t": "Aguantar firme el dolor de riñones y pantorrillas cubriendo también el hueco del peón lento de al lado",
+            "stat": "str",
+            "ok": "Tus manos recias rindieron por dos, llenando toda la tabla antes del atardecer con propina añadida.",
+            "ko": "La cintura se entumeció por el esfuerzo y tuviste que subir al caballón a golpearte la espalda un instante."
+          },
+          {
+            "t": "Entonar la voz guía de un canto campesino para infundir brío alegre en las manos cansadas",
+            "stat": "cha",
+            "ok": "Al compás de la tonada las manos cobraron ligereza solas y la faena concluyó mucho antes de lo previsto.",
+            "ko": "Aceleraste demasiado el ritmo y las plantadoras de atrás rezongaron con el aliento entrecortado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa02",
+      "m": "scene",
+      "title": "Afilar bien la hoz para segar y atar gavillas: {a}",
+      "ladder": [
+        "estrecho cebadal con cáscara en la ladera",
+        "trigal dorado de cebada desnuda junto al pueblo",
+        "tres surcos arenosos de trigo en la ribera",
+        "extenso campo de cebada verde de casa rica",
+        "sembradío de mijo para el granero comunal",
+        "arrozal temprano de otoño del linaje principal",
+        "gran campo de arroz tardío para raciones",
+        "mieses doradas de arroz glutinoso de tributo",
+        "vasta llanura arrocera para la hacienda real",
+        "campo ceremonial del monarca con grano nuevo"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: antes de que rompan las lluvias estivales, hay que segar las espigas maduras y erguirlas atadas en haces de paja. El sol del cenit abrasa y las aristas ásperas pican en la nuca.",
+        "opts": [
+          {
+            "t": "Dejar la hoja fría y viva en la piedra de afilar para tumbar los tallos de un golpe limpio de muñeca",
+            "stat": "tac",
+            "ok": "Con un chasquido ligero se alzaron hileras impecables de gavillas sin perder ni un solo grano.",
+            "ko": "Un guijarro oculto melló la punta de la hoz y obligó a pasar de nuevo la hoja por la piedra."
+          },
+          {
+            "t": "Abrazar buenas brazadas segadas y atarlas firme en cruz para que las espigas no rocen la tierra",
+            "stat": "cra",
+            "ok": "Los haces quedaron tan recios frente al vendaval que el capataz te reservó también la faena siguiente.",
+            "ko": "La paja reseca del nudo se quebró de golpe y varios haces se soltaron hasta volver a ceñirlos."
+          },
+          {
+            "t": "Avanzar sin tregua bajo el bochorno de punta a punta del surco para adelantar el cupo asignado",
+            "stat": "str",
+            "ok": "Segaste cinco surcos mientras otros hacían tres, sumando una medida extra de grano al jornal.",
+            "ko": "El sudor escoció en los ojos y tuviste que refrescarte la cara con agua fría bajo la sombra."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa03",
+      "m": "scene",
+      "title": "Clavar estacas y tensar toldos de sombra en el patio: {a}",
+      "ladder": [
+        "toldo de cáñamo para festejo infantil vecino",
+        "vela sencilla de algodón para banquete de ancianos",
+        "gran dosel nupcial de casona acaudalada",
+        "carpa de lienzo frente a la escuela comarcal",
+        "cubierta contra lluvia en santuario del clan",
+        "gran pabellón oficial de bienvenida al magistrado",
+        "toldo grueso ante el aula de la academia",
+        "marquesina ampliada del banquete provincial",
+        "triple dosel del tribunal en examen estatal",
+        "gran carpa rojiblanca de recepción diplomática"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: antes de que acudan los invitados, debes izar el lienzo sobre mástiles altos y tensar firmes las cuerdas de las cuatro esquinas. Si cede al viento o salta una estaca, el convite acabará en desorden.",
+        "opts": [
+          {
+            "t": "Hundir estacas de roble al sesgo en tierra profunda con mazo pesado para resistir el tirón",
+            "stat": "str",
+            "ok": "Las estacas ni se inmutaron ante las ráfagas y proyectaron sombra fresca sobre el patio entero.",
+            "ko": "Una laja enterrada frenó la punta de la estaca y tocó cavar de nuevo al costado sudando tinta."
+          },
+          {
+            "t": "Calcular el giro del sol y la caída de lluvia para fijar la altura justa del mástil central",
+            "stat": "int",
+            "ok": "Tapó de lleno el sol alto dejando correr brisa fresca, lo que valió elogios de los huéspedes nobles.",
+            "ko": "Una esquina quedó algo baja y los invitados altos tuvieron que agachar la cabeza al cruzar."
+          },
+          {
+            "t": "Cantar voces claras de tensar y aflojar a los sogueros para alzar las cuatro puntas a la vez",
+            "stat": "spe",
+            "ok": "El techo subió terso sin una sola bolsa de golpe y el mayordomo repartió una merienda generosa.",
+            "ko": "La cuerda izquierda tiró antes de cuenta, ladeando el poste hasta repetir la maniobra."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa04",
+      "m": "scene",
+      "title": "Sortear el gentío llevando mesas servidas sin derramar: {a}",
+      "ladder": [
+        "mesillas bajas de fideos en boda humilde",
+        "bandejas de cerdo cocido y vino de aldea",
+        "mesas redondas de siete platos en cumpleaños",
+        "mesas festivas por aprobado en casa letrada",
+        "bandejas con brasero para notables locales",
+        "mesas formales de nueve manjares del clan",
+        "lujosas mesillas de convite en la alcaldía",
+        "grandes mesas de cazuela para embajadores",
+        "bandejas regias de gracia en la academia real",
+        "mesas de honor real para ministros veteranos"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: con la galería y el patio abarrotados de convidados, hay que sacar de la cocina varias tandas recién dispuestas antes de que se enfríen. Abundan los cuencos hirviendo y corretean niños entre los pies.",
+        "opts": [
+          {
+            "t": "Sostener ancha la base con ambas palmas y amortiguar cada paso doblando suave las rodillas",
+            "stat": "tac",
+            "ok": "Cruzaste huecos mínimos sin verter ni gota de caldo y la cocinera mayor te proclamó insustituible.",
+            "ko": "Al salvar el umbral tembló el platillo de salsa y debiste limpiar rápido el paño con trapo seco."
+          },
+          {
+            "t": "Memorizar de un vistazo qué sitio recibió bandeja y dónde falta licor para atender sin fallo",
+            "stat": "int",
+            "ok": "Sopa caliente y retirada de mesas vacías fluyeron antes de que llamaran, dando lustre al festejo.",
+            "ko": "Olvidaste dos puestos del cuarto exterior y el mayordomo te apremió con gesto severo."
+          },
+          {
+            "t": "Pedir paso con saludo cortés y sonrisa franca antes de posar cada mesa con suavidad",
+            "stat": "cha",
+            "ok": "Tu trato afable complació a un invitado principal, que puso varias monedas de cobre en tu mano.",
+            "ko": "Un convidado achispado te retuvo charlando y demoró tu regreso hacia los fogones."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa05",
+      "m": "scene",
+      "title": "Fregar montañas de vajilla junto al pozo trasero: {a}",
+      "ladder": [
+        "veinte cazuelas de barro del puesto de sopa",
+        "un cesto lleno de vajilla ritual de bronce",
+        "pilas de cuencos de loza tras boda pudiente",
+        "escudillas y platos de madera de refectorio",
+        "vasijas de latón tras ofrenda en escuela",
+        "tinajas de licor y tazones de taberna en feria",
+        "sartenes grasientas de fiesta en casa solariega",
+        "cientos de juegos azul y blanco del concejo",
+        "cubiertos de plata y porcelana del gobierno",
+        "bronces y lebrillos retirados de gala palaciega"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: terminado el gran convite, pilas pringosas de caldo y grasa aguardan junto al pozo mano de obra eventual. Si se descascarilla un borde o queda olor a pescado, descontarán parte de la paga.",
+        "opts": [
+          {
+            "t": "Disolver la grasa con agua tibia de lavar arroz y estropajo fino de ceniza sin rayar el lustre",
+            "stat": "cra",
+            "ok": "Cada pieza recobró un brillo impecable sin jabón y la encargada de cocina añadió paga extra.",
+            "ko": "En varios platos con sebo cuajado faltó lejía de ceniza y hubo que calentar agua para repasarlos."
+          },
+          {
+            "t": "Alinear tinas de remojo, fregado y aclarado limpio procesando las piezas separadas por clase",
+            "stat": "int",
+            "ok": "Sin entrechocar bordes, el lavado corrió fluido como un arroyo y concluiste mucho antes que el resto.",
+            "ko": "Desplegar tantas tinas junto al brocal estrecho estorbó el paso de los aguadores."
+          },
+          {
+            "t": "Arremangarse sin temer al agua helada del pozo y fregar con empeño constante hasta vaciar el montón",
+            "stat": "str",
+            "ok": "Antes del ocaso quedó hasta el último cuenco escurriendo boca abajo y cobraste una bolsa pesada.",
+            "ko": "Con los dedos entumecidos resbalaron dos tazones de bronce armando gran estrépito en la losa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa06",
+      "m": "scene",
+      "title": "Tejer y tender paja nueva de arroz antes del viento frío: {a}",
+      "ladder": [
+        "cobertizo viejo de cocina en casa aislada",
+        "tejado de tres cuartos de un vecino anciano",
+        "aleros de cuadra y leñera de una venta",
+        "techo pajizo de fonda junto al mercado",
+        "cubiertas de salón y troje de rico labrador",
+        "cinco posadas de viajeros en posta ecuestre",
+        "sobretecho protector del pósito comarcal",
+        "diez barracones pajizos de fuerte montañés",
+        "chozas de amparo del campamento de socorro",
+        "pulcra caseta del guarda en tumba real"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: antes de las nieves invernales, hay que subir a retirar la paja podrida y cubrir la armadura con esteras tupidas y caballete nuevo. La pendiente resbala bajo los pies entre nubes de polvo.",
+        "opts": [
+          {
+            "t": "Igualar las puntas desde el faldón bajo para escurrir lluvia y atarlas firme a los cabrios",
+            "stat": "cra",
+            "ok": "La línea dorada del alero lució como traje nuevo y alabaron su firmeza frente a futuras nevadas.",
+            "ko": "Una junta quedó algo rala vista desde arriba y hubo que encajar un haz suplementario."
+          },
+          {
+            "t": "Sincronizar con voces claras el lanzamiento y recepción de rollos entre el patio y la cumbrera",
+            "stat": "spe",
+            "ok": "Sin viajes en balde por la escalera, los rollos subieron seguidos y cerraste la cumbrera antes del ocaso.",
+            "ko": "Un fardo lanzado antes de la señal te golpeó en el hombro cubriéndote de tamo seco."
+          },
+          {
+            "t": "Afianzar puntas de pie y rodillas en la cuesta desplegando los pesados rollos de un solo empuje",
+            "stat": "tac",
+            "ok": "Con agilidad felina recorriste la viga maestra superando sin tropiezo los tramos más arriesgados.",
+            "ko": "Pisaste paja podrida y resbaló el talón, salvándote apenas al abrazar un pilar del alero."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa07",
+      "m": "scene",
+      "title": "Montar puestos y clasificar géneros antes del mercado matinal: {a}",
+      "ladder": [
+        "rincón de fuelle del calderero en callejón",
+        "estera de grano en feria campesina",
+        "tarima de pescado seco en villa comarcal",
+        "puesto de telas y mercería en lonja portuaria",
+        "mostrador de vajilla de latón en feria mayor",
+        "mesa mayorista de fardos en lonja herbolaria",
+        "patio descargadero de grano junto al río",
+        "puesto oficial de papel en avenida comercial",
+        "gran tendal mayorista de pescado en Chilpae",
+        "almacén colector de géneros de ocho provincias"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: al despuntar el alba y llegar los feriantes, debes despejar el suelo y separar por tamaño y calidad los fardos revueltos. Si las manos tardan, se escapa la primera oleada de compradores.",
+        "opts": [
+          {
+            "t": "Distinguir al vuelo sellos de origen y calidades para colocar delante la mercancía de mayor salida",
+            "stat": "biz",
+            "ok": "La exposición vistosa disparó la venta matinal y el dueño invitó sopa caliente con propina.",
+            "ko": "Invertiste un lote selecto con otro mediano y el amo debió corregir deprisa al cantar precios."
+          },
+          {
+            "t": "Cargar solo esteras pesadas y tarimas de madera para armar el armazón antes que nadie",
+            "stat": "str",
+            "ok": "Mientras las tiendas vecinas abrían postigos, ya tenías todo listo y acaparaste a los mayoristas.",
+            "ko": "Con las prisas encajaste mal una pata del tablado y cabeceó nada más subir los fardos."
+          },
+          {
+            "t": "Saludar con simpatía a los mercaderes contiguos para pactar sin roces pasillos y sombras",
+            "stat": "cha",
+            "ok": "Sin una sola disputa de sitio quedó franco el paso y reinó buen ánimo hasta cerrar la feria.",
+            "ko": "Moviste un bulto vecino sin avisar y al llegar su dueño tocó disculparse y devolverlo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa08",
+      "m": "scene",
+      "title": "Salar y enjuagar coles de invierno en patio escarchado: {a}",
+      "ladder": [
+        "coles invernales de un matrimonio anciano vecino",
+        "veinte coles enteras del maestro de aldea",
+        "cien coles y rábanos para huéspedes de venta",
+        "doscientas coles tiernas del patio interior rico",
+        "coles serranas de retiro invernal en monasterio",
+        "trescientas coles doradas de gran casa troncal",
+        "cuatrocientas coles de cocina para académicos",
+        "quinientas coles grandes del puesto de socorro",
+        "mil coles de invernada para guarnición militar",
+        "selectas coles blancas de tributo para palacio"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: bajo el frío cortante hay que abrir tronchos apilados, mustiarlos en salmuera y lavarlos varias veces en agua helada de pozo. Las yemas parecen congelarse y cuesta enderezar la cintura.",
+        "opts": [
+          {
+            "t": "Añadir sal gruesa dentro del tallo recio y bañar solo con salmuera las hojas para curar parejo",
+            "stat": "cra",
+            "ok": "Ni una pieza quedó cruda y quebradiza ni pasada de sal, logrando un punto tierno y crujiente.",
+            "ko": "Las coles del fondo quedaron demasiado sumergidas y dijeron que las puntas sabían algo saladas."
+          },
+          {
+            "t": "Marcar con carbón en cada tina el orden de volteo para igualar el curado en todos los lotes",
+            "stat": "int",
+            "ok": "Cientos de piezas quedaron al mismo punto y las cocineras celebraron lo fácil que fue adobarlas.",
+            "ko": "Se juntaron a la vez varios turnos de volteo y faltaron manos para atender todas las tinas."
+          },
+          {
+            "t": "Alzar con brío barreños pesados y cestos escurridores para aliviar la espalda de las mujeres",
+            "stat": "str",
+            "ok": "Por cargar cántaros y tinas sin pausa te alabaron como el mejor brazo y te dieron un cuenco de kimchi.",
+            "ko": "Al levantar deprisa un cesto goteando cayó salmuera helada sobre tus perneras dejando los pies ateridos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa09",
+      "m": "scene",
+      "title": "Cavar hondo y enterrar tinajas a nivel contra la helada: {a}",
+      "ladder": [
+        "orza pequeña de rábano en salmuera casera",
+        "tinaja mediana de rábano en fonda de callejón",
+        "tres grandes tinajas invernales de casa labradora",
+        "cántaro de diez medidas en terraza de posada",
+        "diez tinajas de conserva invernal del templo",
+        "tinaja ancestral de receta secreta del linaje",
+        "orzas rituales de invierno de escuela comarcal",
+        "veinte tinajas grandes de residencia oficial",
+        "hilera de grandes cántaros de víveres castrenses",
+        "tibores reales de porcelana blanca para palacio"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: para que el frescor subterráneo envuelva parejo el barro, debes cavar tierra soleada hasta el hombro dejando asomar solo dos dedos de boca. Un simple guijarro debajo reventará la vasija con la helada.",
+        "opts": [
+          {
+            "t": "Retirar toda piedrecilla del fondo y tender arena fina para nivelar la boca con exactitud",
+            "stat": "cra",
+            "ok": "Las bocas quedaron alineadas a cordel con sus tapas de paja justas para conservar intacto el sabor.",
+            "ko": "Un costado quedó flojo de tierra y la tinaja se ladeó, obligando a sacarla para calzar la base."
+          },
+          {
+            "t": "Romper sin pausa costra helada y arcilla dura con pico y pala hasta completar todos los hoyos",
+            "stat": "str",
+            "ok": "Abriste la greda compacta con limpieza antes del ocaso y recibiste una soldada generosa.",
+            "ko": "En lo hondo tropezaste con una raíz gruesa y los antebrazos acabaron molidos de cortarla a hacha."
+          },
+          {
+            "t": "Proponer primero un rincón soleado y bien drenado donde no caiga el goteo del alero",
+            "stat": "int",
+            "ok": "Elegiste suelo seco a salvo del deshielo primaveral y ganaste la plena confianza de la señora.",
+            "ko": "En la casa insistieron en usar el hoyo antiguo y tu explicación solo alargó la charla en vano."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa10",
+      "m": "scene",
+      "title": "Pisar barro con paja picada y resanar grietas de tapia: {a}",
+      "ladder": [
+        "tapia trasera de aldea agujereada abajo",
+        "muro de tierra lavado por lluvia junto a escuela",
+        "pared medianera agrietada en ala de criados",
+        "muro mixto de barro y piedra junto al templo",
+        "cerca de adobe con tejas de escuela comarcal",
+        "alta tapia cortafuegos tras santuario del clan",
+        "largo muro exterior de cuadras en la posta",
+        "tapia oficial encalada de la magistratura",
+        "muralla de tierra protectora del caserío",
+        "alma de arcilla de muro florido en palacio"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: al pie del muro mellado por los aguaceros, debes amasar descalzo greda con paja picada, subirla a punto al albañil y rellenar huecos de base. Si queda aguada chorrea y si queda seca se cuartea.",
+        "opts": [
+          {
+            "t": "Ajustar con el tacto de la planta la mezcla de arcilla, arena, paja fina y humedad",
+            "stat": "cra",
+            "ok": "La pasta se pegó dócil a la llana y secó sin una sola fisura, ganando elogios del maestro.",
+            "ko": "Vertiste un cazo de agua de más y la masa quedó blanda, obligando a traer tierra seca."
+          },
+          {
+            "t": "Subir cubos pesados por la escalera sin demora para que la llana del oficial nunca pare",
+            "stat": "str",
+            "ok": "Gracias a tu abasto incansable la reparación concluyó mucho antes de lo previsto con paga extra.",
+            "ko": "Subiendo al hombro un cubo rebosante resbaló lodo espeso por tu espalda manchando toda la ropa."
+          },
+          {
+            "t": "Tomar con humor los gruñidos del viejo albañil cascarrabias y lavarle las herramientas con presteza",
+            "stat": "cha",
+            "ok": "Complacido, el veterano artesano te enseñó trucos de llana y te convidó luego a una mesa de licor.",
+            "ko": "Lavaste la llana antes de cuenta y te gritó que aún faltaba rematar, haciéndote traer más barro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa11",
+      "m": "scene",
+      "title": "Acarrear cántaros en balancín hasta llenar al borde: {a}",
+      "ladder": [
+        "tinaja de agua para viajeros en casa de té",
+        "gran cuba de remojar soja en obrador de tofu",
+        "cántaro alto de cocina en fonda del mercado",
+        "vasijas de aseo para alumnos internos de aldea",
+        "grandes tinas de baño comunal en monasterio",
+        "tinajas de agua lustral en escuela confuciana",
+        "cántaros de despensa académica en curso lectivo",
+        "depósitos de bebida para opositores en certamen",
+        "aljibes comunes del barrio estudiantil real",
+        "orzas de agua pura en examen ante el trono"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: desde el alba toca sacar cubos de un pozo hondo hasta dejar agua clara al ras del borde. A cada paso cabecea la carga en ambos extremos del balancín haciendo tambalear los hombros.",
+        "opts": [
+          {
+            "t": "Posar una jícara limpia flotando en cada cubo para calmar el oleaje mientras caminas ligero",
+            "stat": "int",
+            "ok": "Ni a paso vivo se derramó una gota y llenaste todo en siete viajes cuando otros hacen diez.",
+            "ko": "Una jícara volcó de lado y vertió un chorro helado directo sobre tus empeines."
+          },
+          {
+            "t": "Mantener parejos el muelleo de rodillas y la línea de hombros aún en escalones húmedos",
+            "stat": "tac",
+            "ok": "La pértiga avanzó quieta como fiel de balanza dejando admiradas a las mujeres junto al pozo.",
+            "ko": "Un patinazo en la losa mojada vació medio cubo y obligó a sacar agua otra vez."
+          },
+          {
+            "t": "Cobrar sin tregua la soga del pozo hondo a pulso de brazos para extraer decenas de cubos",
+            "stat": "str",
+            "ok": "Tus brazos incansables colmaron todas las vasijas antes del desayuno asegurando excelente jornal.",
+            "ko": "La soga áspera escoció las palmas y tuviste que envolverlas en trapo para terminar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa12",
+      "m": "scene",
+      "title": "Barrer al alba con escoba larga sin dejar ni mota: {a}",
+      "ladder": [
+        "patio delantero de botica en callejón",
+        "patio central de posada de mercaderes",
+        "amplia explanada exterior de casona rica",
+        "atrio cubierto de hojas doradas en templo",
+        "patio de arena blanca ante aula comarcal",
+        "calzada empedrada que sube al santuario",
+        "explanada y claustros de academia privada",
+        "gran patio desde el pórtico hasta la alcaldía",
+        "recinto ancho de exámenes en la academia real",
+        "avenida de los seis ministerios ante cortejo"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: al clarear, antes de que abran las puertas, debes recoger sin rastro hojas caídas y polvo de cada rincón. El recinto es vasto y cualquier racha vuelve a esparcir los montones reunidos.",
+        "opts": [
+          {
+            "t": "Dar la espalda al viento y barrer en abanico desde un rincón sin levantar polvareda",
+            "stat": "int",
+            "ok": "Ni una hoja volvió atrás y sobre la arena blanca quedaron surcos limpios que agradaron a los mayores.",
+            "ko": "Un remolino súbito entró del callejón y desparramó la mitad del montón acumulado."
+          },
+          {
+            "t": "Salpicar agua ligera sobre tierra seca para asentar el polvo antes de trazar escobazos amplios",
+            "stat": "cra",
+            "ok": "Sin nubes de tierra el patio quedó pulcro como tras la lluvia y cobraste contento el jornal.",
+            "ko": "En un tramo demasiado regado se pegó barro a las puntas y hubo que sacudir la escoba seguido."
+          },
+          {
+            "t": "Mover sin pausa la gran escoba de retama a fuerza de brazos y cintura para acabar antes del sol",
+            "stat": "str",
+            "ok": "Despejaste a solas lo que barrerían tres mozos y te obsequiaron además sopa caliente de mañana.",
+            "ko": "De tanto apretar se soltó el atado de la escoba y debiste amarrar las ramas otra vez."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa13",
+      "m": "scene",
+      "title": "Atizar fogones y ayudar a servir en pleno bullicio: {a}",
+      "ladder": [
+        "cocina chica de taberna en embarcadero",
+        "fogón de sopa en feria rural periódica",
+        "despensa de vino blanco en alto del puerto",
+        "gran cocina de caldo de res en la villa",
+        "galpón de calderos para marineros del muelle",
+        "cocina de venta de viajeros frente a posta",
+        "gran fonda habitual de tratantes de hierbas",
+        "taberna de caravanas fluviales en Mapo",
+        "célebre casa de sopas del cruce de la campana",
+        "gran casa de banquetes para intérpretes reales"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: repleto el local de feriantes, debes cuidar el fuego de las calderas mientras limpias verdura y sacas cazuelas hirviendo a destajo. El humo pica en los ojos y llueven voces apremiantes.",
+        "opts": [
+          {
+            "t": "Mantener brasa suave bajo la caldera de caldo y llama viva de leña bajo la olla de arroz",
+            "stat": "cra",
+            "ok": "El caldo salió sustancioso y el arroz suelto en su punto, así que la patrona te citó para la próxima feria.",
+            "ko": "Ramas húmedas de pino llenaron la cocina de humo acre haciéndote llorar mientras abanicabas."
+          },
+          {
+            "t": "Lavar rábanos y cebolletas de antemano dejándolos listos junto al tajo de la cocinera",
+            "stat": "tac",
+            "ok": "Los ingredientes llegaban antes de pedirlos y el atasco de los fogones se deshizo al instante.",
+            "ko": "Con la prisa dejaste tierra cerca de las raíces y la cocinera mandó enjuagarlas de nuevo."
+          },
+          {
+            "t": "Calmar con charla graciosa a los clientes impacientes anunciando que ya sale el caldo hirviendo",
+            "stat": "spe",
+            "ok": "Los feriantes mohínos soltaron carcajadas y pidieron más licor de arroz, subiendo la recaudación.",
+            "ko": "Prometiste servicio inmediato cuando al arroz le faltaba reposo y tuviste que sacar más encurtidos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa14",
+      "m": "scene",
+      "title": "Batir el mayal en la era para desgranar cosecha: {a}",
+      "ladder": [
+        "gavillas de alforfón de labrador montañés",
+        "haces de soja cosechados en huerto bajo",
+        "matas de judía roja tocadas por escarcha",
+        "espigas de cebada en patio de hacendado",
+        "mijo común y panizo en solar comunal",
+        "manojos de perilla segados en tierra escolar",
+        "altas pilas de arroz otoñal de casa troncal",
+        "haces de trigo apilados en granja de posta",
+        "soja y frijol mungo de reserva municipal",
+        "gavillas de arroz glutinoso de gran heredad"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: sobre esteras anchas en mitad del patio hay que varear en filas enfrentadas las espigas secas para soltar todo el grano. Si falla el compás, las mazas de los mayales se enredan en el aire.",
+        "opts": [
+          {
+            "t": "Trazar círculos altos a contratiempo del compañero de enfrente golpeando seco las puntas",
+            "stat": "tac",
+            "ok": "El grano saltó limpio dejando pura paja vacía sin que chocaran las varas ni una sola vez.",
+            "ko": "Por alzar demasiado el brazo se enredó la correa en el aire con el vecino parando la tanda."
+          },
+          {
+            "t": "Sostener golpes recios y constantes con hombros y cintura firmes hasta caer la tarde",
+            "stat": "str",
+            "ok": "Desgranaste diez esteras completas y rastrillaste la paja, cobrando dos medidas de grano nuevo.",
+            "ko": "Reventó una ampolla en la palma y debiste vendarla con tela de algodón para aguantar al final."
+          },
+          {
+            "t": "Aventar luego con harnero al viento para volar tamo y polvo dejando solo grano macizo",
+            "stat": "cra",
+            "ok": "Sin una piedrecilla mezclada, el amo sonrió de oreja a oreja y sacó bandeja de vino blanco.",
+            "ko": "Lanzaste demasiado alto contra una racha y varios puñados buenos cayeron fuera de la estera."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa15",
+      "m": "scene",
+      "title": "Secar géneros en esteras al sol y recoger antes del chaparrón: {a}",
+      "ladder": [
+        "pimientos rojos frescos bajo alero aldeano",
+        "tiras otoñales de rábano de una abuela",
+        "raíces laminadas de angélica del herbolario",
+        "cintas de calabaza para despensa de venta",
+        "arroz recién cosechado de granja próspera",
+        "anchoas y camarones semisecos del secadero",
+        "setas y helechos invernales de monasterio",
+        "astrágalo y bayas para lonja medicinal",
+        "cebada de guarda larga del pósito de alivio",
+        "ginseng laminado y azufaifas para botica real"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: toca extender capas finas sobre esteras soleadas y voltearlas seguido, pero asoman nubarrones negros por poniente. Si les cae una sola gota, criarán moho y se perderá toda la partida.",
+        "opts": [
+          {
+            "t": "Abrir surcos frecuentes con rastrillo de madera para evaporar por igual la humedad interna",
+            "stat": "cra",
+            "ok": "Quedó todo crujiente y de vivo color, alegrando al dueño con precio de primera calidad.",
+            "ko": "Revolviste menos el borde sombreado y un rincón conservó todavía algo de humedad."
+          },
+          {
+            "t": "Oler lluvia en la brisa y ver golondrinas bajas para meter las esteras antes de las gotas",
+            "stat": "int",
+            "ok": "Apenas entró la última estera bajo techado rompió el aguacero y toda la casa suspiró aliviada.",
+            "ko": "Confiaste en que la nube pasaría de largo y al caer gotas salieron todos descalzos a recoger."
+          },
+          {
+            "t": "Enrollar de golpe las cuatro puntas, echarlas al hombro y correr ligero hacia el cobertizo",
+            "stat": "tac",
+            "ok": "Pusiste a cubierto más de diez esteras en un abrir y cerrar de ojos sin perder ni un trozo.",
+            "ko": "Por enrollar deprisa se abrió un pico y cayó un puñado junto a la tarima que tocó juntar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa16",
+      "m": "scene",
+      "title": "Hervir en lejía y apalear colada junto al arroyo claro: {a}",
+      "ladder": [
+        "sábana vieja de algodón de un viudo forastero",
+        "montón de fundas usadas en posada pública",
+        "sayos manchados de tinta de escolares",
+        "forros invernales acolchados de casa rica",
+        "hábitos grises y mantos de monjes budistas",
+        "colchones y cojines de seda de ajuar nupcial",
+        "mosquiteras y cortinas de cáñamo de la posta",
+        "túnicas blancas rituales tras funeral de clan",
+        "cien juegos de cama de lienzo universitario",
+        "finas prendas de ramio del guardarropa real"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: hervidos en agua de ceniza, los fardos pesados esperan sobre lajas del arroyo para sacar la mugre a golpes de pala. La tela empapada pesa quintales y las tramas finas se abren si golpeas brusco.",
+        "opts": [
+          {
+            "t": "Graduar la fuerza de la pala según el grosor del hilo y aclarar repetidas veces en corriente viva",
+            "stat": "cra",
+            "ok": "Sin dañar una hebra, las telas blanquearon radiantes y al tenderlas al sol brillaron como seda.",
+            "ko": "Golpeaste demasiado fuerte una costura y saltaron puntadas que debiste recoser a mano."
+          },
+          {
+            "t": "Retorcer con ambas manos los lienzos empapados para exprimir toda el agua de un apretón",
+            "stat": "str",
+            "ok": "Tu puño firme dejó la ropa tan escurrida que secó esponjosa y limpia antes del atardecer.",
+            "ko": "De tanto retorcer se resintieron las muñecas y las últimas piezas hubo que pisarlas con los pies."
+          },
+          {
+            "t": "Pedir sitio con amabilidad a las lavanderas veteranas y ayudarlas con sus cestos pesados",
+            "stat": "cha",
+            "ok": "Las mujeres cedieron gustosas la mejor laja aguas arriba y te confiaron secretos contra manchas.",
+            "ko": "Lavando aguas abajo llegó espuma de ceniza desde arriba y tocó aguardar corriente limpia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa17",
+      "m": "scene",
+      "title": "Enfriar grano cocido y mezclar fermento en patio cervecero: {a}",
+      "ladder": [
+        "cebada cocida para licor turbio de taberna",
+        "base de arroz glutinoso para bebida dulce",
+        "arroz blanco al vapor para licor claro local",
+        "masa de segunda fermentación para rito marino",
+        "arroz glutinoso con pino para bebida monástica",
+        "arroz ritual de triple fermento del linaje",
+        "grano al vapor de cien flores para ceremonia",
+        "masa fermentada de flor de peral provincial",
+        "arroz de cinco templas de famosa licorería",
+        "selecto grano al vapor para licor regio"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: recién volcado de la vaporera humeante, debes extenderlo en esteras de bambú hasta entibiarlo al punto justo y amasarlo con levadura molida. Si guarda calor se agria y con manos sucias toma mal olor.",
+        "opts": [
+          {
+            "t": "Lavar brazos con agua salada y envolver el fermento a fondo sin aplastar los granos enteros",
+            "stat": "cra",
+            "ok": "Cada grano quedó cubierto de levadura uniforme y el maestro licorero elogió tu destreza.",
+            "ko": "Apretaste de más apelmazando el arroz como masa y señalaron que el mosto quedó espeso."
+          },
+          {
+            "t": "Tantear tres veces con el dorso de la mano hasta mezclar justo al temple tibio de la piel",
+            "stat": "int",
+            "ok": "Acertaste el temple exacto del fermento y pronto inundó la bodega un aroma tostado exquisito.",
+            "ko": "La sombra enfrió antes que el lado al sol y sudaste revolviendo todo para igualar el calor."
+          },
+          {
+            "t": "Volcar vaporeras calientes y cargar tinajas pesadas cerrando firme las mantas del cuarto tibio",
+            "stat": "str",
+            "ok": "Levantaste solo la gran vaporera que costaba a dos hombres, aliviando de golpe a la cuadrilla.",
+            "ko": "Agarraste sin paño el asa ardiente y acabaste enfriando los dedos en agua fría."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa18",
+      "m": "scene",
+      "title": "Lavar fibras en arroyo helado y quitar toda mota oscura: {a}",
+      "ladder": [
+        "corteza blanca basta de obrador serrano",
+        "pulpa cocida de morera de taller vecinal",
+        "fibra lavada en ceniza para pliegos escolares",
+        "corteza interior blanca para puertas nobles",
+        "pasta selecta de morera para sutras impresos",
+        "fibra gruesa blanca para papel encerado",
+        "pasta tenaz con malva para actas oficiales",
+        "fibra purísima para libros de imprenta real",
+        "pasta fina de cubiertas para hacienda pública",
+        "inmaculada fibra real para cartas de estado"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: sumergidos los manojos en el riachuelo frente al taller papelero, hay que retirar a uña cada brizna negra y nudo de corteza. El agua corta como hielo y exige mirar con ojos bien abiertos.",
+        "opts": [
+          {
+            "t": "Abrir fina la fibra al trasluz de la corriente para arrancar hasta motas del grosor de aguja",
+            "stat": "cra",
+            "ok": "Quedó una pasta blanca como jade sin tacha y el maestro papelero auguró pliegos supremos.",
+            "ko": "Con los dedos entumecidos escaparon varias motas chicas y hubo que repasarlas en el bastidor."
+          },
+          {
+            "t": "Tender la fibra lavada sobre losa ancha y majarla parejo con maza hasta soltar toda la hebra",
+            "stat": "str",
+            "ok": "La pulpa abrió suave como plumón y nada más tocar la tina se esparció igual que nube.",
+            "ko": "Golpeaste cargado a un lado salpicando bolas de fibra que debiste enjuagar otra vez."
+          },
+          {
+            "t": "Sentarse en ángulo libre de reflejos solares separando en cestos lo limpio de lo pendiente",
+            "stat": "int",
+            "ok": "Sin deslumbramiento resaltó cada mota y terminaste tu cupo al doble de ritmo que el vecino.",
+            "ko": "Dejaste el cesto limpio muy cerca de la orilla y por poco la corriente arrastra un puñado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa19",
+      "m": "scene",
+      "title": "Trenzar hojas verdes y colgarlas al viento bajo el alero: {a}",
+      "ladder": [
+        "hojas de rábano para sopa invernal en choza",
+        "matas tiernas de rábano del huerto vecino",
+        "hojas exteriores de col para caldo de taberna",
+        "montón de hojas verdes tras salazón agrícola",
+        "hojas de col para sopa invernal del templo",
+        "verdura de secar para gachas de beneficencia",
+        "hojas de rábano de forraje y mesa en la posta",
+        "tiernas hojas tardías de rábano del linaje",
+        "atados secos de verdura de reserva en fuerte",
+        "selectos tallos verdes para mesa real de gala"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: amontonados en el patio tras la cosecha otoñal, debes trenzarlos en cruz con cuerda fina de paja y colgarlos en varas ventiladas bajo el alero. Juntarlos pudre el centro y el sol crudo los amarillea.",
+        "opts": [
+          {
+            "t": "Encajar los tronchos entre dos cabos de cuerda dejando hueco de dos dedos para el aire",
+            "stat": "cra",
+            "ok": "Secaron fragantes conservando intacto su verdor y la abuela de la casa alabó tu buena mano.",
+            "ko": "Colgaste un tramo demasiado apretado sin paso de brisa y tocó entresacarlo en otra cuerda."
+          },
+          {
+            "t": "Elegir aleros al norte y levante donde corra brisa de valle sin golpear sol directo",
+            "stat": "int",
+            "ok": "A resguardo de nieve y resol, el aire sombreado curó cada ristra tierna y verdosa.",
+            "ko": "Una vara baja rozaba la cabeza de quienes cruzaban el patio y hubo que subirla más alto."
+          },
+          {
+            "t": "Izar de un tirón por la escalera las largas ristras cargadas de savia hasta engancharlas",
+            "stat": "str",
+            "ok": "Colgaste a solas decenas de cuerdas entre aleros y granero dejando todo listo antes del ocaso.",
+            "ko": "El centro de una cuerda larga cedió por el peso y debiste clavar otra alcayata de apoyo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa20",
+      "m": "scene",
+      "title": "Tostar semillas y prensar aceite en molino fragante: {a}",
+      "ladder": [
+        "media medida de perilla ritual campesina",
+        "una medida de sésamo para pasteles de feria",
+        "sésamo nuevo para banquete nupcial pudiente",
+        "semillas de ricino para lámparas del templo",
+        "colza amarilla para sartenes de una venta",
+        "dos medidas de sésamo blanco para dulces",
+        "semillas de camelia para aceite de tocador",
+        "sésamo negro selecto para ungüentos médicos",
+        "pimienta montés y perilla de tributo comarcal",
+        "cinco medidas de sésamo supremo para palacio"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: en plena víspera festiva del molino, debes remover sin tregua el caldero para no quemar grano y clavar a mazo las cuñas de la prensa hasta la última gota. El fogón abrasa y el mazo agota.",
+        "opts": [
+          {
+            "t": "Mirar cómo hincha el grano y oír su chasquido para retirar del fuego justo antes de tostarse de más",
+            "stat": "cra",
+            "ok": "Brotó aceite dorado, limpio y aromático sin rastro amargo, dejando maravillado al molinero.",
+            "ko": "Un descuido tostó algo más el fondo del caldero y el aceite salió de tono más oscuro."
+          },
+          {
+            "t": "Alzar el gran mazo sobre la cabeza y golpear de lleno la cuña de roble para exprimir todo",
+            "stat": "str",
+            "ok": "A cada golpe rotundo corrió un chorro espeso rindiendo media botella más de lo habitual.",
+            "ko": "Un golpe desviado hizo vibrar el mango dejando ambas palmas hormigueando antes de seguir."
+          },
+          {
+            "t": "Rotular los sacos de clientes en fila y envolver limpio el orujo prensado evitando disputas",
+            "stat": "biz",
+            "ok": "Sin confundir ni un saco todo avanzó en orden y los clientes agradecidos compartieron pastelillos.",
+            "ko": "Dos costales parecidos casi se cruzan y tuviste que preguntar el color del cordel para aclararlo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa21",
+      "m": "scene",
+      "title": "Tirar a tres manos de la pala de sogas para dragar cieno: {a}",
+      "ladder": [
+        "reguera estrecha taponada de los arrozales",
+        "zanja de desagüe desbordada junto al pozo",
+        "acequia al pie del monte llena de arrastres",
+        "ramal derivado de la presa comunal de riego",
+        "largo canal frente a diez tablas de labranza",
+        "acequia de arroyo que riega tierras escolares",
+        "canal de reserva contra sequía en la posta",
+        "foso sedimentado bajo compuerta del dique",
+        "canal somero de atraque en muelle granero",
+        "gran acequia maestra conectada al embalse"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: antes del riego primaveral, hay que bajar al cauce cegado de lodo y maleza para lanzar fango al bordo con pala de dos cuerdas. Quien hunde el mango y los dos sogueros deben ir exactos.",
+        "opts": [
+          {
+            "t": "Tirar de ambas cuerdas al mismo compás exacto en que el palero clava la hoja en el barro",
+            "stat": "tac",
+            "ok": "Moviéndose los tres como un solo cuerpo, el fondo cenagoso quedó pronto hondo y rectilíneo.",
+            "ko": "La soga derecha tiró medio compás tarde y salpicó lodo negro en los calzones del compañero."
+          },
+          {
+            "t": "Empuñar en persona el pesado mango central y clavar sin descanso en la greda empapada",
+            "stat": "str",
+            "ok": "Sacaste hasta fango mezclado con piedras y los ancianos celebraron que no faltará riego.",
+            "ko": "La pala topó en seco contra una piedra enterrada haciendo retumbar codo y hombro."
+          },
+          {
+            "t": "Estimar a ojo la pendiente aguas abajo para nivelar el lecho sin que queden charcos",
+            "stat": "int",
+            "ok": "Apenas abrieron la compuerta corrió agua clara sin estorbo hasta la última parcela.",
+            "ko": "Cavaste algo más hondo un tramo intermedio y allí se remansó agua turbia en poza."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa22",
+      "m": "scene",
+      "title": "Majar por turnos sobre el tajo hasta lograr masa elástica: {a}",
+      "ladder": [
+        "masa de sorgo y judía roja para festejo natal",
+        "pasta blanca de ofrenda al espíritu hogareño",
+        "arroz glutinoso para pastelillos de mercado",
+        "vaporera nupcial de pastel ritual en casona",
+        "masa blanca prensada de fiesta en monasterio",
+        "gran vaporera de Año Nuevo en casa troncal",
+        "masa dulce para celebrar aprobado de examen",
+        "pastelillos tiernos de fiesta para ancianos",
+        "masa multicolor de siete tesoros provincial",
+        "pasteles selectos de gala para cocina real"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: volcado humeante sobre el grueso tablón de madera, hay que golpearlo sin pausa con mazos alternos antes de que enfríe. Si falla el ritmo con quien voltea la masa a mano, habrá accidente grave.",
+        "opts": [
+          {
+            "t": "Bajar el mazo vertical al centro justo en el instante en que la mano húmeda voltea y retira",
+            "stat": "tac",
+            "ok": "Con son acompasado de tambor salió una masa tersa y elástica sin quedar un grano entero.",
+            "ko": "El cabezal entró algo sesgado y la masa pegajosa se adhirió al mazo costando despegarla."
+          },
+          {
+            "t": "Alzar a dos brazos el pesado mazo de abedul y descargar cientos de golpes recios sin aflojar",
+            "stat": "str",
+            "ok": "Terminaste el majado aún caliente logrando una textura elástica insuperable al paladar.",
+            "ko": "A la quinta tanda pesaron los antebrazos y relevaste con otro peón para cerrar el lote."
+          },
+          {
+            "t": "Repartir bocados recién espolvoreados entre niños curiosos y peones para animar el patio",
+            "stat": "cha",
+            "ok": "Las risas llenaron la casa y el amo contento te envolvió un gran paquete para llevar.",
+            "ko": "Los chiquillos se arrimaron demasiado al tablón y costó convencerlos de apartarse a salvo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa23",
+      "m": "scene",
+      "title": "Baldear lonja de pescado al cierre y cubrir hielo con paja: {a}",
+      "ladder": [
+        "tres puestos callejeros de pescado en muelle",
+        "mostrador de caballa salada en feria local",
+        "pilas de peces de río y tajos de una posada",
+        "tendal costero con hileras de cubas saladas",
+        "galería de corvina y arenque en gran mercado",
+        "suelo mayorista de camarón salado en Mapo",
+        "grandes tablados de despiece en lonja Chilpae",
+        "puestos de pescado seco y fresco del centro",
+        "depósito pesquero de abasto para mesa real",
+        "gran almacén militar de pescado en salazón"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: vaciada la feria al atardecer, debes cepillar escamas y sangre seca de cada rincón y abrigar con cascarilla y paja las cajas restantes. Si limpias a medias acudirán perros sueltos y moscas.",
+        "opts": [
+          {
+            "t": "Frotar tajos y juntas con salmuera y humo de artemisa para cortar hedor e insectos de raíz",
+            "stat": "cra",
+            "ok": "No quedó rastro de olor marino y el dueño del almacén te fichó como ayudante fijo.",
+            "ko": "Pasaste por alto varias escamas metidas en rendijas del tablado y tocó baldear otra vez."
+          },
+          {
+            "t": "Calzar trozos de hielo bajo las cajas sobrantes cubriéndolas grueso con cascarilla seca y esteras",
+            "stat": "int",
+            "ok": "A la mañana siguiente seguía entero más de medio hielo y el pescado conservó ojos claros.",
+            "ko": "La cascarilla tapó el agujero de desagüe y quedó un charquito frío dentro de una caja."
+          },
+          {
+            "t": "Acarrear cubos pesados sin descanso y empujar escobones duros de bambú de punta a punta",
+            "stat": "str",
+            "ok": "Dejaste limpias hasta las canaletas antes de oscurecer ganando sopa caliente y buena paga.",
+            "ko": "Patinaste sobre escamas húmedas mojando bajos y calcetas en agua turbia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa24",
+      "m": "scene",
+      "title": "Apilar bloques de hielo con cascarilla bajo frío polar: {a}",
+      "ladder": [
+        "pequeño pozo subterráneo de lonja portuaria",
+        "nevera privada de verano de casa acaudalada",
+        "bóveda de piedra tras la alcaldía comarcal",
+        "cámara subterránea de la feria herbolaria",
+        "cueva fresca de monte del linaje principal",
+        "gran nevera provincial para agasajar legados",
+        "bodega helada común de mayoristas en Mapo",
+        "primera nave pétrea oriental para ritos reales",
+        "inmensa cámara occidental de reparto urbano",
+        "pulcra bóveda interior de hielo para el rey"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: toca empujar al fondo oscuro gruesos bloques cuadrados cortados del río helado y rellenar cada hueco con cascarilla seca y paja. El vaho blanquea en el aire y los dedos de los pies pierden tacto.",
+        "opts": [
+          {
+            "t": "Rellenar tupido con cascarilla seca y tallos entre bloques para que no se suelden ni fundan",
+            "stat": "cra",
+            "ok": "El aislamiento quedó tan hermético que el hielo aguantará macizo hasta los calores estivales.",
+            "ko": "En un rincón del muro faltó cascarilla y hubo que embutir más haces de paja a presión."
+          },
+          {
+            "t": "Enganchar con pértiga herrada los pesados bloques resbaladizos e izarlos firme al piso alto",
+            "stat": "str",
+            "ok": "Encajaste sin esfuerzo piezas que pedían dos mozos y el capataz pagó la tarifa máxima.",
+            "ko": "El garfio patinó en una arista helada y por poco caes sentado sobre las tablas."
+          },
+          {
+            "t": "Cantar voces claras en la rampa húmeda coordinando a la cuadrilla para no chocar bloques",
+            "stat": "spe",
+            "ok": "Tus avisos sonaron nítidos en la bóveda oscura y concluyó la estiba sin un solo rasguño.",
+            "ko": "El eco subterráneo solapó dos voces y el peón de atrás titubeó a media rampa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa25",
+      "m": "scene",
+      "title": "Sacudir polvo y orear libros antiguos bajo cielo otoñal: {a}",
+      "ladder": [
+        "viejo arcón de libros de maestro rural",
+        "estantes de antologías de un anciano erudito",
+        "armario antiguo de tratados en una botica",
+        "sala de planchas y sutras de un monasterio",
+        "arcas de crónicas y cédulas de casa troncal",
+        "biblioteca de clásicos de escuela comarcal",
+        "acervo xilográfico de mil tomos en academia",
+        "estantería antigua del padrón municipal",
+        "depósito de diez mil volúmenes universitarios",
+        "pabellón custodio de anales reales de historia"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: bajo cielo despejado tras las lluvias, abren de par en par las puertas para sacar uno a uno a las tarimas del patio tomos amenazados por humedad y polilla. El papel viejo se rasga o desordena si lo tratas brusco.",
+        "opts": [
+          {
+            "t": "Pasar suave un plumero blando por lomos y hojas tendiéndolos abiertos a la brisa en sombra",
+            "stat": "cra",
+            "ok": "Se disipó todo olor a humedad sin rasgar un solo pliego frágil y el inspector te felicitó.",
+            "ko": "Al pasar hojas con prisa se dobló una esquina fina y debiste alisarla con plegadera de bambú."
+          },
+          {
+            "t": "Marcar en tablillas estante y número de tomo para devolver cientos de obras sin un solo trueque",
+            "stat": "int",
+            "ok": "Al recoger al atardecer cuadró todo al milímetro con el catálogo y te elogiaron por instruido.",
+            "ko": "Colocaste invertidos dos tomos contiguos y hubo que cambiarlos deprisa en el recuento final."
+          },
+          {
+            "t": "Renovar bolsitas aromáticas contra polilla entre los libros acatando cortés al supervisor",
+            "stat": "cha",
+            "ok": "Tu esmero y compostura impresionaron al encargado, que prometió llamarte el próximo otoño.",
+            "ko": "El aroma intenso de las hierbas secas te arrancó un estornudo que tapaste volviendo la manga."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "job": "singer",
+  "name": "Cantor tradicional",
+  "chapters": [
+    "Recadero de sala de canto",
+    "Aprendiz de tambor",
+    "Cantor de puerta de taberna",
+    "Juglar del mercado",
+    "Cantor de fiestas aldeanas",
+    "Artista invitado de salón noble",
+    "Trovador de banquetes comarcales",
+    "Maestro cantor errante del sur",
+    "Gran maestro de las Ocho Provincias",
+    "Virtuoso nacional de la corte"
+  ],
+  "templates": [
+    {
+      "id": "s01",
+      "m": "scene",
+      "title": "Forjar voz potente ante la naturaleza: {a}",
+      "ladder": [
+        "arroyo pequeño del monte trasero",
+        "cañaveral ribereño al despuntar el alba",
+        "collado serrano batido por viento de pinos",
+        "rápidos espumosos de garganta rocosa",
+        "cascada fría detrás del templo montés",
+        "peñascos costeros azotados por el Mar del Este",
+        "gran salto de agua en lo hondo de Jirisan",
+        "cueva en risco alto envuelto en nubes",
+        "cascada invernal entre hielo quebrado",
+        "trueno de agua de la cascada Biryong"
+      ],
+      "scene": {
+        "setup": "Práctica — {a}: te plantas a solas frente al estruendo natural para forjar una voz capaz de atravesarlo. Forzar solo la garganta lastima las cuerdas; debes elevar el aliento desde el bajo vientre.",
+        "opts": [
+          {
+            "t": "Concentrar fuerza en el vientre y lanzar la voz a pleno pecho hasta cortar el fragor de viento y agua",
+            "stat": "str",
+            "ok": "El timbre contenido se abre de golpe y una resonancia firme como hierro tallado retumba en todo el paraje.",
+            "ko": "El exceso de ímpetu tensa de más la garganta y bajas del monte con la voz áspera y tomada."
+          },
+          {
+            "t": "Pulir el timbre con regularidad pasando del compás lento y hondo al ritmo vivo y arrebatado",
+            "stat": "cra",
+            "ok": "Los agudos ruedan limpios como cuentas de jade sin quebrarse y el pasaje nuevo queda grabado en tu boca.",
+            "ko": "Te falta un hilo de aire al rematar la nota más alta y comprendes que aún requiere más pulido."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "m": "pact",
+      "title": "Abrir corro de canto público: {a}",
+      "ladder": [
+        "claro junto al pozo de la aldea",
+        "patio de la taberna del puerto serrano",
+        "orilla de espera del embarcadero",
+        "centro mismo de la feria comarcal",
+        "plaza de aldea bendecida por buena cosecha",
+        "explanada de una animada posada portuaria",
+        "gran mercado extramuros de la sede provincial",
+        "célebre plaza de espectáculos del sur",
+        "cruce comercial del campanario en Hanyang",
+        "gran explanada colmada de público del reino"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "s03",
+      "m": "scene",
+      "title": "Compaginar el compás con el tamborilero: {a}",
+      "ladder": [
+        "joven tamborilero del caserío bajo",
+        "viejo percusionista asiduo de la taberna",
+        "músico novato de compañía ambulante",
+        "viejo compañero músico de la villa vecina",
+        "percusionista fijo de casa de cortesanas célebre",
+        "maestro veterano curtido por caminos del sur",
+        "virtuoso exigente y terco del ritmo",
+        "primer músico formado en la escuela provincial",
+        "decano principal de la cofradía de ocho provincias",
+        "músico mayor del Instituto Real de Música"
+      ],
+      "scene": {
+        "setup": "Encuentro — {a}: bien dice el refrán que primero va el tamborilero y segundo el cantor, y hoy el toque de baqueta que enfrentas es fuera de serie. Si el respiro y las voces de ánimo se desencajan, se rompe todo el duende.",
+        "opts": [
+          {
+            "t": "Cruzar de antemano señas con la punta del abanico y la mirada para clavar juntos el pulso",
+            "stat": "tac",
+            "ok": "Cuero y garganta se enlazan como un solo cuerpo y brotan exclamaciones entusiastas por todo el ruedo.",
+            "ko": "Al saltar al ritmo rápido os desfasáis medio golpe y tenéis que reajustar entre sonrisas apuradas."
+          },
+          {
+            "t": "Elogiar primero su toque de tambor y ofrecerle un cuenco de licor para abrirle el ánimo",
+            "stat": "cha",
+            "ok": "Halagado por tu deferencia, te sostiene con jaleos vibrantes que duplican la hondura del canto.",
+            "ko": "Tanta modestia hace que lleve el ritmo a su antojo y sudas tinta para no quedarte atrás."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "m": "pact",
+      "title": "Entonar canto breve de parabienes: {a}",
+      "ladder": [
+        "festejo del primer año del niño vecino",
+        "patio de bodas de un labrador acomodado",
+        "banquete de longevidad de un mayor del pueblo",
+        "rito de pesca abundante de un armador portuario",
+        "convite por aprobar el examen en casa de escribano",
+        "fiesta de inauguración de casona de un rico",
+        "banquete de cumpleaños del magistrado local",
+        "gran festejo de bienvenida al nuevo gobernador",
+        "gran bodas de diamante en casa de un ministro",
+        "banquete cortesano por fastos de palacio"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "s05",
+      "m": "scene",
+      "title": "Dominar al público alborotador: {a}",
+      "ladder": [
+        "holgazán del barrio achispado con vino de arroz",
+        "borracho escandaloso del mercado",
+        "petimetre de callejón que abanica con soberbia",
+        "pandilla callejera que reclama pago de puesto",
+        "convidados ebrios que golpean la mesa",
+        "espectador parcial que solo vitorea al rival",
+        "escribano bebido amigo de buscar tres pies al gato",
+        "marineros bravos recién desembarcados",
+        "jóvenes altivos de linajes encumbrados",
+        "capitanes de cuartel recios y bulliciosos"
+      ],
+      "scene": {
+        "setup": "Incidente — {a}: cuando la función alcanza su mejor punto, interrumpen a gritos amenazando con arruinar el ambiente. Entrar en pelea deshará el corro, pero encogerse hará que el público se disperse.",
+        "opts": [
+          {
+            "t": "Devolver la provocación al vuelo en forma de copla burlona improvisada para desatar carcajadas",
+            "stat": "spe",
+            "ok": "Una sola réplica genial inunda el patio de risas y hasta quien provocaba sonríe corrido y arroja monedas.",
+            "ko": "La pulla sale demasiado afilada, le enciende el rostro y el tamborilero redobla aprisa para cambiar de aire."
+          },
+          {
+            "t": "Lanzar un pasaje tronador a plena voz que estremezca el pecho y apague de golpe el murmullo",
+            "stat": "cha",
+            "ok": "Tu caudal sonoro cubre la explanada; las bocas ruidosas callan en seco y quedan atrapadas en la melodía.",
+            "ko": "Por tapar el bullicio fuerzas un agudo extremo y la cola de la nota se quiebra levemente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "m": "pact",
+      "title": "Cantar el pasaje cumbre de la obra: {a}",
+      "ladder": [
+        "tarima de taberna al atardecer",
+        "cenador aldeano bajo luna llena",
+        "patio de posada al cierre del mercado",
+        "público reunido junto al columpio de Dano",
+        "velada periódica de la casa de artistas local",
+        "banquete nocturno en galería de casona noble",
+        "convite de gala en el salón provincial",
+        "encuentro de maestros en el pabellón Gwanghallu",
+        "gran tertulia artística del barrio sur de Hanyang",
+        "certamen mayor de maestros cantores de Jeonju"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "s07",
+      "m": "scene",
+      "title": "Aprender un giro vocal secreto: {a}",
+      "ladder": [
+        "viejo juglar retirado de la comarca vecina",
+        "artista ermitaño oculto en retiro serrano",
+        "maestro de puerto sureño célebre por su quejío",
+        "anciano preceptor de escuela clásica en Chungcheong",
+        "gran cantor oriental de voz imponente",
+        "gran maestro occidental de modos desgarradores",
+        "cantor refinado versado en odas y poemas cantados",
+        "decano veterano maestro a la vez en tambor y voz",
+        "virtuoso nacional retirado tras marcar toda una época",
+        "anciano legendario tenido por cumbre del reino"
+      ],
+      "scene": {
+        "setup": "Búsqueda — {a}: para subir un peldaño más en tu arte necesitas recibir un pasaje secreto que nadie más guarda. Pero su carácter recto como bambú cierra el umbral a ruegos tibios o destreza mediocre.",
+        "opts": [
+          {
+            "t": "Barrer el patio y partir leña en silencio con sincera cortesía hasta ablandar su corazón",
+            "stat": "cha",
+            "ok": "Conmovido por tu constancia sin doblez, te llama a su estancia al anochecer y te transmite su giro más preciado.",
+            "ko": "Agradece tu empeño cantándote un fragmento, pero dice que aún te falta madurez y te emplaza a volver."
+          },
+          {
+            "t": "Cantar primero con toda el alma lo mejor de tu repertorio para demostrar tu madera",
+            "stat": "cra",
+            "ok": "Con brillo en los ojos al ver tu base firme, da una palmada en la rodilla y despliega sin reservas su arte.",
+            "ko": "Los nervios te impiden lucir tu nivel habitual y recibes una reprimenda para pulir antes la emisión básica."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "m": "pact",
+      "title": "Desplegar canto jocoso y dichos: {a}",
+      "ladder": [
+        "descansadero del lavadero vecinal",
+        "taberna del sauce en la encrucijada",
+        "patio de posta donde paran buhoneros",
+        "frente de tiendas de telas en día ferial",
+        "embarcadero mayor al arribo de barcos salineros",
+        "explanada vecina al corro de lucha festiva",
+        "calle concurrida ante las puertas de la villa",
+        "mercado de intercambio próximo a Waegwan",
+        "gran plaza ferial de Baeogae en la capital",
+        "gran recinto festivo repleto de mercaderes y galanes"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "s09",
+      "m": "scene",
+      "title": "Recuperar la garganta ronca antes de actuar: {a}",
+      "ladder": [
+        "primer corro callejero de la feria venidera",
+        "canto nupcial en la aldea contigua",
+        "prueba de nivel ante artistas veteranos",
+        "convite de longevidad en casa adinerada",
+        "gran tablado festivo de Dano en la villa",
+        "recepción de bienvenida al nuevo magistrado",
+        "función conjunta de artistas de tres provincias",
+        "banquete otoñal de artes del gobernador",
+        "velada de maestros en mansión ministerial",
+        "banquete real solemne ante el soberano"
+      ],
+      "scene": {
+        "setup": "Apuro — {a}: los ensayos continuos te han cerrado la voz justo en vísperas de una cita ineludible. Si no domesticas ese timbre quebrado, corres riesgo de pasar un bochorno público.",
+        "opts": [
+          {
+            "t": "Humedecer la garganta con jarabe tibio de campanilla, miel y pera guardando absoluto silencio",
+            "stat": "int",
+            "ok": "Baja la inflamación con suavidad y en plena función brotan agudos cristalinos y despejados sin tropiezo.",
+            "ko": "Cede la aspereza solo a medias y debes dosificar con cautela el empuje en los pasajes más altos."
+          },
+          {
+            "t": "Aprovechar la ronquera rasgada para reordenar el repertorio hacia lamentos hondos y desgarrados",
+            "stat": "tac",
+            "ok": "El timbre bronco redobla la emoción en el pasaje del ciego Sim y deja al público entero bañado en lágrimas.",
+            "ko": "En las partes alegres asoma cierta aspereza, pero sales airoso gracias al gesto del abanico y la expresión."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "m": "pact",
+      "title": "Cantar en salón de banquete: {a}",
+      "ladder": [
+        "mesa de licor de notables del concejo",
+        "tertulia poética de escolares confucianos",
+        "reunión de consejeros locales de la villa",
+        "asamblea general de un rico gremio posadero",
+        "convite ofrecido por el magistrado vecino",
+        "festejo de natalicio del prefecto comarcal",
+        "banquete militar del comandante de armas",
+        "gran recepción presidida por el gobernador",
+        "velada selecta en residencia de un ministro",
+        "gran banquete regio en el pabellón Gyeonghoeru"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "s11",
+      "m": "scene",
+      "title": "Salvar función con abanico roto y tambor húmedo: {a}",
+      "ladder": [
+        "función vespertina en patio campesino",
+        "velada nocturna en taberna del vado",
+        "ruedo abarrotado en la feria comarcal",
+        "fiesta en patio interior de un acaudalado",
+        "festejo conmemorativo de un templo serrano",
+        "agasajo de huéspedes en la hospedería oficial",
+        "escenario nocturno de compañías sureñas",
+        "función pública ante el pabellón provincial",
+        "salón invitado en casona noble capitalina",
+        "banquete de despedida a embajadores foráneos"
+      ],
+      "scene": {
+        "setup": "Percance — {a}: en pleno clímax se quiebra de un chasquido una varilla del abanico plegable y el parche húmedo del tambor suena apagado. Si se corta el hilo de la escena, el fervor del público se enfriará al instante.",
+        "opts": [
+          {
+            "t": "Usar con naturalidad el abanico partido como puño de espada y bastón dentro de la mímica escénica",
+            "stat": "cra",
+            "ok": "Nadie sospecha la rotura; tu ademán fluido arranca exclamaciones de admiración por tan magistral actuación.",
+            "ko": "El papel suelto aletea y escapa alguna risa breve, pero mantienes el aplomo hasta cerrar el pasaje."
+          },
+          {
+            "t": "Sostener la atención con canto a capela y chanzas sabrosas mientras el brasero tensa el cuero del tambor",
+            "stat": "spe",
+            "ok": "Tu quejío desnudo y tu labia cautivan la sala hasta que el parche seco vuelve a retumbar limpio y vibrante.",
+            "ko": "La charla se alarga un poco y murmuran atrás, pero en cuanto seca el cuero vuelves a adueñarte del corro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "m": "pact",
+      "title": "Tejer y cantar coplas satíricas: {a}",
+      "ladder": [
+        "corro de charla de mujeres junto al pozo",
+        "mesa de vino de arroz en fonda del mercado",
+        "sombra de descanso de cargadores del muelle",
+        "cruce de puestos ambulantes en día de feria",
+        "festejo tras plegarias de lluvia al ceder la sequía",
+        "hoguera nocturna de obreros tras faena comunal",
+        "fiesta popular tras la marcha de un mal funcionario",
+        "asamblea general de buhoneros del reino",
+        "fiesta de pisar puentes en Cheonggyecheon",
+        "gran avenida capitalina repleta de gentío"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "s13",
+      "m": "scene",
+      "title": "Medirse en duelo de canto frente a un rival: {a}",
+      "ladder": [
+        "condiscípulo formado bajo el mismo maestro",
+        "joven juglar afamado de la feria vecina",
+        "cantor veterano dueño de las tabernas portuarias",
+        "maestro errante recién llegado de otras tierras",
+        "rival habitual en los convites de la comarca",
+        "cantor de salón célebre por su virtuosismo",
+        "cantor montés orgulloso de su voz atronadora",
+        "virtuoso consagrado de las provincias del sur",
+        "figura capitalina respaldada por casas poderosas",
+        "finalista supremo del gran certamen nacional"
+      ],
+      "scene": {
+        "setup": "Duelo — {a}: puestos frente a frente en el mismo ruedo, se juega el orgullo en una contienda vocal directa. En el turno previo tu rival ya ha deslumbrado al gentío con agudos vistosos.",
+        "opts": [
+          {
+            "t": "Responder al alarde técnico con un modo lastimero que cale hasta el tuétano y arranque lágrimas",
+            "stat": "cha",
+            "ok": "Quienes antes reían se enjugan los ojos con la manga y terminan dándote el triunfo con vítores atronadores.",
+            "ko": "El tono melancólico serena demasiado el patio y la mitad del público más festivo vota al rival."
+          },
+          {
+            "t": "Desgranar sin tomar aire una retahíla vertiginosa sin tropezar en una sola sílaba",
+            "stat": "cra",
+            "ok": "El torrente de ritmo y dicción cristalina obliga a tu propio adversario a cerrar el abanico y reconocer su derrota.",
+            "ko": "Un leve corte de aliento al final del tramo veloz deja la contienda en un ajustado empate."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "m": "pact",
+      "title": "Interpretar una epopeya completa de cabo a rabo: {a}",
+      "ladder": [
+        "primera prueba formal ante tu maestro",
+        "reunión invernal en sala de aldea",
+        "función para parroquianos de posada ferial",
+        "encuentro estival de amantes del arte en cenador",
+        "sesión solemne ante ancianos letrados confucianos",
+        "gran velada nocturna en casona adinerada",
+        "acto conjunto de oficiales y pueblo provincial",
+        "asamblea de conocedores en tierras de Jeolla",
+        "gran salón de personalidades de Hanyang",
+        "recital histórico ante el trono real"
+      ],
+      "n": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "s15",
+      "m": "scene",
+      "title": "Armar espectáculo conjunto con otra compañía: {a}",
+      "ladder": [
+        "tocadores aldeanos de pandero campesino",
+        "malabarista ambulante de aros giratorios",
+        "bailarines de máscaras del embarcadero",
+        "funambulistas de cuerda floja itinerantes",
+        "acróbatas de volteretas de compañía errante",
+        "titiriteros del retablo del viejo Pak",
+        "elenco de danza y música de la alcaldía",
+        "agrupación unida de juglares de villas sureñas",
+        "compañía mayor de teatro enmascarado capitalino",
+        "elenco cortesano de variedades para embajadores"
+      ],
+      "scene": {
+        "setup": "Función — {a}: toca compartir un gran festejo en el mismo patio, pero cada grupo quiere salir en el puesto estelar y reina el desorden. Solo un programa bien trabado alegrará al público y llenará la cesta de propinas.",
+        "opts": [
+          {
+            "t": "Abrir con sus vistosas acrobacias para atraer gentío y coronar el cierre con tu canto dramático",
+            "stat": "tac",
+            "ok": "El ritmo de principio a fin encaja a la perfección; nadie se mueve del sitio y rebosan las cestas de monedas.",
+            "ko": "El número inicial se extiende de más, empuja tu turno al ocaso y debes resumir solo los pasajes clave."
+          },
+          {
+            "t": "Pactar de antemano un reparto justo de ganancias dando su lugar al jefe de la otra cuadrilla",
+            "stat": "biz",
+            "ok": "Con las cuentas claras todos jalean con entusiasmo y acordáis girar juntos en la próxima gran feria.",
+            "ko": "Al cerrar cuentas surge una breve porfía que resuelves en paz cediendo una pequeña parte de tu cupo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "m": "pact",
+      "title": "Encabezar cantos de fiesta estacional: {a}",
+      "ladder": [
+        "explanada de quema de luna del primer plenilunio",
+        "colina primaveral de tortas de flores",
+        "recinto de faroles de loto del cuarto mes",
+        "pradera de lucha tradicional en fiesta de Dano",
+        "cenador estival de abluciones en el arroyo",
+        "patio campesino de lavado de azadas en verano",
+        "ruedo de danza circular bajo luna de cosecha",
+        "jardín otoñal de poesía y crisantemos",
+        "gran solar del rito tutelar de la comarca",
+        "plaza palaciega y capitalina de fin de ciclo"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "s17",
+      "m": "scene",
+      "title": "Pulir manuscritos de libretos cantados: {a}",
+      "ladder": [
+        "tres cantos breves conservados de memoria",
+        "cuaderno gastado copiado de labios del maestro",
+        "texto con chanzas feriales de la Balada de la Liebre",
+        "versiones comarcales dispares del Canto de Heungbo",
+        "edición íntegra y conmovedora del Canto de Simcheong",
+        "texto lleno de versos clásicos del Canto de Chunhyang",
+        "libreto épico de batalla del Canto del Acantilado Rojo",
+        "versión revisada para disfrute de nobles y pueblo",
+        "edición maestra para librerías de préstamo en Hanyang",
+        "compendio general de las cinco obras para la posteridad"
+      ],
+      "scene": {
+        "setup": "Labor — {a}: junto a un erudito de buena pluma te propones enmendar pasajes inconexos o toscos transmitidos de boca en boca. Para lograr una joya, la elegancia escrita debe ceñirse viva al golpe del tambor.",
+        "opts": [
+          {
+            "t": "Engarzar con tino versos clásicos y citas antiguas que admiren hasta los letrados más cultos",
+            "stat": "int",
+            "ok": "El ingenio y la distinción se funden tan bien que llueven invitaciones de los salones hidalgos.",
+            "ko": "Algunos giros eruditos quedan demasiado oscuros y debes adaptarlos en habla llana para cantar en ferias."
+          },
+          {
+            "t": "Probar cada frase en voz alta sobre el tambor para cambiar vocablos trabados por habla viva y sabrosa",
+            "stat": "spe",
+            "ok": "Cada verso se pega con gracia al compás y cuantos escuchan celebran lo claro que entra al oído.",
+            "ko": "Priorizar la frescura oral choca con el gusto del letrado y os obliga a debatir verso por verso hasta tarde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s18",
+      "m": "pact",
+      "title": "Formar discípulos en el arte del canto: {a}",
+      "ladder": [
+        "chiquillo del barrio de voz potente pero bruta",
+        "muchacho recadero recién llegado a la escuela",
+        "dos jóvenes aprendices de compás de tambor",
+        "discípulo mayor que empieza sus primeras odas",
+        "estudiantes venidos desde comarcas vecinas",
+        "jóvenes aprendices de casas de música locales",
+        "cinco cantores jóvenes seguidores de tu escuela",
+        "veinte discípulos reunidos de las tierras del sur",
+        "aspirantes a maestros de la escena capitalina",
+        "grupo selecto que heredará tu estilo en todo el reino"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "s19",
+      "m": "scene",
+      "title": "Salvar corro de canto bajo el aguacero: {a}",
+      "ladder": [
+        "alero ancho de la taberna del cruce",
+        "toldo de tiendas de telas en la feria",
+        "portal techado de la posada del embarcadero",
+        "cenador del olmo viejo de la aldea baja",
+        "amplia galería exterior de una casona rica",
+        "alero oriental de la hospedería comarcal",
+        "cobertizo de peregrinos bajo el campanario monástico",
+        "pabellón de banquetes del jardín provincial",
+        "soportales cubiertos de las tiendas capitalinas",
+        "cenador real de cuatro aguas del jardín palaciego"
+      ],
+      "scene": {
+        "setup": "Imprevisto — {a}: en mitad de la función al aire libre rompe a llover de golpe y el público se apiña bajo techo. El rumor del chaparrón amenaza con dispersar la atención, pero puedes volver ese encanto a tu favor.",
+        "opts": [
+          {
+            "t": "Tomar el repique del agua en el alero como compás natural y arrancar un desgarrador canto de despedida",
+            "stat": "cra",
+            "ok": "El gotear de la lluvia y tu voz doliente se funden de tal modo que nadie quiere marcharse ni al escampar.",
+            "ko": "El chaparrón arrecia más de la cuenta, tapa los adornos suaves atrás y te obliga a cantar a pleno pulmón."
+          },
+          {
+            "t": "Convencer a los anfitriones para ampliar toldos y esteras mientras reparten té caliente y dulces",
+            "stat": "biz",
+            "ok": "Resguardados del mal tiempo entre agasajos y buena música, disfrutan una velada íntima que deja excelente paga.",
+            "ko": "Mientras tienden más lonas se marcha la mitad impaciente, aunque cierras un final entrañable con quienes quedan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s20",
+      "m": "pact",
+      "title": "Recorrer rutas itinerantes de canto: {a}",
+      "ladder": [
+        "ruta por tres aldeas del concejo vecino",
+        "cinco embarcaderos siguiendo el curso del río",
+        "camino interior de ferias junto a buhoneros",
+        "travesía marítima por caletas pesqueras del sur",
+        "peregrinaje por villas amantes del arte en Jeolla",
+        "camino real de postas de Chungcheong y Gyeonggi",
+        "ruta de sedes y grandes ferias de Yeongnam",
+        "gira invitada por gremios de Pyongyang y Uiju",
+        "gran recorrido por parajes célebres del reino",
+        "circuito completo desde Hanyang hasta la costa austral"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "s21",
+      "m": "scene",
+      "title": "Elegir pasaje a medida del auditorio: {a}",
+      "ladder": [
+        "descanso de labradores tras plantar arroz",
+        "convite de marineros curtidos antes de zarpar",
+        "reunión de vecinas sensibles del barrio",
+        "letrados confucianos celosos de la compostura",
+        "grandes mercaderes curtidos en mil tratos",
+        "estancia interior de damas tras celosías",
+        "banquete de oficiales amantes de gestas marciales",
+        "círculo de eruditos capitalinos versados en clásicos",
+        "agasajo a embajadores que pide humor y etiqueta",
+        "audiencia regia ante el monarca y sus ministros"
+      ],
+      "scene": {
+        "setup": "Escenario — {a}: quienes hoy ocupan asiento ante ti tienen gustos y exigencias muy marcados. Si escoges un pasaje fuera de tono, solo cosecharás bostezos o miradas glaciales.",
+        "opts": [
+          {
+            "t": "Sopesar condición social y motivo del encuentro para elegir de lleno el pasaje que más toque su fibra",
+            "stat": "int",
+            "ok": "Apenas sueltas el primer verso dan palmadas sintiendo suya la historia y la velada resulta un triunfo rotundo.",
+            "ko": "Por cuidar en exceso las formas eliges solo pasajes solemnes y luego comentan que faltó algo de chispa."
+          },
+          {
+            "t": "Tantear rostros y gestos con una oda breve inicial para ajustar sobre la marcha el repertorio mayor",
+            "stat": "tac",
+            "ok": "Al ver estallar risas con un giro gracioso viras hacia la vena cómica y pones patas arriba de gozo la sala.",
+            "ko": "Cambiar el orden mirando reacciones corta un instante el hilo, aunque lo compensas con una entrega vibrante al final."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s22",
+      "m": "pact",
+      "title": "Entonar canto de recepción solemne: {a}",
+      "ladder": [
+        "boda que recibe a consuegros forasteros",
+        "regreso triunfal de un aprobado al examen real",
+        "bienvenida al jefe mayor de una gran compañía",
+        "cena fraternal entre magistrados comarcales",
+        "acto de alivio popular tras visita del inspector real",
+        "recepción en hospedería al nuevo gobernador",
+        "cena de agasajo a enviados comerciales de Waegwan",
+        "gran banquete de despedida a la embajada marítima",
+        "cena oficial de Estado para legaciones extranjeras",
+        "banquete regio de recepción a huéspedes de Estado"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "s23",
+      "m": "scene",
+      "title": "Ganarse un puesto frente a dueños del terreno: {a}",
+      "ladder": [
+        "matón cobrador de piso en callejuelas feriales",
+        "vendedores de melcocha dueños de la esquina del muelle",
+        "juglar local altivo de la feria comarcal",
+        "encargado del patio delantero de la posada portuaria",
+        "delegado de buhoneros que manda en la gran feria",
+        "cabecilla callejero que acapara el portal amurallado",
+        "grupo de galanes que domina la calle de salones",
+        "maestro gremial dueño del recinto urbano",
+        "compañía veterana del cruce del campanario en Hanyang",
+        "director exigente que ordena turnos de grandes maestros"
+      ],
+      "scene": {
+        "setup": "Porfía — {a}: cuando vas a extender tu estera en el rincón más concurrido, te cierran el paso tachándote de forastero advenedizo. Solo franqueando ese muro podrás abrir un buen corro de canto.",
+        "opts": [
+          {
+            "t": "Proponer reparto de beneficio explicando que al juntar gentío suben las ventas de todos alrededor",
+            "stat": "biz",
+            "ok": "Tentados por la ganancia mutua, mudan el gesto al instante y te ceden en persona el centro mismo de la plaza.",
+            "ko": "Debes ceder una comisión más alta de lo previsto, pero gracias a ello sientas pie firme en la nueva feria."
+          },
+          {
+            "t": "Dejar las palabras y soltar un arranque vocal fulgurante que clave en el sitio a cuantos pasan",
+            "stat": "cha",
+            "ok": "Más de cien curiosos rodean la estera aplaudiendo al momento y quien estorbaba se aparta intimidado.",
+            "ko": "Se arremolina público enseguida, pero entre gruñidos te empujan a un rincón lateral estrecho para cantar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s24",
+      "m": "pact",
+      "title": "Dirigir cantos rituales de buen augurio: {a}",
+      "ladder": [
+        "ronda aldeana de pisar espíritus de la tierra",
+        "canto de ventura primaveral por casas labriegas",
+        "rito marinero en el puerto por redes llenas",
+        "plegaria campestre antes de trasplantar el arroz",
+        "ofrenda de prosperidad del gremio mercantil",
+        "asamblea aldeana de gratitud tras la cosecha",
+        "banquete comarcal de solsticio contra infortunios",
+        "acto de aliento y amparo en el fuerte serrano",
+        "rito inaugural de tiendas en las galerías reales",
+        "festejo palaciego por la paz y abundancia del reino"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "s25",
+      "m": "scene",
+      "title": "Aprestar abanico plegable y tambor de canto: {a}",
+      "ladder": [
+        "primer recital callejero en solitario en feria",
+        "velada invitada en la posada de lo alto del puerto",
+        "gran fiesta comunal de cosecha en pueblo mayor",
+        "gran convite de pesca abundante de un armador",
+        "invitación de longevidad de un prócer comarcal",
+        "tertulia de letrados de escuela y academia",
+        "exhibición de maestros sureños ante el gobernador",
+        "certamen vocal de ocho provincias en Gwanghallu",
+        "velada de grandes cantores en mansión de Hanyang",
+        "gran certamen de Jeonju y consagración ante el rey"
+      ],
+      "scene": {
+        "setup": "Preparativo — {a}: para el cantor el abanico plegable es espada y flor, y el tambor es el corazón mismo. Ante una cita decisiva debes adquirir o domar con tus propias manos un juego hecho a tu medida.",
+        "opts": [
+          {
+            "t": "Comprobar al tacto el temple del bambú y el grosor del cuero para domar cada pieza con tus manos",
+            "stat": "cra",
+            "ok": "El chasquido vivo del abanico al abrirse y el retumbo hondo del tambor elevan con creces el porte de tu función.",
+            "ko": "El cuero nuevo aún rígido deja entumecidas las yemas al comienzo, aunque poco a poco asienta su resonancia."
+          },
+          {
+            "t": "Visitar a maestros afamados de abanicos y tambores prometiendo pregonar su taller en cada función",
+            "stat": "biz",
+            "ok": "Convencido de que lucir en manos de un gran cantor es su mejor enseña, el maestro te cede piezas selectas a buen precio.",
+            "ko": "El orgullo del artesano impide toda rebaja, pero cada moneda invertida te deja una joya insuperable."
+          }
+        ]
+      }
+    }
+  ]
+}

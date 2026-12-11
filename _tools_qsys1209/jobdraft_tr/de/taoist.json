@@ -1,0 +1,1018 @@
+{
+  "job": "taoist",
+  "name": "Taoist",
+  "chapters": [
+    "Diener der Bergklause",
+    "Taoistenknabe der Strohhütte",
+    "Atemübender der Berge",
+    "Einsiedler der Schlucht",
+    "Land-Geomant",
+    "Adept heiliger Berge",
+    "Weiser vom Blaukranichtal",
+    "Sternenpriester des Hofamts",
+    "Hohepriester der Drei-Reinen-Halle",
+    "Vollendeter Meister der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "ta01",
+      "m": "scene",
+      "title": "Bauplatz nach Berg und Wasser wählen: {a}",
+      "ladder": [
+        "Brandrodungshütte am Fuß des Berghangs",
+        "Schlichte Strohklause am klaren Gebirgsbach",
+        "Wohnhaus einer Familie im Unterdorf",
+        "Händlerherberge an der Flussfähre",
+        "Rastpavillon des Postdorfs hinter dem Pass",
+        "Sippenlehrhalle der alten Kreisschule",
+        "Amtshalle einer großen Kreisstadt",
+        "Getreidespeicher am Rand des Heerlagers",
+        "Ruhesitz eines Kanzlers im Nordviertel",
+        "Abgeschiedene Erholungsvilla des Königshauses"
+      ],
+      "scene": {
+        "setup": "Standortwahl — {a}: Vor dem Setzen der Grundsteine bittet man dich zu prüfen, ob Bergrücken und Wasserlauf im Einklang stehen. Peitscht Talwind herein oder zerstreut sich die Erdkraft, finden die Bewohner keine Ruhe, weshalb der wahre Kraftpunkt genau bestimmt werden muss.",
+        "opts": [
+          {
+            "t": "Kompassnadel und Bachbiegungen abgleichen, um den zentralen Sammelpunkt der Lebenskraft zu bestimmen",
+            "stat": "int",
+            "ok": "Ein trefflicher Platz mit festem Rückhalt und freiem Blick tritt klar hervor, und begeistert schlagen die Auftraggeber die Pflöcke ein.",
+            "ko": "Magnetisches Gestein in der Nähe lenkt die Nadel leicht ab, sodass du die Richtung bei sinkender Sonne nochmals neu vermessen musst."
+          },
+          {
+            "t": "Umliegende Gipfel selbst besteigen und den Windschutz der Bergkämme ringsum zu Fuß prüfen",
+            "stat": "str",
+            "ok": "Vom hohen Kamm aus zeigt sich eine windgeschützte Mulde wie in einer sanften Wiege, und alle stimmen nickend zu.",
+            "ko": "Steile Hänge rauben dir den Atem, sodass du den Verlauf entfernter Höhenzüge nicht mehr bis ins Detail prüfen kannst."
+          },
+          {
+            "t": "Bauherren und Zimmerleuten die Lehre der Ausrichtung verständlich erklären und Einigkeit über die Pfeiler stiften",
+            "stat": "cha",
+            "ok": "Deine klare Erläuterung von Sonnenlicht und Windzug vereint alle Meinungen, und frohgemut erfolgt der erste Spatenstich.",
+            "ko": "Jeder beharrt eigensinnig auf seiner Wunschrichtung, sodass die Vermittlung mühsame Überzeugungsarbeit kostet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta02",
+      "m": "scene",
+      "title": "Süßwasser-Brunnenstelle aufspüren: {a}",
+      "ladder": [
+        "Steiler Feldrand im Tal Bakseok",
+        "Ausgedörrter Dreschplatz im Bergdorf",
+        "Schenkengasse an der großen Landstraße",
+        "Eingang am Brennofen der Töpferei",
+        "Pferdestall der Poststation am Marktweg",
+        "Schülerquartier einer ländlichen Akademie",
+        "Wehrlager einer schroffen Bergfestung",
+        "Hilfsstation eines von Dürre geplagten Amts",
+        "Hintergarten eines Herrenhauses im Südviertel",
+        "Opferwasserhof am Amt für Sternenriten"
+      ],
+      "scene": {
+        "setup": "Quellsuche — {a}: Trinkwasser ist ringsum knapp, und mehrfaches Graben brachte bislang nur Kies und trockene Erde zutage. Aus Morgenreif und frischem Graswuchs musst du die verborgene Wasserader lesen, die zu keiner Jahreszeit versiegt.",
+        "opts": [
+          {
+            "t": "Die Erdschichten deuten und anhand dicht ruhenden Morgennebels die tiefe Wasserader bestimmen",
+            "stat": "int",
+            "ok": "Kaum drei Fuß tief sprudelt eisklares Felsquellwasser kräftig empor, und ringsum bricht lauter Jubel aus.",
+            "ko": "Trügerische Oberflächenfeuchte führt dich auf massiven Felsgrund, sodass du daneben eine neue Stelle suchen musst."
+          },
+          {
+            "t": "Mit Tautropfen in umgestülpten Schüsseln und biegsamen Weidenruten die Bodenfeuchte prüfen",
+            "stat": "cra",
+            "ok": "Dichte klare Tropfen im Inneren einer Schüssel treffen genau die Ader, aus der alsbald süßes Quellwasser steigt.",
+            "ko": "Kühler Nachtwind dringt unter den Schüsselrand und verwischt die feinen Feuchtigkeitsspuren."
+          },
+          {
+            "t": "Den Zusammenfluss versickernden Regenwassers im Tal zurückverfolgen, um Grabtiefe und Richtung festzulegen",
+            "stat": "tac",
+            "ok": "Auf Anhieb triffst du die flachste und ergiebigste Wasserader, wofür dir die Arbeiter erleichtert danken.",
+            "ko": "Ein verborgener Felsabsatz knickt den unterirdischen Lauf ab, sodass erst ein zweiter Schacht ans Wasser reicht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta03",
+      "m": "scene",
+      "title": "Schafgarben-Hexagramm auslegen: {a}",
+      "ladder": [
+        "Salzhändler vor weiter Handelsreise",
+        "Junggeselle aus der Nachbarschaft vor der Brautwerbung",
+        "Landgelehrter auf dem Weg zur Staatsprüfung",
+        "Hafenreeder vor dem Stapellauf eines Großschiffs",
+        "Wehrbauer beim Roden neuen Ackerlands",
+        "Frisch ernannter Landrat vor dem Amtsantritt",
+        "Stabsoffizier vor dem Aufbruch an die Nordgrenze",
+        "Dolmetscher einer Gesandtschaft nach Peking",
+        "Minister in Zweifeln über sein Rücktrittsgesuch",
+        "Oberster Königssekretär auf Ratssuche in Staatsdingen"
+      ],
+      "scene": {
+        "setup": "Schicksalsfrage — {a}: An einem wichtigen Scheideweg bittet der Ratsuchende mit fünfzig sauber gerichteten Schafgarbenstängeln um Deutung des Zeichens. Statt vorschneller Glücks- oder Unheilssprüche gilt es klug aufzuzeigen, wann Voranschreiten und wann Einhalten geboten ist.",
+        "opts": [
+          {
+            "t": "Die Schafgarbenstängel streng nach Regel teilen und Grundzeichen samt Wandellinien ruhig abgleichen",
+            "stat": "int",
+            "ok": "Der Wandel der Linien spiegelt die Lage glasklar wider, weist den rechten Weg und bringt dir tiefe Ehrerbietung ein.",
+            "ko": "Mehrere Wandellinien überlagern einander und spalten die Deutung, sodass ein knapper Kernsatz schwerfällt."
+          },
+          {
+            "t": "Die Mahnung des Bescheidenheits-Zeichens gegen Übermut in sanften Gleichnissen verständlich entfalten",
+            "stat": "spe",
+            "ok": "Dein einprägsames Bild glättet die sorgenvolle Stirn des Gastes, der aus freien Stücken behutsamer vorgehen will.",
+            "ko": "Das feinsinnige Gleichnis klingt etwas rätselhaft, sodass der Besucher fragend den Kopf neigt und mehrfach nachhakt."
+          },
+          {
+            "t": "Vor den Folgen blinder Hast warnen und handfeste Vorsichtsmaßnahmen für kluges Abwarten empfehlen",
+            "stat": "tac",
+            "ok": "Später trifft frohe Nachricht ein, dass deine umsichtigen Ratschläge das Vorhaben sicher an einer Klippe vorbeiführten.",
+            "ko": "Wer auf ein rasches Ja oder Nein drängt, zeigt sich von deinem bedächtigen Rat zur Vorsicht wenig befriedigt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta04",
+      "m": "scene",
+      "title": "Neunfach gedämpfte Stärkungsmittel bereiten: {a}",
+      "ladder": [
+        "Kiefernnadel-Bohnenmehl-Kraftbällchen",
+        "Maulbeerblatt-Schwarzsesam-Fastenkuchen",
+        "Bocksdorn-Honig-Herzstärkungspillen",
+        "Berg-Yams-Jujuben-Nährkügelchen",
+        "Speichelkraut-Kiefernöl-Trockenpillen",
+        "Knöterich-Pinienkern-Aufbaupillen",
+        "Kiefernschwamm-Blütenstaub-Stärkungspaste",
+        "Weißwurz-Bocksdorn-Elixierkügelchen",
+        "Wildhonig-Chrysanthemen-Lebenspillen",
+        "Spargelwurzel-Kiefernharz-Meisterpillen"
+      ],
+      "scene": {
+        "setup": "Sorgsame Arzneikunst — {a}: Neunmaliges Dämpfen und neunmaliges Trocknen in klarer Sonne vollenden erst dieses bekömmliche Stärkungsmittel. Schon kleinste Abweichungen bei Dampfhitze oder trockenem Wind trüben die Heilkraft und verlangen höchste Sammlung.",
+        "opts": [
+          {
+            "t": "Die Dampfhitze gleichmäßig halten und die Masse dünn auf Bambusmatten im kühlen Kiefernwind ausbreiten",
+            "stat": "cra",
+            "ok": "Dunkel glänzende Kügelchen voll feinem Kiefernduft gelingen prächtig und beleben schon beim ersten Bissen.",
+            "ko": "Zu dick aufgetragene Schichten auf der Bambusmatte verkrusten außen, während der Kern weich und feucht bleibt."
+          },
+          {
+            "t": "Unermüdlich am Herd wachen und die Zutaten im schweren Steinmörser seidenfein zerstoßen",
+            "stat": "str",
+            "ok": "Dein ausdauernder Stößelschlag mahlt das Pulver fein wie Seide und formt feste, glatte Kügelchen.",
+            "ko": "Schmerzende Handgelenke vom harten Stampfen lassen das Kneten der letzten Teigmasse etwas gröber geraten."
+          },
+          {
+            "t": "Wetter und Luftfeuchte genau beachten und Dämpfabstände samt Malzsirupmenge fein abstimmen",
+            "stat": "int",
+            "ok": "Du triffst das goldene Mischverhältnis, das selbst bei feuchter Witterung keinerlei Schimmel ansetzt.",
+            "ko": "Ein kleiner Überschuss an Malzsirup lässt die Kügelchen aneinanderkleben, sodass trockenes Mehl nachgestäubt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta05",
+      "m": "scene",
+      "title": "Nächtliches Sternenritual darbringen: {a}",
+      "ladder": [
+        "Sieben-Sterne-Felsaltar am Hinterberg",
+        "Kleiner Geisterstern-Altar auf dem Kieferngipfel",
+        "Altar des Südpolsterns auf flachem Talfels",
+        "Regenstern-Altar eines ausgedörrten Landkreises",
+        "Abendstern-Altar am Schutzberg der Stadt",
+        "Südlicher-Scheffel-Altar auf hohem Berggipfel",
+        "Kleiner Drei-Reinen-Altar am Fuß des Bugak",
+        "Altar der Achtundzwanzig Mondhäuser im Außenhof",
+        "Großer Nordstern-Altar der Drei-Reinen-Haupthalle",
+        "Staatlicher Großaltar des Höchsten Einheitssterns"
+      ],
+      "scene": {
+        "setup": "Klarer Sternenhimmel — {a}: Reines Quellwasser und makellose Früchte stehen bereit, um den Gestirnen ehrfürchtig das Wohl des Landes anzuvertrauen. Nur bei ruhigem Weihrauch und tadelloser Haltung aller Priester erreicht die Hingabe den Himmel.",
+        "opts": [
+          {
+            "t": "Opfergaben und Quellwasser exakt nach Höchststand und Himmelsrichtung des Leitsterns ausrichten",
+            "stat": "int",
+            "ok": "Sternbild am Himmel und Ordnung auf Erden greifen lückenlos ineinander und erfüllen den Platz mit feierlicher Würde.",
+            "ko": "Ziehende Wolken verdecken kurz den Sternwinkel, sodass das Nachrücken der Schalen hektischen Schweiß kostet."
+          },
+          {
+            "t": "Mit klarer, tiefer Stimme die taoistische Segensschrift fließend durch die stille Nachtluft rezitieren",
+            "stat": "spe",
+            "ok": "Dein glockenreiner Vortrag hallt sanft über die dunklen Höhen und vereint alle Anwesenden in tiefer Andacht.",
+            "ko": "Schneidende Nachtkälte schnürt dir die Kehle zu, sodass deine Stimme beim Schlussvers leicht bricht."
+          },
+          {
+            "t": "Atem und Schritte der mitwirkenden Opferpriester ordnen und strenge rituelle Disziplin wahren",
+            "stat": "cha",
+            "ok": "In vollkommener Stille ohne jedes Räuspern gelingen Trankopfer und Verbeugungen in erhabenem Gleichklang.",
+            "ko": "Unruhiges Scharren hinterer Messdiener zwingt dich mitten im Ritus zu einem strengen Mahnblick."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta06",
+      "m": "scene",
+      "title": "Schutztalisman mit Zinnober zeichnen: {a}",
+      "ladder": [
+        "Feuerschutztalisman für den Küchenherd",
+        "Beruhigungstalisman gegen nächtliches Kinderweinen",
+        "Schutztalisman gegen Rinderseuche im Kuhstall",
+        "Abwehrtalisman gegen Nager im Kornspeicher",
+        "Fahrtentalisman für günstigen Wind auf hoher See",
+        "Firstbalkentalisman zur Weihe eines neuen Hauses",
+        "Brandschutztalisman für die Bibliothek der Akademie",
+        "Blitzschutztalisman für den Torturm der Stadtmauer",
+        "Neujahrstalisman des Hofamts gegen drei Unheile",
+        "Feuerwächtertalisman für die Palasthallen"
+      ],
+      "scene": {
+        "setup": "Rote Siegelschrift — {a}: Feines Zinnoberpulver, in klarem Morgentau angerührt, muss in einem einzigen Zug auf gelbes Schnurbaumpapier gesetzt werden. Zögert die Pinselspitze oder verläuft das Rot, zerstreut sich die gesammelte Geisteskraft.",
+        "opts": [
+          {
+            "t": "Den Atem anhalten und die Siegelschriftzüge mit ruhiger Hand kraftvoll und gleichmäßig ziehen",
+            "stat": "cra",
+            "ok": "Lebendig geschwungene Zinnoberstriche leuchten klar auf dem gelben Blatt und schenken jedem Betrachter Zuversicht.",
+            "ko": "Beim letzten Abstrich zittert deine Fingerspitze leicht, sodass du auf frischem Papier ganz von vorn beginnen musst."
+          },
+          {
+            "t": "Nach der Lehre der Fünf Wandlungsphasen Anbringungsort und Jahreszeitenpunkt genau berechnen",
+            "stat": "int",
+            "ok": "Deine genaue Weisung zu Himmelsrichtung und Zeitpunkt weckt tiefes Vertrauen und höflichen Dank beim Empfänger.",
+            "ko": "Die verzwickte Richtungserklärung verwirrt den Empfänger, der linken und rechten Türpfosten verwechselt."
+          },
+          {
+            "t": "Makellosen echten Zinnober und starkes gelbes Büttenpapier wählen, damit das Rot dauerhaft strahlt",
+            "stat": "biz",
+            "ok": "Das feuchtigkeitsfeste Zinnoberrot leuchtet selbst nach dem Winter unvermindert hell und erntet überall Lob.",
+            "ko": "Ein zu dünn geleimter Papierbogen bleibt unbemerkt und lässt rote Farbe schwach auf die Rückseite durchschlagen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta07",
+      "m": "scene",
+      "title": "Morgendliche Keimatmung im Felsen üben: {a}",
+      "ladder": [
+        "Moosige Felsspalte am Rand des Kiefernwalds",
+        "Kleine Windlochhöhle auf halber Berghöhe",
+        "Stille Erdgrotte jenseits des Bambushains",
+        "Breite Plattenhöhle oberhalb des Wasserfalls",
+        "Wolkenumspielte Kiefernterrasse an der Steilwand",
+        "Süßtau-Felsgrotte tief im verborgenen Bergtal",
+        "Kaltquell-Steinhöhle am Fuß des Schneebergs",
+        "Morgenröte-Felskanzel auf schroffem Zackengipfel",
+        "Purpurnebel-Steinkammer im stillen Blaukranichtal",
+        "Klause der Höchsten Klarheit auf heiligem Gipfel"
+      ],
+      "scene": {
+        "setup": "Reine Morgenkraft — {a}: Vor Sonnenaufgang sitzt du im Lotussitz an diesem kraftvollen Ort, um trübe Dünste aus dem Inneren auszuatmen. Unbeirrt von Außenkälte und Gedankenflug muss der Hauch an der Nasenspitze so fein werden, dass keine Flaumfeder bebt.",
+        "opts": [
+          {
+            "t": "Der schneidenden Morgenkälte mit aufrechtem Rückgrat trotzen und unverrückt die Sitzhaltung wahren",
+            "stat": "str",
+            "ok": "Mit den ersten Sonnenstrahlen strömt warme Lebenskraft durch deine Glieder, und dein Geist wird kristallklar.",
+            "ko": "Kriechender Morgenfrost lässt beide Knie taub werden, sodass du die Haltung vorzeitig lösen und dich aufwärmen musst."
+          },
+          {
+            "t": "Alle Regungen nach innen sammeln und Ein- wie Ausatmung gleichmäßig nach alter Regel vertiefen",
+            "stat": "int",
+            "ok": "In lautloser Keimatmung wie bei stillstehendem Hauch löst sich jede tiefe Erschöpfung aus den Eingeweiden.",
+            "ko": "Flüchtige weltliche Erinnerungen lassen sich nicht sofort abschneiden und bringen den Atemfluss mehrfach aus dem Takt."
+          },
+          {
+            "t": "Zugige Felsspalten mit Kiefernzweigen abschirmen und die Körperwärme behutsam für die Übung bewahren",
+            "stat": "tac",
+            "ok": "Eisige Zugluft gleitet außen vorbei, während milder Kiefernduft deine ruhige Versenkung vertieft.",
+            "ko": "Ein Windstoß wirft den Kiefernzweigschirm rasselnd um und reißt dich jäh aus tiefer Stille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta08",
+      "m": "scene",
+      "title": "Glückbringenden Termin und Richtung bestimmen: {a}",
+      "ladder": [
+        "Strohdacherneuerung im abgelegenen Bergdorf",
+        "Neuanlage des Sojakrughofs im Unterdorf",
+        "Hochzeitsfeier zweier junger Nachbarsleute",
+        "Stapellauf eines neuen Fährboots am Fluss",
+        "Umbettung eines Ahnengrabs einer Adelsfamilie",
+        "Neueindeckung der Haupthalle der Kreisschule",
+        "Richtfest des Hauptbalkens im städtischen Gästehaus",
+        "Erste Ausfahrt der staatlichen Steuerkornflotte",
+        "Spatenstich am Glockenturm der Hauptstadt",
+        "Große Vermählungsfeier im Kreis des Königshauses"
+      ],
+      "scene": {
+        "setup": "Terminwahl — {a}: Über geisterfreie Termine und glückbringende Himmelsrichtungen gehen die Meinungen der Beteiligten weit auseinander. Durch genauen Abgleich von Kalenderzeichen und Sternenrichtung musst du einen reibungslosen Zeitpunkt bestimmen.",
+        "opts": [
+          {
+            "t": "Sonnenwenden und Kalenderzeichen sorgfältig prüfen, um den günstigsten Zeitpunkt ohne Widerstreit zu finden",
+            "stat": "int",
+            "ok": "Am gewählten Termin herrscht windstilles, klares Wetter, sodass das große Vorhaben ohne jedes Hindernis gelingt.",
+            "ko": "Allzu strenge Rücksicht auf kleine Richtungsverbote schiebt den möglichen Termin unbequem weit hinaus."
+          },
+          {
+            "t": "Die praktische Lage von Gastgebern und Arbeitern einbeziehen und gütlich einen tragfähigen Termin vermitteln",
+            "stat": "cha",
+            "ok": "Deine umsichtige Rücksicht auf beide Seiten beendet jeden Streit, und gut gelaunt beginnen die Vorbereitungen.",
+            "ko": "Da beide Parteien verschiedene Jahresabschnitte bevorzugen, kostet der Kompromiss zähe Überredungskunst."
+          },
+          {
+            "t": "Vorsorglich einen Ausweichtermin für Schlechtwetter mitnotieren, damit der Ablauf keinesfalls ins Stocken gerät",
+            "stat": "biz",
+            "ok": "Als plötzlicher Regen einsetzt, bewahrt dein vorbereiteter Ersatztermin alle vor Hektik und sichert das Gelingen.",
+            "ko": "Zusätzliche Ersatztermine machen das Merkblatt unübersichtlich, sodass der Auftraggeber nochmals nachfragen muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta09",
+      "m": "scene",
+      "title": "Offene Windschneise geomantisch schützen: {a}",
+      "ladder": [
+        "Freier Gebirgspass hinter einer einsamen Berghütte",
+        "Offener Dorfeingang an der Flussfähre",
+        "Kahles Kiesfeld am Ausgang einer Schlucht",
+        "Abgetragene Wegkreuzung nahe der Poststation",
+        "Nordwindgepeitschter Eingang der Marktgasse",
+        "Offene Wassermündung vor dem Stammhaus eines Adelsdorfs",
+        "Südtorvorplatz gegenüber einem schroffen Feuerberg",
+        "Reißende Flussmündungsfähre nahe der Kreisstadt",
+        "Zugiger Bergsattel außerhalb der Hauptstadtmauer",
+        "Offener Gegenhügel am Rand königlicher Grabanlagen"
+      ],
+      "scene": {
+        "setup": "Rauer Zugwind — {a}: Eine tief eingeschnittene Lücke im Höhenzug lässt schneidenden Wind ungehindert hereinbrechen und zerstreut die Lebenskraft des Bodens. Im Einklang mit der Natur müssen Schutzbäume oder Steinhügel die sanfte Kraft wieder sammeln.",
+        "opts": [
+          {
+            "t": "Windwinkel und Wasserabfluss genau vermessen und den idealen Streifen für einen Schutzwald abstecken",
+            "stat": "int",
+            "ok": "Heranwachsende Kiefern und Ulmen zähmen die Talböen spürbar und machen das umliegende Erdreich fruchtbarer.",
+            "ko": "Die Hochwasserbreite schätzt du etwas zu schmal ein, sodass nach Starkregen einige Jungbäume versetzt werden müssen."
+          },
+          {
+            "t": "Den Anwohnern den Nutzen von Schutzwald und Steinhügeln gegen Sturm und Frost erklären und Helfer gewinnen",
+            "stat": "cha",
+            "ok": "Jung und Alt schleppen eifrig Steine und setzen Setzlinge, sodass Schutzwald und Steinwall rasch stehen.",
+            "ko": "Dringende Feldarbeit hält viele Nachbarn zurück, wodurch sich der Abschluss der Pflanzung spürbar verzögert."
+          },
+          {
+            "t": "Tiefwurzelnde Nadelbäume mit einer Steinmauer kombinieren, um heftige Böen sofort wirksam abzufangen",
+            "stat": "tac",
+            "ok": "Hinter der schützenden Steinmauer übersteht jeder einzelne Jungbaum den ersten Winterfrost und schlägt feste Wurzeln.",
+            "ko": "Die etwas zu niedrig angesetzte Steinmauer kann den eisigen Nordwind im Winter nicht vollständig abhalten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta10",
+      "m": "scene",
+      "title": "Gespräch über absichtsloses Wirken führen: {a}",
+      "ladder": [
+        "Junger Hausierer nach Verlust seines Startkapitals",
+        "Nach gescheiterter Staatsprüfung entmutigter Student",
+        "Von Erbstreitigkeiten ausgelaugter reicher Gutsherr",
+        "Um Standesansehen bangender schlafloser Amtsmann",
+        "Durch Rechtsstreitigkeiten abgezehrter Gelehrter",
+        "Vom Parteiengezänk ermüdeter Akademierat",
+        "Heimgekehrter alter Grenzkommandant nach dem Dienst",
+        "Über vergängliche Macht klagender Altkanzler auf dem Land",
+        "Von rastloser Amtslast erschöpfter Königssekretär",
+        "Nach weiser Staatsführung fragender Kronprinzenlehrer"
+      ],
+      "scene": {
+        "setup": "Weltmüder Besuch — {a}: Erschöpft von Sorgen und schwerer Pflicht sucht der Gast deine Klause im Kiefernwald auf und schüttet sein bedrücktes Herz aus. Statt trockener Belehrung sollen Kiefernwind und Bachlauf den Sinn von Leerheit und natürlichem Maß öffnen.",
+        "opts": [
+          {
+            "t": "Gleichnisse aus Laozi und Zhuangzi in klarer, herzlicher Sprache erzählen, um festsitzenden Gram zu lösen",
+            "stat": "spe",
+            "ok": "Beim Gleichnis vom knorrigen, nutzlosen Baum, der gerade deshalb unversehrt gedeiht, lacht der Gast befreit auf.",
+            "ko": "Der tiefgründige Sinn der taoistischen Sprüche überfordert den Gast, der stumm in seine Teeschale blickt."
+          },
+          {
+            "t": "Duftenden Kiefernnadeltee sorgsam aufgießen und jedem aufgestauten Seufzer geduldig bis zum Ende zuhören",
+            "stat": "cha",
+            "ok": "Gewärmt von feinem Tee und gütigem Blick löst sich die Anspannung, und leichten Schrittes steigt der Gast hinab.",
+            "ko": "Dein stilles Zuhören ohne direkte Weisung lässt den Besucher etwas ratlos auf klarere Worte hoffen."
+          },
+          {
+            "t": "Den Knoten aus Ehrgeiz und Eigennutz beim Namen nennen, damit der Gast seine Bürde aus eigener Einsicht ablegt",
+            "stat": "int",
+            "ok": "Ein einziger klarer Gedanke ordnet das verworrene Grübeln, und dankbar verneigt sich der Besucher vor deiner Weisheit.",
+            "ko": "Dein allzu direkter Fingerzeig lässt die Miene des Gastes kurz erstarren, ehe sanftere Worte die Schärfe mildern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta11",
+      "m": "scene",
+      "title": "Gebäudeausrichtung mit dem Kompass korrigieren: {a}",
+      "ladder": [
+        "Sonnenloses Lehmhaus tief im Bergtal",
+        "Feuchte Wassermühle am schattigen Bachufer",
+        "Rauchstauendes Gesindehaus an der Landstraße",
+        "Zugiges Reislagerhaus am belebten Marktplatz",
+        "Schattiger Lehrsaal einer ländlichen Dorfschule",
+        "Klappernder Hilfskornspeicher des Kreisamts",
+        "Stickige Haupthalle der städtischen Amtsherberge",
+        "Feuchtes Außenarchiv für kostbare Geschichtsbücher",
+        "Ritenkanzlei im Nebengebäude des Ritenministeriums",
+        "Haupteingangsachse der Drei-Reinen-Halle am Hofamt"
+      ],
+      "scene": {
+        "setup": "Kompassprüfung — {a}: Hartnäckige Kälte und dumpfe Luft verlangen eine genaue Neuvermessung nach den vierundzwanzig Richtungen des Geomantenkompasses. Frei von störendem Eisen gilt es eine Türöffnung zu bestimmen, die Sonne und frischen Wind hereinlässt.",
+        "opts": [
+          {
+            "t": "Innen- und Außenring des Kompasses präzise abgleichen, um die wahre Richtung für warme Yang-Kraft zu finden",
+            "stat": "int",
+            "ok": "Schon eine kleine Korrektur an Tor und Fenstern flutet den Hof mit warmem Licht und vertreibt jede Feuchte.",
+            "ko": "Verrostete alte Eisennägel im Boden lenken die Nadel ab und zwingen zu mehrfachen Messungen im Hof."
+          },
+          {
+            "t": "Mit flachem Richtbrett und Schlagschnur das Hofgefälle prüfen und verzogene Türrahmen genau nachmessen",
+            "stat": "cra",
+            "ok": "Schiefes Fundament und undichte Türspalten werden sauber behoben, sodass die schneidende Zugluft sofort versiegt.",
+            "ko": "Unebener Hofkies macht das Ausrichten des Messbretts unerwartet mühsam."
+          },
+          {
+            "t": "Ohne Abriss des Hauses nur Maueröffnung und Zwischentor versetzen, um den Windlauf geschickt umzulenken",
+            "stat": "tac",
+            "ok": "Mit geringem Aufwand strömt frische Luft frei durch das Anwesen, worüber sich die Bewohner herzlich freuen.",
+            "ko": "Eine nur leicht abgesenkte Hofmauer reicht nicht ganz aus, um schwere Regenfeuchte restlos abzuleiten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta12",
+      "m": "scene",
+      "title": "Feuerhitze hüten und Elixierpaste sieden: {a}",
+      "ladder": [
+        "Mit Lehm verschmierter kleiner Tonarzneitopf",
+        "Gusseiserner Specksteinkessel unter dem Vordach",
+        "Mit Eichenkohle beheiztes Tonbecken der Bergklause",
+        "Mit Kiefernzapfen gefeuerter Stärkungsdämpfer",
+        "Mit Gelblehm versiegelter Kupferdreifuß der Steinkammer",
+        "Gleichmäßig glühender Bronzeofen mit Weißkohle",
+        "Dreibeiniger Doppelhenkel-Elixierofen der Tempelapotheke",
+        "Geheimer Jade-Wasserbadofen aus dem Blaukranichtal",
+        "Purpurgold-Läuterungsofen der Hofamts-Arzneistube",
+        "Neunzyklischer Hochofen für königliche Tributelixiere"
+      ],
+      "scene": {
+        "setup": "Feine Glutkunst — {a}: Kostbare Elixierzutaten ruhen im Gefäß und erreichen den heiklen Wendepunkt zwischen starkem und sanftem Feuer. Zu viel Hitze verbrennt die Heilkraft, zu wenig lässt den Extrakt nicht binden; kein unachtsamer Blick ist erlaubt.",
+        "opts": [
+          {
+            "t": "Fächerschlag und Luftklappe feinfühlig regeln, um eine ausgewogene milde wie kräftige Glut zu halten",
+            "stat": "cra",
+            "ok": "Perlenklar und wohlriechend verdichtet sich die Essenz, ohne dass ein einziger Tropfen anbrennt.",
+            "ko": "Durch einen etwas zu weit geöffneten Luftspalt schlägt die Flamme kurz hoch und setzt am Boden leicht an."
+          },
+          {
+            "t": "Unverrückt neben dem Ofen ausharren und gleichmäßig frische Holzkohle bis zur Vollendung nachlegen",
+            "stat": "str",
+            "ok": "Deine unbeirrte Wachsamkeit an der Glut lässt eine makellose, hochwirksame Elixierpaste entstehen.",
+            "ko": "Bleierne Müdigkeit im Morgengrauen lässt die Glut kurz absinken, sodass du behutsam neu anheizen musst."
+          },
+          {
+            "t": "Am Duft und an der Dampffarbe aus der Deckelfuge den genauen Reifepunkt des Extrakts erkennen",
+            "stat": "int",
+            "ok": "Auf dem Höhepunkt des Wohlgeruchs nimmst du das Feuer weg und schließt die volle Heilkraft sauber ein.",
+            "ko": "Der bloße Blick auf den Dampf verleitet zum frühen Öffnen, sodass du nochmals versiegeln und nachköcheln musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta13",
+      "m": "scene",
+      "title": "Himmelsbittschrift verfassen und verbrennen: {a}",
+      "ladder": [
+        "Blaupapier-Erntebittschrift im Bergdorf",
+        "Schutzgebet gegen Tigergefahr im tiefen Waldtal",
+        "Bittschrift um ruhige See für den Fischerhafen",
+        "Regengebets-Bittschrift für ein dürregeplagtes Kreisamt",
+        "Bannschrift gegen Seuchengefahr auf dem Land",
+        "Sternengebet zur Abwehr großer Stadtbrände",
+        "Abendstern-Bittschrift für Frieden an der Landesgrenze",
+        "Vier-Richtungen-Eingabe gegen bitteren Reiffrost",
+        "Nordstern-Bittschrift des Hofamts für langes Leben",
+        "Große Drei-Reinen-Staatsbittschrift für Landeswohl"
+      ],
+      "scene": {
+        "setup": "Heilige Eingabe — {a}: Mit leuchtendem Zinnober werden feierliche Zeichen auf blaues Maulbeerpapier gesetzt, um sie den Gestirnen darzubringen. Ohne ein einziges Fehlzeichen muss das reine Gebet in der Flamme des Weihrauchbeckens zum Himmel aufsteigen.",
+        "opts": [
+          {
+            "t": "Nach klassischer taoistischer Ritualordnung einen fließenden und würdevollen Gebetstext abfassen",
+            "stat": "int",
+            "ok": "Inniger Wunsch und vollendete Form verschmelzen zu einem Meistertext, der alle Opferpriester tief beeindruckt.",
+            "ko": "Die Wahl seltener alter Wendungen macht den Satzbau sperrig und verlangt mehrere Überarbeitungen."
+          },
+          {
+            "t": "Zinnobertusche fein anreiben und jedes Zeichen ohne jedes Verlaufen in klarer Regelschrift ziehen",
+            "stat": "cra",
+            "ok": "Auf blauem Grund leuchten die roten Zeichen wie klares Sternenlicht und wecken sofort tiefe Ehrfurcht.",
+            "ko": "Eine raue Papierfaser lässt die Pinselspitze stocken, sodass du auf einem neuen blauen Bogen frisch ansetzt."
+          },
+          {
+            "t": "Die Bittschrift vor dem Verbrennen mit klangvoller, aufrichtiger Stimme zum Nachthimmel vortragen",
+            "stat": "spe",
+            "ok": "Nach deinem beseelten Vortrag steigt blaue Asche kerzengerade himmelwärts, und sichtbare Erleichterung erfasst die Menge.",
+            "ko": "Lampenfieber beschleunigt deinen Atem und lässt deine Stimme bei langen Satzbögen leicht schwanken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta14",
+      "m": "scene",
+      "title": "Verirrte sicher durch dichten Bergnebel leiten: {a}",
+      "ladder": [
+        "Junger Wildkräutersammler aus dem Unterdorf",
+        "Mit schwerem Traggestell umherirrender Holzfäller",
+        "Vom Platzregen überraschter Wanderkrämer",
+        "Auf der Suche nach Felsaussichten festsitzender Dichter",
+        "Landschaften skizzierender Hofmaler im Gebirge",
+        "Auf der Suche nach Heilquellen verirrter Altgelehrter",
+        "Zur Landesvermessung ausgeschickter Amtsschreiber",
+        "Berühmte Gipfel bereisende Adelsgesellschaft",
+        "Würdige Plätze prüfender Beamter des Ritenministeriums",
+        "Auf Gebirgsrundreise befindliches Gefolge eines Königsboten"
+      ],
+      "scene": {
+        "setup": "Dichte Nebelwand — {a}: Schlagartig hüllen Wolken und Dunst den Gipfel ein und halten die Gruppe an einer abschüssigen Weggabelung fest. Anhand von Felsmoos und Bachrauschen musst du alle sicher an Abgründen vorbei ins Tal führen.",
+        "opts": [
+          {
+            "t": "Aus Wasserrauschen und Mooswuchs am Fels den sanftesten Umgehungspfad sicher herauslesen",
+            "stat": "tac",
+            "ok": "Selbst im blinden Nebel umgehst du jede schroffe Felskante und führst alle wohlbehalten vor das Bergtor.",
+            "ko": "Ein umgestürzter Baumriese versperrt den alten Schleichweg und erzwingt einen weiten Umweg über den Nachbarkamm."
+          },
+          {
+            "t": "Auf glattem Geröllhang vorangehen, mit dem Stab Trittsteine prüfen und schweres Gepäck mittragen",
+            "stat": "str",
+            "ok": "Dein sicherer Vortritt und kräftiger Beistand bringen die gesamte Gruppe ohne Erschöpfung ins flache Tal.",
+            "ko": "Auf einem nassen Moosfelsen rutscht dein Fuß einmal weg und bespritzt deinen Gewandsaum mit Schlamm."
+          },
+          {
+            "t": "Verängstigte Begleiter mit ruhigen Worten beschwichtigen und im gleichmäßigen Schritt talwärts führen",
+            "stat": "cha",
+            "ok": "Von deiner gelassenen Stimme beruhigt folgt der Zug geordnet, bis vor Einbruch der Dunkelheit Dorflichter schimmern.",
+            "ko": "Aufgeregte drängen ungeordnet nach vorn, sodass du mit lauter Stimme zur Ruhe mahnen musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta15",
+      "m": "scene",
+      "title": "Aus Sternen und Wolken den Wetterumschwung deuten: {a}",
+      "ladder": [
+        "Früher Frosthauch über blühenden Bergbuchweizenfeldern",
+        "Nahender Regenschauer über dem Kräutertrockenplatz",
+        "Dichter Flussnebel auf der Fährstrecke am Strom",
+        "Trockene Fallwindböen hoch über dem Gebirgspass",
+        "Erlösender Landregen nach trockener Frühlingsdürre",
+        "Aufklaren des Himmels nach schwerem Ernteregen",
+        "Drohende Sturmflutwelle vor dem Küstenhafen",
+        "Früher Schneeeinbruch samt Kältewelle im Nordhochland",
+        "Gelber Staubsturm auf dem Weg zur Hauptstadt",
+        "Kälte- und Nässeschwankungen für die Ernte des Landes"
+      ],
+      "scene": {
+        "setup": "Himmelszeichen — {a}: Mondhofdichte, Sternenflimmern und früher Bergdunst verraten dem kundigen Blick den kommenden Umschwung im Voraus. Wer feine Vorzeichen zwischen Himmel und Erde sicher liest, bewahrt die Menschen ringsum vor schwerem Schaden.",
+        "opts": [
+          {
+            "t": "Mondhoffärbung und Sternunruhe mit alten Himmelskundeschriften abgleichen und den Zeitpunkt berechnen",
+            "stat": "int",
+            "ok": "Genau zum genannten Zeitpunkt schlägt das Wetter um, und staunend rühmen die Leute deinen scharfen Blick.",
+            "ko": "Das enge Tal verzögert den Windwechsel spürbar, sodass deine Vorhersage leicht vom Zielpunkt abweicht."
+          },
+          {
+            "t": "Flughöhe der Bergvögel und Beschlagfeuchte auf Felsplatten einbeziehen, um das Urteil abzusichern",
+            "stat": "tac",
+            "ok": "Die Verbindung von Himmels- und Erdzeichen erlaubt treffsichere Vorsorge und verhindert empfindliche Verluste.",
+            "ko": "Örtlichen Hangnebel deutest du als Starkregen und lässt die Strohmatten unnötig früh überdecken."
+          },
+          {
+            "t": "Nachbarn und Amtsstuben verständlich vor dem Wetterwechsel warnen und klare Schutzschritte raten",
+            "stat": "spe",
+            "ok": "Dank deiner einleuchtenden Mahnung werden Korn und Boote rechtzeitig gesichert, sodass niemand Schaden leidet.",
+            "ko": "Zweifler winken bei blauem Himmel erst ab und lassen sich erst nach mehrmaligem Zureden zum Sichern bewegen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta16",
+      "m": "scene",
+      "title": "Brüchige alte Schriften abschreiben und sichern: {a}",
+      "ladder": [
+        "Handgeschriebene Fastenaufzeichnungen der Bergklause",
+        "Quelladerbericht eines früheren Einsiedlers",
+        "Teilbände eines alten Daodejing-Kommentars",
+        "Handgeschriebene Gleichnisrolle zum Buch Zhuangzi",
+        "Bebildertes Geomantie-Bergalbum des Blauen Raben",
+        "Abhandlung zur Schafgarbendeutung im Buch der Wandlungen",
+        "Atempflegeverse der Schrift vom Gelben Hof",
+        "Geheimes Handbuch innerer Elixierkunst",
+        "Blaukranich-Chronik koreanischer Taoistenlinien",
+        "Maßgebliche Ritualvorschrift der Drei-Reinen-Sternenfeier"
+      ],
+      "scene": {
+        "setup": "Zerbrechliches Erbe — {a}: Von Feuchte und Bücherwürmern zerfressen drohen die hauchdünnen Blätter bei jeder Berührung zu zerfallen. Verblasste Zeichen und Schaubilder müssen richtig entziffert, auf frisches Papier übertragen und mit Duftkräutern geschützt werden.",
+        "opts": [
+          {
+            "t": "Verwischte Siegelschrift und alte Sätze aus Zusammenhang und Textkenntnis lückenlos wiederherstellen",
+            "stat": "int",
+            "ok": "Unterbrochene Lehrverse fügen sich nahtlos zusammen und schenken kommenden Schülern eine makellose Reinschrift.",
+            "ko": "Seltene Schriftvarianten erfordern den mühsamen Abgleich mehrerer Textfassungen und bremsen den Fortgang."
+          },
+          {
+            "t": "Mürbe Rückseiten fein mit dünnem Büttenpapier kaschieren und samt Duftsäckchen in Paulownienkästen legen",
+            "stat": "cra",
+            "ok": "Glatt gestärkte Seiten und feiner Kräuterduft sichern den unversehrten Erhalt für künftige Schülergenerationen.",
+            "ko": "Etwas zu dicker Kleister wirft an einer Ecke leichte Wellen, die vorsichtig geglättet werden müssen."
+          },
+          {
+            "t": "Wurmfestes gelbgefärbtes Edelpapier und dichte Kiefernrußtusche beschaffen, um eine würdige Ausgabe zu schaffen",
+            "stat": "biz",
+            "ok": "Edle Papierstruktur und tiefer Tuscheglanz heben den Rang der kostbaren Geheimschrift sichtbar hervor.",
+            "ko": "Der Einkauf reichlicher Bögen besten Gelbrindenpapiers zehrt spürbar an deinen knappen Mitteln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta17",
+      "m": "scene",
+      "title": "Geomantischen Nachbarschaftsstreit schlichten: {a}",
+      "ladder": [
+        "Feldrandgrenze am Hügel hinter dem Unterdorf",
+        "Mauerhöhe zwischen zwei benachbarten Hausgärten",
+        "Grabenlauf zwischen den Feldern zweier Brüder im Bergdorf",
+        "Sichtstreit zwischen zwei Gasthäusern am Flussufer",
+        "Bergaderzugang zu den Ahnenhügeln zweier Großsippen",
+        "Baumfällung zwischen Landakademie und Wohnhäusern",
+        "Wassermündungsfelsen auf dem Grenzpass zweier Kreise",
+        "Drachenaderkamm hinter dem Ahnenschrein eines Stammhauses",
+        "Sichtachsenstreit vor einer mächtigen Adelsvilla",
+        "Schutzwaldgrenze am Rand eines königlichen Gebetsschreins"
+      ],
+      "scene": {
+        "setup": "Erhitzte Gemüter — {a}: Beide Seiten werfen einander lautstark vor, die eigene Lebenskraft abzuschneiden, und tiefe Verbitterung spaltet die Nachbarn. Statt einseitig Partei zu ergreifen, musst du aus Bergform und Wasserlauf eine Lösung zum Wohl beider Seiten aufzeigen.",
+        "opts": [
+          {
+            "t": "Vertreter beider Seiten zusammenbringen und ruhig darlegen, wie beide Plätze einander gegenseitig stärken",
+            "stat": "cha",
+            "ok": "Unparteiische Ruhe und gütige Vermittlung bewegen beide Seiten zum Handschlag und beenden den alten Zwist.",
+            "ko": "Aufwallender Groll wühlt alte Kränkungen auf, sodass zwei getrennte Gesprächsrunden nötig werden."
+          },
+          {
+            "t": "Bergader und Wasserzufluss vor Ort exakt vermessen und eine Ausgleichslinie ohne Schaden für beide ziehen",
+            "stat": "int",
+            "ok": "Klare Kompasswerte und Abflusslinien beweisen das Gleichgewicht so schlüssig, dass jeder Einwand verstummt.",
+            "ko": "Eingestreute Fachbegriffe verleiten beide Seiten beinahe dazu, deine Worte zum eigenen Vorteil auszulegen."
+          },
+          {
+            "t": "Mit einer alten Meistererzählung mahnen, dass wahrer Erdsegen nur aus friedlicher Eintracht erwächst",
+            "stat": "spe",
+            "ok": "Die Mahnung, dass Zwietracht selbst besten Boden verdirbt, beschämt beide Seiten zu gegenseitigem Nachgeben.",
+            "ko": "Die Geschichte rührt zwar alle an, doch beim Einschlagen der Grenzpfähle flammt neues Gezänk auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta18",
+      "m": "scene",
+      "title": "Kiefernweihrauch entzünden und Zither spielen: {a}",
+      "ladder": [
+        "Kleine Holzpritsche im kühlen Kiefernschatten",
+        "Schlichter Bambuspavillon am murmelnden Bach",
+        "Mondbeschienene Felskanzel der Herzensläuterung im Tal",
+        "Viereckiger Bergpavillon im Streifen weißer Wolken",
+        "Flacher Uferfels am Pflaumenbach voll stolzer Kraniche",
+        "Flötenklang-Terrasse im feinen Sprühnebel des Wasserfalls",
+        "Klarwind-Pavillon inmitten rot gefärbter Herbstahorne",
+        "Weißwolken-Pavillon am Kranichfelsen im Blaukranichtal",
+        "Reinigungsstätte der Sternenpriester am Fuß des Bugak",
+        "Mondheller Windpavillon hinter der Drei-Reinen-Halle"
+      ],
+      "scene": {
+        "setup": "Reiner Saitenklang — {a}: Wo klare Nachtluft und Kiefernwind ineinanderfließen, entzündest du Räucherwerk und stimmst die Zither, um allen Weltstaub abzustreifen. Nicht eitle Kunstfertigkeit, sondern schlichter Einklang mit dem Atem der Natur soll die Runde läutern.",
+        "opts": [
+          {
+            "t": "Die Saitenspannung sauber ausgleichen und mit schlichtem Anschlag tiefe, tragende Nachklänge wecken",
+            "stat": "cra",
+            "ok": "Lauter wie Wind in alten Kiefern breitet sich die Weise aus und wäscht Ohren wie Herzen der Lauschenden rein.",
+            "ko": "Feuchter Nachttau lockert die Seidensaiten mitten im Stück, sodass du die Stimmung behutsam nachziehen musst."
+          },
+          {
+            "t": "Das Zeitmaß sanft auf den Atem der Zuhörer abstimmen und die ganze Runde in friedliche Ruhe hüllen",
+            "stat": "cha",
+            "ok": "Selbst als die letzte Saite ausschwingt, verharrt die Runde schweigend in tiefer, lichter Ergriffenheit.",
+            "ko": "Leises Tuscheln vorbeigehender Wanderer lenkt dich kurz ab und verkürzt die stillen Pausen der Melodie."
+          },
+          {
+            "t": "Den Reinheitsgrad der Fünf Töne und Sechs Stimmungen genau auf Jahreszeit und Nachtluft abstimmen",
+            "stat": "int",
+            "ok": "Jahreszeitenkraft und Tonmaß verschmelzen so harmonisch, dass selbst Bergvögel und Kraniche nahe herankommen.",
+            "ko": "Starres Festhalten an alter Buchstimmung reibt sich merklich am lebendigen Widerhall des Bergwinds."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta19",
+      "m": "scene",
+      "title": "Edle Bergschätze behutsam ohne Raubbau bergen: {a}",
+      "ladder": [
+        "Junger Kiefernschwamm unter altem Kiefernstrunk",
+        "Taubenetzter Steinkalmus im kühlen Felsschatten",
+        "Alter wilder Weißwurz tief im abgeschiedenen Tal",
+        "Klares bernsteinfarbenes Harz an knorriger Kiefernrinde",
+        "Stark duftender weißer Knöterich in schmaler Felsspalte",
+        "Violetter Glanzlackporling an einem morschen Baumriesen",
+        "Gereifter Wildwabenhonig hoch an steiler Felswand",
+        "Uralter weißer Kiefernschwamm vom Nebelgipfel",
+        "Essbare Felsflechte an schneebedeckter Steilklippe",
+        "Fünffarbiges Rotsandelholz im geheimen Bergtal"
+      ],
+      "scene": {
+        "setup": "Achtsame Ernte — {a}: Endlich ist der Wuchsort dieser kostbaren Zutat für Elixiere und Räucherwerk gefunden, doch gieriges Ausreißen würde die Lebenskraft des Berges brechen. Auf schroffem Fels gilt es sicheren Halt zu wahren, nur den nötigen Teil zu bergen und das Erdreich zu schonen.",
+        "opts": [
+          {
+            "t": "Ein Hanfseil fest um die Felskante schlingen und mit sicherem Stand behutsam zum Fundort vorrücken",
+            "stat": "str",
+            "ok": "Selbst über schwindelndem Abgrund wahrst du das Gleichgewicht und bringst den wirkkräftigsten Teil sicher herab.",
+            "ko": "Rollender Kies unter den Sohlen zwingt dich zu festem Griff ins Seil und scheuert deine Handflächen rot."
+          },
+          {
+            "t": "Statt Eisenwerkzeug nur Bambusmeißel und Holzspatel nutzen, um die Heilkraft unversehrt zu heben",
+            "stat": "cra",
+            "ok": "Frei von jeder Eisenberührung bewahrt der kostbare Fund seinen vollen ursprünglichen Duft und Saft.",
+            "ko": "Beim Lösen aus zähem Wurzelgeflecht bricht mit dem Holzspatel eine schmale Randspitze ab."
+          },
+          {
+            "t": "Junge Triebe und Mutterwurzeln sorgsam mit Walderde bedecken, damit die Lebenskraft wiederkehrt",
+            "stat": "tac",
+            "ok": "Spurlos gebettet bleibt die Stelle vor Wildfraß geschützt und treibt in jedem Frühling frische Heilkräuter.",
+            "ko": "Ein plötzlicher Regenguss zwingt dich, rasch Steine ringsum anzulegen, damit die lockere Erde nicht wegschwemmt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta20",
+      "m": "scene",
+      "title": "Holzkohle und Salz gegen Bodenfeuchte vergraben: {a}",
+      "ladder": [
+        "Boden einer schattigen einsamen Erdhütte",
+        "Feucht durchziehende Lehmschwelle am Hausrand",
+        "Schimmelanfälliger Kornschuppen im Hinterhof",
+        "Kühle Gesindestube der Poststation am Pass",
+        "Nebelumwallter Dielenboden eines Studierzimmers am Fluss",
+        "Grundsteinsaum eines Seidenlagers im Marktviertel",
+        "Tiefliegendes Registerarchiv des Kreisamts",
+        "Kalter Boden der Waffenkammer einer Bergfestung",
+        "Fundamentsockel des Ahnenschreins eines Adelshauses",
+        "Unterbau der Halle königlicher Reichsannalen"
+      ],
+      "scene": {
+        "setup": "Aufsteigende Erdkälte — {a}: Klamme Yin-Feuchte dringt aus dem Untergrund empor, macht das Gebälk klamm und lässt die Bewohner frösteln. Gebranntes Salz und Weißkohle müssen nach strenger Richtungsregel vergraben werden, um Nässe zu binden und trübe Erdkraft zu glätten.",
+        "opts": [
+          {
+            "t": "Tonkrüge schichtweise fest mit geröstetem Meersalz und Eichenkohle füllen und mit Hanftuch verschließen",
+            "stat": "cra",
+            "ok": "Die vergrabenen Krüge ziehen Nässe und dumpfe Dünste rasch an sich, sodass die Raumluft trocken und behaglich wird.",
+            "ko": "Ein locker sitzendes Hanftuch lässt feine Erde eindringen, sodass ein Krug ausgegraben und neu verschnürt werden muss."
+          },
+          {
+            "t": "Vier Ecken und Mittelpunkt der Feuchte berechnen und die Gruben ohne Schaden am Fundament setzen",
+            "stat": "int",
+            "ok": "Genau auf den Hauptadern platziert weicht die klamme Kälte restlos, ohne einen einzigen Pfeiler anzutasten.",
+            "ko": "Alte Fundamentsteine unter der Erde kreuzen deine Markierung und erzwingen ein Versetzen um eine Handbreit."
+          },
+          {
+            "t": "Feuchtefesten Branntkalk und groben Sand sparsam beschaffen und zugleich die äußere Entwässerung stärken",
+            "stat": "biz",
+            "ok": "Innere Feuchtesperre und äußerer Wasserabfluss greifen perfekt ineinander und verhindern jeden Schimmel in der Regenzeit.",
+            "ko": "Reichlich beschaffte beste Weißkohle und geröstetes Salz spannen den knappen Kostenrahmen spürbar an."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta21",
+      "m": "scene",
+      "title": "Neun-Paläste-Sternlauf zur Katastrophenvorsorge deuten: {a}",
+      "ladder": [
+        "Kleines Brandrodungsdorf von neun Höfen am Berghang",
+        "Kleines Fährdorf jenseits des Gebirgsbachs",
+        "Von Hausierern besuchte Poststationsgasse",
+        "Sturmumtoste Fischergemeinschaft an der Küste",
+        "Landratsstube eines Ackerbaukreises im Talkessel",
+        "Große Präfekturstadt am Zusammenfluss dreier Flüsse",
+        "Waldbrandgefährdete Provinzverwaltung im Osten",
+        "Wichtige Grenzfestung im hohen Norden",
+        "Dicht bebaute fünf Stadtbezirke von Hanseong",
+        "Grenzverteidigungsrat für das Wohl aller Provinzen"
+      ],
+      "scene": {
+        "setup": "Jahresvorschau — {a}: Die Berechnung des wandernden Einheitssterns vor Neujahr zeigt Vorzeichen von Flut, Feuer oder Seuche in dieser Gegend. Damit keine wirren Gerüchte Panik schüren, gilt es besonnen zu handfester Vorsorge und Sauberkeit anzuleiten.",
+        "opts": [
+          {
+            "t": "Sternenzyklus und Wandlungsphasen präzise berechnen, um gefährdete Zeiträume und Richtungen einzugrenzen",
+            "stat": "int",
+            "ok": "Zur benannten Wende treten tatsächlich Hochwasser und Dürrehitze auf, gehen dank früher Vorsorge jedoch schadlos vorüber.",
+            "ko": "Deine umfangreiche Rechentafel überfordert die Unterbeamten, die mehrfach um eine knappe Kurzfassung bitten."
+          },
+          {
+            "t": "Statt düsterer Weissagungen lieber Brunnenreinigung und Löschwasservorräte als klare Alltagsregeln empfehlen",
+            "stat": "spe",
+            "ok": "Deine sofort umsetzbaren Ratschläge mobilisieren Amt und Bürger ruhig und geordnet ohne jede Aufregung.",
+            "ko": "Dein allzu nüchterner Ton lässt manche Zuhörer sorglos bleiben, bis eine ernstere Mahnung ihre Wachsamkeit weckt."
+          },
+          {
+            "t": "Gefährdete Gräben in Tieflagen und feueranfällige Gassen zuerst benennen, um mit wenig Aufwand Großes zu verhüten",
+            "stat": "tac",
+            "ok": "Gezieltes Ausbessern der empfindlichsten Schwachstellen schafft starken Schutz und schont zugleich Kräfte wie Kasse.",
+            "ko": "Ein übersehenes Brachstück am Ortsrand erfordert nachträglich den Einsatz zusätzlicher Helfer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta22",
+      "m": "scene",
+      "title": "Kiefernnadel-Notproviant mischen und verteilen: {a}",
+      "ladder": [
+        "Auf verschneiten Bergpfaden festsitzende Holzfäller",
+        "In magerer Frühlingsnot darbende Brandrodungsfamilien",
+        "Fern der Heimat ohne Reisegeld gestrandete Prüflinge",
+        "Durch Hochwasser abgeschnittene Fährreisende",
+        "Schroffe Gebirgskämme querende Eilboten",
+        "Nach Missernten hungernde Wanderleute aus dem Süden",
+        "Zum Festungsbau herangezogene Fronarbeiter",
+        "An Grenzbergen Wache schiebende Signalsoldaten",
+        "Von Sommerfluten getroffene Uferbewohner in Gyeonggi",
+        "An Hungerhilfsstellen versammelte Menschen aller Provinzen"
+      ],
+      "scene": {
+        "setup": "Stärkende Notkost — {a}: Wo weder Herd noch warme Mahlzeit greifbar sind, braucht die erschöpfte Schar dringend nahrhaften Proviant, der schon in kleiner Menge nachhaltig sättigt. Gedämpftes Kiefernnadelmehl, geröstete Bohnen und Honig müssen magenschonend geknetet und gerecht verteilt werden.",
+        "opts": [
+          {
+            "t": "Bitteres Harz in klarem Wasser aus den Kiefernnadeln ziehen und mit geröstetem Bohnenmehl mild verkneten",
+            "stat": "cra",
+            "ok": "Zarter Kiefernduft und nussiger Geschmack bringen Kindern wie Alten bekömmlich frische Kräfte zurück.",
+            "ko": "Etwas verbliebenes Harz macht einen Teil der Masse herb, sodass die Essenden immer wieder nach Wasser verlangen."
+          },
+          {
+            "t": "In der Bergklause gehütetes Korn samt Pinienkernen und Jujuben sparsam bündeln, damit niemand leer ausgeht",
+            "stat": "biz",
+            "ok": "Selbst spät Eingetroffene halten ihren gerechten Beutel Trockenkost in Händen und danken mit feuchten Augen.",
+            "ko": "Der Andrang übertrifft jede Schätzung, sodass die Stückzahl pro Kopf kleiner ausfallen muss."
+          },
+          {
+            "t": "Warmen Kieferntee dazu reichen, müde Herzen trösten und langsames Kauen für gute Bekömmlichkeit erklären",
+            "stat": "cha",
+            "ok": "Nach deinem freundlichen Rat langsam gekaut bekommt die Kost jedem Magen wohl und weckt frische Lebenskraft.",
+            "ko": "Ausgehungerte schlingen die Kugeln hastig hinunter, sodass du eilig herumgehen und Wasser nachschenken musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta23",
+      "m": "scene",
+      "title": "Sternenlampen ausrichten und Dochte pflegen: {a}",
+      "ladder": [
+        "Drei-Stufen-Sterngestell im Hof der Strohklause",
+        "Großer-Wagen-Lampenrahmen auf kleinem Felsaltar",
+        "Südlicher-Scheffel-Lichtergestell am Kiefernaltar",
+        "Ostdrachen-Siebenhäuser-Rahmen am Regenaltar",
+        "Weißtiger-Siebenhäuser-Gestell auf dem Schutzberg",
+        "Rotvogel-Siebenhäuser-Ständer im Hof des Tempels",
+        "Schwarzschildkröten-Siebenhäuser-Rahmen am Bugak-Altar",
+        "Purpurhof-Sternbildrahmen im Innenhof des Hofamts",
+        "Großgestell der Achtundzwanzig Mondhäuser der Haupthalle",
+        "Dreihundertsechzig-Himmelslampen-Ordnung der Einheitssternhalle"
+      ],
+      "scene": {
+        "setup": "Irdisches Sternenmeer — {a}: Vor dem feierlichen Nachtritual müssen alle nach himmlischen Sternbildern geordneten Schalen mit klarem Perillaöl gefüllt und ihre Papierdochte gerichtet werden. Erlischt im Nachtwind auch nur ein Licht, zerbricht die heilige Ordnung.",
+        "opts": [
+          {
+            "t": "Nach alten Sternkarten Richtungswinkel und Leuchtstärke jedes einzelnen Sternbilds fehlerfrei einrichten",
+            "stat": "int",
+            "ok": "Mit Einbruch der Dunkelheit funkelt das Lichterfeld so erhaben, als hätte sich die Milchstraße auf die Erde gesenkt.",
+            "ko": "Zwei Nebensternbilder stehen leicht versetzt, sodass du ihre Sockel kurz vor dem Entzünden eilig umrücken musst."
+          },
+          {
+            "t": "Rußarmes klares Ritualöl filtern und die Papierdochte gleichmäßig drehen, damit ruhiger Glanz entsteht",
+            "stat": "cra",
+            "ok": "Bis zum Morgengrauen brennen alle Flammen klar und rußfrei, wofür dir die Priester höchstes Lob zollen.",
+            "ko": "Einige zu dick gedrehte Dochte zehren das Öl rasch auf, sodass du mitten im Ritus leise nachgießen musst."
+          },
+          {
+            "t": "An allen Windschneisen Ölpapierschirme anbringen, damit keine einzige Flamme im Luftzug flackert",
+            "stat": "tac",
+            "ok": "Trotz scharfer Morgenböen vom Bergkamm hält jeder Schirm stand, und kein einziges Sternenlicht erlischt.",
+            "ko": "Ein locker geknüpfter Schirm flattert hörbar im Wind und muss rasch fester verschnürt werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta24",
+      "m": "scene",
+      "title": "Ruhestörer im reinen Bergbezirk würdevoll abweisen: {a}",
+      "ladder": [
+        "Mit Schnapskrügen lärmende Müßiggänger aus dem Ort",
+        "Kräuterbeete zertrampelnde fremde Wurzelsucher",
+        "Hirsche bergauf hetzende rohe Jagdgesellschaft",
+        "Beste Grabplätze ausspähende auswärtige Bodenspekulanten",
+        "Unsterblichkeitselixiere fordernde Knechte eines Gutsherrn",
+        "Geschützte Kiefern bedrohende private Holzfäller",
+        "Im Bergpavillon zechende betrunkene Unterbeamte",
+        "Gefälligkeitstermine erzwingender Verwalter eines Machthabers",
+        "Neugierig an Opfergaben lärmende Nachtwächter",
+        "Über Grenzsteine hinausreitende Söhne einflussreicher Häuser"
+      ],
+      "scene": {
+        "setup": "Entweihte Stille — {a}: Rücksichtslos dringt der Trupp in den friedlichen Klausenbezirk vor, wo Kraniche und Rehe ziehen, und droht Übungsplätze wie seltene Pflanzen zu verwüsten. Ganz ohne Faustgewalt oder Zorn soll frostklare Würde die Eindringlinge zur Umkehr bewegen.",
+        "opts": [
+          {
+            "t": "Mit unbeirrtem Blick und ruhiger Hoheit entgegentreten, um jeden Übermut im Keim zu ersticken",
+            "stat": "cha",
+            "ok": "Von deiner weltenthobenen, kühlen Würde eingeschüchtert weicht die Schar leise zurück und verlässt das Bergtor.",
+            "ko": "Einige Angeheiterte begreifen den Wink nicht sofort und murren noch vor sich hin, ehe sie endlich abziehen."
+          },
+          {
+            "t": "Mit strengem Wort ermahnen, dass Frevel an reiner Natur und heiliger Ordnung Segen in Unheil verkehrt",
+            "stat": "spe",
+            "ok": "Dein eindringlicher Tadel treibt den Ruhestörern Schamröte ins Gesicht; höflich bitten sie um Verzeihung und kehren um.",
+            "ko": "Deine gewählte Ausdrucksweise dringt beim Anführer erst durch, nachdem du die Mahnung schlicht und fest wiederholst."
+          },
+          {
+            "t": "Auf gefährliche Felspfade und königliche Grenzsteinregeln verweisen und vor strenger Amtsstrafe warnen",
+            "stat": "tac",
+            "ok": "Deine nüchterne Darlegung von Geländegefahr und Rechtsfolge überzeugt sofort, sodass alle wortlos abziehen.",
+            "ko": "Erst nachdem du ihnen den gemeißelten Grenzstein vor Ort gezeigt hast, wenden sie widerwillig ihre Pferde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ta25",
+      "m": "scene",
+      "title": "Rechte Lehre von Geomantie und Atempflege weitergeben: {a}",
+      "ladder": [
+        "Frisch aufgenommene junge Diener der Bergklause",
+        "Stärkungskost knetende Knaben der Strohhütte",
+        "Kompassringe studierende junge Klausenschüler",
+        "Schafgarbenzählen übende Lehrlinge aus dem Tal",
+        "Hausplätze prüfende angehende Land-Geomanten",
+        "Heilige Gipfel bereisende Einsiedler aller Provinzen",
+        "Ausgewählte Meisterschüler der Blaukranichtal-Linie",
+        "Neu berufene Sternenpriester am königlichen Hofamt",
+        "Geomantieschüler der Hofsternwarte und Drei-Reinen-Halle",
+        "Berufene Hauptschüler zur Wahrung der Lehre im ganzen Land"
+      ],
+      "scene": {
+        "setup": "Wahre Lehrtradition — {a}: Vor erwartungsvoll versammelten Schülern gilt es den Kern von Geländedeutung und innerer Atempflege weiterzugeben. Statt eitler Blendkunst muss zuerst die aufrechte Gesinnung zum Wohl von Himmel, Erde und Volk feste Wurzeln schlagen.",
+        "opts": [
+          {
+            "t": "Schwierige Geheimverse durch klare Bilder von Berg und Wasser aufschließen und den Weg zur Einsicht öffnen",
+            "stat": "spe",
+            "ok": "Verschlossene Textstellen klären sich mit einem Schlag, und die Augen der Lernenden leuchten hell wie Sterne.",
+            "ko": "Die Fülle tiefer Lehren auf einmal wirft bei Anfängern viele Rückfragen auf, die geduldig geklärt werden müssen."
+          },
+          {
+            "t": "An Sandmodellen von Bergzügen und ausgelegten Schafgarbenzeichen überprüfbare Praxisregeln vorführen",
+            "stat": "int",
+            "ok": "Anschauliches Sehen und eigenhändiges Prüfen lassen alle den Verlauf von Bergadern und Kraftpunkten sicher begreifen.",
+            "ko": "Feine Richtungsrechnungen überfordern langsamere Schüler, sodass du die Grundlagen nochmals Schritt für Schritt durchgehst."
+          },
+          {
+            "t": "Durch eigenes genügsames Vorbild fern von Geldgier und Machtstreben die Herzen der Schüler gewinnen",
+            "stat": "cha",
+            "ok": "Vom lauteren Wesen ihres Meisters ergriffen verneigen sich die Schüler tief und geloben feste Treue zum rechten Weg.",
+            "ko": "Angesichts der strengen Genügsamkeit entschlüpft manchen Neulingen, die noch an Weltgewohnheiten hängen, ein leiser Seufzer."
+          }
+        ]
+      }
+    }
+  ]
+}

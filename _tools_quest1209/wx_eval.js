@@ -1,0 +1,2 @@
+async()=>{ G.wx={day:G.y*400+G.m*31+G.d,k:'snow',city:G.p.city}; Weather1207.overlay(); await new Promise(r=>setTimeout(r,400)); const cv=document.getElementById('wx1207-overlay');
+ return { fm: Weather1207.fightMul(), cv: cv? [cv.style.display, cv.width, cv.height]:null, fightW: !!fight.__wx1209, fightPo: !!fight.__po1207, monW: !!monthly.__wx1209, monPo: !!monthly.__po1207, season: document.getElementById('tb-season') && document.getElementById('tb-season').textContent }; }

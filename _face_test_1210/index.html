@@ -1,0 +1,171 @@
+<!doctype html><meta charset="utf-8"><title>얼굴 그림 붙이기 시험 v4</title>
+<style>body{margin:0;background:#2b2622;color:#eee;font:14px sans-serif;display:flex;height:100vh}#c{flex:1;min-width:0;position:relative;overflow:hidden}#c canvas{position:absolute;left:0;top:0;width:100%;height:100%;display:block}#p{width:340px;padding:12px;background:#1d1a17;overflow:auto}h3{margin:10px 0 4px}button{margin:2px;padding:6px 10px;background:#4a3f36;color:#fff;border:0;border-radius:4px;cursor:pointer}button.on{background:#b8782e}label{display:block;font-size:12px;margin-top:6px}label b{float:right;color:#f1c27d;font-weight:normal}input[type=range]{width:100%}small{color:#999}#tmp{position:absolute;left:8px;bottom:8px;background:#c0392b;color:#fff;padding:3px 8px;border-radius:4px;font-size:12px;display:none}#tmp2{color:#ff8a7a;font-size:12px;margin-top:4px;display:none}</style>
+<div id="c"><div id="tmp">입 그림 = 임시(그림봇 그림 오기 전)</div></div>
+<div id="p"><b>얼굴 그림 붙이기 시험 v4</b><div style="font-size:12px;color:#aaa">눈·눈썹은 좌우 대칭 한 쌍. 크기는 그림 중심 고정. 입은 윗입술·아랫입술·입안 3겹. 본게임과 무관.</div><div id="tmp2">입 그림은 임시입니다. 교체 방법: README_입교체_1210.md</div>
+<h3>얼굴 세트</h3><div id="sets"></div><h3>시점</h3><div id="views"></div><h3>조절(mm)</h3><div id="sl"></div><button id="rs">모두 처음값</button>
+<h3>PNG 직접 끼우기</h3><div id="up" style="font-size:12px"></div></div>
+<script src="../lib/three.min.js"></script><script src="../lib/GLTFLoader.js"></script>
+<script>
+const W=document.getElementById('c');const R=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setPixelRatio(1);W.appendChild(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color(0xc4c0bb);S.add(new THREE.HemisphereLight(0xffffff,0x9a8f84,0.9));const d=new THREE.DirectionalLight(0xffffff,1.0);d.position.set(0.5,1,1.2);S.add(d);
+const cam=new THREE.PerspectiveCamera(14,1,0.05,20);const ctr=new THREE.Vector3(0,1.66,0.03);let yaw=0,pitch=0,dist=1.55;
+function place(){cam.position.set(ctr.x+Math.sin(yaw)*dist*Math.cos(pitch),ctr.y+Math.sin(pitch)*dist,ctr.z+Math.cos(yaw)*dist*Math.cos(pitch));cam.lookAt(ctr)}
+function size(){const w=W.clientWidth,h=W.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}addEventListener('resize',size);size();place();
+let drag=null;R.domElement.onpointerdown=e=>{drag=[e.clientX,e.clientY]};addEventListener('pointerup',()=>drag=null);addEventListener('pointermove',e=>{if(!drag)return;yaw-=(e.clientX-drag[0])*0.008;pitch=Math.max(-0.5,Math.min(0.5,pitch+(e.clientY-drag[1])*0.004));drag=[e.clientX,e.clientY];place()});
+R.domElement.onwheel=e=>{dist=Math.max(0.5,Math.min(4,dist*(e.deltaY>0?1.06:0.94)));place()};
+
+const KINDS=['eye','brow','mouth'],KN={eye:'눈',brow:'눈썹',mouth:'입'};
+let SL,V,ART,cur='A',HF=null;const heads=[],shells=[];let ovl=null;
+const P={eye:{size:0,dx:0,dy:0},brow:{size:0,dx:0,dy:0,thick:0},mouth:{size:0,dx:0,dy:0,thick:1,corner:0,gap:0}};
+const custom={};            // 직접 끼운 PNG {eye,brow,upper,lower,inner}
+const tl=new THREE.TextureLoader();const T={eye:null,upper:null,lower:null,inner:null};let browImg=null,browTex=null,browKey='',metaCustom={};
+const clamp=(v,a,b)=>Math.min(Math.max(v,a),Math.max(a,b));
+function meta(k){return metaCustom[cur+'_'+k]||SL.elems[cur+'_'+k]}
+function asp(k){const m=meta(k);return m.bh/m.bw}
+const dw=k=>SL.default_w_mm[cur][k];
+const natT=(w)=>{const m=meta('brow');return m.stroke*w/m.bw};       // 눈썹 원래 굵기(mm) = 그림 선 굵기 x 길이 배율
+const bboxH=(w)=>{const m=meta('brow');return m.bh*w/m.bw};
+const TmaxBrow=()=>{const m=meta('brow');return V.brow.thick_k*m.stroke*V.brow.size_max/m.bw};   // 옛 최대 굵기 x 10
+const thickMinBrow=()=>0.5*natT(dw('brow'));
+const dilMM=()=>Math.max(0,(P.brow.thick-natT(P.brow.size))/2);   // 위·아래로 더하는 굵기(mm)
+function lim(k){const a=dw(k),v=V[k];if(k=='eye')return{wmin:a*v.size_min_k,wmax:v.size_max[cur]};if(k=='brow')return{wmin:a*v.size_min_k,wmax:v.size_max};return{wmin:a*v.size_min_k,wmax:Math.min(a*v.size_max_k,v.size_cap)}}
+function kyMax(){const p=P.mouth,v=V.mouth,s=SL.mouth,sc=p.size/ART.bw,up=((v.patch.y1-s.cz)*1000-v.dymm-p.gap/2-Math.abs(p.corner))/(ART.upper_h_px*sc),lo=((s.cz-v.patch.y0)*1000-v.dymm-p.gap/2-Math.abs(p.corner))/(ART.lower_h_px*sc);return Math.max(0.05,Math.min(v.thick_max,up,lo))}
+function rng(k){const v=V[k],p=P[k],s=SL[k],w=p.size,cxmm=s.cx*1000;let x0,x1,y0,y1;
+ if(k=='mouth'){x0=Math.max(-v.dxmm,v.patch.x0*1000+w/2);x1=Math.min(v.dxmm,v.patch.x1*1000-w/2);y0=-v.dymm;y1=v.dymm}
+ else{x0=Math.max(-v.dxmm,v.inner+w/2-cxmm);x1=Math.min(v.dxmm,v.outer-w/2-cxmm);
+  if(k=='eye'){const h=asp('eye')*w;y0=Math.max(-v.dymm,(v.patch.y0-s.cz)*1000+h/2);y1=Math.min(v.dymm,(v.patch.y1-s.cz)*1000-h/2)}
+  else{const bb=bboxH(w),dd=dilMM();y0=Math.max(-v.dymm,(v.patch.y0-s.cz)*1000+bb/2);y1=Math.min(v.dymm,(v.patch.y1-s.cz)*1000-bb/2-2*dd)}}
+ if(x0>x1)x0=x1=(x0+x1)/2;if(y0>y1)y0=y1=(y0+y1)/2;return{x0,x1,y0,y1}}
+function clampAll(k){const l=lim(k),p=P[k],v=V[k];p.size=clamp(p.size,l.wmin,l.wmax);
+ if(k=='brow')p.thick=clamp(p.thick,thickMinBrow(),TmaxBrow());
+ if(k=='mouth'){p.corner=clamp(p.corner,-v.corner_mm,v.corner_mm);p.gap=clamp(p.gap,0,v.gap_max);p.thick=clamp(p.thick,v.thick_min,v.thick_max)}
+ p.dx=clamp(p.dx,-v.dxmm,v.dxmm);p.dy=clamp(p.dy,-v.dymm,v.dymm)}
+// 그리기 단계 보정값(슬라이더 상태는 건드리지 않음): 판 범위·눈 겹침 등에 맞춰 줄여서 그림
+function eff(k){const p=P[k],e={dx:p.dx,dy:p.dy,thick:p.thick};
+ if(k=='mouth')e.thick=Math.min(p.thick,kyMax());
+ const r=rng(k);e.dx=clamp(p.dx,r.x0,r.x1);e.dy=clamp(p.dy,r.y0,r.y1);return e}
+function frame(k,side){const s=SL[k],p=P[k],q=eff(k),sd=s.mirror?side:1;const cx=s.mirror?sd*(s.cx+q.dx/1000):(s.cx+q.dx/1000);let cz=s.cz+q.dy/1000;if(k=='brow')cz+=dilMM()/1000;
+ return{cx,cz,w:p.size,h:k=='eye'?p.size*asp('eye'):null}}
+
+/* ---- 머리 앞면 높이장: 머리 삼각형을 (x,높이) 격자에 눌러 가장 앞 깊이를 얻음 ---- */
+function buildHF(){const H=V.hf,st=H.step,nx=Math.round((H.x1-H.x0)/st)+1,ny=Math.round((H.y1-H.y0)/st)+1,z=new Float32Array(nx*ny).fill(-1e9);HF={nx,ny,x0:H.x0,y0:H.y0,st,z};
+ const v=new THREE.Vector3();
+ heads.forEach(o=>{o.updateMatrixWorld(true);const pa=o.geometry.attributes.position,idx=o.geometry.index,n=pa.count,wp=new Float32Array(n*3);
+  for(let i=0;i<n;i++){v.fromBufferAttribute(pa,i);if(o.isSkinnedMesh)o.boneTransform(i,v);v.applyMatrix4(o.matrixWorld);wp[i*3]=v.x;wp[i*3+1]=v.y;wp[i*3+2]=v.z}
+  const nt=idx?idx.count/3:n/3;
+  for(let t=0;t<nt;t++){const a=idx?idx.getX(t*3):t*3,b=idx?idx.getX(t*3+1):t*3+1,c=idx?idx.getX(t*3+2):t*3+2;
+   const ax=wp[a*3],ay=wp[a*3+1],az=wp[a*3+2],bx=wp[b*3],by=wp[b*3+1],bz=wp[b*3+2],cx=wp[c*3],cy=wp[c*3+1],cz=wp[c*3+2];
+   const mnx=Math.min(ax,bx,cx),mxx=Math.max(ax,bx,cx),mny=Math.min(ay,by,cy),mxy=Math.max(ay,by,cy);
+   if(mxx<H.x0||mnx>H.x1||mxy<H.y0||mny>H.y1)continue;
+   const den=(by-cy)*(ax-cx)+(cx-bx)*(ay-cy);if(Math.abs(den)<1e-14)continue;
+   const i0=Math.max(0,Math.ceil((mnx-H.x0)/st)),i1=Math.min(nx-1,Math.floor((mxx-H.x0)/st)),j0=Math.max(0,Math.ceil((mny-H.y0)/st)),j1=Math.min(ny-1,Math.floor((mxy-H.y0)/st));
+   for(let j=j0;j<=j1;j++){const py=H.y0+j*st;for(let i=i0;i<=i1;i++){const px=H.x0+i*st;
+    const l1=((by-cy)*(px-cx)+(cx-bx)*(py-cy))/den,l2=((cy-ay)*(px-cx)+(ax-cx)*(py-cy))/den,l3=1-l1-l2;
+    if(l1<-1e-6||l2<-1e-6||l3<-1e-6)continue;const zz=l1*az+l2*bz+l3*cz;if(zz>z[j*nx+i])z[j*nx+i]=zz}}}});
+ let holes=0;for(let it=0;it<8;it++){let left=0;for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){if(z[j*nx+i]>-1e8)continue;let s=0,c=0;[[1,0],[-1,0],[0,1],[0,-1]].forEach(([a,b])=>{const ii=i+a,jj=j+b;if(ii>=0&&ii<nx&&jj>=0&&jj<ny&&z[jj*nx+ii]>-1e8){s+=z[jj*nx+ii];c++}});if(c){z[j*nx+i]=s/c}else left++}holes=left}
+ HF.holes=holes}
+function hfAt(x,y){const h=HF,fx=Math.min(h.nx-1.001,Math.max(0,(x-h.x0)/h.st)),fy=Math.min(h.ny-1.001,Math.max(0,(y-h.y0)/h.st)),i=Math.floor(fx),j=Math.floor(fy),tx=fx-i,ty=fy-j,z=h.z,a=z[j*h.nx+i],b=z[j*h.nx+i+1],c=z[(j+1)*h.nx+i],e=z[(j+1)*h.nx+i+1];return(a*(1-tx)+b*tx)*(1-ty)+(c*(1-tx)+e*tx)*ty}
+
+/* ---- 모양판(셸) 만들기: 판 범위 격자를 머리 높이장에 얹음 ---- */
+function mkShell(kind,part,side,order){const v=V[kind],s=SL[kind],pt=v.patch,st=v.step;
+ const x0=side>0?pt.x0:-pt.x1,x1=side>0?pt.x1:-pt.x0,nx=Math.round((x1-x0)/st)+1,ny=Math.round((pt.y1-pt.y0)/st)+1;
+ const pos=new Float32Array(nx*ny*3);for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const x=x0+(x1-x0)*i/(nx-1),y=pt.y0+(pt.y1-pt.y0)*j/(ny-1),k=(j*nx+i)*3;pos[k]=x;pos[k+1]=y;pos[k+2]=hfAt(x,y)+v.off+(part=='inner'?-0.0004:0)}
+ const ind=[];for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){const a=j*nx+i,b=a+1,c=a+nx,e=c+1;ind.push(a,b,c,b,e,c)}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(pos,3));g.setAttribute('uv',new THREE.BufferAttribute(new Float32Array(nx*ny*2),2));g.setIndex(ind);g.computeVertexNormals();
+ const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({transparent:true,roughness:0.65,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2,side:THREE.DoubleSide}));
+ m.frustumCulled=false;m.renderOrder=order;S.add(m);
+ const c0=s.mirror?s.cx*side:s.cx,R0=v.R,th0=Math.asin(c0/R0),zc=hfAt(c0,s.cz)+v.off,za=zc-R0*Math.cos(th0);
+ const base=new Float32Array(nx*ny);for(let i=0;i<nx*ny;i++)base[i]=pos[i*3+2];const sh={kind,part,side,mesh:m,pos,base,nx,ny,R:R0,za};shells.push(sh);return sh}
+function buildShells(){mkShell('eye','e',1,2);mkShell('eye','e',-1,2);mkShell('brow','b',1,3);mkShell('brow','b',-1,3);mkShell('mouth','inner',1,4);mkShell('mouth','lower',1,5);mkShell('mouth','upper',1,6)}
+
+/* ---- 그림 좌표(UV) 계산 ---- */
+const arcU=(sh,x,dz,cxF)=>{const th=Math.asin(Math.max(-0.99,Math.min(0.99,cxF/sh.R)));return sh.R*(Math.atan2(x,dz-sh.za)-th)};
+function updateUV(){
+ shells.forEach(sh=>{const uv=sh.mesh.geometry.attributes.uv,pos=sh.pos,n=pos.length/3,k=sh.kind,s=SL[k];
+  if(k=='mouth'){const p=P.mouth,f=frame('mouth',1),cmm=p.size*ART.w/ART.bw,hr=ART.h/ART.w,ky=eff('mouth').thick,half=p.size/2000,vsU=ART.upper_seam_row/ART.h,vsL=ART.lower_seam_row/ART.h,ov=0.0004,sc=p.size/ART.bw,part=sh.part,
+    lipH=((part=='upper'?ART.upper_h_px:ART.lower_h_px)*sc*ky)/1000,Bm=part=='inner'?0:0.06*p.size/1000;
+   sh.mesh.visible=!!T[part]&&(part!='inner'||p.gap>=0.3);
+   for(let i=0;i<n;i++){const x=pos[i*3],z=pos[i*3+1],dz=sh.base[i],rx=Math.min(1,Math.abs(x-f.cx)/half),g=p.gap*(1-rx*rx),zsU=f.cz+g/2000,zsL=f.cz-g/2000,zb=z-p.corner/1000*rx*rx,u=arcU(sh,x,dz,f.cx)*1000/cmm+0.5;let v;
+    if(part=='upper')v=vsU-(zb-zsU)*1000/(cmm*hr*ky);else if(part=='lower')v=vsL+(zsL-zb)*1000/(cmm*hr*ky);else v=((zsU+ov)-zb)*1000/(g+ov*2000);
+    if(Bm){const seam=part=='upper'?zsU:zsL,dv=Math.min(1,Math.abs(zb-seam)/Math.max(lipH,1e-4));pos[i*3+2]=dz+Bm*(1-rx*rx)*(1-dv*dv)}
+    uv.setXY(i,u,v)}
+   if(Bm){sh.mesh.geometry.attributes.position.needsUpdate=true;sh.mesh.geometry.computeVertexNormals()}
+   sh.mesh.material.map=T[part];sh.mesh.material.needsUpdate=true;if(part=='inner')updLining();return}
+  const f=frame(k,sh.side),m=meta(k),cmm=f.w*m.N/m.bw,tr=k=='brow'&&browTex?browTex.image.height/m.N:1,sq=k=='brow'?Math.max(1,natT(P.brow.size)/P.brow.thick):1,flip=s.mirror&&sh.side<0;
+  for(let i=0;i<n;i++){const x=pos[i*3],z=pos[i*3+1],dz=pos[i*3+2];let u=arcU(sh,x,dz,f.cx)*1000/cmm;const v=(z-f.cz)*1000/cmm/tr*sq;if(flip)u=-u;uv.setXY(i,u+0.5,0.5-v)}
+  sh.mesh.material.map=k=='eye'?T.eye:browTex;sh.mesh.material.needsUpdate=true;uv.needsUpdate=true});
+ shells.forEach(sh=>sh.mesh.geometry.attributes.uv.needsUpdate=true)}
+
+/* ---- 입안 옆면(A 세트, 코덱스 재검수_02 mouth_lining_A.glb): 모프 Open5·Open10 을 입 벌림에 연결 ----
+   벌림 0 → (0,0), 5 → (1,0), 10 → (0,1), 사이는 선형. 투명 입속 레이어 뒤쪽(먼저 그림, renderOrder 3.5), 깊이 쓰기 끔.
+   입 크기·좌우·상하·입꼬리는 그리기 단계에서만 따라감(슬라이더 값은 건드리지 않음). */
+let LIN=null;
+function loadLining(){new THREE.GLTFLoader().load('mouth_lining_A.glb',g=>{let m=null;g.scene.traverse(o=>{if(o.isMesh&&!m)m=o});if(!m)return;
+ g.scene.updateMatrixWorld(true);m.geometry.applyMatrix4(m.matrixWorld);m.position.set(0,0,0);m.rotation.set(0,0,0);m.scale.set(1,1,1);S.add(m);
+ m.material.depthWrite=false;m.material.transparent=true;m.renderOrder=3.5;m.frustumCulled=false;   // 입속(4)이 위에 덮이도록 바로 앞 순서(4.5면 옆면이 이·입속을 가림)
+ if(!m.morphTargetInfluences||m.morphTargetInfluences.length<2){console.warn('입안 옆면 모프 없음');return}
+ LIN={mesh:m,base:Float32Array.from(m.geometry.attributes.position.array),w0:SL.default_w_mm.A.mouth,cz0:SL.mouth.cz};updLining()})}
+function linW(g){g=Math.max(0,Math.min(10,g));return g<=5?[g/5,0]:[(10-g)/5,(g-5)/5]}
+function updLining(){if(!LIN||!HF)return;const m=LIN.mesh,p=P.mouth,on=cur=='A'&&!!T.inner;m.visible=on;if(!on)return;
+ const w=linW(p.gap);m.morphTargetInfluences[0]=w[0];m.morphTargetInfluences[1]=w[1];
+ const f=frame('mouth',1),k=p.size/LIN.w0,half=p.size/2000,b=LIN.base,pa=m.geometry.attributes.position,n=pa.count;
+ for(let i=0;i<n;i++){const x0=b[i*3],y0=b[i*3+1],z0=b[i*3+2],x=f.cx+x0*k,rx=Math.min(1,Math.abs(x-f.cx)/half),y=y0+(f.cz-LIN.cz0)+p.corner/1000*rx*rx;pa.setXYZ(i,x,y,z0+hfAt(x,y)-hfAt(x0,y0))}
+ pa.needsUpdate=true}
+
+/* ---- 그림 읽기 ---- */
+function prep(t){t.flipY=false;t.encoding=THREE.sRGBEncoding;t.wrapS=t.wrapT=THREE.ClampToEdgeWrapping;t.anisotropy=8;t.generateMipmaps=false;t.minFilter=THREE.LinearFilter;return t}
+function loadTex(url,cb){tl.load(url,t=>cb(prep(t)))}
+function loadImg(url,cb){const im=new Image();im.onload=()=>cb(im);im.src=url}
+function buildBrowTex(){if(!browImg)return;const m=meta('brow'),w=P.brow.size,r=Math.round(dilMM()*m.bw/w),key=cur+'|'+(custom.brow||'')+'|'+r;if(key==browKey)return;browKey=key;
+ const c=document.createElement('canvas');c.width=m.N;c.height=m.N+2*r;const x=c.getContext('2d');const step=r>80?2:1;for(let o=-r;o<=r;o+=step)x.drawImage(browImg,0,r+o);x.drawImage(browImg,0,2*r);x.drawImage(browImg,0,0);x.drawImage(browImg,0,r);
+ const t=prep(new THREE.CanvasTexture(c));if(browTex)browTex.dispose();browTex=t}
+function loadArt(){const a=ART,d=a.dir;['upper','lower','inner'].forEach(n=>{const url=custom[n]||(d+a[n]);loadTex(url,t=>{T[n]=t;updateUV()})});
+ document.getElementById('tmp').style.display=document.getElementById('tmp2').style.display=a.temporary?'block':'none'}
+function setFace(k,keepVals){cur=k;document.querySelectorAll('#sets button').forEach(b=>b.classList.toggle('on',b.dataset.k==k));
+ if(!keepVals){P.eye={size:dw('eye'),dx:0,dy:0};P.brow={size:dw('brow'),dx:0,dy:0,thick:natT(dw('brow'))};P.mouth={size:dw('mouth'),dx:0,dy:0,thick:1,corner:0,gap:0}}
+ KINDS.forEach(clampAll);
+ loadTex(custom.eye||('elems/'+k+'_eye.png'),t=>{T.eye=t;updateUV()});
+ loadImg(custom.brow||('elems/'+k+'_brow.png'),im=>{browImg=im;browKey='';sync()});
+ sync()}
+
+/* ---- 슬라이더 ---- */
+const DEF=[['eye','size','눈 크기'],['eye','dx','눈 사이 간격'],['eye','dy','눈 상하'],['brow','size','눈썹 길이(크기)'],['brow','thick','눈썹 굵기'],['brow','dx','눈썹 사이 간격'],['brow','dy','눈썹 상하'],['mouth','size','입 크기(가로)'],['mouth','thick','입술 두께'],['mouth','corner','입꼬리'],['mouth','gap','입 벌림'],['mouth','dx','입 좌우'],['mouth','dy','입 상하']];
+const sgn=v=>(v>=0?'+':'')+v.toFixed(1);
+function uiGet(k,f){const p=P[k],s=SL[k];if(f=='dx'&&s.mirror)return 2*(s.cx*1000+p.dx);return p[f]}
+function uiSet(k,f,v){const s=SL[k];P[k][f]=(f=='dx'&&s.mirror)?v/2-s.cx*1000:v}
+function uiRange(k,f){const l=lim(k),s=SL[k],V4=V[k];
+ if(f=='size')return[l.wmin,l.wmax];if(f=='dx')return s.mirror?[2*(s.cx*1000-V4.dxmm),2*(s.cx*1000+V4.dxmm)]:[-V4.dxmm,V4.dxmm];if(f=='dy')return[-V4.dymm,V4.dymm];
+ if(f=='thick')return k=='brow'?[thickMinBrow(),TmaxBrow()]:[V4.thick_min,V4.thick_max];if(f=='corner')return[-V4.corner_mm,V4.corner_mm];if(f=='gap')return[0,V4.gap_max]}
+function uiText(k,f,v){const p=P[k],a=asp(k=='mouth'?'eye':k);
+ if(k=='eye'){if(f=='size')return v.toFixed(1)+' mm (가로) · 세로 '+(v*asp('eye')).toFixed(1)+' mm';if(f=='dx')return '두 눈 중심 간격 '+v.toFixed(1)+' mm (기본 '+(2*SL.eye.cx*1000).toFixed(1)+')';return sgn(v)+' mm (위+)'}
+ if(k=='brow'){if(f=='size')return '길이 '+v.toFixed(1)+' mm';if(f=='thick')return '세로 굵기 '+v.toFixed(1)+' mm (기본보다 굵게=위로 부풀림, 얇게=세로 눌림)';if(f=='dx')return '두 눈썹 중심 간격 '+v.toFixed(1)+' mm';return sgn(v)+' mm (위+)'}
+ const sc=p.size/ART.bw;if(f=='size')return '가로 '+v.toFixed(1)+' mm';if(f=='thick')return '두께 배율 x'+v.toFixed(2)+' (1=기본)';if(f=='corner')return sgn(v)+' mm (+올림 / -내림)';if(f=='gap')return v.toFixed(1)+' mm (0=다묾)';if(f=='dx')return sgn(v)+' mm (오른쪽+)';return sgn(v)+' mm (위+)'}
+function sync(){KINDS.forEach(clampAll);buildBrowTex();
+ DEF.forEach(([k,f])=>{const e=document.getElementById(k+'_'+f);if(!e)return;const[mn,mx]=uiRange(k,f),v=uiGet(k,f);e.min=mn;e.max=mx;e.value=v;document.getElementById(k+'_'+f+'v').textContent=uiText(k,f,v)});updateUV()}
+function ui(){const s=document.getElementById('sets');[['A','둥근눈'],['B','가는눈'],['C','큰눈']].forEach(([k,n])=>{const b=document.createElement('button');b.dataset.k=k;b.textContent=k+' '+n;b.onclick=()=>setFace(k);s.appendChild(b)});
+ const v=document.getElementById('views');[['정면',0,0],['3/4',0.7,0],['옆',1.5708,0],['위에서',0,0.45]].forEach(([n,y,p])=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>{yaw=y;pitch=p;dist=(y||p)?1.9:1.55;place()};v.appendChild(b)});
+ const sl=document.getElementById('sl');KINDS.forEach(k=>{let h=`<b>${KN[k]}</b>`;DEF.filter(d=>d[0]==k).forEach(([_,f,n])=>{h+=`<label>${n}<b id="${k}_${f}v"></b><input type=range id="${k}_${f}" step=${f=='thick'&&k=='mouth'?0.01:0.1} data-k=${k} data-f=${f}></label>`});sl.insertAdjacentHTML('beforeend',h)});
+ sl.oninput=e=>{const i=e.target,k=i.dataset.k,f=i.dataset.f;uiSet(k,f,+i.value);sync()};
+ document.getElementById('rs').onclick=()=>setFace(cur);
+ const ob=document.createElement('button');ob.textContent='모양판 범위선 보기/끄기(검수용)';ob.onclick=buildOvl;document.getElementById('rs').after(ob);
+ const up=document.getElementById('up');[['eye','눈'],['brow','눈썹'],['upper','입 윗입술'],['lower','입 아랫입술'],['inner','입안']].forEach(([k,n])=>up.insertAdjacentHTML('beforeend',`<label>${n} PNG <input type=file accept="image/png" data-k=${k}></label>`));
+ up.onchange=e=>{const f=e.target.files[0];if(!f)return;const k=e.target.dataset.k,url=URL.createObjectURL(f);
+  if(k=='eye'||k=='brow'){const im=new Image();im.onload=()=>{const c=document.createElement('canvas');c.width=im.width;c.height=im.height;const x=c.getContext('2d');x.drawImage(im,0,0);const dd=x.getImageData(0,0,c.width,c.height).data;let x0=c.width,x1=0,y0=c.height,y1=0;const th=[];for(let xx=0;xx<c.width;xx++){let run=0;for(let y=0;y<c.height;y++){if(dd[(y*c.width+xx)*4+3]>8){run++;x0=Math.min(x0,xx);x1=Math.max(x1,xx);y0=Math.min(y0,y);y1=Math.max(y1,y)}}if(run)th.push(run)}th.sort((a,b)=>a-b);
+   metaCustom[cur+'_'+k]={bw:x1-x0+1,bh:y1-y0+1,N:c.width,stroke:th[th.length>>1]||1};custom[k]=url;setFace(cur,true)};im.src=url}
+  else{custom[k]=url;ART.temporary=false;loadArt()}}}
+function buildOvl(){if(ovl){S.remove(ovl);ovl=null;return}ovl=new THREE.Group();shells.forEach(sh=>{if(sh.part=='lower'||sh.part=='inner')return;const v=[],{nx,ny,pos}=sh,add=(i,j)=>{const k=(j*nx+i)*3;v.push(pos[k],pos[k+1],pos[k+2]+0.0008)};for(let i=0;i<nx;i++)add(i,0);for(let j=1;j<ny;j++)add(nx-1,j);for(let i=nx-2;i>=0;i--)add(i,ny-1);for(let j=ny-2;j>0;j--)add(0,j);const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(v,3));const l=new THREE.LineLoop(g,new THREE.LineBasicMaterial({color:0x00ffaa,depthTest:false}));l.renderOrder=9;ovl.add(l)});S.add(ovl)}
+
+window.__errs=[];addEventListener('error',e=>window.__errs.push(String(e.message)));
+Promise.all([fetch('slots.json').then(r=>r.json())]).then(([s])=>{SL=s;V=s.v4;ART=s.mouth_art;ui();new THREE.GLTFLoader().load('face3.glb',g=>{S.add(g.scene);g.scene.updateMatrixWorld(true);
+ g.scene.traverse(o=>{if(!(o.isMesh||o.isSkinnedMesh))return;o.frustumCulled=false;const n=o.name.replace(/\.\d+$/,'');if(n=='body_head_hands'){heads.push(o);return}
+  if(/^face_(eye|brow|mouth)/.test(n))o.visible=false});   // 옛 모양판 숨김(없으면 무시)
+ R.render(S,cam);buildHF();buildShells();loadArt();setFace('A');loadLining();window.__ready=true})});
+(function loop(){requestAnimationFrame(loop);R.render(S,cam)})();
+window.__api={setFace,view:(y,p)=>{yaw=y;pitch=p;dist=(y||p)?1.9:1.55;place()},P,sync,lim,rng,frame,get SL(){return SL},get HF(){return HF},
+ art:(v,k)=>shells.forEach(x=>{if(!k||x.kind==k)x.mesh.visible=v}),ovl:buildOvl,
+ defs:()=>DEF.map(([k,f,n])=>({k,f,n})),range:(k,f)=>uiRange(k,f),get:(k,f)=>uiGet(k,f),text:(k,f)=>uiText(k,f,uiGet(k,f)),
+ setui:(k,f,v)=>{uiSet(k,f,v);sync()},ready:()=>!!window.__ready,imgs:()=>({brow:browImg&&browImg.complete,tex:!!T.eye&&!!T.upper&&!!T.lower&&!!T.inner}),
+ bounds:()=>shells.map(s=>({k:s.kind,p:s.part,side:s.side,vis:s.mesh.visible})),
+ lining:()=>LIN?{vis:LIN.mesh.visible,w:[...LIN.mesh.morphTargetInfluences],nan:LIN.mesh.geometry.attributes.position.array.some(x=>!isFinite(x))}:null,
+ nan:()=>shells.filter(s=>s.mesh.geometry.attributes.uv.array.some(x=>!isFinite(x))||s.pos.some(x=>!isFinite(x))).map(s=>s.kind+'_'+s.part+'_'+s.side)};
+</script>

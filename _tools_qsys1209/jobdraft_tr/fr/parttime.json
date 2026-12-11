@@ -1,0 +1,1018 @@
+{
+  "job": "parttime",
+  "name": "Journalier",
+  "chapters": [
+    "Homme à tout faire du quartier",
+    "Aide occasionnel des rizières",
+    "Manœuvre des jours de marché",
+    "Journalier des maisons de banquet",
+    "Journalier d'auberge du bac",
+    "Saisonnier des champs du manoir",
+    "Aide de cuisine en brasserie",
+    "Remplaçant de corvée du district",
+    "Sous-chef de chantier de la capitale",
+    "Maître journalier des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "pa01",
+      "m": "scene",
+      "title": "Repiquer les pousses de riz en cadence dans {a}",
+      "ladder": [
+        "la petite rizière d'une veuve de ruelle",
+        "trois parcelles en terrasses du bas hameau",
+        "une rizière caillouteuse alimentée par un ruisseau",
+        "la vaste rizière en lisière d'un riche fermier",
+        "cinq rizières irriguées de l'école du district",
+        "les rizières fertiles en plaine d'un clan principal",
+        "dix rizières de garnison d'un relais postal",
+        "vingt rizières dotées d'une académie privée",
+        "trente rizières officielles du bureau de district",
+        "cinquante rizières royales du trésor du palais"
+      ],
+      "scene": {
+        "setup": "Sous une eau calme, il faut repiquer de jeunes pousses de riz dans {a} avant le coucher du soleil pour toucher toute sa paie. Courbé en deux, les chevilles dans la vase, chacun recule en ligne le long du cordeau.",
+        "opts": [
+          {
+            "t": "Écouter les appels des deux teneurs de cordeau et enfoncer trois pousses à profondeur égale entre pouce et index",
+            "stat": "cra",
+            "ok": "Les rangs étaient droits comme une règle de charpentier, valant un bol de vin de riz en plus au casse-croûte du soir.",
+            "ko": "La boue trop peu profonde a laissé deux touffes flotter à la surface, obligeant à patauger en arrière pour les replanter."
+          },
+          {
+            "t": "Tenir bon malgré les reins et mollets endoloris tout en comblant les places d'un voisin trop lent",
+            "stat": "str",
+            "ok": "Un rythme soutenu valant deux ouvriers a rempli toute la rizière avant le soir et rapporté une prime.",
+            "ko": "Le bas du dos raidi a forcé une courte pause sur la digue pour se masser les reins à petits coups."
+          },
+          {
+            "t": "Entonner un chant agricole entraînant pour redonner du rythme aux mains fatiguées de la rangée",
+            "stat": "cha",
+            "ok": "Les doigts agiles ont accéléré d'eux-mêmes sur l'air, terminant le repiquage avant l'heure prévue.",
+            "ko": "Un tempo mené trop vite a essoufflé les planteurs du dernier rang, qui se sont mis à râler."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa02",
+      "m": "scene",
+      "title": "Affûter sa faucille pour moissonner et lier {a}",
+      "ladder": [
+        "un étroit champ d'orge vêtue à flanc de colline",
+        "un champ d'orge nue dorée à l'entrée du village",
+        "trois sillons de blé sableux au bord de la rivière",
+        "le vaste champ d'orge verte d'un riche domaine",
+        "un champ de millet destiné au grenier de secours",
+        "la rizière hâtive d'automne d'un clan principal",
+        "un grand champ de riz tardif pour la garnison",
+        "des rizières dorées de riz gluant pour le tribut",
+        "de vastes plaines de riz ordinaire pour l'impôt",
+        "des champs royaux portant le grain frais du palais"
+      ],
+      "scene": {
+        "setup": "Avant l'arrivée des pluies de mousson, il faut faucher net les tiges mûres dans {a} et les dresser en gerbes. Le soleil tape dur tandis que les barbes d'épis piquent la nuque à vif.",
+        "opts": [
+          {
+            "t": "Aiguiser la lame sur la pierre à aiguiser et trancher net les tiges d'un coup de poignet sec",
+            "stat": "tac",
+            "ok": "En quelques coups vifs, des gerbes nettes se sont dressées en rang sans perdre un seul épi.",
+            "ko": "Heurter un caillou caché a ébréché la pointe de la lame, obligeant à repasser sur la pierre."
+          },
+          {
+            "t": "Rassembler les brassées fauchées et nouer haut en croix pour que les épis ne touchent pas la terre",
+            "stat": "cra",
+            "ok": "Des gerbes solides ont tenu tout le long des sillons, valant une embauche du chef pour le lendemain.",
+            "ko": "La paille de lien trop sèche a cédé sur plusieurs bottes, obligeant à tout rattacher."
+          },
+          {
+            "t": "Filer tout droit d'un bout à l'autre du sillon sous la fournaise pour boucler le quota plus tôt",
+            "stat": "str",
+            "ok": "Faucher cinq sillons quand d'autres en coupaient trois a ajouté une mesure de grain à la paie.",
+            "ko": "La sueur brûlante a coulé dans les yeux, exigeant un rinçage à l'eau fraîche à l'ombre voisine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa03",
+      "m": "scene",
+      "title": "Planter les pieux et dresser {a} dans une cour",
+      "ladder": [
+        "un dais de chanvre pour la fête du premier an voisin",
+        "un auvent de coton pour le banquet des anciens du village",
+        "un grand dais nuptial dans une riche maison en ville",
+        "une tente de toile rêche devant l'école du district",
+        "un abri de pluie pour un rite ancestral du grand clan",
+        "un grand dais de cour accueillant un nouveau magistrat",
+        "une épaisse toile d'ombrage devant la salle d'académie",
+        "un auvent de véranda pour le festin provincial des anciens",
+        "un triple dais sur les sièges des examinateurs d'État",
+        "une tente d'apparat rouge et blanche pour des envoyés"
+      ],
+      "scene": {
+        "setup": "Avant l'afflux des invités dans la cour, il faut hisser {a} bien haut sur des mâts centraux et tendre les quatre cordes d'angle à bloc. Une toile molle ou des pieux arrachés dans une rafale mettraient le festin sens dessus dessous.",
+        "opts": [
+          {
+            "t": "Enfoncer les pieux de chêne en biais avec un lourd maillet pour retenir toute la tension des cordes",
+            "stat": "str",
+            "ok": "Les pieux inébranlables ont résisté aux rafales, gardant une ombre fraîche sur toute la cour.",
+            "ko": "Une pierre plate enfouie a dévié un pieu, forçant à creuser un nouveau trou juste à côté."
+          },
+          {
+            "t": "Estimer la course du soleil et la pente d'écoulement pour régler la hauteur du mât central",
+            "stat": "int",
+            "ok": "Le plein soleil est resté bloqué tandis que l'air frais circulait dessous, ravissant les hôtes d'honneur.",
+            "ko": "Un coin fixé un peu trop bas a obligé les grands invités à se baisser en passant dessous."
+          },
+          {
+            "t": "Crier nettement de tirer ou relâcher aux cordiers pour lever les quatre coins en même temps",
+            "stat": "spe",
+            "ok": "Un toit tendu sans pli s'est dressé du premier coup, valant de généreux plateaux de l'intendant.",
+            "ko": "L'équipe de gauche a tiré trop tôt, faisant pencher le mât central jusqu'à reprendre les cordes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa04",
+      "m": "scene",
+      "title": "Se faufiler parmi les convives pour servir {a} sans renverser",
+      "ladder": [
+        "des plateaux de nouilles à pieds courbes pour une noce modeste",
+        "des tables de porc bouilli et vin de riz à une fête de village",
+        "des tables rondes à sept mets pour un anniversaire de domaine",
+        "des tables de banquet chez un nouveau lauréat d'examen",
+        "des plateaux de marmite à brasero pour les notables locaux",
+        "des plateaux d'apparat à neuf mets pour les hôtes du clan",
+        "de somptueux guéridons de festin dans la salle du magistrat",
+        "de grandes tables de ragoût pour les envoyés au campement",
+        "des tables de festin offertes par le roi à Sungkyunkwan",
+        "des tables d'honneur de la cour pour les vieux ministres"
+      ],
+      "scene": {
+        "setup": "Les convives se serrent coude à coude sous le porche et dans la cour alors qu'il faut porter {a} depuis la cuisine sans laisser tiédir les mets. Des bols de soupe pleins à ras bord encombrent chaque plateau tandis que des enfants courent entre les jambes.",
+        "opts": [
+          {
+            "t": "Soutenir largement le dessous du plateau des deux paumes et amortir les chocs des genoux à pas glissés",
+            "stat": "tac",
+            "ok": "Pas une goutte de bouillon renversée dans la cohue, valant les éloges de la cheffe cuisinière.",
+            "ko": "Enjamber un seuil haut a secoué une coupelle de soja, exigeant un coup de torchon sec sur le tapis de table."
+          },
+          {
+            "t": "Repérer d'un coup d'œil les nattes servies et cruches vides pour assurer un service sans faille",
+            "stat": "int",
+            "ok": "Les plats chauds et le débarrassage ont devancé chaque appel, faisant briller le banquet.",
+            "ko": "Oublier deux places au fond du salon a attiré une remontrance pressée de l'intendant."
+          },
+          {
+            "t": "Demander le passage avec un franc sourire et une révérence polie avant de poser chaque table",
+            "stat": "cha",
+            "ok": "Des manières chaleureuses ont charmé un hôte d'honneur, qui a glissé des sapèques en prime.",
+            "ko": "Un ancien éméché a bloqué le passage pour bavarder, retardant le retour en cuisine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa05",
+      "m": "scene",
+      "title": "Récurer et faire briller près du puits {a}",
+      "ladder": [
+        "vingt marmites en terre derrière une échoppe du marché",
+        "une pleine corbeille de vaisselle rituelle en laiton",
+        "des piles de bols en porcelaine après une noce de manoir",
+        "des bols d'aumône en bois et plats d'un repas de temple",
+        "des coupes en laiton après un rite d'école confucéenne",
+        "des jarres à vin et bols d'une taverne un jour de marché",
+        "des marmites graisseuses d'une fête du clan principal",
+        "des centaines de services bleu et blanc après un banquet",
+        "des cuillères d'argent et plats blancs de festin provincial",
+        "des bronzes et bassins débarrassés d'un banquet du palais"
+      ],
+      "scene": {
+        "setup": "Une fois la foule partie, des tas graisseux s'élèvent près du puits en attendant les journaliers : il faut récurer {a}. Ébrécher un seul bord ou laisser une odeur de poisson vaut une retenue sur la paie.",
+        "opts": [
+          {
+            "t": "Dissoudre la graisse dans l'eau tiède de lavage du riz avec de la cendre de paille fine sans rayer l'émail",
+            "stat": "cra",
+            "ok": "Chaque bol brillait d'une propreté éclatante, incitant la maîtresse de cuisine à ajouter une prime.",
+            "ko": "Le suif figé sur plusieurs plats a résisté à l'eau cendrée, exigeant de chauffer de nouveaux baquets."
+          },
+          {
+            "t": "Aligner dans l'ordre les baquets de trempage, lavage et rinçage clair en triant la vaisselle par type",
+            "stat": "int",
+            "ok": "Aucun choc entre bords n'a ralenti le lavage qui a coulé de source, bien plus vite que les autres.",
+            "ko": "Trop de baquets en bois ont encombré le puits, gênant le passage des porteurs d'eau."
+          },
+          {
+            "t": "Relever ses deux manches malgré l'eau glacée du puits et venir à bout du tas sans faiblir",
+            "stat": "str",
+            "ok": "Chaque bol séchait retourné sur l'étagère avant le coucher du soleil, valant une lourde bourse.",
+            "ko": "Les doigts engourdis ont laissé glisser deux bols en laiton dans un fracas sur la dalle de pierre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa06",
+      "m": "scene",
+      "title": "Tresser du chaume de riz neuf sur {a} avant les vents d'hiver",
+      "ladder": [
+        "l'aile de cuisine usée d'une chaumière isolée",
+        "le toit de trois pièces d'un vieux voisin",
+        "les avant-toits d'écurie et de bûcher d'une taverne",
+        "le toit de chaume d'une échoppe de nouilles",
+        "les toits du salon et du grenier d'un riche fermier",
+        "cinq gîtes de voyageurs près d'un relais postal",
+        "le chaume protecteur d'une grange à grain du district",
+        "dix baraquements de chaume d'une forteresse perchée",
+        "les toits des abris de secours d'un camp de famine",
+        "la chaumière soignée du gardien d'un tombeau royal"
+      ],
+      "scene": {
+        "setup": "Avant les neiges d'hiver, il faut grimper sur {a} pour en arracher la paille pourrie et fixer du chaume neuf tressé avec des faîtières bien serrées. Les pentes raides glissent sous les pieds dans des nuages de poussière sèche.",
+        "opts": [
+          {
+            "t": "Aligner les brins de paille du bas de l'avant-toit vers le haut pour l'écoulement et les lier aux chevrons",
+            "stat": "cra",
+            "ok": "Les avant-toits dorés brillaient comme un habit neuf, loués comme un abri à l'épreuve des neiges.",
+            "ko": "Un raccord trop clairsemé a exigé de glisser une gerbe en renfort après l'avoir repéré du faîte."
+          },
+          {
+            "t": "Synchroniser les lancers et réceptions au cri entre les aides au sol et l'équipe sur le toit",
+            "stat": "spe",
+            "ok": "Sans aucun aller-retour inutile à l'échelle, les rouleaux de chaume ont couvert le faîtage avant le soir.",
+            "ko": "Un lancer trop hâtif a heurté l'épaule par surprise, couvrant tête et col de paille sèche."
+          },
+          {
+            "t": "Caler fermement orteils et genoux sur la pente pour dérouler les lourds tapis de paille d'une poussée",
+            "stat": "tac",
+            "ok": "Avec l'agilité d'un chat, vous avez parcouru la poutre faîtière et franchi les surplombs sans un faux pas.",
+            "ko": "Un talon a glissé sur de la paille pourrie, vous forçant à vous rattraper de justesse à un poteau d'angle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa07",
+      "m": "scene",
+      "title": "Préparer {a} et trier les marchandises avant le marché de l'aube",
+      "ladder": [
+        "un coin de rétameur à soufflet en bout de ruelle",
+        "une natte de marchand de grains rural",
+        "un étal de poisson séché d'un bourg",
+        "une échoppe d'étoffes et babioles d'un port",
+        "un présentoir de laiton du grand marché",
+        "un comptoir de gros d'herbes médicinales",
+        "une cour fluviale de déchargement de grains",
+        "un étal de papier agréé de la rue de la Cloche",
+        "une rangée de séchoirs de gros à Chilpae",
+        "un entrepôt marchand de comptoir de Songdo"
+      ],
+      "scene": {
+        "setup": "À l'aube, les colporteurs affluent déjà : il faut balayer {a} et trier les ballots pêle-mêle par taille et qualité sans tarder. Des mains lentes manquent la première vague d'acheteurs.",
+        "opts": [
+          {
+            "t": "Repérer d'un coup d'œil les sceaux d'origine et la qualité pour mettre les articles prisés en vitrine",
+            "stat": "biz",
+            "ok": "Cet étalage soigné a dopé les ventes matinales, vous valant une soupe chaude et une prime à midi.",
+            "ko": "Inverser les lots de premier et second choix a brouillé les prix avant un rapide réarrangement."
+          },
+          {
+            "t": "Porter seul lourdes nattes et estrades en bois pour monter l'étal avant tous les voisins",
+            "stat": "str",
+            "ok": "Prêt dès que les volets voisins grinçaient encore, vous avez capté les premiers grossistes.",
+            "ko": "Dans la hâte, un pied du banc mal calé a vacillé dès le chargement des ballots."
+          },
+          {
+            "t": "Saluer chaleureusement les marchands voisins pour délimiter allées et auvents à l'amiable",
+            "stat": "cha",
+            "ok": "Sans aucune querelle de place, les allées larges et la bonne humeur ont duré jusqu'au soir.",
+            "ko": "Déplacer la caisse d'un voisin sans demander a suscité un reproche, vite suivi d'excuses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa08",
+      "m": "scene",
+      "title": "Saler et rincer {a} dans une cour givrée",
+      "ladder": [
+        "la réserve de choux d'hiver des vieux voisins",
+        "vingt choux entiers chez le maître du village",
+        "cent radis et choux pour les hôtes d'une taverne",
+        "deux cents choux à cœur jaune d'un riche manoir",
+        "des choux alpins pour la retraite d'un temple",
+        "trois cents choux dorés d'une maison clanique",
+        "quatre cents choux d'hiver d'une cuisine d'académie",
+        "cinq cents gros choux du secours cantonal",
+        "mille choux de ration hivernale de garnison",
+        "des choux à côtes blanches du kimchi royal"
+      ],
+      "scene": {
+        "setup": "Le gel matinal saisit {a} qu'il faut fendre en deux, flétrir en saumure et rincer à l'eau glacée du puits. Les doigts transis brûlent et redresser le dos fait mal.",
+        "opts": [
+          {
+            "t": "Glisser du gros sel entre les côtes épaisses tout en trempant à peine les feuilles externes",
+            "stat": "cra",
+            "ok": "Chaque chou est devenu souple et croquant, sans casser ni être trop salé.",
+            "ko": "Les choux du fond ont trop trempé, laissant une pointe un peu trop salée sur les bords."
+          },
+          {
+            "t": "Tracer au fusain les tours de chaque baquet pour que toute la fournée marine également",
+            "stat": "int",
+            "ok": "Des centaines de choux salés à point ont facilité l'assaisonnement, ravissant les cuisinières.",
+            "ko": "Des repères chevauchés ont fait tomber trois baquets à retourner d'un coup, semant la pagaille."
+          },
+          {
+            "t": "Soulever d'un trait baquets lourds de saumure et paniers d'égouttage pour soulager les femmes",
+            "stat": "str",
+            "ok": "Porter chaque jarre d'eau et chaque baquet vous a valu les éloges des anciens et un bol de kimchi frais.",
+            "ko": "Lever un panier ruisselant trop vite a éclaboussé vos jambes de saumure glacée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa09",
+      "m": "scene",
+      "title": "Creuser des fosses antigel pour enterrer {a} de niveau",
+      "ladder": [
+        "une jarre de kimchi au radis d'un humble logis",
+        "un pot de radis en dés d'une échoppe de nouilles",
+        "trois grandes jarres de kimchi derrière une ferme",
+        "une jarre à choux de dix mal de taverne",
+        "dix jarres d'hiver du cellier d'un temple",
+        "une jarre ancestrale de kimchi de matrone",
+        "des jarres rituelles d'hiver d'école cantonale",
+        "vingt énormes jarres hivernales de magistrature",
+        "des rangées de grandes jarres du dépôt militaire",
+        "des jarres de porcelaine blanche du palais"
+      ],
+      "scene": {
+        "setup": "Il faut creuser le sol ensoleillé jusqu'aux épaules pour enterrer {a} à l'abri du gel, en ne laissant dépasser le bord que de deux doigts. Le moindre caillou dessous fendrait l'argile par grand froid.",
+        "opts": [
+          {
+            "t": "Ôter chaque gravier du fond et étaler du sable fin dessous pour mettre chaque bord bien d'aplomb",
+            "stat": "cra",
+            "ok": "Les rebords bien de niveau épousent les couvercles de paille, gardant la saveur intacte jusqu'au printemps.",
+            "ko": "Un tassement trop mou d'un côté a fait pencher une jarre, obligeant à la ressortir pour la caler."
+          },
+          {
+            "t": "Manier pioche et bêche sans relâche dans la croûte gelée et l'argile dure pour finir avant le soir",
+            "stat": "str",
+            "ok": "Trancher net l'argile jaune a permis d'achever chaque fosse avant la nuit pour un beau salaire.",
+            "ko": "Heurter une grosse racine enfouie vous a laissé les avant-bras endoloris à force de la trancher."
+          },
+          {
+            "t": "Conseiller un endroit ensoleillé, bien drainé et hors des gouttières avant de creuser",
+            "stat": "int",
+            "ok": "Choisir un terrain sec à l'abri du dégel printanier vous a gagné la confiance de la maîtresse.",
+            "ko": "Les anciens ont insisté pour garder les vieilles fosses, rendant vos conseils inutiles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa10",
+      "m": "scene",
+      "title": "Fouler l'argile et la paille pour crépir {a}",
+      "ladder": [
+        "un mur de terre de chaumière troué par les chiens",
+        "un muret de terre raviné près d'une école",
+        "un mur mitoyen fissuré des communs d'un manoir",
+        "un mur de pierre et terre près d'un temple",
+        "un mur en terre tuilé ceinturant une école",
+        "un haut mur coupe-feu derrière un sanctuaire",
+        "un long mur d'enceinte d'écurie de relais",
+        "un mur extérieur blanchi à la chaux du canton",
+        "un rempart de terre protégeant des logis urbains",
+        "un contre-mur d'argile d'un jardin royal"
+      ],
+      "scene": {
+        "setup": "Devant {a} raviné par la mousson, foulez pieds nus l'argile jaune mêlée de paille et passez l'enduit aux maçons sans pause. Trop liquide, il glisse ; trop sec, il craque.",
+        "opts": [
+          {
+            "t": "Doser argile jaune, sable, paille hachée et eau à la plante des pieds pour un mortier bien liant",
+            "stat": "cra",
+            "ok": "Le mortier soyeux a tenu à chaque coup de truelle et séché sans la moindre microfissure.",
+            "ko": "Une louche d'eau en trop a rendu la gâchée trop claire, obligeant à rapporter de la terre sèche."
+          },
+          {
+            "t": "Monter sans cesse les lourds seaux de terre aux échelles pour que la truelle ne chôme jamais",
+            "stat": "str",
+            "ok": "Un ravitaillement soutenu a bouclé les réparations en avance et vous a valu une prime.",
+            "ko": "Porter un seau plein à l'épaule en montée a versé de la boue humide tout le long du dos."
+          },
+          {
+            "t": "Rire des remontrances d'un vieux plâtrier bourru et laver ses outils avant qu'il ne le demande",
+            "stat": "cha",
+            "ok": "Conquis par votre entrain, le vieux maître a livré ses astuces de truelle et payé à boire ensuite.",
+            "ko": "Laver les truelles trop tôt a déclenché un grondement, vous forçant à ressortir l'enduit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa11",
+      "m": "scene",
+      "title": "Porter la palanche pour remplir {a} à ras bord",
+      "ladder": [
+        "la jarre d'eau d'une maison de thé de crête",
+        "la cuve de trempage d'une fabrique de tofu",
+        "la haute jarre d'une soupe populaire de marché",
+        "les jarres de toilette des jeunes pensionnaires",
+        "les grands baquets de bain d'un temple alpin",
+        "les jarres d'eau pure d'un rite confucéen",
+        "les jarres de cuisine d'une session d'académie",
+        "les cuves d'eau des candidats aux concours",
+        "les citernes communes du quartier de Sungkyunkwan",
+        "les jarres d'eau de source des examens royaux"
+      ],
+      "scene": {
+        "setup": "Puiser à la corde dans un puits profond dès l'aube pour remplir {a} jusqu'au bord. Chaque pas fait tanguer les deux seaux sur les épaules vacillantes.",
+        "opts": [
+          {
+            "t": "Poser une louche en calebasse sur l'eau de chaque seau pour calmer les remous au pas vif",
+            "stat": "int",
+            "ok": "Votre allure vive n'a pas perdu une goutte, remplissant tout en sept voyages au lieu de dix.",
+            "ko": "Une calebasse s'est retournée, versant de l'eau glacée droit sur vos pieds nus."
+          },
+          {
+            "t": "Garder genoux souples et épaules de niveau sur les marches de pierre glissantes",
+            "stat": "tac",
+            "ok": "La palanche restait droite comme un fléau de balance, épatant les femmes près du puits.",
+            "ko": "Une glissade sur les dalles mouillées a renversé un demi-seau, imposant un autre trajet."
+          },
+          {
+            "t": "Haler sans répit la corde du puits profond main sur main pour tirer des dizaines de seaux",
+            "stat": "str",
+            "ok": "Vos bras infatigables ont tout rempli avant le petit déjeuner, vous valant une belle paie.",
+            "ko": "La corde rêche a écorché vos paumes, obligeant à les bander de tissu pour finir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa12",
+      "m": "scene",
+      "title": "Balayer {a} sans tache à l'aube au long balai de brindilles",
+      "ladder": [
+        "le parvis d'une apothicairerie de ruelle",
+        "la cour d'accueil d'une auberge de bourg",
+        "la vaste avant-cour d'un riche manoir",
+        "la cour jonchée de ginkgo devant un temple",
+        "l'esplanade de sable blanc d'une école cantonale",
+        "l'allée dallée menant au sanctuaire clanique",
+        "les parvis bordant les salles de l'académie",
+        "la grande cour entre le portail et le pavillon cantonal",
+        "le vaste terrain d'examen du Sungkyunkwan",
+        "l'avenue des Six Ministères avant le cortège royal"
+      ],
+      "scene": {
+        "setup": "Avant l'aube, feuilles mortes et poussière doivent disparaître pour nettoyer {a} jusque dans les recoins. Balayer un vaste espace face au vent disperse aussitôt les tas.",
+        "opts": [
+          {
+            "t": "Garder le vent dans le dos et balayer en éventail depuis un angle sans lever de poussière",
+            "stat": "int",
+            "ok": "Pas une feuille n'a revolé sur les jolis sillons du sable blanc, ravissant les anciens.",
+            "ko": "Un brusque tourbillon venu de la ruelle a éparpillé la moitié du tas dans la cour."
+          },
+          {
+            "t": "Asperger légèrement le sol sec pour fixer la poussière avant de balayer à grands coups réguliers",
+            "stat": "cra",
+            "ok": "Sans un nuage de poussière, la cour brillait comme lavée par la pluie, valant une belle paie.",
+            "ko": "Un endroit trop arrosé a collé la boue au bout du balai, obligeant à le secouer sans cesse."
+          },
+          {
+            "t": "Enchaîner les grands coups de balai avec bras et reins pour tout dégager avant le lever du soleil",
+            "stat": "str",
+            "ok": "Nettoyer seul dès l'aube une cour pour trois vous a valu un bol de soupe chaude en prime.",
+            "ko": "Balayer trop fort a défait le lien du balai, dispersant les brindilles qu'il a fallu rattacher."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa13",
+      "m": "scene",
+      "title": "Attiser l'âtre et aider au service dans {a}",
+      "ladder": [
+        "une petite cuisine de taverne près du bac",
+        "un foyer d'échoppe à soupe de marché rural",
+        "un cellier à vin de riz en haut du col",
+        "une cuisine animée de soupe de bœuf en ville",
+        "un appentis aux chaudrons de bouillon du port",
+        "une cuisine d'auberge de voyageurs au relais",
+        "une grande cantine de marchands d'herbes",
+        "une taverne prisée des caravanes du bac de Mapo",
+        "une célèbre échoppe de soupes du carrefour de la Cloche",
+        "une grande cuisine de banquet pour interprètes d'émissaires"
+      ],
+      "scene": {
+        "setup": "Les jours de marché, {a} déborde de monde : il faut surveiller le feu des chaudrons, parer les légumes et servir les marmites brûlantes. La fumée âcre pique les yeux parmi les cris impatients.",
+        "opts": [
+          {
+            "t": "Entretenir des braises douces sous le bouillon et un feu vif sous les marmites de riz",
+            "stat": "cra",
+            "ok": "Bouillon corsé et riz bien aéré ont ravi l'aubergiste, qui vous réclame déjà pour le prochain marché.",
+            "ko": "Des branches de pin humides ont enfumé la cuisine, vous tirant des larmes à force d'éventer."
+          },
+          {
+            "t": "Laver radis et ciboules à l'avance et les empiler prêts près du billot de la cuisinière",
+            "stat": "tac",
+            "ok": "Les ingrédients frais arrivaient avant la fin des appels, débloquant aussitôt la cuisine.",
+            "ko": "À force de presser l'épluchage, des racines terreuses sont passées : ordre sec de tout rincer."
+          },
+          {
+            "t": "Apaiser les clients affamés avec humour en promettant un bouillon fumant d'une seconde à l'autre",
+            "stat": "spe",
+            "ok": "Les colporteurs grognons ont éclaté de rire et commandé du vin de riz, gonflant la recette.",
+            "ko": "Avoir promis trop vite alors que le riz cuisait encore vous a valu de servir du kimchi sous les regards noirs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa14",
+      "m": "scene",
+      "title": "Battre au fléau sur l'aire pour récolter le grain de {a}",
+      "ladder": [
+        "gerbes de sarrasin d'un paysan montagnard",
+        "bottes de soja d'un potager du bas-quartier",
+        "tiges de haricots rouges mûries par le gel",
+        "épis d'orge récoltés dans une riche cour",
+        "millet commun et des oiseaux d'un terrain communal",
+        "bottes de périlla des champs de l'école",
+        "meules de riz d'automne d'un manoir clanique",
+        "gerbes de blé empilées d'une ferme de relais",
+        "tas de haricots mungo et soja du grenier du comté",
+        "gerbes de riz gluant d'un grand domaine fiscal"
+      ],
+      "scene": {
+        "setup": "Des tas bien secs de {a} s'étalent sur de larges nattes de paille où des rangs face à face abattent leurs fléaux de bois pour libérer chaque grain. Un seul coup décalé emmêle les fléaux en plein vol.",
+        "opts": [
+          {
+            "t": "Tourner au-dessus de la tête à contretemps du vis-à-vis et fouetter du poignet le bout des épis",
+            "stat": "tac",
+            "ok": "Les grains rebondis ont plu hors des balles sans que les fléaux ne s'entrechoquent une fois.",
+            "ko": "À force d'élan trop haut, votre courroie s'est emmêlée en l'air avec le voisin, coupant le rythme."
+          },
+          {
+            "t": "Maintenir des coups lourds et réguliers jusqu'au soir grâce aux reins et aux épaules solides",
+            "stat": "str",
+            "ok": "Dix nattes battues et ratissées net vous ont valu deux mal de grain frais en salaire.",
+            "ko": "Des ampoules éclatées à la paume vous ont forcé à bander vos mains de coton pour finir."
+          },
+          {
+            "t": "Vanner ensuite le grain battu dans un panier plat afin que la brise chasse paille et poussière",
+            "stat": "cra",
+            "ok": "Un grain pur sans le moindre caillou a valu un grand sourire et un plateau de vin de riz du maître.",
+            "ko": "Un lancer trop haut dans une rafale a dispersé plusieurs poignées de bon grain hors de la natte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa15",
+      "m": "scene",
+      "title": "Sécher sur les nattes de la cour {a} avant la pluie",
+      "ladder": [
+        "des piments rouge vif sous l'auvent d'une chaumière",
+        "des lamelles de radis d'automne chez une grand-mère",
+        "de l'angélique et atractylode tranchés chez l'herboriste",
+        "des rubans de courge pour le garde-manger d'une taverne",
+        "du riz fraîchement battu d'une riche ferme",
+        "des anchois et crevettes mi-secs près d'un séchoir côtier",
+        "des shiitakés et fougères dans un temple de colline",
+        "de l'astragale et des baies de goji pour un relais d'herboristes",
+        "de l'orge de réserve devant un grenier de secours du comté",
+        "du ginseng tranché et des jujubes pour la clinique royale"
+      ],
+      "scene": {
+        "setup": "Sur les nattes de la cour ensoleillée, il faut étaler en fine couche puis retourner souvent {a}, tandis que de sombres nuages montent de l'ouest. Même quelques gouttes de pluie attireraient la moisissure et ruineraient tout le lot.",
+        "opts": [
+          {
+            "t": "Sillonner et retourner souvent les couches au râteau de bois pour chasser toute humidité interne",
+            "stat": "cra",
+            "ok": "Une texture croquante et une couleur vive ravirent le patron, sûr d'obtenir le meilleur prix.",
+            "ko": "Les bords ombragés, moins retournés, ont laissé un coin légèrement humide."
+          },
+          {
+            "t": "Sentir la pluie dans la brise et observer les hirondelles basses pour rentrer les nattes avant l'averse",
+            "stat": "int",
+            "ok": "Rentrer la dernière natte sous l'auvent juste avant le déluge a tiré des soupirs de soulagement.",
+            "ko": "Croire que les nuages passeraient a lancé toute la famille pieds nus dehors dès les premières gouttes."
+          },
+          {
+            "t": "Rouler les quatre coins de la natte d'un geste, charger sur l'épaule et sprinter vers la remise",
+            "stat": "tac",
+            "ok": "Plus de dix nattes pleines ont quitté la cour en un clin d'œil sans perdre un seul morceau.",
+            "ko": "En roulant trop vite, un coin s'est entrouvert et a répandu une poignée sur le bord du porche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa16",
+      "m": "scene",
+      "title": "Bouillir et battre {a} dans un ruisseau clair",
+      "ladder": [
+        "le drap de coton grisâtre d'un vieux veuf",
+        "des tas de taies d'oreiller d'une auberge",
+        "les manteaux tachés d'encre des écoliers du village",
+        "les housses de couettes d'hiver d'un riche manoir",
+        "les robes grises et écharpes des moines d'un temple",
+        "des matelas et coussins de soie pour une mariée",
+        "des moustiquaires et rideaux de chanvre d'un relais",
+        "les tenues blanches de deuil après un rite clanique",
+        "cent parures de toile du collège Sungkyunkwan",
+        "les fins habits de ramie de la garde-robe royale"
+      ],
+      "scene": {
+        "setup": "Bouillis dans l'eau de lessive, de lourds paquets contenant {a} reposent sur les pierres plates du ruisseau, attendant les battoirs de bois pour déloger la crasse. Le tissu mouillé pèse comme du plomb et la trame fine se déchire sous les coups trop rudes.",
+        "opts": [
+          {
+            "t": "Adapter la force du battoir à l'épaisseur et au fil avant de rincer plusieurs fois dans les rapides clairs",
+            "stat": "cra",
+            "ok": "Le linge d'un blanc éclatant sécha au soleil, lisse comme la soie, sans un seul fil effiloché.",
+            "ko": "Frapper trop fort sur les coutures a défait un point, obligeant à sortir l'aiguille pour recoudre."
+          },
+          {
+            "t": "Tordre fermement les lourds draps gorgés d'eau à deux mains pour en chasser l'humidité d'un coup",
+            "stat": "str",
+            "ok": "Votre poigne de fer a si bien essoré le linge qu'il a séché frais et craquant avant le soir.",
+            "ko": "Vos poignets endoloris vers la fin du tas vous ont obligé à fouler le reste pieds nus."
+          },
+          {
+            "t": "Saluer cordialement les lavandières aguerries et porter leurs lourds paniers pour partager les meilleures pierres",
+            "stat": "cha",
+            "ok": "Les aînées vous ont cédé les rochers clairs en amont et confié leurs secrets contre les taches.",
+            "ko": "En rinçant en aval, la mousse de lessive d'en haut a bloqué le travail jusqu'au retour de l'eau claire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa17",
+      "m": "scene",
+      "title": "Refroidir {a} et mêler le ferment dans la cour de la brasserie",
+      "ladder": [
+        "du moût d'orge cuit à la vapeur pour une taverne de village",
+        "une base de riz gluant sucré pour un banquet",
+        "du riz non gluant cuit pour le vin clair du bourg",
+        "le second brassin de vin de riz pour un rite portuaire",
+        "du riz gluant aux aiguilles de pin pour un thé de temple",
+        "une base de vin rituel des trois sangliers d'un clan",
+        "du riz vapeur aux cent fleurs pour un rite scolaire",
+        "du moût fermenté aux fleurs de poirier pour un banquet",
+        "un moût médicinal en cinq brassins d'une grande brasserie",
+        "du riz vapeur de choix pour la liqueur royale parfumée"
+      ],
+      "scene": {
+        "setup": "Tout juste sortis des cuiseurs fumants, des tas où repose {a} doivent refroidir uniformément sur des nattes de bambou avant d'être pétris avec du ferment pilé en jarres. La chaleur retenue aigrit le brassin et des mains sales gâchent l'arôme.",
+        "opts": [
+          {
+            "t": "Frotter les avant-bras à l'eau salée puis incorporer le ferment pilé sans écraser les grains de riz",
+            "stat": "cra",
+            "ok": "Le ferment enroba chaque grain intact à la perfection, valant les éloges du maître brasseur.",
+            "ko": "En appuyant trop fort, le riz tendre s'est aggloméré en pâte, alourdissant la cuve."
+          },
+          {
+            "t": "Tester trois fois la chaleur du revers de la main pour mélanger exactement à température tiède",
+            "stat": "int",
+            "ok": "La chaleur idéale a réveillé le ferment d'un coup, embaumant le cellier d'un riche parfum de noisette.",
+            "ko": "Les bords à l'ombre ont refroidi plus vite que le centre au soleil, obligeant à tout rebrasser."
+          },
+          {
+            "t": "Soulever seul cuiseurs brûlants et lourdes jarres tout en scellant bien les couvercles du sol chauffé",
+            "stat": "str",
+            "ok": "Renverser seul des cuiseurs qui épuisaient deux gaillards a soulagé toute l'équipe.",
+            "ko": "Saisir une poignée brûlante à mains nues vous a fait pincer le lobe d'oreille avant de plonger dans l'eau froide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa18",
+      "m": "scene",
+      "title": "Entrer dans le torrent glacé pour rincer et trier {a}",
+      "ladder": [
+        "l'écorce de mûrier brute d'un moulin des monts",
+        "le liber de mûrier bouilli d'un atelier villageois",
+        "la fibre lavée à la lessive pour cahiers d'école",
+        "la fine écorce blanche pour portes de manoir",
+        "la pâte de mûrier choisie pour des sutras",
+        "le liber blanc épais pour papier huilé de comté",
+        "la pâte tenace à l'hibiscus pour dépêches d'État",
+        "la fibre blanche pure pour livres de l'imprimerie royale",
+        "la pâte fine de couverture pour le ministère du Trésor",
+        "le liber royal immaculé pour lettres diplomatiques"
+      ],
+      "scene": {
+        "setup": "Plongés dans le ruisseau vif devant la papeterie, les paquets contenant {a} doivent être triés à la main pour ôter chaque éclat d'écorce noire et chaque nœud. Le courant glacé engourdit les chevilles tandis que les yeux scrutent de près.",
+        "opts": [
+          {
+            "t": "Étirer les fibres humides au fil de l'eau claire pour ôter les taches fines comme une pointe d'aiguille",
+            "stat": "cra",
+            "ok": "Une pâte pure comme le jade a ravi le maître papetier, promettant des feuilles de premier choix.",
+            "ko": "Vos doigts raidis par le froid ont manqué quelques éclats, obligeant à un second tri sur le tamis."
+          },
+          {
+            "t": "Poser le liber rincé sur une dalle plate et battre régulièrement au maillet de bois pour délier les fibres",
+            "stat": "str",
+            "ok": "Des fibres douces comme du duvet se sont dispersées tels des nuages dès l'entrée en cuve.",
+            "ko": "Un coup de travers a éclaboussé des paquets de pâte sur le côté, exigeant un autre rinçage."
+          },
+          {
+            "t": "S'asseoir à l'écart des reflets de l'eau et séparer les paquets bruts des paniers déjà triés",
+            "stat": "int",
+            "ok": "Sans éblouissement, les grains noirs ressortaient net, doublant votre cadence face au voisin.",
+            "ko": "Un panier fini posé trop près du courant a failli laisser filer une poignée vers l'aval."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa19",
+      "m": "scene",
+      "title": "Tresser {a} sous l'auvent venteux pour l'hiver",
+      "ladder": [
+        "des fanes de radis pour la soupe d'hiver d'une hutte",
+        "des feuilles de jeunes radis d'un potager voisin",
+        "les feuilles vertes de chou pour bouillon de taverne",
+        "des montagnes de fanes après le kimchi d'une ferme",
+        "des feuilles externes de chou pour un temple l'hiver",
+        "des légumes verts à sécher pour bouillies de secours",
+        "des fanes de radis servant de fourrage au relais",
+        "de tendres fanes tardives pour mets du Nouvel An",
+        "des bottes de légumes secs pour la garnison d'un fort",
+        "de fines tiges vertes de radis pour la table royale"
+      ],
+      "scene": {
+        "setup": "Après la récolte d'automne, il faut tresser en croix {a} le long de fines cordes de paille pour les pendre aux perches des avant-toits venteux. Trop serrer fait pourrir le cœur et l'éclat direct jaunit les feuilles.",
+        "opts": [
+          {
+            "t": "Torsader les pieds entre deux brins de paille en laissant l'espace de deux doigts pour le vent",
+            "stat": "cra",
+            "ok": "Le vert profond a séché doux et parfumé, vous valant les compliments chaleureux de l'aïeule.",
+            "ko": "Des tiges trop serrées ont coupé l'air au milieu, obligeant à éclaircir sur une corde de secours."
+          },
+          {
+            "t": "Suspendre les perches haut sous les auvents nord et est où la brise souffle sans soleil brûlant",
+            "stat": "int",
+            "ok": "À l'abri de la neige comme du soleil, les courants d'air ombragés ont séché chaque brin vert et souple.",
+            "ko": "Une perche pendue trop bas effleurait les passants dans la cour, obligeant à la remonter plus haut."
+          },
+          {
+            "t": "Hisser seul en haut de l'échelle de lourdes guirlandes vertes gorgées de sève pour les accrocher aux chevilles du mur",
+            "stat": "str",
+            "ok": "Tendre des dizaines de cordes des avant-toits aux murs de la grange a bouclé le travail avant le crépuscule.",
+            "ko": "Le milieu d'une longue portée pliait sous le poids, exigeant de planter un clou de renfort supplémentaire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa20",
+      "m": "scene",
+      "title": "Torréfier et presser {a} dans un moulin à huile parfumé",
+      "ladder": [
+        "un demi-mal de graines de périlla d'offrande rurale",
+        "un mal entier de sésame pour galettes de riz du marché",
+        "du sésame frais pour un fastueux banquet de mariage",
+        "des graines de ricin pour les lampes d'autel du temple",
+        "du colza jaune pour les poêles à crêpes de la taverne",
+        "deux mals de sésame blanc pour les biscuits au miel du clan",
+        "des graines de camélia pour l'huile capillaire des dames",
+        "du sésame noir choisi pour les onguents de l'apothicaire",
+        "des graines de clavalier et de périlla pour l'huile du comté",
+        "cinq mals de sésame d'élite en tribut pour l'office royal"
+      ],
+      "scene": {
+        "setup": "La foule des fêtes emplit le moulin où il faut remuer sans répit {a} dans un chaudron brûlant avant d'enfoncer au maillet de lourds coins de chêne pour tout exprimer. Chaleur cuisante du foyer et martelage épuisant s'enchaînent.",
+        "opts": [
+          {
+            "t": "Surveiller le gonflement des graines et guetter le crépitement sec pour retirer la poêle juste avant qu'elles ne roussissent",
+            "stat": "cra",
+            "ok": "Une huile dorée et limpide coula, riche et parfumée sans nulle amertume, ravissant le meunier.",
+            "ko": "Un instant d'inattention brunit un peu les graines du fond, fonçant légèrement la teinte de l'huile."
+          },
+          {
+            "t": "Brandir le lourd maillet au-dessus de la tête et frapper d'aplomb les coins de chêne pour extraire la moindre goutte",
+            "stat": "str",
+            "ok": "À chaque coup retentissant, l'huile jaillit à flots, donnant une demi-bouteille de plus que d'ordinaire.",
+            "ko": "Un coup décentré fit vibrer sèchement le manche du maillet, engourdissant les deux paumes."
+          },
+          {
+            "t": "Étiqueter clairement les sacs de graines en attente et emballer proprement les tourteaux pour éviter toute querelle dans la file",
+            "stat": "biz",
+            "ok": "Aucun sac ne fut confondu et la file avança sans heurt, valant des parts de galette de riz offertes par les clients.",
+            "ko": "Deux sacs de chanvre jumeaux faillirent être inversés jusqu'à ce que la couleur des ficelles tranche le doute."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa21",
+      "m": "scene",
+      "title": "Tirer une bêche à cordes à trois pour curer la vase dans {a}",
+      "ladder": [
+        "un fossé étroit bouché alimentant les rizières basses",
+        "un canal d'évacuation débordant près du puits du village",
+        "un sillon d'écoulement envasé au pied des collines",
+        "une dérivation partant d'un déversoir communal",
+        "une longue tranchée d'irrigation devant dix riches parcelles",
+        "un bief arrosant les terres de l'école du comté",
+        "un canal de réserve contre la sécheresse d'un relais",
+        "un fossé d'écluse envasé derrière la digue du comté",
+        "un chenal ensablé au quai d'un grenier fluvial",
+        "le grand canal d'amenée relié au réservoir de Manseokgeo"
+      ],
+      "scene": {
+        "setup": "Avant l'irrigation printanière, la vase hivernale et les herbes qui obstruent {a} doivent être rejetées sur la berge à la bêche à deux cordes. Le pelleteur et les deux tireurs ne peuvent manquer leur cadence d'un cheveu.",
+        "opts": [
+          {
+            "t": "Tirer les deux cordes latérales à l'instant exact où le pelleteur central enfonce la lame dans la boue",
+            "stat": "tac",
+            "ok": "En bougeant d'un seul élan, le lit engorgé devint vite un canal droit et profond.",
+            "ko": "Tirer la corde droite une fraction de temps trop tard éclaboussa de vase noire le pantalon d'un équipier."
+          },
+          {
+            "t": "Empoigner directement le lourd manche central et soulever sans relâche la boue détrempée",
+            "stat": "str",
+            "ok": "Déblayer net même la vase caillouteuse fit sourire les anciens, rassurés pour l'eau de l'année.",
+            "ko": "Heurter un roc enfoui sous la vase envoya une vive secousse jusqu'au coude et à l'épaule."
+          },
+          {
+            "t": "Vérifier la pente d'amont en aval à l'œil pour que le lit curé s'écoule sans former de flaques",
+            "stat": "int",
+            "ok": "À peine l'écluse entrouverte, l'eau claire fila sans obstacle jusqu'à la rizière la plus lointaine.",
+            "ko": "Creuser un passage médian un peu trop bas laissa l'eau boueuse stagner dans un léger creux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa22",
+      "m": "scene",
+      "title": "Piler en cadence {a} au maillet pour une pâte souple",
+      "ladder": [
+        "de la pâte de sorgho et haricots rouges pour un rite de naissance",
+        "de la pâte de riz blanc pour l'offrande à l'esprit du foyer",
+        "du riz gluant cuit vapeur pour les gâteaux au soja du marché",
+        "du riz pour les gâteaux du coffret nuptial d'un riche domaine",
+        "de la pâte de riz pilonnée pour la fête d'anniversaire de Bouddha",
+        "une grande fournée de riz pour gâteaux tranchés du Nouvel An",
+        "de la pâte à boulettes sucrées fêtant la réussite à l'examen",
+        "les gâteaux festifs pour le banquet des anciens du comté",
+        "de la pâte aux sept trésors pour le tribut saisonnier provincial",
+        "les gâteaux royaux feuilletés destinés aux banquets du palais"
+      ],
+      "scene": {
+        "setup": "Sur l'épais billot de bois, il faut pilonner sans répit {a} dès la sortie de la vapeur, en alternant les coups de maillet avant que tout ne durcisse. Perdre le rythme avec celui qui retourne la pâte à mains nues risque de le blesser gravement.",
+        "opts": [
+          {
+            "t": "Abattre le maillet bien droit au centre dès l'instant où la main mouillée du retourneur s'écarte",
+            "stat": "tac",
+            "ok": "Le rythme régulier transforma chaque grain de riz en une pâte lisse et élastique sans un seul grain entier.",
+            "ko": "Une frappe un peu de biais colla la pâte gluante à la tête du maillet, demandant d'âpres efforts pour la décoller."
+          },
+          {
+            "t": "Lever haut à deux mains le lourd maillet de bouleau et asséner des centaines de coups francs avant que la chaleur ne tombe",
+            "stat": "str",
+            "ok": "Finir le pilonnage encore fumant donna aux gâteaux un moelleux incomparable en bouche.",
+            "ko": "Les avant-bras pesèrent à la cinquième fournée, forçant un relais avec un compagnon pour finir."
+          },
+          {
+            "t": "Distribuer des bouchées tièdes poudrées aux enfants curieux et aux aides pour égayer la fête",
+            "stat": "cha",
+            "ok": "Les rires emplirent la cour et mirent l'hôte en joie, offrant un généreux paquet de gâteaux au départ.",
+            "ko": "Des enfants trop curieux s'approchaient du billot, exigeant de patients appels pour les écarter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa23",
+      "m": "scene",
+      "title": "Récurer à fond {a} après le marché et couvrir de paille glacée",
+      "ladder": [
+        "trois étals de poissonnier dans une ruelle du port",
+        "un étal de maquereaux salés au marché du bourg",
+        "les bacs à poissons d'eau douce et billots d'une auberge",
+        "des rangées de cuves à salaison sur un séchoir côtier",
+        "les galeries de courbines et harengs d'un grand marché",
+        "le sol d'un entrepôt de pâte de crevettes à Mapo",
+        "les larges tables de découpe du marché de Chilpae",
+        "les échoppes de marée fraîche et sèche de la rue de la Cloche",
+        "un dépôt provisoire de poisson pour les cuisines royales",
+        "un vaste entrepôt de poisson salé pour la garnison"
+      ],
+      "scene": {
+        "setup": "À la brune, une fois le marché vidé, il faut brosser durement les écailles et le sang figés sur {a}, puis enfouir les caisses restantes sous la balle de riz et la paille. Un lavage bâclé attire chiens errants et mouches la nuit.",
+        "opts": [
+          {
+            "t": "Récurer billots et interstices à la saumure puis enfumer à l'armoise pour chasser odeurs et nuisibles",
+            "stat": "cra",
+            "ok": "Pas la moindre odeur de poisson ne subsista, incitant le marchand à proposer un emploi régulier.",
+            "ko": "De fines écailles coincées entre les planches échappèrent d'abord au regard, exigeant un rinçage de plus."
+          },
+          {
+            "t": "Caler les caisses restantes sur de la glace pilée sous d'épaisses balles de riz sèches et des nattes de paille",
+            "stat": "int",
+            "ok": "Au matin, moins de la moitié de la glace avait fondu, gardant chaque poisson frais à l'œil clair.",
+            "ko": "De la balle de riz boucha un trou d'écoulement, laissant un peu d'eau de fonte stagner dans une caisse."
+          },
+          {
+            "t": "Charrier sans relâche de lourds seaux d'eau et balayer d'un trait le vaste sol avec un balai de bambou raide",
+            "stat": "str",
+            "ok": "Rincer les rigoles à fond avant la nuit valut un bol de soupe chaude et une solde généreuse.",
+            "ko": "Glisser sur les écailles humides trempa bas de pantalon et chaussettes d'eau saumâtre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa24",
+      "m": "scene",
+      "title": "Tasser la glace avec de la balle de riz dans {a} par grand froid",
+      "ladder": [
+        "une petite fosse à glace souterraine de mareyeur du port",
+        "une glacière privée d'une riche demeure du bourg",
+        "une glacière en pierre derrière le bureau du magistrat",
+        "une chambre souterraine gardant les décoctions du marché aux herbes",
+        "une grotte de colline gardant la glace rituelle d'un clan",
+        "une grande glacière provinciale pour les banquets d'envoyés",
+        "une glacière commune des marchands de poisson de Mapo",
+        "la première salle de pierre de Dongbinggo pour les rites d'État",
+        "le vaste caveau de distribution de la capitale à Seobinggo",
+        "la glacière royale immaculée de Naebinggo pour la table du roi"
+      ],
+      "scene": {
+        "setup": "D'épais blocs carrés sciés sur le fleuve gelé doivent glisser tout au fond dans {a} sans lumière, en tassant balles de riz sèches et paille dans chaque joint. L'haleine gèle en l'air et les orteils s'engourdissent.",
+        "opts": [
+          {
+            "t": "Bourrer balles de riz sèches et tiges de chanvre entre les blocs pour éviter qu'ils ne se soudent ou fondent",
+            "stat": "cra",
+            "ok": "L'isolation étanche scella si bien l'empilement que la glace resta solide jusqu'au cœur de l'été.",
+            "ko": "Un manque de balle dans un recoin du mur força à bourrer d'autres gerbes de paille pour combler le vide."
+          },
+          {
+            "t": "Crocheter les lourdes dalles glissantes avec des gaffes ferrées et les hisser aisément aux étages supérieurs",
+            "stat": "str",
+            "ok": "Aligner net de lourds blocs à deux hommes valut le meilleur salaire d'hiver de la part du contremaître.",
+            "ko": "Un croc de fer dérapa sur une arête glissante, manquant de faire perdre pied."
+          },
+          {
+            "t": "Lancer des ordres nets sur les rampes glissantes pour éviter que les blocs ne s'entrechoquent",
+            "stat": "spe",
+            "ok": "Les appels clairs résonnaient dans le caveau noir, bouclant le chargement sans la moindre main meurtrie.",
+            "ko": "L'écho des murs de pierre brouilla deux cris, faisant hésiter un porteur à mi-rampe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa25",
+      "m": "scene",
+      "title": "Dépoussiérer et aérer les ouvrages logés dans {a} sous le ciel d'automne",
+      "ladder": [
+        "un vieux coffre à livres de maître d'école rural",
+        "les étagères d'anthologies du salon d'un vieux lettré",
+        "les vieilles armoires d'herboristerie d'une clinique",
+        "les salles de xylographies et sutras d'un temple de colline",
+        "les coffres de chartes et vieux actes d'une maison souche",
+        "les rayonnages de classiques confucéens de l'école du comté",
+        "les rayons aux mille volumes gravés sur bois d'une académie",
+        "les rayons d'anciens registres familiaux d'une archive du comté",
+        "les fonds aux dix mille ouvrages de la bibliothèque de Sungkyunkwan",
+        "le pavillon des annales royales du bureau d'histoire d'État"
+      ],
+      "scene": {
+        "setup": "Le ciel limpide d'automne ouvre grand {a} après les pluies d'été pour aérer sur les estrades de la cour les volumes humides menacés par les vers. Le vieux papier cassant se déchire vite si on le rudoie ou le dérange.",
+        "opts": [
+          {
+            "t": "Épousseter dos et feuillets avec un doux plumeau avant de les exposer à la brise à l'ombre",
+            "stat": "cra",
+            "ok": "L'odeur de moisi s'envola sans déchirer une seule page fragile, valant les éloges des lettrés.",
+            "ko": "Tourner trop vite une mince page intérieure plia un coin, qu'il fallut lisser au plioir de bambou."
+          },
+          {
+            "t": "Noter cases et tomes sur des fiches de bois pour replacer des centaines de livres sans aucune erreur",
+            "stat": "int",
+            "ok": "L'inventaire du soir concordait à la lettre avec le catalogue, inspirant le respect comme un aide instruit.",
+            "ko": "Deux tomes supérieur et inférieur inversés côte à côte furent vite intervertis au contrôle final."
+          },
+          {
+            "t": "Glisser des sachets d'herbes répulsives entre les tomes tout en suivant poliment les consignes du surveillant",
+            "stat": "cha",
+            "ok": "Des manières soigneuses et zélées charmèrent l'ancien, qui promit la priorité pour l'automne prochain.",
+            "ko": "L'odeur piquante d'un sachet d'herbes provoqua un éternuement étouffé de justesse dans la manche."
+          }
+        ]
+      }
+    }
+  ]
+}

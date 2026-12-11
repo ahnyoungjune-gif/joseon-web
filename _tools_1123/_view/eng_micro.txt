@@ -1,0 +1,12 @@
+// nation.js 일부 포팅 — 희망·공포 명성, 「법꾸라지 멸절 연구회」(나라 재정 10%), 「수호자 유비쿼터스」(나라 재정 50%), 두 기술 켜기·끄기
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace JMain.Eng
+{
+    public static class NATION
+    {
+        public static readonly (string id, string n, string d)[] TOGGLES = {
+            ("n_lawbane", "법꾸라지 멸절 연구회", "매달 나라 재정의 10% · 질서 80 아래로 안 떨어짐 · 악인 처단"),
+            ("n_gua

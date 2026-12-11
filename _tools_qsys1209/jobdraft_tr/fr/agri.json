@@ -1,0 +1,1018 @@
+{
+  "job": "agri",
+  "name": "Agronome",
+  "chapters": [
+    "Copiste de manuel agricole rural",
+    "Apprenti du potager d'essai",
+    "Évaluateur de semences du village",
+    "Chercheur en sols ruraux",
+    "Instructeur agricole du canton",
+    "Conseiller agricole invité du magistrat",
+    "Directeur des champs d'essai provinciaux",
+    "Rédacteur du grand traité d'agronomie",
+    "Officier des méthodes du champ royal",
+    "Grand maître agronome des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "ag01",
+      "m": "scene",
+      "title": "Tri du riz de semence en saumure à {a}",
+      "ladder": [
+        "une cabane de rizière en terrasses",
+        "la véranda en terre d'un métayer outre-ruisseau",
+        "la remise à semences du bas-village",
+        "une ferme rizicole de la plaine d'Icheon",
+        "la ferme de semences d'élite de Yeoju",
+        "la maisonnée modèle de la plaine de Jeonju",
+        "la réserve à grains de la garnison de Suwon",
+        "l'exploitation de grain militaire du Trésor",
+        "la réserve est de l'Autel du Labour royal",
+        "l'institution centrale des rizières sacrées"
+      ],
+      "scene": {
+        "setup": "Avant les semailles de printemps à {a}, les jarres ouvertes révèlent des cosses vides mêlées à des grains verts. Il faut doser la saumure avec précision pour faire flotter la balle légère et garder les grains charnus les plus vigoureux.",
+        "opts": [
+          {
+            "t": "Saler l'eau jusqu'à ce qu'un œuf frais affleure de la taille d'une sapèque, puis recueillir et rincer seuls les grains coulés au fond",
+            "stat": "int",
+            "ok": "En ne gardant que les grains denses et choisis, chaque pépinière s'est couverte de pousses vertes et drues.",
+            "ko": "Un rinçage à l'eau douce trop hâtif a laissé un peu de sel sur les glumes, ralentissant légèrement la germination."
+          },
+          {
+            "t": "Écumer vite chaque cosse flottante et graine de panic avec un fin panier en bambou et un râteau",
+            "stat": "cra",
+            "ok": "Écarter tôt les graines d'herbes folles a réduit de moitié le désherbage estival et unifié la pousse.",
+            "ko": "Un brassage trop vif a fait remonter les bons grains lourds, imposant un second écumage."
+          },
+          {
+            "t": "Expliquer calmement aux paysans avares de sel précieux comment un grain charnu double la récolte d'automne",
+            "stat": "spe",
+            "ok": "Convaincus, les voisins ont apporté leurs propres jarres, répandant le tri en saumure dans tout le canton.",
+            "ko": "Quelques foyers économes ont trempé leurs grains dans l'eau claire, ne cédant qu'à la vue des semis clairsemés."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag02",
+      "m": "scene",
+      "title": "Guider le repiquage du riz à {a}",
+      "ladder": [
+        "une petite rizière sous le moulin à eau",
+        "la rizière haute du Creux des Zelkovas",
+        "l'atelier agricole neuf de la plaine de Gimhae",
+        "la bourgade rizicole irriguée de Miryang",
+        "une grande rizière de Naju sur le Yeongsangang",
+        "la plaine basse sous Gonggeomji à Sangju",
+        "la zone irriguée de Byeokgolje à Gimje",
+        "l'école des rizières modèles du Gyeonggi",
+        "l'exploitation de riz tributaire du Trésor royal",
+        "la Rizière sacrée de l'Ouest de la Couronne"
+      ],
+      "scene": {
+        "setup": "Les plants de pépinière sont prêts au repiquage au lieu du semis à la volée à {a}, mais un écartement irrégulier bloque le vent et le soleil. Il faut tracer des rangs réguliers pour faciliter le sarclage et grossir les épis d'automne.",
+        "opts": [
+          {
+            "t": "Tendre un cordeau bien raide à nœuds rouges réguliers afin que chacun repique à distance égale",
+            "stat": "cra",
+            "ok": "Les rangs droits en damier ont laissé circuler la brise et rendu le binage à la houe tout simple.",
+            "ko": "La corde de chanvre détendue par l'eau a faussé les rangs de l'après-midi avant d'être remplacée par du kudzu tressé."
+          },
+          {
+            "t": "Adapter le nombre de tiges par touffe à la richesse du sol selon les traités agricoles de Joseon",
+            "stat": "int",
+            "ok": "Parcelles riches comme pauvres ont tallé à parts égales, pliant sous le poids des épis dorés à l'automne.",
+            "ko": "Repiquer trop serré dans la vase riche a fait filer le feuillage, exigeant d'éclaircir les pousses stériles à mi-saison."
+          },
+          {
+            "t": "Entraîner les repiqueurs peu habitués au cordeau par un chant vif pour accorder leur cadence",
+            "stat": "cha",
+            "ok": "Se baissant et plantant à l'unisson sur l'air chanté, ils ont verdi la vaste plaine avant le crépuscule.",
+            "ko": "Quelques ouvriers pressés en tête ont devancé le rythme et emmêlé le cordeau, forçant une pause pour réaligner."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag03",
+      "m": "scene",
+      "title": "Mûrir les tas de compost à {a}",
+      "ladder": [
+        "une cour à herbes derrière le mur de terre",
+        "la parcelle près du hangar à cendres",
+        "l'aire à compost commune de Cheongju",
+        "une ferme d'étude des sols près d'Anseong",
+        "la fosse à compost du domaine de Jincheon",
+        "la réserve d'engrais de la garnison de Chungju",
+        "la station provinciale des sols du Hwanghae",
+        "l'atelier de terreau riche du Verger royal",
+        "l'office de fertilité des Champs sacrés",
+        "l'école du compost modèle des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "À {a}, les tas d'herbes et de fumier empestent à cru sans se décomposer à cœur, tandis que la pluie lessive les sucs riches. Épandre un fumier vert brûle les racines ; il faut obtenir une fermentation chaude.",
+        "opts": [
+          {
+            "t": "Enfoncer une tige au cœur pour jauger la chaleur et alterner cendre de foyer et chaux pour corriger l'acidité",
+            "stat": "int",
+            "ok": "Une vapeur blanche s'est élevée sans relâche, changeant le tas en terreau noir et friable sans mauvaise odeur.",
+            "ko": "Ajouter trop de cendre d'un coup a chassé les vapeurs azotées, obligeant à rajouter de l'herbe coupée."
+          },
+          {
+            "t": "Retourner tout le tas à la fourche de fer pour l'aérer à cœur et le couvrir d'un chapeau de chaume",
+            "stat": "str",
+            "ok": "L'air frais a ranimé la chaleur interne, tuant les œufs d'insectes et fondant les tiges dures en humus noir.",
+            "ko": "Faute d'assez de pierres pour lester le chaume, les rafales nocturnes l'ont soulevé et trempé le sommet."
+          },
+          {
+            "t": "Déplacer la fosse sur un versant ensoleillé et drainé, et enfouir une jarre en contrebas pour capter le purin",
+            "stat": "tac",
+            "ok": "Pas une goutte nutritive n'a été perdue, offrant un engrais liquide qui a ranimé les parcelles sèches.",
+            "ko": "Le bord de la jarre trop bas a laissé entrer la boue d'orage avant qu'un rebord d'argile ne la protège."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag04",
+      "m": "scene",
+      "title": "Semer des fèves en relais de l'orge à {a}",
+      "ladder": [
+        "une parcelle caillouteuse sous la colline",
+        "la terre en trois bandes près du puits",
+        "une ferme d'assolement sur coteau à Yesan",
+        "la plaine côtière à double récolte de Seocheon",
+        "la parcelle d'essai en terre rouge de Gochang",
+        "la station multiculture du sud de Haenam",
+        "l'exploitation modèle d'assolement du Jeolla",
+        "la zone d'assolement militaire de Suwon Hwaseong",
+        "l'exploitation mixte de secours du Bureau du Tribut",
+        "l'institut central des systèmes de culture"
+      ],
+      "scene": {
+        "setup": "Semer sans cesse la même céréale à {a} a épuisé la terre, donnant de maigres épis étouffés par les mauvaises herbes. Dès les chaumes du début d'été, des légumineuses à nodosités doivent suivre pour revigorer le sol.",
+        "opts": [
+          {
+            "t": "Appliquer l'assolement classique en poquetant soja et haricots azuki près des tiges coupées pour nourrir la terre",
+            "stat": "int",
+            "ok": "De riches nodosités ont abondé aux racines, rendant à la terre épuisée sa teinte sombre et sa fertilité.",
+            "ko": "Serrer les azukis sur un billon nord ombragé a fait filer et verser les tiges, imposant un éclaircissage."
+          },
+          {
+            "t": "Griffer de légers sillons entre les chaumes sitôt la moisson faite, avant que l'humidité du sous-sol ne fuie",
+            "stat": "tac",
+            "ok": "Puisant l'humidité retenue, de vigoureux cotylédons ont jailli vite et bravé le temps sec.",
+            "ko": "Éviter le labour complet a laissé lever la digitaire cachée, hâtant le premier tour de houe."
+          },
+          {
+            "t": "Comparer les cours d'automne du soja à sauce et du haricot mungo pour associer la variété la plus rentable",
+            "stat": "biz",
+            "ok": "La fertilité retrouvée a rejoint la forte demande d'automne, récompensant doublement les foyers.",
+            "ko": "Semer deux variétés mûrissant le même jour a surchargé les bras au moment du battage d'automne."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag05",
+      "m": "scene",
+      "title": "Resemer du sarrasin après sécheresse à {a}",
+      "ladder": [
+        "une rizière pluviale sur la crête",
+        "la terre aride au bout de la vallée",
+        "la bourgade anti-sécheresse d'Uiseong",
+        "la région vallonnée et aride de Yeongcheon",
+        "la zone de secours en terre pauvre de Gyeongju",
+        "l'exploitation provinciale de famine du Gyeongsang",
+        "l'aire d'essai anti-sécheresse du Chungcheong ouest",
+        "la ferme antifamine du Bureau des Secours",
+        "l'exploitation de secours sécheresse du Trésor",
+        "l'office central de réensemencement des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Aucune pluie n'est tombée sur {a}, craquelant la boue en écaille de tortue bien après la fin du repiquage. Plutôt que de livrer ces terres nues à la famine, il faut y semer du millet et du sarrasin hâtifs et rustiques.",
+        "opts": [
+          {
+            "t": "Choisir des graines de millet et sarrasin résistantes à la sécheresse et semer à l'aube dans la rosée",
+            "stat": "int",
+            "ok": "Humectées par la rosée, les graines ont levé d'un bloc, donnant fleurs blanches et grains pleins avant le gel.",
+            "ko": "Les bandes semées sous le soleil brûlant de midi ont cuit en surface, obligeant à ressemer les manques."
+          },
+          {
+            "t": "Briser finement les mottes durcies à la pioche-houe de fer et pailler de terre fine pour retenir l'eau",
+            "stat": "str",
+            "ok": "Abritées sous ce fin paillis de terre, les pousses vertes ont tenu bon sans une goutte de pluie.",
+            "ko": "Les bordures trop peu binées se sont refendues au vent sec jusqu'à ce qu'on les tasse au pied."
+          },
+          {
+            "t": "Rallier les paysans abattus scrutant le ciel vide afin d'assurer ensemble le grain d'hiver",
+            "stat": "cha",
+            "ok": "Ragaillardis, les villageois ont repris la houe et recouvert la plaine fendillée de vagues vertes.",
+            "ko": "Quelques entêtés attendant en vain la pluie tardive ont raté le coche et reçu des graines en partage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag06",
+      "m": "scene",
+      "title": "Conserver les patates douces en caveau à {a}",
+      "ladder": [
+        "une fosse ensoleillée sous la véranda",
+        "une cave creusée derrière le mur de chaume",
+        "une ferme de semences antifamine à Dongnae-Yeongdo",
+        "la cave à tubercules côtière de Geoje",
+        "la bourgade de secours du mont Mandeoksan à Gangjin",
+        "la fosse d'hivernage de tubercules de Wando",
+        "la réserve de tubercules du Jeolla oriental",
+        "l'entrepôt d'hivernage nord du Gyeonggi",
+        "la réserve centrale de tubercules des Secours",
+        "l'entrepôt des semences antifamine des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Les tubercules de semence pour les boutures du printemps doivent être rentrés à {a}, où le moindre gel hivernal pourrit le cœur en noir. Mais tout calfeutrer retient humidité et moisissure : il faut un juste équilibre.",
+        "opts": [
+          {
+            "t": "Choisir un terrain haut hors nappe et alterner balles de riz et sable sec pour garder une tiédeur stable",
+            "stat": "int",
+            "ok": "Pas un tubercule n'a gelé ni ramolli de l'hiver, donnant au printemps de beaux bourgeons pourpres.",
+            "ko": "Un reste d'humidité dans le sable a fait naître du duvet blanc au fond, imposant un tri soigneux."
+          },
+          {
+            "t": "Poudrer les éraflures de cendre de foyer pour cicatriser la peau et planter un bambou creux incliné en évent",
+            "stat": "cra",
+            "ok": "Aucune pourriture n'a pris et l'air sec du caveau a préservé plus de neuf tubercules sur dix.",
+            "ko": "L'évent en bambou laissé ouvert a attiré les mulots jusqu'à ce qu'un treillis de bambou tressé les bloque."
+          },
+          {
+            "t": "Fixer des tours de garde et des règles strictes pour déboucher ou boucher la paille entre nuits glaciales et midis doux",
+            "stat": "tac",
+            "ok": "Un réglage rigoureux des évents a suivi chaque vague de froid, protégeant les tubercules du sud contre le gel nordique.",
+            "ko": "Un veilleur a oublié un bouchon de paille ouvert le soir, forçant l'usage de braseros chauds contre le gel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag07",
+      "m": "scene",
+      "title": "Réchauffer l'eau des rizières : {a}",
+      "ladder": [
+        "la terrasse haute sous le Val Source-Froide",
+        "une rizière froide près de la gorge",
+        "les rizières de source alpine à Bonghwa",
+        "les rizières du plateau de Pyeongchang",
+        "les terrasses du piémont de Gucheondong à Muju",
+        "la ferme du haut val de Naerincheon à Inje",
+        "le champ d'essai hydraulique alpin du Gangwon",
+        "la rizière-test nordique du Hamgyeong du Sud",
+        "la zone antigel du Bureau de l'Irrigation",
+        "le Centre du riz des hauts plateaux nordiques"
+      ],
+      "scene": {
+        "setup": "Une source glacée jaillit droit dans {a}, bloquant la pousse du riz même en plein été et empêchant les épis de mûrir. Il faut dévier les canaux pour tiédir l'eau au soleil avant l'entrée.",
+        "opts": [
+          {
+            "t": "Creuser un fossé large, peu profond et sinueux hors de la digue haute pour tiédir le courant lent au soleil",
+            "stat": "tac",
+            "ok": "Les méandres au soleil ont assez réchauffé l'eau pour dorer les épis jusqu'au bord de la prise d'eau.",
+            "ko": "Les digues basses des virages ont débordé après la pluie, exigeant des renforts en pierre et en gazon."
+          },
+          {
+            "t": "Creuser un bassin peu profond au soleil, pavé de pierres noires plates, pour couper le froid d'abord",
+            "stat": "str",
+            "ok": "Les pierres noires chauffées au soleil ont tiédi l'eau, faisant jaillir des tiges de riz robustes et drues.",
+            "ko": "Des fissures au fond du bassin ont fait baisser le niveau jusqu'à ce que l'argile damée colmate les fuites."
+          },
+          {
+            "t": "Planter du riz précoce rustique et du millet en tampon à l'entrée, et le riz principal plus loin au chaud",
+            "stat": "int",
+            "ok": "Adapter chaque variété à la température de l'eau a assuré une belle récolte jusque dans les moindres recoins.",
+            "ko": "Le millet tampon a épié trop tôt et a dû être fauché vite avant de semer ses graines dans le riz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag08",
+      "m": "scene",
+      "title": "Pulvérisation de cendre végétale : {a}",
+      "ladder": [
+        "un carré de choux clos en arrière-cour",
+        "un potager de concombres au bord du ruisseau",
+        "un maraîchage hors les murs de Gaeseong",
+        "les champs de légumes verts de Wangsimni à Hanyang",
+        "le jardin tributaire du fleuve à Ttukseom",
+        "le potager royal des fours à Gwangju",
+        "la station maraîchère du Bureau royal des légumes",
+        "le conservatoire phytosanitaire des Vergers royaux",
+        "les parcelles tributaires du Palais intérieur",
+        "le sanctuaire de légumes purs de la Table royale"
+      ],
+      "scene": {
+        "setup": "Sous la chaleur estivale sur {a}, pucerons, cicadelles et chenilles vertes sucent la sève des tiges. Il faut préparer un traitement végétal naturel pour chasser les ravageurs sans brûler les jeunes feuilles.",
+        "opts": [
+          {
+            "t": "Faire mijoter racine de sophora, armoise et lessive de cendre filtrée selon le traité agricole, puis refroidir",
+            "stat": "int",
+            "ok": "Pas une feuille brûlée tandis que les pucerons tombaient en masse, rendant au feuillage son éclat émeraude.",
+            "ko": "Une décoction un peu trop concentrée a jauni les jeunes pousses jusqu'au rinçage à l'eau claire."
+          },
+          {
+            "t": "Percer de fins trous dans un tube de bambou pour brumiser uniformément le revers des feuilles",
+            "stat": "cra",
+            "ok": "Atteindre les œufs et larves cachés sous les feuilles ombragées a offert un effet radical avec peu de décoction.",
+            "ko": "Omettre le filtrage sur chanvre fin a bouché les trous de lie, obligeant à déboucher avec des aiguilles de pin."
+          },
+          {
+            "t": "Pulvériser sous le vent après la rosée, en épargnant les bordures herbeuses où chassent araignées et mantes",
+            "stat": "tac",
+            "ok": "Les insectes prédateurs épargnés ont dévoré les retardataires, évitant tout retour de nuisibles jusqu'à la récolte.",
+            "ko": "Une saute de vent a rabattu la brume âcre sur l'équipe, forçant chacun à changer de côté dans le sillon."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag09",
+      "m": "scene",
+      "title": "Amender le sol sableux d'argile rouge : {a}",
+      "ladder": [
+        "une terre maigre et graveleuse de berge",
+        "une rizière sableuse ravagée par les crues",
+        "les terres arides du bas fleuve Nakdong",
+        "les défrichements secs du bac du Geumgang",
+        "le village d'amendement fluvial de Yeoju",
+        "la ferme de remise en culture de Pyeongtaek",
+        "le district d'amendement du Chungcheong",
+        "les nouveaux champs militaires du Gyunyeokcheong",
+        "la parcelle de restauration du Trésor royal",
+        "le Quartier général national des sols"
+      ],
+      "scene": {
+        "setup": "L'eau et l'engrais versés sur {a} fuient aussitôt comme d'une jarre percée, laissant les plants chétifs et secs. Il faut charrier et labourer ensemble de l'argile rouge collante et du limon d'étang.",
+        "opts": [
+          {
+            "t": "Presser la terre en main pour estimer le sable et calculer les charretées exactes d'argile par parcelle",
+            "stat": "int",
+            "ok": "Drainage et rétention d'eau se sont équilibrés, changeant le sable stérile en terre fertile aux racines profondes.",
+            "ko": "Un excès d'argile dans un coin a durci en croûte après la pluie jusqu'à ce que du compost l'assouplisse."
+          },
+          {
+            "t": "Extraire la vase noire d'un étang vidé, la charrier et l'enfouir profondément dans le sable",
+            "stat": "str",
+            "ok": "L'humus d'algues pourries s'est mêlé à la terre, fonçant les feuilles en vert profond sans fumure de fond.",
+            "ko": "Enfouir la vase encore humide a formé des mottes, exigeant deux passages de herse supplémentaires."
+          },
+          {
+            "t": "Convaincre les foyers hésitants d'unir leurs chars à bœufs en entraide hivernale pour le charroi de terre",
+            "stat": "cha",
+            "ok": "Des files de chars à bœufs ont œuvré ensemble, bonifiant de vastes étendues qu'aucune famille n'aurait pu traiter seule.",
+            "ko": "Les querelles de priorité entre propriétaires proches et lointains ont été réglées par tirage au sort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag10",
+      "m": "scene",
+      "title": "Comparer les récoltes de riz hâtif : {a}",
+      "ladder": [
+        "une petite rizière alpine à l'ombre au nord",
+        "les champs de crête au gel précoce",
+        "une ferme d'essai de riz hâtif à Cheorwon",
+        "la parcelle de semences hâtives de Chuncheon",
+        "le hameau antigel des monts de Wonju",
+        "le dépôt fluvial de variétés hâtives à Yeongwol",
+        "la rizière modèle de riz hâtif du Pyeongan",
+        "la station semencière froide du Hamgyeong",
+        "la ferme de riz nouveau du Bureau des Rites",
+        "le Centre du riz d'offrande de Chuseok du Jongmyo"
+      ],
+      "scene": {
+        "setup": "Des vents d'automne glacés balaient tôt {a}, gelant les variétés tardives avant que les grains ne gonflent. Il faut moissonner les souches hâtives à dates échelonnées pour comparer rendement au décorticage et saveur.",
+        "opts": [
+          {
+            "t": "Noter le jaunissement des panicules et la dureté des grains par date pour trouver le pic de rendement avant le gel",
+            "stat": "int",
+            "ok": "Viser la maturité dorée aux neuf dixièmes a évité le gel tout en maximisant le poids du grain.",
+            "ko": "Les parcelles coupées trop vertes se sont brisées au pilage, repoussant la date officielle de coupe."
+          },
+          {
+            "t": "Lier les gerbes à part avec étiquettes, sécher au propre et piler au mortier pour peser les brisures",
+            "stat": "cra",
+            "ok": "Sans aucun mélange de grains, le relevé précis a fixé d'emblée la semence phare du printemps suivant.",
+            "ko": "Des moineaux ont pillé un lot en train de sécher, exigeant des filets et un recalcul précis des poids."
+          },
+          {
+            "t": "Mesurer le riz blanc décortiqué devant les anciens attachés aux variétés tardives à longue paille",
+            "stat": "spe",
+            "ok": "Voir les sacs déborder de riz nouveau brillant a convaincu les vieux laboureurs de réclamer des semences.",
+            "ko": "Des plaintes sur la paille courte peu adaptée au chaume ont fait garder une rizière annexe en riz tardif."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag11",
+      "m": "scene",
+      "title": "Écimer les tiges de coton : {a}",
+      "ladder": [
+        "un carré ensoleillé devant le mur de pierre",
+        "le jardin à filer d'une future mariée",
+        "le domaine cotonnier historique de Danseong",
+        "la cotonneraie du fleuve Namgang à Jinju",
+        "le village cotonnier côtier de Goheung",
+        "le champ-école de coton de Giran à Andong",
+        "le champ modèle de toile militaire du Gyeongsang ouest",
+        "la cotonneraie du Bureau des Tissus royaux",
+        "le domaine cotonnier du Bureau des Costumes royaux",
+        "la Station centrale du coton des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Un sol trop riche dans {a} fait filer les tiges et feuilles de coton tandis que les fleurs tombent sans former de capsules. Il faut pincer la cime et les gourmands à temps pour nourrir les capsules.",
+        "opts": [
+          {
+            "t": "Évaluer la hauteur aux termes solaires d'été et fixer les nœuds à tailler pour diriger la sève vers les fruits",
+            "stat": "int",
+            "ok": "La pousse folle s'est figée aussitôt et les rameaux ont plié sous des capsules gonflées d'un coton blanc neige.",
+            "ko": "Pincer juste après l'averse a fait surgir de nouveaux rejets bas, obligeant à repasser une seconde fois."
+          },
+          {
+            "t": "Tordre net les jeunes pousses aux doigts sous le soleil sec de midi pour cicatriser la plaie aussitôt",
+            "stat": "cra",
+            "ok": "Les coupes séchées au soleil ont évité toute maladie tandis que les tiges épaississaient fermement.",
+            "ko": "Pincer quelques rangs encore humides de rosée a laissé des plaies suintantes traitées à la cendre sèche."
+          },
+          {
+            "t": "Écimer d'abord un seul rang témoin pour convaincre les tisserandes horrifiées de voir couper des tiges saines",
+            "stat": "cha",
+            "ok": "En voyant les capsules doubler de taille sur le rang témoin, les villageoises ont taillé tout avec ardeur.",
+            "ko": "Écimer sans prévenir a fâché un propriétaire avant qu'une explication posée n'apaise les esprits."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag12",
+      "m": "scene",
+      "title": "Essai de labour profond tardif : {a}",
+      "ladder": [
+        "un champ sec en pente déjà moissonné",
+        "une vieille friche caillouteuse près de l'autel",
+        "la ferme de labour d'automne des monts de Goesan",
+        "le village d'étude des terres rouges de Boeun",
+        "les grands domaines de la plaine du Nakdong à Sangju",
+        "le secteur militaire du Daedonggang à Pyongyang",
+        "le champ d'essai antiparasitaire du Hwanghae est",
+        "le terrain d'essai des charrues du magistrat de Suwon",
+        "le champ de répétition de l'Autel du Labour royal",
+        "le Champ étalon du Bureau central d'Agriculture"
+      ],
+      "scene": {
+        "setup": "La terre tassée après récolte dans {a} abrite pyrales et vers blancs sous le chaume avant l'hiver. Un labour profond avant le gel expose ces ravageurs au froid et aux oiseaux tout en ameublissant les mottes.",
+        "opts": [
+          {
+            "t": "Enfoncer un soc lourd pour retourner le sous-sol tassé, les vers blancs et les racines vers le ciel",
+            "stat": "str",
+            "ok": "Oiseaux et gel mordant ont décimé les vers exposés, réduisant de plus de moitié les dégâts la saison suivante.",
+            "ko": "Heurter un bloc enfoui a ébréché la pointe du soc en fer, obligeant un passage à la forge."
+          },
+          {
+            "t": "Laisser les mottes retournées brutes pour que neige et gel s'y infiltrent, les gonflent et les brisent",
+            "stat": "int",
+            "ok": "Les cycles de gel et dégel hivernaux ont réduit les mottes dures en un terreau meuble et fin au printemps.",
+            "ko": "Tracer les sillons droit dans la pente a laissé la fonte des neiges lessiver la fine terre de surface."
+          },
+          {
+            "t": "Régler l'angle de l'âge et les traits du joug selon le sol pour garder une profondeur égale sans trop tirer",
+            "stat": "cra",
+            "ok": "La glisse nette sous terre a ménagé le bœuf tout en traçant des sillons d'une profondeur tirée au cordeau.",
+            "ko": "Un angle trop raide a bloqué le soc au fond jusqu'à ce qu'on relâche les traits d'un cran."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag13",
+      "m": "scene",
+      "title": "Creuser des sillons de drainage hauts : {a}",
+      "ladder": [
+        "un potager bas sous le puits",
+        "un champ de haricots humide près du ruisseau",
+        "une ferme de terres basses à Nonsan",
+        "le village de drainage de la plaine d'Iksan",
+        "la ferme semencière du Baekmagang à Buyeo",
+        "la station d'assainissement du Hangang à Gimpo",
+        "les parcelles modèles anti-crues du Gyeonggi occidental",
+        "le secteur potager drainé du Bureau des Légumes",
+        "les champs spéciaux anti-orages du Trésor royal",
+        "le champ d'essai central de drainage des basses terres"
+      ],
+      "scene": {
+        "setup": "Sur les terres basses de {a}, la pluie stagne dans les sillons à chaque orage, asphyxiant les racines et propageant la pourriture molle. Avant la mousson, il faut rehausser les buttes et dégager des rigoles vers le ruisseau.",
+        "opts": [
+          {
+            "t": "Mesurer la pente exacte avec un niveau à bol d'eau afin que l'averse file droit vers les fossés périphériques",
+            "stat": "tac",
+            "ok": "Les trombes d'eau se sont écoulées net, permettant à chaque plant de passer la mousson sans pourriture des racines.",
+            "ko": "Le seuil de sortie, posé un peu plus bas que la crue du ruisseau, a exigé l'ajout d'une planche anti-reflux."
+          },
+          {
+            "t": "Creuser les sillons jusqu'aux genoux à la bêche à cordes et à la houe, puis tasser ferme les flancs des buttes",
+            "stat": "str",
+            "ok": "Sur ces billons solides comme des remparts, les racines ont respiré au sec et donné des tiges vigoureuses.",
+            "ko": "Les parois sableuses mal tassées se sont affaissées sous l'averse avant d'être fixées par des plaques de gazon."
+          },
+          {
+            "t": "Planter le taro tolérant l'eau dans les rangs bas humides et placer piments et sésame sur les hautes planches bien drainées",
+            "stat": "int",
+            "ok": "Adapter chaque culture au relief a offert de riches récoltes sur toute la parcelle, sans rien gaspiller.",
+            "ko": "Les larges feuilles de taro faisaient de l'ombre aux plants voisins, imposant d'élargir le sentier entre les rangs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag14",
+      "m": "scene",
+      "title": "Réglage des stores d'ombrage du ginseng à {a}",
+      "ladder": [
+        "le carré secret d'un chercheur d'herbes en montagne",
+        "une petite pépinière près du bois de chênes",
+        "un clos de ginseng à Gaeseong, au mont Songaksan",
+        "la ferme de racines médicinales du Jinaksan à Geumsan",
+        "le village producteur de ginseng de Punggi, mont Sobaeksan",
+        "les planches d'essai de ginseng du Goryeosan à Ganghwa",
+        "le jardin de ginseng du tribut de Ganggye en Pyeongan",
+        "les cultures d'herbes en régie du Dispensaire public",
+        "le jardin de ginseng rouge de la Clinique royale",
+        "le sanctuaire des racines médicinales de la Forêt royale"
+      ],
+      "scene": {
+        "setup": "À {a}, le soleil ardent de midi et les fuites du toit brûlent les feuilles de ginseng et tachent les racines de rouille. Il faut ajuster les stores et l'humus forestier pour offrir brise fraîche et lumière tamisée.",
+        "opts": [
+          {
+            "t": "Orienter les planches au nord-est et régler les poteaux pour ne laisser entrer que les doux rayons du matin",
+            "stat": "int",
+            "ok": "L'ardeur de midi a épargné les planches tandis qu'une brise fraîche gardait les feuilles vert foncé et les racines fermes comme le jade.",
+            "ko": "Des poteaux arrière trop bas freinaient l'air, obligeant à relever un peu le pan arrière les après-midis chauds."
+          },
+          {
+            "t": "Superposer des stores serrés d'eulalie et de paille afin que les averses glissent dans les sillons loin des buttes",
+            "stat": "cra",
+            "ok": "La terre restée sèche même sous la mousson a chassé totalement la rouille des racines et la pourriture.",
+            "ko": "Deux stores du haut mal noués claquaient sous les rafales avant d'être arrimés solidement au lierre de kudzu."
+          },
+          {
+            "t": "Pailler les planches avec du terreau de feuilles de chêne bien mûr pour enrichir l'arôme et densifier la chair",
+            "stat": "biz",
+            "ok": "Leur parfum de ginseng sauvage et leur densité ont reçu la plus haute note aux marchés d'herbes et à la Clinique royale.",
+            "ko": "Des feuilles fraîches à peine décomposées ont provoqué un échauffement, imposant un remplacement rapide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag15",
+      "m": "scene",
+      "title": "Greffage de rameaux fruitiers à {a}",
+      "ladder": [
+        "un vieux poirier sauvage dans une cour de chaumière",
+        "un vieux plaqueminier derrière l'école du village",
+        "le verger de Geumcheon à Naju",
+        "la plantation de kakis séchés de Namjang à Sangju",
+        "la jujuberaie du mont Songnisan à Boeun",
+        "le bois fruitier du tribut du district d'Anbyeon",
+        "le verger de sélection de poires de Bongsan à Hwangju",
+        "le verger rituel du Bureau des Offrandes",
+        "le jardin des fruits de la Table royale du Verger royal",
+        "le verger d'élite du Jardin arrière du Palais"
+      ],
+      "scene": {
+        "setup": "À {a}, des arbres sauvages aux racines robustes occupent la place pour ne donner que de petits fruits âpres. À la montée de sève printanière, il faut greffer des rameaux sucrés écorce contre écorce pour souder le cambium.",
+        "opts": [
+          {
+            "t": "Tailler d'un coup net des biseaux lisses exposant le cambium vert et ligaturer avec de l'écorce de chanvre",
+            "stat": "cra",
+            "ok": "Les entailles ont cicatrisé d'un bloc, faisant jaillir de vigoureuses pousses vertes sur neuf arbres sur dix.",
+            "ko": "Plusieurs coupes reprises ont rendu le bois rugueux et séché la sève, obligeant à poser de nouveaux greffons."
+          },
+          {
+            "t": "Conserver les jeunes greffons dormants et charnus dans du sable frais et humide pour greffer juste au réveil de la sève",
+            "stat": "int",
+            "ok": "Les greffons dormants ont rejoint des porte-greffes gorgés de sève au moment idéal, assurant une reprise rapide.",
+            "ko": "Des fagots enfouis au soleil ont bourgeonné trop tôt, imposant de prendre la réserve du sable en cave fraîche."
+          },
+          {
+            "t": "Enduire les greffes d'argile pétrie et de cire d'abeille contre le vent sec et attacher ferme des attelles de bambou",
+            "stat": "tac",
+            "ok": "Les soudures ont tenu bon face aux giboulées de printemps, donnant des arbres chargés de beaux fruits.",
+            "ko": "Des gourmands sauvages laissés sous la greffe ont brièvement freiné la croissance du greffon."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag16",
+      "m": "scene",
+      "title": "Enfouissement d'engrais verts à {a}",
+      "ladder": [
+        "un essart aride à flanc de colline",
+        "une rizière isolée inaccessible aux hottes",
+        "la rizière d'essai à astragale de la plaine de Jangheung",
+        "le village de rizières en terrasses de Boseong",
+        "une ferme d'engrais verts en montagne à Hapcheon",
+        "les champs régénérés au pied du mont Jirisan à Namwon",
+        "les rizières d'essai sans fumier du Jeolla occidental",
+        "les champs de garnison éloignés de l'Intendance militaire",
+        "les parcelles de fertilité de l'Autel du Labour royal",
+        "l'Institut de fertilité naturelle des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Les cols escarpés loin des maisons rendent presque impossible le transport de lourd fumier jusqu'à {a}. Il faut enfouir sur place l'astragale et les légumineuses en fleurs pour nourrir la terre.",
+        "opts": [
+          {
+            "t": "Enfouir les tiges en pleine floraison quand elles sont tendres et inonder assez tôt pour qu'elles pourrissent à point",
+            "stat": "int",
+            "ok": "Les tiges ont fondu dans la boue noire avant le repiquage, donnant un riz dru sans une seule hotte de fumier.",
+            "ko": "Les parcelles enfouies trop tard ont dégagé du gaz de marais, exigeant un drainage intermittent pour rafraîchir les racines."
+          },
+          {
+            "t": "Faucher d'abord les hautes tiges à la faucille, puis labourer profond et tasser afin qu'aucun brin ne flotte",
+            "stat": "str",
+            "ok": "Chaque tige est restée enfouie dans la boue, rendant le fond de rizière souple et riche comme un tapis de mousse.",
+            "ko": "Labourer sans faucher a enroulé les lianes autour de l'araire, obligeant à démêler le tout à la sueur du front."
+          },
+          {
+            "t": "Prouver par le poids du grain d'automne aux sceptiques pourquoi enfouir ce beau fourrage au lieu d'en nourrir le bétail",
+            "stat": "spe",
+            "ok": "La récolte bondissant de trente pour cent sans corvée de portage, toute la vallée fleurit d'astragale dès le printemps suivant.",
+            "ko": "Un vacher fit paître son bœuf dans un coin avant que de hauts piquets ne bornent clairement la parcelle d'essai."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag17",
+      "m": "scene",
+      "title": "Dessalage des polders côtiers à {a}",
+      "ladder": [
+        "une nouvelle rizière endiguée sur l'estran",
+        "des terres saumâtres près de l'entrée du port",
+        "les terres conquises de Seondupo à Ganghwa",
+        "le poste de nouvelles rizières de la baie de Namyang",
+        "la ferme de garnison de la digue d'Anmyeondo à Taean",
+        "les rizières endiguées de la baie de Julpo à Buan",
+        "la zone poldérisée côtière de Bupyeong à Incheon",
+        "les polders à riz militaire de la préfecture de Ganghwa",
+        "le grand domaine littoral du Bureau de la Péréquation",
+        "le Centre national d'agronomie des polders côtiers"
+      ],
+      "scene": {
+        "setup": "Les digues retiennent la marée à {a}, mais le sel ancien imprègne la vase et roussit les jeunes plants de riz. Il faut rincer à l'eau douce et semer d'abord des plantes tolérantes au sel.",
+        "opts": [
+          {
+            "t": "Retenir l'eau d'orage, herser la vase pour dissoudre le sel et ouvrir en grand les écluses à marée basse",
+            "stat": "tac",
+            "ok": "Plusieurs rinçages à l'eau douce ont chassé l'âcreté du sel, permettant au riz vert de s'enraciner avec vigueur.",
+            "ko": "La vanne fermée un peu tard a laissé refluer un filet d'eau salée, imposant un rinçage supplémentaire."
+          },
+          {
+            "t": "Cultiver d'abord du pied-de-coq et du souchet tolérants au sel pour absorber la saumure avant de passer au riz",
+            "stat": "int",
+            "ok": "Le tressage des nattes de souchet a rapporté bon revenu tout en dessalant le sol pour le riz de l'an prochain.",
+            "ko": "Du riz ordinaire semé trop tôt sur un carré voisin a roussi aux pointes, exigeant du riz rouge tolérant au sel."
+          },
+          {
+            "t": "Creuser de profonds fossés de ceinture et pailler de balles de riz pour empêcher le sel profond de remonter",
+            "stat": "str",
+            "ok": "Même sous un soleil sec, nulle croûte de sel blanc n'est remontée, vainquant le fléau des polders côtiers.",
+            "ko": "Les parois d'argile molle se sont éboulées jusqu'à ce que des claies de branchages et des pieux les retiennent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag18",
+      "m": "scene",
+      "title": "Récolte à point de la ramie à {a}",
+      "ladder": [
+        "le carré d'une tisserande près de la bambouseraie",
+        "une parcelle de fibres ombragée au bord du ru",
+        "une ferme de ramie fine de Sogok-ri à Hansan",
+        "le village de cultures textiles de Biin à Seocheon",
+        "le champ de chanvre textile d'Imha à Andong",
+        "la station de récolte du chanvre de Gyeombaek à Boseong",
+        "la parcelle modèle de toile du tribut du Chungcheong occidental",
+        "la ferme de fibres de l'Intendance royale des Tissus",
+        "le jardin de ramie fine du Bureau des Costumes royaux",
+        "l'Institut étalon des plantes textiles du Tribut royal"
+      ],
+      "scene": {
+        "setup": "Couper la ramie trop tôt à {a} donne un fil fragile qui casse, mais tarder durcit l'écorce pour la toile fine. Il faut saisir le brunissement du pied et le rouissage exact au ruisseau.",
+        "opts": [
+          {
+            "t": "Faucher dès que le bas des tiges brunit et que les feuilles inférieures tombent, au pic de solidité des fibres",
+            "stat": "int",
+            "ok": "Des brins fins comme aile de libellule mais nerveux ont ravi à l'unanimité les maîtresses tisserandes.",
+            "ko": "Des tiges vertes de bordure coupées avec les mûres ont bigarré le fil, imposant un tri par qualité."
+          },
+          {
+            "t": "Lier les tiges par calibre, rouir en eau vive limpide et retirer dès que l'écorce se détache aisément",
+            "stat": "cra",
+            "ok": "L'écorce et la moelle se séparaient d'un geste soyeux, réduisant de moitié le teillage des tisserandes.",
+            "ko": "Un trempage un peu long par temps chaud a ramolli la fibre, obligeant ensuite à sortir les bottes plus tôt."
+          },
+          {
+            "t": "Couvrir en hiver les souches à trois coupes de balles et de compost pour doper la finesse et le rendement printanier",
+            "stat": "biz",
+            "ok": "Aucune souche n'a gelé et les jeunes pousses droites ont jailli ensemble, offrant des rouleaux cotés au plus haut.",
+            "ko": "Le paillis retiré tard a laissé des pousses pâles et courbées qu'il fallut endurcir doucement au soleil."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag19",
+      "m": "scene",
+      "title": "Moisson à point du sésame à {a}",
+      "ladder": [
+        "une bordure de champ caillouteuse en coteau",
+        "des sillons intercalaires entre rangs de soja",
+        "une ferme oléagineuse de Yonggung à Yecheon",
+        "le village de sésame et périlla de Pungsan à Andong",
+        "la ferme semencière oléagineuse de Nammyeon à Hongcheon",
+        "les parcelles oléagineuses de Cheongcheon à Goesan",
+        "le champ modèle d'oléagineux du tribut du Gangwon",
+        "la ferme à graines d'huile des Cuisines royales",
+        "les champs d'huile parfumée du Bureau des Offrandes",
+        "le Centre royal des graines d'huile claire du Tribut"
+      ],
+      "scene": {
+        "setup": "Les fleurs de sésame tombent de bas en haut à {a} : attendre la cime fend les capsules basses et verse les graines au sol. Coupe et séchage debout doivent stopper l'égrenage.",
+        "opts": [
+          {
+            "t": "Couper sans tarder dès que deux ou trois capsules du bas s'entrouvrent en dévoilant des graines bien pleines",
+            "stat": "int",
+            "ok": "Les gousses basses ont tenu bon tandis que le haut mûrissait sur sève au séchage, offrant un rendement maximal en huile.",
+            "ko": "Attendre les gousses vertes du sommet a laissé le vent sec disperser une bonne part des graines du bas."
+          },
+          {
+            "t": "Lier de petites gerbes en faisceaux dressés sur des nattes tressées et battre doucement au bâton en trois passes",
+            "stat": "cra",
+            "ok": "Pas un grain de terre parmi les graines dodues et savoureuses, dont le riche parfum d'huile embaume au loin.",
+            "ko": "Des gerbes trop épaisses retenaient l'humidité au cœur, jusqu'à ce qu'on les délie pour en faire de fins fagots."
+          },
+          {
+            "t": "Dégager l'auvent ventilé de la grange avant les grains d'automne pour rentrer vite les nattes de séchage",
+            "stat": "tac",
+            "ok": "Mettre les nattes à l'abri sous l'auvent dès l'averse a sauvé chaque mesure de graines de la moisissure.",
+            "ko": "Des rafales ont couché quelques gerbes en bordure de cour, forçant à balayer les graines échappées sur la natte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag20",
+      "m": "scene",
+      "title": "Taille des tiges mères de grimpantes : {a}",
+      "ladder": [
+        "une fosse à courges près de la haie de lespédèzes",
+        "le potager d'été derrière la terrasse aux jarres",
+        "une ferme de courges hors les murs de Suwon",
+        "le potager au pied du mont Baebongsan à Yangju",
+        "la ferme maraîchère de la guilde de Haengju à Goyang",
+        "le village des melons hâtifs de Gangdong à Gimhae",
+        "la parcelle d'été du Bureau royal des légumes",
+        "le jardin d'essai de grimpantes du Verger royal",
+        "les couches à melons royales du Palais intérieur",
+        "l'Institut des légumes quatre-saisons de la Cuisine royale"
+      ],
+      "scene": {
+        "setup": "Pour {a}, les tiges rampantes s'emmêlent sur le sol humide, créant une ombre dense et ne donnant que des fleurs mâles tandis que les jeunes fruits pourrissent. Il faut pincer les pointes mères et dresser de solides treillis pour hisser les pousses filles.",
+        "opts": [
+          {
+            "t": "Couper les tiges principales après le cinquième nœud pour stimuler les pousses filles et petites-filles fertiles",
+            "stat": "int",
+            "ok": "Les fleurs femelles ont couvert chaque rameau latéral, faisant déborder les paniers de récolte.",
+            "ko": "Pincer par erreur une variété fructifiant sur la tige mère a retardé la nouaison jusqu'à la repousse latérale."
+          },
+          {
+            "t": "Assembler de solides treillis de bambou et de lespédèze, en attachant les vrilles sans serrer avec de la ficelle de paille",
+            "stat": "cra",
+            "ok": "Soleil et vent ont baigné chaque feuille, stoppant la pourriture de boue et formant des courges droites et belles.",
+            "ko": "Des montants de treillis trop peu enfoncés ont plié sous le poids des fruits avant d'être étayés en biais."
+          },
+          {
+            "t": "Déposer à la main le pollen mâle du matin sur les stigmates femelles pour nouer même par temps couvert sans abeilles",
+            "stat": "tac",
+            "ok": "Même sous le ciel gris de mousson, chaque fleur a donné un fruit, fournissant des légumes rares très demandés.",
+            "ko": "Polliniser juste après la pluie avec du pollen humide a peu noué, obligeant à recommencer dès le matin ensoleillé."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag21",
+      "m": "scene",
+      "title": "Bordures de taro contre la disette : {a}",
+      "ladder": [
+        "un recoin humide vacant près du puits",
+        "une bande ombragée sous la diguette de rizière",
+        "le hameau anti-disette de Seomjingang à Gokseong",
+        "la parcelle de vivres de réserve de Nagan à Suncheon",
+        "une ferme montagnarde parée contre la disette à Cheongsong",
+        "le jardin de secours au pied du mont Irwolsan à Yeongyang",
+        "la parcelle d'essai sur friche du Chungcheong",
+        "le champ annexe du grenier villageois du Bureau des secours",
+        "le terrain d'essai anti-disette du Ministère des Impôts",
+        "le Quartier général des cultures de secours des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Pour {a}, les recoins ombragés et marécageux restent vides là où le grain échoue, mais chaque poignée de vivres sauve des vies au printemps de soudure. Des tubercules résistants aux nuisibles, sans concurrencer les céréales, doivent garnir ces bordures.",
+        "opts": [
+          {
+            "t": "Planter des cormes de taro tolérant ombre et humidité au bord des fossés et des murs selon les manuels de secours",
+            "stat": "int",
+            "ok": "Des cormes gros comme le poing tirés des terres délaissées ont nourri chaque foyer durant la soudure de printemps.",
+            "ko": "Les touffes plantées au coude vif du fossé ont perdu leur terre en crue, jusqu'à ce qu'un rebord de pierre les abrite."
+          },
+          {
+            "t": "Ne récolter que les pétioles externes d'été pour la soupe tout en buttant de terre le collet pour grossir les cormes",
+            "stat": "cra",
+            "ok": "Les tiges séchées d'été ont garni les repas tandis que les cormes filles foisonnaient en automne autour des racines mères.",
+            "ko": "Couper trop de tiges vertes pour la soupe a freiné la croissance souterraine, donnant de petits cormes d'automne."
+          },
+          {
+            "t": "Apprendre aux villageois hésitants à bouillir les cormes dans l'eau de rinçage du riz pour ôter l'âcreté avant bouillie et galettes",
+            "stat": "spe",
+            "ok": "Conquis par ce goût doux et de noisette, les foyers ont planté chaque recoin ombragé le long des clôtures.",
+            "ko": "Un curieux pressé a goûté une tige trop peu cuite et senti la gorge picoter jusqu'à voir qu'une longue cuisson l'adoucit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag22",
+      "m": "scene",
+      "title": "Protection des semences contre les charançons : {a}",
+      "ladder": [
+        "un coffre à grains au coin de la grande véranda",
+        "des jarres de semence sous un hangar de chaume",
+        "une ferme à réserves de semences de Janghowon à Icheon",
+        "la guilde des semences de grain du port de Ganggyeong",
+        "le dépôt communal de semences du grenier de Jeonju",
+        "le caveau annexe à semences de Gaheungchang à Chungju",
+        "le grenier provincial à semences du Bureau des tributs",
+        "le dépôt de réserve du Bureau des vivres militaires",
+        "la réserve cérémonielle de semences du Bureau des rites",
+        "le Dépôt permanent des semences royales du Champ sacré"
+      ],
+      "scene": {
+        "setup": "Dans {a}, charançons et teignes s'agitent parmi les précieuses semences de la prochaine saison, tandis que les trous de souris laissent l'air humide menacer les germes. Il faut chasser nuisibles et humidité sans nuire à la germination.",
+        "opts": [
+          {
+            "t": "Placer du charbon de chêne bien sec et des sachets de chaux vive sous les jarres, puis couvrir le grain de feuilles de clavalier, de piment sec et de ginkgo",
+            "stat": "int",
+            "ok": "L'arôme piquant des plantes et une sécheresse parfaite ont éloigné tout charançon jusqu'aux semailles de printemps.",
+            "ko": "Le chanvre trop fin d'un sachet de chaux a laissé un peu de poudre sur les balles, imposant des sacs en coton doublés."
+          },
+          {
+            "t": "Boucher les fissures des murs avec des tuiles brisées et du mortier de chaux, puis sceller les jarres au papier de mûrier et à l'argile",
+            "stat": "cra",
+            "ok": "Ce scellement sans faille a mis fin aux raids de souris hivernaux et maintenu la germination au-dessus de quatre-vingt-quinze pour cent.",
+            "ko": "Sceller une jarre avant le refroidissement des graines chauffées au soleil a créé de la buée, obligeant à les aérer de nouveau sur natte."
+          },
+          {
+            "t": "Suspendre à chaque jarre une tablette en bois indiquant variété et récolte, et planifier des aérations à l'ombre par temps clair",
+            "stat": "tac",
+            "ok": "Des dizaines de variétés anciennes rares sont restées pures sans aucun mélange tout en gardant une vigueur optimale.",
+            "ko": "Les étiquettes à l'encre simple ont bavé à l'usage, jusqu'à ce que des lettres gravées et pyrogravées les rendent durables."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag23",
+      "m": "scene",
+      "title": "Échelles de niveau d'eau aux vannes : {a}",
+      "ladder": [
+        "un petit barrage de pierre en vallée",
+        "le fossé entre hameaux d'amont et d'aval",
+        "l'association d'irrigation de Daejeji à Uiseong",
+        "le canal de la plaine basse d'Uirimji à Jecheon",
+        "la vanne de partage de Manseokgeo à Suwon",
+        "la jonction du grand canal de la plaine de Gimje",
+        "le poste d'irrigation d'État de Namdaeji à Yeonan",
+        "le poste de médiation hydraulique du Gyeonggi",
+        "la maison du grand barrage du Bureau des réservoirs",
+        "le Siège des normes d'irrigation des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Pour {a}, une sécheresse prolongée pousse les riziculteurs d'amont et d'aval à briser et boucher les diguettes la nuit, frôlant la bagarre à la houe. Un partage chiffré, juste et fondé sur la surface et la hauteur d'eau doit remplacer la colère.",
+        "opts": [
+          {
+            "t": "Mesurer le volume de réserve et l'aire des parcelles, puis graver des repères sur un pilier de granit pour fixer l'ouverture des vannes en chiffres",
+            "stat": "int",
+            "ok": "Ces règles indiscutables gravées dans la pierre ont cessé les abus et conduit l'eau jusqu'aux plus lointaines rizières d'aval.",
+            "ko": "Sous-estimer l'infiltration dans les bandes sableuses a exigé une nouvelle mesure sur place pour élargir leur part d'ouverture."
+          },
+          {
+            "t": "Ajuster d'épaisses planches de chêne à rainures coulissant une à une pour doser exactement le débit",
+            "stat": "cra",
+            "ok": "Contrairement aux digues de boue et de pierres, ces planches de chêne étanches règlent la hauteur d'eau sans perdre une goutte.",
+            "ko": "Les planches gonflées d'eau se coinçaient dans les rainures jusqu'à ce que des poignées en coin et du suif facilitent leur glissement."
+          },
+          {
+            "t": "Réunir les anciens des deux camps pour signer un pacte de rotation jour et nuit surveillé par des rondes mixtes",
+            "stat": "cha",
+            "ok": "L'amère méfiance nocturne s'est dissipée quand les deux villages ont uni leurs efforts pour faucher les herbes du canal.",
+            "ko": "Un jeune d'aval mal informé a touché à une diguette au crépuscule avant que les anciens ne rétablissent l'ordre ensemble."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag24",
+      "m": "scene",
+      "title": "Choix des coteaux ensoleillés pour cultures d'élite : {a}",
+      "ladder": [
+        "l'orée de la bambouseraie sur la colline arrière",
+        "un coteau baigné de brume sous un temple de montagne",
+        "le terrain à thé défriché de Hwagae à Hadong",
+        "le jardin d'essai de thé à flanc de coteau à Boseong",
+        "le site pressenti pour l'astragale d'altitude à Jeongseon",
+        "les bois de schisandra de Mungyeong Saejae",
+        "la plantation provinciale de thé vert tributaire du Jeolla",
+        "le terrain d'étude d'herbes alpines du Dispensaire public",
+        "le jardin de thé royal du Bureau de la cuisine",
+        "la Salle d'étude des terroirs d'élite des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Pour {a}, de précieux théiers et jeunes plants médicinaux attendent d'être plantés, mais les couloirs de vent ou l'argile gorgée d'eau tuent les racines en hiver. L'angle du soleil, la brume matinale et le drainage sur gravier doivent guider le choix du bon site.",
+        "opts": [
+          {
+            "t": "Choisir un versant sud-est retenant la brume du matin, abrité des rafales du nord par une crête, sur un sous-sol de gravier bien drainé",
+            "stat": "int",
+            "ok": "Pas un gel hivernal n'a touché les arbustes bien enracinés, fondant un terroir renommé de feuilles et d'herbes parfumées.",
+            "ko": "Une butte à l'ouest choisie pour le soleil de midi a brûlé les feuilles l'après-midi jusqu'à l'ombre d'un brise-vent de bambous."
+          },
+          {
+            "t": "Creuser des fosses d'essai de quatre pieds sur le site pour vérifier l'absence de dalle rocheuse ou d'eau stagnante tout en arrachant les racines de kudzu",
+            "stat": "str",
+            "ok": "Repérer les bancs rocheux cachés sous une terre trompeuse a sauvé des centaines de jeunes plants d'une mort lente.",
+            "ko": "Laisser les fosses ouvertes avant une averse a retenu l'eau de pluie, offrant du même coup un test de drainage en conditions réelles."
+          },
+          {
+            "t": "Prélever graines et plants sur des arbres mères locaux acclimatés pour réduire les coûts et éviter de replanter chaque année",
+            "stat": "biz",
+            "ok": "Moins chers que les plants venus de loin et bien plus prompts à s'enraciner, les sujets locaux ont assuré des récoltes précoces régulières.",
+            "ko": "Les graines d'arbres trop vieux ont germé mollement, obligeant à récolter de nouveau sur de jeunes sujets vigoureux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag25",
+      "m": "scene",
+      "title": "Commentaire des manuels agricoles : {a}",
+      "ladder": [
+        "le terre-plein du grand arbre hors du village",
+        "une salle d'entraide villageoise un soir d'hiver",
+        "la halle aux débats agricoles du marché d'Anseong",
+        "la salle d'agronomie de l'école de Naju",
+        "la maison d'assemblée de Hwaseong à Suwon",
+        "la salle des quarante magistrats du Chungcheong",
+        "la salle des soixante-dix districts du Gyeongsang",
+        "le séminaire d'agronomie pratique de Sungkyunkwan",
+        "la salle des classiques agraires de l'Autel du labour",
+        "la salle du Conseil royal des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Dans {a}, laboureurs et commis se rassemblent, mais les manuels classiques ardus prennent la poussière tandis que les vieilles routines persistent. Les principes saisonniers et erreurs passées doivent être enseignés en langue claire pour servir aux champs.",
+        "opts": [
+          {
+            "t": "Condenser les classiques agricoles de Joseon en couplets des vingt-quatre périodes solaires et en proverbes simples que chacun retient",
+            "stat": "spe",
+            "ok": "Même les laboureurs illettrés fredonnaient les couplets solaires, respectant sans faute semailles et désherbages.",
+            "ko": "Débuter par de longues citations classiques a fait bâiller le fond de la salle jusqu'à ce que de francs proverbes réveillent l'auditoire."
+          },
+          {
+            "t": "Écarter les usages lointains inadaptés et imprimer des feuillets illustrés de trois progrès taillés pour le sol local",
+            "stat": "int",
+            "ok": "Des schémas clairs montrant profondeur de labour et doses de compost se sont répandus vite, haussant les rendements du comté.",
+            "ko": "Repérer à temps des dates de double récolte du sud presque copiées sur des planches du nord a évité une regravure d'urgence."
+          },
+          {
+            "t": "Inviter d'abord les vieux laboureurs à partager leur savoir pratique, puis l'unir à l'érudition pour lancer des parcelles d'essai volontaires",
+            "stat": "cha",
+            "ok": "Honorés, les anciens ont offert leurs meilleures rizières en parcelles d'essai, allumant l'élan de réforme dans tout le comté.",
+            "ko": "Le mépris d'un ancien envers les lettrés s'est adouci aussitôt devant des mains calleuses durcies par la houe."
+          }
+        ]
+      }
+    }
+  ]
+}

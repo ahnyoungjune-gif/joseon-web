@@ -1,0 +1,1018 @@
+{
+  "job": "natural",
+  "name": "Naturforscher",
+  "chapters": [
+    "Kieselsteinsammler",
+    "Bergkundeschüler",
+    "Markterzprüfer",
+    "Bezirksgeograph",
+    "Gipfelgesteinssammler",
+    "Acht-Provinzen-Feldforscher",
+    "Wetterkundler der Hofsternwarte",
+    "Grubenprüfer des Steueramts",
+    "Naturkundekompilator der Hofbibliothek",
+    "Großnaturforscher von Joseon"
+  ],
+  "templates": [
+    {
+      "id": "na01",
+      "m": "scene",
+      "title": "Erzaderproben herausmeißeln: {a}",
+      "ladder": [
+        "Roter Eisensteinabsatz am Hinterbach",
+        "Quarzfelswand am Berghang",
+        "Kupfersteinwand im alten Kreisstollen",
+        "Glimmerschuppenschicht in tiefer Schlucht",
+        "Zinnoberader im Kalkstein von Danyang",
+        "Bleiglanzaufschluss am Kliff von Yeongwol",
+        "Silbererzhauptgang von Dancheon",
+        "Tiefer Kupfererzaufschluss von Gapsan",
+        "Goldader des Steueramts in Gwanseo",
+        "Königlich versiegelter Edeljade-Hauptgang"
+      ],
+      "scene": {
+        "setup": "{a} — Eine ungewöhnlich schimmernde Mineralader tritt offen zutage. Nur ein unversehrter Block mit sauberer Maserung erlaubt den genauen Abgleich von Herkunft und Güte.",
+        "opts": [
+          {
+            "t": "Spaltrichtung genau prüfen und Meißel sowie Hammer im exakten Winkel ansetzen",
+            "stat": "cra",
+            "ok": "Ein makelloser Musterblock mit glatter Bruchfläche löste sich sauber, und die Träger hüllten ihn behutsam in Maulbeerpapier.",
+            "ko": "Die Meißelspitze rutschte ab und zerschlug den Brocken in Kleinstteile, sodass nur spärliche Splitter für den Sack blieben."
+          },
+          {
+            "t": "Neigung und Farbbänder des umliegenden Gesteins prüfen, um die reinste Kernstelle zu bestimmen",
+            "stat": "int",
+            "ok": "Auf Anhieb fand sich das unverfälschte Herz der Ader und lieferte einen kostbaren Referenzstein.",
+            "ko": "Vom oberflächlichen Glanz getäuscht, landete nur taubes Nebengestein ohne edlen Kern im Beutel."
+          },
+          {
+            "t": "Den schweren Eisenhammer beidhändig schwingen, um das harte Deckgestein im Ganzen abzusprengen",
+            "stat": "str",
+            "ok": "Die zähe Außenwand barst sauber entzwei und legte im Inneren leuchtende Kristalle frei.",
+            "ko": "Bloße Muskelkraft prellte nur die Handgelenke, während der sture Fels keinen Fingerbreit nachgab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na02",
+      "m": "scene",
+      "title": "Versteinerungsspuren untersuchen: {a}",
+      "ladder": [
+        "Muschelgemusterter Flachstein am Bachlauf",
+        "Farngemusterte Steinplatte am Dorfkamm",
+        "Fischgrätenfels am steilen Flussufer",
+        "Tannenzapfen-Sedimentfels auf der Passhöhe",
+        "Küstenschichtband voller Schneckengehäuse",
+        "Schwarzer Käferpanzerstein im Hochland von Taebaek",
+        "Uralte Muschelbankwand auf einem Binnenkamm",
+        "Versteinerte Holzmaserschicht am Steilhang von Yeongnam",
+        "Gesteinsschicht fremdartiger Meerestiere in Gwandong",
+        "Uralte Fossilien-Felswand für den Königshof"
+      ],
+      "scene": {
+        "setup": "{a} — Gerüchten zufolge sind hier Gestalten uralter Lebewesen fest im Fels eingeschlossen. Bevor Wind und Regen sie abschleifen, müssen Form und Schichtung genau verzeichnet werden.",
+        "opts": [
+          {
+            "t": "Staub mit dem Pinsel abkehren und Glieder sowie Umrisse durch eine Bergkristalllinse untersuchen",
+            "stat": "int",
+            "ok": "Der klare Beweis, dass hohe Berggipfel einst auf dem Meeresgrund lagen, wanderte lückenlos ins Feldbuch.",
+            "ko": "Verwitterungsspuren wurden mit Lebensabdrücken verwechselt, sodass die fehlerhaften Skizzen neu gefertigt werden mussten."
+          },
+          {
+            "t": "Feuchtes Feinpapier dicht andrücken und mit Tuscheballen abtupfen, um feinste Unebenheiten abzunehmen",
+            "stat": "cra",
+            "ok": "Selbst haarfeine Rillen traten scharf auf dem Papier hervor und lieferten ein vortreffliches Beweisblatt.",
+            "ko": "Verlaufene Tusche und gerissenes Papier verwischten die Konturen zu einem trüben Fleck."
+          },
+          {
+            "t": "Neugierigen Schaulustigen den Gelehrtenwert schlüssig erklären, damit niemand Stücke abschlägt",
+            "stat": "spe",
+            "ok": "Überzeugt nickten die Dorfbewohner und zogen freiwillig eine Schutzabsperrung um den Fundort.",
+            "ko": "Steife Gelehrtensprache erntete nur Spott, und Schaulustige steckten lose Splitter ungeniert ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na03",
+      "m": "scene",
+      "title": "Wasserscheidenkamm erkunden: {a}",
+      "ladder": [
+        "Zweigeteilte Bachgabelung am Dorfrand",
+        "Niedriger Grenzpass zum Nachbarkreis",
+        "Dreieckiger Grenzkamm dreier Bezirke",
+        "Bergsattel an der Teilung großer Nebenflüsse",
+        "Nord-Süd-Wasserscheide im Sobaek-Gebirge",
+        "Ost-West-Scheidepass auf dem Charyeong-Rücken",
+        "Großer Hauptkamm zwischen Yeongnam und Honam",
+        "Hoher Gwandong-Pass zwischen Ostmeer und Westmeer",
+        "Nordhochland-Quellkamm von Amnok und Duman",
+        "Höchster Hauptkamm des Joseon-Gebirgsrückgrats"
+      ],
+      "scene": {
+        "setup": "{a} — Nur wer zu Fuß prüft, in welches Tal das Regenwasser abfließt, kann alte Fehler im Landesregister berichtigen. Schroffe Felsen und dichtes Dickicht verbergen den wahren Kammverlauf.",
+        "opts": [
+          {
+            "t": "Geradewegs auf die höchste Felskanzel klettern und den Verlauf aller Bergzüge von oben überblicken",
+            "stat": "str",
+            "ok": "Oben auf dem Gipfel lagen sämtliche abzweigenden Gebirgsadern klar wie Handlinien vor Augen.",
+            "ko": "Am steilen Geröllhang versagten auf halber Höhe die Beine, sodass der weite Ausblick verwehrt blieb."
+          },
+          {
+            "t": "Kompasspeilung und Geländeskizze abgleichen und die Zusammenflüsse der Täler schrittweise zurückverfolgen",
+            "stat": "int",
+            "ok": "Zwei falsch verbundene Bergkämme alter Karten wurden entdeckt und auf dem neuen Blatt berichtigt.",
+            "ko": "Ein kleiner Peilfehler führte in eine falsche Seitenschlucht und kostete mühsame Umwege."
+          },
+          {
+            "t": "Ortskundigen Holzfällern und Jägern reichlich Proviant sowie Münzen bieten und sie als Führer gewinnen",
+            "stat": "biz",
+            "ok": "Erfreut über den fairen Lohn verriet der Jäger verborgene Abkürzungen sowie jede frische Felsquelle.",
+            "ko": "Knauseriges Feilschen vergraulte die Ortskundigen und erzwang einen mühsamen Alleingang durchs Gestrüpp."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na04",
+      "m": "scene",
+      "title": "Quellwasserbeschaffenheit prüfen: {a}",
+      "ladder": [
+        "Eisenschmeckende Felsquelle in der Hinterschlucht",
+        "Dampfender lauwarmer Brunnen im Unterdorf",
+        "Kalte Hangquelle mit rotem Bodensatz",
+        "Sprudelnde Felsspaltenquelle vor der Kreisstadt",
+        "Schwefelduftende Thermalquelle bei Onyang",
+        "Salzhaltiger Küstenthermalbrunnen von Dongnae",
+        "Heißer Bergbadequell tief in Pyeongsan",
+        "Prickelnd scharfe Heilquelle im Tal von Chojeong",
+        "Brodelnde Schwefeltherme am Fuß des Baekdu",
+        "Königliche Hauptbadequelle am Hoflagerplatz"
+      ],
+      "scene": {
+        "setup": "{a} — Ungewöhnliche Wasserfarbe und kräftiger Geruch sorgen bis in Nachbarorte für Gesprächsstoff. Wärme und mineralischer Satz müssen gründlich bestimmt und im Naturbuch vermerkt werden.",
+        "opts": [
+          {
+            "t": "Quellwasser in einer weißen Porzellanschale einkochen und die Farbe des trockenen Kristallpulvers prüfen",
+            "stat": "int",
+            "ok": "Weiße und gelbe Kristallreste zeigten das Mischverhältnis von Schwefel und Eisen gestochen scharf.",
+            "ko": "Ungeschickte Feuerführung schwärzte die Schale mit Ruß und machte die wahre Satzfarbe unkenntlich."
+          },
+          {
+            "t": "An Felsspalten haftende Mineralblüten vorsichtig mit einem Bambusmesser in Probenröhrchen schaben",
+            "stat": "cra",
+            "ok": "Die brüchige Kristallkruste blieb unversehrt und schuf einen Vergleichsmaßstab für andere Quellen.",
+            "ko": "Abrutschende Finger ließen das abgeschabte Pulver direkt ins Wasser rieseln, sodass kaum etwas blieb."
+          },
+          {
+            "t": "Brunnenaufseher und Anwohner freundlich befragen, um überlieferte Schwankungen der Wassermenge zu erfahren",
+            "stat": "cha",
+            "ok": "Die Alten berichteten bereitwillig von dürrefester Schüttung und jahreszeitlichem Farbwechsel.",
+            "ko": "Aus Furcht vor Enteignung schwiegen die misstrauischen Anwohner und gaben kein brauchbares Zeugnis."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na05",
+      "m": "scene",
+      "title": "Wolkenzug und Wind beobachten: {a}",
+      "ladder": [
+        "Abendrotfeld vor dem Dorfpavillon",
+        "Weidenhügel über der Flussfähre",
+        "Wachturm neben dem Signalfeuer des Südbergs",
+        "Küstenanhöhe über dem Fischerhafen",
+        "Ostwindschneise auf dem Jungnyeong-Pass",
+        "Taifun-Ausguck am Hafen von Jeju",
+        "Bugak-Steinplattform der Hofsternwarte",
+        "Strömungs- und Windwarte an der Ganghwa-Meerenge",
+        "Sturmwarnwarte an der Nordwestgrenze",
+        "Himmelsaltar des königlichen Regenrituals"
+      ],
+      "scene": {
+        "setup": "{a} — Schäfchenwolken ziehen rasch herauf, während die Luft plötzlich feucht und schwer wird. Die Himmelszeichen müssen exakt an Windstange und Wetterbuch erfasst werden, um vor Sturm und Starkregen zu warnen.",
+        "opts": [
+          {
+            "t": "Flattern des Windwimpels und Zugrichtung der Wolkenschichten Punkt für Punkt mit alten Wetterbüchern abgleichen",
+            "stat": "int",
+            "ok": "Frühzeitig erkannte Vorboten schweren Regens ermöglichten rechtzeitige Warnungen an Amt und Höfe.",
+            "ko": "Eine harmlose Schauerwolke wurde fälschlich als Monsunbeginn gedeutet und blamierte die Vorhersage."
+          },
+          {
+            "t": "Pfähle und Halteseile doppelt verzurren, damit die Messgeräte selbst heftigsten Böen standhalten",
+            "stat": "tac",
+            "ok": "Dank verstärkter Abspannung stand die Windstange im Peitschregen fest bis zur letzten Messung.",
+            "ko": "Lockere Bodenpflöcke ließen die Windstange im Sturm knicken, und Regen durchnässte die Blätter."
+          },
+          {
+            "t": "Schiffern und Bauern den Wetterumschwung verständlich darlegen, damit Ausfahrt und Ernte ruhen",
+            "stat": "spe",
+            "ok": "Klare Worte hielten die Fischerboote im Hafen fest und bewahrten sie vor dem nächtlichen Seegang.",
+            "ko": "Weitschweifige Reden fanden kein Gehör, und ausgelaufene Boote gerieten prompt in schwere Wellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na06",
+      "m": "scene",
+      "title": "Felsmaserung als Abreibung sichern: {a}",
+      "ladder": [
+        "Wellengezeichneter Schichtstein am Bachufer",
+        "Schildkrötenrissige Felsplatte am Kiefernwald",
+        "Wolkengemaserter Granit hinter dem Bergkloster",
+        "Pflaumenblüten-Felsblock am Fluss bei Danyang",
+        "Faltige Manmulsang-Felswand am Geumgang-Eingang",
+        "Wellengeschliffener Schichtfels von Haegeumgang",
+        "Fünffarbig gebänderte Steilwand tief im Seorak",
+        "Drachenschuppen-Felsblock am Ufer von Yeongwol",
+        "Jadeweiße Schirmfelswand im inneren Geumgang",
+        "Berühmter Zierfelsen im hinteren Palastgarten"
+      ],
+      "scene": {
+        "setup": "{a} — Auf der Oberfläche treten wundersame Naturbänder und Kristallspuren klar hervor. Da sich der mächtige Fels nicht fortschaffen lässt, müssen Tuscheabreibung und Feinzeichnung sein Bild bewahren.",
+        "opts": [
+          {
+            "t": "Kräftiges Papier feucht an die Felswölbung schmiegen und mit dem Tupfer feine Tuschestufen herausarbeiten",
+            "stat": "cra",
+            "ok": "Tiefe und flache Gesteinsadern traten in lebendigen Grautönen hervor wie der echte Fels selbst.",
+            "ko": "Ungleichmäßiges Tupfen verschmierte die Tusche und deckte zarte Muster unter dunklen Flecken zu."
+          },
+          {
+            "t": "Entstehungsmuster des Gesteins erfassen und nur den aussagekräftigsten Kernbereich ins Bild setzen",
+            "stat": "int",
+            "ok": "Ein einziges Blatt vereinte Gesteinswandel und Schichtung so übersichtlich, dass Gelehrte staunten.",
+            "ko": "Übermäßiger Ehrgeiz erfasste eine zu breite Fläche und schnitt das Hauptmuster am Blattrand ab."
+          },
+          {
+            "t": "Neben dem steilen Felsen ein wackelfreies Holzgerüst verzimmern und den Körper sicher abstützen",
+            "stat": "str",
+            "ok": "Sicherer Stand über dem Abhang erlaubte ruhige, zitterfreie Pinselstriche bis ins kleinste Detail.",
+            "ko": "Nachgebende Beine brachten die Haltung ins Wanken, verzogen die Linien und verdarben mehrere Bögen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na07",
+      "m": "scene",
+      "title": "Meeresmuschelproben ordnen: {a}",
+      "ladder": [
+        "Gemusterte Wattschneckenhäuser vom Westmeer",
+        "Fächerförmige Brokatmuscheln vom Südmeerstrand",
+        "Stachelige Hornschnecken vom Hafenkies",
+        "Schillernde Seeohrenschalen von Ostmeerriffen",
+        "Seltene Trompetenschnecken vom Inselstrand",
+        "Perlmuttglänzende Riesenmuscheln aus Wando",
+        "Rote Korallenzweige von der Küste Jejus",
+        "Seltene Perlbootschalen vor der Insel Ulleung",
+        "Schildpatt und Weißkoralle südlicher Driftboote",
+        "Gesamttruhe der Meeresmuscheln für die Hofbibliothek"
+      ],
+      "scene": {
+        "setup": "{a} — Mehrere Kisten voller Fundstücke stapeln sich bunt gemischt unter dem Vordach und riechen nach Salz. Nach Windungsrichtung und Glanz sortiert gehören sie beschriftet in Paulownia-Fächerkästen.",
+        "opts": [
+          {
+            "t": "Salz in klarem Süßwasser auslaugen, Schmutz sanft abbürsten und den Glanz schonend im Schatten trocknen",
+            "stat": "cra",
+            "ok": "Natürlicher Perlmuttschimmer und feine Stacheln blieben unversehrt und ließen den Kasten wie Schmuck funkeln.",
+            "ko": "Zu kräftiges Schrubben brach dünne Schalenränder ab und minderte den Wert des seltenen Stücks."
+          },
+          {
+            "t": "Drehrichtung der Spirale und Mündungsform als Maßstab nehmen, um Arten sowie Fundorte systematisch zu gliedern",
+            "stat": "int",
+            "ok": "Hunderte wirre Meeresproben reihten sich sauber nach Küste und Bauform samt fertigem Registerband.",
+            "ko": "Jungtiere und ausgewachsene Schalen derselben Art landeten getrennt und brachten die Liste durcheinander."
+          },
+          {
+            "t": "Taucherinnen und Fischern am Hafen angemessen Reis und Tuch bieten, um fehlende seltene Schalen zu ergänzen",
+            "stat": "biz",
+            "ok": "Großzügiger Tauschhandel bewog die Fischer, seltene Stachelschnecken und Tiefseekorallen hervorzuholen.",
+            "ko": "Ein knauseriges Gebot verärgerte die Fischer, sodass sie ihre Säcke zubanden und heimkehrten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na08",
+      "m": "scene",
+      "title": "Tropfsteinhöhle erforschen: {a}",
+      "ladder": [
+        "Dunkle enge Felshöhle am Hinterberg",
+        "Fledermaus-Windhöhle am steilen Flusskliff",
+        "Tropfsteinbehängte Felsgrotte im Bergland",
+        "Kaltluftströmende Eishöhle im Tal von Yeongwol",
+        "Stalagmitenreiche Tiefenhöhle bei Danyang",
+        "Großhöhle mit Untergrundbach in Samcheok",
+        "Mehrstufige Kliffhöhle bei Pyeongchang",
+        "Hochgewölbte Weißsteinhöhle tief in Yeongbyeon",
+        "Unberührte Wasserfall-Höhle in Gwandong",
+        "Königlich vermessene Wunder-Großhöhle des Reiches"
+      ],
+      "scene": {
+        "setup": "{a} — Im Fackelschein öffnen sich uralte Kalktropfsteine und unterirdische Wasserläufe. Auf dunklem, glitschigem Grund müssen Innenbau und Gesteinsart erfasst werden, ohne den Rückweg zu verlieren.",
+        "opts": [
+          {
+            "t": "An jeder Abzweigung weißen Kalkstaub streuen und Schnüre spannen, um Rückweg und Höhlenlänge zugleich zu sichern",
+            "stat": "tac",
+            "ok": "Ohne jeden Irrweg durch das Labyrinth gelangen exakte Messungen von Gesamtlänge und Kammerzahl.",
+            "ko": "Höhlenfeuchte verwischte die Kalkzeichen an einer Gabelung und erzwang banges Suchen nach dem Ausgang."
+          },
+          {
+            "t": "Kalkgehalt der Wassertropfen und Wachstumsringe der Steinsäulen prüfen, um das Bildungsgesetz zu ergründen",
+            "stat": "int",
+            "ok": "Die klare Deutung, wie Wasser Kalkstein löst und neu ablagert, bereicherte die Erdkunde um eine neue Lehre.",
+            "ko": "Im flackernden Licht wurden Schatten für Felsspalten gehalten und Gewölbehöhe sowie Gestein verschätzt."
+          },
+          {
+            "t": "Mit Fackel und Messleine beladen über enge, glitschige Felsbänke entschlossen bis in die tiefste Kammer vordringen",
+            "stat": "str",
+            "ok": "Trotz Schlamm und Eiseskälte gelang der Vorstoß bis ans Ende zu unberührten schneeweißen Steinblüten.",
+            "ko": "Klirrende Kälte machte die Beine steif, und ein Ausrutscher am Boden erzwang den Rückzug am Eingang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na09",
+      "m": "scene",
+      "title": "Mineralien-Abgabenregister berichtigen: {a}",
+      "ladder": [
+        "Eisenwaren-Abgabenheft des Unterkreises",
+        "Kalktribut-Berichtsheft des Nachbarbezirks",
+        "Altes Wetzsteinverzeichnis im Kreisarchiv",
+        "Weißton-Abgabenakte der Präfektur",
+        "Bergwerksgesamtrolle der Provinz Chungcheong",
+        "Jadestein-Tributverzeichnis von Gyeongsang",
+        "Revisionsentwurf der Bergabgaben von Gangwon",
+        "Landesweite Gesteinssteuerakte des Steueramts",
+        "Tributnachtrag der erweiterten Landesgeographie",
+        "Königliches Hauptregister aller Landeserzeugnisse"
+      ],
+      "scene": {
+        "setup": "{a} — Veraltete Einträge führen längst erschöpfte Gruben fort, sodass Orte für nicht mehr vorhandene Steine gemahnt werden. Echte Proben und Ortsbefunde müssen falsche Namen und Kreise korrigieren.",
+        "opts": [
+          {
+            "t": "Örtliche Mundartnamen einzeln mit klassischen Fachbegriffen abgleichen, um doppelt geführte Steine aufzuspüren",
+            "stat": "int",
+            "ok": "Drei unter Mundartnamen doppelt verbuchte Gesteine flogen auf und beendeten ungerechte Doppelabgaben sofort.",
+            "ko": "Ähnliche Schriftzeichen täuschten das Auge und fassten zwei völlig verschiedene Erze irrig zusammen."
+          },
+          {
+            "t": "Vor sturen Schreibern und Beamten echte Erzproben direkt aufspalten und die Registeränderung durchsetzen",
+            "stat": "spe",
+            "ok": "Klare Beweisstücke und schlüssige Worte überzeugten die Beamten, fehlerhafte Posten zu streichen.",
+            "ko": "Endloses Wortgefecht mit aktenhörigen Schreibern verschleppte die dringende Korrektur der Fundorte."
+          },
+          {
+            "t": "Bergleute und Händler vor Ort befragen, um echte Fördermengen und Marktpreise als Beleg vorzulegen",
+            "stat": "biz",
+            "ok": "Durch reale Handelszahlen untermauert, erhielt der Revisionsbericht ohne Widerspruch die Zustimmung von oben.",
+            "ko": "Aus Steuerfurcht geschönte Händlerangaben wurden ungeprüft übernommen und verzerrten die Zahlen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na10",
+      "m": "scene",
+      "title": "Illustriertes Naturkundebuch binden: {a}",
+      "ladder": [
+        "Kieselstein-Skizzenheft vom Hinterberg des Kreises",
+        "Felsformen-Kartenheft dreier Nachbarorte",
+        "Sand- und Kiesverzeichnis des Hangang-Beckens",
+        "Berg- und Gesteinshandschrift der Region Giho",
+        "Fünffarbiges Erzalbum berühmter Yeongnam-Gipfel",
+        "Muschel- und Felsbildband der Küste Gwandongs",
+        "Erzaderkarte des nordwestlichen Grenzlands",
+        "Illustriertes Handbuch edler Steine der Acht Provinzen",
+        "Himmels- und Erdkundekompendium der Hofsternwarte",
+        "Königliche Großenzyklopädie der Natur Joseons"
+      ],
+      "scene": {
+        "setup": "{a} — Hunderte Entwürfe und Zeichnungen türmen sich auf dem Tisch, bereit zur Bindung als Gesamtwerk. Einheitliche Farbgebung und klare Gliederung müssen künftigen Gelehrten sichere Bestimmung erlauben.",
+        "opts": [
+          {
+            "t": "Alle Einträge streng nach vier Punkten gliedern: Fundort, Farbe, Härte und praktischer Nutzen",
+            "stat": "int",
+            "ok": "Übersichtliche Verzeichnisse schufen ein Meisterwerk, in dem jeder Gesuchtes augenblicklich findet.",
+            "ko": "Ein Wechsel der Ordnung mitten im Werk brachte frühe und späte Bände durcheinander."
+          },
+          {
+            "t": "Natürliche Mineralpigmente in Hautleim anrühren und den echten Glanz von Stein und Schale fein ausmalen",
+            "stat": "cra",
+            "ok": "Selbst durchscheinende Kristalladern leuchteten so lebensnah, dass Betrachter sie für echte Steine hielten.",
+            "ko": "Zu dick aufgetragene Farbe überdeckte feine Maserlinien und erzwang das Neuzeichnen mehrerer Tafeln."
+          },
+          {
+            "t": "Aufgaben klug zwischen Hofmalern und Schreibern verteilen und den Eifer für das große Werk hochhalten",
+            "stat": "cha",
+            "ok": "Reibungsloses Zusammenspiel lieferte pünktlich einen makellosen Band ohne einen einzigen Schreibfehler.",
+            "ko": "Streit zwischen Malern und Schreibern brachte Bildtafeln und Textblätter heillos durcheinander."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na11",
+      "m": "scene",
+      "title": "Tonplastizität und Erdfarbe prüfen: {a}",
+      "ladder": [
+        "Rote Lehmgrube am Dorfbach",
+        "Gelber Lössabstich hinter der Töpferei",
+        "Zäher Blautonhügel neben der Ziegelbrennerei",
+        "Feine Porzellanerde am Flussufer von Yeoju",
+        "Schneeweiße Kaolinschicht im Hügelland von Icheon",
+        "Erstklassiger Weißtonberg für die Hoföfen von Gwangju",
+        "Schneehelle Kaolinhauptschicht im Bergtal von Goryeong",
+        "Makellose Buncheong-Tonader am Berghang von Hadong",
+        "Sondergrube weißer Porzellanerde des Hofküchenamts",
+        "Reinste Zeremonialporzellan-Tonschicht des Königshofs"
+      ],
+      "scene": {
+        "setup": "{a} — Frisch gegrabene Erde soll auf ihre Eignung für feines Geschirr und Dachziegel geprüft werden. Schon kleinste Sandkörner oder Eisenspuren lassen Gefäße im Brennofen reißen oder fleckig werden.",
+        "opts": [
+          {
+            "t": "Erde im Wasser schlämmen, groben Sand absetzen lassen und Feinheit sowie Eisengehalt des Satzes prüfen",
+            "stat": "int",
+            "ok": "Die genaue Bestimmung der Beimengungen zeigte exakt, welche Schicht makellos weißes Geschirr ergibt.",
+            "ko": "Voreilige Beurteilung des Bodensatzes stufte eine eisenhaltige Unterschicht irrig als Spitzenware ein."
+          },
+          {
+            "t": "Den feuchten Ton von Hand kneten, die Bindekraft fühlen und kleine Probestücke im Feuer brennen",
+            "stat": "cra",
+            "ok": "Das gebrannte Probestück glänzte klar und hart wie Jade, worüber die Töpfer begeistert jubelten.",
+            "ko": "Falscher Feuchtegehalt ließ das Probestück in der Glut reißen und vereitelte ein klares Urteil."
+          },
+          {
+            "t": "Zwischen streitenden Töpfern und dem Grundbesitzer einen gerechten Abbaupreis für die Tongrube vermitteln",
+            "stat": "biz",
+            "ok": "Faire Staffelpreise nach Qualitätsstufe brachten Handschlag und sofortigen Förderbeginn.",
+            "ko": "Angestachelte Habgier auf beiden Seiten ließ den Grundbesitzer drohen, die Grube kurzerhand zuzuschütten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na12",
+      "m": "scene",
+      "title": "Einschlagstelle eines Sternensteins suchen: {a}",
+      "ladder": [
+        "Versengte Grube am Rand des Dorfgerstenfelds",
+        "Aufgerissene Mulde im Silbergras am Gegenhang",
+        "Schwarz verbrannter Steinhaufen auf der Flussbank",
+        "Gebrochene Kiefern südlich der Kreisstadt",
+        "Tiefer Eisenbrockenkrater mitten in der Ebene",
+        "Feuerkugel-Bergschlucht im Kreis Chungju",
+        "Donnerndes Absturzfeld auf der Flur von Seongju",
+        "Sondersuchgebiet für Himmelssteine der Hofsternwarte",
+        "Riesiger Meteoreisenkrater nahe der Nordgrenzfeste",
+        "Königlich versiegelter Sternenstein-Fundort der Reichsannalen"
+      ],
+      "scene": {
+        "setup": "{a} — Ein feurig geschweifter Lichtball durchschnitt den Nachthimmel, gefolgt von donnerndem Grollen in dieser Gegend. Der vergrabene Meteorit muss unversehrt geborgen werden, um Schmelzkruste und Eisengehalt zu prüfen.",
+        "opts": [
+          {
+            "t": "Blickrichtungen der Zeugen und Reihenfolge des Donnerschalls kreuzweise berechnen, um das Suchfeld einzugrenzen",
+            "stat": "int",
+            "ok": "Aus widersprüchlichen Berichten ergab sich die genaue Bahn, und das schwarze Meteoreisen fand sich rasch.",
+            "ko": "Übertriebene Gesten verschreckter Anwohner führten die Suche vergeblich auf den falschen Hinterberg."
+          },
+          {
+            "t": "Verängstigte Bauern, die ein Unheilszeichen fürchten, ruhig aufklären und ihre Mithilfe gewinnen",
+            "stat": "cha",
+            "ok": "Sanfte Erklärung der Naturgesetze zerstreute die Angst, und Dorfbewohner halfen eifrig mit Hacken beim Suchen.",
+            "ko": "Barsches Drängen verschreckte die Leute vollends, sodass niemand half und die weite Flur allein durchkämmt wurde."
+          },
+          {
+            "t": "Den tief eingegrabenen Eisenstein ringsum frei schaufeln, Seile anschlagen und mit ganzer Kraft heraufziehen",
+            "stat": "str",
+            "ok": "Der doppelt so schwere schwarze Sternenstein wurde ohne einen einzigen Kratzer ans Tageslicht gehoben.",
+            "ko": "Unterschätztes Gewicht führte beim ruckartigen Heben zu einem Hexenschuss, bis endlich Träger eintrafen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na13",
+      "m": "scene",
+      "title": "Kompassabweichung am Magneteisenstein messen: {a}",
+      "ladder": [
+        "Dunkle Felsstufe am Dorfhügel",
+        "Eisensand-Bachmündung vor dem Eisenberg",
+        "Felszone mit zitternder Kompassnadel am Passweg",
+        "Magnetstein-Felskamm im Bergzug von Pocheon",
+        "Eisenanziehendes Schwarzkliff am Fluss bei Andong",
+        "Magnetischer Steilpass Cheollyeong in Gangwon",
+        "Mächtige Eisenerzhügel von Jaeryeong in Hwanghae",
+        "Magnetstein-Hauptgipfel von Dancheon in Hamgyeong",
+        "Kompassstörende Riffe an der Westmeer-Schiffsroute",
+        "Hauptmagnetgipfel zur Kartenkorrektur der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Wer hier vorbeizieht, sieht die Kompassnadel wild ausschlagen, sodass Reisende und Geomanten die Richtung verlieren. Stärke und Reichweite der Magnetkraft müssen für Warnvermerke im Landesbuch vermessen werden.",
+        "opts": [
+          {
+            "t": "Wahre Nordrichtung erst am Polarstern oder Sonnenschatten bestimmen und dann den Ablenkwinkel nach Abstand notieren",
+            "stat": "int",
+            "ok": "Eine präzise Abweichungstabelle erfasste den Magnetradius lückenlos und beendete jedes Verirren.",
+            "ko": "Wolkenschleier trübten den Sonnenschatten, verschoben die Grundlinie und erzwangen eine komplette Neumessung."
+          },
+          {
+            "t": "Mit einer Eisennadel die stärkste Felskante aufspüren und ein Stück natürlichen Magnetstein sauber abmeißeln",
+            "stat": "cra",
+            "ok": "Ein kräftiger Rohmagnetstein löste sich unversehrt und diente sofort zum Magnetisieren neuer Kompassnadeln.",
+            "ko": "Harte Hammerschläge erschütterten das Gestein so stark, dass seine Magnetkraft merklich nachließ."
+          },
+          {
+            "t": "Auf einem magnetfreien Außenkamm sichere Wegsteine setzen und Reisende gefahrlos herumleiten",
+            "stat": "tac",
+            "ok": "Klug gesetzte Wegmarken führten Händlerzüge selbst im dichtesten Bergnebel sicher ans Ziel.",
+            "ko": "Zu nah am Magnetfelsen gesetzte Wegsteine ließen Kompassnutzer nach wie vor ratlos umherirren."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na14",
+      "m": "scene",
+      "title": "Roherze für Steinpigmente auslesen: {a}",
+      "ladder": [
+        "Gelber und roter Ocker für den Dorfschrein",
+        "Blauer Azurit aus der Malerwerkstatt des Kreises",
+        "Grüner Malachit für die Berghallenreparatur",
+        "Roter Zinnober für den Amtslaubenanstrich",
+        "Auripigment und Kreide für die Provinzmalschule",
+        "Erstklassiger Berglasurstein von steilen Felswänden",
+        "Hochreiner Malachittribut für das Hofmalereiamt",
+        "Edles Roteisenoxid für Schreine der Königsgräber",
+        "Fünffarbige Sondererze der Gyeongbokgung-Bauleitung",
+        "Natürliche Edelsteinpigmente für das Königsporträt"
+      ],
+      "scene": {
+        "setup": "{a} — Trübes Nebengestein und Verunreinigungen mischen sich unter den Haufen und würden beim Mahlen jede Leuchtkraft ersticken. Nach Kristallreinheit und Farbkraft dürfen nur Spitzenstücke ausgelesen werden.",
+        "opts": [
+          {
+            "t": "Roherz im Mörser fein zerstoßen, im Wasser aufschlämmen und klare Farbschichten nach Korngröße abschöpfen",
+            "stat": "cra",
+            "ok": "Unvergänglich leuchtendes Steinpigment setzte sich sauber geschichtet ab und versetzte Hofmaler in Staunen.",
+            "ko": "Übermäßiges Feinmahlen ließ das tiefe Blau blass ausbleichen und nahm dem Pigment seinen Wert."
+          },
+          {
+            "t": "Kristallflächen sowie Strichfarbe auf der Prüfplatte testen, um äußerlich ähnliche Blendersteine auszusondern",
+            "stat": "int",
+            "ok": "Grünspaniges Nebengestein flog sofort heraus, sodass nur hochreines Originalerz ins Lager kam.",
+            "ko": "Ähnlich schimmerndes Taubgestein schlüpfte als echt durch und zeigte erst nach dem Mahlen sein trübes Grau."
+          },
+          {
+            "t": "Überzogenen Händlerpreisen mit Grubenpreisen und gemessenem Schmutzanteil begegnen, um fair herunterzuhandeln",
+            "stat": "biz",
+            "ok": "Vor dem scharfen Prüfblick lenkte der Händler ein, sodass das Budget reichlich Spitzenerz sicherte.",
+            "ko": "Gewandtes Händlerlob drehte Säcke voller halbem Abfallgestein zu überhöhtem Silberpreis an."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na15",
+      "m": "scene",
+      "title": "Regenpegelmarken aufzeichnen: {a}",
+      "ladder": [
+        "Trittstein-Pegelmarke im Dorfbach",
+        "Kleines Regenmessfass im Gästehaus des Kreises",
+        "Hochwasser-Warnstein an der Fährböschung",
+        "Steinsockel-Regenmesser im Hof der Kreisamtshalle",
+        "Hauptregenmesssockel am Sitz des Provinzgouverneurs",
+        "Steinerne Pegelsäule an der Supyogyo im Cheonggyecheon",
+        "Hochwasser-Grenzstein an der Hangang-Fähre",
+        "Norm-Regenmessstand der Königlichen Hofsternwarte",
+        "Gleichzeitiges Regenmessnetz aller Acht Provinzen",
+        "Landesweite Ernteregen-Gesamtstatistik für den Thron"
+      ],
+      "scene": {
+        "setup": "{a} — Unter strömendem Starkregen steigt der Wasserstand rasch an. Bevor der Guss nachlässt, müssen Zoll und Linien exakt mit dem Messstab erfasst werden, damit Flutschutz und Erntebücher stimmen.",
+        "opts": [
+          {
+            "t": "Den Messstab lotrecht aufs Wasser setzen und im kurzen Moment ruhiger Oberfläche den exakten Wert ablesen",
+            "stat": "int",
+            "ok": "Fehlerfreie Niederschlagszahlen erlaubten einen präzisen Abgleich mit früheren Starkregenakten.",
+            "ko": "Schräges Ablesen auf spritzender Wasseroberfläche trug einen zu hohen Pegelstand ins Buch ein."
+          },
+          {
+            "t": "Den Körper mit einem Seil fest an einen Pfeiler binden, um gegen Sturmböen und Strömung gesichert zu messen",
+            "stat": "tac",
+            "ok": "Sicherer Halt ermöglichte ruhiges, genaues Ablesen mitten im heftigsten Wolkenbruch.",
+            "ko": "Voreiliges Vortreten auf glitschigen Steinstufen ließ den Fuß wegrutschen und den Messstab ins Wasser fallen."
+          },
+          {
+            "t": "Beunruhigten Anwohnern den genauen Pegelverlauf mitteilen und eine geordnete Räumung auf Anhöhen leiten",
+            "stat": "cha",
+            "ok": "Besonnene Führung verhinderte jede Panik, sodass Korn und Vieh sicher nach oben gelangten.",
+            "ko": "Hastiges Rufen schürte erst recht Unruhe und ließ Gepäckkarren an der Fähre im Regen verkeilen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na16",
+      "m": "scene",
+      "title": "Feinheit der Steinmaserung prüfen: {a}",
+      "ladder": [
+        "Grober Sandwetzstein für ländliche Sicheln",
+        "Blauer Bachwetzstein für Zimmermannswerkzeug",
+        "Schwarze Schieferplatte für Dorfschulknaben",
+        "Pechschwarze Oseok-Rohplatte aus den Tälern Boryeongs",
+        "Feiner harter Abziehstein aus einer Schlucht bei Andong",
+        "Silbersandgesprenkelter Reibstein aus Nampo",
+        "Violett geäderter Dangye-Tuschestein vom Fluss Wiwon",
+        "Erstklassiger Klingenwetzstein der Küste Jangsangot",
+        "Blütengemusterter Prachtreibstein aus Wiwon",
+        "Edelrohstein für Königstropfer und Hoftuschestein"
+      ],
+      "scene": {
+        "setup": "{a} — Frisch gebrochene Steinplatten wirken außen glatt, können innen jedoch feine Haarrisse oder Eisenkörner bergen. Eine Prüfung muss klären, ob sich Tusche samtweich reibt und Klingen schartenfrei bleiben.",
+        "opts": [
+          {
+            "t": "Klares Wasser auftropfen, edle Tusche anreiben und Feinheit der Schwärze sowie Einziehgeschwindigkeit prüfen",
+            "stat": "cra",
+            "ok": "Reifglatte Tusche blühte klumpenfrei auf und brachte dem edlen Stein sofort das höchste Gütesiegel ein.",
+            "ko": "Ein übersehenes grobes Quarzkorn im Stein zerkratzte sowohl den kostbaren Tuschestab als auch die Fläche."
+          },
+          {
+            "t": "Die Kanten leicht mit einem Holzhammer beklopfen, um am hellen Metallklang verborgene Innenrisse zu erkennen",
+            "stat": "int",
+            "ok": "Dumpf klingende Platten mit Innenrissen wurden treffsicher aussortiert und verhinderten späteren Bruch.",
+            "ko": "Ein feiner Klangunterschied entging dem Ohr, sodass eine haarrissige Platte unter die gute Ware geriet."
+          },
+          {
+            "t": "Mit den Steinmetzen feste Ankaufspreise nach Güteklasse vereinbaren, damit Spitzensteine nicht abwandern",
+            "stat": "biz",
+            "ok": "Faire Stufenpreise spornten die Steinmetze an, beste Blöcke aus tiefster Schicht zuerst zu liefern.",
+            "ko": "Pauschal gedrückte Preise ließen die Arbeiter gutes Gestein verstecken und bloßes Deckgestein abgeben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na17",
+      "m": "scene",
+      "title": "Säulenfelsformationen vermessen: {a}",
+      "ladder": [
+        "Narbig schwarzer Porenstein am Bachrand",
+        "Erstarrte Lavaterrasse in der Ebene von Cheorwon",
+        "Sechseckige Steinsäulenklippe an der Hantangang-Biegung",
+        "Schirmartige Säulenfelswand am Flussufer von Yeoncheon",
+        "Wellenumtoste Chongseok-Säulengruppe vor Tongcheon",
+        "Steile Daepo-Basaltsäulenklippe an Jejus Südküste",
+        "Kantige Felsenpfeiler an der Steilküste von Ulleung",
+        "Schwarze Bims- und Basaltschlucht am Baekdu-Plateau",
+        "Prachtsäulen von Saseonjeong und Chongseokjeong",
+        "Erstrangige Säulenklippe im Landschaftswerk der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Wie vom Baumeister glatt gehobelt ragen ebenmäßige sechseckige Steinsäulen steil in den Himmel. Kantenwinkel und Beschaffenheit des porösen Gesteins müssen vermessen werden, um das Naturgesetz zu deuten.",
+        "opts": [
+          {
+            "t": "Mit Messleine und Winkelmaß Querschnitt sowie Höhenverhältnis der Säulen präzise auf den Plan übertragen",
+            "stat": "int",
+            "ok": "Der rechnerische Nachweis, wie erkaltender Fels in Sechsecke bricht, wurde zum Glanzstück des Naturbuchs.",
+            "ko": "Bloßes Augenmaß von unten verzerrte die Proportionen der Säulen gegenüber der wahren Größe erheblich."
+          },
+          {
+            "t": "Am Seil gesichert über steile Felsspalten aufsteigen und die sechseckigen Kopfflächen oben direkt prüfen",
+            "stat": "str",
+            "ok": "Trotz steifer Böen gelang der Aufstieg zum wabenartig verzahnten Sechseckpflaster auf der Krone.",
+            "ko": "Schwindelerregende Höhe ließ auf halber Wand die Knie zittern und zwang zur bloßen Fernsicht."
+          },
+          {
+            "t": "Herabgefallene schwarze Porensteine ins Wasser legen und im Feuer erhitzen, um sie mit Granit zu vergleichen",
+            "stat": "cra",
+            "ok": "Saubere Vergleichsversuche belegten geringes Gewicht sowie Hitzefestigkeit samt praktischem Nutzen.",
+            "ko": "Hastiges Übergießen des heißen Steins mit Kaltwasser ließ das Probestück splitternd zerspringen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na18",
+      "m": "scene",
+      "title": "Salzkristallkörner der Salinen prüfen: {a}",
+      "ladder": [
+        "Weiße Salzblüten am Kesselboden des Küstendorfs",
+        "Sonnengetrocknetes weißes Salzband im Hafenwatt",
+        "Erdgruben-Siedeofen am Strand von Namyang",
+        "Eisenkessel-Salzsiedestelle an der Küste von Buan",
+        "Klare sechseckige Weißsalzfelder der Suncheon-Bucht",
+        "Abgetropfte Weißsalzhaufen an der Küste von Yeonggwang",
+        "Meerwasser-Verdunstungsbecken auf der Insel Gyodong",
+        "Weite Sonnensalzfelder an der Küste von Gwanseo",
+        "Salzvergleichskasten der Acht Provinzen im Steueramt",
+        "Schneeblüten-Weißsalzschatulle für die Königstafel"
+      ],
+      "scene": {
+        "setup": "{a} — Kornform und Bitterkeit des gewonnenen Salzes schwanken stark nach Wind und Bodenbeschaffenheit. Kristallbildungsbedingungen und Kornbau müssen verglichen werden, um Gütestufen nach Herkunft festzulegen.",
+        "opts": [
+          {
+            "t": "Körner auf ein schwarzes Lackbrett streuen und stufige Würfelform sowie Klarheit nach Herkunft vergleichen",
+            "stat": "int",
+            "ok": "Der klare Unterschied zwischen bitterlaugenhaltigen Kristallen und reiner Salzblüte schuf feste Prüfnormen.",
+            "ko": "Feuchte Seeluft verklebte die Körner miteinander, sodass sich scharfe Kristallkanten kaum erkennen ließen."
+          },
+          {
+            "t": "Lotussamen oder Bambusröhrchen in der Sole schwimmen lassen, um die Dichte an festen Kerben abzulesen",
+            "stat": "cra",
+            "ok": "Ein handlicher Dichtemesser half den Siedern, das Feuer exakt bei optimaler Solekonzentration zu schüren.",
+            "ko": "Ein verschobener Schwerpunkt kippte das Bambusröhrchen flach aufs Wasser und vereitelte das Ablesen."
+          },
+          {
+            "t": "Erschöpften Salzsiedern Tee und Reisbällchen reichen und höflich nach dem Einfluss des Wetters auf das Korn fragen",
+            "stat": "cha",
+            "ok": "Gerührt verrieten erfahrene Sieder genau, wie Brise und Flammenführung die Korngröße bestimmen.",
+            "ko": "Aufdringliches Ausfragen mitten im hektischen Siedebetrieb brachte nur barsche Zurückweisung ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na19",
+      "m": "scene",
+      "title": "Freigelegten Verwerfungsschnitt zeichnen: {a}",
+      "ladder": [
+        "Regenausgespülte rote Erdwand am Bergpfad",
+        "Hügelkuppe mit offener Kiesschicht jenseits des Bachs",
+        "Kuchenartig geschichteter Hanganriss am Passweg",
+        "Versetzt gebrochene Streifenfelswand am Flusskliff",
+        "Berghang mit schwarzem Kohleflöz bei Mungyeong",
+        "Verbogene Faltenfelswand in einer Schlucht bei Yeongwol",
+        "Rot-grau geschichtete Großsteilwand im Taebaek-Gebirge",
+        "Wellenausgehöhlte fünffarbige Schichtwand in Gwanbuk",
+        "Mächtiges Verwerfungskliff auf der Hauptkammhöhe",
+        "Richtschichtkliff zur Erforschung des Landeswandels"
+      ],
+      "scene": {
+        "setup": "{a} — Nach schwerem Regen brach eine Flanke ab und legte tief verborgene mehrlagige Gesteinsschichten frei. Bevor Geröll sie wieder verschüttet oder weiter abrutscht, müssen Schichtfolge und Neigung gezeichnet werden.",
+        "opts": [
+          {
+            "t": "Sicheren Abstand vor Steinschlag wahren und die Proportionen durch einen Peilrahmen maßstabsgetreu abzeichnen",
+            "stat": "tac",
+            "ok": "Ohne den brüchigen Hang zu betreten, gelang eine sichere und exakte Zeichnung der versetzten Schichten.",
+            "ko": "Zu dichtes Herantreten unter die Bruchkante löste rieselndes Geröll aus und erzwang hastige Flucht."
+          },
+          {
+            "t": "Die Abfolge von verfestigtem Kies, Sand und Ton von unten nach oben prüfen, um die Erdverschiebung zu klären",
+            "stat": "int",
+            "ok": "Die schlüssige Erklärung, wie gewaltige Kräfte flache Schichten verschoben, verblüffte die Gelehrtenwelt.",
+            "ko": "Überkippte Erdschichten wurden verkehrt herum gedeutet und brachten die Beschreibung in Widersprüche."
+          },
+          {
+            "t": "Verschiedenfarbige Gesteinssplitter Schicht für Schicht aufsammeln und originalgetreu in ein Holzkästchen legen",
+            "stat": "cra",
+            "ok": "Ein handtellergroßer Schaukasten bildete die mächtige Steilwand für Studien am Schreibtisch perfekt nach.",
+            "ko": "Unbeschriftete Splitter wanderten lose in einen Sack und mischten obere wie untere Schichten heillos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na20",
+      "m": "scene",
+      "title": "Echtheit roher Edelsteine prüfen: {a}",
+      "ladder": [
+        "Klare Bergkristallperlen auf dem Marktstand",
+        "Blasse Amethyststücke im Bündel eines Hausierers",
+        "Grüner Flussspatbrocken eines reichen Gutsherrn",
+        "Sechseckiger Weißquarzkristall vom Namsan bei Gyeongju",
+        "Hellgrüner Nephritblock aus den Bergen von Chuncheon",
+        "Klarer Beryllkristall aus den Gruben von Dancheon",
+        "Westlicher Bernstein und Achat über Gwanseo-Dolmetscher",
+        "Kostbarer Aquamarinkristall im Juwelenladen der Sechs Gilden",
+        "Versiegelte gelbe und blaue Tributjade im Steueramtsgewölbe",
+        "Makellose weiße Spitzenjade für das Königliche Staatssiegel"
+      ],
+      "scene": {
+        "setup": "{a} — Unter die Handelsware haben sich gebranntes Glas und gefärbter Bleistein als angebliche Edelsteine gemischt. Ohne einen einzigen Kratzer zu hinterlassen, müssen Härte, Lichtbrechung und Kühle das Echte scheiden.",
+        "opts": [
+          {
+            "t": "Im Sonnenlicht feine Luftbläschen von Naturmaserung unterscheiden und die Härte an einer Quarzkante testen",
+            "stat": "int",
+            "ok": "Kugelrunde Luftbläschen im Glas verrieten jede raffinierte Fälschung auf den ersten Blick.",
+            "ko": "Natürliche Einschlüsse wurden irrig für Glasblasen gehalten und blamierten das Urteil vor allen."
+          },
+          {
+            "t": "Vor Händlern und Schaulustigen die Merkmale von Echtstein und Fälschung klar benennen und den Betrüger bloßstellen",
+            "stat": "spe",
+            "ok": "Schlagende Beweise trieben den erröteten Schwindler zur Flucht, während dankbare Käufer Beifall spendeten.",
+            "ko": "Blendende Ausreden des Hausierers verwirrten die Menge und ließen das Echtheitsurteil im Lärm untergehen."
+          },
+          {
+            "t": "Selbst feinste Innenrisse echter Rohsteine aufzeigen, um maßlos aufgeblähte Preise auf den wahren Wert zu senken",
+            "stat": "biz",
+            "ok": "Genaue Einstufung führte zu einem vernünftigen Preis, dem Käufer wie Verkäufer zufrieden zustimmten.",
+            "ko": "Eine zu hoch angesetzte Preisschätzung sprengte das Budget des Käufers und sorgte für Unmut."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na21",
+      "m": "scene",
+      "title": "Frost- und Nebelkleinklima erforschen: {a}",
+      "ladder": [
+        "Spätfrostiger Feldrain im schattigen Bergtal",
+        "Morgennebel-Flussbecken in den Niederungen",
+        "Raureifblühende Schattenschlucht hinter dem Pass",
+        "Sommereiskühle Windlochmulde im Sobaek-Gebirge",
+        "Kaltluftströmende Geröllhalde im Hochtal von Miryang",
+        "Frühfrostbecken auf der Hochebene von Jinan",
+        "Regenwolkenfangendes Hochplateau am Daegwallyeong",
+        "Schneesturmgepeitschte Kaltebene auf dem Gaema-Plateau",
+        "Schneebedecktes Cheonji-Ufer auf dem Baekdu-Gipfel",
+        "Sondermessplatz zur Korrektur des Agrarkalenders"
+      ],
+      "scene": {
+        "setup": "{a} — Nur einen Pass vom milden Nachbardorf entfernt fällt hier früher Reif oder bildet sich gar im Hochsommer Eis. Geländekessel und Windkanäle hinter diesem Kleinklima müssen für den Bauernkalender geklärt werden.",
+        "opts": [
+          {
+            "t": "Kesselform der Berge sowie nächtliche und tägliche Kaltluftbahnen anhand genauer Skizzen untersuchen",
+            "stat": "int",
+            "ok": "Das Zusammenspiel eisiger Geröllspaltenluft und tiefer Talkessel klärte sich und berichtigte die Aussaattermine.",
+            "ko": "Grobe Höhenschätzungen verfehlten die verborgene Felsspalte, aus der die kalte Luft strömte."
+          },
+          {
+            "t": "Eisigem Morgenreif und dichtem Nebel trotzen, um den Temperaturwandel von vor Sonnenaufgang bis Mittag zu messen",
+            "stat": "str",
+            "ok": "Steif gefrorene Finger lohnten sich, denn Bildung und Schmelze der Reifkristalle wurden lückenlos erfasst.",
+            "ko": "Fröstelnder Rückzug ans Lagerfeuer verpasste den entscheidenden Kältesturz kurz vor Sonnenaufgang."
+          },
+          {
+            "t": "Alteingesessene Dorfälteste aufsuchen und ihre Erfahrungen zum jährlichen Beginn von Frühfrost und Nebel sammeln",
+            "stat": "cha",
+            "ok": "Erprobtes Wissen der Alten über Wettervorboten schloss jede Lücke in den Messaufzeichnungen.",
+            "ko": "Plumpes Ausfragen ohne höflichen Gruß machte die Alten misstrauisch, sodass sie abwehrend schwiegen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na22",
+      "m": "scene",
+      "title": "Schwere Mineralkörner aus Flussbänken waschen: {a}",
+      "ladder": [
+        "Glitzernde Glimmerfurt an der Dorfbachschleife",
+        "Dunkelrote Granatkiesbank an der Flussfurt",
+        "Schwerer Eisensandbach am Bergtalzusammenfluss",
+        "Feine Goldsand-Kiesfläche am Ufer von Hongcheon",
+        "Magnetitstaub-Sammelstelle am Bach von Geumseong",
+        "Schwersand-Ablagerungsfurt tief in Jeongseon",
+        "Bergkristallstaub-Untiefe am Soyanggang bei Chuncheon",
+        "Grobkörnige Seifengoldschicht am Fluss in Sunan",
+        "Seltene Schwersandbank am großen Strom von Bukcheong",
+        "Landesweite Seifenerz-Sammelstelle des Steueramts"
+      ],
+      "scene": {
+        "setup": "{a} — Wo die Strömung in Flussbiegungen abnimmt, sinken schwere, von oberen Felsbergen abgetragene Mineralkörner unter den Sand. Geschicktes Auswaschen in der Holzschüssel verrät verborgene Hauptadern im Gebirge.",
+        "opts": [
+          {
+            "t": "Die Holzschüssel im Takt der Wellen kreisen lassen, leichten Sand fortspülen und nur Schwersand am Boden halten",
+            "stat": "cra",
+            "ok": "Als klare Mondsichel blieben gelber Goldstaub, roter Granat und schwarzer Magnetit sauber am Schüsselboden.",
+            "ko": "Zu steiles Kippen der Schüssel spülte samt dem leichten Sand auch die schweren Erzkörner fort."
+          },
+          {
+            "t": "Den Abrieb an den Kanten der ausgewaschenen Körner prüfen, um die Nähe der Hauptader flussaufwärts zu bestimmen",
+            "stat": "int",
+            "ok": "Scharfkantige Kristallkörner wiesen fünf Meilen flussaufwärts direkt zur unentdeckten Mutterader.",
+            "ko": "Rundgeschliffene Körner aus ferner Höhe verleiteten zur fruchtlosen Suche am nächstbesten Hang."
+          },
+          {
+            "t": "Im eiskalten Flusswasser stehen und schweren Grundsand sackweise unter grobem Geröll heraufschaufeln",
+            "stat": "str",
+            "ok": "Kräftiges Graben bis in Felsspalten des Flussbetts förderte grobe, reichhaltige Mineralproben zutage.",
+            "ko": "Ein Wadenkrampf im eisigen Wasser zwang nach spärlichem Oberflächensand zum vorzeitigen Ausstieg."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na23",
+      "m": "scene",
+      "title": "Abweichende Bergwegentfernungen korrigieren: {a}",
+      "ladder": [
+        "Berghangpfad zwischen Unterdorf und Marktplatz",
+        "Fährweg am Grenzbach zweier Kreise",
+        "Steilweg vom Südtor der Bergfeste zum Signalfeuer",
+        "Schroffe Schluchtstraße zwischen zwei Poststationen",
+        "Steiler Passweg zwischen den drei Toren von Joryeong",
+        "Kurvenreiche Ostpassroute über den Daegwallyeong",
+        "Hauptfähren und Gebirgspässe der großen Samnam-Straße",
+        "Küstenpostroute und Bergfestungsabschnitt in Gwanbuk",
+        "Gebirgskamm-Vermessungsabschnitt der Großen Landeskarte",
+        "Königliche Richtlinie der Hauptrouten aller Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Alte Ortsbücher geben die Strecke kurz wie im Flachland an, doch steile Kehren bringen Reisende oft in Not. Schrittseil und Peilgerät müssen wahre Weglänge sowie Passhöhe neu vermessen.",
+        "opts": [
+          {
+            "t": "Mit gleichmäßigem Schritt und Messleine jede Kehre messen und per Dreiecksrechnung die Luftlinie abgleichen",
+            "stat": "int",
+            "ok": "Getrennt vermerkte Kehrenlänge und Luftlinie hoben die Genauigkeit von Ortsbuch und Karte gewaltig.",
+            "ko": "Fehlender Neigungsausgleich am Steilhang rechnete wie in der Ebene und ließ Restfehler stehen."
+          },
+          {
+            "t": "Gehilfen auf gegenüberliegenden Gipfeln postieren und per Flaggensignal freie Sichtlinien abstecken",
+            "stat": "tac",
+            "ok": "Durchgehende Peillinien über Kämme hinweg erfassten das Geländegerüst eines weiten Abschnitts fehlerfrei.",
+            "ko": "Missverstandene Flaggenzeichen führten den Gehilfen auf den falschen Gipfel und verzogen die Messlinie."
+          },
+          {
+            "t": "Schweres Messgerät schultern und den gesamten steilen Passabschnitt eigenfüßig auf und ab abgehen",
+            "stat": "str",
+            "ok": "Durchgelaufene Strohsandalen brachten verborgene Klippen und Quellen ans Licht, die jedem Amtsbuch fehlten.",
+            "ko": "Atemnot auf halber Höhe ließ das letzte Wegstück nur nach grober Schätzung eines Postläufers eintragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na24",
+      "m": "scene",
+      "title": "Mineralproben im Archivgewölbe konservieren: {a}",
+      "ladder": [
+        "Feucht gewordener Kieselkorb in der Studierstube",
+        "Schimmelbefallener Steinkasten im Archiv der Kreisschule",
+        "Undichte Erzkiste im Lager der Kreisverwaltung",
+        "Grünspanige Kupfererzlade in der Naturkammer der Provinz",
+        "Fels- und Fossilienregal neben der Sungkyunkwan-Bibliothek",
+        "Feuchtes Acht-Provinzen-Erzdepot im Bergamt des Steueramts",
+        "Meteoriten- und Magnetsteinschrank der Hofsternwarte",
+        "Salzausblühende Meeresmuscheltruhe im Kabinettsarchiv",
+        "Edelstein- und Naturkundekammer der Hofbibliothek",
+        "Königliche Schatzkammer der Naturkunde-Sammlung"
+      ],
+      "scene": {
+        "setup": "{a} — Eindringende Regenzeitfeuchte lässt Schwefelkies zu weißem Pulver zerfallen und weicht Papieretiketten auf. Unverträgliche Steine müssen sofort getrennt und trocken gelagert werden, sonst verdirbt die Sammlung.",
+        "opts": [
+          {
+            "t": "Feuchteempfindliche Schwefelerze und salzige Proben getrennt isolieren sowie Holzkohle und Kalksäckchen auslegen",
+            "stat": "int",
+            "ok": "Gegenseitige Zersetzung hörte schlagartig auf, und trockene Frische kehrte ins gesamte Gewölbe zurück.",
+            "ko": "Ein direkt an die Schachtel gelegter Branntkalkbeutel versengte durch Reaktionshitze das feine Papier."
+          },
+          {
+            "t": "Bröckelnde Oberflächen behutsam trocken abbürsten und die Stücke in wachsversiegelte Paulownia-Kästchen betten",
+            "stat": "cra",
+            "ok": "Außenluft und Nässe blieben ausgesperrt, während frische Indigoschilder die verblichenen Etiketten ersetzten.",
+            "ko": "Voreiliges Einlegen in noch feuchten Wachslack klebte die Probenunterseiten fest ans Holz."
+          },
+          {
+            "t": "Neue Lüftungsregeln für die Gewölbefenster aufstellen und Wärter für trockene wie nasse Witterung schulen",
+            "stat": "tac",
+            "ok": "Wettergerechtes Lüften bürgerte sich fest ein und verhinderte künftige Feuchteschäden zuverlässig.",
+            "ko": "Weit geöffnete Luken im Morgennebel ließen erst recht klamme Luft durch alle Regale ziehen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na25",
+      "m": "scene",
+      "title": "Gezeitenkerben an Küstenfelsen vermessen: {a}",
+      "ladder": [
+        "Gezeitengefärbte Uferkiesel einer kleinen Westmeerbucht",
+        "Gezeitenrinne im weiten Watt vor Ganghwa",
+        "Wellenunterspülter Schichtfelsen am Hafen der Asan-Bucht",
+        "Springflut-Riffkante vor der Küste von Gunsan",
+        "Wasserlinienbänder einer Meereshöhle der Südmeerinseln",
+        "Wellengekerbtes Steilufer am Ostmeer bei Ulsan",
+        "Strömungsgeschliffene Klippen vor der Insel Baengnyeong",
+        "Wellengefurchte Yongmeori-Tuffsteinwand auf Jeju",
+        "Gezeiten-Richtriffe der südwestlichen Hauptwasserstraßen",
+        "Norm-Beobachtungsfels für die Gezeitentafeln der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — In halber Höhe der Felswand ziehen sich über Generationen ausgewaschene Flutkerben und Seepockenbänder entlang. Wasserstände nach Mondphasen und Felsabtrag müssen für das Küstenhandbuch vermessen werden.",
+        "opts": [
+          {
+            "t": "Höchst- und Tiefstwasserlinien von Neumond bis Vollmond über Spring- und Nippflut vergleichend aufzeichnen",
+            "stat": "int",
+            "ok": "Mondphasen und Felsmarken griffen exakt ineinander und schufen verlässliche Richtlinien für die Schifffahrt.",
+            "ko": "Sturmgetriebene Spritzwasserspuren wurden für Flutmarken gehalten und blähten die Tidenhubrechnung auf."
+          },
+          {
+            "t": "Die kurze Ebbe nutzen, vorsichtig über glitschige Algenfelsen absteigen und die Kerbentiefe rasch ausmessen",
+            "stat": "tac",
+            "ok": "Vor Rückkehr der Flut waren Kerbentiefe und Gesteinsmaserung am Felsfuß sicher und flink vermessen.",
+            "ko": "Ins Schauen vertieft wurde die steigende Flut zu spät bemerkt und durchnässte beim Hochklettern den Saum."
+          },
+          {
+            "t": "Bei einer Schale Reiswein mit erfahrenen Schiffern plaudern, um Strömungswechsel und versteckte Riffe zu erfragen",
+            "stat": "cha",
+            "ok": "Offenherzig teilten die Schiffer überliefertes Gezeitenwissen und genaue Lagen verborgener Unterwasserfelsen.",
+            "ko": "Eingeschüchtert vom rauen Seemannston blieb es bei Höflichkeiten ohne brauchbare Gezeitenkunde."
+          }
+        ]
+      }
+    }
+  ]
+}

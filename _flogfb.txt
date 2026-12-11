@@ -1,0 +1,44 @@
+  /* ---------- 태형(곤장) 대체판: People1209(people1209.js) 가 없는 판(체험판)에서만 쓴다. people1209 의 태형 글·연출을 그대로 옮김 ---------- */
+  const FTX = {
+    a_flog: '태형|Flogging|笞刑|笞刑|笞刑|Azotes|Açoitamento|Rutenstrafe|Bastonnade|Порка|Đánh roi|Hukuman cambuk|Değnek cezası|Chłosta|Bastonatura|Покарання різками|โทษเฆี่ยนตี|عقوبة الجلد',
+    flog_s1: '형틀에 엎드린 죄인 뒤로 포졸이 곤장을 치켜들었다.|Behind the figure laid on the frame, a constable raised the paddle.|形台に伏せた罪人の後ろで捕卒が杖を振り上げた。|趴在刑架上的罪人身后，捕快举起了刑杖。|趴在刑架上的罪人身後，捕快舉起了刑杖。|Tras el reo tendido en el potro, un alguacil alzó la vara.|Atrás do réu deitado no cavalete, um guarda ergueu a vara.|Hinter dem auf dem Gestell Liegenden hob ein Wächter den Stock.|Derrière le condamné couché sur le chevalet, un garde leva le bâton.|Позади лежащего на раме стражник поднял палку.|Sau lưng người nằm trên giá, nha dịch giơ gậy lên.|Di belakang terpidana yang tengkurap, seorang petugas mengangkat tongkat.|Çerçeveye yatırılanın ardında bir muhafız sopayı kaldırdı.|Za leżącym na ławie strażnik uniósł kij.|Dietro il condannato disteso sul cavalletto, una guardia alzò il bastone.|Позаду лежачого на рамі вартовий підняв києм.|ด้านหลังผู้ถูกวางบนแท่น เจ้าหน้าที่ยกไม้ขึ้น|خلف المحكوم المستلقي على الإطار رفع حارس العصا.',
+    flog_s2: '딱!|Thwack!|ぱしん！|啪！|啪！|¡Zas!|Tá!|Klack!|Clac !|Хлоп!|Chát!|Tak!|Tak!|Trzask!|Tac!|Ляп!|แปะ!|طَق!',
+    flog_s3: '태형을 집행하였다.|The flogging was carried out.|笞刑を執行した。|笞刑已执行。|笞刑已執行。|Se ejecutó la pena de azotes.|A pena de açoites foi executada.|Die Rutenstrafe wurde vollzogen.|La bastonnade a été exécutée.|Наказание порцией ударов исполнено.|Hình phạt đánh roi đã thi hành.|Hukuman cambuk telah dilaksanakan.|Değnek cezası uygulandı.|Wykonano karę chłosty.|La bastonatura è stata eseguita.|Покарання різками виконано.|ลงโทษเฆี่ยนตีเรียบร้อย|نُفذت عقوبة الجلد.',
+    flog_ok: '확인|OK|確認|确定|確定|Aceptar|OK|OK|OK|ОК|OK|OK|Tamam|OK|OK|ОК|ตกลง|حسنًا',
+    flog_done: '{n}에게 태형을 내렸다. 곤장 소리와 함께 처벌이 끝났다.|{n} was sentenced to flogging. The punishment ended with the sound of the paddle.|{n}に笞刑を下した。杖の音とともに処罰は終わった。|对{n}处以笞刑。伴随杖声，惩处结束。|對{n}處以笞刑。伴隨杖聲，懲處結束。|{n} recibió la pena de azotes. El castigo terminó con el sonido de la vara.|{n} recebeu a pena de açoites. O castigo terminou com o som da vara.|{n} erhielt die Rutenstrafe. Mit dem Klang des Stocks war die Strafe vorbei.|{n} a reçu la bastonnade. La peine s’est achevée au bruit du bâton.|{n} приговорён к порке. Наказание закончилось под звук палки.|{n} bị phạt đánh roi. Hình phạt kết thúc cùng tiếng gậy.|{n} dijatuhi hukuman cambuk. Hukuman selesai dengan bunyi tongkat.|{n} değnek cezasına çarptırıldı. Ceza sopa sesiyle sona erdi.|{n} skazano na chłostę. Kara skończyła się wraz z odgłosem kija.|{n} è stato condannato alla bastonatura. La pena si è conclusa con il suono del bastone.|{n} засуджено до покарання різками. Кара закінчилась під звук києм.|{n} ถูกลงโทษเฆี่ยนตี การลงโทษจบลงพร้อมเสียงไม้|حُكم على {n} بالجلد وانتهت العقوبة مع صوت العصا.',
+  };
+  const FLANGS = ['ko','en','ja','zh-CN','zh-TW','es','pt','de','fr','ru','vi','id','tr','pl','it','uk','th','ar'];
+  const lang0 = () => { try { return typeof lang === 'function' ? lang() : 'ko'; } catch (e) { return 'ko'; } };
+  const FIDX = () => { const i = FLANGS.indexOf(lang0()); return i < 0 ? 1 : i; };
+  function L(k, o) { const row = FTX[k]; if (!row) return k; const a = row.split('|'); let s = a[FIDX()] || a[1] || a[0]; if (o) for (const x in o) s = s.split('{' + x + '}').join(o[x]); return s; }
+  function knock(vol) { try { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return; const ac = new AC(), n = ac.sampleRate * 0.09, buf = ac.createBuffer(1, n, ac.sampleRate), d = buf.getChannelData(0); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 5); const src = ac.createBufferSource(), g = ac.createGain(), f = ac.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 1400; g.gain.value = vol || 0.5; src.buffer = buf; src.connect(f); f.connect(g); g.connect(ac.destination); src.start(); setTimeout(() => { try { ac.close(); } catch (e) { } }, 400); } catch (e) { } }
+  function drawDoll(g, x, y, k, col, pants) { g.fillStyle = col; g.fillRect(x - 12 * k, y - 36 * k, 24 * k, 36 * k); g.fillStyle = pants; g.fillRect(x - 12 * k, y - 14 * k, 24 * k, 14 * k); g.fillStyle = '#d9b48a'; g.beginPath(); g.arc(x, y - 46 * k, 9 * k, 0, 6.3); g.fill(); g.fillStyle = '#3a2a1a'; g.fillRect(x - 9 * k, y - 56 * k, 18 * k, 5 * k); }
+  function paint(cv, mode, img) {
+    const g = cv.getContext('2d'), W = cv.width, H = cv.height; g.clearRect(0, 0, W, H);
+    if (img) g.drawImage(img, 0, 0, W, H); else {
+      g.fillStyle = '#8a6a44'; g.fillRect(0, 0, W, H); g.fillStyle = '#6f5334'; g.fillRect(0, H * 0.62, W, H * 0.38); g.fillStyle = '#a07a4e'; g.fillRect(W * 0.1, H * 0.62, W * 0.8, 6);       // 나무 받침대
+      const near = mode === 'near', k = near ? 1.6 : 0.8, cx = W * 0.5, by = H * (near ? 0.74 : 0.6);
+      g.fillStyle = '#5a4026'; g.fillRect(cx - 90 * k, by - 26 * k, 180 * k, 14 * k); g.fillRect(cx - 80 * k, by - 12 * k, 8 * k, 26 * k); g.fillRect(cx + 72 * k, by - 12 * k, 8 * k, 26 * k);   // 형틀
+      g.fillStyle = '#c9b184'; g.fillRect(cx - 60 * k, by - 40 * k, 120 * k, 14 * k);                                                         // 엎드린 인형(바지 입음, 상처·피 없음)
+      g.fillStyle = '#d9b48a'; g.beginPath(); g.arc(cx - 70 * k, by - 34 * k, 8 * k, 0, 6.3); g.fill();
+      g.fillStyle = '#5b6b86'; g.fillRect(cx + 4 * k, by - 40 * k, 56 * k, 14 * k);
+      drawDoll(g, cx + 105 * k, by + 2 * k, k, '#7a2f2f', '#3a3a3a');                                                                        // 포졸 인형
+      g.strokeStyle = '#4a321c'; g.lineWidth = 5 * k; g.beginPath(); g.moveTo(cx + 105 * k, by - 40 * k); g.lineTo(cx + 105 * k, by - 100 * k); g.stroke();   // 치켜든 곤장(정지)
+    }
+  }
+  function flogWood(rec) {
+    try {
+      const old = document.getElementById('flog1209'); if (old) old.remove();
+      const ov = document.createElement('div'); ov.id = 'flog1209'; ov.style.cssText = 'position:fixed;left:0;top:0;right:0;bottom:0;z-index:99999;background:rgba(15,10,5,0.86);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:inherit;color:#f3e6c8';
+      const cv = document.createElement('canvas'); cv.width = 640; cv.height = 360; cv.style.cssText = 'max-width:92vw;border:4px solid #5a4026;border-radius:6px'; const cap = document.createElement('div'); cap.style.cssText = 'margin:14px;font-size:20px;text-align:center;max-width:80vw;min-height:56px';
+      const ok = document.createElement('button'); ok.textContent = L('flog_ok'); ok.style.cssText = 'padding:8px 28px;font-size:16px;visibility:hidden'; ov.appendChild(cv); ov.appendChild(cap); ov.appendChild(ok); document.body.appendChild(ov);
+      let img = null; const im = new Image(); im.onload = () => { img = im; paint(cv, 'near', img); }; im.src = 'img/flog_scene.webp';
+      paint(cv, 'near', img); cap.textContent = L('flog_s1');
+      const done = () => { try { ov.remove(); } catch (e) { } const t = L('flog_done', { n: rec.name || '' }); G.news.push(t); };
+      ok.onclick = done; const hits = 1 + Math.floor(Math.random() * 2);
+      setTimeout(() => { paint(cv, 'far', img); cap.textContent = ''; }, 1800);
+      for (let i = 0; i < hits; i++) setTimeout(() => { knock(0.5); cap.textContent = L('flog_s2'); }, 2600 + i * 900);
+      setTimeout(() => { cap.textContent = L('flog_s3'); ok.style.visibility = 'visible'; }, 2600 + hits * 900 + 500);
+    } catch (e) { flogDefault(rec); }
+  }
+  function flogDefault(rec) { const t = L('flog_done', { n: rec.name || '' }); try { G.news.push(t); toast(t); } catch (e) { } }

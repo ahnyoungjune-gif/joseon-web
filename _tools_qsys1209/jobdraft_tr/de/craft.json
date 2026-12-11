@@ -1,0 +1,1018 @@
+{
+  "job": "craft",
+  "name": "Feinschmied",
+  "chapters": [
+    "Blasebalg-Gehilfe der Werkstatt",
+    "Feilenlehrling der Hofhandwerker",
+    "Schmuckflicker in der Seitengasse",
+    "Silberschmied auf dem Marktplatz",
+    "Brautschmuckmeister der Kreisstadt",
+    "Obermeister für Tributschmuck der Provinz",
+    "Werkmeister des Arbeitsministeriums",
+    "Hofjuwelier des Königlichen Gewandamtes",
+    "Schatzmeister der Hofzeremonien",
+    "Unübertroffener Großmeister der Feinkunst"
+  ],
+  "templates": [
+    {
+      "id": "cr01",
+      "m": "scene",
+      "title": "Haarfeine Silberfäden eintreiben: {a}",
+      "ladder": [
+        "Kleiner Briefbeschwerer am Gelehrtentisch",
+        "Nähschcherengriff aus der Frauenstube",
+        "Pfeifenrohrhülse aus dem Herrenzimmer",
+        "Kerzenleuchterfuß eines Adelshauses",
+        "Säbelstichblatt eines Offiziers",
+        "Gusseisernes Räuchergefäß des Ahnenschreins",
+        "Handkohlenbecken der Kreisamtshalle",
+        "Wassertropfer-Kästchen der Gesandtschaft",
+        "Königliches Reibstein-Etui",
+        "Stichblatt des königlichen Zeremonialschwerts"
+      ],
+      "scene": {
+        "setup": "{a} — Auf die schwarz gefärbte Oberfläche werden silberne Wolkenlinien feiner als ein Haar eingehämmert, doch an den Kanten sind die Meißelkerben zu flach, sodass sich der Silberdraht immer wieder hebt. Vor dem Lackieren und Einbrennen muss der Kreuzhieb gleichmäßig nachgeschärft werden.",
+        "opts": [
+          {
+            "t": "Den Einseitmeißel schräg ansetzen, feine Kreuzgrate aufwerfen und den Silberfaden mit dem Hirschhornhammer festklopfen",
+            "stat": "cra",
+            "ok": "Winzige Eisengrate halten den Silberdraht eisern fest, sodass silberne Wolken gestochen scharf auf tiefschwarzem Grund hervortreten.",
+            "ko": "Ein ungleichmäßiger Hammerschlag reißt einen dünnen Silberfaden entzwei, sodass die Ansatzstelle mühsam nachgefüllt werden muss."
+          },
+          {
+            "t": "Die Musterabstände proportional zur Wölbung neu verteilen, damit keine Fadenlinie über scharfe Knickkanten läuft",
+            "stat": "int",
+            "ok": "Geschmeidige Wolkenlinien umfließen jede Kante ohne Ablösen und verleihen dem Stück edle Würde.",
+            "ko": "Über dem Rechnen zieht Handschweiß auf das aufgeraute Eisen, sodass es erst über Holzkohle getrocknet werden muss."
+          },
+          {
+            "t": "Mit der lizenzierten Silberschmiede verhandeln, um geschmeidigen Feinsilberdraht ohne jede Verunreinigung zu beziehen",
+            "stat": "biz",
+            "ok": "Der zähe Reinsilberfaden schmiegt sich selbst in flache Rillen sauber ein und steigert Tempo wie Güte zugleich.",
+            "ko": "Beim Preisdrücken geraten ungleich dicke Stränge darunter, die nochmals durch das Zieheisen gezogen werden müssen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr02",
+      "m": "scene",
+      "title": "Perlmutteinlagen auf den Deckel setzen: {a}",
+      "ladder": [
+        "Kleines Garnspulenkästchen einer Bäuerin",
+        "Kamelienöl-Kammkästchen der Frauenstube",
+        "Nähkorb aus einer Brautaussteuer",
+        "Spiegelständer mit Pflaumenblütenmuster",
+        "Niedriger Schriftenschrank eines Gelehrten",
+        "Dreistöckiger Kleiderschrank eines Ministers",
+        "Geschenktruhe mit Zehn-Langlebigkeits-Symbolen",
+        "Brauttruhe für die Hochzeit der Kronprinzessin",
+        "Rankenverzierte Lacktruhe der Königin",
+        "Schatzschatulle für königliche Ernennungsurkunden"
+      ],
+      "scene": {
+        "setup": "{a} — Auf den getrockneten Rohlackgrund werden hauchdünn geschliffene, mit der Laubsäge ausgeschnittene Seeohrschalen gesetzt, doch an runden Kanten drohen die Plättchen zu brechen. Fischleimdichte und Kolbenwärme müssen fein abgestimmt werden, damit alles fugenlos haftet.",
+        "opts": [
+          {
+            "t": "An gewölbten Stellen mit der Messerspitze feine Ritzlinien ziehen, damit sich das Perlmutt durch sanftes Brechen der Rundung anschmiegt",
+            "stat": "cra",
+            "ok": "Fein gegliederte Schimmerflächen umschließen die runde Kante nahtlos und entfalten plastischen RegenbogenGlanz.",
+            "ko": "Ein zu kräftiger Messerschnitt bricht eine Blütenblattspitze ab, sodass ein neues Stück ausgesägt werden muss."
+          },
+          {
+            "t": "Das Mischverhältnis aus Fischblasenleim und Tierleim der Luftfeuchte anpassen und die Hitze des Bügeleisens in Holzkohlenasche zügeln",
+            "stat": "int",
+            "ok": "Der Leim schmilzt gleichmäßig ohne Klumpen oder Versengen und bindet so fest, dass kein Fingernagel ein Plättchen lösen kann.",
+            "ko": "Am Rand erstarrt der Fischleim rascher als gedacht, sodass heißer Dampf aufgeblasen und nachgepresst werden muss."
+          },
+          {
+            "t": "Die Abfolge zwischen Lackmeister und Schleifgehilfen am Wasserstein nahtlos aufeinander abstimmen",
+            "stat": "tac",
+            "ok": "Trocknung und Zwischenlack greifen ohne eine Flocke Staub ineinander und ergeben eine spiegelklare Lackfläche.",
+            "ko": "Die Tür der Trockenkammer schließt verspätet, ein Körnchen Blütenstaub setzt sich fest und erzwingt Nachschliff an dieser Stelle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr03",
+      "m": "scene",
+      "title": "Nassschliff mit Granatsand auf Hochglanz: {a}",
+      "ladder": [
+        "Jadestift am Zopfband eines Mädchens",
+        "Schlichtes Jaderingpaar einer jungen Braut",
+        "Pflaumen-Bambus-Haarnadel einer Edelfrau",
+        "Schmetterlingsanhänger einer betagten Dame",
+        "Weißjade-Gürtelgehänge der Hauptlinien-Gattin",
+        "Lotosknospen-Phönixnadel einer Ministergattin",
+        "Blaujade-Doppelnadel einer Fürstenhochzeit",
+        "Pfingstrosen-Haarnadel für die Kronprinzessin",
+        "Drachenkopf-Jadenadel für die Königinwitwe",
+        "Phönix-Prunkhaarnadel zum Staatsgewand der Königin"
+      ],
+      "scene": {
+        "setup": "{a} — Nach dem Grobschliff auf dem Wetzstein zeigen sich auf der Oberfläche noch haarfeine Kratzer, die den sanften Tiefenglanz trüben. Mit feinem Schleifsand und nasser Lederscheibe muss der Stein behutsam entlang seiner Maserung poliert werden.",
+        "opts": [
+          {
+            "t": "Den Schleifsand in Wasser aufschlämmen, nach Sinktempo in fünf Feinheitsstufen scheiden und streng der Reihe nach polieren",
+            "stat": "int",
+            "ok": "Frei von jedem groben Korn tilgt der feinste Schlamm alle Kratzer und lockt ein klares inneres Leuchten hervor.",
+            "ko": "In eine mittlere Schale gerät etwas gröberes Pulver, sodass eine Fläche von Grund auf neu poliert werden muss."
+          },
+          {
+            "t": "Das Tempo der Tretscheibe mit den Fingerspitzen steuern und mit Hirschleder samt Schweineschmalz und Alaunpulver abreiben",
+            "stat": "cra",
+            "ok": "Ein tiefer, samtiger Glasglanz wie frischer Morgentau tritt hervor und zieht alle Blicke in seinen Bann.",
+            "ko": "Unbemerkte Reibungshitze lässt feine Adern an einer Stelle weißlich anlaufen, bis kaltes Wasser und Nachpolitur helfen."
+          },
+          {
+            "t": "Dem ungeduldigen Auftraggeber die Eigenart der Steinmaserung und den Wert sorgsamer Handpolitur darlegen, um Spielraum zu gewinnen",
+            "stat": "spe",
+            "ok": "Die Einsicht, dass Hast ein unvergängliches Kleinod verdirbt, überzeugt das Gegenüber und verschafft großzügigen Aufschub.",
+            "ko": "Die Erklärung leuchtet zwar ein, doch wegen des drängenden Festtermins muss beim Schein der Öllampe durchgearbeitet werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr04",
+      "m": "scene",
+      "title": "Schnurloch beidseitig zur Mitte bohren: {a}",
+      "ladder": [
+        "Kleine Brustbeerperle fürs Kinderfestband",
+        "Karneolperle am Beutelband eines Fräuleins",
+        "Roter Korallenzweig als Brautgeschenk",
+        "Runde Honigbernsteinperle einer Hausherrin",
+        "Schmetterlings-Bernsteinplättchen eines Adelshauses",
+        "Zitronenförmiger Bernstein zum Ehrenfest",
+        "Dreiteiliges Rotkorallengehänge für Hofdamen",
+        "Fledermaus-Goldbernstein zur Prinzessinnenhochzeit",
+        "Großes Perlen-Korallen-Gehänge der Kronprinzessin",
+        "Große Neujahrs-Bernsteintafel für die Königin"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten durch das kostbare Stück soll der Bogenbohrer einen feinen Kanal für die Seidenschnur treiben, doch Reibungshitze droht innere Fasern zu sprengen oder zu verschmelzen. Unter steter Tropfkühlung muss von beiden Enden gebohrt werden, bis sich die Gänge genau in der Mitte treffen.",
+        "opts": [
+          {
+            "t": "Den Zug am Bogenbohrer federleicht lockern und die Ahle unablässig mit kaltem Wasser und Steinmehl benetzen",
+            "stat": "cra",
+            "ok": "Beide feinen Bohrgänge treffen sich exakt in der Mitte ohne den geringsten Versatz.",
+            "ko": "Kurz vor dem Durchbruch splittert durch leichten Druck ein winziges Randkorn ab und muss durch eine Hohlkehle kaschiert werden."
+          },
+          {
+            "t": "Das Stück gegen helles Licht halten, verborgene Spaltlinien ablesen und eine bruchsichere Schrägachse anzeichnen",
+            "stat": "int",
+            "ok": "Der Bohrgang umgeht feine Innenrisse geschickt, sodass selbst straffes Auffädeln keinerlei Bruchgefahr birgt.",
+            "ko": "Hinter einer trüben Wolkenader verbirgt sich ein winziges Luftbläschen, sodass der Bohrweg leicht verschwenkt werden muss."
+          },
+          {
+            "t": "Mit dem Edelsteinhändler vorab eine Vereinbarung über Bruchrisiko und Ersatzrohsteine zu günstigen Bedingungen treffen",
+            "stat": "biz",
+            "ok": "Dichteste Rohware erster Güte samt Ersatzperlen steht bereit, sodass die Hand völlig ruhig arbeiten kann.",
+            "ko": "Der Händler stellt harte Bedingungen, sodass ein Teil des Werklohns gegen den besten fehlerfreien Rohstein eingetauscht wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr05",
+      "m": "scene",
+      "title": "Durchbrochenen Wolkenrand schnitzen: {a}",
+      "ladder": [
+        "Stirnbandknopf aus Rinderhorn eines Landgelehrten",
+        "Runder Schildpattknopf eines Prüfungsabsolventen",
+        "Kleiner Achatknopf eines Akademieschülers",
+        "Schlichter Weißjadeknopf eines Unterbeamten",
+        "Blumen-Grünjadeknopf eines Landrats",
+        "Pflaumenblüten-Goldknopf eines höheren Beamten",
+        "Wolken-Kranich-Jadeknopf eines Provinzgouverneurs",
+        "Glatter Feingoldknopf eines Ministers",
+        "Doppeldrachen-Jadeknopf des Ersten Staatsrats",
+        "Durchbrochener Goldknopf für einen Königlichen Prinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Auf der Rückseite des fingernagelgroßen Schmuckknopfes werden Ösen für das Stirnband ausgearbeitet und ringsum feine Wolkenranken durchbrochen, doch die Stege sind so dünn, dass ein einziger Abrutscher den Rand zerreißt. Bei angehaltenem Atem muss jeder Stichwinkel haargenau sitzen.",
+        "opts": [
+          {
+            "t": "Das Werkstück fest in erstarrtes Kiefernharz mit Ziegelmehl betten und mit Drahtsäge sowie Feinmeißel ausheben",
+            "stat": "cra",
+            "ok": "Das Harzbett schluckt jedes Zittern, sodass haarfeine Wolkenranken ohne einen einzigen Riss klar durchbrochen werden.",
+            "ko": "Beim Ablösen bleiben Harzreste in den engen Schlitzen hängen und müssen geduldig mit Perillaöl aufgeweicht werden."
+          },
+          {
+            "t": "Die Zugkräfte der Stirnbandschnur berechnen und die Stege hinter den Halteösen gezielt kräftiger stehen lassen",
+            "stat": "int",
+            "ok": "Von vorn wirkt das Muster zart und luftig, hält aber selbst festem Schnüren ohne Bruchgefahr stand.",
+            "ko": "Ein hinterer Stützsteg schimmert schräg durch und wird durch ein leicht verbreitertes Wolkenblatt auf der Vorderseite verdeckt."
+          },
+          {
+            "t": "Einem Auftraggeber, der rangwidrigen Prunk verlangt, unter Verweis auf die Reichsordnung ein würdevolles Muster empfehlen",
+            "stat": "spe",
+            "ok": "Die Darlegung eines gesetzestreuen und zugleich vornehmen Entwurfs stellt den Kunden rundum zufrieden.",
+            "ko": "Aus Geltungsdrang besteht er auf äußerster Fülle bis hart an die gesetzliche Grenze, was mühseligste Feinarbeit kostet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr06",
+      "m": "scene",
+      "title": "Hornplatten auf der Rückseite bemalen: {a}",
+      "ladder": [
+        "Kleines Nadeletui für die Aussteuer",
+        "Rückenplatte eines weiten Frisierkamms",
+        "Garnwickelspule einer jungen Ehefrau",
+        "Maßstabplatte aus der Nähstube der Herrin",
+        "Eckplatte eines viereckigen Armkissens",
+        "Blumenverzierter Strumpfschrank der Schwiegertochter",
+        "Spiegelkasten mit Kranichpaar für Hofdamen",
+        "Brautschatulle einer Prinzessin mit Langlebigkeitsmotiv",
+        "Phönix-Kopfendschrank der Kronprinzessin",
+        "Schmuckschatulle der Königin mit Fünf-Gipfel-Motiv"
+      ],
+      "scene": {
+        "setup": "{a} — Auf die Rückseite papierdünn gepresster, glasklarer Rinderhornplatten werden Ockerrot und Auripigment spiegelverkehrt aufgetragen, doch stockender Tierleim droht die Farben verwischen zu lassen. Damit jede Linie von vorn gestochen scharf durchscheint, muss die Malfolge genau stimmen.",
+        "opts": [
+          {
+            "t": "Zuerst feine Tuscheumrisse ziehen und völlig trocknen lassen, ehe helles Weiß und Blattgold in umgekehrter Folge darübergelegt werden",
+            "stat": "int",
+            "ok": "Dreht man die Platte um, leuchten hinter dem klaren Horn farbenprächtige Blüten auf, als wären sie lebendig.",
+            "ko": "Auf noch feuchtes Rot gerät weiße Deckfarbe und läuft rosa aus, sodass das Feld ausgeschabt und neu gemalt werden muss."
+          },
+          {
+            "t": "Gewölbte Hornblätter mit dem Holzkohlebügeleisen glätten und mit Fischleim blasenfrei auf den Holzkern pressen",
+            "stat": "cra",
+            "ok": "Ohne ein einziges Luftbläschen verschmilzt das Horn mit dem Holz zu einer glatten, festen Fläche.",
+            "ko": "Etwas zu starke Bügelhitze kräuselt eine Ecke leicht, die sauber unter einer Kiefernholzleiste eingefasst wird."
+          },
+          {
+            "t": "Einen geschulten Hofmaler für die Vorzeichnung gewinnen und die Farbgehilfen in sauberer Arbeitsteilung anleiten",
+            "stat": "cha",
+            "ok": "Meisterlicher Pinselstrich und feine Hornkunst verbinden sich zu einem seltenen Prachtstück.",
+            "ko": "Aus Gewohnheit vom Papiermalen zieht der Maler die Tuschelinien anfangs zu dick und muss erst auf Hornmalerei eingestellt werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr07",
+      "m": "scene",
+      "title": "Silberscheide löten und Zellenschmelz brennen: {a}",
+      "ladder": [
+        "Schlichtes Schutzmesser einer Bauersfrau",
+        "Gürtelmesser mit Essstäbchen eines Gelehrten",
+        "Achteckiger Silberdolch fürs Schmuckgehänge",
+        "Brautmesser mit Mandarinenten-Muster",
+        "Pflaumen-Bambus-Silberdolch einer Hausherrin",
+        "Chrysanthemen-Golddolch einer hohen Edelfrau",
+        "Bambusknoten-Juwelendolch als Gesandtschaftsgabe",
+        "Schmetterlings-Edelsteindolch einer Prinzessin",
+        "Pfingstrosen-Schutzdolch der Kronprinzessin",
+        "Königlicher Doppeldrachen-Ehrendolch"
+      ],
+      "scene": {
+        "setup": "{a} — Auf die Fuge der fein getriebenen Silberscheide kommen Borax und Silberlot, doch zu starke Flamme würde die benachbarte blaue Emailglasur schwarz verbrennen. Mit dem Blasrohr muss die Hitze auf einen Nadelpunkt gebündelt werden, um die Naht blitzschnell zu schließen.",
+        "opts": [
+          {
+            "t": "Drei Silberlote mit abgestuftem Schmelzpunkt mischen, damit die Naht bindet, noch ehe die Emailglasur weich wird",
+            "stat": "int",
+            "ok": "Die Lötnaht verschwindet spurlos, während eisvogelblaues und violettes Email klar wie Edelsteine ausschmelzen.",
+            "ko": "Das niedrig schmelzende Lot fließt etwas träge und hinterlässt leichten Ruß am Glasurrand, der mit Pflaumenessig abgerieben wird."
+          },
+          {
+            "t": "Mit gleichmäßigem Atem durch das Blasrohr eine nadelspitze Innenflamme exakt entlang der Fuge führen",
+            "stat": "cra",
+            "ok": "Das Silberlot zieht wie Wasser in den Spalt und verbindet Scheide und Stichblatt fugenlos miteinander.",
+            "ko": "Ein kurzer Atemstoß lenkt die Flamme an einen Zierdraht, sodass ein feines Silberblütenblatt neu geformt werden muss."
+          },
+          {
+            "t": "Mit dem Klingenschmied die Maße vorab abgleichen, um Holzfutter und Sperrknopf im Inneren passgenau zu fertigen",
+            "stat": "tac",
+            "ok": "Die Klinge gleitet spielfrei hinein und sitzt unverrückbar fest, bis man den Sperrknopf drückt.",
+            "ko": "Der Klingenrücken fällt eine Spur dicker aus als gezeichnet, sodass die Rille im Blauglockenholz nochmals vertieft wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr08",
+      "m": "scene",
+      "title": "Spiegelverkehrte Siegelschrift stechen: {a}",
+      "ladder": [
+        "Buchsbaumsiegel eines Dorfschullehrers",
+        "Speckstein-Signatursiegel eines Tuschemalers",
+        "Blaustein-Bibliothekssiegel eines Literaten",
+        "Messing-Amtssiegel eines Landrats",
+        "Gussbronze-Siegel einer Provinzverwaltung",
+        "Elfenbeinsiegel für das Sippenregister",
+        "Jadesiegel der Hofbibliothek Gyujanggak",
+        "Großes Staatssiegel für diplomatische Schreiben",
+        "Jadesiegel mit Schildkrötenknauf für den Kronprinzen",
+        "Goldsiegel mit Drachenknauf für königliche Ehrentitel"
+      ],
+      "scene": {
+        "setup": "{a} — In die harte Unterseite werden spiegelverkehrte Zeichen alter Siegelschrift mit Stichel und Meißel eingetieft, doch an rechtwinkligen Strichknicken droht das Material auszubrechen. Mit roter Stempelfarbe abgedrückt muss jeder Strich ungebrochene Kraft ausstrahlen.",
+        "opts": [
+          {
+            "t": "Alte Siegelwörterbücher genau abgleichen und Symmetrie sowie Weißraum im Bronzespiegel überprüfen",
+            "stat": "int",
+            "ok": "Der Zeichenaufbau steht wuchtig wie Fels und entfaltet beim ersten Abdruck auf Papier feierliche Würde.",
+            "ko": "Ein verwickelter Teilstrich blieb ohne Spiegelprobe seitenverkehrt, fällt aber zum Glück noch beim Tuscheabzug auf."
+          },
+          {
+            "t": "Den Einseitstichel steil führen und von der Strichmitte nach außen schälen, um scharfe senkrechte Rillen ohne Randausbruch zu ziehen",
+            "stat": "cra",
+            "ok": "Tiefe, messerscharfe Züge entstehen, in denen sich selbst nach zahllosen Abdrücken keine Stempelfarbe zusetzt.",
+            "ko": "An einer harten Ader rutscht die Spitze leicht ab und hinterlässt eine feine Randspur, die auf dem feinen Stein beigeschliffen wird."
+          },
+          {
+            "t": "Beim Meißeln in Metall oder harte Jade den Siegelkörper mit der linken Faust eisern und völlig erschütterungsfrei festhalten",
+            "stat": "str",
+            "ok": "Dank unbeirrbarer Griffkraft treibt jeder Meißelschlag schnurgerade, kraftvolle Linien voran.",
+            "ko": "Schweiß in der Handfläche lässt den Spannblock einmal leicht verrutschen, sodass die Haltekeile nachgezogen werden müssen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr09",
+      "m": "scene",
+      "title": "Reines Blattgoldmuster aufprägen: {a}",
+      "ladder": [
+        "Schwarze Festtagshaube eines Kleinkindes",
+        "Saumborte am dunkelblauen Brautrock",
+        "Scharlachroter Brautgewandärmel eines Adelshauses",
+        "Schleifenband am Festkleid einer Ministergattin",
+        "Rotes Seideneinschlagtuch für Hofhochzeiten",
+        "Phönixgesäumter Prunkrock einer Prinzessin",
+        "Blauer Fasanengewandsaum der Kronprinzessin",
+        "Wolken-Drachengewand zur Hochzeit des Kronprinzen",
+        "Drachen-Schultermedaillon am Staatskleid der Königin",
+        "Goldbrokat-Brustabzeichen zum Thronbesteigungsgewand"
+      ],
+      "scene": {
+        "setup": "{a} — Zwischen Hirschlederblättern tausendfach geschlagen, bis schon ein Hauch es davonträgt, muss das hauchdünne Blattgold auf die Fischleimmuster gelegt werden. Selbst leiser Luftzug oder Fingerwärme lässt das Goldblatt schrumpeln, weshalb die Bambuszange vollkommen ruhig gleiten muss.",
+        "opts": [
+          {
+            "t": "Jede Fensterritze gegen Zugluft abdichten und die Bambuszange mit einer Spur Pinienöl benetzen, um das Gold faltenfrei aufzulegen",
+            "stat": "cra",
+            "ok": "Bis tief zwischen die Seidenfäden zieht der Goldglanz ein und funkelt bei jeder Bewegung feierlich auf.",
+            "ko": "Ein Luftzug vom Ärmel klappt eine Blattgoldecke um, die mit einem Ersatzblättchen nahtlos ausgebessert wird."
+          },
+          {
+            "t": "Die Zähigkeit des Fischleims auf dem Birnbaum-Druckstock genau auf die geglättete Seidenstruktur abstimmen, um Auslaufen zu verhindern",
+            "stat": "int",
+            "ok": "Keine einzige Faser franst am Rand aus, und selbst Wolkenlinien sowie Phönixaugen treten messerscharf hervor.",
+            "ko": "Etwas zu dünner Leim kriecht fein in die Seidenfäden und muss nach dem Trocknen behutsam mit einem Seidenbausch abgetupft werden."
+          },
+          {
+            "t": "Goldstücke mit dem schweren Eisenhammer selbst zwischen Lederblättern papierdünn ausschlagen, um Materialverlust gering zu halten",
+            "stat": "str",
+            "ok": "Gleichmäßige, ausdauernde Hammerschläge liefern breite, makellose Goldblätter erster Güte in reicher Zahl.",
+            "ko": "Beim letzten Schlag lässt die Kraftdosierung kurz nach, sodass zwei Blätter im Lederpaket reißen und für Ausbesserungen beiseitekommen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr10",
+      "m": "scene",
+      "title": "Geschmiedete Bronzegefäße auf der Drehbank abziehen: {a}",
+      "ladder": [
+        "Reiswein-Messingschale einer Dorfschenke",
+        "Fünfteiliges Messinggeschirr eines jungen Haushalts",
+        "Bronzene Opferschale einer Tempelhalle",
+        "Dreibeiniges Messingräuchergefäß des Stammhauses",
+        "Feuertopf-Mittelrohr für ein Adelsbankett",
+        "Messing-Opfergefäß der konfuzianischen Kreisschule",
+        "Große Messingkanne für Bankette der Provinzverwaltung",
+        "Siebenteiliges Schmiedemessinggeschirr der Hofküche",
+        "Messing-Opferkelch für den Staatsaltar",
+        "Königliches Bronzeweingefäß für den Ahnentempel Jongmyo"
+      ],
+      "scene": {
+        "setup": "{a} — Der aus Kupfer und Zinn geschmiedete Gefäßkörper dreht sich im Spannfutter, während das Schabmesser die schwarze Zunderschicht abträgt, doch am dünnen Rand flattert das Metall und droht Ratterspuren zu hinterlassen. Trittgeschwindigkeit und Schneidenwinkel müssen gleichmäßig zusammenspielen, um milden Goldglanz freizulegen.",
+        "opts": [
+          {
+            "t": "Den langen Messergriff fest unter Schulter und Ellbogen klemmen und den Schneidenwinkel der Wandstärke geschmeidig anpassen",
+            "stat": "cra",
+            "ok": "Haarfeine Messingspäne schälen sich in einem einzigen Band ab und legen eine spiegelklare goldene Fläche frei.",
+            "ko": "Am dünnen Lippenrand springt die Klinge einmal kurz und hinterlässt feine Wellen, die mit dem feinen Wetzstein geglättet werden."
+          },
+          {
+            "t": "Die Wärmeausdehnung am Falz zwischen Deckel und Gefäßrand einrechnen, damit der Deckel auch bei heißen Speisen niemals klemmt",
+            "stat": "int",
+            "ok": "Selbst unter heißem Dampf klappert oder klemmt nichts, und der Deckel gleitet lautlos auf und zu.",
+            "ko": "Im kalten Zustand zu stramm gedreht, klemmt der Deckel bei der Heißwasserprobe, bis der Innenfalz leicht nachgeschabt wird."
+          },
+          {
+            "t": "Mit dem Treter am Schwungriemen einen festen Zuruf vereinbaren, damit die Drehkraft auch an dicken Böden nicht abfällt",
+            "stat": "cha",
+            "ok": "Beinarbeit und Messerführung verschmelzen zu einem Takt und ziehen selbst den dicken Fußring spiegelglatt ab.",
+            "ko": "Als der Treter kurz langsamer wird, greift das Messer tiefer ein, was geschickt zu einer umlaufenden Zierrille ausgeformt wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr11",
+      "m": "scene",
+      "title": "Fassung im Dampf erweichen und Bergkristall einsetzen: {a}",
+      "ladder": [
+        "Schwarzhorn-Leselupe eines alten Dorflehrers",
+        "Rinderhorn-Monokel eines Markthändlers",
+        "Hornbrille eines Schreibers im Kreisamt",
+        "Gefleckte Schildpattbrille eines betagten Gelehrten",
+        "Klappbare Rauchquarzbrille eines Hofdolmetschers",
+        "Amethyst-Sichtbrille eines Hofastronomen",
+        "Wolkenverzierte Schildpattbrille eines Altministers",
+        "Goldbeschlagene Schildpattbrille des Ersten Staatsrats",
+        "Bergkristall-Nähbrille für die Königinwitwe",
+        "Goldgefasste Schildpatt-Lesebrille für den König"
+      ],
+      "scene": {
+        "setup": "{a} — Rund geschliffener Bergkristall soll in die Innenrille der Fassung schnappen, doch Schildpatt und Horn ziehen sich beim Erkalten zusammen, sodass das Glas klappert oder der Rahmen reißt. Dampfweiche und Scharnierstifte der Bügel müssen haargenau zusammenpassen.",
+        "opts": [
+          {
+            "t": "Die Fassung über kochendem Dampf geschmeidig weichen, die Kristallgläser rasch eindrücken und mit kalten Tüchern schrumpffest kühlen",
+            "stat": "cra",
+            "ok": "Beim Abkühlen umschließt die geschrumpfte Fassung den Kristallrand ganz ohne Klebstoff fest wie aus einem Stück.",
+            "ko": "Etwas zu kurz gedämpftes Horn läuft am Rillenrand weißlich an, bis Kamelienöl und frischer Dampf es wieder klären."
+          },
+          {
+            "t": "Augenabstand und Nasenrückenhöhe ausmessen, damit der optische Mittelpunkt exakt vor den Pupillen liegt",
+            "stat": "int",
+            "ok": "Kaum aufgesetzt, zeigt sich ohne jedes Schwindelgefühl selbst winzigste Feinschrift gestochen scharf.",
+            "ko": "Der Nasensteg sitzt eine Spur zu flach, sodass die Wimpern das Glas streifen und Schildpattplättchen unterlegt werden müssen."
+          },
+          {
+            "t": "Direkten Handel mit Sammlern aus Gyeongju eröffnen, um eisklaren Bergkristall ohne Schleier oder Bläschen zu sichern",
+            "stat": "biz",
+            "ok": "Unter dem Marktpreis gelingt der Einkauf makelloser Kristalle, was dem fertigen Stück höchste Güte verleiht.",
+            "ko": "Ein außen klarer Stein verbirgt innen einen feinen Fadenriss und muss am Rand zu einem kleineren Glas umgeschliffen werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr12",
+      "m": "scene",
+      "title": "Silberfedern und Zitterschmuck anbringen: {a}",
+      "ladder": [
+        "Kleine Schmetterlingsnadel für Bauernhochzeiten",
+        "Pflaumenblüten-Zitternadel einer Tanzkünstlerin",
+        "Emailverzierte Brautkronennadel eines Edelfräuleins",
+        "Seitliche Blütennadel zum Kopfschmuck einer Schwiegertochter",
+        "Runde Doppelschmetterlingsnadel für Hofbankette",
+        "Fächernadel mit Perlengehänge einer Fürstengattin",
+        "Jade-Vogelschwingen-Haarstecker einer Prinzessin",
+        "Doppelphönix-Zitternadel der Kronprinzessin",
+        "Eckige Jadeplatten-Zitternadel der Königin",
+        "Große Phönix-Prunkzitternadel der Königinwitwe"
+      ],
+      "scene": {
+        "setup": "{a} — Bei jedem Schritt sollen Schmetterlinge und Staubfäden obenauf zart erbeben, doch der gewickelte Silberdraht ist zu steif, oder feine Goldkorn-Lötstellen drohen abzuspringen. Der Silberdraht muss feiner ausgezogen, zur Feder gewunden und mit einem Hauch Flamme fixiert werden.",
+        "opts": [
+          {
+            "t": "Den Silberdraht durch das feinste Loch des Zieheisens ziehen, um Spannkraft zu gewinnen, und gleichmäßig um eine Nadel wickeln",
+            "stat": "cra",
+            "ok": "Schon beim leisesten Lufthauch zittern Schmetterlingsflügel und Perlentropfen lebendig und streuen funkelndes Licht.",
+            "ko": "Ein zu dünn gezogener Draht hängt unter einer schweren Perle durch und wird gegen eine doppelt verdrillte Feder getauscht."
+          },
+          {
+            "t": "Das Gewicht von Zitterschmuck und Nadelschaft ausbalancieren, damit der Schmuck im Haarknoten nicht seitlich kippt",
+            "stat": "int",
+            "ok": "Trotz üppiger Zier sitzt die Nadel aufrecht und sicher im aufgesteckten Haar, ohne zur Seite zu ziehen.",
+            "ko": "Ein etwas zu kurzer Dorn droht unter dem Vordergewicht hochzuwippen, bis feine Haltekerben am Schaftende eingefeilt sind."
+          },
+          {
+            "t": "Mit Knüpfern und Perlenfädlern die Reihenfolge so regeln, dass Edelsteine erst nach allen Feuerarbeiten kalt gefasst werden",
+            "stat": "tac",
+            "ok": "Erst nach sämtlichen Lötarbeiten werden Perlen und Jade kalt eingesetzt, sodass kein Stein seinen taufrischen Schimmer verliert.",
+            "ko": "Ein voreiliger Gehilfe fädelt Perlen zu früh auf, sodass die letzte Lötstelle mit nassem Maulbeerpapier vor Hitze geschützt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr13",
+      "m": "scene",
+      "title": "Deckenverzierung und Saitenstege einpassen: {a}",
+      "ladder": [
+        "Kleines Hackbrett eines Musikfreundes",
+        "Schlichte Sanjo-Wölbbrettzither eines Dichterkreises",
+        "Sechssaitige Zither Geomungo im Herrenzimmer",
+        "Viersaitige Laute einer ersten Kurtisane",
+        "Hofzither Gayageum für Bankette der Provinzverwaltung",
+        "Meisterzither mit eingelegtem Kranichmuster",
+        "Zwölfsaitige Ritualzither des Hofmusikamtes",
+        "Streichzither Ajaeng für Zeremonialmusik im Jongmyo",
+        "Königliche Solozither für Palastbankette",
+        "Phönixverzierte Prunkzither für den inneren Hof"
+      ],
+      "scene": {
+        "setup": "{a} — In die Klangdecke werden geschnitzte Knochenblüten und Rosenholzleisten eingelassen, doch eine zu dicke Leimschicht dämpft den Nachhall und mischt dumpfes Schnarren in den Saitenton. Damit der Klang rein bleibt, müssen die Einlagenuten papierflach ausgehoben und die Stege spaltfrei angepasst werden.",
+        "opts": [
+          {
+            "t": "Entlang der Schwingungsrichtung des Blauglockenholzes alle Zierstücke aus der Hauptklangzone an den Rand verlegen",
+            "stat": "int",
+            "ok": "Prächtiger Schmuck erfreut das Auge, während der gezupfte Ton klar und tief bis ans Ende der Halle trägt.",
+            "ko": "Das an den Rand gerückte Muster wirkt etwas karg, bis eine haarfeine Einlagelinie als Rahmen ergänzt wird."
+          },
+          {
+            "t": "Die Unterseiten der harten Saitenstege und Bünde mit Schachtelhalm schleifen, bis sie fugenlos auf der Deckenwölbung sitzen",
+            "stat": "cra",
+            "ok": "Jedes schnarrende Nebengeräusch verschwindet, und selbst feinstes Fingervibrato klingt glasklar auf.",
+            "ko": "Ein Bundfuß gerät eine Spur zu niedrig und verschiebt die Tonhöhe leicht, bis ein dünnes Bambusplättchen unterlegt wird."
+          },
+          {
+            "t": "Einen anspruchsvollen Zithermeister direkt in die Werkstatt bitten, damit er Probesaiten anschlägt und den Klang mit abstimmt",
+            "stat": "cha",
+            "ok": "Das geschulte Ohr des Virtuosen und feinste Handwerkskunst vereinen sich zu einem Meisterinstrument für Auge und Ohr.",
+            "ko": "Der unersättliche Klanganspruch des Meisters zwingt dazu, ein fertiges Zierplättchen nochmals abzulösen und dünner zu schaben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr14",
+      "m": "scene",
+      "title": "Reibfläche und Tuschemulde ausarbeiten: {a}",
+      "ladder": [
+        "Schwarzschiefer-Übungsreibstein eines Dorfschülers",
+        "Nampo-Reibstein eines Landgelehrten aus Boryeong",
+        "Kleiner Reisereibstein eines Prüfungskandidaten",
+        "Rechteckiger Pflaumenblüten-Reibstein eines Malers",
+        "Blaustein-Reibstein mit Doppeldrachen für Chronisten",
+        "Purpurschiefer-Reibstein mit Traubenmotiv für Gelehrte",
+        "Grüner Gräser-Insekten-Reibstein der Hofbibliothek",
+        "Gemusterter Wiwon-Reibstein vom Fluss Amnokgang",
+        "Großer Sonne-Mond-Reibstein für den Kronprinzen",
+        "Königlicher Wolken-Drachen-Reibstein für Hofkalligraphie"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Ausarbeiten des dichten Rohsteins schimmert neben der vertieften Tuschemulde ein verborgener Haarriss durch, sodass ein falscher Meißelhieb die Ecke absprengen könnte. Die natürliche Steinzeichnung soll erhalten bleiben, während die Reibfläche samtig feinen Biss behält.",
+        "opts": [
+          {
+            "t": "Den Haarriss unauffällig in geschnitzte Wolken- und Felsgrate einbinden und den tragenden Außenrand kräftig stehen lassen",
+            "stat": "int",
+            "ok": "Der vermeintliche Makel verwandelt sich in eine eindrucksvolle Felswand und macht den Stein zu einem einzigartigen Meisterstück.",
+            "ko": "Der Riss reicht tiefer nach innen als gedacht, sodass die Tuschemulde etwas schmaler als geplant ausfällt."
+          },
+          {
+            "t": "Die Reibfläche statt mit Granatsand nur mit feinem Blaustein und Holzkohle abreiben, um mikrofeinen Reibbiss zu bewahren",
+            "stat": "cra",
+            "ok": "Schon nach wenigen Strichen mit dem Tuschestift löst sich lautlos dichte, ölglänzende Tusche.",
+            "ko": "Zu ausgiebiges Polieren mit Holzkohle macht die Fläche spiegelglatt, bis feiner Sandstein den nötigen Biss zurückbringt."
+          },
+          {
+            "t": "Einen passgenauen Walnussholzdeckel exakt nach der Außenlinie schnitzen, damit die Tusche feucht bleibt und der Wert steigt",
+            "stat": "biz",
+            "ok": "Stein und Holzdeckel schließen luftdicht ab, worüber sich der Auftraggeber so freut, dass er ein großzügiges Aufgeld zahlt.",
+            "ko": "Bei feuchter Witterung quillt der Holzdeckel leicht auf und klemmt, sodass der Innenrand nochmals ausgeschabt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr15",
+      "m": "scene",
+      "title": "Messingrosetten und Scheitelbeschlag anpassen: {a}",
+      "ladder": [
+        "Lederner Streifenhut eines Provinzwächters",
+        "Hornverzierter Reiterhelm eines Garnisonshauptmanns",
+        "Rotlackierter Eisenhelm eines Flottenkommandanten",
+        "Zeremonialhelm eines Offiziers der Leibgarde",
+        "Rote Brigantine eines Hauptstadt-Wachkommandanten",
+        "Spitzhelm mit Phönixflügeln des Übungskommandanten",
+        "Drachenkamm-Rundhelm des Oberbefehlshabers der Flotte",
+        "Vergoldete Wolken-Drachen-Brigantine des Kriegsministers",
+        "Goldbeschlagene Paraderüstung samt Helm des Kronprinzen",
+        "Reinquadratisch vergoldeter Drachenhelm des Königs"
+      ],
+      "scene": {
+        "setup": "{a} — Die Reihen der Messingziernägel, die Außenseide und innere Eisenplättchen verbinden, laufen unregelmäßig, und das Drachenblech an der Stirn steht von der Wölbung ab. Durch Treibarbeit auf Wölbung und schnurgeraden Nagelabstand muss die kriegerische Würde wiederhergestellt werden.",
+        "opts": [
+          {
+            "t": "Das Messingblech auf einem hohlen Holzamboss mit dem Kugelhammer von innen her austreiben, bis es sich der Rundung anschmiegt",
+            "stat": "cra",
+            "ok": "Der Drachenbeschlag legt sich ohne Papierbreite Spalt um die Wölbung und strahlt im Sonnenlicht stolze Kraft aus.",
+            "ko": "Die dünn durchbrochenen Bartspitzen verziehen sich leicht unter dem Hammer und müssen behutsam mit der Holzzange gerichtet werden."
+          },
+          {
+            "t": "Eine Rasterschablone für hunderte Ziernägel anlegen, damit die inneren Eisenschuppen einander bei Bewegung nicht sperren",
+            "stat": "int",
+            "ok": "Außen geordnet wie ein Sternbild, erlaubt das Schuppenfutter innen geschmeidiges Bücken und Drehen.",
+            "ko": "An einer Schulternaht verschiebt sich die Lochreihe minimal, sodass die Seidenfäden schonend mit der Ahle geteilt werden müssen."
+          },
+          {
+            "t": "Bei der Feuervergoldung mit Quecksilber die Essen und Arbeitsgruppen gegen den Wind stellen, damit giftige Dämpfe sicher abziehen",
+            "stat": "tac",
+            "ok": "Mit dem Wind im Rücken verflüchtigt sich der Dampf gefahrlos, und ohne Zwischenfall entsteht strahlender Goldglanz.",
+            "ko": "Plötzlich drehender Wind zwingt dazu, die Essenhaube zu schließen, wodurch sich das abschließende Glattpolieren verzögert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr16",
+      "m": "scene",
+      "title": "Vierundzwanzig Richtungen teilen und Magnetnadel wuchten: {a}",
+      "ladder": [
+        "Flacher Taschenkompass eines Wanderhändlers",
+        "Dreiringiger Holzkompass eines Landgeomanten",
+        "Messing-Steuerkompass eines Steuerkahnschiffers",
+        "Schildkrötenförmiger Fächerkompass der Kaufmannsgilde",
+        "Siebenringiger Brustbeerholz-Kompass eines Kreisgelehrten",
+        "Reisekompass mit Elfenbeindeckel für Gesandtschaften",
+        "Zwölfringiger Präzisionskompass der Hofsternwarte",
+        "Achtzehnringiger Großkompass des Königsgräberamtes",
+        "Silbertauschierter Acht-Trigramme-Kompass der Hofbibliothek",
+        "Vierundzwanzigringiger Hofkompass für Königsreisen"
+      ],
+      "scene": {
+        "setup": "{a} — Auf die dichtmaserige Scheibe werden konzentrische Ringe und Richtungszeichen gestochen, doch in den engen Innenfeldern verläuft die Tusche und die Magnetnadel hängt schief. Die winzige Pfanne im Nadelhütchen muss um halbe Haaresbreite versetzt werden, damit die Nadel waagerecht schwebt.",
+        "opts": [
+          {
+            "t": "Mittelstift und Kreiswinkel mit dem Zirkel exakt teilen und beide Nadelenden am Magnetstein ins Gleichgewicht reiben",
+            "stat": "int",
+            "ok": "Wie man die Scheibe auch dreht, die Nadel pendelt sich ruhig auf die exakte Nord-Süd-Linie ein.",
+            "ko": "Häufigeres Streichen am Südende zieht die Spitze leicht nach unten, bis das Nordende am Stein fein beigeschliffen ist."
+          },
+          {
+            "t": "Mit nadelspitzem Feinstichel winzige Richtungszeichen ausheben und mit Zinnober sowie Bleiweiß leuchtend ausfüllen",
+            "stat": "cra",
+            "ok": "Hunderte winziger Schriftzeichen strahlen rot und weiß, ohne dass ein einziger Strich verschwimmt.",
+            "ko": "An einer widerspenstigen Faser läuft ein Strich aus, wird dünn mit Rohlack versiegelt und sauber nachgeschnitten."
+          },
+          {
+            "t": "Die fertige Scheibe von Geomanten der Hofsternwarte am Hauptmeridian prüfen und auf der Unterseite amtlich stempeln lassen",
+            "stat": "spe",
+            "ok": "Die völlige Übereinstimmung mit der Richtplatte der Sternwarte bringt höchstes Lob und zahlreiche Bestellungen ein.",
+            "ko": "Ein strenger Altgelehrter beanstandet die Strichfolge eines Zeichens, sodass dieses Feld geschlossen und neu gestochen wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr17",
+      "m": "scene",
+      "title": "Weißkupferbeschlag und Geheimschloss einpassen: {a}",
+      "ladder": [
+        "Maserholz-Geldtruhe eines Markthändlers",
+        "Briefkassette im Herrenzimmer eines Gelehrten",
+        "Schmuckschränkchen aus schwarzem Ebenholz",
+        "Urkundentruhe aus Zelkovenholz des Stammhauses",
+        "Eisenbeschlagene Registertruhe der Steuerstube",
+        "Zweistöckiger Rosenholzschrank eines Ministers",
+        "Eisenbeschlagene Entwurfstruhe des Chronikamtes",
+        "Silberbeschlagene Dokumentenschatulle der Hofkanzlei",
+        "Vergoldete Stammbaumtruhe des Königlichen Sippenamtes",
+        "Goldplattierte Siegeltruhe der Hofbibliothek Gyujanggak"
+      ],
+      "scene": {
+        "setup": "{a} — An der Vorderseite werden ein fledermausförmiger Weißkupferbeschlag und ein zweifach gesichertes Geheimschloss angebracht, doch die innere Spreizfeder ist zu schwach, sodass der Schlüssel leer durchdreht. Der Federstahl muss neu gehärtet werden, während sämtliche Nagellöcher unsichtbar verschwinden.",
+        "opts": [
+          {
+            "t": "Eine doppelte Sperre entwerfen, bei der erst ein verborgenes Blütenblatt seitlich verschoben werden muss, um das Schlüsselloch freizugeben",
+            "stat": "int",
+            "ok": "Uneingeweihte finden nicht einmal das Schlüsselloch dieses kunstvollen und unüberwindlichen Geheimschlosses.",
+            "ko": "Eine zu stramm bemessene Innenraste lässt den Blütenschieber beim ersten Versuch haken, bis Öl und Feile Abhilfe schaffen."
+          },
+          {
+            "t": "Das Weißkupferblech aus Kupfer, Nickel und Zinn silbrig glatt feilen und die gespaltenen Sperrfedern sauber härten",
+            "stat": "cra",
+            "ok": "Härter als Silber und anlauffrei glänzt das Weißkupfer edel, während das Schloss bei jeder Drehung hell einrastet.",
+            "ko": "Ein zu scharfes Abschrecken im kalten Wasser lässt eine Feder brechen, sodass sie geglüht und neu ausgeschmiedet werden muss."
+          },
+          {
+            "t": "Mit dem Kunsttischler die Einlasstiefe genau auf die Blechstärke abstimmen, damit Holz und Beschlag völlig bündig liegen",
+            "stat": "tac",
+            "ok": "Holzfläche und Metallbeschlag gehen stufenlos ineinander über, sodass kein Gewandsaum jemals hängen bleibt.",
+            "ko": "Nachtrocknendes Holz schwindet minimal, sodass die Ränder der Schmetterlingsscharniere mit der Feile angeglichen werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr18",
+      "m": "scene",
+      "title": "Bindelöcher bohren und Goldschnüre flechten: {a}",
+      "ladder": [
+        "Bambus-Ehrentafelbuch für kindliche Pietät",
+        "Ahornholz-Gedenkbuch einer konfuzianischen Akademie",
+        "Grünbambus-Abschrift einer Verdiensturkunde",
+        "Gelbbambus-Ernennungsbuch eines Königsenkels",
+        "Fünffarbig gebundenes Bambusbuch für Königsnachkommen",
+        "Sechsteiliges Bambus-Ernennungsbuch des Kronprinzen",
+        "Seidenkaschiertes Jade-Ernennungsbuch der Kronprinzessin",
+        "Namyang-Jade-Urkundenbuch für die Königin",
+        "Achtteiliges Weißjade-Ehrenbuch der Großköniginwitwe",
+        "Reinweißes Jade-Ahnentafelbuch für den Schrein Jongmyo"
+      ],
+      "scene": {
+        "setup": "{a} — Dutzende schmal geschnittener, beschrifteter und mit Goldstaub ausgelegter Täfelchen müssen oben und unten durchbohrt und wie ein Faltbuch glatt zusammengebunden werden. Da jedes Blatt dünn ist, lässt schon ein einziges schiefes Bohrloch benachbarte Kanten beim Falten gegeneinanderschlagen und absplittern.",
+        "opts": [
+          {
+            "t": "Eine Messing-Bohrschablone anfertigen, um die Lochpunkte auf allen Täfelchen deckungsgleich zu setzen und lotrecht zu bohren",
+            "stat": "int",
+            "ok": "Zusammengefaltet schließen die Flanken dutzender Täfelchen kantengerade ab wie ein einziger glatter Block.",
+            "ko": "Eine gelockerte Klammer der Schablone versetzt das Loch am Endblatt minimal, sodass ein frisches Ersatzblatt geschnitten wird."
+          },
+          {
+            "t": "Die scharfen Innenränder der Bohrlöcher mit einer runden Nadelfeile verrunden, damit Goldfäden und Seidenschnüre nicht durchscheuern",
+            "stat": "cra",
+            "ok": "Selbst nach hunderten Faltungen fasert kein einziger Goldfaden auf, und die Tafeln blättern geschmeidig um.",
+            "ko": "Der Goldstaub in den Schriftkerben färbt leicht an den Fingern ab, bis ein hauchdünner Schutzfilm aus Tierleim aufgetragen wird."
+          },
+          {
+            "t": "Zwischen Urkundenschreibern, Seidenkaschierern und Beschlagschmieden eine strenge Übergabeordnung einführen, um Vertauschungen auszuschließen",
+            "stat": "tac",
+            "ok": "Vorläufige Nummernzettel auf jeder Rückseite führen alle Tafeln ohne Kratzer oder Verwechslung bis zur feierlichen Übergabe.",
+            "ko": "Aus der Kaschierstube kommt eine Seidenunterlage mit noch feuchtem Kleister, die erst im luftigen Schatten nachtrocknen muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr19",
+      "m": "scene",
+      "title": "Luftloch und Ausgussöffnung fein abstimmen: {a}",
+      "ladder": [
+        "Pfirsichförmiger Porzellan-Wassertropfer eines Schülers",
+        "Bronzener Frosch-Wassertropfer eines Landkalligraphen",
+        "Weißporzellan-Wassertropfer in Karpfenform",
+        "Bronzetropfer mit Landschaftsmotiv für Akademieschüler",
+        "Silbertauschierter Ententropfer eines Hofmalers",
+        "Weißkupfer-Fabeltier-Tropfer eines Urkundenschreibers",
+        "Kupferroter Pfirsichtropfer des Obersten Gelehrten",
+        "Silberner Schildkrötentropfer mit Email für Gesandte",
+        "Jadetropfer in Lotosknospenform für den Kronprinzen",
+        "Reingoldener Wolken-Drachen-Tropfer für den König"
+      ],
+      "scene": {
+        "setup": "{a} — Hält man das feine Rückenloch mit der Fingerspitze zu und gibt es frei, soll das Wasser Tropfen für Tropfen klar fallen, doch aus der Tülle rinnt es entweder unaufhaltsam oder stockt ganz. Das Verhältnis zwischen Luftloch und Ausgusskanal stimmt nicht und muss innen mit feiner Feile berichtigt werden.",
+        "opts": [
+          {
+            "t": "Luftdruck und Oberflächenspannung berechnen, das Luftloch auf Nadelöhrgröße verengen und innen an der Tülle eine feine Abrisskante setzen",
+            "stat": "int",
+            "ok": "Auf Fingerdruck stoppt das Wasser sofort, und beim Abheben perlen genau so viele klare Tropfen herab wie gewünscht.",
+            "ko": "Das winzige Luftloch lässt beim Befüllen Luftblasen langsam entweichen, sodass schräges Eintauchen unter Wasser erklärt werden muss."
+          },
+          {
+            "t": "Eine haarfeine Rundfeile mit Granatpulver bestreichen und innere Grate in der gebogenen Tülle glatt ausschleifen",
+            "stat": "cra",
+            "ok": "Kein Tropfen läuft mehr seitlich an der Schnauze herab, sondern fällt sauber aus der Mitte der Öffnung.",
+            "ko": "Die dünne Feilenspitze bricht an einer Innenbiegung ab und lässt sich nur unter Schweißperlen mit feiner Pinzette bergen."
+          },
+          {
+            "t": "Neben dem Reibstein das Tropfenspiel vorführen und anschaulich über die feine Handhabung und Gelehrtenkultur plaudern",
+            "stat": "spe",
+            "ok": "Begeistert von der Kunst, jeden einzelnen Wassertropfen nach Belieben zu lenken, geben Literaten reihenweise Bestellungen auf.",
+            "ko": "Aus Aufregung rutscht ein nasser Finger vom Luftloch ab und verspritzt zwei Tropfen auf den Rand des Reibsteins."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr20",
+      "m": "scene",
+      "title": "Zierringe und Gold-Silber-Quasten fassen: {a}",
+      "ladder": [
+        "Geflochtene Schnur eines bestickten Duftbeutels",
+        "Gehängeschnur am Bambusfaltfächer eines Gelehrten",
+        "Schmetterlingsquaste zum Aufhängen eines Stellschirms",
+        "Gürtelgehänge zur Amtsrobe eines Bräutigams",
+        "Bambusvorhang-Quaste einer vornehmen Sänfte",
+        "Fünffarbige Tanzärmelschnur der Hoftänzer",
+        "Geflochtene Seidenschnur für Jadegehänge der Hofbeamten",
+        "Phönix-Schmuckquaste zur Hochzeit einer Prinzessin",
+        "Zinnoberrote Versiegelungsquaste der Königssiegeltruhe",
+        "Große Goldquaste für die Staatskarosse des Königs"
+      ],
+      "scene": {
+        "setup": "{a} — Unten an die dicht aus feiner Seide geflochtene Schnur werden Silberglöckchen und Golddrahtkappen gehängt, doch winzige Grate an den Metallringen ziehen immer wieder Seidenfäden heraus. Die Ringfugen müssen rund verschmolzen und spurlos im inneren Kernknoten verborgen werden.",
+        "opts": [
+          {
+            "t": "Die Ringfugen mit Silberlot glatt schließen, rund polieren und tief in das Innere des Seidenkerns drehen",
+            "stat": "cra",
+            "ok": "Selbst bei starkem Schütteln und Reiben zieht kein einziger Seidenfaden mehr Schlaufen, und Schmuck wie Quaste fließen wie aus einem Guss.",
+            "ko": "Rotes Polierpulver droht die hellen Seidenspitzen zu färben, sodass das Gewebe rasch mit Seidentuch umhüllt und nachgereinigt wird."
+          },
+          {
+            "t": "Mit dem Knotenmeister vorab Schnurstärke und Innendurchmesser der Metallkappen angleichen, damit nichts wackelt oder hervorquillt",
+            "stat": "tac",
+            "ok": "Hunderte Quastenfäden sitzen passgenau in der metallenen Blütenkappe und bewahren eine makellose Form.",
+            "ko": "Nach dem Färben trägt das Seidengarn etwas stärker auf, sodass der Innenrand der Metallkappe mit rundem Stichel geweitet wird."
+          },
+          {
+            "t": "Wicklungsdichte von Goldpapier und gelbem Seidenkern berechnen, damit der Faden leicht bleibt und dennoch wie pures Gold schimmert",
+            "stat": "int",
+            "ok": "Ohne schwer herabzuhängen, funkelt die Quaste im Sonnenlicht gleichmäßig in vornehmem Goldton.",
+            "ko": "An einer locker gewickelten Stelle blitzt gelbe Kernseide durch, sodass dieser Strang herausgezogen und neu gezwirnt wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr21",
+      "m": "scene",
+      "title": "Bruchstellen mit Goldstaub-Lack fügen: {a}",
+      "ladder": [
+        "Gehüteter Brautring aus Jade einer alten Mutter",
+        "Erbstück-Räucherschale aus dem Schrein des Stammhauses",
+        "Pflaumenverzierter Porzellan-Pinselbecher eines Gelehrten",
+        "Überlieferte Seladon-Teeschale eines Tempelabtes",
+        "Königlich verliehene Weißjade-Ausweistafel eines Hauses",
+        "Altes dreibeiniges Weißporzellan-Räuchergefäß des Ritenamtes",
+        "Altes Weißjade-Opfergefäß aus der Akademie Sungkyunkwan",
+        "Eingelegte Seladon-Opfervase des Zeremonialamtes",
+        "Antike Jade-Pinselablage aus der Hofbibliothek Gyujanggak",
+        "Weißjade-Weinkanne eines früheren Königs aus dem Hofschatz"
+      ],
+      "scene": {
+        "setup": "{a} — Das über Generationen gehütete Stück hat durch ein Missgeschick Risse und Scharten erlitten, und nun bittet man inständig um eine würdevolle Rettung der Scherben. Mit gereinigtem Rohlackkitt müssen die Teile haargenau gefügt und die Fugenlinien mit reinem Goldpulver edel veredelt werden.",
+        "opts": [
+          {
+            "t": "Rohlack, Klebreisleim und Tonmehl passend zum Scherben mischen und in der feuchten Lackkammer bis in den Kern aushärten lassen",
+            "stat": "int",
+            "ok": "Die Klebefuge härtet fester aus als der Grund selbst und gibt beim Klopfen wie bei heißem Wasser wieder ihren klaren Klang.",
+            "ko": "Etwas zu trockene Kammerluft droht nur die Außenhaut zu härten, sodass feuchte Hanftücher ringsum aufgehängt werden."
+          },
+          {
+            "t": "Den Fugengrat mit dem Eberzahn glätten und mit einem Wattebausch reinen Goldstaub wie ein Sternenband auftupfen",
+            "stat": "cra",
+            "ok": "Die einstige Bruchstelle erblüht wie ein goldener Orchideenstängel und rührt den Auftraggeber beinahe zu Tränen.",
+            "ko": "Auf noch zu feuchtem Lack versinkt der Goldglanz leicht, sodass eine dünne Klarlackschicht samt zweiter Goldauflage folgt."
+          },
+          {
+            "t": "Den bekümmerten Auftraggeber warmherzig trösten und überzeugend schildern, wie Goldlackreparatur dem Erbstück neues Leben schenkt",
+            "stat": "cha",
+            "ok": "Der Gedanke, dass selbst die geheilte Narbe zur Familiengeschichte wird, nimmt dem Kunden den Kummer und vertieft seine Wertschätzung.",
+            "ko": "Anfangs hoffte der Kunde auf unsichtbare Fugen und fremdelt mit den Goldadern, bis geduldige Erläuterung sein Herz gewinnt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr22",
+      "m": "scene",
+      "title": "Beinlinien in das Spielfeldraster einlegen: {a}",
+      "ladder": [
+        "Gonu-Spielbrett der Dorfältesten in der Gaststube",
+        "Walnussholz-Schachbrett einer Spielstube am Markt",
+        "Klappbares Würfelbrett eines Landedelmanns",
+        "Torreyaholz-Go-Brett im Landhaus eines Gelehrten",
+        "Großes Aufstellungsbrett der Offizierswachstube",
+        "Ebenholz-Spielkasten im Haus eines Ministers",
+        "Rosenholz-Zähltafel für das Pfeilwurfspiel der Gesandten",
+        "Rotsandelholz-Turnierbrett einer Fürstendichterrunde",
+        "Emailverziertes Würfelspielbrett des Kronprinzen",
+        "Perlmuttverziertes Blauglockenholz-Go-Brett für den König"
+      ],
+      "scene": {
+        "setup": "{a} — In die Nuten der harten Holzplatte wurden schmal gesägte weiße Knochenstreifen als Raster eingelegt, doch beim Nachtrocknen des Holzes haben sich die Kreuzungsecken leicht gehoben. Da schon geringster Verzug das Brett unbrauchbar macht, müssen Planfläche und rechte Winkel neu gerichtet werden.",
+        "opts": [
+          {
+            "t": "Die Schwundrichtung der Holzfaser berechnen und jeden Kreuzungspunkt auf Gehrung verzahnen, damit sich zu keiner Jahreszeit etwas hebt",
+            "stat": "int",
+            "ok": "Längs- und Querlinien kreuzen sich schnurgerade und bewahren selbst in trockenen Stuben eine spiegelglatte Fläche.",
+            "ko": "Die knifflige Gehrungsrechnung erfordert an vier Ecken neu zugesägte Streifen und zusätzlichen Arbeitsaufwand."
+          },
+          {
+            "t": "Die Rillentiefe mit schmalem Nuthobel angleichen, mit Fischleim einbetten und mit Schachtelhalm sowie Walnussöl bündig abreiben",
+            "stat": "cra",
+            "ok": "Auf dunkler Holzmaserung fügen sich schneeweiße Linien stufenlos ein und bieten ein herrliches Gefühl beim Setzen der Steine.",
+            "ko": "Reichlich aufgetragenes Walnussöl tönt die weißen Knochenstreifen gelblich, bis Alaunwasser das reine Weiß zurückholt."
+          },
+          {
+            "t": "Feste Beziehungen zu Holzhändlern knüpfen, um verzugsfreie Kernholzbohlen aus bester Trocknung vorab zu sichern",
+            "stat": "biz",
+            "ok": "Gründlich luftgetrocknete Spitzenbohlen stehen bereit und reißen oder werfen sich auch nach der Fertigstellung niemals.",
+            "ko": "Eine außen trockene Bohle birgt im Kern noch Restfeuchte und muss in der Holzkohlekammer gründlich nachgetrocknet werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr23",
+      "m": "scene",
+      "title": "Gefäßbauch auftreiben und Ausgusslippe schärfen: {a}",
+      "ladder": [
+        "Kleine Weißkupfer-Weinflasche zum Ehrenfest",
+        "Versilberte Weinkanne in Pflaumenform für Feste",
+        "Langhalsige Kupferkanne für Ahnenriten eines Adelshauses",
+        "Silberne Lotos-Opferkanne eines großen Stammhauses",
+        "Kranichhals-Silberkanne zum Abschiedsmahl für Gesandte",
+        "Melonenförmige vergoldete Kanne für Staatsbankette",
+        "Silberflasche mit Maskenmotiv für greise Staatsdiener",
+        "Reinsilberne Bambuskanne für Hofwein des Küchenamtes",
+        "Gold-Silber-Kannenpaar in Entenform zur Kronprinzenhochzeit",
+        "Reingoldene Phönixkopf-Weinkanne für die Königstafel"
+      ],
+      "scene": {
+        "setup": "{a} — Aus einer einzigen runden Metallscheibe wurde mit tausenden Hammerschlägen über dem Amboss der bauchige Körper getrieben, doch bei der Wasserprobe rinnen Tropfen außen an der Tülle herab. Der Winkel der Ausgusslippe muss papierfein nachgearbeitet werden, damit der Strahl beim Aufrichten sofort abreißt.",
+        "opts": [
+          {
+            "t": "Die Unterlippe der Tülle leicht nach innen einrollen und messerscharf abziehen, damit kein Tropfen rückwärts am Hals herabläuft",
+            "stat": "cra",
+            "ok": "Beim Aufrichten schneidet der Strahl glatt wie mit dem Messer ab, ohne einen einzigen Tropfen auf dem Gefäßbauch zu hinterlassen.",
+            "ko": "Die zu dünn geschliffene Kante wirkt stoßempfindlich und wird innen mit einem haarfeinen Bördelrand verstärkt."
+          },
+          {
+            "t": "Den Kurvenanstieg vom Innenboden bis zum Tüllenansatz sowie den Griffschwerpunkt rechnerisch ins Gleichgewicht bringen",
+            "stat": "int",
+            "ok": "Ob randvoll oder fast geleert, die Kanne liegt leicht im Handgelenk und gießt bis zum letzten Tropfen sauber aus.",
+            "ko": "Die obere Grifföse sitzt etwas zu weit hinten und belastet das Handgelenk, bis der Beschlag ein Stück nach vorn versetzt wird."
+          },
+          {
+            "t": "Das kaltverfestigte Silberblech im Feuer weichglühen und mit schwerem Eisenhammer unermüdlich einen nahtlosen Körper austreiben",
+            "stat": "str",
+            "ok": "Unermüdliche Schläge schaffen gleichmäßige Wandstärke und fließende Rundungen ohne eine einzige Lötspur.",
+            "ko": "Ein ausgelassener Glühgang vor kräftigen Schlägen zieht einen feinen Riss am engen Hals, der unsichtbar mit Silberlot geschlossen wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr24",
+      "m": "scene",
+      "title": "Perlengröße sortieren und symmetrisch auffädeln: {a}",
+      "ladder": [
+        "Schlichtes Buchsbaum-Perlenhutband eines Stutzers",
+        "Schwarzbambus-Hutband eines Akademieschülers",
+        "Bergkristall-Bambusknoten-Hutband eines Unterbeamten",
+        "Achatperlen-Hutband für den Auszug des Landrats",
+        "Honigbernstein-Hutband eines hohen Staatsbeamten",
+        "Rotkorallen-Kinnriemen zum Kriegshut eines Generals",
+        "Blaujade-Gehängeschnur zum Staatsgewand der Hofbeamten",
+        "Großes Goldbernstein-Hutband des Hauptgesandten",
+        "Karneol-Prunkschnur zur Flügelkrone des Kronprinzen",
+        "Erlesenes Honigbernstein-Hutband für den Hut des Königs"
+      ],
+      "scene": {
+        "setup": "{a} — Hunderte runder Perlen und feiner Röhrchen werden abwechselnd zu einer bis auf die Brust reichenden Kette gefädelt, doch die Verjüngung von der Mittelperle zu beiden Enden fällt ungleich aus, sodass das Band schief hängt. Mit Maßsieben und Feinwaage muss jedes Paar genau ausgewogen werden.",
+        "opts": [
+          {
+            "t": "Mit fein abgestuften Messingsieben und der Apothekerwaage linke und rechte Partnerperlen streng nach Gewicht paaren",
+            "stat": "int",
+            "ok": "Gewicht und Größe gleichen einander wie im Spiegel, sodass die Kette selbst im Gehen kerzengerade vor der Brust ruht.",
+            "ko": "Beim zusätzlichen Abgleich der Farbtiefe fehlen zwei gewichtsgleiche Paare, die aus Ersatzrohsteinen frisch nachgeschliffen werden."
+          },
+          {
+            "t": "Zwischen Kugeln und Röhrchen winzige Blütenkelch-Scheiben aus Gold und Silber setzen, damit sich die Perlen nicht gegenseitig abschleifen",
+            "stat": "cra",
+            "ok": "Die zarten Kelche heben die Leuchtkraft der Steine hervor und verwandeln jedes Aneinanderstoßen in ein sanftes Klingen.",
+            "ko": "Ein feiner Grat an einem Blütenkelch rauht den inneren Seidenfaden auf, sodass sämtliche Mittellöcher nachgefeilt werden."
+          },
+          {
+            "t": "Umliegende Steinschleifereien und Kräuterläden abklappern, um farbgleiche Perlenposten günstig im Bündel aufzukaufen",
+            "stat": "biz",
+            "ok": "Verstreute Perlen gleichen Farbtons kommen preiswert zusammen und erlauben eine weitaus üppigere Kette im Kostenrahmen.",
+            "ko": "Trotz gleicher Farbe stammen die Perlen aus verschiedenen Werkstätten und weisen ungleiche Bohrlöcher auf, die einzeln geweitet werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr25",
+      "m": "scene",
+      "title": "Feingehalt am Prüfstein testen und Meistermarke schlagen: {a}",
+      "ladder": [
+        "Reinsilber-Haarnadelpaar für den Silberladen am Markt",
+        "Maßgefertigtes Feingold-Ringpaar für eine reiche Braut",
+        "Vergoldete Reliquiendose für die Haupthalle eines Tempels",
+        "Silbertauschiertes Bronzeleuchterpaar der Provinz",
+        "Genormter Feinsilberbarren für das Finanzministerium",
+        "Goldbeschlagene Ginseng-Geschenkdose für Gesandte",
+        "Feingold-Pfingstrosenplakette der Hofwerkstätten",
+        "Weißjadeverzierte Golddose des Königlichen Gewandamtes",
+        "Goldene Innenschatulle für das Siegel der Königin",
+        "Reingoldenes Schildkrötenschloss für das Große Staatssiegel"
+      ],
+      "scene": {
+        "setup": "{a} — Kurz vor der feierlichen Übergabe muss der Edelmetallgehalt durch Abstrich auf dem schwarzen Prüfstein mit geeichten Prüfnadeln verglichen und auf der Unterseite mit Werkzeichen sowie Meisternamen versehen werden. Stimmt die Legierung nicht oder sitzt ein Schriftzug schief, geht das gesamte Werk zurück.",
+        "opts": [
+          {
+            "t": "Zwölf abgestufte Gold- und Silberprüfnadeln neben dem Werkstück über den Prüfstein ziehen und im Sonnenlicht Farbe sowie Ätzbild bestimmen",
+            "stat": "int",
+            "ok": "Der volle Feingehalt wird zweifelsfrei nachgewiesen und protokolliert, sodass der Prüfbeamte anstandslos das Abnahmesiegel setzt.",
+            "ko": "Ein Abstrich nahe der Lötnaht zeigt einen geringeren Gehalt, sodass an einer verdeckten Stelle der Bodeninnenseite nachgeprüft wird."
+          },
+          {
+            "t": "Innen einen Bleiklotz gegen Verbeulen unterlegen und Werkzeichen samt Meisternamen in winziger Regelschrift sauber einschlagen",
+            "stat": "cra",
+            "ok": "Kleiner als ein Hirsekorn und doch schwungvoll wie mit dem Pinsel gezogen, mehrt die Marke den Ruhm der Werkstatt.",
+            "ko": "Der letzte Namensstrich fällt etwas flach aus, sodass der Meißel bei angehaltenem Atem nochmals exakt in dieselbe Kerbe gesetzt wird."
+          },
+          {
+            "t": "Vor dem strengen Abnahmebeamten Fertigungsgang und Materialbücher lückenlos Punkt für Punkt erläutern",
+            "stat": "spe",
+            "ok": "Die glasklare Abrechnung und das souveräne Auftreten lassen keinen Zweifel offen und tragen sogar ausdrückliches Lob ein.",
+            "ko": "Eine Rückfrage zur Rückgewinnung von Goldfeilspänen bringt kurzes Stocken, bis das Wiegebuch der Werkstatt herbeigeholt ist."
+          }
+        ]
+      }
+    }
+  ]
+}

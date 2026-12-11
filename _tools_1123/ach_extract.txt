@@ -1,0 +1,79 @@
+﻿/* 1123 업적 카드 257장 + 도시 카드(정복하면 · 1,157곳) — 웹·체험판 공통. _tools_1123/ach/gen_ach.py 가 만든다(직접 고치지 말 것).
+   업적 판정: 사건 목격(runEvents)·그 달 살아 있음·시대·직업 1년·직업 엔딩(ending)·돈·기술·벼슬·능력치. 그 밖(trig 'sig:')은 Ach.sig('이름').
+   도시 카드: 게임에 원래 있는 도시(직접 세운 fd_ 고을 제외)를 정복하면 얻는다. 그림 = 위에서 내려다본 지도
+     (동아시아 159곳: 도시정보의 img/citymap/<지도>_map.jpg, 세계: img/citycard/sheet_n.jpg 6×4 묶음).
+   글: 18개 언어 — i18n1123/<언어>.js (window.I18N1123) 가 있으면 그것, 없으면 한국어/영어.
+   저장: 계정 전체(세이브와 따로) localStorage tj_ach·tj_city (체험판 _demo). 치트 켠 판은 쌓지 않는다. */
+(function () {
+'use strict';
+const DATA = [["ACH_EV_4GUN_SEE", "사건", "n", "4군 개척 목격", "Witness: Four Garrisons", "「4군 개척」 사건 때 살아 있다", "Be alive when 'Four Garrisons' happens", "ev:4gun"], ["ACH_EV_4GUN_WIN", "사건", "r", "여진을 몰아내다", "Drive Out the Jurchens", "「4군 개척」에서 여진을 몰아내다", "Drive Out the Jurchens during 'Four Garrisons'", "sig:evwin_4gun"], ["ACH_EV_JAGYEOK_SEE", "사건", "n", "자격루 목격", "Witness: The Water Clock", "「자격루」 사
+const CAT_EN = {"사건": "Events", "시대": "Eras", "직업": "Jobs", "인물": "People", "출세": "Rank", "전투": "Battle", "바다": "Sea", "기술": "Tech", "재물": "Wealth", "탐험": "Explore", "엔딩": "Endings"};
+const PER = 96, COLS = 12, ROWS = 8;         // 업적 그림 묶음(img/achcard, 96장씩 12×8 — 체험판 파일 수)
+const MAP_SPAN = 9;                          // 도시 카드 지도 조각 너비(경도 도)
+const NOTE_MS = 3000, SWIPE = 40;
+const GRADE = { n: ['#9c7a4c', 0, 1], r: ['#b9c2cc', 1, 2], l: ['#e0b64a', 2, 5], h: ['#7e8ea0', 3, 3] };   // 색 · 이름 칸 · 점수
+const BONUS_PER = 50, BONUS_MAX = 10;
+const hasG = () => typeof G !== 'undefined' && G && G.p;   // G 는 game.js 의 let 이라 창(window) 속성으로는 안 보인다
+const DEMO = !!window.DEMO, KEY = DEMO ? 'tj_ach_demo' : 'tj_ach', CKEY = DEMO ? 'tj_city_demo' : 'tj_city';
+const lg = () => window.LANG1123 || (window.M23 && window.M23.LG) || window.LANG || 'ko';
+const isKo = () => lg() === 'ko';
+const I = () => window.I18N1123 || null;
+const UI_KO = ['업적 카드', '모은 카드 {0} / {1} · 점수 {2} (다음 회차 보너스 +{3})', '새 업적 카드!', '아직 얻지 못한 카드', '숨은 카드 — 조건은 얻으면 보인다', '전체', '도시 카드', '모은 도시 {0} / {1} — 게임에 있는 도시를 정복하면 얻는다', '아직 정복하지 못한 도시', '새 도시 카드!', '명소 카드'];
+const UI_EN = ['Achievement Cards', 'Collected {0} / {1} · Score {2} (next life bonus +{3})', 'New achievement card!', 'Not yet earned', 'Hidden card — revealed when earned', 'All', 'City Cards', 'Cities collected {0} / {1} — conquer a city to get its card', 'Not conquered yet', 'New city card!', 'Landmark Cards'];
+const T = (i, ...a) => ((I() && I().ui) || (isKo() ? UI_KO : UI_EN))[i].replace(/\{(\d)\}/g, (m, k) => a[+k]);
+const GR_KO = ['보통', '귀함', '전설', '숨은'], GR_EN = ['Common', 'Rare', 'Legend', 'Hidden'];
+const grN = g => ((I() && I().grade) || (isKo() ? GR_KO : GR_EN))[GRADE[g][1]];
+const catN = c => { const t = I(); if (t && t.cat && t.catKo) { const k = t.catKo.indexOf(c); if (k >= 0) return t.cat[k]; } return isKo() ? c : (CAT_EN[c] || c); };
+const tr = x => (I() && I().ach && I().ach[x[0]]) || null;
+const nm = x => (tr(x) || [isKo() ? x[3] : x[4]])[0];
+const cond = x => { const t = tr(x); return t ? t[1] : (isKo() ? x[5] : x[6]); };
+const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const cheat = () => { try { return typeof cheatOn === 'function' && cheatOn(); } catch (e) { return false; } };
+// ---------- 도시 카드 ----------
+const MAPID = id => { try { if (id === 'suwon') return G.y < 1796 ? 'suwon_new' : 'suwon_hw'; } catch (e) { } return id; };   // 수원 옛 고을 지도는 없음
+// 도시정보 지도: 묶음(CI8PK, 체험판) → 파일(img/citymap) → 없으면 세계지도 조각
+let cmOk = null; { const im = new Image(); im.onload = () => cmOk = true; im.onerror = () => cmOk = false; im.src = 'img/citymap/hanyang_map.jpg'; }
+const cmSrc = mid => { try { if (window.CI8PK && window.CI8PK[mid + '_map']) return window.CI8PK[mid + '_map']; } catch (e) { } return cmOk ? `img/citymap/${mid}_map.jpg` : null; };
+const NOMAP = new Set(['gobu']);
+function cityList() {   // [id, 이름, 동아시아?, 지역/도, 객체]
+  const L = [];
+  try { for (const id in G.cities) { if (id.startsWith('fd_')) continue; const c = G.cities[id]; L.push([id, c.name, 1, c.prov || '', c]); } } catch (e) { }
+  try { for (const c of WCITIES) L.push([c.id, c.n, 0, (typeof WRG !== 'undefined' && WRG[c.rg]) || c.rg, c]); } catch (e) { }
+  return L;
+}
+function cityOwned(r) { try { return r[2] ? r[4].owner === 'player' : (typeof wOwner === 'function' && wOwner(r[4]) === 'player'); } catch (e) { return false; } }
+// 세계지도(img/cc_world.webp: 경도 -180~180, 위도 80~-58.56)를 16:9 칸에 잘라 보여 준다 — 그림 파일을 따로 두지 않음
+const MAP_LAT1 = 80, MAP_LAT0 = -58.5640646055102, MAP_AR = 2328 / 6048, BOX_AR = 9 / 16;
+function mapBg(lat, lon, span) {
+  const k = 360 / span, kh = k * MAP_AR / BOX_AR;   // 지도 너비·높이 ÷ 칸 너비·높이
+  const fx = (lon + 180) / 360, fy = (MAP_LAT1 - lat) / (MAP_LAT1 - MAP_LAT0);
+  const px = (0.5 - fx * k) / (1 - k) * 100, py = (0.5 - fy * kh) / (1 - kh) * 100;
+  return `background-image:radial-gradient(circle at 50% 50%,#c43424 0 5px,#fff6dc 5px 7px,transparent 8px),url(img/cc_world.webp);background-size:100% 100%,${k * 100}% auto;background-position:center,${px.toFixed(3)}% ${py.toFixed(3)}%;background-repeat:no-repeat`;
+}
+window.MapBg1123 = mapBg;
+function cityArt(r) {
+  const cm = r[2] && !NOMAP.has(r[0]) ? cmSrc(MAPID(r[0])) : null;
+  if (cm) return `<div class="ach-im" style="background-image:url('${cm}')"></div>`;
+  const c = r[4]; if (c && typeof c.lat === 'number') return `<div class="ach-im" style="${mapBg(c.lat, c.lon, MAP_SPAN)}"></div>`;
+  return '<div class="ach-im ph g-n"><span>' + esc(r[1]) + '</span></div>';
+}
+function checkCities() {
+  if (cheat()) return;
+  for (const r of cityList()) if (!CS[r[0]] && cityOwned(r)) { CS[r[0]] = stamp(); save(); note(r[1], T(9), '#c9a24a', cityArt(r)); }
+}
+function cityDesc(r) {
+  const c = r[4]; const bits = [r[3]];
+  try { if (r[2]) { if (typeof nationName === 'function') bits.push(nationName(c.owner === 'player' ? 'player' : (c.owner || c.nation))); } else if (typeof wOwnerName === 'function') bits.push(wOwnerName(c)); } catch (e) { }
+  try { const g = r[2] ? (c.goods || []) : (c.g || []); if (g.length) bits.push(g.slice(0, 3).join(', ')); } catch (e) { }
+  return bits.filter(Boolean).join(' · ');
+}
+// ---------- 신호 ----------
+let lastSig = '';
+function tick() { if (!hasG()) return; const p = G.p; const s = [G.y, G.m, p.money, (p.techs || []).length, p.rank, p.prof, Object.values(G.cities).filter(c => c.owner === 'player').length].join(','); if (s === lastSig) return; lastSig = s; try { check(); } catch (e) { console.error('[ach]', e); } }
+window.Ach = {
+  sig(name) { each('sig', (x, a) => { if (a === name) grant(x); }); },
+  ev(id) { each('ev', (x, a) => { if (a === id) grant(x); }); },
+  has, score, bonus, list: () => DATA.slice(), open: () => collection(), cities: () => cityWin(), check: () => { lastSig = ''; tick(); }
+};
+if (window.M23 && window.M23.after) window.M23.after.push(tick); else setInterval(tick, 2000);
+setInterval(() => { try { if (hasG()) checkCities(); } catch (e) { } }, 5000);   // 세계 원정 점령 등 화면을 안 바꾸는 정복도

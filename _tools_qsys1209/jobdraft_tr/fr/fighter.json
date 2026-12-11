@@ -1,0 +1,1018 @@
+{
+  "job": "fighter",
+  "name": "Bagarreur",
+  "chapters": [
+    "Jeune leveur de pierre du village",
+    "Lutteur à la sangle du marché",
+    "Colosse du port",
+    "Chef de l'arène du comté",
+    "Garde d'avant-garde de caravane",
+    "Champion de la fosse minière",
+    "Grand champion du Dano de la capitale",
+    "Titan d'assaut frontalier",
+    "Guerrier d'avant-garde de garnison",
+    "Champion invaincu des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "fg01",
+      "m": "scene",
+      "title": "Tirer la sangle pour un taureau à {a}",
+      "ladder": [
+        "l'aire de battage du bas-village",
+        "l'ombre du zelkova au festin de Baekjung",
+        "la rive du Namdaecheon au Dano de Gangneung",
+        "la grève du Nakdong au Chuseok d'Andong",
+        "la rencontre d'été sur le Nam à Jinju",
+        "une fosse du fleuve Taedong à Pyongyang",
+        "la grande arène de Hangawi à Salgoji",
+        "un festin de moisson hors de Paldalmun",
+        "une joute commune des provinces du Sud",
+        "la grande arène royale des Cinq Commandements"
+      ],
+      "scene": {
+        "setup": "Les gongs résonnent dans la foule pressée autour de la fosse à {a}, tandis que les sangles rouges et bleues se serrent aux reins et aux cuisses. Alors qu'un taureau robuste mugit près du cercle, on s'agenouille épaule contre épaule face au rival.",
+        "opts": [
+          {
+            "t": "Soulever l'adversaire au-dessus du ventre d'un pur élan de force dès le sifflet et le plaquer au sol",
+            "stat": "str",
+            "ok": "Pivotant d'un demi-tour en plein vol, le colosse s'écrase dos le premier dans un nuage de sable.",
+            "ko": "Un lever trop hâtif en force brute permet au rival d'accrocher une jambe et de faire basculer l'équilibre en arrière."
+          },
+          {
+            "t": "Feindre de tirer la sangle de cuisse puis pivoter les hanches à contre-appui pour coucher ses épaules",
+            "stat": "tac",
+            "ok": "Pris à revers sur son propre appui, le lourd rival s'écroule sans recours sur le sable.",
+            "ko": "Une feinte trop courte ne mord pas, et le rival tire d'abord la sangle de taille pour foncer."
+          },
+          {
+            "t": "Pousser un rugissement tonitruant d'une prestance imposante pour rallier la foule et ébranler le rival",
+            "stat": "cha",
+            "ok": "Les vivats assourdissants crispent les épaules du rival, qui cède du terrain dès la première prise.",
+            "ko": "Grisé par la clameur du public, le souffle devient court et brûle l'endurance trop tôt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg02",
+      "m": "scene",
+      "title": "Soulever {a} net devant le pavillon",
+      "ladder": [
+        "un gros galet rond du ruisseau",
+        "une pierre plate d'épreuve virile",
+        "une pierre à gages de cent catties",
+        "une lourde meule à trois hommes",
+        "un rocher moussu de l'entrée du bourg",
+        "un bloc de granit d'amarrage du quai",
+        "un roc de minerai de fer devant la mine",
+        "une longue pierre de calage de porte",
+        "un roc d'épreuve de trois cents catties",
+        "un légendaire Roc du Général de mille catties"
+      ],
+      "scene": {
+        "setup": "À demi enfoncé dans la terre battue devant un cercle de villageois repose {a}. On frotte ses paumes de résine de pin et de terre sèche avant de fléchir bas pour passer les bras dessous.",
+        "opts": [
+          {
+            "t": "Propulser cuisses et reins d'un même élan explosif pour hisser la masse au-delà des genoux jusqu'à la poitrine",
+            "stat": "str",
+            "ok": "Les veines saillantes sur les bras hissent la masse écrasante sous les acclamations qui fusent de partout.",
+            "ko": "La charge franchit à peine les genoux avant que le dos ne cède, la laissant retomber dans un bruit sourd."
+          },
+          {
+            "t": "Tâter le dessous du bout des doigts pour repérer des encoches équilibrées et trouver une prise sûre",
+            "stat": "cra",
+            "ok": "Caler les doigts dans les creux parfaits ne gaspille aucun effort et hisse la pierre d'un trait sur l'épaule.",
+            "ko": "Le granit rugueux écorche les paumes jusqu'à lâcher prise, et la pierre roule au ras du pied."
+          },
+          {
+            "t": "Bloquer l'air au creux du ventre et cadencer trois balancements pour accumuler l'élan vers le haut",
+            "stat": "int",
+            "ok": "Saisir le rebond au décollage permet de redresser les reins bien plus aisément que prévu.",
+            "ko": "Un faux rythme dans le balancement fait éclater le souffle bloqué au pire point mort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg03",
+      "m": "scene",
+      "title": "Gravir un sentier escarpé en portant {a}",
+      "ladder": [
+        "un fagot de chêne mouillé",
+        "deux paniers chargés d'argile humide",
+        "un gros tronc de pin vert abattu",
+        "deux lourds sacs de paille de gros sel",
+        "un grand baquet de chêne plein d'eau",
+        "un cadre de portage chargé de fer brut",
+        "une pierre équarrie de rempart",
+        "un épais pilier en bois de zelkova",
+        "un fût de canon en bronze de batterie",
+        "une poutre faîtière géante de chantier"
+      ],
+      "scene": {
+        "setup": "Avec {a} pliant le dos sur les deux épaules, on attaque la montée vers une crête abrupte. Le souffle brûle la gorge et les mollets tiraillent, mais atteindre le sommet sans pause forge des jambes de colosse.",
+        "opts": [
+          {
+            "t": "Planter chaque orteil dans la terre et foncer droit vers la cime comme un taureau sans jamais s'arrêter",
+            "stat": "str",
+            "ok": "La sueur ruisselle à grosses gouttes, mais des pas réguliers mènent fièrement au sommet sans pause.",
+            "ko": "Les jambes flanchent à mi-pente sur un replat, obligeant à poser les mains sur les genoux pour souffler."
+          },
+          {
+            "t": "Zigzaguer dans les passages les plus raides en gardant foulées et respiration parfaitement régulières",
+            "stat": "tac",
+            "ok": "Un effort bien dosé garde assez de ressort dans les jambes pour franchir la crête sans peine.",
+            "ko": "Les lacets rallongent trop le trajet, doublant la douleur vive sur les épaules meurtries."
+          },
+          {
+            "t": "Caler d'épais coussins de paille et des sangles aux épaules pour répartir le poids sur tout le dos",
+            "stat": "cra",
+            "ok": "Le ballottement déséquilibré se centre aussitôt, épargnant les reins jusqu'au sommet.",
+            "ko": "Un nœud se desserre en pleine montée et fait glisser le fardeau, obligeant à le caler contre un roc pour le rattacher."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg04",
+      "m": "scene",
+      "title": "Enchaîner les victoires dans {a}",
+      "ladder": [
+        "un terrain vague des dockers de Mapo",
+        "une vasière des bateliers de Jemulpo",
+        "un cercle de feu des flotteurs à Yeongwol",
+        "une cour de tentes minières à Suan",
+        "une arrière-cour d'auberge à Ganggyeong",
+        "une fosse d'argentiers colosses à Dancheon",
+        "une arène de bagarreurs à Busanpo",
+        "une arène de relais équestre à Uiju",
+        "une fosse frontalière des Six Garnisons",
+        "une grande arène des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Dans {a}, les torches flambent et les cris éclatent tandis que les premiers rivaux mordent la poussière. Des colosses renommés bondissent tour à tour dans le cercle, poussant souffle et cran à bout.",
+        "opts": [
+          {
+            "t": "Éviter les prises interminables et conclure vite par des charges d'épaule et des projections de hanche",
+            "stat": "str",
+            "ok": "Une force écrasante couche les rivaux à la chaîne jusqu'à ce que nul n'ose plus entrer.",
+            "ko": "Les chocs frontaux répétés meurtrissent côtes et épaules, coupant le souffle au dernier combat."
+          },
+          {
+            "t": "Reprendre un long souffle apaisant entre les combats tout en adaptant prises et poussées à chaque gabarit",
+            "stat": "tac",
+            "ok": "Faucher les géants et coincer les agiles économise l'énergie tout au long d'une série invaincue.",
+            "ko": "Trop ménager ses forces force à subir une mêlée brouillonne dans la boue sous les huées."
+          },
+          {
+            "t": "Fixer d'avance avec l'aubergiste hôte le partage des mises et les primes de série",
+            "stat": "biz",
+            "ok": "La gloire des victoires en série s'accompagne d'une bourse rebondie et de denrées réglées au sou près.",
+            "ko": "Se fier à une simple poignée de main coûte la moitié du prix en frais de terrain fictifs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg05",
+      "m": "scene",
+      "title": "Guider les chariots face aux brigands à travers {a}",
+      "ladder": [
+        "un virage brumeux du col de Bakdaljae",
+        "des pentes boisées de la crête Charyeong",
+        "des gorges rocheuses du col de Saejae",
+        "des sentiers sinistres de Chupungnyeong",
+        "des lacets abrupts du Daegwallyeong",
+        "les crêtes sauvages du mont Jungnyeong",
+        "les gorges pillées de Cheollyeong",
+        "des pistes fluviales guettées par les bandits",
+        "les arêtes ardues du Macheollyeong",
+        "le défilé frontalier de Cheongseongnyeong"
+      ],
+      "scene": {
+        "setup": "En tête des chariots lourdement chargés, on s'engage à travers {a}. Des sifflements suspects percent les fourrés des deux côtés juste avant que des brigands armés de gourdins et de haches ne barrent la route.",
+        "opts": [
+          {
+            "t": "Arracher un gros tronc au bord du chemin et le balancer large pour expédier le chef dans les airs",
+            "stat": "str",
+            "ok": "Le tronc fendant l'air disperse les brigands terrifiés, qui lâchent leurs haches dans les buissons.",
+            "ko": "Manier un tronc trop lourd ouvre une large faille et vaut un caillou reçu sur l'avant-bras."
+          },
+          {
+            "t": "Faire trembler toute la gorge d'un cri de tonnerre qui glace net les coupe-jarrets sur place",
+            "stat": "spe",
+            "ok": "Cette rage à ébranler la montagne et cette carrure font reculer les sbires sans qu'ils osent charger.",
+            "ko": "Crier ne suffit pas à repousser des brigands affamés, forçant une rude bagarre pour ouvrir la voie."
+          },
+          {
+            "t": "Mettre les porteurs à l'abri des rochers et bloquer le défilé pour n'affronter les ennemis qu'un par un",
+            "stat": "tac",
+            "ok": "Privés de leur supériorité et jetés à terre un à un, les bandits détalent sur la pente.",
+            "ko": "Négliger le talus supérieur oblige à esquiver un rondin lancé d'en haut, brisant la formation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg06",
+      "m": "scene",
+      "title": "Tenir bon en posture basse face à {a}",
+      "ladder": [
+        "un gué peu profond battu par l'averse",
+        "un courant impétueux jusqu'au torse",
+        "la marée montante sur les rochers",
+        "une colonne d'eau glacée en ravin",
+        "une poutre poussée par deux gaillards",
+        "une tempête de sable sur les dunes",
+        "un torrent grossi par la fonte",
+        "un harnais de cordes tiré en croix",
+        "une houle de tempête au bout du môle",
+        "la cataracte des Neuf Dragons"
+      ],
+      "scene": {
+        "setup": "On plante les pieds écartés en posture du cavalier face à {a} qui menace de tout balayer. Plantes inébranlables, cran de roc et reins d'acier doivent encaisser chaque assaut.",
+        "opts": [
+          {
+            "t": "Enfoncer les dix orteils au sol comme des clous, serrer les dents et encaisser de front",
+            "stat": "str",
+            "ok": "Résister en force à la pression écrasante enracine les deux jambes comme un chêne centenaire.",
+            "ko": "Les mollets tremblants cèdent enfin et un talon glisse en arrière dans une éclaboussure."
+          },
+          {
+            "t": "Expirer sec et fléchir d'un pouce au pic de poussée pour décharger la pression vers le sol",
+            "stat": "tac",
+            "ok": "Abaisser son poids plutôt que de se raidir permet d'encaisser le choc avec moitié moins d'effort.",
+            "ko": "Plier les genoux trop bas fait basculer le centre de gravité tout droit sur les fesses."
+          },
+          {
+            "t": "Lire le rythme des vagues et des crêtes, puis incliner une épaule de biais pour réduire la traînée",
+            "stat": "int",
+            "ok": "En réduisant la prise au vent et en gardant un souffle calme, vous tenez votre perchoir immobile jusqu'au crépuscule.",
+            "ko": "En pivotant de côté, une rafale et un remous imprévus vous tordent brusquement la taille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg07",
+      "m": "scene",
+      "title": "Briser à l'épaule l'encerclement formé par {a}",
+      "ladder": [
+        "des voyous d'un quartier rival bloquant une ruelle",
+        "des malfrats rançonnant les étals du marché",
+        "des brutes du quai cherchant noise pour le bac",
+        "des sbires de repaire gardant un sentier",
+        "des bagarreurs mauvais perdants contestant un duel",
+        "des sentinelles armées devant un hangar clandestin",
+        "des colosses escortant un chef de bandits",
+        "des pillards à cheval ravageant un hameau",
+        "une escouade de boucliers en mur de joute",
+        "un cordon de dix colosses en grand tournoi"
+      ],
+      "scene": {
+        "setup": "Cerné devant, derrière et sur les deux flancs par {a}, l'étau se resserre pouce par pouce. Rester bloqué mène droit à l'épuisement : une charge de taureau doit briser le maillon faible d'un coup.",
+        "opts": [
+          {
+            "t": "Protégez tête et côtes des deux bras, puis éjectez deux adversaires de front d'un coup d'épaule.",
+            "stat": "str",
+            "ok": "Un choc retentissant ouvre la brèche devant vous, dissuadant le reste du cercle de vous poursuivre.",
+            "ko": "La percée frontale réussit, mais vous déchirez un ourlet en vous dégageant d'un gêneur accroché à votre jambe."
+          },
+          {
+            "t": "Soulevez le gêneur le plus proche au-dessus de votre tête et lancez-le sur le flanc pour tous les faucher.",
+            "stat": "tac",
+            "ok": "Trois hommes s'effondrent pêle-mêle comme des bûches, ouvrant une large voie de fuite.",
+            "ko": "Des doigts crispés agrippent votre ceinture en plein élan et font dévier le lancer."
+          },
+          {
+            "t": "Pointez droit sur le chef seul et rugissez tel le tonnerre en le défiant d'homme à homme.",
+            "stat": "spe",
+            "ok": "Piqué au vif, le chef écarte ses sbires et perd sans gloire un duel rapide.",
+            "ko": "Sans vergogne, la bande ignore le défi et se rue sur vous avant même la fin du cri."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg08",
+      "m": "scene",
+      "title": "Arracher {a} à la boue à la force de l'épaule",
+      "ladder": [
+        "une brouette chargée de fumier",
+        "un char à bœuf débordant de petit bois",
+        "un chariot de colporteur portant dix sacs de riz",
+        "une charrette du canton pleine de tuiles",
+        "un chariot marchand chargé de six jarres de sel",
+        "un char à deux bœufs portant un chaudron de fonte",
+        "un lourd chariot transportant une cloche de temple",
+        "un fardier à huit roues chargé de pierres d'offrande",
+        "un chariot d'artillerie plein de canons et boulets",
+        "un fardier géant tirant une pierre de fondation"
+      ],
+      "scene": {
+        "setup": "Les pluies battantes changent les ornières d'argile en bourbier qui immobilise jusqu'à l'essieu {a}. Les leviers en bois ne bougent rien, et tous les ouvriers comptent sur vos larges épaules.",
+        "opts": [
+          {
+            "t": "Glissez l'épaule sous l'essieu arrière et soulevez d'un rugissement pour pousser vers l'avant.",
+            "stat": "str",
+            "ok": "La boue cède dans un claquement sourd tandis que la lourde charpente remonte sur la terre ferme.",
+            "ko": "L'argile glissante dérobe vos pieds et vous éclabousse le torse et le menton d'eau boueuse."
+          },
+          {
+            "t": "Calez d'abord pierres plates et planches sous les jantes avant de lancer une poussée commune.",
+            "stat": "int",
+            "ok": "L'adhérence retrouvée et l'élan commun dégagent le convoi presque sans effort.",
+            "ko": "Une planche calée se brise net sous la charge, obligeant à apporter d'autres pierres."
+          },
+          {
+            "t": "Entonnez un chant d'effort tonitruant devant les traits pour ranimer les porteurs las.",
+            "stat": "spe",
+            "ok": "Les cris entraînants unissent chaque souffle en un seul élan qui libère l'ornière aussitôt.",
+            "ko": "Votre voix porte avec ardeur, mais l'arrière rate la cadence et disperse l'effort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg09",
+      "m": "scene",
+      "title": "Terrasser net un colosse bien campé avec {a}",
+      "ladder": [
+        "un coup surprise au genou avant",
+        "un crochetage intérieur profond",
+        "un fauchage extérieur de jambe",
+        "une projection ventrale à la taille",
+        "un soulèvement ventral en hauteur",
+        "un arrachage rotatif au sol",
+        "une clé de nuque par-dessus l'épaule",
+        "un crochet en faucille à la cheville",
+        "un retournement roulé en plein air",
+        "un grand plaquage ventral à deux pieds levés"
+      ],
+      "scene": {
+        "setup": "Campé tel un roc, l'immense rival cille à peine sous les poussées ordinaires. Déclencher {a} à plein engagement doit soulever sa masse vers le ciel en une prise décisive.",
+        "opts": [
+          {
+            "t": "Plongez les hanches sous sa ceinture et soulevez en arrière d'un rein et d'un dos explosifs.",
+            "stat": "str",
+            "ok": "Sa carrure de colosse décolle net avant de s'écraser en faisant trembler l'arène.",
+            "ko": "En pesant de tout son poids vers le bas, il bloque vos hanches et vous force les lombaires."
+          },
+          {
+            "t": "Secouez deux fois à gauche et à droite pour charger une jambe, puis frappez dans l'ouverture.",
+            "stat": "tac",
+            "ok": "Surpris en déséquilibre sur un pied, le géant roule impuissant sur le sable.",
+            "ko": "Devinant la feinte dans vos secousses, l'adversaire recule et relâche la prise."
+          },
+          {
+            "t": "Tordez poignets et prise à la ceinture pour verrouiller les reins du rival sans qu'il se redresse.",
+            "stat": "cra",
+            "ok": "Privé d'appui pour résister, le colosse s'élève sans heurt vers une prise d'école.",
+            "ko": "Le chanvre trempé de sueur glisse d'un pouce dans le poing et freine la torsion finale."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg10",
+      "m": "scene",
+      "title": "Arrêter {a} à mains nues dans la rue",
+      "ladder": [
+        "un jeune taurillon au licol rompu",
+        "un bœuf de labour furieux sans joug",
+        "une mule de bât sauvage évadée",
+        "un taureau primé détaché de sa longe",
+        "un bœuf noir du port effrayé par des pétards",
+        "un imposant buffle d'eau de trait",
+        "un étalon indompté échappé de son enclos",
+        "un taureau meneur défonçant les clôtures",
+        "un cheval du Nord fougueux du marché frontalier",
+        "un sanglier géant des montagnes libéré d'un piège"
+      ],
+      "scene": {
+        "setup": "Sous le coup d'un fracas soudain, {a} fonce droit vers une rue bondée, le regard fou. Les passants fuient en hurlant tandis que vous devez lui barrer la route à mains nues pour éviter le drame.",
+        "opts": [
+          {
+            "t": "Courez à son flanc, empoignez cou et base des cornes à deux mains et plantez vos talons dans la terre.",
+            "stat": "str",
+            "ok": "Creusant deux sillons dans la terre, votre poigne tord la tête de côté et stoppe la bête net.",
+            "ko": "L'élan furieux vous fauche d'abord, puis vous vous relevez pour saisir la longe qui traîne."
+          },
+          {
+            "t": "Dégagez l'axe et rabattez la charge vers un mur en cul-de-sac pour bondir dès qu'elle ralentit.",
+            "stat": "tac",
+            "ok": "Coincée et hésitante, la bête se laisse chevaucher pour retrouver anneau nasal et longe.",
+            "ko": "Écarter un étal de colporteur à l'entrée de la ruelle retarde votre poursuite d'un demi-pas."
+          },
+          {
+            "t": "Tapotez fermement l'encolure haletante à pleines paumes en murmurant un appel d'étable posé.",
+            "stat": "cha",
+            "ok": "Votre contact posé calme ses yeux affolés jusqu'à ce qu'un soupir apaise ses sabots.",
+            "ko": "La panique aveugle ignore vos appels, cabre les sabots avant et vous force à bondir en arrière."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg11",
+      "m": "scene",
+      "title": "Tenir la corde de tête du grand tir à la corde dans {a}",
+      "ladder": [
+        "un duel entre villages de rizières hautes et basses",
+        "une joute de corde du Nouvel An par-dessus le ruisseau",
+        "un affrontement de cent hommes entre est et ouest",
+        "une rencontre bateliers contre paysans à l'embarcadère",
+        "la grande traction printanière de Gijisi",
+        "le choc des cordes mâle et femelle à Yeongsan",
+        "un grand festival commun des jouteurs en char",
+        "une joute des champions des cantons du Sud",
+        "un tournoi de corde pour le moral des Cinq Armées",
+        "une grande traction d'union des huit provinces"
+      ],
+      "scene": {
+        "setup": "Tressée comme un tronc séculaire, la grosse corde de paille gémit sous la tension à votre poste d'ancre avant dans {a}. Si le meneur cède d'un seul pas, des centaines de bras derrière s'effondrent.",
+        "opts": [
+          {
+            "t": "Enroulez une corde d'appui autour des reins, penchez-vous en arrière et creusez des talons.",
+            "stat": "str",
+            "ok": "Tenir tel un roc et gagner chaque demi-pas embrase tout l'arrière en une traction décisive.",
+            "ko": "Vos paumes brûlent à force de tenir, mais un relâchement à l'arrière vous tire d'un demi-pas."
+          },
+          {
+            "t": "Calez des cris cadencés sur le tambour pour unir des centaines de paires de bras en un temps.",
+            "stat": "spe",
+            "ok": "Des appels tonitruants synchronisent un puissant coup qui entraîne l'équipe adverse au centre.",
+            "ko": "Le fracas des gongs couvre vos ordres avant que le rythme n'atteigne le bout de la corde."
+          },
+          {
+            "t": "Attendez que le camp adverse s'essouffle, puis donnez trois secousses sèches coup sur coup.",
+            "stat": "tac",
+            "ok": "La triple rafale dans leur souffle court fait tomber les tireurs adverses à la renverse.",
+            "ko": "Tant attendre laisse l'ancre adverse lancer une brusque traction surprise avant vous."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg12",
+      "m": "scene",
+      "title": "Reprendre des forces avec {a} après un grand combat",
+      "ladder": [
+        "du riz d'orge et soupe de radis séché au soja",
+        "un bol de riz au bouillon de bœuf d'auberge",
+        "un ragoût d'échine de porc mijoté au chou",
+        "des tranches de tête de bœuf et bouillon à la moelle",
+        "une marmite marine des bateliers au poulpe entier",
+        "un pot plein de bouillon blanc au jarret et pied de bœuf",
+        "trois poules fermières mijotées à l'astragale",
+        "un cochon entier rôti au charbon offert par des marchands",
+        "une fondue spéciale aux côtes de bœuf et miel au ginseng",
+        "du bœuf cru assaisonné et décoction de bois de cerf royaux"
+      ],
+      "scene": {
+        "setup": "Au sortir d'un rude duel qui vous a vidé de toute sueur, la table vous offre un festin fumant : {a}. Refaire muscle et vigueur par une nourriture solide compte autant que la prouesse dans l'arène.",
+        "opts": [
+          {
+            "t": "Videz chaque bol jusqu'à la céramique pour gorger vos muscles las d'une vigueur brûlante.",
+            "stat": "str",
+            "ok": "Un riche repas réchauffe vos épaules raidies et éveille une force prête pour un autre duel.",
+            "ko": "Avaler trop vite vous pèse sur l'estomac et vous force à vous tapoter le ventre."
+          },
+          {
+            "t": "Conviez camarades en sueur et rivaux vaincus à table pour partager généreusement bols et coupes.",
+            "stat": "cha",
+            "ok": "Votre générosité fait du rival d'hier un frère juré levant sa coupe en amitié durable.",
+            "ko": "Des convives imprévus se pressent à table plus que prévu et réduisent votre propre part."
+          },
+          {
+            "t": "Concluez un accord suivi avec boucher et aubergiste pour du bouillon de viande à bon prix.",
+            "stat": "biz",
+            "ok": "Fendre du bois et prêter votre renom réduit la note pour de solides repas quotidiens.",
+            "ko": "Laisser filer l'ardoise vous vaut une semonce de l'hôtesse et vide votre bourse d'un coup."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg13",
+      "m": "scene",
+      "title": "Soutenir {a} à l'épaule pour permettre la fuite",
+      "ladder": [
+        "un poteau d'étable penché par l'orage",
+        "un grand mât d'auvent brisé au marché",
+        "une poutre fissurée dans une vieille grange",
+        "un coffrage de bois retenant la terre du talus",
+        "un étai fléchissant à l'entrée d'une galerie",
+        "une passerelle de bac tordue par la crue",
+        "un montant penché dans une auberge en flammes",
+        "un échafaudage en pierre glissant sur un mur",
+        "un vantail en fer tordu à la vanne d'un fort",
+        "une maîtresse poutre penchée sur un chantier de pavillon"
+      ],
+      "scene": {
+        "setup": "Des craquements sinistres annoncent le pire : {a} menace d'écraser des passants piégés. Quelqu'un doit se glisser dessous à dos nu pour soutenir ce poids écrasant jusqu'à ce que tous soient sortis.",
+        "opts": [
+          {
+            "t": "Encaisser toute la charge sur les épaules et le dos, cuisses tendues à bloc pour ouvrir un passage",
+            "stat": "str",
+            "ok": "En serrant les dents de toutes ses forces, on tient bon jusqu'à ce que chaque villageois s'échappe indemne.",
+            "ko": "Tout le monde s'en sort indemne, mais une roulade finale érafle l'épaule et la laisse endolorie."
+          },
+          {
+            "t": "Repérer vite le point d'appui idéal et caler un gros madrier à côté pour partager la charge",
+            "stat": "int",
+            "ok": "Cet étayage malin sécurise à lui seul un tunnel d'évacuation solide et sûr.",
+            "ko": "Le bois calé dérape sur la terre humide, renvoyant tout le poids sur les épaules nues."
+          },
+          {
+            "t": "Guider les gens figés de peur dans le calme d'une voix ferme et retentissante",
+            "stat": "spe",
+            "ok": "La foule affolée suit les ordres précis et sort en ordre sans bousculer personne.",
+            "ko": "Le poids coupe le souffle et voile la voix, forçant à guider les traînards d'un signe du menton."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg14",
+      "m": "scene",
+      "title": "Enfoncer {a} d'un coup net au gros maillet",
+      "ladder": [
+        "un pieu en chêne sur une digue de rizière",
+        "un gros poteau d'amarrage à l'embarcadère",
+        "une borne de limite en zelkova",
+        "un rondin porteur de passerelle sur ruisseau",
+        "un pilier brise-lames en châtaignier sur digue",
+        "un étai en bouleau dans une galerie de mine",
+        "un triple pilotis anti-crue de digue",
+        "un pieu anti-cavalerie devant la porte de ville",
+        "un pilier géant d'ancrage pour pont de bateaux",
+        "un gros poteau défensif en bois de fer frontalier"
+      ],
+      "scene": {
+        "setup": "Peinant à descendre sous les coups alternés de deux hommes, {a} attend qu'on empoigne à deux mains un maillet de trente livres. Le lancer en grand arc au-dessus du crâne pour frapper d'aplomb forge une force explosive.",
+        "opts": [
+          {
+            "t": "Mettre tout l'élan des reins et du dos dans chaque coup pour enfoncer le pieu d'un empan",
+            "stat": "str",
+            "ok": "Des frappes tonitruantes enfoncent le bois au fond du sol tassé en quelques coups à peine.",
+            "ko": "Un excès de puissance brise le manche sous la masse, obligeant à chercher un maillet neuf."
+          },
+          {
+            "t": "Régler la courbe du poignet pour que la tête frappe pile au centre du sommet sans dévier",
+            "stat": "cra",
+            "ok": "Sans fente ni éclat au sommet, le poteau s'enfonce bien droit dans la terre.",
+            "ko": "Effleurer un bord de biais fend le haut du pieu et renvoie une secousse brûlante aux paumes."
+          },
+          {
+            "t": "Écouter gravier et dureté du sol au son d'impact, taper doucement pour caler puis frapper fort",
+            "stat": "int",
+            "ok": "En guidant la pointe hors des cailloux enfouis, le pilotis s'ancre droit comme un roc.",
+            "ko": "Frapper à l'aveugle sur de la roche enfouie épuise en vain avant de décaler d'un demi-pas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg15",
+      "m": "scene",
+      "title": "Forger une poigne de fer en tordant {a}",
+      "ladder": [
+        "une épaisse toile de coton trempée",
+        "un paquet de chanvre brut plein de boue",
+        "une grosse corde de paille de riz neuve",
+        "un cordage de chanvre trempé en saumure",
+        "une botte de lianes de koudzou vertes écorcées",
+        "une triple bande de cuir brut mouillée",
+        "un faisceau de lattes de bambou vert fendues",
+        "un bâton de bouleau lisse et huilé",
+        "une grosse chaîne d'épreuve de force en fer",
+        "un câble en cuir de bœuf à sept brins ferrés"
+      ],
+      "scene": {
+        "setup": "Ne jamais lâcher une ceinture ou un revers saisi exige une poigne de tenaille. En empoignant {a} des deux poings, on tord en sens opposés jusqu'à expulser la moindre goutte d'eau ou de sève.",
+        "opts": [
+          {
+            "t": "Tendre les tendons des avant-bras comme des câbles, en tordant fort jusqu'aux pouces et auriculaires",
+            "stat": "str",
+            "ok": "Les fibres craquent et sèchent à bloc tandis qu'une force redoutable s'installe dans les mains.",
+            "ko": "Forcer à l'excès fige l'avant-bras d'une crampe et raidit les doigts."
+          },
+          {
+            "t": "Caler cals et phalanges de manière égale pour répartir la torsion sans ampoules",
+            "stat": "cra",
+            "ok": "Une prise continue transmet l'effort sans accroc et décuple l'endurance des mains.",
+            "ko": "Serrer du bout des doigts fait glisser à mi-torsion et écorche les paumes à vif."
+          },
+          {
+            "t": "Compter maintien et repos avec méthode pour entraîner bras gauche et droit à égalité",
+            "stat": "int",
+            "ok": "La force des deux mains progresse de pair, sans aucun côté faible en prise.",
+            "ko": "Viser le nombre seul épuise les dernières torsions qui deviennent molles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg16",
+      "m": "scene",
+      "title": "Régler l'intimidation contre {a} en duel loyal",
+      "ladder": [
+        "un chef de bande du marché voisin",
+        "un colosse meneur des dockers",
+        "un hercule batelier du port salin",
+        "un ancien bagarreur des bûcherons",
+        "un titan bagarreur de bourg minier",
+        "un lutteur tenant la route de Songdo",
+        "un géant maître de relais frontalier",
+        "un champion invaincu des arènes de lutte",
+        "un puissant lutteur d'une autre province",
+        "un colosse renommé des frontières"
+      ],
+      "scene": {
+        "setup": "Rançonnant voyageurs et marchands dans ce bourg, {a} barre la route les bras croisés. Plutôt que de mêler des sbires à une rixe de rue, une franche épreuve de force règle la hiérarchie d'homme à homme.",
+        "opts": [
+          {
+            "t": "Saisir des deux mains et repousser l'adversaire de trois grands pas hors limite par pure force",
+            "stat": "str",
+            "ok": "Battu net sur son propre terrain, le chef s'incline dignement et libère le passage.",
+            "ko": "Face à une force égale, les deux paires de bottes restent figées dans la sueur d'une impasse."
+          },
+          {
+            "t": "Faire jurer son honneur devant ses sbires pour qu'il ne puisse jamais se dédire",
+            "stat": "spe",
+            "ok": "Tenu par sa parole devant des dizaines de témoins, le vaincu jure de laisser les marchands en paix.",
+            "ko": "Des mots trop rudes piquent son orgueil à vif et manquent de déclencher une mêlée générale."
+          },
+          {
+            "t": "Relever le rival vaincu après le duel et lui tendre un bol de vin de riz pour s'en faire un allié",
+            "stat": "cha",
+            "ok": "Conquis autant par la force que par la générosité, l'ex-rival aide à trouver guides et porteurs.",
+            "ko": "Il vide son bol d'un air maussade et tourne les talons, laissant une rancune tenace."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg17",
+      "m": "scene",
+      "title": "Repousser la ligne adverse en tête dans {a}",
+      "ladder": [
+        "un duel aux torches au bord du ruisseau",
+        "un tournoi de poussée sur le pont du bourg",
+        "un choc de chars de paille Nord-Sud",
+        "un assaut sur natte de paille sur la place",
+        "un match de cordes bouclées de Chilseok",
+        "un choc de chars en bois Est-Ouest",
+        "un assaut de pleine lune porte Daedong",
+        "un duel de bœufs en bois des trois provinces",
+        "un choc mixte de chars à Hwaseong",
+        "un grand choc des huit provinces au mont Mokmyeok"
+      ],
+      "scene": {
+        "setup": "Tambours et gongs pour la moisson tonnent vers le ciel depuis le poste de pointe dans {a}. Au milieu de centaines d'hommes épaules serrées déferlant comme des vagues, le guerrier d'avant-garde doit percer tel un coin de fer.",
+        "opts": [
+          {
+            "t": "Percuter de front l'épaule du capitaine adverse pour faire reculer tout son premier rang",
+            "stat": "str",
+            "ok": "Un choc retentissant fait plier la ligne rivale tandis que les nôtres submergent la place.",
+            "ko": "Le choc est si violent que les deux avant-gardes rebondissent et doivent reformer leurs rangs."
+          },
+          {
+            "t": "Repérer d'en haut vers quel flanc penche la foule adverse et diriger l'assaut dans la brèche",
+            "stat": "tac",
+            "ok": "Enfoncer ce flanc découvert coupe les rangs rivaux en deux et permet de planter la bannière.",
+            "ko": "Virer trop brusquement emmêle les porteurs derrière et brise l'élan sur place."
+          },
+          {
+            "t": "Lever les deux bras bien haut et pousser un cri de ralliement qui unit tout le bourg d'une seule voix",
+            "stat": "cha",
+            "ok": "Anciens et enfants acclament à tue-tête dans les ruelles pour fêter ce triomphe éclatant.",
+            "ko": "Agiter les bras avec fougue fait tanguer l'estrade, forçant à se rattraper vite aux cordes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg18",
+      "m": "scene",
+      "title": "Forcer {a} de toute sa puissance",
+      "ladder": [
+        "une barre rouillée de porte arrière de temple",
+        "une double porte épaisse de grenier en zelkova",
+        "une vanne de réservoir bloquée par le courant",
+        "un lourd madrier d'écluse au débarcadère",
+        "une barrière de rondins devant un fort montagnard",
+        "un vantail cerclé de fer voilé au rempart",
+        "une porte en pierre de poudrière grippée",
+        "une poterne de fer affaissée de mille livres",
+        "un cadre d'écluse portuaire retenant la marée",
+        "un vantail géant ferré de la porte Sungnyemun"
+      ],
+      "scene": {
+        "setup": "Sous l'emprise d'une rouille tenace et d'un poids écrasant, {a} refuse de bouger malgré les efforts d'une foule. Le passage étant urgent, seule une poussée de taureau brisera ce blocage.",
+        "opts": [
+          {
+            "t": "Plaquer épaule et dos contre le bois et pousser sur les jambes à fond pour l'ouvrir pouce par pouce",
+            "stat": "str",
+            "ok": "Un grincement sourd écarte enfin le joint figé et ouvre le passage en grand.",
+            "ko": "À mi-course, le souffle manque et il faut des bras de relève pour maintenir l'ouverture."
+          },
+          {
+            "t": "Retirer d'abord les graviers coincés dans les gonds puis verser huile ou eau savonneuse",
+            "stat": "int",
+            "ok": "Une fois l'entrave ôtée, la moitié de l'effort suffit à faire glisser le lourd battant.",
+            "ko": "L'huile répandue rend les dalles glissantes, obligeant à jeter du sable sec avant de pousser."
+          },
+          {
+            "t": "Glisser un solide levier de chêne en biais sous le bas et soulever de tout son poids",
+            "stat": "cra",
+            "ok": "Soulever le pivot d'un demi-pouce dégage le rebord coincé et libère grand le battant.",
+            "ko": "Un angle trop faible écrase le bout du chêne sans même soulever le gond."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg19",
+      "m": "scene",
+      "title": "Apaiser les courbatures du combat grâce à {a}",
+      "ladder": [
+        "un sol d'ondol bien chauffé au bois",
+        "une étuve d'argile rouge à l'armoise",
+        "un four à charbon tapissé d'aiguilles de pin",
+        "un baquet en bois fumant aux herbes",
+        "une source chaude fumante d'Onyang",
+        "un bain sulfureux bien chaud à Dongnae",
+        "une fosse de sable marin chauffé au soleil",
+        "une hutte à dalles chaudes près d'une source",
+        "un bain chaud du rebouteux militaire",
+        "une salle thermale médicinale du palais"
+      ],
+      "scene": {
+        "setup": "Projections et chocs répétés laissent bleus violacés et muscles durs comme pierre sur le dos et les épaules. S'étendre dans la chaleur apaisante qu'offre {a} chasse la fatigue profonde et détend les tendons.",
+        "opts": [
+          {
+            "t": "Supporter la vapeur brûlante jusqu'à ruisseler de sueur en massant taille et cuisses nouées",
+            "stat": "str",
+            "ok": "Froid profond et douleurs s'évacuent avec la sueur, laissant les membres légers comme une plume.",
+            "ko": "S'entêter trop longtemps donne le vertige et oblige à boire frais au grand air."
+          },
+          {
+            "t": "Remettre en place épaules et taille froissées par des torsions douces de rebouteux",
+            "stat": "cra",
+            "ok": "Un craquement net débloque les articulations raides, libérant bras et hanches sans la moindre gêne.",
+            "ko": "Tordre les reins trop brusquement provoque un spasme musculaire et vous cloue au lit."
+          },
+          {
+            "t": "Alterner compresses chaudes et rinçages à l'eau fraîche pour résorber les ecchymoses sans enflure",
+            "stat": "int",
+            "ok": "Les contusions désenflent proprement, permettant un retour vigoureux à l'entraînement dès l'aube.",
+            "ko": "Exposer une enflure récente à la vapeur brûlante fait gonfler l'ecchymose de plus belle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg20",
+      "m": "scene",
+      "title": "Accepter un défi improvisé sur le banc : {a}",
+      "ladder": [
+        "bras de fer droit en une manche",
+        "bras de fer gauche en endurance",
+        "lutte de jambes tibia contre tibia",
+        "torsion du poignet au rondin de bois",
+        "lutte assise à la corde nouée à la taille",
+        "maintien à une main d'une jarre d'alcool",
+        "tenue horizontale d'un maillet par le bout",
+        "poussée d'épaule au-delà du trait de craie",
+        "arrachage par torsion d'un épais bâton",
+        "tir à la corde au joug passé au cou"
+      ],
+      "scene": {
+        "setup": "Sur le large banc de la taverne au marché animé, un colosse de passage s'avance et exige un duel improvisé : {a}. Sous les regards d'une foule sur trois rangs, impossible de reculer.",
+        "opts": [
+          {
+            "t": "Plaquer d'une force brute inflexible dès le signal de départ sans céder un pouce",
+            "stat": "str",
+            "ok": "Les planches craquent sous une force écrasante qui arrache la victoire sous les exclamations de la cour.",
+            "ko": "Tout donner d'entrée mène à une longue épreuve d'usure face à une défense acharnée."
+          },
+          {
+            "t": "Contenir d'abord l'effort jusqu'à ce que le rival s'épuise le visage cramoisi, puis le renverser net",
+            "stat": "tac",
+            "ok": "Renverser avec un sourire un adversaire épuisé par ses propres efforts révèle l'aisance d'un maître.",
+            "ko": "Feindre la retenue laisse une torsion soudaine bloquer votre prise sous un mauvais angle."
+          },
+          {
+            "t": "Parier un tonneau d'alcool de riz pour la foule afin de gagner à la fois renommée et sympathie",
+            "stat": "cha",
+            "ok": "Une victoire éclatante suivie d'une tournée générale répand votre réputation de générosité sur tout le marché.",
+            "ko": "La foule assoiffée grossit au point que la note dépasse le prix du duel et vide votre bourse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg21",
+      "m": "scene",
+      "title": "Traverser le terrain d'exercice au pas de course en portant {a}",
+      "ladder": [
+        "un gilet de coton bourré de sable",
+        "une épaisse armure en cuir multicouche",
+        "des jambières lestées au plomb",
+        "une brigandine à plaques de fer",
+        "une cotte de mailles en fer tressé",
+        "un double bouclier d'infanterie sanglé",
+        "une armure d'écailles de cavalerie lourde",
+        "une cuirasse lestée d'un gros sac de sable",
+        "un heaume en fer et une panoplie d'assaut",
+        "une triple armure d'épreuve de colosse"
+      ],
+      "scene": {
+        "setup": "Portant {a} d'un poids capable de faire fléchir de simples soldats sur place, vous attendez le tambour à la ligne de départ. Un colosse d'avant-garde doit filer comme le vent sous le fer pour enfoncer les lignes ennemies.",
+        "opts": [
+          {
+            "t": "Marteler la piste de foulées puissantes dans un nuage de poussière du départ à l'arrivée",
+            "stat": "str",
+            "ok": "Le fer cliquetant franchit la bannière en premier, laissant les officiers bouche bée.",
+            "ko": "Vos jambes alourdies flanchent juste avant la ligne et trébuchent sur les derniers pas."
+          },
+          {
+            "t": "Resserrer les sangles de l'armure contre le torse pour éviter le ballottement et garder une foulée basse et régulière",
+            "stat": "cra",
+            "ok": "Sans ballotter, le poids ne vous freine plus et vous franchissez la marque sans faiblir.",
+            "ko": "Des lanières de poitrine trop serrées coupent votre souffle en pleine course, vous forçant à les desserrer."
+          },
+          {
+            "t": "Économiser son souffle dans le sillage du meneur à mi-parcours avant d'exploser dans la dernière ligne droite",
+            "stat": "tac",
+            "ok": "Dépasser les coureurs essoufflés au sprint final vous vaut nettement la tablette de premier.",
+            "ko": "Laisser trop d'avance au meneur au départ vous fait échouer d'une demi-foulée malgré un sprint féroce."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg22",
+      "m": "scene",
+      "title": "Châtier de front un adversaire déloyal qui tente {a}",
+      "ladder": [
+        "un jet de sable aux yeux",
+        "un relâchement sournois de nœud",
+        "un coup de talon furtif sur le pied",
+        "une ruse de sapèques dans la manche",
+        "un graissage d'épaules à l'huile",
+        "une diversion par des complices huant",
+        "un coup de tête en tordant les doigts",
+        "des coups de pied lestés au plomb",
+        "un coup de linge poudré de chaux",
+        "une poussée vers l'angle d'un pilier"
+      ],
+      "scene": {
+        "setup": "Doutant de l'emporter à la loyale, votre rival tente en douce {a} pour prendre un avantage sournois. S'abaisser à une bagarre de rue salirait votre honneur ; une force écrasante et droite doit couvrir ses ruses de honte.",
+        "opts": [
+          {
+            "t": "Saisir sa taille à bras-le-corps comme si ses ruses ne comptaient pas et le soulever pour le projeter au sol",
+            "stat": "str",
+            "ok": "Ses coups bas s'effondrent sous une projection tonitruante qui fait rugir la foule de satisfaction.",
+            "ko": "Les yeux piquants et la prise glissante vous font rater une étreinte dans le vide."
+          },
+          {
+            "t": "Attraper le poignet tricheur en flagrant délit et le lever bien haut devant foule et arbitre",
+            "stat": "spe",
+            "ok": "Pris la main dans le sac sous les huées, le tricheur déshonoré s'esquive hors du cercle.",
+            "ko": "Se débarrassant vite des preuves, le coupable joue l'innocent et prolonge la dispute."
+          },
+          {
+            "t": "Anticiper son assaut sournois, s'écarter d'un demi-pas et pousser le tricheur déséquilibré au sol",
+            "stat": "tac",
+            "ok": "Piégé par son propre élan, votre rival pique du nez dans le sable sous les rires généraux.",
+            "ko": "Trop attentif aux fautes de mains, vous cédez un pas sur une poussée frontale inattendue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg23",
+      "m": "scene",
+      "title": "Prendre la tête du halage devant des ouvriers peinant avec {a}",
+      "ladder": [
+        "un bateau de pêche hissé avant l'orage",
+        "un totem jangseung en bois fraîchement sculpté",
+        "un lourd mortier de pierre destiné au moulin",
+        "un bac de vingt pieds halé pour calfatage",
+        "une poutre géante en chêne de pressoir à huile",
+        "une stèle d'arrêt destinée à la porte du magistrat",
+        "une cloche en bronze de mille livres pour un temple",
+        "une ancre de panokseon enlisée dans la vase",
+        "un grand tambour de pétition pour une porte fortifiée",
+        "un monolithe d'autel montant vers un tombeau royal"
+      ],
+      "scene": {
+        "setup": "Des dizaines de haleurs tirent sur les câbles de chanvre, mais le poids écrasant que représente {a} reste bloqué au bord de la pente. Passer la sangle de tête en travers du torse doit lancer l'élan collectif.",
+        "opts": [
+          {
+            "t": "Basculer tout votre poids en avant jusqu'à ce que le chanvre morde les épaules et brise l'inertie",
+            "stat": "str",
+            "ok": "Dès que ce premier pouce têtu bouge, l'élan gagne toute la file et hisse la charge d'un trait.",
+            "ko": "Tirer trop fort en solitaire rompt le nœud de tête et vous fait tomber à terre avant de le renouer."
+          },
+          {
+            "t": "Guider les ouvriers pour glisser des rondins réguliers dessous afin de réduire les frottements",
+            "stat": "int",
+            "ok": "En glissant sur les rondins, l'énorme charge atteint son emplacement avec deux fois moins d'effort.",
+            "ko": "Un rondin posé de travers dévie la charge vers le fossé, forçant l'arrêt pour redresser les câbles."
+          },
+          {
+            "t": "Négocier prestement avec le contremaître juste salaire et alcool de riz pour galvaniser l'équipe",
+            "stat": "biz",
+            "ok": "La promesse d'un repas généreux et d'une pleine paie fait tirer tout le monde dans la joie avant le soir.",
+            "ko": "Remettre la paie à plus tard vous vaut des excuses de budget serré et le tarif minimal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg24",
+      "m": "scene",
+      "title": "Enseigner l'abaissement du centre de gravité à {a}",
+      "ladder": [
+        "un robuste fils de forgeron",
+        "un apprenti meunier porteur de sacs de riz",
+        "un bûcheron aux épaules larges lorgnant l'arène",
+        "un gars des montagnes célèbre pour porter des veaux",
+        "un jeune débardeur robuste des docks",
+        "un jeune du comté avant son premier tournoi",
+        "un colosse fraîchement entré dans la garde",
+        "un géant rural enrôlé dans la garnison",
+        "un rival étranger surnommé Petit Tigre",
+        "un disciple direct prêt à hériter du titre"
+      ],
+      "scene": {
+        "setup": "Doté d'une belle carrure et de bras solides mais raide comme un piquet, {a} s'étale sans défense à chaque ruée. La vraie puissance jaillit des appuis au sol, des genoux fléchis et des hanches basses, jamais des bras seuls.",
+        "opts": [
+          {
+            "t": "Renverser sa haute stature du bout de deux doigts pour prouver que les racines priment",
+            "stat": "tac",
+            "ok": "Stupéfait de voir sa force brute impuissante, l'élève travaille dès lors sa posture du cavalier avec ardeur.",
+            "ko": "Piqué au vif, il charge en raidissant encore plus les bras et mord le sable plusieurs fois avant de comprendre."
+          },
+          {
+            "t": "Saisir les ceintures poitrine contre poitrine pour travailler hanches basses et genoux fléchis en prises réelles",
+            "stat": "str",
+            "ok": "Après des dizaines de projections et d'appuis, ses hanches s'ancrent bas avec l'aplomb d'un vrai lutteur.",
+            "ko": "L'ardeur du défi vous gagne tous deux et vous roulez dans le sable jusqu'au coucher du soleil."
+          },
+          {
+            "t": "Épargner les réprimandes pour louer sa charpente naturelle et éveiller une ténacité patiente",
+            "stat": "cha",
+            "ok": "Vos encouragements sincères allument une résolution farouche dans son regard et il s'entraîne sans relâche.",
+            "ko": "Des louanges précoces gonflent son orgueil et le poussent à crâner trop tôt devant les gens du village."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg25",
+      "m": "scene",
+      "title": "Défiler dans la grand-rue avec {a}",
+      "ladder": [
+        "une jarre d'alcool et un jarret de porc",
+        "deux rouleaux de coton et une fourche neuve",
+        "un char fleuri portant trois sacs de riz",
+        "un jeune taurillon paré d'un drap pourpre",
+        "un bœuf jaune couronné de fleurs",
+        "une plaque de champion du comté ornée d'argent",
+        "un vigoureux taureau à longues cornes sellé de soie",
+        "des écharpes de soie bleu et rouge du gouverneur",
+        "une tunique en peau de tigre remise par le général",
+        "des fleurs royales et un bœuf de grand champion à grelot d'or"
+      ],
+      "scene": {
+        "setup": "Après avoir terrassé tous les redoutables rivaux, l'honneur suprême arrive en défilant chez vous avec {a}. Tambours et cors populaires ouvrent la marche sur la grand-rue du comté sous les acclamations des deux côtés.",
+        "opts": [
+          {
+            "t": "Saluer chaleureusement et échanger des vœux avec anciens et enfants le long de la rue pour partager la joie",
+            "stat": "cha",
+            "ok": "Votre allure humble et généreuse attire des vivats sincères tandis que la foule chante votre nom.",
+            "ko": "S'arrêter pour saluer chaque badaud ralentit tant le cortège que le crépuscule tombe en chemin."
+          },
+          {
+            "t": "Soulever en pleine marche un lourd trophée ou les brancards d'un palanquin pour faire rugir la foule",
+            "stat": "str",
+            "ok": "Une démonstration de force tonitruante ébranle toute l'avenue sous des acclamations inoubliables.",
+            "ko": "Vos bras las de la finale tremblent un peu, vous forçant à reposer vite la charge dans un grand rire."
+          },
+          {
+            "t": "Vendre une part des prix au meilleur cours de la fête pour financer un grand banquet de village",
+            "stat": "biz",
+            "ok": "Empocher de belles pièces de voyage tout en dressant un somptueux banquet ravit tout le voisinage.",
+            "ko": "Brader trop vite sur place vous fait céder les biens sous leur valeur, laissant un léger regret."
+          }
+        ]
+      }
+    }
+  ]
+}

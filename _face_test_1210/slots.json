@@ -1,0 +1,198 @@
+{
+  "zoff": 0.8193,
+  "margin": 0.008,
+  "eye": {
+    "cx": 0.0325,
+    "cz": 1.64,
+    "hx": 0.0125,
+    "hz": 0.012,
+    "mirror": true,
+    "base_pad": 0.009
+  },
+  "brow": {
+    "cx": 0.0325,
+    "cz": 1.664,
+    "hx": 0.016,
+    "hz": 0.005,
+    "mirror": true
+  },
+  "mouth": {
+    "cx": 0.0,
+    "cz": 1.564,
+    "hx": 0.022,
+    "hz": 0.008,
+    "mirror": false,
+    "base_pad": 0.008
+  },
+  "default_w_mm": {
+    "A": {
+      "eye": 12,
+      "brow": 30,
+      "mouth": 26
+    },
+    "B": {
+      "eye": 24,
+      "brow": 30,
+      "mouth": 22
+    },
+    "C": {
+      "eye": 22,
+      "brow": 30,
+      "mouth": 19
+    }
+  },
+  "size_min_k": 0.5,
+  "size_max_k": 1.6,
+  "elems": {
+    "A_eye": {
+      "bw": 464,
+      "bh": 464,
+      "cx": 256.0,
+      "cy": 256.0,
+      "N": 512
+    },
+    "A_brow": {
+      "bw": 464,
+      "bh": 33,
+      "cx": 256.0,
+      "cy": 255.5,
+      "N": 512,
+      "stroke": 29
+    },
+    "A_mouth": {
+      "bw": 464,
+      "bh": 134,
+      "cx": 256.0,
+      "cy": 256.0,
+      "N": 512
+    },
+    "B_eye": {
+      "bw": 464,
+      "bh": 130,
+      "cx": 256.0,
+      "cy": 256.0,
+      "N": 512
+    },
+    "B_brow": {
+      "bw": 464,
+      "bh": 69,
+      "cx": 256.0,
+      "cy": 255.5,
+      "N": 512,
+      "stroke": 65
+    },
+    "B_mouth": {
+      "bw": 464,
+      "bh": 54,
+      "cx": 256.0,
+      "cy": 256.0,
+      "N": 512
+    },
+    "C_eye": {
+      "bw": 464,
+      "bh": 325,
+      "cx": 256.0,
+      "cy": 255.5,
+      "N": 512
+    },
+    "C_brow": {
+      "bw": 464,
+      "bh": 144,
+      "cx": 256.0,
+      "cy": 256.0,
+      "N": 512,
+      "stroke": 64
+    },
+    "C_mouth": {
+      "bw": 464,
+      "bh": 350,
+      "cx": 256.0,
+      "cy": 256.0,
+      "N": 512
+    }
+  },
+  "v4": {
+    "_note": "v4(1210 슬라이더 수정): 눈·눈썹·입 모양판은 머리 앞면 높이장에서 실행 시 만든다. patch=판 범위(m), 나머지는 슬라이더 범위(mm)",
+    "hf": {
+      "x0": -0.075,
+      "x1": 0.075,
+      "y0": 1.48,
+      "y1": 1.77,
+      "step": 0.001
+    },
+    "eye": {
+      "patch": {
+        "x0": 0.0,
+        "x1": 0.072,
+        "y0": 1.52,
+        "y1": 1.74
+      },
+      "step": 0.002,
+      "off": 0.0016,
+      "R": 0.085,
+      "dxmm": 12,
+      "dymm": 10,
+      "inner": 4,
+      "outer": 68,
+      "size_max": {
+        "A": 38.4,
+        "B": 50,
+        "C": 50
+      },
+      "size_min_k": 0.5
+    },
+    "brow": {
+      "patch": {
+        "x0": 0.0,
+        "x1": 0.072,
+        "y0": 1.6,
+        "y1": 1.75
+      },
+      "step": 0.002,
+      "off": 0.0018,
+      "R": 0.085,
+      "dxmm": 12,
+      "dymm": 8,
+      "inner": 3,
+      "outer": 68,
+      "size_max": 32,
+      "size_min_k": 0.5,
+      "thick_k": 10
+    },
+    "mouth": {
+      "patch": {
+        "x0": -0.046,
+        "x1": 0.046,
+        "y0": 1.51,
+        "y1": 1.585
+      },
+      "step": 0.00065,
+      "off": 0.0016,
+      "R": 0.07,
+      "dxmm": 10,
+      "dymm": 6,
+      "size_min_k": 0.5,
+      "size_max_k": 1.6,
+      "size_cap": 44,
+      "thick_min": 0.4,
+      "thick_max": 2.0,
+      "corner_mm": 8,
+      "gap_max": 10
+    }
+  },
+  "mouth_art": {
+    "_note": "입 그림 교체: dir 의 파일만 바꾸면 됨. README_입교체_1210.md 참고. temporary=true 이면 화면에 임시 표시가 뜸(그림봇 그림 넣은 뒤 false).",
+    "temporary": false,
+    "dir": "elems/mouth_art/",
+    "upper": "upper.png",
+    "lower": "lower.png",
+    "inner": "inner.png",
+    "w": 512,
+    "h": 256,
+    "bw": 480,
+    "upper_seam_row": 193,
+    "lower_seam_row": 63,
+    "upper_h_px": 100,
+    "lower_h_px": 118
+  }
+}

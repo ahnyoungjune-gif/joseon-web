@@ -1,0 +1,916 @@
+{
+  "job": "doctor",
+  "name": "Médecin",
+  "chapters": [
+    "Coursier d'apothicaire",
+    "Apprenti de clinique",
+    "Herboriste de ruelle",
+    "Médecin de village",
+    "Acupuncteur du marché",
+    "Médecin lettré du district",
+    "Médecin invité du magistrat",
+    "Médecin du Dispensaire public",
+    "Médecin de la Clinique royale",
+    "Guérisseur divin des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "d01",
+      "m": "scene",
+      "title": "Calmer la fièvre chez {a}",
+      "ladder": [
+        "le petit dernier d'une ruelle",
+        "le frère et la sœur d'à côté",
+        "les écoliers de la classe du village",
+        "les enfants du hameau d'en bas",
+        "la famille d'un colporteur du marché",
+        "les garçons d'écurie du relais",
+        "les protégés de l'hospice du district",
+        "une famille réfugiée hors des murs",
+        "les pensionnaires de l'Académie royale",
+        "de jeunes parents royaux du Bureau du Clan"
+      ],
+      "scene": {
+        "setup": "Une forte fièvre s'est déclarée chez {a}, semant l'effroi au chevet. Le souffle est saccadé et le front brûle comme braise : il faut agir sans tarder.",
+        "opts": [
+          {
+            "t": "Prendre le pouls pour cerner la fièvre et préparer une décoction fraîche",
+            "stat": "int",
+            "ok": "Votre diagnostic précis déclenche une sueur salvatrice et la fièvre tombe net. Les veilleurs essuient des larmes de gratitude et s'inclinent bas.",
+            "ko": "La décoction agit lentement et la chaleur cède mal. Emprunter l'ancienne formule de votre maître permet tout juste de passer la crise."
+          },
+          {
+            "t": "Rafraîchir le corps avec des linges humides et piquer vite les points des doigts",
+            "stat": "cra",
+            "ok": "Le qi et le sang bloqués se libèrent aussitôt, ramenant un souffle calme et régulier. Les témoins admirent votre adresse.",
+            "ko": "Un léger tremblement fait manquer le point du premier coup. En sueur, vous veillez avec des compresses froides jusqu'à la baisse de la fièvre."
+          },
+          {
+            "t": "Calmer la maisonnée affolée et répartir avec ordre l'eau fraîche et le gruau de riz",
+            "stat": "cha",
+            "ok": "Une fois le calme revenu, soins et bouillie de riz s'enchaînent sans heurt et la fièvre tombe vite.",
+            "ko": "Les aides affolés s'emmêlent dans leurs tâches et ratent l'heure du remède, retardant la guérison."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d02",
+      "m": "scene",
+      "title": "Récolter {a}",
+      "ladder": [
+        "des racines de campanule du coteau",
+        "de l'acore au bord du ruisseau",
+        "de l'angélique au fond du ravin",
+        "de la gastrodie des failles rocheuses",
+        "du pachyme à l'ombre des pins",
+        "de l'astragale sur la haute crête",
+        "de la renouée sous les falaises à pic",
+        "du deodeok des vallées profondes",
+        "du codonopsis du plateau nord",
+        "du ginseng céleste d'un pic sacré"
+      ],
+      "scene": {
+        "setup": "Les tiroirs d'herbes se vident : vous partez récolter {a}. Les pentes sont raides et chaque racine doit être déterrée intacte avant le soir pour garder toute sa force.",
+        "opts": [
+          {
+            "t": "Comparer feuilles et teinte du sol pour repérer le coin le plus riche",
+            "stat": "int",
+            "ok": "Comme le décrivent les traités, vous trouvez un sol idéal et emplissez votre panier de racines intactes, sans briser la moindre radicelle.",
+            "ko": "Des herbes trompeuses vous égarent et vous ne ramenez au crépuscule que quelques racines ordinaires."
+          },
+          {
+            "t": "Gravir tout droit la pente raide et extraire les racines profondes",
+            "stat": "str",
+            "ok": "Votre endurance vous porte sur les corniches abruptes, où vous cueillez de grosses racines hors d'atteinte des autres.",
+            "ko": "Votre pied glisse sur la terre meuble, souillant vos habits et cassant la moitié des fines radicelles."
+          },
+          {
+            "t": "Échanger des astuces avec un cueilleur local pour découvrir des sentiers cachés",
+            "stat": "tac",
+            "ok": "Le détour secret indiqué par l'habitant ménage vos forces et remplit votre hotte d'herbes choisies.",
+            "ko": "Perdu sur ces sentiers inconnus, vous laissez des rivaux rafler les meilleurs coins avant vous."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d03",
+      "m": "scene",
+      "title": "Réduire une luxation chez {a}",
+      "ladder": [
+        "un jeune valet de ferme voisin",
+        "un jeune portefaix du marché",
+        "deux ouvriers de la brasserie",
+        "un garde de patrouille en ronde",
+        "un tailleur de pierre de carrière",
+        "un estafette à cheval du relais",
+        "des ouvriers des remparts",
+        "des soldats du fort de montagne",
+        "un cavalier de la Garnison capitale",
+        "un commandant de la Garde royale en partance"
+      ],
+      "scene": {
+        "setup": "Un brancard amène {a}, cheville et épaule déboîtées. Il faut remboîter les os et poser une attelle avant que l'enflure ne s'installe.",
+        "opts": [
+          {
+            "t": "Remettre l'articulation en place d'un geste sec et décidé",
+            "stat": "str",
+            "ok": "Votre poigne ferme claque l'os dans son logement ; après un cri bref, le patient pousse un grand soupir de soulagement.",
+            "ko": "Un geste mal dosé fait se tordre le blessé, vous obligeant à lutter une seconde fois pour replacer l'os."
+          },
+          {
+            "t": "Serrer des attelles de bambou et des bandes de chanvre pour tout immobiliser",
+            "stat": "cra",
+            "ok": "Les nœuds tiennent bon sans couper le sang, laissant l'enflure fondre et l'os se ressouder droit.",
+            "ko": "Des attelles un peu lâches glissent avant l'aube, vous forçant à tout refaire au point du jour."
+          },
+          {
+            "t": "Bavarder pour détendre l'atmosphère, puis remboîter l'os par surprise",
+            "stat": "spe",
+            "ok": "À l'instant où une blague déclenche un rire, l'os est remis net ; le patient reste bouche bée, sans rien avoir senti.",
+            "ko": "Devinant votre ruse, le blessé crispe tous ses muscles, rendant la réduction deux fois plus ardue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d04",
+      "m": "scene",
+      "title": "Enrayer l'épidémie : {a}",
+      "ladder": [
+        "un petit hameau au-delà du ruisseau",
+        "le rang d'auberges de l'embarcadère",
+        "les masures hors des remparts",
+        "un hameau montagnard sur brûlis",
+        "vingt foyers de pêcheurs de l'anse",
+        "le grand marché du district",
+        "trois villages au-delà du relais",
+        "les tentes de soins de l'Hospice public",
+        "les faubourgs pauvres hors des portes",
+        "les districts inondés des provinces du Sud"
+      ],
+      "scene": {
+        "setup": "Des fièvres et maux d'eau ravagent {a}, couchant chaque jour plus d'habitants. Sans eau bouillie ni remèdes distribués vite, le désastre est certain.",
+        "opts": [
+          {
+            "t": "Condamner le puits souillé et brûler atractyle et armoise pour assainir les logis",
+            "stat": "int",
+            "ok": "Sceller le vieux puits infecté coupe le mal à la source et les nouveaux cas cessent aussitôt.",
+            "ko": "La source trouvée trop tard, le mal gagne les ruelles voisines avant que vous ne l'endiguiez."
+          },
+          {
+            "t": "Convaincre les habitants terrés de partager eau bouillie et remèdes",
+            "stat": "cha",
+            "ok": "Touchés par votre appel sincère, les anciens sortent suspendre les chaudrons et veiller les malades ensemble.",
+            "ko": "De sombres rumeurs maintiennent les portes closes, vous forçant à poser les paquets d'herbes sur le seuil."
+          },
+          {
+            "t": "Négocier d'urgence avec les herboristes voisins pour obtenir des remèdes en gros",
+            "stat": "biz",
+            "ok": "Un marchandage vif fait baisser les prix et remplit vos charrettes, offrant des soins jusqu'aux plus pauvres.",
+            "ko": "La flambée des prix vide vos fonds, laissant tout juste assez de doses pour les cas les plus graves."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d05",
+      "m": "scene",
+      "title": "Aider {a} lors d'un accouchement",
+      "ladder": [
+        "une jeune épouse d'en face",
+        "la jeune mariée du moulin",
+        "la patronne de la draperie du marché",
+        "la belle-fille aînée d'un greffier",
+        "une riche matrone attendant un enfant tardif",
+        "une jeune dame enceinte sur la route d'exode",
+        "l'épouse de l'adjoint du district",
+        "la femme du magistrat en sa résidence",
+        "la matriarche d'un clan ministériel",
+        "l'épouse d'un prince près du palais"
+      ],
+      "scene": {
+        "setup": "À minuit, un message urgent arrive de chez {a}, épuisée par un travail difficile. Désemparée seule, la sage-femme attend vos ordres.",
+        "opts": [
+          {
+            "t": "Faire avaler peu à peu bouillon de ginseng chaud et tonique pour rendre des forces",
+            "stat": "int",
+            "ok": "La chaleur du remède ranime les dernières forces de la mère, et un vigoureux cri de nouveau-né emplit bientôt la pièce.",
+            "ko": "Les haut-le-cœur empêchent de garder le breuvage, menant à une veille tendue avant la naissance à l'aube."
+          },
+          {
+            "t": "Coordonner les gestes avec la sage-femme pour calmer le souffle et tenir le ventre au chaud",
+            "stat": "tac",
+            "ok": "Sous votre calme direction, la panique s'apaise et la mère comme l'enfant s'en sortent sains et saufs.",
+            "ko": "Les cris anxieux dedans comme dehors brouillent les gestes, rendant le rétablissement laborieux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d06",
+      "m": "scene",
+      "title": "Repérer les vraies herbes parmi {a}",
+      "ladder": [
+        "des bottes de réglisse d'un colporteur",
+        "des gerbes de pivoine d'une foire rurale",
+        "des sacs de cannelle d'une auberge du port",
+        "des caisses de cnidium au marché aux herbes",
+        "des jarres de musc du marché de Daegu",
+        "des ballots de ginseng de Gaeseong",
+        "des caisses d'agar du comptoir de Waegwan",
+        "des charrettes de coptis du marché d'Uiju",
+        "des coffrets de bézoard pour le Dispensaire",
+        "des coffres de bornéol pour la Clinique royale"
+      ],
+      "scene": {
+        "setup": "On brade {a}, mais une odeur rance et des contrefaçons mêlées éveillent le doute. Un mauvais achat ruinerait l'effet des soins et le renom du cabinet.",
+        "opts": [
+          {
+            "t": "Fendre les échantillons pour tester parfum et saveur un par un",
+            "stat": "int",
+            "ok": "Vous écartez chaque faux avec une précision bluffante, forçant le courtier à sortir sa meilleure marchandise.",
+            "ko": "À juger sur la seule apparence, vous vous retrouvez avec du vieux stock caché au fond des sacs."
+          },
+          {
+            "t": "Citer récoltes régionales et cours du marché pour briser le bluff du courtier",
+            "stat": "biz",
+            "ok": "Votre maîtrise des cours fait reculer le vendeur, qui cède un lot de qualité à un prix honnête.",
+            "ko": "Emporté par le beau parler du courtier, vous payez trop cher pour un lot banal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d07",
+      "m": "scene",
+      "title": "Prendre le pouls faible chez {a}",
+      "ladder": [
+        "une aïeule seule dans l'impasse",
+        "un vieux maître d'école rural",
+        "un vieux passeur à la retraite",
+        "la grande matrone d'un clan principal",
+        "un doyen du sanctuaire confucéen",
+        "un ancien magistrat retiré en province",
+        "un vieux lettré d'académie montagnarde",
+        "la vieille mère du gouverneur",
+        "un vieux conseiller d'État de la cour",
+        "un aîné du palais de la Reine douairière"
+      ],
+      "scene": {
+        "setup": "Sans appétit et gardant le lit depuis des mois, {a} ne montre aucune amélioration malgré la visite de nombreux médecins. Nulle fièvre apparente, mais le pouls reste fin comme un fil de soie.",
+        "opts": [
+          {
+            "t": "Palper les trois points du pouls aux deux poignets pour révéler un feu du cœur refoulé",
+            "stat": "int",
+            "ok": "Comprenant que le mal vient d'un chagrin enfoui plutôt que d'un froid interne, vous prescrivez un tonique apaisant le qi qui rend vite l'appétit.",
+            "ko": "En manquant de subtiles nuances du pouls, vous prescrivez de simples herbes digestives sans grand effet."
+          },
+          {
+            "t": "Ouvrir d'abord le cœur fermé du patient par de vieux récits et des paroles douces",
+            "stat": "cha",
+            "ok": "En confiant ses vieilles peines, le patient retrouve le sourire, vide volontiers le bol d'infusion et reprend des forces.",
+            "ko": "Une courtoisie trop guindée rend l'échange gênant et laisse le patient muet sur ses vrais maux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d08",
+      "m": "scene",
+      "title": "Ranimer {a} face à la chaleur estivale",
+      "ladder": [
+        "des paysans désherbant les rizières",
+        "des valets de ferme battant l'orge",
+        "des porteurs déchargeant les biens au bac",
+        "des souffleurs de la forge de fer",
+        "des gardes en patrouille de midi",
+        "des corvéables érigeant une digue de terre",
+        "des mineurs charriant le minerai à la carrière",
+        "des maçons bâtissant les remparts",
+        "des rameurs de la marine en manœuvre d'été",
+        "des soldats d'escorte sur la route du tombeau royal"
+      ],
+      "scene": {
+        "setup": "À force de peiner sous le soleil brûlant d'été, plusieurs personnes parmi {a} se sont effondrées tour à tour, prises de vertiges. Il faut vite les mettre à l'ombre et dissiper la chaleur toxique.",
+        "opts": [
+          {
+            "t": "Piquer vite le philtrum et le bout des doigts tout en rafraîchissant à l'eau fraîche du puits",
+            "stat": "cra",
+            "ok": "Leurs yeux s'ouvrent dès que l'aiguille touche le point, suscitant les applaudissements et les éloges des témoins.",
+            "ko": "Avec tant de victimes à la fois, vos gestes s'emmêlent et vous devez les éventer à l'ombre jusqu'à leur réveil."
+          },
+          {
+            "t": "Préparer une grande jarre de tisane fraîche à la schisandre et à l'ophiopogon à faire circuler",
+            "stat": "int",
+            "ok": "Cette tisane acidulée et fraîche coupe soif et chaleur d'un coup, remettant tout le monde debout.",
+            "ko": "Infusée à la hâte, la tisane tiède calme seulement la soif et la récupération traîne."
+          },
+          {
+            "t": "Convaincre le chef de chantier d'arrêter le travail de midi et de dresser un auvent ombragé",
+            "stat": "spe",
+            "ok": "Montrer que de nouveaux malaises retarderont le chantier convainc le chef et évite d'autres victimes.",
+            "ko": "La dispute avec un chef obsédé par les délais s'éternise et retarde l'installation de l'ombre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d09",
+      "m": "scene",
+      "title": "Purger le poison chez {a}",
+      "ladder": [
+        "un enfant ayant avalé des herbes crues",
+        "un bûcheron ayant bouilli d'étranges champignons",
+        "un voyageur ayant mangé du poisson salé gâté",
+        "des pêcheurs ayant bu du bouillon de fugu",
+        "un journalier ayant mâché des noyaux d'abricot verts",
+        "des convives servis en poisson cru avarié",
+        "des soldats nourris de rations moisies",
+        "un noble intoxiqué aux pilules minérales",
+        "des suivants frappés après un festin d'auberge",
+        "une dame goûteuse des cuisines royales"
+      ],
+      "scene": {
+        "setup": "Des crampes soudaines et un engourdissement frappent {a}, au teint livide à l'arrivée. Identifiez la cause et chassez la toxine avant qu'elle ne gagne l'intérieur.",
+        "opts": [
+          {
+            "t": "Examiner les restes et la teinte des lèvres, puis préparer un antidote à la réglisse et aux haricots noirs",
+            "stat": "int",
+            "ok": "Cernant aussitôt la nature du poison, votre antidote nettoie les entrailles et rend vite des couleurs aux joues pâles.",
+            "ko": "Une erreur sur la toxine vous réduit à un simple lavage à l'eau claire, laissant le patient épuisé."
+          },
+          {
+            "t": "Provoquer vite des vomissements à l'eau salée tiède et piquer le point de la main pour calmer les spasmes",
+            "stat": "tac",
+            "ok": "Des premiers soins sans hésitation bloquent la diffusion du poison et mettent le patient hors de danger.",
+            "ko": "L'agitation autour de la natte retarde les soins d'un instant, clouant le patient au lit avant qu'il ne se remette."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d10",
+      "m": "scene",
+      "title": "Soigner {a} sans le sou",
+      "ladder": [
+        "un métayer affrontant la soudure",
+        "un jeune bouvier soutenant sa mère veuve",
+        "de jeunes frères errants du marché",
+        "un essarteur frappé par la mauvaise récolte",
+        "la famille d'un batelier blessé",
+        "des sinistrés des crues sans abri",
+        "des errants des huttes hors les murs",
+        "un passant écroulé au dispensaire",
+        "des colons d'un poste frontalier affamé",
+        "des habitants en file au camp de secours royal"
+      ],
+      "scene": {
+        "setup": "Devant le seuil du cabinet, on voit hésiter {a}, tâtant une bourse vide. Renvoyer les malades aggravera le mal, mais offrir des remèdes sans fin ruinera votre officine.",
+        "opts": [
+          {
+            "t": "Remplacer les herbes importées coûteuses par des simples sauvages locaux tout aussi efficaces",
+            "stat": "int",
+            "ok": "Herbes des champs et racines locales donnent un remède abordable et puissant qui sauve le malade et le cabinet.",
+            "ko": "Des proportions approximatives affaiblissent la décoction, exigeant deux préparations de plus pour guérir."
+          },
+          {
+            "t": "Offrir aux notables locaux le prestige de la charité pour fonder un fonds médical commun",
+            "stat": "biz",
+            "ok": "Désireux de briller par leur vertu, de riches mécènes donnent assez de riz et de pièces pour soigner les pauvres.",
+            "ko": "Peu de notables délient leur bourse, vous forçant à puiser dans vos fonds pour les cas urgents."
+          },
+          {
+            "t": "Proposer de rembourser plus tard, une fois guéri, en triant des herbes ou en fendant du bois",
+            "stat": "cha",
+            "ok": "Touché que sa fierté soit préservée, le patient rétabli fend une montagne de bois dans votre cour.",
+            "ko": "Gêné par la dette, le malade n'accepte qu'un sachet, laisse un humble merci à l'aube et s'éclipse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d11",
+      "m": "scene",
+      "title": "Préserver {a} de l'humidité",
+      "ladder": [
+        "des sachets d'herbes dans un recoin",
+        "les trente tiroirs d'une petite armoire à remèdes",
+        "des lots de racines brutes sur le séchoir de la cour",
+        "des sacs de jute dans la remise d'un cabinet",
+        "l'entrepôt commun des herboristes du marché",
+        "le cellier de réserve du bureau de district",
+        "la réserve médicale d'une forteresse de montagne",
+        "les bacs d'herbes de tribut du grenier fluvial",
+        "les réserves du caveau du Dispensaire public",
+        "les réserves royales de l'Apothicairerie du Palais"
+      ],
+      "scene": {
+        "setup": "L'humidité prolongée de la mousson fait moisir les herbes rangées dans {a}. Sans tri ni séchage au soleil et à chaleur douce dès aujourd'hui, ce précieux stock sera perdu.",
+        "opts": [
+          {
+            "t": "Modérer le chauffage par le sol et empiler des claies tressées pour sécher uniformément",
+            "stat": "cra",
+            "ok": "Pas une racine ne brûle ni ne noircit ; chaque plante sèche nette, parfumée et plus puissante.",
+            "ko": "La chaleur s'accumule d'un côté, roussissant les pointes du bas qu'il faut trier et jeter."
+          },
+          {
+            "t": "Classer les bacs selon la fragilité à l'humidité et poser des sacs de chaux pour aérer",
+            "stat": "tac",
+            "ok": "L'aération repensée et les sachets de chaux gardent chaque étagère saine jusqu'à la fin des pluies.",
+            "ko": "Déplacer d'abord les lourds ballots laisse plusieurs bouquets de feuilles fragiles pourrir dans l'humidité."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d12",
+      "m": "scene",
+      "title": "Soigner les engelures chez {a}",
+      "ladder": [
+        "une lavandière du ruisseau glacé",
+        "un jeune ramasseur de bois des sentiers enneigés",
+        "un vendeur de tofu du marché à l'aube",
+        "un pêcheur revenu des mers d'hiver",
+        "un colporteur ayant franchi un col enneigé",
+        "un garde de porte sortant d'une garde glaciale",
+        "un ouvrier de glacière taillant la glace du fleuve",
+        "un courrier ayant galopé dans le blizzard",
+        "une sentinelle des six garnisons du nord",
+        "une patrouille frontalière revenue d'une crête gelée"
+      ],
+      "scene": {
+        "setup": "Les mains et les pieds noircis et enflés après avoir bravé un froid glacial, {a} arrive en boitant à votre cabinet. Un feu direct abîmerait les chairs gelées ; il faut réchauffer peu à peu.",
+        "opts": [
+          {
+            "t": "Tremper doucement les membres dans une eau tiède au gingembre avant d'appliquer un onguent d'angélique",
+            "stat": "int",
+            "ok": "Les vaisseaux gelés dégèlent en douceur et la sensibilité revient sans perdre ni doigt ni orteil.",
+            "ko": "Maintenir l'eau à bonne tiédeur est délicat, laissant un engourdissement qui exige plusieurs cataplasmes d'herbes."
+          },
+          {
+            "t": "Masser patiemment du bout des doigts et des orteils vers le torse pour relancer le sang figé",
+            "stat": "str",
+            "ok": "À force de frictionner jusqu'à avoir mal aux bras, une chaleur rosée revient dans les mains et pieds bleuis.",
+            "ko": "Vos bras fatiguent vite, vous obligeant à emmitoufler les membres dans d'épaisses couvertures de coton."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d13",
+      "m": "scene",
+      "title": "Rassurer {a} face aux aiguilles",
+      "ladder": [
+        "un gamin morveux en pleurs",
+        "un jeune maître théâtral de bonne famille",
+        "un jeune lutteur aux bras robustes",
+        "un forgeron du marché têtu",
+        "un fier gentilhomme de campagne",
+        "un greffier timide du bailliage",
+        "un officier de police à l'air sévère",
+        "un magistrat de district tatillon",
+        "une jeune noble délicate de la capitale",
+        "le jeune petit-fils héritier royal"
+      ],
+      "scene": {
+        "setup": "Une seule piqûre dénouerait vite digestion et muscles, mais {a} recule d'effroi à la seule vue de votre étui d'aiguilles. Forcer la main ne ferait qu'inverser le qi.",
+        "opts": [
+          {
+            "t": "Détourner l'attention par un vieux récit amusant et poser l'aiguille en un clin d'œil",
+            "stat": "spe",
+            "ok": "Absorbé par votre histoire, le patient sent à peine l'aiguille entrer et sortir, puis rit d'un air gêné.",
+            "ko": "Devinant la ruse dès le premier mot, le patient cache ses bras et vous force à passer aux moxas et aux décoctions."
+          },
+          {
+            "t": "Glisser une aiguille fine comme un cheveu aussi doucement qu'un frôlement de moucheron",
+            "stat": "cra",
+            "ok": "Pas même un picotement sous votre geste prodigieux ; ébahi, le patient réclame l'acupuncture d'emblée la prochaine fois.",
+            "ko": "Une légère crispation rend la piqûre vive et déclenche des plaintes retentissantes dans toute la pièce."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d14",
+      "m": "scene",
+      "title": "Corriger les ordonnances dans {a}",
+      "ladder": [
+        "un recueil secret familial usé",
+        "un manuel médical usé laissé par votre maître",
+        "le registre confus d'un médecin voisin",
+        "des notes d'herbes locales copiées par des élèves ruraux",
+        "les dossiers de soins du dispensaire local",
+        "les projets de formules des médecins provinciaux",
+        "un vieux recueil copié de remèdes locaux",
+        "le registre officiel des décoctions du Dispensaire",
+        "les épreuves d'un classique médical révisé",
+        "les registres de dosage des toniques du Palais"
+      ],
+      "scene": {
+        "setup": "En examinant {a}, vous repérez des associations d'herbes incompatibles et des poids mal recopiés. Sans correction, bien des malades avaleront des breuvages vains ou nocifs.",
+        "opts": [
+          {
+            "t": "Recouper les classiques médicaux pour retirer les herbes opposées et rétablir les doses exactes",
+            "stat": "int",
+            "ok": "Vos corrections rétablissent l'équilibre et les décoctions préparées d'après le texte révisé gagnent nettement en efficacité.",
+            "ko": "Déchiffrer les caractères brouillés vous ralentit : seule la moitié est corrigée, le reste n'ayant que des notes d'alerte en marge."
+          },
+          {
+            "t": "Ménager l'orgueil des anciens médecins qui suivaient ce texte en proposant des retouches avec tact",
+            "stat": "cha",
+            "ok": "Touchés par votre respect, les vieux praticiens approuvent volontiers et ajoutent leurs précieux conseils d'expérience.",
+            "ko": "Piqués qu'un cadet les corrige, les anciens s'emportent ; vous rectifiez d'abord vos propres exemplaires en silence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d15",
+      "m": "scene",
+      "title": "Panser les morsures : {a}",
+      "ladder": [
+        "un enfant de la ruelle voisine",
+        "un gardien du poulailler",
+        "un cueilleur d'herbes des coteaux",
+        "un colporteur sur une route nocturne",
+        "un chercheur de plantes du ravin",
+        "un marchand ambulant passant un col",
+        "un palefrenier du relais de poste",
+        "un pisteur revenu d'une chasse au tigre",
+        "un officier de ronde d'une forteresse",
+        "un garde du terrain de chasse royal"
+      ],
+      "scene": {
+        "setup": "Comprimant une plaie déchirée par les crocs d'un chien errant ou d'une bête sauvage, {a} accourt hors d'haleine. Sans lavage immédiat du venin et du pus, la fièvre va s'étendre.",
+        "opts": [
+          {
+            "t": "Rincer la plaie à l'eau salée et à l'alcool clair avant de saupoudrer un hémostatique",
+            "stat": "int",
+            "ok": "Le nettoyage impeccable évite l'infection et la chair se referme proprement, presque sans cicatrice.",
+            "ko": "Le recul face à la brûlure empêche de laver en profondeur, laissant une enflure fébrile à calmer ensuite."
+          },
+          {
+            "t": "Rapprocher les bords déchirés d'une main ferme et poser un bandage serré",
+            "stat": "cra",
+            "ok": "Le bandage soigné et solide arrête aussitôt le sang, rassurant le blessé qui rentre chez lui sans encombre.",
+            "ko": "Un nœud frotte à chaque mouvement du membre, obligeant à refaire un pansement plus doux en coton souple."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d16",
+      "m": "scene",
+      "title": "Appliquer un baume de brûlure pour {a}",
+      "ladder": [
+        "un jeune aide de cuisine des communs",
+        "un garçon préposé au brasero d'un salon de thé",
+        "une aubergiste de taverne routière",
+        "un ouvrier de charbonnière du vallon",
+        "un forgeron de la rue du marché",
+        "un veilleur de feu au four à tuiles",
+        "des brasseurs aux cuves hors les murs",
+        "des artilleurs d'une poudrière militaire",
+        "des pompiers de la garde de la capitale",
+        "des fondeurs de canons de l'Arsenal royal"
+      ],
+      "scene": {
+        "setup": "Brûlure vive par flammes et étincelles : voici {a} frappant d'urgence à votre porte, le bras douloureux. Il faut tirer le feu et huiler avant que les cloques ne percent et s'infectent.",
+        "opts": [
+          {
+            "t": "Faire fondre coptide et cire d'abeille dans l'huile de sésame pour préparer un onguent lisse",
+            "stat": "cra",
+            "ok": "Le baume frais et doux couvre la peau, apaise la cuisson et permet à la brûlure de guérir net.",
+            "ko": "Un peu trop de cire rend l'onguent ferme à étaler, mais il calme tout de même le gros de la brûlure."
+          },
+          {
+            "t": "Refroidir la brûlure à l'eau froide du puits tout en prescrivant une tisane contre la chaleur interne",
+            "stat": "int",
+            "ok": "Apaiser ensemble brûlure externe et feu interne préserve les cloques et accélère nettement la guérison.",
+            "ko": "Soigner trop vite la brûlure externe laisse une petite fièvre, exigeant une autre décoction le lendemain."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d17",
+      "m": "scene",
+      "title": "Sauver {a} d'un étouffement",
+      "ladder": [
+        "un septuagénaire de la ruelle",
+        "un jeune petit-fils en plein banquet",
+        "un écolier mangeant son gâteau de riz",
+        "un invité d'honneur âgé d'une noce",
+        "un colporteur dînant à l'échoppe",
+        "un convive du banquet d'un riche clan",
+        "un notable local d'un festin cantonal",
+        "un adjoint au festin du gouverneur",
+        "un interprète au dîner des émissaires",
+        "un parent royal au grand banquet du palais"
+      ],
+      "scene": {
+        "setup": "Chez {a}, du gâteau de riz et de la viande avalés trop vite bloquent la gorge, coupant le souffle et empourprant le visage. Autour, on tape le dos en panique sans savoir qu'y faire.",
+        "opts": [
+          {
+            "t": "Enserrer par-derrière sous le sternum et presser d'un coup sec vers le haut pour déloger le morceau",
+            "stat": "str",
+            "ok": "Une seule pression précise expulse aussitôt le morceau coincé, suivie d'une grande bouffée d'air.",
+            "ko": "Une posture maladroite oblige à s'y reprendre deux ou trois fois avant de libérer les voies respiratoires."
+          },
+          {
+            "t": "Appuyer nettement sur la base de la langue avec un manche de cuillère pour déclencher un réflexe et dégager la gorge",
+            "stat": "cra",
+            "ok": "Des doigts calmes et vifs libèrent l'obstacle d'un seul geste, soulevant les acclamations de la salle.",
+            "ko": "Les dents serrées résistent à la cuillère jusqu'à ce qu'une aiguille au point de la main aide à expulser l'obstacle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d18",
+      "m": "scene",
+      "title": "Moxibustion dorsale pour {a}",
+      "ladder": [
+        "une aïeule désherbant le potager",
+        "une porteuse de cruches d'eau du puits",
+        "un vieux journalier portant du bois sur hotte",
+        "un tisserand assis chaque jour au métier",
+        "un passeur tirant sur ses rames en rivière",
+        "un vieux greffier penché sur les registres",
+        "un courrier galopant d'un relais à l'autre",
+        "un vieux commandant las des marches en armure",
+        "un vieux lettré assis aux conférences royales",
+        "un ministre doyen servant près du trône"
+      ],
+      "scene": {
+        "setup": "En s'appuyant fort sur un bâton, {a} arrive le dos raidi par l'humidité froide et le labeur. Chasser ce froid profond exige de l'armoise finement roulée brûlée avec douceur sur des points précis.",
+        "opts": [
+          {
+            "t": "Rouler de l'armoise vieillie en cônes gros comme des grains de riz pour chauffer en profondeur sans cloque",
+            "stat": "cra",
+            "ok": "La douce chaleur pénètre sans laisser aucune marque et l'on repart le dos nettement plus droit.",
+            "ko": "Des cônes irréguliers piquent soudain un point, faisant sursauter et balayer la braise trop tôt."
+          },
+          {
+            "t": "Suivre les méridiens des reins et du dos pour allier points de moxa et cataplasmes chauds",
+            "stat": "int",
+            "ok": "Cibler le nœud de froid dissipe d'un coup la douleur dorsale et l'engourdissement des jambes.",
+            "ko": "Détendre la surface sans ôter le froid profond oblige à prévoir une autre séance peu après."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d19",
+      "m": "scene",
+      "title": "Pilules de voyage pour {a}",
+      "ladder": [
+        "un lettré rural partant passer l'examen d'État",
+        "une troupe de colporteurs itinérants",
+        "des marins embarquant sur un navire à sel",
+        "des estafettes des relais longue distance",
+        "des soldats de marine escortant les grains d'impôt",
+        "la suite d'un inspecteur royal secret partant au sud",
+        "un commandant nommé à la frontière nord",
+        "des émissaires diplomatiques traversant la mer",
+        "des envoyés du solstice d'hiver partant pour Pékin",
+        "des gardes royaux escortant le roi aux sources chaudes"
+      ],
+      "scene": {
+        "setup": "Avant un long départ, voici {a} réclamant des pilules portatives contre l'eau douteuse, l'indigestion et la chaleur de la route. Chaque pilule doit résister à l'humidité et s'avaler aisément.",
+        "opts": [
+          {
+            "t": "Doser miel et poudre d'herbes avec précision pour rouler des pilules fermes, calmantes et digestives",
+            "stat": "cra",
+            "ok": "Régulières et parfumées, rangées en papier huilé et étuis de cire, ces pilules ravissent les voyageurs comme des trésors.",
+            "ko": "Un peu trop de miel colle les pilules entre elles, obligeant à les poudrer et les remballer."
+          },
+          {
+            "t": "Composer une trousse complète selon l'eau et les maux propres à la destination",
+            "stat": "int",
+            "ok": "Votre prévoyance contre l'eau malsaine vaut des remerciements : tout le groupe est rentré sain et sauf.",
+            "ko": "N'emporter surtout que des remèdes contre le rhume laisse les voyageurs à court pour les maux de ventre."
+          },
+          {
+            "t": "Négocier un juste tarif de gros selon l'effectif pour décrocher un contrat d'approvisionnement régulier",
+            "stat": "biz",
+            "ok": "Conquis par les coffrets soignés et les quantités généreuses, ils promettent de commander chez vous avant chaque départ.",
+            "ko": "Prodiguer des ingrédients coûteux vous attire des éloges, mais laisse bien peu de profit dans la caisse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d20",
+      "m": "scene",
+      "title": "Convaincre {a} de prendre les remèdes",
+      "ladder": [
+        "une vieille superstitieuse de la ruelle",
+        "la maisonnée d'un batelier adepte des chamanes",
+        "une riche dame qui déteste les breuvages amers",
+        "un patriarche têtu d'une grande lignée",
+        "la maison d'un greffier couverte de talismans",
+        "un étudiant confucéen obstiné qui jeûne",
+        "un notable de canton soucieux de sa face",
+        "un vieux général méfiant envers les médecins",
+        "une puissante famille de la capitale qui ne fait que prier",
+        "une vieille dame du palais repoussant les bols"
+      ],
+      "scene": {
+        "setup": "Malgré un mal grave, chez {a}, on repousse les bols de décoction en jugeant la médecine inutile. Sans fléchir cet entêtement, un mal curable deviendra périlleux sous vos yeux.",
+        "opts": [
+          {
+            "t": "Honorer leurs prières et leur ferveur en présentant les herbes du ciel comme un prolongement de cette sincérité",
+            "stat": "cha",
+            "ok": "Des mots chaleureux et respectueux font céder l'entêtement : le bol est vidé et le mieux commence dès l'aube.",
+            "ko": "Faute de briser tout à fait leur méfiance, vous ne parvenez qu'à mêler un peu d'extrait à un bouillon de riz clair."
+          },
+          {
+            "t": "Nommer juste les symptômes actuels et les signes à venir pour gagner confiance en votre art",
+            "stat": "spe",
+            "ok": "Chaque signe annoncé se vérifiant, l'étonnement devient confiance et l'on vous réclame une ordonnance complète.",
+            "ko": "Des mises en garde trop sèches les effraient ; vous manquez d'être chassé avant de laisser un paquet d'herbes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d21",
+      "m": "scene",
+      "title": "Calmer la toux quinteuse pour {a}",
+      "ladder": [
+        "un écolier refroidi par le changement de saison",
+        "un valet d'âtre suffoqué par la fumée de cuisine",
+        "un apprenti tailleur de pierre respirant la poussière",
+        "un batelier du fleuve fouetté par les rafales froides",
+        "un marchand enroué à force de crier au marché de l'aube",
+        "un forgeron œuvrant au milieu des limailles de fer",
+        "un lettré affaibli par ses veillées d'étude",
+        "un magistrat local pris d'une toux chronique",
+        "un commandant revenu des vents glacés du nord",
+        "un premier ministre âgé tenu éveillé par les courants d'air"
+      ],
+      "scene": {
+        "setup": "Une toux sèche incessante prive {a} de sommeil et lui élance la poitrine. Il faut humidifier les poumons secs et dissoudre les glaires pour libérer le souffle.",
+        "opts": [
+          {
+            "t": "Évider une poire pour l'étuver avec platycodon, miel et gingembre, avec une infusion apaisante pour les poumons",
+            "stat": "int",
+            "ok": "Une vapeur douce et tiède baigne la gorge, apaisant les quintes de toux en un sommeil profond et réparateur.",
+            "ko": "Bien qu'agréable en bouche, un courant d'air froid ravive la toux et exige d'autres sachets d'herbes."
+          },
+          {
+            "t": "Poser ventouses tièdes et aiguilles chauffées sur le haut du dos pour détendre la poitrine",
+            "stat": "cra",
+            "ok": "Le teint éclairci, le patient se lève et dit respirer à pleins poumons sans la moindre gêne.",
+            "ko": "Une quinte soudaine dévie l'aiguille, vous incitant à achever le soin par des compresses chaudes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d22",
+      "m": "scene",
+      "title": "Laver les yeux enflammés chez {a}",
+      "ladder": [
+        "les enfants jouant dans la boue du ruisseau",
+        "les cuisiniers d'une taverne enfumée",
+        "les batteurs piqués par la barbe d'orge",
+        "les écoliers rentrés de baignade estivale",
+        "les pêcheurs brûlés par le vent salé du port",
+        "les colporteurs logés à l'auberge du marché",
+        "les jeunes recrues entassées à la caserne",
+        "les bâtisseurs de remparts dans la poussière",
+        "les commis des échoppes de la capitale",
+        "les candidats aux épreuves de tir à l'arc"
+      ],
+      "scene": {
+        "setup": "Une conjonctivite rouge et purulente se répand vite chez {a}. Empêchez-les de se frotter les yeux et nettoyez-les avec une lotion d'herbes claire.",
+        "opts": [
+          {
+            "t": "Faire bouillir coptide et chrysanthème, refroidir l'infusion filtrée et rincer les yeux atteints",
+            "stat": "int",
+            "ok": "La brûlure s'apaise comme par magie, et rougeur comme enflure s'effacent dès le lendemain matin.",
+            "ko": "Un peu trop concentrée, la lotion pique les yeux sensibles jusqu'à un rinçage à l'eau bouillie."
+          },
+          {
+            "t": "Imposer linges et bassines séparés pour briser la chaîne de contagion",
+            "stat": "tac",
+            "ok": "Des règles d'hygiène simples et claires stoppent net le mal avant qu'il n'atteigne les voisins.",
+            "ko": "Par habitude, les serviettes circulent encore et chacun y passe avant que l'épidémie ne cesse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d23",
+      "m": "scene",
+      "title": "Former {a} aux décoctions",
+      "ladder": [
+        "un nouveau coursier de la clinique",
+        "un premier disciple au hachoir à herbes",
+        "un apprenti veillant sur le brasero",
+        "un jeune élève d'un village voisin",
+        "cinq apprentis d'herboristerie du comté",
+        "des stagiaires du bureau provincial",
+        "des élèves affectés à l'hospice public",
+        "de nouvelles praticiennes du Dispensaire",
+        "de nouveaux reçus de la Direction médicale",
+        "de jeunes médecins de l'Apothicairerie royale"
+      ],
+      "scene": {
+        "setup": "Confier marmites d'argile et hachoirs à {a} n'a produit que des décoctions brûlées et des coupes inégales. Il faut inculquer des bases solides avant de leur confier des malades.",
+        "opts": [
+          {
+            "t": "Montrer l'angle du poignet au hachoir et lire la force du feu à la couleur des braises",
+            "stat": "cra",
+            "ok": "Voir les lamelles fines et le frémissement parfumé aiguise leur regard, et leurs gestes suivent vite.",
+            "ko": "Faute d'explications orales avec la démonstration, un autre pot déborde encore pendant l'exercice."
+          },
+          {
+            "t": "Plutôt que de gronder, leur faire mesurer calmement le poids d'une vie dans chaque dose",
+            "stat": "cha",
+            "ok": "Résolus, ils surveillent les braseros tard le soir et préparent des décoctions irréprochables.",
+            "ko": "Crispés par cette lourde responsabilité, ils ont besoin de vous à leurs côtés pour gérer les braises."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d24",
+      "m": "scene",
+      "title": "Étudier les vertus de {a}",
+      "ladder": [
+        "fruits séchés d'une île du sud",
+        "racines offertes par des marins de Ryukyu",
+        "morceaux d'écorce d'un marchand de Waegwan",
+        "simples importés par des marchands d'Uiju",
+        "résine odorante d'un navire marchand du sud",
+        "minerai rare offert par un marchand de Pékin",
+        "graines d'épices d'une caravane d'occident",
+        "plantes fébrifuges obtenues par un interprète",
+        "brins d'herbe rare offerts par des envoyés",
+        "remèdes tributaires scellés au trésor royal"
+      ],
+      "scene": {
+        "setup": "Un échantillon de {a}, inconnu ici, vous est parvenu. La rumeur lui prête de grands effets sur les maux tenaces, mais nul n'ose le prescrire sans tester sa nature et sa toxicité.",
+        "opts": [
+          {
+            "t": "Analyser goût, arôme et solubilité dans l'eau et l'alcool selon la pharmacopée classique",
+            "stat": "int",
+            "ok": "Découvrir sa nature rafraîchissante, sa faible toxicité et sa préparation dote la clinique d'un précieux remède.",
+            "ko": "Absent des traités connus, il reste en partie mystérieux et limité par prudence aux onguents externes."
+          },
+          {
+            "t": "Retrouver interprètes et marchands étrangers pour connaître doses et interdits d'origine",
+            "stat": "spe",
+            "ok": "Apprendre qu'on le mijote au gingembre pour ôter son poison permet de le prescrire sans danger.",
+            "ko": "Une traduction confuse ne livre que des vantardises, vous laissant tester seul le juste dosage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d25",
+      "m": "scene",
+      "title": "Secourir {a} à bout de forces",
+      "ladder": [
+        "des colporteurs sauvés d'une tempête en montagne",
+        "des paysans exténués après la défense des digues",
+        "des villageois blessés en fuyant des bandits",
+        "des équipages de pêche rentrés dans la tempête",
+        "des miliciens provinciaux après leurs exercices",
+        "des gardes revenus d'une battue aux brigands",
+        "des corvéables usés par la réfection des digues",
+        "des marins de la flotte ayant repoussé des pirates",
+        "des soldats relevés de la frontière du nord",
+        "des volontaires et soldats revenus de la guerre"
+      ],
+      "scene": {
+        "setup": "Au sortir d'une rude épreuve, {a} affluent d'un coup, blessés et épuisés. Avec peu d'aides et d'herbes, un triage rapide doit décider qui sauver d'abord.",
+        "opts": [
+          {
+            "t": "Répartir blessures graves et fatigue légère en trois files claires sous les tentes de secours",
+            "stat": "tac",
+            "ok": "Un triage net soigne les cas graves en premier et remet tout le monde sur pied sans exception.",
+            "ko": "Les blessés légers les plus bruyants se pressent devant, transformant la tente en cohue."
+          },
+          {
+            "t": "Faire bouillir gruau de riz salé et bouillon fortifiant en grands chaudrons pour rendre des forces",
+            "stat": "int",
+            "ok": "Gruau chaud et tonique redonnent des couleurs aux visages pâles tandis que fusent les mercis.",
+            "ko": "Faute de chaudrons, ceux du fond grelottent longtemps avant de recevoir le gruau chaud."
+          },
+          {
+            "t": "Mobiliser les valides pour poser des bandages et puiser de l'eau fraîche",
+            "stat": "cha",
+            "ok": "L'entraide gagne tout le camp, abattant aisément le travail de dix médecins.",
+            "ko": "Trop las pour aider, tous restent prostrés pendant que vous courez à bout de souffle avec un aide."
+          }
+        ]
+      }
+    }
+  ]
+}

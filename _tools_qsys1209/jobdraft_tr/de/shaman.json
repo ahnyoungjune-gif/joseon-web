@@ -1,0 +1,676 @@
+{
+  "job": "shaman",
+  "name": "Schamanin",
+  "chapters": [
+    "Quellwasser-Gehilfin am Geisterschrein",
+    "Messingglocken-Novizin",
+    "Wahrsagerin am Dorfrand",
+    "Schutzpriesterin der Nachbardörfer",
+    "Erbschamanin der Kreisfeste",
+    "Berufene Schamanin von Hafen und Markt",
+    "Berühmte Großschamanin des Südens",
+    "Hausschamanin edler Innenhöfe",
+    "Oberste Priesterin am Hofschreinamt",
+    "Staatsschamanin für den Reichsfrieden"
+  ],
+  "templates": [
+    {
+      "id": "shm01",
+      "m": "scene",
+      "title": "Bannseil spannen und Dorfritual leiten: {a}",
+      "ladder": [
+        "Zelkovenbaum des abgelegenen Bergdorfs",
+        "Zürgelbaum jenseits des Unterdorfbachs",
+        "Steinhaufen-Schrein auf der Passhöhe",
+        "Uralter Ginkgobaum mitten in der Feldflur",
+        "Ehrwürdiger Schutzbaum am Fährdorf",
+        "Bergschrein der großen Kreisstadt",
+        "Stammschrein der südlichen Kornkammer",
+        "Gemeinsamer Schutzschrein der acht Küstenhäfen",
+        "Guksadang-Schrein am Hang des Namsan",
+        "Großer Vier-Richtungen-Schutzaltar der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "Gemeinschaftsgebet am Schutzplatz — {a}: Linksgedrehtes Strohseil mit weißen Papierstreifen umspannt die Stätte, während alle Dorfbewohner einträchtig um Frieden bitten. Nachlässige Andacht oder alter Groll unter Nachbarn schmälert die Kraft der Eintracht.",
+        "opts": [
+          {
+            "t": "Frisches Morgenbrunnenwasser und gedämpften weißen Reiskuchen darbringen und mit warmen Segensworten alle Herzen vereinen",
+            "stat": "cha",
+            "ok": "Herzliche Segensworte lassen selbst entfremdete Nachbarn einander die Hände reichen und fröhlich lachen, bis Festfreude das ganze Dorf erfüllt.",
+            "ko": "Der ausgedehnte Segensgesang verleitet Kinder in den hinteren Reihen zum Plappern, sodass du die unruhige Menge erst wieder sammeln musst."
+          },
+          {
+            "t": "Die Ritualfolge vorab genau mit den Schreinältesten abstimmen und die Feier vom ersten Gongschlag bis zum Morgenrot reibungslos führen",
+            "stat": "tac",
+            "ok": "Ohne jede Verwirrung klingt das würdige und zugleich frohe Dorffest aus und stärkt die Zuversicht auf reiche Ernte.",
+            "ko": "Uneinigkeit der Ältesten über die Reihenfolge der Opfergaben verzögert den Auftakt des ersten Abschnitts leicht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm02",
+      "m": "pact",
+      "title": "Segensritual für reiche Fangfahrt und Heimkehr: {a}",
+      "ladder": [
+        "Muschelkahn eines kleinen Küstenweilers",
+        "Sardellen-Zugnetzboot aus dem Schilfhafen",
+        "Umberfisch-Kutter im Wattenmeer des Westmeers",
+        "Fischereiflotte der südlichen Inselwelt",
+        "Seelachs-Fangboot auf rauer Ostmeerroute",
+        "Garnelen-Handelsschiff auf der Ganghwa-Wasserstraße",
+        "Tributschiff auf der Überfahrt durch die Jeju-Meerenge",
+        "Steuergetreide-Konvoi aus den Südprovinzen",
+        "Dolmetscher-Gesandtschaftsschiff nach Tsushima",
+        "Große diplomatische Gesandtschaftsflotte auf hoher See"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "shm03",
+      "m": "scene",
+      "title": "Kummerlösender Seidentuchtanz: {a}",
+      "ladder": [
+        "Über magere Ernte tief seufzender Bauer",
+        "Auf ihr Kind in der Fremde wartende greise Mutter",
+        "Ehefrau am Hafen nach der Ausfahrt ihres Mannes",
+        "Von schwerer Krankenpflege erschöpfte Witwe",
+        "Wegen sinkender Geschäfte mutloser Marktkaufmann",
+        "Nach ungerechtem Rechtsstreit ausgelaugter Amtsschreiber",
+        "Zum Grenzposten aufbrechende Offiziersfamilie",
+        "Um seine verstorbene Gattin trauernder Edelmann",
+        "Von der Hungerhilfe erschöpfte Landratsfamilie",
+        "Von Reichssorgen bedrückte Hofdamen des Innenpalasts"
+      ],
+      "scene": {
+        "setup": "Trosttanz mit weißem Seidentuch — {a}: Vor vergrämten Augen entfaltet sich das weiße Tuch sanft in der Luft. Zu schwere Schritte vertiefen den Schmerz, zu leichte Bewegungen verfehlen das wunde Herz.",
+        "opts": [
+          {
+            "t": "Den ruhigen Atem von den Zehen bis in die Fingerspitzen tragen und das Seidentuch wolkenleicht schwingen lassen",
+            "stat": "cra",
+            "ok": "Anmutige Bögen verwandeln Trauer in stille Zuversicht, sodass die Zuschauenden leise Tränen trocknen und wieder lächeln.",
+            "ko": "In tiefer Hingabe verfängt sich das Tuchende kurz am Ärmelsaum, doch mit ruhigem Atem löst du es unauffällig."
+          },
+          {
+            "t": "Nach dem Tanz sanfte Trostworte sprechen und warmherzig frohes Geschick verheißen",
+            "stat": "spe",
+            "ok": "Der Druck auf der Brust weicht wie fortgespült, und dankbar fasst man deine Hände mit wiederholtem Segensgruß.",
+            "ko": "Aus Eifer beim Trösten gerät deine Rede etwas zu ausführlich, was die still nachsinnende Person leicht verlegen macht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm04",
+      "m": "pact",
+      "title": "Neujahrs-Schutzgebet gegen Unheil darbringen: {a}",
+      "ladder": [
+        "Betagtes Bauernpaar in der strohgedeckten Hütte",
+        "Schmiedefamilie unterhalb des Bergpasses",
+        "Junges Tuchhändlerpaar aus der Marktgasse",
+        "Großfamilie eines Treibers der Poststation",
+        "Drei-Generationen-Haus eines wohlhabenden Großbauern",
+        "Seiden-Großhändlerfamilie der Sechs Hauptgilden",
+        "Sippe eines Garnisonskommandanten in der Provinz",
+        "Innenhof eines Ministerhauses im Nordviertel",
+        "Stammhaus eines hohen königlichen Verwandten",
+        "Gebetsstätte für Wohlergehen im inneren Königspalast"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "shm05",
+      "m": "scene",
+      "title": "Fünffarbige Fahnen und Orakelstäbe deuten: {a}",
+      "ladder": [
+        "Wegen der Brautschau um den Schlaf gebrachte Mutter",
+        "Neuen Handelsplatz suchender junger Hausierer",
+        "Brunnenstelle suchender Rodungsbauer",
+        "Umzugstermin wählende Gattin eines Kreisbeamten",
+        "Mutter eines zur Staatsprüfung ziehenden Gelehrten",
+        "Vor großem Schiffbau stehender Hafenreeder",
+        "Zum Ginsenghandel aufbrechender Großkaufmann aus Gaeseong",
+        "Vor dem Provinzantritt stehende Landratsgattin",
+        "Vor wichtiger Sippenentscheidung stehende Edelfrau",
+        "Günstiges Vorzeichen erfragender Würdenträger des Hofschreinamts"
+      ],
+      "scene": {
+        "setup": "Weissagung in ernster Sorge — {a}: Aus zitternden Fingerspitzen gezogene Fahnenfarben und Orakelstäbe verlangen eine ruhige, klare Deutung. Angstmache schürt nur Unruhe, während leere Versprechen jedes Vertrauen zerstören.",
+        "opts": [
+          {
+            "t": "Zeichen und Lauf der Dinge nüchtern abwägen, um Gefahrenpunkte und kluge Wege klar aufzuzeigen",
+            "stat": "int",
+            "ok": "Am ratlosen Scheideweg leuchtet ein klarer Rat auf, worauf sich die Miene aufhellt und eine großzügige Gabe zurückbleibt.",
+            "ko": "Die allzu gründliche Herleitung jedes Zeichens lässt den ungeduldigen Gast drängen, zuerst das Ergebnis zu nennen."
+          },
+          {
+            "t": "Aus Tonfall und Seufzern erst den wahren Kummer heraushören und danach einen beruhigenden Rat reichen",
+            "stat": "tac",
+            "ok": "Ein einziges verstehendes Wort rührt zu erleichterten Tränen und nimmt eine schwere Last von der Seele.",
+            "ko": "Während du jede Klage geduldig anhörst, müssen weitere Ratsuchende draußen vor der Veranda unruhig ausharren."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm06",
+      "m": "pact",
+      "title": "Hausgeist-Weiheritual zum Einzug abhalten: {a}",
+      "ladder": [
+        "Frisch mit Stroh gedecktes Bauernhaus auf dem Land",
+        "Neu errichtete Wassermühle am Bachufer",
+        "Frisch hergerichtete Wegschenke am Markteingang",
+        "Ziegelgedecktes Haupthaus eines reichen Landwirts",
+        "Großer Getreidespeicher eines Hafenmaklers",
+        "Hörsaal einer Akademie nach dem Richtfest",
+        "Erneuerte Amtshalle der Provinzialverwaltung",
+        "Neunundneunzig-Raum-Anwesen eines Hauptstadtkaufmanns",
+        "Frisch vollendete Gartenvilla eines Königlichen Prinzen",
+        "Hauptbalken einer wiederaufgebauten Palasthalle"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "shm07",
+      "m": "scene",
+      "title": "Mit Beifußrauch und Quellwasser reinigen: {a}",
+      "ladder": [
+        "Verwaistes, spinnwebverhangenes Gesindehaus",
+        "Vom Bergwind durchpfiffene verlassene Passhütte",
+        "Nach dem Sommerhochwasser leer stehendes Uferlager",
+        "Ziegelhaus in der Hintergasse mit häufigem Besitzerwechsel",
+        "Verwitterter Pavillon neben einem blitzgetroffenen Baum",
+        "Verschlossenes Landhaus am Fuß des Berges",
+        "Frisch instand gesetzter Eckladen in der Marktreihe",
+        "Stille Herberge einer abgelegenen Poststation",
+        "Leer stehendes Altstadthaus eines hohen Beamten",
+        "Frisch erneuerter Wandelgang eines alten Nebenpalasts"
+      ],
+      "scene": {
+        "setup": "Reinigung eines gemiedenen Ortes — {a}: Unheimliche Windgeräusche haben alle Besucher vertrieben, nun steigen würziger Beifußrauch und mit Kiefernzweigen versprengtes Quellwasser im Hof auf. Erst wenn die Furcht der Nachbarn weicht, kehrt lebendige Wärme zurück.",
+        "opts": [
+          {
+            "t": "Alle Läden weit aufstoßen, muffige Feuchte vertreiben und mit kräftigem Glockenschall sowie klarem Segensruf frische Kraft wecken",
+            "stat": "str",
+            "ok": "Trübe Schatten weichen würzigem Beifußduft, und die zuschauenden Nachbarn atmen erleichtert und lächelnd auf.",
+            "ko": "Zu reichlich verbrannter Beifuß treibt beißenden Rauch auf, sodass unter Husten eilig weitere Türen geöffnet werden müssen."
+          },
+          {
+            "t": "Pfeifende Türspalten und lockere Dachziegel genau prüfen und überzeugend verkünden, dass jedes Unheil gewichen ist",
+            "stat": "int",
+            "ok": "Sobald die Ursache des unheimlichen Pfeifens geklärt ist, verstummen die Gerüchte sofort und neue Bewohner ziehen ein.",
+            "ko": "Der Hinweis auf schadhafte Fensterstreifen macht den Hausbesitzer verlegen, weil er nun zusätzliche Zimmermannskosten scheut."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm08",
+      "m": "pact",
+      "title": "Seidenbrücken-Ritual für Gesundheit und Lebenskraft: {a}",
+      "ladder": [
+        "Spätgeborener Säugling einer Brandrodungsfamilie",
+        "Einziger kleiner Sohn der Dorfschmiede vor dem Wiegenfest",
+        "Häufig kränkelnde kleine Tochter der Wegschenke",
+        "Mit Zwillingen gesegnetes Bauernhaus im Unterdorf",
+        "Kostbarer ältester Enkel einer Amtsschreiberfamilie",
+        "Stammhalter in dritter Folge einer Kaufmannssippe aus Gaeseong",
+        "Vom Krankenlager genesenes Kind eines Landrats",
+        "Sehnsüchtig erwartetes Kleinkind im Haus eines Ministers",
+        "Junger Stammhalter einer königlichen Seitenlinie",
+        "Segensaltar für die Königskinder am Hof"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "shm09",
+      "m": "scene",
+      "title": "Regengebetsritual bei Dürre leiten: {a}",
+      "ladder": [
+        "Aufgerissene Terrassenfelder im Bergtal",
+        "Gerstenhügel mit versiegender Quelle",
+        "Trockengefallenes Bewässerungswehr in der Ebene",
+        "Südliche Reisfelder mit stockender Pflanzung",
+        "Freigelegte Flussfurt an einer großen Fähre",
+        "Tiefer Drachenteichfelsen für sieben Landkreise",
+        "Berühmter Bergaltar im Beisein des Provinzgouverneurs",
+        "Drachenkönig-Gebetsplatz am Flussufer von Yanghwajin",
+        "Gipfel-Gebetsstätte auf dem Berg Bugak",
+        "Staatlicher Regengebetsaltar neben dem Sajikdan"
+      ],
+      "scene": {
+        "setup": "Flehen um erlösenden Regen — {a}: Im schlichten weißen Gewand steigst du unter sengendem Himmel hinauf und bringst Weidenzweige samt klaren Wasserkrügen dar. Zuerst gilt es, die verzweifelten Herzen der ausgedörrten Bauern zu trösten.",
+        "opts": [
+          {
+            "t": "Auch in glühender Sonne mit unbeirrter Haltung jede Verbeugung vollenden und mit klarer Stimme den Himmel anrufen",
+            "stat": "str",
+            "ok": "Die innige Hingabe scheint den Himmel zu rühren, denn gegen Abend ziehen im Westen kühle Regenwolken und erste Tropfen auf.",
+            "ko": "In drückender Hitze überkommt dich kurz Schwindel, doch ein Schluck kaltes Wasser sammelt deine Kräfte bis zum guten Schluss."
+          },
+          {
+            "t": "Den verzweifelten Bewohnern im Orakelspruch raten, Wassergräben brüderlich zu teilen und die Not vereint zu überstehen",
+            "stat": "cha",
+            "ok": "Bitterer Streit um Wasserläufe legt sich, und das ganze Dorf gräbt vereint einen Gemeinschaftsbrunnen gegen die Dürre.",
+            "ko": "Einige ungeduldige Bauern, die auf sofortigen Platzregen gehofft hatten, blicken weiterhin nervös zum Himmel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm10",
+      "m": "pact",
+      "title": "Dem Herdgeist frisches Neujahrswasser weihen: {a}",
+      "ladder": [
+        "Lehmherd einer schlichten Bauernkate",
+        "Suppenküche einer belebten Wegschenke",
+        "Großer Eisenkesselherd einer Reiskuchenmühle",
+        "Hauptküche eines kinderreichen Familienhofs",
+        "Makellose Feuerstelle einer Klosterküche",
+        "Bankett-Anrichteküche des Kreisgästehauses",
+        "Große Sechzig-Gäste-Küche eines Herrenhauses",
+        "Feuerkammer eines königlichen Porzellanbrennofens",
+        "Innenküche unter Aufsicht der Hausfrau eines Kanzlers",
+        "Meisterherd der Hofköche in der Palastküche"
+      ],
+      "n": [1, 1, 2, 2, 3, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "shm11",
+      "m": "scene",
+      "title": "Ritualtakt mit den Musikanten abstimmen: {a}",
+      "ladder": [
+        "Mit Ritualtakten noch unvertrauter Dorf-Gongspieler",
+        "Zum Vorpreschen neigender junger Sanduhrtrommler",
+        "Klangvoller Bambusflötenspieler aus dem Nachbardorf",
+        "Erfahrener Röhrengeigenspieler alter Schamanenfeste",
+        "Traditionsreiche Schreinkapelle aus Gyeonggi",
+        "Südliche Sinawi-Instrumentaltruppe",
+        "Bewährte Festmusikanten von der Ostküste",
+        "Im ganzen Land gefragtes Sechs-Instrumente-Ensemble",
+        "Altmeister der Ritualmusik am Hofschreinamt",
+        "Leitende Hofmusikanten für staatliche Bittzeremonien"
+      ],
+      "scene": {
+        "setup": "Einklang über zwölf Ritualabschnitte — {a}: Vom tiefen Gongschlag bis zur feinsten Verzierung muss jeder Atemzug verschmelzen. Weichen Tanzschritt und Begleitung auch nur um einen halben Schlag ab, bricht die feierliche Spannung.",
+        "opts": [
+          {
+            "t": "Mit klaren Fächerzeichen und abgestuftem Glockenklang jeden Tempowechsel unmissverständlich anführen",
+            "stat": "tac",
+            "ok": "Vom getragenen Auftakt bis zum wirbelnden Schlusstakt sitzt jeder Schlag genau, sodass den Zuschauern die Schultern mitwippen.",
+            "ko": "Beim Anziehen des Tempos eilt die Trommel einen halben Schlag voraus, bis dein kräftiges Glockenläuten den Takt wieder fängt."
+          },
+          {
+            "t": "Vor Beginn warmen Reiskuchen und Tee reichen, um die Spielleute zu ehren und den gemeinsamen Atem zu lockern",
+            "stat": "biz",
+            "ok": "Von der Bewirtung gestärkt trägt die Kapelle jeden Schritt mit hingebungsvollen Klängen und Zurufen bis zum Morgengrauen.",
+            "ko": "In geselliger Stimmung dehnt sich die Teepause etwas aus, weshalb die letzten Abschnitte zügiger folgen müssen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm12",
+      "m": "pact",
+      "title": "Sakrale Ritualgeräte sorgsam pflegen: {a}",
+      "ladder": [
+        "Handgeglättete Siebengestirn-Messingglocken",
+        "Gefaltete weiße Papier-Lotosblüte",
+        "Fünffarbiger Fächer mit festem Bambusgerippe",
+        "Glücksbringendes dunkelblaues Ritualübergewand",
+        "Hell klingender Bronzespiegel der Geister",
+        "Zwölfteiliges Schellenbund der Großschamanin",
+        "Mit Pfingstrosen besticktes rotes Seidenzeremonialkleid",
+        "Kunstvoll geschnittener Papier-Altarschmuck",
+        "Blattvergoldetes gelbes Festgewand für Großriten",
+        "Überlieferte Meister-Gerätetruhe der Staatsschamanin"
+      ],
+      "n": [1, 1, 2, 2, 3, 3, 4, 5, 6, 8]
+    },
+    {
+      "id": "shm13",
+      "m": "scene",
+      "title": "Mit Anstand und Aufrichtigkeit überzeugen: {a}",
+      "ladder": [
+        "Streng tadelnder Lehrer der Dorfschule",
+        "Auf Standesehre pochender steifer Sippenältester",
+        "Zur Lärmkontrolle erschienener junger Gemeindevorsteher",
+        "Stirnrunzelnder Konfuzianerschüler der Kreisschule",
+        "Auf Vorschriften verweisender pedantischer Ritenbeamter",
+        "Volksbräuchen misstrauender neuer Landrat",
+        "Auf Adelsstrenge beharrender Patriarch des Stammhauses",
+        "Auf Kontrollgang befindlicher Aufsichtsbeamter der Provinz",
+        "Für seine Härte gefürchteter Zensoratsinspektor",
+        "Unnachgiebiger Minister des Ritenministeriums"
+      ],
+      "scene": {
+        "setup": "Einspruch gegen das Trostritual — {a}: Mitten in der Andacht für Kummerbeladene droht ein Abbruch wegen angeblich lärmender Volksbräuche. Lauter Widerspruch zieht Amtsstrafen nach sich, doch ein Rückzug enttäuscht die hoffenden Bewohner.",
+        "opts": [
+          {
+            "t": "Höflich die Form wahren und schlüssig darlegen, dass Kindespflicht und Eintracht ganz dem konfuzianischen Sinn entsprechen",
+            "stat": "spe",
+            "ok": "Gemessene Höflichkeit und kluge Worte ernten ein Nicken sowie stilles Dulden, solange Ruhe und Ordnung gewahrt bleiben.",
+            "ko": "Das ausführliche Lehrgespräch dehnt sich aus, weshalb Gongs und Trommeln merklich leiser geschlagen werden müssen."
+          },
+          {
+            "t": "Zuerst den schlichten Opfertisch und den geteilten Reiskuchen zeigen, um Prunklosigkeit und ehrlichen Gemeinsinn zu beweisen",
+            "stat": "tac",
+            "ok": "Beim Anblick des bescheidenen Altars und der ernsten Gesichter zieht sich der Prüfer zurück, da Volkstrost auch Amtspflicht sei.",
+            "ko": "Unter der Auflage gedämpfter Lautstärke schließt die Feier ohne kräftige Trommeln mit leisem Segensgesang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm14",
+      "m": "pact",
+      "title": "Vollmond-Reisighaus zur Unheilsabwehr segnen: {a}",
+      "ladder": [
+        "Bachufer der Brandrodungssiedlung am Berghang",
+        "Dreschplatz des Dorfes neben dem Gerstenfeld",
+        "Sandiger Fährplatz am Flussufer",
+        "Uferwiese am Bach des Marktfleckens",
+        "Windumtoste Hafenmole am Meer",
+        "Weiter Platz vor dem Südtor der Stadtmauer",
+        "Grenzdeich von fünf Kreisen in der Südebene",
+        "Brückenfestplatz vor dem Provinzamt",
+        "Breiter weißer Sandstrand von Noryangjin am Han-Fluss",
+        "Von Volksmengen gesäumte Gwangtong-Brücke am Cheonggyecheon"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "id": "shm15",
+      "m": "scene",
+      "title": "Beruhigungsritual gegen böse Träume: {a}",
+      "ladder": [
+        "Von Donner und Blitz verschrecktes Nachbarskind",
+        "Im finsteren Bergwald verirrter junger Holzfäller",
+        "Nach schwerem Seesturm heimgekehrter junger Bootsmann",
+        "Durch einen Großbrand eingeschüchterter Ladenbursche",
+        "Nach verfehlter Staatsprüfung entkräfteter Gelehrter",
+        "Im Wochenbett um den Schlaf gebrachte Hausfrau",
+        "Von bitterem Rechtsstreit ausgelaugter Herbergswirt",
+        "Vom Grenzdienst heimgekehrter alter Soldat",
+        "Von Amtslast und Sorgen geplagter Ministeriumsbeamter",
+        "Nach großer Staatstrauer geschwächte Königinwitwe"
+      ],
+      "scene": {
+        "setup": "Ruhegebet im Schlafgemach — {a}: Kalter Schweiß aus schweren Angstträumen raubt jede Erholung, daher entzündest du feines Adlerholz und besänftigst das aufgeschreckte Herz mit klarem Segensklang. Erst innere Geborgenheit öffnet den Weg zu tiefem Schlaf.",
+        "opts": [
+          {
+            "t": "Wie ein Wiegenlied ein sanftes Haussegenlied singen und ein Duftsäckchen mit Beifuß und Zimt ans Kopfende hängen",
+            "stat": "cha",
+            "ok": "Zarter Duft und friedlicher Gesang lösen die verkrampften Schultern und schenken tiefen, ungestörten Schlummer.",
+            "ko": "Der kräftige Zimtduft wirkt anfangs ungewohnt, bis das Umhängen ans luftige Fenster wohlige Ruhe schafft."
+          },
+          {
+            "t": "Dunkle Winkel erhellen und zugige Wandschirme am Lager umstellen, um wohlige Geborgenheit zu schaffen",
+            "stat": "int",
+            "ok": "Behagliche Wärme im Raum beruhigt den unruhigen Blick und lässt am Morgen frische Gesichtsfarbe wiederkehren.",
+            "ko": "Das Umstellen der Möbel versetzt die Dienerschaft in Betriebsamkeit, sodass die Ruhe etwas später einkehrt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm16",
+      "m": "pact",
+      "title": "Dano-Kalmusfest und Sommersegen feiern: {a}",
+      "ladder": [
+        "Weidenbeschatteter Waschplatz am Bach",
+        "Treffplatz der Dorffrauen im Zelkovenschatten",
+        "Sommeraltar neben dem Ringkampfplatz des Kreises",
+        "Klare Heilquelle im Tal der Bergfestung",
+        "Großer Festaltar am Namdaecheon in Gangneung",
+        "Sommerwende-Festplatz einer großen Kreisstadt in Yeongnam",
+        "Teichpavillon einer belebten Stadt in Honam",
+        "Sommerempfangsplatz am Fuß des Namsan",
+        "Hitzeabwehr-Altar unter Leitung des Hofschreinamts",
+        "Festtags-Segenshalle im Palast gemeinsam mit der Hofklinik"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "shm17",
+      "m": "scene",
+      "title": "Zerwürfnis durch ein Versöhnungsritual lösen: {a}",
+      "ladder": [
+        "Wegen Feldwasser zerstrittenes Ober- und Unterhaus",
+        "Um Netzgrenzen streitende zwei Hafenreeder",
+        "Wegen Standplätzen schmollende Markthändler",
+        "Wegen Erbgut entfremdete Brüderfamilien",
+        "Über Wehr-Frondienst entzweite zwei Nachbardörfer",
+        "Durch ein Heiratsmissverständnis entzweite Verschwägerte",
+        "Um Handelsreviere rivalisierende Gildenhäuser",
+        "Über Ahnenriten gespaltene Sippenälteste",
+        "Wegen Grenzsteinen verfeindete zwei Nachbarkreise",
+        "Alten Argwohn hegende zwei Adelsgeschlechter der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "Versöhnungsmahl auf einer Strohmatte — {a}: Beide Seiten würdigen einander keines Blickes, während gedämpfter Reiskuchen geteilt und der Segensspruch erwartet wird. Klingt auch nur ein Wort parteiisch, droht der Tisch sofort umgestoßen zu werden.",
+        "opts": [
+          {
+            "t": "Erst die Mühen beider Seiten würdigen und dann humorvoll mahnen, dass Segen nur im gemeinsam geteilten Kuchen wohnt",
+            "stat": "spe",
+            "ok": "Treffsicherer Witz bricht den Trotz in verlegenes Lachen und lässt beide Seiten mit Reisweinschalen anstoßen.",
+            "ko": "Vorsichtig gezügelter Humor weckt zwar kein lautes Lachen, wahrt aber das Gesicht beider Seiten beim friedlichen Trunk."
+          },
+          {
+            "t": "Trankopferfolge und Segensworte haargenau gleich gewichten, damit die Ehre beider Seiten unangetastet bleibt",
+            "stat": "biz",
+            "ok": "Umsichtige Ausgewogenheit lässt keinen Raum für Kränkung und bewegt selbst sture Älteste zum Versöhnungshandschlag.",
+            "ko": "Die streng abgezirkelte Etikette zieht sich hin, bis jüngere Verwandte mit eingeschlafenen Beinen unruhig rutschen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm18",
+      "m": "pact",
+      "title": "Wächterpfähle und Vogelstangen zum Schutz errichten: {a}",
+      "ladder": [
+        "Schmaler Pfad am Eingang eines Bergrodungsdorfs",
+        "Gegenüberliegendes Ufer hinter den Trittsteinen",
+        "Steiler Gebirgspass über dem Höhenrücken",
+        "Weggabelung am Eingang einer Poststation",
+        "Tannenwaldweg vor einem alten Bergkloster",
+        "Hohes Flussufer am Anleger großer Fährboote",
+        "Vier Stadttore einer ummauerten Kreisstadt",
+        "Kreuzung vor einer großen Herberge an der Reichsstraße",
+        "Gesandtenpforte von Hongjewon vor der Hauptstadt",
+        "Hauptabzweig der großen Südlichen Heerstraße"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "shm19",
+      "m": "scene",
+      "title": "Rituelle Papierblumen für den Altar falten: {a}",
+      "ladder": [
+        "Schlichte weiße Papier-Pflaumenblüten für den kleinen Gebetstisch",
+        "Reinweiße Lotosblüten für den Siebengestirn-Altar",
+        "Mit Gardenien gelb gefärbte Chrysanthemen für den Hausgeisttisch",
+        "Fünffarbige Hortensien für die Bordwand beim Fischereifest",
+        "Saflorrote Pfingstrosen für den Dorfschrein",
+        "Schneeweiße Trostblüten für ein Gedenkritual",
+        "Hundert Kranichblüten für die große Küstenfesthalle",
+        "Üppige Magnoliensträuße für das Freudenfest eines Adelshauses",
+        "Neunstufiger Lotossockel für das Großritual am Guksadang",
+        "Höfische Seiden- und Papierblüten für den Gebetsaltar im Innenpalast"
+      ],
+      "scene": {
+        "setup": "Blütenkunst aus gefärbtem Maulbeerpapier — {a}: Mit Pflanzenfarben getöntes Papier soll unter deinen Fingerspitzen in feinen Falten erblühen. Verklumpter Kleister oder schiefe Blütenblätter trüben sofort die Würde des Altars.",
+        "opts": [
+          {
+            "t": "Das kleine Glätteisen gleichmäßig warm halten und jedem Papierblatt lebendige Falten wie bei echten Blüten verleihen",
+            "stat": "cra",
+            "ok": "So taufrisch und üppig erblühen die Dolden, als wollten Schmetterlinge landen, und entlocken allen Bewunderung.",
+            "ko": "Ein etwas zu heißes Eisen bräunt eine Blattspitze leicht an, sodass du sie frisch aus neuem Papier nachschneidest."
+          },
+          {
+            "t": "Das Zusammenspiel der fünf Elementfarben und die Zweighöhen passend zum Charakter der Feier kunstvoll abstimmen",
+            "stat": "int",
+            "ok": "Prächtige und zugleich ehrfürchtige Harmonie begeistert die Hausältesten als vollendete Altarkunst.",
+            "ko": "Üppig gesteckte Zweige rücken den Kerzenleuchtern etwas zu nahe, sodass du den Sicherheitsabstand umsichtig vergrößerst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm20",
+      "m": "pact",
+      "title": "Erntedankritual mit frischem Herbstkorn feiern: {a}",
+      "ladder": [
+        "Brandrodungshof nach der Hirse- und Sorghumernte am Hang",
+        "Pächterhaus mit den ersten geschnittenen Reisgarben",
+        "Dorfschälmühle beim ersten Stampfen der neuen Ernte",
+        "Randvoll gefüllter Speicherhof eines Großbauern der Ebene",
+        "Birnenobstgarten voll frisch gepflückter Herbstfrüchte",
+        "Getreidemaklerhaus vor der Eröffnung des Kornmarkts",
+        "Annahmehof für neuen Reis am Kreis-Hilfsspeicher",
+        "Erntedankhalle des Stammhalters einer Hauptlinie",
+        "Einlagerungsaltar für Steuerreis am Tributamt",
+        "Darbringungsaltar für neuen Reis an der Königlichen Hofkammer"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "shm21",
+      "m": "scene",
+      "title": "Wegsegen für eine gefahrvolle Reise sprechen: {a}",
+      "ladder": [
+        "Auf seine erste Wanderrunde ziehender junger Rückenträger",
+        "Armer Landgelehrter auf dem Fußmarsch zur Hauptstadtprüfung",
+        "Kräutersammler vor dem verschneiten Daegwallyeong-Pass",
+        "Flussschiffer aus Ganggyeong vor großer Frachtfahrt",
+        "Zur Wachablösung an die Nordgrenze ziehende Soldaten",
+        "Über See zum Amtsantritt fahrender neuer Gouverneur von Jeju",
+        "Zum Grenztormarkt ziehende Handelskarawane aus Uiju",
+        "Zur Wintersonnenwende nach Peking aufbrechende Gesandtschaft",
+        "Raues Meer überquerende Hauptgesandtschaft nach Übersee",
+        "Auf königlichen Befehl zur Grenzinspektion reitender Oberbefehlshaber"
+      ],
+      "scene": {
+        "setup": "Abschiedssegen vor weiter Fahrt — {a}: Klares Wasser und Fünfkornbeutel stehen bereit, um inmitten drohender Stürme glückliche Heimkehr zu erbitten. Unerschütterliche Haltung und warme Zuversicht sollen die Schritte der Aufbrechenden beflügeln.",
+        "opts": [
+          {
+            "t": "Mit kräftiger, klarer Stimme den Wegsegen in alle vier Himmelsrichtungen rufen und Mut sowie Zuversicht stärken",
+            "stat": "cha",
+            "ok": "Der machtvolle Segensklang festigt selbst den Blick nervöser Begleiter, sodass der Zug entschlossen aufbricht.",
+            "ko": "Beim kräftigen Anstimmen treibt der Wind Rauch herüber und reizt kurz zum Husten, doch du schließt gefasst und würdevoll."
+          },
+          {
+            "t": "Praktische Ratschläge zu Witterung und fremdem Trinkwasser klug in warme Segensworte einflechten",
+            "stat": "tac",
+            "ok": "Dankbar für seelischen Beistand wie auch kundigen Wegrat verneigt sich der Anführer des Zuges tief.",
+            "ko": "Die genauen Warnungen machen einen schreckhaften jungen Träger nervös, bis ein aufmunterndes Schulterklopfen ihn beruhigt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm22",
+      "m": "pact",
+      "title": "Ritualgesänge und Schamanentanz weitergeben: {a}",
+      "ladder": [
+        "Glockenhaltung übende jüngste Schreingehilfin",
+        "Fächeröffnen und Fächerschließen lernende Anfängerin",
+        "Erste Grundschritte übende junge Novizin",
+        "Neujahrs-Segenssprüche auswendig lernende eifrige Schülerin",
+        "Gesang und Trommeltakt verbindende erfahrene Ziehtochter",
+        "Ausführliche Erntegott-Gesänge einstudierende Meisterschülerin",
+        "Seidentuch-Tanzbögen verfeinernde fortgeschrittene Schülerin",
+        "Zwölf Ritualabschnitte leitende zweite Priesterin",
+        "Erbbezirk übernehmende Nachfolgerin der Hauptlinie",
+        "Vor der Berufung ans Hofschreinamt stehende Meisternachfolgerin"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "shm23",
+      "m": "scene",
+      "title": "Zeltritual trotz Sturm und Regen vollenden: {a}",
+      "ladder": [
+        "Kleines Sonnensegel unter dem alten Baum am Berghang",
+        "Offener Gebetsplatz auf dem Kiesufer am Bach",
+        "Seewindumtoster Sanddünen-Altar an der Küste",
+        "Behelfsmäßiges Zeltheiligtum auf dem Fährhügel",
+        "Weiter Vorhof des Passschreins auf dem Kamm",
+        "Großer Festplatz am Kai eines Inseldorfs",
+        "Offene Gebetsplattform auf der Mauer der Bergfestung",
+        "Gemeinschaftszelt auf dem breiten Flussuferdamm",
+        "Hochgelegener Vorhof des Guksadang am Namsan",
+        "Großes Staatsgebetszelt auf dem freien Feld vor der Stadt"
+      ],
+      "scene": {
+        "setup": "Sturmböen mitten in der Zeremonie — {a}: Heftige Windstöße und peitschender Regen lassen die Altarkerzen gefährlich flackern. Hastiger Abbruch weckt unter den Bewohnern Furcht vor bösen Zeichen, doch lose Seile gefährden das Zelt.",
+        "opts": [
+          {
+            "t": "Mit den Helfern die Pflockseile festzurren, Kerzen in Laternen setzen und die Feier unbeirrt fortführen",
+            "stat": "str",
+            "ok": "Unverlöschtes Laternenlicht und würdevoller Tanz inmitten des Unwetters rühren die Dorfbewohner tief.",
+            "ko": "Beim Nachschlagen der Pflöcke spritzt Schlamm an den Gewandsaum, doch du bringst jeden Abschnitt sauber zu Ende."
+          },
+          {
+            "t": "Sturm und Regen schlagfertig als reinigenden Himmelssegen deuten, die Menge beruhigen und geordnet unters Vordach ziehen",
+            "stat": "spe",
+            "ok": "Das Wort vom glückbringenden Segensregen verwandelt Unruhe in Jubel, und unter dem Dach klingt alles geordnet aus.",
+            "ko": "Beim Umzug werden einige Opferschalen nass, sodass sie mit trockenen Tüchern abgewischt und neu angerichtet werden müssen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm24",
+      "m": "pact",
+      "title": "Das heilige Epos von Prinzessin Bari vortragen: {a}",
+      "ladder": [
+        "Ältestenrunde in der Gaststube der Nachbarschaft",
+        "Dorffeier zu Ehren einer treuen Schwiegertochter",
+        "Nachfeier einer herbstlichen Sippen-Teezeremonie",
+        "Gemeinsame Gedenkrunde der Fischer am Hafen",
+        "Nachfolgefeier einer Erbschamanenlinie in der Kreisstadt",
+        "Volkserzählbühne am Rande einer großen Tempelzeremonie",
+        "Trostversammlung bei der Hilfsreisausgabe des Provinzamts",
+        "Festrunde auf Einladung einer betagten Edelfrau im Innenhof",
+        "Großer Wettstreit der Schamaninnen aus acht Provinzen",
+        "Große Kindespflicht-Segensfeier des Hofschreinamts"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "shm25",
+      "m": "scene",
+      "title": "Großes Gebetsritual für Reich und Volk leiten: {a}",
+      "ladder": [
+        "Gemeindeversammlung mit Gebet um reiche Ernte",
+        "Bürger-Gebetsfest zum Amtsantritt des neuen Landrats",
+        "Dankfest des Landkreises nach überwundener Missernte",
+        "Friedensfest eines Uferdorfs nach dem Hochwasseraufbau",
+        "Gemeinsames Schutzfest von Garnison und Bürgerschaft",
+        "Großes Provinz-Friedensritual im Beisein des Gouverneurs",
+        "Dankaltar der fünf Hauptstadtbezirke nach abgeklungener Seuche",
+        "Trostfeier zum Abschluss der öffentlichen Armenhilfe",
+        "Große Segenszeremonie des Hofschreinamts zu einem Palastfest",
+        "Staatlicher Großaltar für Reichsfrieden und milde Witterung"
+      ],
+      "scene": {
+        "setup": "Feierliches Großgebet vor stiller Menge — {a}: Im Zentrum aller Blicke beginnt die große Anrufung für friedliche Witterung und das Wohl des Volkes. Nur makellose Haltung und aufrichtige Hingabe vereinen die Herzen aller Anwesenden.",
+        "opts": [
+          {
+            "t": "Im feierlichen Zeremonialgewand mit edlem Tanz die Harmonie von Himmel und Erde anrufen und das Großgebet klangvoll erheben",
+            "stat": "cha",
+            "ok": "Klarer, erhabener Klang breitet sich weithin aus und lässt Hoch und Niedrig einträchtig die Hände in tiefem Frieden falten.",
+            "ko": "Von der Feierlichkeit überwältigt reicht eine neue Gehilfin das Weihrauchgefäß etwas verzögert, doch dein ruhiger Blick führt sie sicher."
+          },
+          {
+            "t": "Wegeführung und Weihrauchopfer für Hunderte Teilnehmende fließend lenken, sodass kein Funken Unruhe entsteht",
+            "stat": "cra",
+            "ok": "Vom ersten Gruß bis zum Teilen des Opferkuchens gelingt alles wie aus einem Guss und bringt dir Ruhm als oberste Schamanin ein.",
+            "ko": "Weit mehr Menschen als erwartet strömen herbei, sodass beim feinen Aufteilen des Opferkuchens am Ende flinke Hände gefragt sind."
+          }
+        ]
+      }
+    }
+  ]
+}

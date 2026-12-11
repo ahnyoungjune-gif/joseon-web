@@ -1,0 +1,1018 @@
+{
+  "job": "lender",
+  "name": "Financier",
+  "chapters": [
+    "Coursier de prêteur sur gages",
+    "Commis aux écritures comptables",
+    "Petit prêteur du marché",
+    "Courtier en traites du port",
+    "Maître prêteur du district",
+    "Maître comptable à quatre colonnes",
+    "Commanditaire des Six Guildes",
+    "Grand bailleur des comptoirs Songdo",
+    "Magnat du change de la capitale",
+    "Grand financier des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "ln01",
+      "m": "scene",
+      "title": "Avancer du capital de production pour {a}",
+      "ladder": [
+        "la forge de ruelle",
+        "le four à poterie du quartier",
+        "l'atelier de laiton du bourg",
+        "le chantier naval du bac",
+        "le moulin à papier du district",
+        "un atelier de boissellerie de Namwon",
+        "un atelier d'éventails de Jeonju",
+        "une fonderie de fer d'Anseong",
+        "un four à porcelaine de Gwangju",
+        "un atelier de nacre de la capitale"
+      ],
+      "scene": {
+        "setup": "À court de pièces face à l'afflux de commandes, {a} demande une avance pour acheter ses matières premières. Si le savoir-faire et la clientèle sont solides, le recouvrement et de beaux gains sont promis.",
+        "opts": [
+          {
+            "t": "Inspecter foyers, outils et pièces finies avant de verser les fonds",
+            "stat": "cra",
+            "ok": "Face à un ouvrage irréprochable, l'argent fut versé en confiance ; les ventes rapides avant l'échéance ont rapporté de gros gains.",
+            "ko": "Prêter sur la seule apparence a laissé passer des pièces défectueuses, retardant les livraisons et compliquant le recouvrement."
+          },
+          {
+            "t": "Recouper les bons de commande avec les anciens registres de recouvrement",
+            "stat": "int",
+            "ok": "Des débouchés fiables ont permis de financer à temps, et le maître reconnaissant a réservé la priorité sur sa prochaine grande série.",
+            "ko": "Faute de repérer les commandes gonflées, les stocks ont stagné en réserve, obligeant à accepter des invendus en paiement."
+          },
+          {
+            "t": "Relier l'atelier aux fournisseurs pour réduire les coûts et ajuster le partage des profits",
+            "stat": "biz",
+            "ok": "La baisse des coûts a profité à l'artisan comme au bailleur, scellant un accord satisfaisant paraphé des deux côtés.",
+            "ko": "Exiger une part trop stricte a poussé l'artisan vers un bailleur rival et fait perdre une belle affaire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln02",
+      "m": "scene",
+      "title": "Estimer la vraie valeur d'{a} en gage",
+      "ladder": [
+        "une paire d'épingles à cheveux en argent",
+        "un pendentif norigae en corail rouge",
+        "une bague en jadéite",
+        "une jugulaire de chapeau en ambre",
+        "un couteau d'apparat en jade blanc",
+        "une épingle à chignon en or massif",
+        "une aiguière à vin en céladon",
+        "un petit autel bouddhique de Goryeo",
+        "un paravent ancien aux fleurs de prunier",
+        "une couronne dorée de banquet royal"
+      ],
+      "scene": {
+        "setup": "Pressé par un besoin urgent d'argent, un client franchit le seuil du prêteur sur gages en déballant {a} d'un tissu fin. Un vrai trésor fait un gage sûr, mais se laisser duper par une habile copie coûte cher.",
+        "opts": [
+          {
+            "t": "Examiner nervures et traces de burin à la loupe et à la pierre de touche",
+            "stat": "cra",
+            "ok": "Repérer une patine authentique a permis de fixer un gage juste, aussitôt accepté par le client.",
+            "ko": "Manquer une fissure habilement soudée a fait avancer une somme bien supérieure au cours réel."
+          },
+          {
+            "t": "Interroger calmement sur l'origine et l'histoire familiale pour vérifier la cohérence",
+            "stat": "spe",
+            "ok": "Un récit familial cohérent a écarté tout vol et scellé la confiance avec un nouveau client fidèle.",
+            "ko": "Des questions trop incisives ont blessé la fierté du visiteur, qui est reparti avec son paquet."
+          },
+          {
+            "t": "Évaluer les cours des antiquités dans la capitale pour fixer un plafond sûr",
+            "stat": "biz",
+            "ok": "Intégrer les variations de cours dans un plafond prudent a écarté tout risque de perte.",
+            "ko": "Proposer une estimation trop chiche a vite valu au comptoir une réputation d'avarice sur le marché."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln03",
+      "m": "scene",
+      "title": "Vérifier sceaux et calligraphie d'{a}",
+      "ladder": [
+        "un petit billet à ordre de colporteur",
+        "un bon de guilde de colporteurs",
+        "une traite d'aubergiste du bourg",
+        "une traite aux poissons de Ganggyeong",
+        "un bon de poisson séché de Wonsan",
+        "un billet d'herboristerie de Daegu",
+        "un effet Songbang de Gaeseong",
+        "un bon de crédit de Pyeongyang",
+        "une traite frontalière d'Uiju",
+        "une grande traite du Waegwan de Dongnae"
+      ],
+      "scene": {
+        "setup": "Tout juste arrivé d'une route poussiéreuse, un marchand étranger tend {a} pour l'encaisser en pièces. Vu l'enjeu, chaque trait du paraphe et nuance du sceau au cinabre réclame un œil aiguisé.",
+        "opts": [
+          {
+            "t": "Comparer chaque coup de pinceau trait pour trait au registre officiel du coffre",
+            "stat": "int",
+            "ok": "Même le trait secret concordait parfaitement, permettant un paiement en argent rapide qui a bluffé le voyageur.",
+            "ko": "Une cursive convaincante a failli tromper l'œil, exigeant de longues vérifications avant de démasquer le faux."
+          },
+          {
+            "t": "Examiner le papier de mûrier à la lampe pour juger l'encre et la fibre",
+            "stat": "cra",
+            "ok": "Origine du papier et huile de cinabre suivaient exactement la norme de la maison, validant le change.",
+            "ko": "À force de scruter le grain du papier, un chiffre retouché sur le montant est passé inaperçu."
+          },
+          {
+            "t": "Glisser la discussion sur la maison émettrice pour sonder le porteur",
+            "stat": "tac",
+            "ok": "En donnant même le mot de passe connu du seul maître des lieux, le porteur a prouvé sa bonne foi.",
+            "ko": "Le mettre à l'épreuve trop brutalement a vexé un marchand honnête et provoqué ses protestations."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln04",
+      "m": "scene",
+      "title": "Clore les comptes à quatre colonnes : {a}",
+      "ladder": [
+        "le journal de menue monnaie du 1er",
+        "le petit livre de caisse du marché",
+        "le grand livre des gages de fin de mois",
+        "le journal portuaire de printemps",
+        "le registre des débours du marché de Dano",
+        "le registre de troc de foire d'automne",
+        "le bilan annuel consolidé d'auberge",
+        "le bilan des comptoirs des huit provinces",
+        "le grand livre commun des Six Guildes",
+        "le grand livre du siège de la capitale"
+      ],
+      "scene": {
+        "setup": "Sous la lampe à huile, baguettes à compter et boulier cliquettent pour clore {a}. Si les quatre colonnes d'entrées et de sorties diffèrent d'une seule sapèque, les comptes restent ouverts passé minuit jusqu'à l'équilibre.",
+        "opts": [
+          {
+            "t": "Remonter créances et dettes à rebours pour repérer tout feuillet manquant",
+            "stat": "int",
+            "ok": "Un écart de trois pun repéré sur un bord taché d'encre a rétabli l'équilibre parfait des colonnes.",
+            "ko": "Les paupières lourdes, la même ligne fut comptée deux fois, imposant de tout reprendre à zéro."
+          },
+          {
+            "t": "Manier le boulier avec entrain tout en pointant les totaux sur les ligatures de pièces",
+            "stat": "cra",
+            "ok": "Au dernier cliquetis du boulier, le coffre de bois correspondait aux chiffres au sou près.",
+            "ko": "Un doigt trop pressé a décalé une boule, forçant à vider et recompter le coffre trois fois."
+          },
+          {
+            "t": "Répartir les colonnes entre commis avec contrôle croisé sur chaque feuillet",
+            "stat": "tac",
+            "ok": "L'échange des registres sous un regard neuf a aussitôt révélé un remboursement omis.",
+            "ko": "Une passation bâclée a mélangé les feuillets volants entre bureaux et brouillé l'ordre des pages."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln05",
+      "m": "scene",
+      "title": "Accorder un délai généreux pour {a}",
+      "ladder": [
+        "un tresseur de sandales soutien de veuve",
+        "un métayer frappé par la sécheresse",
+        "un fabricant de tofu du quartier alité",
+        "un passeur de rivière victime des crues",
+        "un herboriste ruiné par le gel précoce",
+        "un menuisier sinistré par un incendie",
+        "un arboriculteur frappé par la grêle",
+        "une famille de potiers victime d'éboulement",
+        "un grossiste de salines battu par les grains",
+        "un marchand de riz du Yeongnam ruiné par la disette"
+      ],
+      "scene": {
+        "setup": "À l'échéance, {a} s'incline bas sur le seuil pour implorer aide après un coup du sort. Connu en ville pour son labeur, cet emprunteur mérite un choix sage qui lui ouvre un avenir plutôt que de le harceler.",
+        "opts": [
+          {
+            "t": "Reporter l'échéance à la prochaine récolte et réduire les intérêts de retard",
+            "stat": "cha",
+            "ok": "Touché par cette clémence, le débiteur remis à flot a tout remboursé avec de nouveaux clients en prime, attirant les louanges du bourg.",
+            "ko": "Repousser le terme sans vérifier sa trésorerie a laissé l'emprunteur sans fonds pour redémarrer."
+          },
+          {
+            "t": "Placer main-d'œuvre et stocks auprès de caravanes amies pour relancer la caisse",
+            "stat": "biz",
+            "ok": "Dès la reprise du travail, des mensualités régulières ont soldé toute la dette.",
+            "ko": "Des prix inadaptés sur le marché choisi ont limité le secours malgré de bonnes intentions."
+          },
+          {
+            "t": "Établir avec les garants un échéancier tenable pour sauver l'honneur de chacun",
+            "stat": "spe",
+            "ok": "Ménager l'orgueil tout en fixant des dates nettes a apaisé l'inquiétude des deux parts.",
+            "ko": "Des clauses trop floues ont obligé à revenir à chaque terme écouter de nouvelles excuses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln06",
+      "m": "scene",
+      "title": "Vérifier la pureté en règlement : {a}",
+      "ladder": [
+        "quelques fragments de pièces d'argent",
+        "des morceaux brisés d'argent de rebut",
+        "un petit lingot d'argent en sabot",
+        "un barreau d'argent fin d'un nyang",
+        "de l'argent commercial des ports",
+        "un lingot fondu de la frontière nord",
+        "un lingot sycee de la route de Pékin",
+        "un coffre d'argent raffiné du Waegwan",
+        "un grand coffret d'argent frontalier",
+        "un lingot d'argent pur de tribut"
+      ],
+      "scene": {
+        "setup": "À la table d'un gros règlement, l'acheteur pose {a} à l'éclat subtilement terne. Si des pièces fourrées au cuivre ou au plomb passent inaperçues, la perte est lourde sur-le-champ.",
+        "opts": [
+          {
+            "t": "Frotter sur la pierre de touche noire pour voir la trace et peser à la balance",
+            "stat": "int",
+            "ok": "Démasquer un cœur de cuivre argenté a imposé des excuses immédiates et un échange contre du pur.",
+            "ko": "Mal lire une graduation a jeté le doute sur du bon argent et glacé l'ambiance à la table."
+          },
+          {
+            "t": "Entailler un angle caché au petit burin pour vérifier le grain cristallin interne",
+            "stat": "cra",
+            "ok": "Confirmer un grain pur et brillant au cœur a permis de régler net au poids exact.",
+            "ko": "Frapper trop fort a creusé une vilaine entaille sur de l'argent fin et failli valoir une plainte."
+          },
+          {
+            "t": "Exiger le poinçon d'un financier garant pour que le porteur retire les pièces douteuses",
+            "stat": "tac",
+            "ok": "Intimidé par votre aplomb, le marchand rempocha sans bruit le lingot douteux et en sortit de l'argent pur.",
+            "ko": "Comme le porteur l'avait accepté sans le savoir, les esprits s'échauffèrent et le règlement traîna."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln07",
+      "m": "scene",
+      "title": "Arbitrer les créances visant {a}",
+      "ladder": [
+        "un dépôt de taverne du marché",
+        "une halle aux draps du bourg",
+        "un comptoir de sel au bac",
+        "un grossiste en grains du Sud",
+        "une maison de salaisons à Ganggyeong",
+        "un comptoir de tabac à Chungju",
+        "un grossiste marin à Jemulpo",
+        "un courtage de ginseng à Songdo",
+        "un grand comptoir de poisson à Hanyang",
+        "un négoce général des huit provinces"
+      ],
+      "scene": {
+        "setup": "Les paiements tardifs d'un gros client attirent des bailleurs inquiets qui s'ameutent devant {a}. Piller le dépôt dès aujourd'hui priverait chaque créancier de la moitié de son dû et fermerait une maison saine.",
+        "opts": [
+          {
+            "t": "Réunir tous les bailleurs à l'intérieur pour exposer stocks et créances en toute transparence",
+            "stat": "spe",
+            "ok": "Prouver la solidité des actifs a stoppé les saisies et permis un remboursement échelonné intégral du capital.",
+            "ko": "Les cris de deux prêteurs impatients ont rompu les pourparlers et forcé une liquidation à vil prix."
+          },
+          {
+            "t": "Écouler ensemble le stock bloqué vers des boutiques agréées pour lever du comptant au juste prix",
+            "stat": "biz",
+            "ok": "Écouler les balles dormantes au plein tarif a vite débloqué la trésorerie, gagnant le respect du patron comme des bailleurs.",
+            "ko": "Brader trop vite un tel volume a fait chuter les cours et réduit les sommes recouvrées."
+          },
+          {
+            "t": "Dresser un échéancier impartial au prorata des parts et le sceller par signatures conjointes",
+            "stat": "int",
+            "ok": "Des comptes limpides n'ont lésé personne, obtenant toutes les signatures et rétablissant le négoce.",
+            "ko": "Reléguer les petits prêteurs en fin de liste a suscité un vif tollé qui a retardé l'accord."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln08",
+      "m": "scene",
+      "title": "Financer le fret de départ pour {a}",
+      "ladder": [
+        "un colporteur de bac fluvial",
+        "une barque côtière à varech",
+        "un navire à courbines de l'Ouest",
+        "un marchand de harengs du Sud",
+        "un navire de mandarines de Jeju",
+        "une flotte privée à grains du Yeongnam",
+        "un convoi de coton de l'Ouest",
+        "une flottille à colin des ports du Nord",
+        "une escadre marchande officielle de Dongnae",
+        "une grande caravane escortant l'envoyé vers Pékin"
+      ],
+      "scene": {
+        "setup": "Profitant de vents et marées propices, {a} sollicite un lourd capital pour charger sa cargaison. Un bon retour promet de beaux dividendes, mais grains en mer et périls des longues routes pèsent dans la balance.",
+        "opts": [
+          {
+            "t": "Vérifier soi-même les états de service du capitaine et l'étanchéité de la cale avant d'investir",
+            "stat": "tac",
+            "ok": "Miser sur des marins aguerris et une coque étanche a payé, le retour à plein bord livrant de gras dividendes.",
+            "ko": "Négliger un joint mal calfaté a mouillé les balles du fond et coupé le profit attendu de moitié."
+          },
+          {
+            "t": "Répartir la mise sur plusieurs coques et denrées variées plutôt que tout miser sur une cale",
+            "stat": "int",
+            "ok": "Même quand une denrée a fléchi, la hausse des spécialités a assuré des gains réguliers.",
+            "ko": "Morceler les commandes en trop petits lots a coûté les rabais de gros et terni le gain final."
+          },
+          {
+            "t": "Préparer la compensation par traites avec les courtiers d'arrivée pour éviter de convoyer l'argent",
+            "stat": "biz",
+            "ok": "Régler sur papier sans traîner de coffres devant les bandits a rapporté gros sans la moindre perte.",
+            "ko": "Un courrier manqué avec le courtier du port a gelé les fonds le temps de confirmer le règlement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln09",
+      "m": "scene",
+      "title": "Conserver {a} en sûreté en coffre de paulownia",
+      "ladder": [
+        "un coffret complet de livres anciens",
+        "un album peint fleurant l'encre",
+        "un rouleau peint monté sur soie",
+        "un registre généalogique de clan",
+        "un paysage peint en huit panneaux",
+        "un recueil de lettres d'un maître",
+        "un vase céladon incrusté vert jade",
+        "un rouleau de soutra à l'encre d'or",
+        "un grand paravent d'un portraitiste royal",
+        "un rouleau calligraphié de don royal"
+      ],
+      "scene": {
+        "setup": "Confié en gage précieux, {a} doit reposer au fond du caveau. Si l'humidité de mousson ou un lépisme en abîme un pouce, nulle excuse ne vaudra au retrait.",
+        "opts": [
+          {
+            "t": "Intercaler papier de mûrier et herbes répulsives, puis percher l'étui sur une claie aérée",
+            "stat": "cra",
+            "ok": "Un soin sans tache garda le trésor si net que son propriétaire jura qu'il était plus beau qu'avant.",
+            "ko": "Glisser les herbes trop près teinta légèrement une marge, obligeant à rabattre les frais de garde."
+          },
+          {
+            "t": "Noter chaque pli existant et la place des sceaux devant témoin sous signature de dépôt",
+            "stat": "int",
+            "ok": "Des notes d'entrée irréfutables évitèrent tout litige au retrait et clorent le prêt sans accroc.",
+            "ko": "Oublier de noter un vieux pli d'angle déclencha une pénible querelle au retour du client."
+          },
+          {
+            "t": "Renouveler soi-même braseros et jarres de charbon au caveau durant pluies et grands froids",
+            "stat": "str",
+            "ok": "Des feux de charbon suivis chassèrent toute humidité, gardant chaque pièce intacte sans trace de moisissure.",
+            "ko": "Soulever seul un lourd coffre froissa les reins, rendant pénible chaque allée vers le comptoir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln10",
+      "m": "scene",
+      "title": "Compter au juste {a} au caveau",
+      "ladder": [
+        "du menu billon bottelé en paille",
+        "cinq ligatures de cent sapèques",
+        "dix liasses de Sangpyeong Tongbo",
+        "un coffre de recettes de foire",
+        "des paires de ligatures portuaires",
+        "des réserves de sapèques d'impôt local",
+        "des caisses de règlement des boutiques",
+        "des coffres ferrés venus de Songdo",
+        "de hauts tas de pièces d'un changeur royal",
+        "des réserves centrales rappelées des provinces"
+      ],
+      "scene": {
+        "setup": "La grande foire close, les commis empilent {a} dans la cour pour tout pointer cordon par cordon. Les ligatures de cent manquent souvent d'une pièce ou cachent des rognures, sans droit à l'inattention.",
+        "opts": [
+          {
+            "t": "Peser d'abord chaque ligature au fléau de précision pour ne délier que les cordons trop légers",
+            "stat": "int",
+            "ok": "Repérer sept cordons incomplets sans délier le reste acheva l'inventaire avant le coucher du soleil.",
+            "ko": "Oublier que la paille mouillée alourdissait la corde laissa passer deux cordons incomplets."
+          },
+          {
+            "t": "Glisser des doigts experts le long des cordons pour repérer au toucher les bords ébréchés",
+            "stat": "cra",
+            "ok": "Les pièces ébréchées sautèrent aux doigts sur-le-champ, permettant de tout relier bien ferme.",
+            "ko": "Une corde pourrie céda en plein contrôle, semant des pièces sous le plancher de la véranda."
+          },
+          {
+            "t": "Hisser prestement les lourds coffres à la main et les aligner par valeur dans le caveau",
+            "stat": "str",
+            "ok": "Empiler chaque coffre au fond du caveau sans faiblir rendit la fermeture des serrures réjouissante.",
+            "ko": "Porter deux caisses d'un coup fit trébucher sur la marche et pleuvoir des sapèques dans la cour."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln11",
+      "m": "scene",
+      "title": "Compenser les traites de change avec {a}",
+      "ladder": [
+        "le mont-de-piété du marché voisin",
+        "le changeur intra-muros de Suwon",
+        "un comptoir du fleuve Geum à Gongju",
+        "un grossiste près du camp de Jeonju",
+        "la succursale Songbang de Yeongsanpo",
+        "un courtier du fleuve Nakdong à Sangju",
+        "une auberge face au siège de Wonju",
+        "un grand grossiste sous murs à Hamheung",
+        "le bureau central de Gaeseong",
+        "le comptoir central de Jongno à Hanyang"
+      ],
+      "scene": {
+        "setup": "Au lieu de hisser de lourds chars de pièces par les cols, on confronte les livres avec {a} pour ne solder que l'écart net. Les traites croisées s'emmêlant comme un écheveau, le calcul doit être affûté.",
+        "opts": [
+          {
+            "t": "Classer les bons par dates d'émission et d'échéance pour apparier les compensations nettes",
+            "stat": "int",
+            "ok": "D'énormes sommes s'annulèrent sur papier et un mince solde passa en argent, épargnant de gros frais de roulage.",
+            "ko": "Glisser un bon périmé dans la pile faussa la somme et força un recomptage complet."
+          },
+          {
+            "t": "Négocier des frais de compensation équitables avec le maître partenaire pour un pacte durable",
+            "stat": "spe",
+            "ok": "Des taux mutuellement raisonnables ouvrirent une voie de change fluide et durable entre les deux villes.",
+            "ko": "Marchander âprement pour une sapèque de commission gâcha l'accord et imposa le transport réel."
+          },
+          {
+            "t": "Convertir le solde net en spécialités locales prisées pour doubler le profit",
+            "stat": "biz",
+            "ok": "Les spécialités reçues en solde atteignirent des prix d'or dans la capitale, dépassant de loin les frais.",
+            "ko": "Les denrées prises au lieu d'argent baissèrent au marché, rapportant moins que du comptant."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln12",
+      "m": "scene",
+      "title": "Démêler le solide du vent quand {a} demande des fonds",
+      "ladder": [
+        "un vendeur d'élixirs errant",
+        "un porte-balle novice",
+        "un jeune courtier en étoffes",
+        "un grossiste en ferronnerie étranger",
+        "un papetier fraîchement établi",
+        "un prospecteur minier très commenté",
+        "un armateur côtier improvisé",
+        "un courtier en ginseng vantard",
+        "un spéculateur étranger en beaux atours",
+        "un promoteur de grande caravane commune"
+      ],
+      "scene": {
+        "setup": "Vantant un projet mirobolant, {a} promet de gras profits contre une mise de fonds. Un discernement froid s'impose pour séparer le solide négoce des châteaux en Espagne.",
+        "opts": [
+          {
+            "t": "Éplucher coûts d'achat, roulage et taxes ligne par ligne pour déceler les calculs bâclés",
+            "stat": "int",
+            "ok": "Démasquer d'emblée un fret fantaisiste permit d'éconduire poliment ce projet bancal et de sauver le capital.",
+            "ko": "Rester rivé aux chiffres fit manquer un débouché réel qui enrichit un bailleur rival."
+          },
+          {
+            "t": "Prolonger patiemment le thé pour guetter l'impatience et les manies dispendieuses",
+            "stat": "tac",
+            "ok": "Repérer le tape-à-l'œil sur poches vides évita à temps un prêt périlleux.",
+            "ko": "Séduit par de beaux contes de taverne, vous avez laissé filer une petite mise perdue."
+          },
+          {
+            "t": "Envoyer des demandes discrètes aux doyens de guilde sur sa réputation de payeur",
+            "stat": "cha",
+            "ok": "L'avis d'anciens contacts révéla d'anciens contrats rompus et évita une lourde perte.",
+            "ko": "Les réponses tombèrent après le versement des arrhes, rendant le recouvrement épineux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln13",
+      "m": "scene",
+      "title": "Liquider {a} avec équité après échéance et rendre le surplus",
+      "ladder": [
+        "un lourd chaudron en fonte",
+        "deux rouleaux de soie fine",
+        "un service de table en laiton",
+        "un miroir de table en nacre",
+        "une natte de jonc à motifs floraux",
+        "une longue pipe incrustée d'argent",
+        "un écritoire sculpté de paysages",
+        "un coffre d'habit brodé de deux grues",
+        "une armoire à deux étages en laque noire",
+        "une table de banquet ornée d'écaille"
+      ],
+      "scene": {
+        "setup": "Malgré plusieurs avis après échéance, le dépôt garde encore {a} sans rachat. Liquider ce gage saisi au juste prix selon la règle permettra de rendre tout surplus à son ancien propriétaire.",
+        "opts": [
+          {
+            "t": "Nettoyer la pièce avec soin et la vendre aux enchères aux habitués avertis des halles",
+            "stat": "biz",
+            "ok": "Vendue au-dessus du cours, la pièce couvrit capital et intérêts et laissa un surplus qui émut profondément le propriétaire.",
+            "ko": "Proposé hors saison, l'objet couvrit tout juste le capital brut sans laisser une seule pièce."
+          },
+          {
+            "t": "Rendre une dernière visite au propriétaire avant la vente pour s'enquérir de son sort et l'inviter comme témoin",
+            "stat": "cha",
+            "ok": "Touché par cette droiture transparente, le propriétaire reconnaissant vanta notre prêteur sur gages dans tout le quartier.",
+            "ko": "Incapable de s'en séparer, le propriétaire supplia pour un dernier délai et contraria l'acheteur qui attendait."
+          },
+          {
+            "t": "Ôter doucement poussière et ternissure pour raviver l'éclat naturel de la pièce sur l'étal",
+            "stat": "cra",
+            "ok": "Brillante comme neuve, elle attira aussitôt un noble de passage qui en offrit un prix généreux.",
+            "ko": "Un polissage trop vif amincit la laque d'un coin et imposa une légère baisse de prix."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln14",
+      "m": "scene",
+      "title": "Gérer le change du grand marché pour {a}",
+      "ladder": [
+        "les vendeurs de légumes de l'aube",
+        "les drapiers des marchés de cinq jours",
+        "les maquignons du marché aux bœufs",
+        "les courtiers en plantes médicinales",
+        "les courtiers en poisson séché du port",
+        "les bateliers des barges à grain fiscal",
+        "les lettrés candidats des huit provinces",
+        "les colporteurs de la fête de Dano",
+        "les grossistes des halles de la capitale",
+        "les caravaniers des foires frontalières"
+      ],
+      "scene": {
+        "setup": "Pressés d'échanger sapèques et billets le jour de grande foire, {a} font la queue à travers toute la cour. Des mains lentes provoquent des cris furieux, mais la hâte entraîne de coûteuses erreurs de compte.",
+        "opts": [
+          {
+            "t": "Séparer le petit change et les gros billets sur deux guichets pour fluidifier les files",
+            "stat": "tac",
+            "ok": "Le flux fluide permit de boucler chaque change dans la cohue sans une seule querelle.",
+            "ko": "Changer les panneaux trop tard déclencha des disputes de resquille parmi les marchands."
+          },
+          {
+            "t": "Manier avec aisance liasses de pièces pré-pesées et balances d'argent des deux mains",
+            "stat": "cra",
+            "ok": "Servir le compte exact en un clin d'œil laissa les marchands aguerris admiratifs devant tant d'adresse.",
+            "ko": "Un poids en laiton tombé au sol en plein coup de feu bloqua la file jusqu'à ce qu'on le retrouve."
+          },
+          {
+            "t": "Servir du thé d'orge frais dans la file en annonçant les tours avec entrain",
+            "stat": "cha",
+            "ok": "Les visages crispés s'apaisèrent dans le calme, faisant grimper les recettes de commissions.",
+            "ko": "Distrait par les salutations amicales, on faillit rendre une liasse de pièces en trop."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln15",
+      "m": "scene",
+      "title": "Évaluer le crédit réel quand {a} se porte garant",
+      "ladder": [
+        "le grainetier de la ruelle",
+        "le maître d'écurie du marché",
+        "le meunier du bas village",
+        "un propriétaire à toit de tuiles du bourg",
+        "le grossiste de l'auberge du bac",
+        "un ancien commis des six bureaux locaux",
+        "un directeur d'école confucéenne locale",
+        "un maître brasseur du district voisin",
+        "un doyen aguerri de la guilde marchande",
+        "l'intendant d'un grand clan de la capitale"
+      ],
+      "scene": {
+        "setup": "Pour un gros prêt, un marchand inscrit {a} comme co-garant sur l'acte. Un titre pompeux cache souvent poches vides ou signatures imprudentes, rendant la confiance aveugle fatale.",
+        "opts": [
+          {
+            "t": "Sonder discrètement les fournisseurs du marché sur sa ponctualité à régler ses dettes",
+            "stat": "tac",
+            "ok": "Sa ponctualité irréprochable et ses biens réels confirmés permirent de verser le prêt sans crainte.",
+            "ko": "L'enquête secrète s'ébruita, attirant une vive tirade pour atteinte à son honneur."
+          },
+          {
+            "t": "Rencontrer le garant en personne, lire les plafonds à haute voix et recueillir sa signature au pinceau",
+            "stat": "spe",
+            "ok": "La pleine conscience de sa responsabilité sous sceau authentique scella un engagement en béton.",
+            "ko": "Comprenant qu'il risquait de l'argent réel et non un simple nom de courtoisie, le garant se retira sur-le-champ."
+          },
+          {
+            "t": "Vérifier soigneusement les titres de maison et rizières face aux registres fiscaux du district",
+            "stat": "int",
+            "ok": "Découvrir une hypothèque antérieure permit d'exiger à temps un gage matériel en plus.",
+            "ko": "Se fier à l'acte seul cacha une copropriété fraternelle qui compliqua ensuite le recours."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln16",
+      "m": "scene",
+      "title": "Soutenir un nouveau départ pour {a}",
+      "ladder": [
+        "un saunier surpris par une averse",
+        "un potier ambulant à l'essieu brisé",
+        "un marchand de grains au bac chaviré",
+        "un muletier frappé par un éboulement",
+        "un vendeur de poisson sec balayé par la mer",
+        "un pelletier versé sur le verglas",
+        "un armateur de Jeju battu par le typhon",
+        "un drapier de coton à l'entrepôt inondé",
+        "un convoi de grains pris par un grain en mer de l'Ouest",
+        "une flotte marchande secouée en mer de l'Est"
+      ],
+      "scene": {
+        "setup": "Après un désastre ayant englouti sa cargaison, {a} arrive les mains vides demander une dernière chance. Son honnêteté et son flair survivant au revers, soutenir ce courage forge un allié à vie.",
+        "opts": [
+          {
+            "t": "Passer en revue ses acheteurs fiables et financer d'abord les denrées à rotation rapide",
+            "stat": "biz",
+            "ok": "Ce choix précis combla vite les pertes passées et rapporta un beau profit.",
+            "ko": "Immobiliser les fonds dans des produits de luxe lents freina longuement son redressement."
+          },
+          {
+            "t": "Tapoter amicalement l'épaule du marchand abattu et lui accorder un délai sans intérêts",
+            "stat": "cha",
+            "ok": "Touché par cette confiance fidèle, le marchand infatigable nous réserva ses plus beaux produits provinciaux.",
+            "ko": "La nouvelle attira d'autres emprunteurs venus réclamer les mêmes conditions sans intérêts."
+          },
+          {
+            "t": "Analyser les dangers de la route perdue et inscrire un détour sûr dans le contrat",
+            "stat": "int",
+            "ok": "Détourné loin du danger, le marchand réussit un voyage faste et solda toutes ses dettes d'un coup.",
+            "ko": "Exiger un détour trop long gonfla les frais de charroi et réduisit les premiers gains."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln17",
+      "m": "scene",
+      "title": "Vérifier la double hypothèque sur {a}",
+      "ladder": [
+        "un titre pour un lopin potager",
+        "un acte de vente de chaumière",
+        "un titre pour deux rizières de vallée",
+        "un bail d'échoppe bien placée au marché",
+        "un titre de propriété de châtaigneraie",
+        "les titres de dix rizières irriguées et fertiles",
+        "un titre de demeure à tuiles en ville close",
+        "les droits fonciers d'un grand entrepôt du port",
+        "les titres fonciers d'un verger du Sud",
+        "un acte d'échoppes sur une avenue de la capitale"
+      ],
+      "scene": {
+        "setup": "Pour obtenir un gros prêt, un visiteur déballe {a} en gage foncier. Des emprunteurs rusés cachent parfois d'anciens actes pour gager deux fois le même bien, exigeant un contrôle sans faille.",
+        "opts": [
+          {
+            "t": "Contrôler toute la chaîne des actes anciens ainsi que les sceaux du registre officiel",
+            "stat": "int",
+            "ok": "Relever un acte manquant révéla une hypothèque préalable ailleurs et évita le pire.",
+            "ko": "Mal déchiffrer la vieille cursive fit manquer que les bornes désignaient le lot voisin."
+          },
+          {
+            "t": "Se rendre sur place vérifier la propriété auprès des voisins et métayers",
+            "stat": "str",
+            "ok": "Vérifier bornes et vrais propriétaires à pied assura un gage solide et sans l'ombre d'un doute.",
+            "ko": "Patauger dans les chemins boueux sous la pluie ne valut qu'un rhume sans trouver le chef du village."
+          },
+          {
+            "t": "Consulter le registre commun des gages tenu par la guilde locale des prêteurs",
+            "stat": "tac",
+            "ok": "Les registres précis de la guilde confirmèrent vite un bien net et libre de dettes.",
+            "ko": "Des bavardages de guilde ébruitèrent l'enquête, laissant un rival souffler le client à moindre taux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln18",
+      "m": "scene",
+      "title": "Partager équitablement les gains pour {a}",
+      "ladder": [
+        "une caisse d'entraide de ruelle",
+        "un fonds commun de petit marché",
+        "un fonds de barque partagé du bac",
+        "un syndicat local d'herbes médicinales",
+        "un fonds céréalier de district",
+        "une flottille de pêche en participation",
+        "un capital papetier du Yeongnam",
+        "un fonds associé de ginseng du Songbang",
+        "un compte soyeux des Six Guildes",
+        "un grand fonds de caravanes des huit provinces"
+      ],
+      "scene": {
+        "setup": "Au terme des récoltes et du négoce annuel, les associés clôturent les comptes pour {a}. Les dates et apports variant selon chacun, le moindre favoritisme briserait la confiance.",
+        "opts": [
+          {
+            "t": "Tracer la formule des parts selon mise et durée sur une grande feuille lisible par tous",
+            "stat": "int",
+            "ok": "Ce calcul limpide convainquit toute la salle et poussa les associés à hausser leurs mises futures.",
+            "ko": "Omettre la règle d'arrondi déclencha de vaines querelles pour quelques sapèques."
+          },
+          {
+            "t": "Servir thé et mets généreux et saluer l'apport de chaque associé en versant les parts",
+            "stat": "cha",
+            "ok": "La bonne entente fit voter à l'unanimité une réserve commune, renforçant le syndicat.",
+            "ko": "Grisé par la cordialité, on sous-estima les frais et notre commission en fut réduite."
+          },
+          {
+            "t": "Proposer de réinvestir une part des gains dans les achats primeurs du printemps",
+            "stat": "spe",
+            "ok": "Cette vision convaincante rallia les bailleurs pour former un fonds encore plus solide.",
+            "ko": "Les petits porteurs pressés de toucher leur dû lancèrent des regards glacés qui mirent fin à l'idée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln19",
+      "m": "scene",
+      "title": "Financer les réserves saisonnières : {a}",
+      "ladder": [
+        "du sel marin séché au soleil pour le kimchi",
+        "du charbon de chêne pour l'hiver",
+        "du colin séché des rites du Nouvel An",
+        "des socs en fonte pour les labours",
+        "des iris et éventails pliants de Dano",
+        "des toiles huilées contre la mousson",
+        "du riz nouveau et des fruits de Chuseok",
+        "de la ouate et toile de coton du Nord-Ouest",
+        "du papier de mûrier pour les examens",
+        "de la soie fine de tribut pour les fêtes"
+      ],
+      "scene": {
+        "setup": "À l'approche de la saison, des marchands habitués demandent des fonds pour stocker {a} à l'avance. Un soutien avisé assure l'offre sans financer l'accaparement qui nuit au peuple.",
+        "opts": [
+          {
+            "t": "Analyser récoltes et routes pour n'avancer que les fonds adaptés à la demande réelle",
+            "stat": "int",
+            "ok": "Les étals furent fournis à temps sans excès ni pénurie, valant les éloges des marchands et clients.",
+            "ko": "Un mauvais pari météo retarda la saison et alourdit les frais d'entreposage."
+          },
+          {
+            "t": "Offrir un prêt à faible taux contre l'engagement de ne pas spéculer sur les étals publics",
+            "stat": "cha",
+            "ok": "La stabilité des prix du marché gagna le respect du peuple et du magistrat, attirant les meilleurs marchands à notre porte.",
+            "ko": "Un marchand avide rompit sa promesse de prix, occupant notre comptoir à dissiper des accusations injustes."
+          },
+          {
+            "t": "Répartir les avances entre divers districts producteurs pour qu'un col bloqué ne coupe jamais l'approvisionnement",
+            "stat": "biz",
+            "ok": "Même quand la neige ferma une route de crête, les cargaisons d'autres districts arrivèrent à temps avec de beaux profits.",
+            "ko": "Coordonner des districts dispersés gonfla les frais de courrier, rognant les gains nets."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln20",
+      "m": "scene",
+      "title": "Protéger {a} contre le feu et le vol",
+      "ladder": [
+        "le coffre en bois de l'arrière-salle",
+        "le dépôt en terre de la ruelle",
+        "le coffre mural du bureau de change",
+        "la chambre des traites du port",
+        "le caveau de pierre du comptoir local",
+        "la chambre forte souterraine du Songbang",
+        "la salle aux coffres de fer des Six Guildes",
+        "les archives d'actes d'un grand financier",
+        "le double caveau de pierre du siège de la capitale",
+        "le grand coffre central des huit provinces"
+      ],
+      "scene": {
+        "setup": "Des vents secs et des rues nocturnes agitées mettent en péril {a}, où reposent gages précieux et titres fonciers. Une braise ou un loquet lâche réduirait des générations de crédit en cendres.",
+        "opts": [
+          {
+            "t": "Copier les registres en double pour une autre succursale et remplir les cuves d'eau anti-incendie",
+            "stat": "tac",
+            "ok": "Quand un début d'incendie éclata à côté, les jarres d'eau pleines et les doubles évitèrent toute perte.",
+            "ko": "Tout miser sur la copie des registres fit réparer bien tard un loquet extérieur branlant."
+          },
+          {
+            "t": "Poser soi-même de lourds cadenas de fer et doubles barres tout en organisant la ronde de nuit",
+            "stat": "str",
+            "ok": "Une garde nocturne solide éloigna les rôdeurs et rassura les clients confiant leurs biens de famille.",
+            "ko": "Assurer les rondes de nuit sans dormir fit somnoler au comptoir en plein jour."
+          },
+          {
+            "t": "Inspecter serrures et joints de pierre pour renforcer les barrières contre l'humidité et les flammes",
+            "stat": "cra",
+            "ok": "Enduit de chaux et plaques de fer sans faille firent sa renommée de chambre forte la plus sûre.",
+            "ko": "Rentrer les coffres avant que la chaux ne sèche piégea l'humidité et obligea à tout aérer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln21",
+      "m": "scene",
+      "title": "Évaluer justement le remboursement en nature pour {a}",
+      "ladder": [
+        "deux boisseaux de sésame frais",
+        "trois rouleaux de chanvre d'Andong",
+        "une jarre de miel sauvage du Jirisan",
+        "un coffret de thé vert de Boseong",
+        "un lot de ginseng séché de Geumsan",
+        "un ballot de fine ramie de Hansan",
+        "une caisse d'ormeaux secs de Wando",
+        "des chapelets de courbine séchée de Yeonggwang",
+        "du ginseng et des bois de cerf de Ganggye",
+        "une balle de fourrures de zibeline du Nord"
+      ],
+      "scene": {
+        "setup": "À court de sapèques mais fidèle à l'échéance, un emprunteur apporte {a} sur son porte-charge en bois. Évaluer la marchandise au juste cours du marché préserve chacun.",
+        "opts": [
+          {
+            "t": "Noter couleur et séchage avec soin pour déduire la juste valeur marchande selon la catégorie",
+            "stat": "cra",
+            "ok": "Reconnaître la vraie qualité gagna la gratitude de l'emprunteur, et la revente aux guildes dépassa l'intérêt en espèces.",
+            "ko": "Manquer des pièces encore humides au cœur du lot fit payer le prix fort à légère perte."
+          },
+          {
+            "t": "Appeler un marchand de guilde habitué qui cherche cet article pour négocier une vente comptant sur place",
+            "stat": "biz",
+            "ok": "Convertir les biens en espèces solda le capital d'un coup et renvoya l'emprunteur avec de la monnaie.",
+            "ko": "L'acheteur convoqué marchanda âprement, exigeant beaucoup de tact pour apaiser chacun."
+          },
+          {
+            "t": "L'aider d'abord à déposer son lourd fardeau et saluer sa probité à respecter l'échéance",
+            "stat": "cha",
+            "ok": "Touché par cet égard, l'emprunteur revint après la belle récolte suivante avec le meilleur négoce du village.",
+            "ko": "Une estimation trop indulgente incita les voisins à apporter de lourds produits au lieu de payer en pièces."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln22",
+      "m": "scene",
+      "title": "Tester calcul au boulier et intégrité avant d'embaucher {a}",
+      "ladder": [
+        "un jeune commissionnaire",
+        "un apprenti au boulier de l'accueil",
+        "un adjoint garde-magasin",
+        "un commis aux encaissements",
+        "un assistant priseur de bijoux",
+        "un scribe aux traites du port",
+        "un caissier de succursale",
+        "un comptable détaché du Songbang",
+        "un gérant principal du siège",
+        "un auditeur en chef des huit provinces"
+      ],
+      "scene": {
+        "setup": "L'essor du négoce exige d'embaucher {a} assez fiable pour veiller sur les coffres et registres. La vitesse aux baguettes à compter ne vaut rien si des mains longues ou une langue pendue ébranlent la maison.",
+        "opts": [
+          {
+            "t": "Envoyer les candidats faire de la monnaie avec quelques pièces en trop pour tester leur honnêteté",
+            "stat": "tac",
+            "ok": "Signaler chaque sapèque en trop sans hésiter prouva une droiture digne de la maison.",
+            "ko": "Sentant le piège, chaque candidat se crispa trop pour montrer ses vraies habitudes de travail."
+          },
+          {
+            "t": "Poser des calculs épineux d'intérêts composés et de change pour juger précision et sang-froid",
+            "stat": "int",
+            "ok": "Recruter un esprit vif résolvant les restes sans effort allégea le travail de la salle des comptes.",
+            "ko": "Choisir uniquement pour la vitesse donna un commis brusque à former de zéro aux manières."
+          },
+          {
+            "t": "S'entretenir franchement sur le secret du comptoir et l'éthique marchande pour sonder le caractère",
+            "stat": "spe",
+            "ok": "Choisir un candidat discret et posé renforça la confiance des clients nobles soucieux de discrétion.",
+            "ko": "Séduite par de belles paroles, la maison engagea un beau parleur maladroit au boulier."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln23",
+      "m": "scene",
+      "title": "Trier les {a} dans les liasses du marché",
+      "ladder": [
+        "pièces illicites à bord rugueux",
+        "pièces fines alliées au plomb",
+        "sapèques ratées à trou décentré",
+        "fausses pièces aux lettres floues",
+        "pièces de cuivre trop minces",
+        "pièces altérées au son sourd",
+        "sapèques de laiton au bord limé",
+        "pièces forgées en moule d'argile",
+        "sapèques illicites venues d'ailleurs",
+        "mauvaises pièces légères en masse"
+      ],
+      "scene": {
+        "setup": "On murmure que des {a} circulent dans les tas de pièces amassés sur les étals du marché. Rendre une seule mauvaise pièce au comptoir ruinerait notre crédit, il faut donc tout trier.",
+        "opts": [
+          {
+            "t": "Faire rouler les sapèques sur une dalle plate pour distinguer d'un coup son clair et bruit sourd",
+            "stat": "cra",
+            "ok": "Une oreille fine écarta chaque mauvaise pièce sans effort, gardant nos chapelets irréprochables.",
+            "ko": "Le vacarme du marché brouilla les sons faibles, forçant un long contrôle visuel des vieilles pièces saines."
+          },
+          {
+            "t": "Remonter l'heure des dépôts et les reçus pour repérer quel circuit commercial les a introduites",
+            "stat": "int",
+            "ok": "Identifier la source exacte obligea le courtier gêné à échanger chaque fausse pièce contre du bon argent.",
+            "ko": "Avoir déjà mêlé plusieurs dépôts dans un même coffre effaça la piste et força à passer la perte."
+          },
+          {
+            "t": "Alerter aussitôt échoppes de guilde et comptoirs voisins sur les signes suspects pour bloquer la circulation",
+            "stat": "cha",
+            "ok": "Épargner des pertes aux confrères valut une immense estime comme financier le plus sûr de la foire.",
+            "ko": "Des rumeurs exagérées firent douter les colporteurs même des vieilles pièces saines, freinant le marché."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln24",
+      "m": "scene",
+      "title": "Contribuer aux fonds civiques pour {a} et gagner en estime",
+      "ladder": [
+        "réparer le puits du village",
+        "poser des pierres sur le ruisseau",
+        "donner des manuels à l'école locale",
+        "servir du gruau aux voyageurs bloqués",
+        "rebâtir l'appontement effondré du bac",
+        "ériger une digue contre les crues",
+        "remplir les greniers de secours printaniers",
+        "envoyer du riz aux sinistrés du Nord-Ouest",
+        "offrir des plantes au Dispensaire public",
+        "soutenir les greniers contre la famine"
+      ],
+      "scene": {
+        "setup": "Avec de beaux profits annuels en caisse, les anciens mobilisent les bonnes volontés pour {a}. Se défaire de l'image d'avare et soutenir ses voisins accomplit le vrai devoir d'un grand financier.",
+        "opts": [
+          {
+            "t": "Livrer discrètement matériaux et pièces directement aux maîtres d'œuvre sans tambour ni trompette",
+            "stat": "cha",
+            "ok": "La rumeur de cette discrète générosité se répandit, attirant nobles et gens du peuple avec d'excellentes affaires.",
+            "ko": "Taire totalement le nom de la maison permit à un opportuniste éhonté de s'attribuer le mérite de notre don."
+          },
+          {
+            "t": "Fournir un registre comptable clair en partie double avec le don pour qu'aucune pièce ne s'égare",
+            "stat": "int",
+            "ok": "Sans le moindre gaspillage, les travaux aboutirent, valant les éloges du magistrat pour le calcul et la vertu.",
+            "ko": "Vérifier chaque moindre reçu avec trop de rigueur mit mal à l'aise les commis du comté au travail."
+          },
+          {
+            "t": "Convaincre les financiers de la guilde de réunir leurs dons pour partager cet honneur civique",
+            "stat": "spe",
+            "ok": "Les confrères contribuèrent de bon cœur au-delà de l'objectif, rehaussant le prestige de toute la guilde.",
+            "ko": "Convaincre les pairs avares retarda la collecte, obligeant à avancer les premiers frais de notre poche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln25",
+      "m": "scene",
+      "title": "Arbitrer un vif litige d'intérêts sur {a}",
+      "ladder": [
+        "un prêt d'orge entre voisins",
+        "des prêts à court terme entre colporteurs",
+        "des avances de pêche versées au port",
+        "un solde d'association commerciale locale",
+        "des frais de traite impayés entre auberges",
+        "les intérêts composés d'une guilde locale",
+        "des ardoises de gros impayées en boutique",
+        "des écarts de change entre comptoirs Songbang",
+        "les pénalités de retrait d'une caravane",
+        "un grand différend de crédit interprovincial"
+      ],
+      "scene": {
+        "setup": "En plein vacarme sur des clauses contradictoires, deux parties viennent soumettre {a} à un arbitrage impartial. Peser lois royales et coutumes marchandes doit trancher sans léser personne.",
+        "opts": [
+          {
+            "t": "Citer les plafonds légaux et les précédents des registres pour ramener les demandes à de justes bornes",
+            "stat": "int",
+            "ok": "Un raisonnement clair et fondé obtint l'accord franc des deux parties, qui burent la coupe de paix.",
+            "ko": "Citer des lois sèches omit la bienveillance coutumière du négoce, laissant un camp secrètement amer."
+          },
+          {
+            "t": "Proposer un compromis honorable assorti d'une nouvelle mise en relation pour compenser les concessions",
+            "stat": "spe",
+            "ok": "Remplacer de mesquines querelles par du négoce neuf fit d'anciens rivaux des partenaires.",
+            "ko": "Ménager à l'excès les deux ego laissa les pourparlers sans suite, exigeant d'autres séances."
+          },
+          {
+            "t": "Examiner de près l'encre pâlie et les sceaux du contrat usé pour établir les vraies dates",
+            "stat": "cra",
+            "ok": "Prouver la date d'origine sous l'encre surchargée fit reculer en silence la partie tapageuse.",
+            "ko": "Le papier effiloché rendit le chiffre de la date illisible, forçant à chercher des témoins vivants."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "job": "singer",
+  "name": "Cantor Narrativo",
+  "chapters": [
+    "Moço da Casa de Canto",
+    "Aprendiz de Tambor",
+    "Cantor de Porta de Taberna",
+    "Trovador de Feira",
+    "Cantor de Festa de Aldeia",
+    "Convidado de Salão Fidalgo",
+    "Artista de Banquete da Comarca",
+    "Mestre Errante do Sul",
+    "Grão-Mestre das Oito Províncias",
+    "Virtuoso Nacional da Corte Real"
+  ],
+  "templates": [
+    {
+      "id": "s01",
+      "m": "scene",
+      "title": "Abrir a voz diante da natureza: {a}",
+      "ladder": [
+        "pequeno riacho atrás da colina",
+        "canavial ribeirinho na alvorada",
+        "passo serrano varrido pelo vento nos pinheiros",
+        "corredeira espumante em cânion de pedra",
+        "cachoeira gelada atrás do templo serrano",
+        "rochedos costeiros batidos pelas ondas do leste",
+        "grande cascata em grota funda do monte Jiri",
+        "gruta alta em penhasco envolto em nuvens",
+        "queda-d'água de inverno rompendo o gelo",
+        "trovejante cascata Biryong em pico célebre"
+      ],
+      "scene": {
+        "setup": "Treino vocal — {a}: postado a sós na margem, você busca forjar voz plena capaz de cortar o estrondo da natureza. Forçar só a garganta fere as cordas vocais; a força deve subir firme desde o baixo-ventre.",
+        "opts": [
+          {
+            "t": "Concentrar o fôlego no baixo-ventre e soltar voz cheia até atravessar o som da água e do vento",
+            "stat": "str",
+            "ok": "O timbre preso se abre de vez, espalhando ao longe uma ressonância densa e firme como ferro.",
+            "ko": "A pressa faz forçar demais a garganta, deixando você descer a trilha com a voz áspera e rouca."
+          },
+          {
+            "t": "Lapidar o som passo a passo, do compasso lento e fundo até a batida rápida e vibrante",
+            "stat": "cra",
+            "ok": "Sem quebrar nem nos agudos, a voz rola límpida como contas de jade e fixa o novo trecho com leveza.",
+            "ko": "O fôlego falta um triz na ponta do agudo, mostrando que ainda cabe mais polimento."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "m": "pact",
+      "title": "Armar roda de canto: {a}",
+      "ladder": [
+        "clareira ao lado do poço da aldeia",
+        "pátio da taberna no alto da serra",
+        "margem de espera da balsa do rio",
+        "centro da rua na feira de cinco dias",
+        "terreiro grande de vila em boa colheita",
+        "pátio frontal de estalagem portuária",
+        "grande mercado fora do portão provincial",
+        "famoso terreiro artístico das vilas do sul",
+        "encruzilhada comercial de Jongno na capital",
+        "grande praça apinhada de público das províncias"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "s03",
+      "m": "scene",
+      "title": "Acertar compasso com tocador: {a}",
+      "ladder": [
+        "jovem batedor de tambor da aldeia baixa",
+        "velho percussionista assíduo da taberna",
+        "músico novato de trupe itinerante",
+        "antigo parceiro musical da comarca vizinha",
+        "instrumentista fixo de casa artística célebre",
+        "mestre experiente das estradas do sul",
+        "virtuoso exigente e obstinado do ritmo",
+        "primeiro músico formado na escola provincial",
+        "decano-mor da guilda das Oito Províncias",
+        "mestre supremo dos banquetes do Instituto Real"
+      ],
+      "scene": {
+        "setup": "Sintonia — {a}: diz o ditado que primeiro vem o tambor e depois o cantor, e o manejo de baqueta hoje é fora do comum. Se o fôlego e os gritos de incentivo desencontrarem, até a melhor voz perde o brilho.",
+        "opts": [
+          {
+            "t": "Combinar antes sinais com a ponta do leque e trocas de olhar para cravar o tempo exato",
+            "stat": "tac",
+            "ok": "Tambor e voz giram unidos num só corpo, arrancando exclamações vibrantes de toda a roda.",
+            "ko": "Na virada para o ritmo acelerado escapa meio compasso, exigindo sorriso franco para retomar o passo."
+          },
+          {
+            "t": "Elogiar primeiro a batida do parceiro e servir uma tigela de bebida para abrir o coração",
+            "stat": "cha",
+            "ok": "Animado pelo respeito sincero, o parceiro sustenta o canto com gritos vivos que dobram o entusiasmo.",
+            "ko": "Modéstia demais faz o tocador puxar o andamento à vontade, deixando você suando para acompanhar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "m": "pact",
+      "title": "Entoar canto de bons votos: {a}",
+      "ladder": [
+        "festa de primeiro ano na casa vizinha",
+        "terreiro de boda de lavrador próspero",
+        "banquete de sessenta anos de ancião local",
+        "ritual de pesca farta de armador no porto",
+        "festa de aprovação em exame de clã local",
+        "celebração de casa nova de rico da comarca",
+        "banquete de aniversário do magistrado",
+        "grande recepção de posse do governador",
+        "bodas de diamante em solar de ministro",
+        "festim fidalgo celebrando júbilo da corte"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "s05",
+      "m": "scene",
+      "title": "Domar plateia barulhenta: {a}",
+      "ladder": [
+        "vadio do bairro alegre de vinho de arroz",
+        "beberrão ruidoso da rua do mercado",
+        "janota arrogante abanando leque no beco",
+        "bando de valentões cobrando taxa de chão",
+        "convivas bêbados batendo na mesa de festa",
+        "espectador teimoso que só aplaude rivais",
+        "escrivão embriagado amigo de implicância",
+        "barqueiros turbulentos recém-chegados ao cais",
+        "jovens altivos de famílias nobres",
+        "comandantes ruidosos de quartel militar"
+      ],
+      "scene": {
+        "setup": "Provocação — {a}: no auge da apresentação, vozes altas interrompem tentando quebrar o clima. Bater boca encerra a roda na hora, mas encolher-se dispersa o público como maré vazante.",
+        "opts": [
+          {
+            "t": "Rebater a provocação de improviso com versos bem-humorados que arranquem gargalhadas da roda",
+            "stat": "spe",
+            "ok": "Uma tirada genial transforma o pátio num mar de riso, e até o provocador sorri sem jeito jogando moedas.",
+            "ko": "A graça sai afiada demais e ruboriza o rival, levando o tambor a rufar forte para mudar de assunto."
+          },
+          {
+            "t": "Soltar um trecho potente de voz plena que estremeça o peito e cale todo o ruído de um golpe",
+            "stat": "cha",
+            "ok": "O vozeirão retumbante cobre o terreiro; bocas soltas se fecham e todos mergulham mudos na melodia.",
+            "ko": "Forçar demais o agudo para cobrir a algazarra faz a nota final trincar de leve."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "m": "pact",
+      "title": "Cantar cena culminante: {a}",
+      "ladder": [
+        "estrado de taberna ao cair da tarde",
+        "pavilhão da aldeia sob lua cheia",
+        "pátio de estalagem no fim da feira",
+        "roda diante do balanço festivo de Dano",
+        "encontro regular da casa de artistas local",
+        "festa noturna no alpendre de clã ilustre",
+        "banquete solene no salão do governador",
+        "reunião de mestres no pavilhão Gwanghallu",
+        "grande salão de arte no bairro sul de Hanyang",
+        "arena maior do concurso de mestres de Jeonju"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "s07",
+      "m": "scene",
+      "title": "Aprender passagem secreta com mestre: {a}",
+      "ladder": [
+        "velho artista retirado na comarca vizinha",
+        "cantor recluso em ermida na montanha",
+        "mestre do porto sul famoso pelo tom dolente",
+        "velho preceptor de Chungcheong da escola clássica",
+        "grande mestre da escola leste de voz trovejante",
+        "mestre supremo da escola oeste de canto sentido",
+        "poeta cantor versado em odes curtas e líricas",
+        "ancião líder que domina tambor e canto",
+        "virtuoso nacional recolhido após grande fama",
+        "lendário decano supremo das Oito Províncias"
+      ],
+      "scene": {
+        "setup": "Busca artística — {a}: para subir mais um degrau na arte, é indispensável receber o trecho exclusivo guardado por essa lenda. Porém seu gênio reto como bambu barra qualquer pedido raso.",
+        "opts": [
+          {
+            "t": "Assumir calado a vassoura do pátio e o corte de lenha para abrir-lhe o peito com respeito sincero",
+            "stat": "cha",
+            "ok": "Tocado pela dedicação sem fingimento, o mestre chama você ao quarto à noite e transmite seu segredo vocal.",
+            "ko": "Pela cortesia ele canta um trecho, mas diz que seu vaso ainda precisa amadurecer e manda voltar outra vez."
+          },
+          {
+            "t": "Entoar primeiro de corpo e alma tudo o que você lapidou até hoje para provar seu valor",
+            "stat": "cra",
+            "ok": "Com os olhos brilhando ante sua base firme, o mestre bate no joelho e ensina sem reservas letra e melodia.",
+            "ko": "O nervosismo trava parte do rendimento, rendendo bronca para polir de novo a emissão básica."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "m": "pact",
+      "title": "Apresentar canto jocoso: {a}",
+      "ladder": [
+        "sombra de descanso junto ao lavadouro",
+        "taberna do salgueiro na encruzilhada",
+        "pátio de muda onde mascates se reúnem",
+        "frente das bancas de pano na feira",
+        "porto fluvial movimentado por barcas de sal",
+        "terreiro ao lado da luta tradicional de Baekjung",
+        "rua movimentada diante do portão urbano",
+        "feira comercial vizinha ao posto de Waegwan",
+        "grande praça mercantil de Baeogae na capital",
+        "amplo recinto apinhado de mercadores e fidalgos"
+      ],
+      "n": [1, 1, 2, 2, 3, 3, 4, 5, 6, 8]
+    },
+    {
+      "id": "s09",
+      "m": "scene",
+      "title": "Soltar garganta rouca antes do palco: {a}",
+      "ladder": [
+        "primeira roda de rua na feira de amanhã",
+        "canto nupcial na aldeia vizinha",
+        "avaliação de arte diante de veteranos",
+        "convite de sessenta anos em casa rica",
+        "grande roda festiva de Dano na comarca",
+        "recepção de boas-vindas ao novo magistrado",
+        "espetáculo conjunto dos artistas do sul",
+        "sarau de outono promovido pelo governador",
+        "salão de mestres na mansão de um ministro",
+        "recital solene na presença do próprio rei"
+      ],
+      "scene": {
+        "setup": "Aperto — {a}: o treino intenso fechou a garganta justo às vésperas de um compromisso decisivo. Se não domar a voz rachada a tempo, o vexame diante do público será grande.",
+        "opts": [
+          {
+            "t": "Umedecer a garganta com caldo morno de platicódon, mel e pera, poupando cada palavra falada",
+            "stat": "int",
+            "ok": "O inchaço interno cede macio e, na hora da roda, os agudos saem límpidos e vibrantes sem entrave.",
+            "ko": "A aspereza diminui sem sumir de todo, obrigando a dosar a força nos trechos mais altos."
+          },
+          {
+            "t": "Aproveitar o timbre rouco e sentido para reordenar a apresentação em torno de lamentos profundos",
+            "stat": "tac",
+            "ok": "A rouquidão grave multiplica a dor na cena do cego Sim abrindo os olhos, banhando a plateia em pranto.",
+            "ko": "Nos trechos alegres aparece leve aspereza, mas gestos de leque e expressão segura salvam a cena."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "m": "pact",
+      "title": "Cantar em mesa de banquete: {a}",
+      "ladder": [
+        "mesa de bebida das lideranças da vila",
+        "roda de poesia dos alunos confucianos",
+        "encontro dos conselheiros da câmara local",
+        "assembleia de ricos mercadores de estalagem",
+        "convite do magistrado da vila vizinha",
+        "festa natalícia do governador municipal",
+        "banquete militar do comandante provincial",
+        "grande recepção presidida pelo governador",
+        "sarau no solar de ministro dos Seis Ministérios",
+        "grande banquete real no pavilhão Gyeonghoeru"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "s11",
+      "m": "scene",
+      "title": "Contornar falha de leque e tambor: {a}",
+      "ladder": [
+        "roda vespertina em terreiro rural",
+        "noitada na taberna do cais fluvial",
+        "círculo lotado na feira de cinco dias",
+        "festa no pátio interno de família rica",
+        "celebração festiva em mosteiro da serra",
+        "recepção de hóspedes na pousada oficial",
+        "noite conjunta de trupes errantes do sul",
+        "apresentação pública diante do pavilhão provincial",
+        "sarau no salão externo de nobre da capital",
+        "banquete oficial de despedida de embaixada"
+      ],
+      "scene": {
+        "setup": "Contratempo — {a}: no instante de maior calor da cena, uma vareta do leque dobrável de bambu estala e quebra, enquanto a umidade abafa o couro do tambor. Se o fluxo parar, o encanto esfria na hora.",
+        "opts": [
+          {
+            "t": "Incorporar o leque partido como punho de espada e bastão em gestos teatrais cheios de naturalidade",
+            "stat": "cra",
+            "ok": "Ninguém percebe o defeito; a mímica fluida arranca suspiros de admiração pela atuação magistral.",
+            "ko": "A aba solta de papel sacode e arranca risos breves, mas você sustenta firme o trecho até o fim."
+          },
+          {
+            "t": "Manter a roda presa com canto solo sentido e ditos espirituosos enquanto o braseiro estica o couro",
+            "stat": "spe",
+            "ok": "A melodia nua e a prosa saborosa cativam a sala até o tambor voltar a soar vibrante e seco.",
+            "ko": "A conversa espicha um pouco e gera murmúrio no fundo, logo vencido assim que o couro seca."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "m": "pact",
+      "title": "Tramar versos satíricos: {a}",
+      "ladder": [
+        "roda de prosa das mulheres junto ao poço",
+        "mesa de vinho leitoso na casa de sopa",
+        "sombra onde carregadores do porto descansam",
+        "cruzamento das bancas soltas em dia de feira",
+        "terreiro de festa após prece por chuva",
+        "fogueira noturna dos trabalhadores após corveia",
+        "festa na vila após saída de mau governante",
+        "grande encontro de mascates das províncias",
+        "festa de cruzar pontes em Cheonggyecheon",
+        "avenida central da capital tomada pelo povo"
+      ],
+      "n": [1, 2, 2, 3, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "s13",
+      "m": "scene",
+      "title": "Travar duelo de canto: {a}",
+      "ladder": [
+        "colega de aprendizado sob o mesmo mestre",
+        "jovem trovador famoso da feira vizinha",
+        "cantor veterano dono das tabernas do porto",
+        "mestre andante recém-chegado de longe",
+        "rival assíduo das festas da comarca",
+        "artista de salão célebre pelos floreios",
+        "cantor montanhês orgulhoso do vozeirão",
+        "virtuoso renomado das províncias do sul",
+        "mestre da capital apoiado por casas poderosas",
+        "finalista supremo do grande certame nacional"
+      ],
+      "scene": {
+        "setup": "Disputa — {a}: dois artistas lado a lado no mesmo terreiro põem o brio em jogo num duelo vocal. Cantando antes, o adversário já arrebatou a roda com agudos vistosos.",
+        "opts": [
+          {
+            "t": "Em vez de malabarismo vocal, tocar fundo a alma com modo plangente que arranque lágrimas sinceras",
+            "stat": "cha",
+            "ok": "O público que ria enxuga as mangas molhadas e ergue ovação trovejante dando a vitória a você.",
+            "ko": "O clima pesa demais e entrega metade dos votos dos foliões animados ao lado adversário."
+          },
+          {
+            "t": "Despejar versos velozes sem fôlego perdido nem tropeço numa única sílaba",
+            "stat": "cra",
+            "ok": "Ante a dicção cristalina em ritmo de vendaval, até o rival fecha o leque e reconhece a derrota.",
+            "ko": "O ar prende uma só vez no fecho veloz, encerrando o embate num empate suado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "m": "pact",
+      "title": "Sustentar epopeia completa: {a}",
+      "ladder": [
+        "primeira banca avaliadora diante do mestre",
+        "reunião invernal no salão da aldeia",
+        "roda especial para fregueses da estalagem",
+        "encontro de verão dos apreciadores locais",
+        "sessão solene para anciãos confucianos",
+        "noitada festiva em solar de família rica",
+        "roda conjunta de oficiais e povo da província",
+        "assembleia de mestres nas terras de Jeolla",
+        "grande sarau de personalidades de Hanyang",
+        "histórica apresentação completa diante do trono"
+      ],
+      "n": [1, 1, 1, 2, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "s15",
+      "m": "scene",
+      "title": "Montar espetáculo conjunto com trupe: {a}",
+      "ladder": [
+        "tocadores de tamborim da banda rural",
+        "malabarista itinerante de girar peneira",
+        "dançarinos mascarados do porto fluvial",
+        "equilibristas de corda bamba da estrada",
+        "acrobatas saltadores da trupe Namsadang",
+        "titereiros do teatro tradicional de bonecos",
+        "elenco de música e dança da sede local",
+        "companhia unida das grandes vilas do sul",
+        "trupe principal de teatro mascarado da capital",
+        "corpo real de artes variadas para embaixadas"
+      ],
+      "scene": {
+        "setup": "Parceria — {a}: escalados para dividir o mesmo grande terreiro festivo, cada grupo quer entrar na frente e bagunça a ordem. Só um roteiro bem amarrado alegra o povo e enche os cestos de moedas.",
+        "opts": [
+          {
+            "t": "Abrir com as acrobacias vistosas deles para atrair multidão e coroar o fecho com o seu canto",
+            "stat": "tac",
+            "ok": "A progressão encaixa com perfeição, segurando cada espectador até o fim e transbordando os cestos.",
+            "ko": "O número inicial deles se alonga e empurra sua entrada para o crepúsculo, resumindo-a ao trecho central."
+          },
+          {
+            "t": "Acertar antes partilha justa das gratificações e prestigiar a autoridade do líder parceiro",
+            "stat": "biz",
+            "ok": "Com a divisão clara, todos apoiam o canto com entusiasmo e já firmam parceria para a próxima grande feira.",
+            "ko": "Surge pequena discussão na contagem final, resolvida em paz ao ceder pequena fatia da sua cota."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "m": "pact",
+      "title": "Conduzir canto de festa sazonal: {a}",
+      "ladder": [
+        "terreiro da fogueira da primeira lua cheia",
+        "colina do piquenique das flores na primavera",
+        "pátio das lanternas do oitavo dia do quarto mês",
+        "gramado da luta festiva do quinto mês",
+        "pavilhão do banho de riacho no sexto mês",
+        "roda rural de lavar enxadas no sétimo mês",
+        "pátio da dança de roda sob a lua de colheita",
+        "jardim de poesia dos crisântemos no outono",
+        "grande terreiro ritual do décimo mês",
+        "praça festiva de fim de ciclo na corte e capital"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 4, 5, 6, 8]
+    },
+    {
+      "id": "s17",
+      "m": "scene",
+      "title": "Lapidar caderno de narrativas: {a}",
+      "ladder": [
+        "três cantos curtos guardados de memória",
+        "caderno gasto copiado das falas do mestre",
+        "texto popular da Balada da Lebre",
+        "versões regionais do Canto de Heungbo",
+        "edição completa e comovente do Canto de Simcheong",
+        "manuscrito poético do Canto de Chunhyang",
+        "texto épico de batalha do Canto do Penhasco Vermelho",
+        "versão revisada para nobres e povo comum",
+        "edição matriz para casas de leitura de Hanyang",
+        "coletânea das cinco grandes obras para a posteridade"
+      ],
+      "scene": {
+        "setup": "Revisão — {a}: ao lado de um letrado culto, você decide corrigir passagens truncadas ou rústicas do texto tradicional. Para virar obra-prima, a frase deve ter primor literário e colar viva na batida do tambor.",
+        "opts": [
+          {
+            "t": "Entrelaçar versos clássicos e alusões eruditas na medida certa para encantar também os letrados",
+            "stat": "int",
+            "ok": "Graça popular e elegância se fundem tão bem que convites de salões fidalgos passam a fazer fila.",
+            "ko": "Alguns trechos ficam eruditos demais, exigindo versão mais simples para cantar nas feiras."
+          },
+          {
+            "t": "Cantar cada linha ao som do tambor para trocar palavras duras por fala viva e musical",
+            "stat": "spe",
+            "ok": "As frases ganham balanço natural em cada compasso, encantando quem ouve pela clareza imediata.",
+            "ko": "Priorizar só o sabor falado gera debate acalorado com o letrado até alinharem cada verso."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s18",
+      "m": "pact",
+      "title": "Formar discípulos no canto: {a}",
+      "ladder": [
+        "garoto do bairro de voz estridente",
+        "menino recém-entrado na casa artística",
+        "dois pupilos jovens aprendendo o compasso",
+        "discípulo mais velho iniciando cantos curtos",
+        "alunos vindos de comarcas vizinhas",
+        "jovens aprendizes das escolas de arte locais",
+        "cinco cantores moços seguidores da sua escola",
+        "vinte pupilos reunidos das províncias do sul",
+        "novos candidatos a mestre na cena da capital",
+        "grupo de discípulos-mestres pelas Oito Províncias"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "s19",
+      "m": "scene",
+      "title": "Salvar apresentação sob chuva: {a}",
+      "ladder": [
+        "beiral largo da taberna da encruzilhada",
+        "toldo das lojas de tecido na feira",
+        "alpendre do galpão da estalagem fluvial",
+        "pavilhão da zelkova no povoado baixo",
+        "galeria ampla da ala externa de solar rico",
+        "beiral da ala leste da pousada oficial",
+        "abrigo de romeiros sob o campanário do templo",
+        "pavilhão de banquetes no jardim provincial",
+        "arcada coberta das lojas reais da capital",
+        "quiosque de quatro pontas no jardim do palácio"
+      ],
+      "scene": {
+        "setup": "Imprevisto — {a}: no meio da sessão ao ar livre, um aguaceiro repentino faz o público correr para o abrigo coberto. O barulho da chuva ameaça dispersar a atenção, mas pode virar puro encanto a seu favor.",
+        "opts": [
+          {
+            "t": "Tomar o pingo do beiral como batida de tambor e puxar na hora uma cena pungente de despedida",
+            "stat": "cra",
+            "ok": "O som das gotas e a voz dolente se entrelaçam de tal modo que ninguém arreda pé nem quando estia.",
+            "ko": "A pancada engrossa e encobre ornamentos finos no fundo, levando você a mudar para voz plena."
+          },
+          {
+            "t": "Convencer os anfitriões a ampliar toldos e esteiras e servir chá quente e quitutes",
+            "stat": "biz",
+            "ok": "Abrigo seco, quitutes mornos e bom canto criam um encontro charmoso que rende farta gratificação.",
+            "ko": "Enquanto esticam mais lonas metade dos apressados vai embora, restando roda íntima até o fim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s20",
+      "m": "pact",
+      "title": "Percorrer circuito itinerante: {a}",
+      "ladder": [
+        "rota por três povoados do distrito vizinho",
+        "cinco portos de balsa ao longo do rio",
+        "caminho das feiras do interior com mascates",
+        "rota marítima pelas vilas pesqueiras do sul",
+        "jornada pelas comarcas artísticas de Jeolla",
+        "estrada postal de Chungcheong e Gyeonggi",
+        "sedes provinciais e grandes feiras de Yeongnam",
+        "circuito mercantil de Pyongyang até Uiju",
+        "grandes praças e paisagens das Oito Províncias",
+        "grande rota de Hanyang até a ponta sul do reino"
+      ],
+      "n": [1, 2, 2, 3, 4, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "s21",
+      "m": "scene",
+      "title": "Escolher trecho sob medida para o público: {a}",
+      "ladder": [
+        "lavradores descansando após o plantio do arroz",
+        "marujos rudes bebendo antes de zarpar",
+        "roda emotiva de mulheres da vizinhança",
+        "letrados confucianos ciosos da compostura",
+        "grandes mercadores calejados das estalagens",
+        "senhoras e donzelas atrás das cortinas internas",
+        "oficiais de quartel apreciadores de bravura",
+        "eruditos da capital versados em clássicos",
+        "banquete diplomático que pede graça e decoro",
+        "audiência régia com o rei e altos ministros"
+      ],
+      "scene": {
+        "setup": "Olhar atento — {a}: os ouvintes reunidos hoje têm gosto e exigência muito próprios. Escolher passagem inadequada só renderá bocejos ou olhares frios de reprovação.",
+        "opts": [
+          {
+            "t": "Pesar a condição dos presentes e o motivo do encontro para cravar o trecho de maior empatia",
+            "stat": "int",
+            "ok": "Logo no primeiro verso batem no joelho sentindo a história feita para eles, consagrando a festa.",
+            "ko": "Prezar demais a etiqueta leva a trechos comedidos demais, achados mornos na conversa final."
+          },
+          {
+            "t": "Sondar rostos e reações com um canto curto inicial e ajustar na hora a ordem da obra principal",
+            "stat": "tac",
+            "ok": "Vendo o riso estourar na primeira graça, você vira para o repertório cômico e arranca gargalhadas gerais.",
+            "ko": "Mudar a ordem observando a sala quebra de leve o ritmo, logo compensado pelo final vibrante."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s22",
+      "m": "pact",
+      "title": "Entoar canto de acolhida solene: {a}",
+      "ladder": [
+        "festa nupcial recebendo parentes de fora",
+        "retorno triunfal de aprovado no exame real",
+        "recepção de visita de chefe de grande companhia",
+        "ceia fraterna entre magistrados vizinhos",
+        "encontro popular após visita do inspetor real",
+        "boas-vindas ao novo governador na pousada oficial",
+        "banquete para enviados mercantis de Waegwan",
+        "grande festa de despedida da missão naval",
+        "ceia oficial de Estado para embaixada estrangeira",
+        "banquete régio de recepção a hóspedes de Estado"
+      ],
+      "n": [1, 1, 2, 2, 3, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "s23",
+      "m": "scene",
+      "title": "Conquistar ponto disputado de canto: {a}",
+      "ladder": [
+        "valentão cobrador de ponto na rua da feira",
+        "vendedores de puxa donos da esquina do cais",
+        "trovador nativo orgulhoso da feira local",
+        "zelador do pátio frontal da estalagem do porto",
+        "chefe dos mascates que manda no grande mercado",
+        "líder de rua que monopoliza a frente do portão",
+        "grupo de boêmios que dita a rua das casas de arte",
+        "mestre de guilda dono da praça de espetáculos",
+        "trupe veterana da encruzilhada de Jongno",
+        "diretor rigoroso que escala a ordem dos mestres"
+      ],
+      "scene": {
+        "setup": "Barreira — {a}: ao abrir sua esteira no ponto de maior movimento, barram sua frente tratando-o como forasteiro intruso. Sem vencer esse muro, não há como firmar roda digna.",
+        "opts": [
+          {
+            "t": "Mostrar que multidão reunida aumenta a venda de todos ao redor e propor partilha justa de ganhos",
+            "stat": "biz",
+            "ok": "Seduzido pelo ganho mútuo, desfaz a carranca na hora e cede pessoalmente o centro da praça.",
+            "ko": "A taxa de chão sai mais salgada que o previsto, mas abre entrada segura na nova feira."
+          },
+          {
+            "t": "Em vez de discutir, soltar uma amostra vibrante de canto que faça a multidão parar no ato",
+            "stat": "cha",
+            "ok": "Mais de cem pessoas cercam a esteira aplaudindo num instante, fazendo o opositor recuar sem fala.",
+            "ko": "O público junta rápido, mas ainda empurram você de mau humor para um canto estreito."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s24",
+      "m": "pact",
+      "title": "Celebrar rito propício do calendário: {a}",
+      "ladder": [
+        "pisada ritual de ano-novo pelas casas da vila",
+        "votos de boa sorte no início da primavera",
+        "oferenda de pesca farta nos barcos do porto",
+        "prece de fartura na várzea antes do plantio",
+        "ritual de prosperidade da guilda da feira",
+        "assembleia da aldeia em gratidão pela colheita",
+        "banquete de solstício contra maus agouros",
+        "festa de bom augúrio no quartel da fortaleza",
+        "abertura ritual de ano-novo nas lojas da capital",
+        "banquete do paço rogando paz e fartura no reino"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 5, 6, 8]
+    },
+    {
+      "id": "s25",
+      "m": "scene",
+      "title": "Preparar leque de bambu e tambor: {a}",
+      "ladder": [
+        "primeira apresentação solo na rua da feira",
+        "noitada convidada na estalagem da serra",
+        "grande festa comunitária da colheita",
+        "festim de pesca farta promovido por armador",
+        "convite de sessenta anos de notável local",
+        "sarau dos letrados da escola e academia",
+        "mostra de mestres do sul na sede provincial",
+        "certame vocal das províncias em Gwanghallu",
+        "encontro de mestres em solar de Hanyang",
+        "grande certame de Jeonju e consagração real"
+      ],
+      "scene": {
+        "setup": "Preparo — {a}: para o cantor, o leque dobrável de bambu é espada e flor, e o tambor é o coração. Antes do grande dia, é preciso adquirir ou amaciar pelas próprias mãos um conjunto feito à sua medida.",
+        "opts": [
+          {
+            "t": "Conferir a elasticidade das varetas de bambu e a grossura do couro para amaciar tudo à própria mão",
+            "stat": "cra",
+            "ok": "O estalo vivo do leque ao abrir e o grave fundo do tambor elevam visivelmente o porte da cena.",
+            "ko": "O couro novo ainda duro deixa os dedos ardendo na abertura, mas logo assenta um som encorpado."
+          },
+          {
+            "t": "Visitar mestres de leques e tambores prometendo divulgar o nome da oficina a cada apresentação",
+            "stat": "biz",
+            "ok": "Dizendo que mão de grande cantor é a melhor vitrine, o artesão entrega peças especiais a preço amigo.",
+            "ko": "O orgulho do mestre não permite desconto, mas cada moeda vale a obra-prima recebida."
+          }
+        ]
+      }
+    }
+  ]
+}

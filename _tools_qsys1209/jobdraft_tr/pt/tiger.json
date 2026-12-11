@@ -1,0 +1,808 @@
+{
+  "job": "tiger",
+  "name": "Caçador de Tigres",
+  "chapters": [
+    "Batedor Novato da Serra",
+    "Atirador Aprendiz de Mecha",
+    "Rastreador de Pegadas na Serra",
+    "Sentinela da Paliçada Serrana",
+    "Guarda de Tigres na Estrada Postal",
+    "Atirador Serrano da Guarnição",
+    "Chefe de Fogo em Expedição Serrana",
+    "Subjugante Provincial do Grande Tigre",
+    "Capitão da Vanguarda Caça-Tigres Real",
+    "Comandante Real das Oito Províncias"
+  ],
+  "templates": [
+    {
+      "id": "ti01",
+      "m": "scene",
+      "title": "Impermeabilizar e revisar {a}",
+      "ladder": [
+        "um mosquete leve herdado e gasto",
+        "uma carabina de treino de cano curto",
+        "um arcabuz de infantaria em ferro forjado",
+        "um mosquete longo serrano de mira limada",
+        "uma espingarda de caça com coronha de zelkova",
+        "um arcabuz laqueado à prova de intempéries",
+        "uma arma de mil passos da Armaria Real",
+        "um mosquete do grande tigre com prata embutida",
+        "uma arma sob medida de comandante do Acampamento Real",
+        "um arcabuz-mestre gravado concedido pelo Rei"
+      ],
+      "scene": {
+        "setup": "Antes de entrar num desfiladeiro de neblina densa, cada parte de {a} exige inspeção rigorosa. Se a umidade infiltrar a caçoleta, uma falha de disparo no instante decisivo põe a vida em risco.",
+        "opts": [
+          {
+            "t": "Enrolar a caçoleta em papel oleado encerado e secar bem o cordão de mecha antes de atá-lo",
+            "stat": "cra",
+            "ok": "Mesmo sob garoa fina, a brasa segue viva e brilhante, pronta para disparar a qualquer instante.",
+            "ko": "O papel oleado grosso demais travou a tampa da caçoleta, exigindo refazer a volta às pressas."
+          },
+          {
+            "t": "Ler as correntes de vento e a umidade do vale para ajustar a mistura da pólvora de escorva",
+            "stat": "int",
+            "ok": "Uma carga ideal de escorva inflama sem hesitar mesmo no ar úmido e frio da montanha.",
+            "ko": "Economizar nos grãos de escorva gerou faísca fraca, forçando novo preenchimento da caçoleta."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti02",
+      "m": "hunt",
+      "title": "Rastrear feras rondando {a}",
+      "ladder": [
+        "a encosta de castanheiras da vila baixa",
+        "a colina oposta de capim-prateado",
+        "a crista de pinheiros atrás da carvoaria",
+        "uma passagem íngreme usada por erveiros",
+        "uma garganta rochosa acima das ruínas do templo",
+        "um cume acidentado cruzado por mascates",
+        "um cânion enevoado sob a torre de sinal",
+        "penhascos escarpados na divisa do condado",
+        "um planalto nevado na cordilheira Baekdu",
+        "picos proibidos atrás dos túmulos reais"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti03",
+      "m": "scene",
+      "title": "Avaliar o porte da fera examinando {a}",
+      "ladder": [
+        "pegadas rasas impressas na lama",
+        "rastros de patas sobre folhas com geada",
+        "sulcos de garras riscados na casca de pinheiro",
+        "marcas de passada no banco de areia do riacho",
+        "uma trilha pesada entre arbustos quebrados",
+        "arranhões de salto raspados na pedra musgosa",
+        "sulcos de cinco dedos nítidos na neve noturna",
+        "cortes territoriais talhados no alto de um tronco antigo",
+        "enormes pegadas trincando o gelo do rio",
+        "cascalho de penhasco solto pelo senhor da serra"
+      ],
+      "scene": {
+        "setup": "Ajoelhar-se na orla da mata alinha os olhos com {a}. Ler a fundura e o espaçamento das marcas revela o peso e o rumo da presa como linhas na palma da mão.",
+        "opts": [
+          {
+            "t": "Comparar a fundura e o equilíbrio dos lados para deduzir com calma o peso e o estado das patas",
+            "stat": "int",
+            "ok": "Notar que o felino veterano poupa a pata traseira esquerda define o ritmo da caça e o ponto de emboscada.",
+            "ko": "Uma pedra oculta sob folhas secas distorceu a leitura de fundura, subestimando o porte real."
+          },
+          {
+            "t": "Captar o rastro de odor na brisa e o capim dobrado para apontar onde a fera se esconde agora",
+            "stat": "tac",
+            "ok": "Detectar sinais ainda mornos rumo aos penhascos do norte garante uma vantagem decisiva.",
+            "ko": "Rajadas no desfiladeiro embaraçaram o capim para todo lado, dificultando a leitura do rumo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti04",
+      "m": "hunt",
+      "title": "Repelir ataques de tigre que ameaçam {a}",
+      "ladder": [
+        "uma choupana de barro isolada no sopé",
+        "uma casa rural com portão de ramos no riacho",
+        "uma choça na roça de batatas da coivara",
+        "uma estrebaria de posto no alto da serra",
+        "uma estalagem de carros de boi na entrada da feira",
+        "o pátio dos fundos da cozinha de um templo serrano",
+        "a cerca do curral de cavalos do rancho estatal",
+        "o pátio de vigia noturna de uma estação postal",
+        "o acesso ao celeiro da fortaleza serrana",
+        "o muro externo da cozinha de um palácio real"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "ti05",
+      "m": "scene",
+      "title": "Comandar uma linha de batedores com {a}",
+      "ladder": [
+        "cinco jovens da aldeia com gongos de latão",
+        "um grupo de lavradores de coivara com tochas",
+        "homens robustos da taverna serrana com baquetas",
+        "um bando de lenhadores batendo matracas de madeira",
+        "uma milícia local empunhando lanças afiadas",
+        "aldeões veteranos da serra habituados a agir juntos",
+        "um destacamento de guardas do posto do condado",
+        "soldados de infantaria marchando ao som de tambores",
+        "rastreadores de elite experientes das províncias do sul",
+        "uma coluna conjunta disciplinada de guardas reais"
+      ],
+      "scene": {
+        "setup": "Posicionar {a} nas duas alas da crista deixa todos à espera do sinal inicial. Se o medo abrir uma só brecha na linha, a fera enfurecida romperá bem por ali.",
+        "opts": [
+          {
+            "t": "Firmar os nervos trêmulos com um brado potente para manter o cerco fechado dos dois lados",
+            "stat": "cha",
+            "ok": "Os olhares hesitantes ficam firmes pela linha enquanto o cerco se fecha sem nenhuma brecha.",
+            "ko": "Um rugido fundo do mato faz dois flanqueadores hesitarem, exigindo corrida para fechar a brecha."
+          },
+          {
+            "t": "Alternar sinais de som e tochas entre alto e baixo para funilar a fuga por um único desfiladeiro",
+            "stat": "tac",
+            "ok": "Empurrada pelo clarão e pelo metal retinindo, a fera entra direto no estreito onde esperam os atiradores.",
+            "ko": "Ecos do vale antecipam o gongo distante, deixando a presa escapar por um atalho lateral."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti06",
+      "m": "hunt",
+      "title": "Armar emboscada de caça vigiando {a}",
+      "ladder": [
+        "uma travessia de pedras sobre um riacho",
+        "uma vereda estreita tomada por cipós de araruta",
+        "uma fenda ventosa entre penedos gêmeos",
+        "uma clareira de nascente onde a caça bebe",
+        "uma colina de zelkovas com vista para campos de trigo-sarraceno",
+        "uma ladeira de cascalho rumo à balsa",
+        "uma curva de Daegwallyeong usada por estafetas",
+        "um atalho ao lado da passagem de Joryeong",
+        "o desfiladeiro de vigia norte em Cheollyeong",
+        "a área externa da poterna oculta de Bukhansanseong"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti07",
+      "m": "scene",
+      "title": "Verificar {a} e fincar estacas de corda de aviso",
+      "ladder": [
+        "uma cerca de laço de arbustos no início da trilha",
+        "uma armadilha rasa de toras junto à trilha de ervas",
+        "uma armadilha pesada de pedra atrás do curral",
+        "um fosso coberto de folhas fora de um atalho",
+        "uma armação de fio único na boca do desfiladeiro",
+        "uma paliçada de espinhos escorada sob um barranco",
+        "uma jaula de grade dupla num desvio da passagem",
+        "um cercado de toras pesadas perto da torre de sinal",
+        "uma viga com pontas de ferro diante do forte de pedra",
+        "um recinto triplo de captura na divisa dos picos proibidos"
+      ],
+      "scene": {
+        "setup": "Após a chuva e o vento, escoras e fios de disparo em torno de {a} exigem ajuste cuidadoso. Estacas de aviso bem visíveis devem ficar firmes por perto para que aldeões colhendo ervas não pisem em falso.",
+        "opts": [
+          {
+            "t": "Apertar cunhas frouxas e nós de corda com firmeza para evitar folgas ou disparos falsos",
+            "stat": "cra",
+            "ok": "A viga superior pesada trava no lugar com precisão, pronta para cair só sobre caça grande.",
+            "ko": "A corda encharcada cedeu, deixando as palmas ardendo após desatar e apertar os nós duas vezes."
+          },
+          {
+            "t": "Anunciar as áreas de risco nas salas comuns e portões da feira para afastar os passantes",
+            "stat": "spe",
+            "ok": "Dos anciãos às crianças, todos decoram quais grotas evitar, afastando o temor de acidentes.",
+            "ko": "Um erveiro distraído ainda se aproxima, exigindo um silvo agudo de apito para recuar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti08",
+      "m": "hunt",
+      "title": "Patrulhar trilhas noturnas rondando {a}",
+      "ladder": [
+        "o acesso à colina dos fundos sob lua crescente",
+        "vielas escuras de muros de pedra da aldeia baixa",
+        "o perímetro geado de um pomar de jujubas",
+        "matas de névoa fluvial atrás do desembarcadouro",
+        "uma clareira de olmos onde acampam salineiros",
+        "a estrada dos fundos da pousada do magistrado",
+        "uma crista costeira acima do porto de barcaças",
+        "um trecho da estrada postal usado por mensageiros",
+        "matas externas além da muralha do forte fronteiriço",
+        "uma crista externa protegendo o acampamento real"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "ti09",
+      "m": "scene",
+      "title": "Treinar sinais de apito de junco com {a}",
+      "ladder": [
+        "um filhote amarelo de orelhas em pé",
+        "um sabujo serrano rajado e veloz",
+        "uma cadela negra rastreadora de faro agudo",
+        "um cão líder macho de latido grave",
+        "um cão Pungsan branco veloz na neve",
+        "uma dupla de irmãos sabujos sincronizados",
+        "um veterano líder de matilha caçador de javalis",
+        "uma matilha destemida que não recua diante de grandes felinos",
+        "uma tropa de elite com cinco cães dos picos nevados do norte",
+        "a melhor matilha do reino escolhida para a caçada real"
+      ],
+      "scene": {
+        "setup": "Segurando a coleira de {a}, o treino foca em parar e cercar a presa ao som de um apito de osso. Avançar às cegas traz ferimentos graves, portanto latir em círculo medido para travar as patas é vital.",
+        "opts": [
+          {
+            "t": "Coçar as nucas e repartir tiras de carne seca até um só olhar bastar para obediência total",
+            "stat": "cha",
+            "ok": "Um sinal de mão faz o grupo todo se deitar antes de se espalhar como flechas em plena sintonia.",
+            "ko": "O cheiro da carne seca rouba toda a atenção e transforma o treino em comédia de rabos abanando."
+          },
+          {
+            "t": "Repetir toques curtos e longos de apito até os cercos laterais e recuos saírem por reflexo",
+            "stat": "tac",
+            "ok": "Mesmo fora de vista na mata densa, apenas o som do apito fecha as rotas de fuga com precisão.",
+            "ko": "Rajadas de vento abafam um toque curto, exigindo um grito firme para conter um cão apressado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti10",
+      "m": "hunt",
+      "title": "Vasculhar tocas ocultas de feras em {a}",
+      "ladder": [
+        "um buraco de terra coberto por espinheiros",
+        "as raízes erguidas de uma árvore antiga caída",
+        "uma gruta baixa agitada por morcegos",
+        "uma fenda com musgo na encosta pedregosa",
+        "uma toca em meia-lua no penhasco com cipós",
+        "uma caverna escura de pedra atrás da cascata",
+        "um túnel desabado em uma mina abandonada",
+        "uma gruta calcária de estalactites nas nuvens",
+        "uma fenda gelada no alto dos picos nevados",
+        "o lendário covil do tigre-rei no grande pico"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "ti11",
+      "m": "scene",
+      "title": "Oferecer rito ao espírito da montanha diante de {a}",
+      "ladder": [
+        "o altar de pedras na entrada da aldeia",
+        "um pequeno altar sob uma árvore antiga de três galhos",
+        "um rochedo de preces junto a uma nascente limpa",
+        "uma árvore sagrada no alto do passo com panos de cinco cores",
+        "uma ermida espiritual iluminada por velas ao pé do penhasco",
+        "um altar celeste no pico roçado pelas nuvens",
+        "um santuário oculto de caçadores venerado há gerações",
+        "um famoso altar serrano reverenciado pelo magistrado",
+        "o santuário superior de um dos Cinco Picos Sagrados",
+        "o altar estatal das serras e rios pela paz do reino"
+      ],
+      "scene": {
+        "setup": "Antes de subir aos picos, água fria de nascente purifica corpo e mente enquanto água pura e bolo de arroz repousam sobre {a}. Jurar evitar matança vã e aliviar apenas o temor do povo une os caçadores em um só coração.",
+        "opts": [
+          {
+            "t": "Entoar a prece ritual em voz baixa e solene para conter conversas vãs e firmar a lei da serra",
+            "stat": "spe",
+            "ok": "Até jovens inquietos baixam a cabeça em respeito, jurando cumprir a rígida disciplina da serra.",
+            "ko": "Lábios gelados tropeçam em um verso clássico no frio, quebrando por instantes a solenidade."
+          },
+          {
+            "t": "Observar a fumaça do incenso e as nuvens para prever o tempo sobre a crista de destino",
+            "stat": "int",
+            "ok": "Sinais de temporal a noroeste levam o grupo a escolher antes uma crista segura de desvio.",
+            "ko": "A fumaça em redemoinhos se dispersa sem rumo, exigindo o dobro de vigias nos desfiladeiros."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti12",
+      "m": "hunt",
+      "title": "Fechar o cerco na trilha de neve por {a}",
+      "ladder": [
+        "sulcos de cevada polvilhados de granizo",
+        "uma colina de carvalhos sob a primeira neve",
+        "a margem de um riacho serrano com gelo fino",
+        "um bosque de bétulas coberto de neve espessa",
+        "um passo de pinheiros açoitado por nevasca",
+        "um desvio na escarpa repleto de pingentes de gelo",
+        "uma bacia no planalto coberta de neve",
+        "uma crista nevada de Taebaek sob vento cortante",
+        "um mar de florestas no Planalto de Kaema murado de gelo",
+        "matas de neve eterna no Monte Baekdu"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti13",
+      "m": "scene",
+      "title": "Reforçar cercas contra tigres ao redor de {a}",
+      "ladder": [
+        "um quintal isolado de sapé no sopé da serra",
+        "uma cabana de cabreiro na encosta",
+        "um estábulo comunal com dez bois amarrados",
+        "uma aldeia serrana de vinte casas de roça",
+        "uma vila de pouso para mulas de mascates",
+        "uma estalagem no passo para carregadores de sal",
+        "um pasto estatal de criação de cavalos de guerra",
+        "um grande posto de troca de cavalos de correio",
+        "uma aldeia celeiro nos limites de uma fortaleza serrana",
+        "um povoado guardião das tumbas reais"
+      ],
+      "scene": {
+        "setup": "Percorrer o perímetro com os moradores insones de {a} revela pontos frágeis expostos aos rugidos noturnos. Remendar cantos frouxos do muro e estender sinos de latão alerta a vigia cedo para repelir ataques na calada.",
+        "opts": [
+          {
+            "t": "Entrelaçar espinhos de laranjeira-brava no alto dos muros e prender cordas com sinos de latão ao toque",
+            "stat": "cra",
+            "ok": "Firme nas rajadas da serra mas claro ao menor roçar, um confiável fio de alarme fica pronto.",
+            "ko": "Esticar demais a corda faz os sinos tilintarem com a brisa noturna até serem afrouxados no ponto certo."
+          },
+          {
+            "t": "Dividir de forma justa lenha e mão de obra entre as casas para guarnecer os postos de vigia em turnos",
+            "stat": "biz",
+            "ok": "Uma escala sem queixas e pilhas de lenha mantêm o fogo protetor aceso ao redor da cerca toda a noite.",
+            "ko": "Discussões sobre qual casa assume o primeiro turno da noite exigem longa mediação até o acordo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti14",
+      "m": "hunt",
+      "title": "Expulsar predadores ameaçadores de {a}",
+      "ladder": [
+        "um bosque de carvalhos com armações de lenhadores",
+        "uma encosta onde aldeãs colhem ervas silvestres",
+        "os fundos de um terreiro de forno de barro",
+        "um pinheiral-vermelho rico em cogumelos",
+        "um abrigo de casca dos colhedores de ginseng",
+        "um acampamento madeireiro no alto rio",
+        "uma forja serrana de fundição de ferro",
+        "um terreiro estatal de secagem de ervas de tributo",
+        "um posto florestal que vigia os pinheiros reais",
+        "um recinto sagrado de pico que guarda o santuário real"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti15",
+      "m": "scene",
+      "title": "Praticar mira firme sobre {a}",
+      "ladder": [
+        "uma colina gramada e úmida atrás do campo",
+        "um banco de cascalho ventoso à beira do rio",
+        "uma encosta íngreme de saibro solto",
+        "uma grande rocha escorregadia de musgo no vale",
+        "uma crista afiada varrida por ventania",
+        "uma pinguela oscilante de tronco único",
+        "uma saliência sombria coberta de gelo fino",
+        "uma clareira a meia encosta castigada por aguaceiros",
+        "a ponta de um rochedo envolto em nuvens no alto pico",
+        "um precipício batido pela nevasca sobre um abismo"
+      ],
+      "scene": {
+        "setup": "Quando a vida depende de um único disparo de arcabuz, o piso irregular não pode desviar o cano. Firmando ambos os pés sobre {a}, a respiração cessa diante de uma pinha pendurada como alvo ao longe.",
+        "opts": [
+          {
+            "t": "Baixar o centro de gravidade nos quadris e coxas para manter postura imóvel contra o recuo feroz",
+            "stat": "str",
+            "ok": "Mesmo após o estrondo, o corpo não cede um centímetro e o tiro atravessa o centro da pinha.",
+            "ko": "Um leve deslize da sola joga o recuo para um ombro, raspando um galho ao lado do alvo."
+          },
+          {
+            "t": "Alinhar a alça de mira ao alvo distante no meio da expiração e puxar o gatilho com suavidade",
+            "stat": "cra",
+            "ok": "Respiração e disparo se unem em um só gesto, cravando um acerto certeiro contra o vento.",
+            "ko": "Prender o fôlego tempo demais turva a vista no instante decisivo e deixa escapar o tiro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti16",
+      "m": "hunt",
+      "title": "Conter feras saqueadoras incluindo {a}",
+      "ladder": [
+        "um gato-leopardo jovem rondando galinheiros",
+        "um cão-selvagem faminto espreitando cercados",
+        "um leopardo malhado assustando cabras presas",
+        "um tigre jovem astuto despistando cães de caça",
+        "um tigre serrano caolho que evita armadilhas",
+        "um tigre de listras grossas bloqueando trilhas de carroça",
+        "um grande tigre veterano que frustrou vários atiradores",
+        "um tigre gigante dourado cruzando três condados",
+        "um tigre espiritual de sobrancelhas brancas chamado Senhor dos Picos",
+        "o lendário tigre-rei procurado nas oito províncias"
+      ],
+      "n": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "ti17",
+      "m": "scene",
+      "title": "Superar um confronto tenso frente a frente em {a}",
+      "ladder": [
+        "uma curva estreita em um bambuzal enevoado",
+        "um campo abandonado com capim mais alto que um homem",
+        "a margem oposta de uma corredeira estrondosa",
+        "sombras de abetos privadas da luz do luar",
+        "uma trilha estreita contornando o canto do penhasco",
+        "uma carvoaria vazia usada como abrigo da tempestade",
+        "o alto de um passo noturno onde a tocha se apagou",
+        "uma garganta nevada marcada por avalanches",
+        "uma trilha enfumaçada na borda de um incêndio",
+        "uma mata primitiva sem vento imersa em silêncio absoluto"
+      ],
+      "scene": {
+        "setup": "Antes mesmo de a brasa tocar o pavio, olhos dourados e gélidos se fixam à frente em {a}. Dar as costas atrai o bote imediato, então até o som do coração deve se ocultar sob nervos inabaláveis.",
+        "opts": [
+          {
+            "t": "Fincar os pés na terra, apontar a lança curta e quebrar o ímpeto da fera com um olhar firme",
+            "stat": "str",
+            "ok": "Desconfiado do aço e da postura resoluta, o grande felino rosna baixo antes de sumir entre as árvores.",
+            "ko": "As panturrilhas travam e o suor frio desce pela espinha, mas manter a posição evita a investida fatal."
+          },
+          {
+            "t": "Manter contato visual recuando meio passo a favor do vento para ganhar espaço e soprar a brasa do pavio",
+            "stat": "tac",
+            "ok": "Ganhar abrigo de pedra às costas enquanto aviva a brasa convence a fera a desaparecer.",
+            "ko": "Um galho seco estala sob o calcanhar e faz a fera se retrair tensa por um segundo de parar o fôlego."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti18",
+      "m": "hunt",
+      "title": "Conduzir caçada conjunta de cerco por {a}",
+      "ladder": [
+        "colinas fronteiriças divididas entre duas aldeias",
+        "um passo com altar onde três trilhas serranas se cruzam",
+        "uma antiga planície de pasto tomada por capim alto",
+        "uma confluência de águas que une cinco gargantas",
+        "uma crista ao sul reunindo esquadrões de arcabuzeiros",
+        "uma floresta fechada entre dois condados vizinhos",
+        "uma bacia vulcânica reforçada por tropas da guarnição",
+        "uma cordilheira interior mobilizada por caçadores provinciais",
+        "picos árduos de Gyeonggi com a elite dos Cinco Comandos",
+        "coutada real conduzida pelo Corpo de Caça ao Tigre da Guarda"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "ti19",
+      "m": "scene",
+      "title": "Acertar recompensas e partilhas por {a}",
+      "ladder": [
+        "um pequeno vale de auxílio redigido por um escrivão local",
+        "três rolos de algodão dispostos pelo escrivão penal da comarca",
+        "cinco sacas de arroz oficial entregues pelo almoxarife",
+        "uma recompensa de fronteira disputada por dois condados",
+        "um registro de méritos por peles inspecionado pelo oficial",
+        "uma bolsa de gratidão reunida por notáveis locais",
+        "um alvará de mérito de primeira classe da sede provincial",
+        "vinte fardos de pano e prata enviados pelo quartel-general",
+        "um soldo por mérito na caça pago pelo Ministério dos Tributos",
+        "um édito real de promoção e prata concedidos na corte"
+      ],
+      "scene": {
+        "setup": "De volta de uma expedição árdua, é hora de fechar as contas sobre {a}. Trapaças de escrivães não devem cortar o mérito suado, mas cada camarada castigado pelo frio merece uma parte justa sem ressentimentos.",
+        "opts": [
+          {
+            "t": "Citar artigo por artigo as faixas de prêmio do Código de Estado para barrar descontos indevidos",
+            "stat": "biz",
+            "ok": "Diante de tal domínio das leis, o escrivão entrega as medidas exatas de grãos e tecidos sem reclamar.",
+            "ko": "A implicância com um carimbo borrado obriga a uma viagem extra para buscar outro recibo de testemunha."
+          },
+          {
+            "t": "Ceder parte da própria cota primeiro aos exploradores e batedores que seguraram as passagens mais letais",
+            "stat": "cha",
+            "ok": "Comovidos, os camaradas erguem as tigelas bem alto, jurando seguir até qualquer pico na próxima jornada.",
+            "ko": "A mão aberta deixa moedas na bolsa apenas para pólvora nova, arrancando um sorriso irônico."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti20",
+      "m": "hunt",
+      "title": "Explorar rotas de escolta à frente de {a}",
+      "ladder": [
+        "uma fila de carregadores aldeões rumo ao mercado",
+        "um cortejo de liteira nupcial cruzando a crista",
+        "um comboio de carros de boi com grãos de tributo",
+        "um grupo de letrados rumo a Hanyang para exames",
+        "uma escolta de tributos levando rami fino",
+        "o cortejo de chegada de um novo magistrado",
+        "uma caravana levando tecido militar até a fronteira",
+        "a comitiva de inspeção do governador provincial",
+        "um séquito de recepção para enviados estrangeiros",
+        "uma vanguarda real rumo ao Palácio de Onyang"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti21",
+      "m": "scene",
+      "title": "Guiar {a} em segurança montanha abaixo",
+      "ladder": [
+        "um jovem da aldeia agarrado ao alto de um pinheiro",
+        "uma mãe e a filha encolhidas no penhasco com raízes",
+        "um velho carvoeiro escondido nas vigas da cabana",
+        "um jovem buscador de ginseng preso numa fenda",
+        "irmãos mascates empoleirados acima das cargas caídas",
+        "jovens noviços perdidos tremendo fora da trilha",
+        "lenhadores com o pé torcido trancados numa gruta",
+        "mensageiros dispersos na neblina densa da crista",
+        "agrimensores da comarca presos na neve da encosta",
+        "ajudantes do enviado isolados após um deslizamento"
+      ],
+      "scene": {
+        "setup": "Paralisados pelos rugidos ecoantes, os isolados, como {a}, não ousam sair do abrigo. Com rastros da fera ainda se movendo na mata abaixo, é preciso afugentar a ameaça antes de acalmar os ânimos para a descida.",
+        "opts": [
+          {
+            "t": "Disparar pólvora seca para o alto e soprar fumaça de enxofre ao vento para a fera recuar sozinha",
+            "stat": "tac",
+            "ok": "O estrondo e a fumaça acre fazem a fera saltar para uma crista distante, abrindo o caminho de volta.",
+            "ko": "Assustados com o tiro, os sobreviventes gritam alto e exigem gestos frenéticos para se calarem."
+          },
+          {
+            "t": "Falar com voz calma e firme e distribuir água morna de gengibre para aquecer as pernas geladas",
+            "stat": "spe",
+            "ok": "A cor volta aos rostos pálidos enquanto todos se apoiam em cajados e descem em fila ordenada.",
+            "ko": "Um viajante sem forças pelo pânico desaba trêmulo, exigindo revezamento nas costas pela trilha."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti22",
+      "m": "hunt",
+      "title": "Reconhecer as muralhas externas de {a}",
+      "ladder": [
+        "muros de terra em ruínas de um antigo forte",
+        "um pequeno reduto de pedras empilhadas",
+        "um forte de pedra atrás da sede da comarca",
+        "a Cidadela de Doksan acima da curva do rio",
+        "Sangdangsanseong guardando a encruzilhada sul",
+        "Geumjeongsanseong erguida em escarpas íngremes",
+        "Joryeongsanseong entre nuvens no passo íngreme",
+        "Namhansanseong protegendo o acesso sul da capital",
+        "Munsusanseong defendendo o estreito de Ganghwa",
+        "a grande cidadela de retaguarda da corte real"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti23",
+      "m": "scene",
+      "title": "Fundir e refinar {a} à mão",
+      "ladder": [
+        "vinte pequenas esferas de chumbo para treino",
+        "um punhado de chumbo grosso para mata fechada",
+        "balas seladas com cera para marchas sob chuva",
+        "projéteis esféricos de chumbo que cortam o vento",
+        "esferas com liga de estanho para couro espesso",
+        "pólvora negra pesada com precisão para longo alcance",
+        "pólvora de escorva fina e pura para inverno rigoroso",
+        "um cofre com cem cargas para campanhas conjuntas",
+        "balas pesadas com núcleo de ferro para grandes tigres",
+        "munição suprema real para a revista de caça do Rei"
+      ],
+      "scene": {
+        "setup": "Abanar o carvão no braseiro concentra toda a atenção no preparo de {a}. Até uma mínima bolha de ar presa no metal fundido desvia o voo no ar e desperdiça um tiro fugaz.",
+        "opts": [
+          {
+            "t": "Manter o molde de ferro em calor uniforme para fundir esferas lisas e sem rebarbas",
+            "stat": "cra",
+            "ok": "Fileiras de balas lisas como contas saem com peso idêntico, como aferidas na balança.",
+            "ko": "Despejar a primeira concha antes de aquecer o molde deixa marcas ásperas e exige refundir tudo."
+          },
+          {
+            "t": "Peneirar carvão de carvalho, salitre e enxofre em seda fina para acertar a mistura com exatidão",
+            "stat": "int",
+            "ok": "Pouca fumaça e impulso feroz formam uma pólvora limpa que mantém trajetórias retas a longa distância.",
+            "ko": "Segurar um espirro súbito na peneira deixa o rosto corado, mas salva por pouco o pó fino."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti24",
+      "m": "hunt",
+      "title": "Concluir a operação de captura sobre {a}",
+      "ladder": [
+        "o apelo urgente de um chefe aldeão contra uma fera noturna",
+        "o aviso do mestre da posta sobre um felino ladrão de cavalos",
+        "o pedido da guilda de erveiros para limpar trilhas de coleta",
+        "a súplica de um abade da serra para proteger peregrinos",
+        "o mandado afixado pelo magistrado para socorro público",
+        "o despacho do inspetor postal para reabrir rotas",
+        "a ordem de subjugação da guarnição do governador",
+        "o decreto regional de varredura do comandante militar",
+        "a ordem de pacificação das oito províncias do Conselho",
+        "um édito real especial baixado pelo próprio Rei"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti25",
+      "m": "scene",
+      "title": "Transmitir saberes da serra e trilhas de caça a {a}",
+      "ladder": [
+        "um rapaz desalinhado da serra com sua primeira arma",
+        "um novato inexperiente da aldeia vizinha",
+        "dois jovens atendentes tímidos do posto",
+        "um aprendiz de olhar atento da cabana de caça",
+        "um atirador errante recém-chegado de longe",
+        "um novo esquadrão de atiradores enviado pela comarca",
+        "um oficial da guarnição aprendendo escalada em rocha",
+        "recrutas de elite escolhidos pelas províncias do sul",
+        "aprovados militares rumo às provas dos Caçadores Reais",
+        "futuros capitães para as caçadas das oito províncias"
+      ],
+      "scene": {
+        "setup": "Vigiar cristas escarpadas nunca pode depender de um só caçador, por isso um mapa de areia toma forma diante de {a}. Ensinar os desvios dos ventos nos desfiladeiros e o respeito à ordem da montanha forja verdadeiros rastreadores.",
+        "opts": [
+          {
+            "t": "Entrelaçar trilhas de nascentes e rotas de tigres em relatos vívidos fáceis de memorizar",
+            "stat": "spe",
+            "ok": "Os novatos assentem e logo apontam por conta própria túneis de vento traiçoeiros e rochas seguras para emboscada.",
+            "ko": "Empolgar-se com velhas histórias de caça atrasa as lições vitais sobre rotas de fuga."
+          },
+          {
+            "t": "Resumir esboços de cristas, desfiladeiros e sinais manuais num manual de bolso compacto",
+            "stat": "int",
+            "ok": "Um guia de trilha cristalino garante que ninguém perca o rumo mesmo em picos desconhecidos.",
+            "ko": "Incluir ravinas menores demais sobrepõe os traços de tinta, exigindo refazer apenas as cristas principais."
+          }
+        ]
+      }
+    }
+  ]
+}

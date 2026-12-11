@@ -1,0 +1,1018 @@
+{
+  "job": "agri",
+  "name": "Agronom",
+  "chapters": [
+    "Ländlicher Agrarbuch-Kopist",
+    "Gemüsegarten-Versuchsbauer",
+    "Dorf-Saatgutprüfer",
+    "Ländlicher Bodenforscher",
+    "Kreis-Landbaulehrer",
+    "Geladener Agrarberater des Magistrats",
+    "Leiter der Provinz-Musterfelder",
+    "Gelehrter des Landbau-Kompendiums",
+    "Anbauwart des Heiligen Königsfelds",
+    "Großmeister der Acht-Provinzen-Agronomie"
+  ],
+  "templates": [
+    {
+      "id": "ag01",
+      "m": "scene",
+      "title": "Salzwasser-Reisauslese bei {a}",
+      "ladder": [
+        "einer Terrassenfeld-Hütte am Hang",
+        "der Pächter-Lehmveranda jenseits des Bachs",
+        "der Saatguthütte des Unterdorfs",
+        "einem Reishof in der Ebene von Icheon",
+        "Yeojus Elite-Saathof am Flussufer",
+        "einem Musterhof der Jeonju-Ebene",
+        "Suwons Garnisons-Saatgutdepot",
+        "der Heereskorn-Domäne des Schatzamts",
+        "der Saatkammer am Östlichen Königsaltar",
+        "der Zuchthalle des Heiligen Königsfelds"
+      ],
+      "scene": {
+        "setup": "Vor der Frühjahrsaussaat bei {a} offenbaren geöffnete Saatkrüge taube Hülsen zwischen unreifen Körnern. Nur eine exakte Salzlake lässt leichte Spreu aufschwimmen und bewahrt pralle, keimkräftige Samen.",
+        "opts": [
+          {
+            "t": "Das Wasser salzen, bis ein frisches Ei münzbreit auftreibt, dann nur die schweren, gesunkenen Körner abschöpfen und spülen",
+            "stat": "int",
+            "ok": "Da nur dichtes, erstklassiges Saatgut blieb, füllte sich jedes Saatbeet dicht mit kräftigen grünen Trieben.",
+            "ko": "Zu sparsames Nachspülen mit klarem Wasser ließ feine Salzreste an den Spelzen und bremste die Keimung leicht."
+          },
+          {
+            "t": "Alle treibenden Hülsen und Hühnerhirse-Samen rasch mit feinem Bambuskorb und Rechen abschöpfen",
+            "stat": "cra",
+            "ok": "Das frühe Aussortieren von Unkrautsamen halbierte das sommerliche Jäten und ließ den Reis gleichmäßig wachsen.",
+            "ko": "Zu kräftiges Rühren wirbelte auch gute, schwere Körner nach oben, sodass ein zweiter Abschöpfdurchgang nötig wurde."
+          },
+          {
+            "t": "Bauern, die ums kostbare Salz geizen, ruhig erklären, wie pralles Saatgut die Herbsternte verdoppelt",
+            "stat": "spe",
+            "ok": "Überzeugte Nachbarn brachten ihre eigenen Saatkrüge herbei und verbreiteten die Salzauslese im ganzen Bezirk.",
+            "ko": "Einige sparsame Höfe weichten ihre Saat stattdessen in reinem Wasser ein und sahen ihren Irrtum erst beim Anblick der kargen Beete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag02",
+      "m": "scene",
+      "title": "Reis-Umpflanzung anleiten bei {a}",
+      "ladder": [
+        "einem kleinen Reisfeld unter der Wassermühle",
+        "der oberen Parzelle im Zelkoven-Tal",
+        "der Agrar-Neuererrunde der Gimhae-Ebene",
+        "einem bewässerten Reisdorf am Fluss von Miryang",
+        "einem großen Reisgut am Yeongsangang in Naju",
+        "den Unterfeldern am Gonggeomji von Sangju",
+        "Gimjes Bewässerungsbezirk am Byeokgolje",
+        "den Provinz-Übungsfeldern von Gyeonggi",
+        "den Tributreisfeldern der Königlichen Schatzkammer",
+        "der Heiligen Zeremonialflur des Westens"
+      ],
+      "scene": {
+        "setup": "Bei {a} sind die Setzlinge bereit zum Umpflanzen statt der Direktsaat, doch ungleiche Abstände sperren Wind und Sonne aus. Feste Pflanzreihen sind nötig, um das Jäten zu erleichtern und fette Herbstähren zu ziehen.",
+        "opts": [
+          {
+            "t": "Eine straffe Richtschnur mit roten Knoten in festen Abständen spannen, damit alle gleichmäßig setzen",
+            "stat": "cra",
+            "ok": "Schachbrettgerade Reihen ließen den Wind frei durch das Feld streichen und machten das Hacken mühelos.",
+            "ko": "Nasse Hanfschnur dehnte sich und verzog die Nachmittagsreihen, bis gedrehte Kudzu-Leine sie ersetzte."
+          },
+          {
+            "t": "Die Halmzahl je Büschel nach Bodenfruchtbarkeit gemäß klassischen Joseon-Agrarbüchern staffeln",
+            "stat": "int",
+            "ok": "Fette wie magere Parzellen bestockten sich gleichmäßig und neigten sich im Herbst schwer unter goldenem Korn.",
+            "ko": "Zu dichtes Setzen im fetten Schlamm ließ nur das Laub schießen, sodass später taube Triebe ausgelichtet wurden."
+          },
+          {
+            "t": "Mit den Schnüren ungeübte Pflanzer mit einem lebhaften Arbeitslied anführen, um den Takt zu einen",
+            "stat": "cha",
+            "ok": "Im Gleichklang zum Lied bückten und setzten alle zugleich, sodass die weite Ebene vor Sonnenuntergang smaragdgrün glänzte.",
+            "ko": "Einige übereifrige Arbeiter vorn eilten dem Takt voraus und verhedderten die Schnur bis zum kurzen Neuordnen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag03",
+      "m": "scene",
+      "title": "Kompostmieten reifen lassen bei {a}",
+      "ladder": [
+        "einem Grashaufen-Hof hinter der Lehmmauer",
+        "der Nebenfläche am Gassen-Ascheschuppen",
+        "Cheongjus Gemeinschafts-Kompostplatz am Feldrand",
+        "einem Bodenforschungs-Hof am Rand von Anseong",
+        "der Gutskompostgrube der Kornkammer Jincheon",
+        "Chungjus Garnisons-Düngerlager",
+        "Hwanghaes Provinz-Bodenveredelungshof",
+        "der Humuswerkstatt des Königlichen Obstgartens",
+        "der Bodenpflege des Ritualamts fürs Heilige Feld",
+        "der Zentralen Acht-Provinzen-Kompostanstalt"
+      ],
+      "scene": {
+        "setup": "Bei {a} stinken aufgehäuftes Unkraut und Mist roh, ohne innen zu verrotten, während Regen kostbare Säfte auswäscht. Unreifer Dung verbrennt Pflanzenwurzeln, also muss eine saubere Heißrotte gelingen.",
+        "opts": [
+          {
+            "t": "Einen Stab tief zur Kerntemperaturprüfung stoßen und Herdasche mit Kalk gegen Säure einschichten",
+            "stat": "int",
+            "ok": "Weißer Dampf stieg stetig auf, während der Haufen zu dunklem, krümeligem Kompost ohne Gestank reifte.",
+            "ko": "Zu viel Asche auf einmal trieb wertvollen Stickstoffdampf aus, sodass frisches Schnittgras nötig wurde."
+          },
+          {
+            "t": "Den ganzen schweren Haufen mit der Eisenforke für Frischluft umstechen und mit Stroh abdecken",
+            "stat": "str",
+            "ok": "Frische Luft entfachte Kernhitze, die Schädlingseier abtötete und zähe Stängel zu weichem, schwarzem Humus zersetzte.",
+            "ko": "Zu wenige Steine am Strohrand ließen Nachtböen die Abdeckung hochklappen und die Kuppe durchnässen."
+          },
+          {
+            "t": "Die Grube an einen sonnigen, trockenen Hang verlegen und darunter einen Tonkrug für Sickerjauche eingraben",
+            "stat": "tac",
+            "ok": "Kein Tropfen Nährkraft ging verloren, und der gewonnene Flüssigdünger belebte ausgedörrte Beete neu.",
+            "ko": "Der zu tief gesetzte Krugrand ließ Unwetterschlamm einschwemmen, bis ein erhöhter Lehmkragen ihn abdichtete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag04",
+      "m": "scene",
+      "title": "Bohnen-Nachbau nach Gerste bei {a}",
+      "ladder": [
+        "einer kiesigen Parzelle am Hangfuß",
+        "drei schmalen Streifen am Dorfbrunnen",
+        "einem Hang-Fruchtfolgehof in Yesan",
+        "Seocheons Küsten-Doppelfruchtfeldern",
+        "Gochangs Roterde-Fruchtfolge-Testfeld",
+        "Haenams Süd-Mehrfachanbaustation",
+        "Jeollas Provinz-Musterfeld für Fruchtfolge",
+        "den Garnisons-Wechselfeldern von Suwon Hwaseong",
+        "den Mischfeldern des Tributamts für Hilfskorn",
+        "der Zentralanstalt für Anbausysteme"
+      ],
+      "scene": {
+        "setup": "Jahrelanger Anbau desselben Getreides bei {a} hat den Boden ausgelaugt und nur mickrige, verunkrautete Ähren hinterlassen. Direkt zwischen die Frühsommerstoppeln müssen knöllchentragende Hülsenfrüchte, um die Erde zu beleben.",
+        "opts": [
+          {
+            "t": "Nach klassischer Fruchtfolgekunst Soja- und Adzukibohnen neben Stoppeln stecken, um den Boden zu stärken",
+            "stat": "int",
+            "ok": "Reichlich gebildete Wurzelknöllchen machten die erschöpfte Erde wieder dunkel und fruchtbar.",
+            "ko": "Zu dicht am schattigen Nordrain gesäte Adzukibohnen schossen hoch und knickten um, was Auslichten nötig machte."
+          },
+          {
+            "t": "Direkt nach der Ernte flache Furchen zwischen die Stoppeln ziehen, bevor die Bodenfeuchte entweicht",
+            "stat": "tac",
+            "ok": "Mit der gespeicherten Bodenfeuchte schossen kräftige Keimblätter rasch empor und trotzten der Trockenheit.",
+            "ko": "Ohne Vollumbruch keimte versteckte Fingerhirse mit, sodass der erste Hackgang vorgezogen wurde."
+          },
+          {
+            "t": "Herbstpreise für Sojasaucen-Bohnen und Mungbohnen abwägen, um die ertragreichste Sorte zu paaren",
+            "stat": "biz",
+            "ok": "Erneuerte Bodenkraft traf auf rege Herbstnachfrage und belohnte die Höfe gleich doppelt.",
+            "ko": "Die Aussaat zweier zeitgleich reifender Sorten ballte im Herbst alle Drescharbeit auf einmal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag05",
+      "m": "scene",
+      "title": "Dürrefelder mit Buchweizen nachsäen bei {a}",
+      "ladder": [
+        "einem Regenfeld am Bergkamm",
+        "ausgedörrtem Land am Talende",
+        "Uiseongs Dürre-Hilfsdorf in der Trockenebene",
+        "Yeongcheons hügeligen Regenfeldern",
+        "Gyeongjus kargen Hilfsparzellen am Stadtrand",
+        "Gyeongsangs Provinz-Hungerkorn-Ersatzfeld",
+        "den Dürre-Versuchsfeldern von West-Chungcheong",
+        "der Hungervorsorge-Domäne des Hilfsamts",
+        "der zentralen Dürrehilfe-Flur des Schatzamts",
+        "der Acht-Provinzen-Zentrale für Notnachsaat"
+      ],
+      "scene": {
+        "setup": "Bei {a} blieb jeder Regen aus, sodass der Boden rissig wie ein Schildkrötenpanzer wurde und die letzte Reis-Pflanzzeit verstrich. Statt brachliegendem Land zu drohender Hungersnot müssen rasch reifender Buchweizen und Hirse eingesät werden.",
+        "opts": [
+          {
+            "t": "Dürreresistente Hirse- und Buchweizensaat wählen und im Morgengrauen bei Nachttau breitwürfig säen",
+            "stat": "int",
+            "ok": "Taufeuchte Saat keimte gleichmäßig und brachte vor dem ersten Frost schneeweiße Blüten und pralles Korn.",
+            "ko": "In praller Mittagssonne gesäte Streifen verkrusteten oben, keimten spärlich und erforderten Nachsaat."
+          },
+          {
+            "t": "Steinharte Schollen mit der Eisenhacke fein zerschlagen und mit Staubmulch bedecken, um tiefe Feuchte zu binden",
+            "stat": "str",
+            "ok": "Geschützt unter feinem Oberbodenmulch hielten grüne Triebe selbst ohne einen Tropfen Regen stand.",
+            "ko": "Flach gehackte Ränder rissen im trockenen Wind erneut auf, bis man sie festtrat."
+          },
+          {
+            "t": "Verzagte Bauern, die leer in den Himmel starren, ermutigen, gemeinsam Winterkorn zu retten",
+            "stat": "cha",
+            "ok": "Ermutigte Dörfler griffen wieder zu den Hacken und überzogen die rissige Ebene mit grünen Wogen.",
+            "ko": "Einige Zögerer, die vergeblich auf späten Reisregen warteten, verpassten die Frist und brauchten Saatgutspenden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag06",
+      "m": "scene",
+      "title": "Saat-Süßkartoffeln einmieten bei {a}",
+      "ladder": [
+        "einer sonnigen Erdgrube unter der Veranda",
+        "einer Kellergrube hinter der Strohmauer",
+        "einem Notsaat-Hof auf Yeongdo bei Dongnae",
+        "Geojes Küsten-Knollenkeller",
+        "einem Hilfsdorf am Mandeoksan-Fuß in Gangjin",
+        "Wandos Insel-Überwinterungsgrube für Saatknollen",
+        "Ost-Jeollas Vorratskeller für Notknollen",
+        "Gyeonggis nördlichem Provinz-Wintergewölbe",
+        "der Zentralkammer für Saatknollen des Hilfsamts",
+        "der Acht-Provinzen-Hauptkammer für Notsaatgut"
+      ],
+      "scene": {
+        "setup": "Saatknollen für die Frühjahrstriebe müssen bei {a} eingelagert werden, wo jeder Winterfrost das Innere schwarz faulen lässt. Luftdichtes Verschließen staut jedoch Feuchte und Schimmel, was feines Gleichgewicht erfordert.",
+        "opts": [
+          {
+            "t": "Erhöhten Grund fern vom Grundwasser wählen und Reisspelzen mit staubtrockenem Sand für stete Wärme schichten",
+            "stat": "int",
+            "ok": "Keine einzige Knolle erfror oder faulte im Hochwinter und trieb im Frühjahr pralle violette Augen.",
+            "ko": "Restfeuchte im Sand ließ weiße Schimmelfäden in der untersten Lage sprießen, was Auslese erforderte."
+          },
+          {
+            "t": "Ernteschrammen zur Heilung mit Herdasche bestäuben und ein hohles Bambusrohr schräg als Dunstabzug setzen",
+            "stat": "cra",
+            "ok": "Wundfäule blieb aus und trockene Kellerluft erhielt über neunzig Prozent der Knollen unversehrt.",
+            "ko": "Der offene Bambusabzug lockte Feldmäuse an, bis ein Geflecht aus gespaltenem Bambus sie abhielt."
+          },
+          {
+            "t": "Strenge Wachschichten und Regeln festlegen, wann Strohstöpsel in Frostnächten und milden Mittagen zu öffnen oder zu schließen sind",
+            "stat": "tac",
+            "ok": "Sorgfältiges Öffnen und Schließen bei jedem Kälteeinbruch brachte die Südknollen sicher durch den Nordfrost.",
+            "ko": "Ein Wächter vergaß abends einen Strohpfropfen, sodass warme Kohlenbecken die Kälte abhalten mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag07",
+      "m": "scene",
+      "title": "Kalte Quellzuläufe bei {a} erwärmen",
+      "ladder": [
+        "der obersten Terrasse unterhalb der Kaltquellsenke",
+        "einem kalten Reisfeld neben der tiefen Schlucht",
+        "den Bonghwa-Hochlandfeldern am Felsquell",
+        "den Bergreisfeldern des Pyeongchang-Plateaus",
+        "den Hangterrassen von Muju Gucheondong",
+        "dem Oberlauf-Gehöft in Inje Naerincheon",
+        "dem Bergbewässerungs-Versuchsfeld der Provinz Gangwon",
+        "dem Nordreis-Testfeld in Süd-Hamgyeong",
+        "der Kälteschutz-Musterzone des Bewässerungsamts",
+        "dem Nordhochland-Zentrum für Reisveredelung"
+      ],
+      "scene": {
+        "setup": "Bei {a} strömt eisiges Felsquellwasser direkt aufs Feld und hemmt den Reis selbst im Hochsommer, sodass keine Ähren reifen. Die Rinnen müssen das Wasser erst in der Sonne erwärmen.",
+        "opts": [
+          {
+            "t": "Einen breiten, flachen Schlangengraben vor dem oberen Damm anlegen, damit die Sonne das träge Wasser wärmt.",
+            "stat": "tac",
+            "ok": "Der sonnige Windungslauf hob die Wassertemperatur so weit, dass selbst am Einlauf goldene Ähren reiften.",
+            "ko": "Niedrige Dämme an scharfen Kurven liefen nach Regen über, bis Steine und Rasensoden sie verstärkten."
+          },
+          {
+            "t": "Ein flaches, sonniges Staubecken mit schwarzen Steinplatten ausheben, um die Kälte vorab zu brechen.",
+            "stat": "str",
+            "ok": "Sonnengewärmte schwarze Steine milderten den Strom und ließen kräftige, dicke Reishalme emporschießen.",
+            "ko": "Risse im Beckenboden ließen den Pegel sinken, bis festgestampfter Lehm die Sohle abdichtete."
+          },
+          {
+            "t": "Kältefesten Frühreis und Hirse als Puffer am Einlauf setzen, den Hauptreis weiter innen im Warmen.",
+            "stat": "int",
+            "ok": "Auf die Wärmezonen abgestimmte Sorten brachten aus jeder Ecke volle Körner ohne Verlust.",
+            "ko": "Die Pufferhirse schoss früh in Ähren und musste rasch vor dem Aussamen geerntet werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag08",
+      "m": "scene",
+      "title": "Kräuter-Aschenlauge gegen Schädlinge bei {a} sprühen",
+      "ladder": [
+        "einem umzäunten Kohlbeet im Hinterhof",
+        "einem Gurkengarten am Bachufer",
+        "einer Gemüsegärtnerei vor Gaeseongs Mauer",
+        "den Gemüsefeldern von Hanyang Wangsimni",
+        "dem Fluss-Tributgarten in Ttukseom",
+        "dem Hofküchen-Gemüsebeet bei Gwangju",
+        "der Gärtnerei des Königlichen Gemüseamts",
+        "der Schädlingswarte des Königlichen Obsthofs",
+        "den Tributbeeten des Inneren Palastgartens",
+        "dem Reinbeet-Garten für die Königstafel"
+      ],
+      "scene": {
+        "setup": "Bei {a} kleben in der Sommerhitze Blattläuse, Zikaden und grüne Raupen dicht an den Stängeln und saugen Saft. Eine milde Pflanzenlauge muss die Plage vertreiben, ohne zarte Blätter zu versengen.",
+        "opts": [
+          {
+            "t": "Schnurbaumwurzel, Beifuß und gesiebte Holzaschelauge nach Lehrbuchmaß abkochen und abkühlen lassen.",
+            "stat": "int",
+            "ok": "Kein einziges Blatt wurde versengt, während Scharen von Blattläusen abfielen und frisches Grün zurückkehrte.",
+            "ko": "Zu stark eingekochte Lauge verfärbte zarte Triebspitzen gelblich, bis klares Wasser sie abspülte."
+          },
+          {
+            "t": "Feine Löcher in eine schmale Bambusspritze bohren, um Blattunterseiten gleichmäßig einzunebeln.",
+            "stat": "cra",
+            "ok": "Der feine Nebel erreichte versteckte Gelege und Larven unter den Blättern mit wenig Sud.",
+            "ko": "Ohne Hanftuch-Filterung verstopfte Bodensatz die Düsen und musste mit Kiefernnadeln gereinigt werden."
+          },
+          {
+            "t": "Nach dem Trocknen des Taus mit dem Wind sprühen, aber Randgras für Spinnen und Fangschrecken schonen.",
+            "stat": "tac",
+            "ok": "Die verschonten Nützlinge fraßen die übrigen Schädlinge bis zur Ernte restlos auf.",
+            "ko": "Eine plötzliche Böe trieb den beißenden Nebel zurück, bis alle quer zur Furche umschwenkten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag09",
+      "m": "scene",
+      "title": "Rotlehm in Sandboden bei {a} einarbeiten",
+      "ladder": [
+        "kiesigem, kargem Uferland",
+        "einem hochwasserzerfurchten Sandreisfeld",
+        "kargem Ackerland am unteren Nakdong",
+        "ausgedörrtem Rodungsland an der Geumgang-Fähre",
+        "dem Bodenpflege-Dorf am Ufer von Yeoju",
+        "dem Ödland-Neubruchhof in Pyeongtaek",
+        "dem Kargboden-Bezirk der Provinz Chungcheong",
+        "den neuen Garnisonsfeldern des Ausgleichsamts",
+        "dem Wiederherstellungsfeld des Schatzamts",
+        "dem Zentralamt für Bodenverbesserung"
+      ],
+      "scene": {
+        "setup": "Bei {a} versickern Wasser und Dung wie in einem Fass ohne Boden, sodass die Saat dürr bleibt. Zäher Rotlehm und fetter Teichschlick müssen angefahren und untergepflügt werden.",
+        "opts": [
+          {
+            "t": "Erdklumpen mit der Hand prüfen, um den Sandanteil zu schätzen und Lehmfuhren je Parzelle zu berechnen.",
+            "stat": "int",
+            "ok": "Abfluss und Feuchte kamen ins Gleichgewicht und machten dürren Sand zu tiefgründigem Ackerland.",
+            "ko": "Zu viel Lehm in einer Ecke verkrustete nach dem Regen hart, bis frischer Kompost ihn lockerte."
+          },
+          {
+            "t": "Fetten schwarzen Schlick aus einem abgelassenen Teich graben, ankarren und tief in den Sand pflügen.",
+            "stat": "str",
+            "ok": "Verrotteter Wasserpflanzen-Humus verteilte sich gleichmäßig und färbte die Blätter sattgrün.",
+            "ko": "Ungetrocknete Schlickklumpen verklumpten beim Pflügen und erforderten zwei zusätzliche Eggengänge."
+          },
+          {
+            "t": "Zögernde Höfe gewinnen, im ruhigen Winter per Nachbarschaftshilfe Ochsenkarren für die Erdtransporte zu teilen.",
+            "stat": "cha",
+            "ok": "Karrenkolonnen des Dorfes rollten vereint und verwandelten Ödflächen, die kein Hof allein geschafft hätte.",
+            "ko": "Streit zwischen nahen und fernen Feldbesitzern über die Reihenfolge wurde per Los beigelegt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag10",
+      "m": "scene",
+      "title": "Frühreife Reisernten bei {a} vergleichen",
+      "ladder": [
+        "einem schattigen Nordhang-Reisfeld",
+        "frühfrostigen Kammfeldern",
+        "einem Frühreis-Versuchshof in Cheorwon",
+        "dem Frühkorn-Saatbeet im Chuncheon-Becken",
+        "dem Frostschutz-Dorf im Bergland von Wonju",
+        "dem Frühsaat-Lager am Fluss bei Yeongwol",
+        "dem Frühreis-Musterfeld der Provinz Pyeongan",
+        "der Kältezonen-Saatstation von Hamgyeong",
+        "dem Neureis-Saatguthof des Ritualamts",
+        "dem Chuseok-Opferreis-Hof des Königsschreins"
+      ],
+      "scene": {
+        "setup": "Bei {a} fegen kalte Herbstböen früh herab und erfrieren Spätsorten vor der Kornfüllung. Frühsorten müssen gestaffelt geerntet werden, um Mahlanteil und Geschmack zu prüfen.",
+        "opts": [
+          {
+            "t": "Vergilbung der Rispenhälse und Kornhärte täglich erfassen, um vor dem Frost die beste Ausbeute zu treffen.",
+            "stat": "int",
+            "ok": "Die Ernte bei neun Zehnteln Goldreife umging den Frost ganz und brachte höchstes Korngewicht.",
+            "ko": "Grünere Teststreifen zerbrachen beim Mahlen, weshalb der offizielle Schnitttermin nach hinten rückte."
+          },
+          {
+            "t": "Garben mit Sortenschildern getrennt binden, sauber trocknen und im Mörser schälen, um Bruch zu wiegen.",
+            "stat": "cra",
+            "ok": "Ohne vermischte Körner entstand eine klare Mahltabelle, die das Hauptsaatgut sofort festlegte.",
+            "ko": "Spatzen plünderten einen Trockenstreifen im Hof, was Netze und eine Nachwägung nötig machte."
+          },
+          {
+            "t": "Geschälten weißen Reis direkt vor Ältesten abmessen, die an langstrohigen Spätsorten festhalten.",
+            "stat": "spe",
+            "ok": "Volle Säcke mit glänzendem Neureis überzeugten erfahrene Bauern sofort, Saatgut zu erbitten.",
+            "ko": "Klagen über zu kurzes Dachdeckstroh führten dazu, ein Randfeld weiterhin mit Spätreis zu bestellen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag11",
+      "m": "scene",
+      "title": "Baumwolltriebe bei {a} entspitzen",
+      "ladder": [
+        "einem Sonnenbeet vor der Steinmauer",
+        "dem Spinngarten einer künftigen Braut",
+        "dem alten Baumwollhof in Sancheong Danseong",
+        "dem Fluss-Baumwollhof in Jinju Namgang",
+        "dem Küsten-Baumwolldorf Goheung",
+        "dem Baumwoll-Lehrbeet in Andong Giran",
+        "dem Wehrtuch-Musterfeld in West-Gyeongsang",
+        "dem Baumwollgut des Königlichen Tuchamts",
+        "dem Hofbaumwollgut des Gewandamts",
+        "der Baumwoll-Zentralstation der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Bei {a} treibt üppiger Dung Stängel und Laub in die Höhe, während Blüten ohne Kapseln abfallen. Hauptspitzen und Geiztriebe müssen rechtzeitig geknipst werden, damit der Saft die Kapseln nährt.",
+        "opts": [
+          {
+            "t": "Wuchshöhe an Sommertagen messen und Schnittknoten festlegen, um die Kraft in Fruchtäste zu lenken.",
+            "stat": "int",
+            "ok": "Das Schießen stoppte sofort, und Seitenäste bogen sich unter prallen, schneeweißen Herbstkapseln.",
+            "ko": "Das Entspitzen direkt nach Starkregen trieb neue untere Seitensprosse und erforderte Nacharbeit."
+          },
+          {
+            "t": "Zarte Triebspitzen in trockener Mittagssonne sauber abdrehen, damit Wunden rasch verheilen.",
+            "stat": "cra",
+            "ok": "Von der Sonne verschlossene Schnitte blieben fäulnisfrei, und die Stängel wurden fest und stark.",
+            "ko": "Taufeucht geknipste Reihen nässten an den Spitzen und brauchten trockene Herdasche."
+          },
+          {
+            "t": "Zuerst nur eine Vorführreihe entspitzen, um skeptische Weberinnen von dem Eingriff zu überzeugen.",
+            "stat": "cha",
+            "ok": "Als die Kapseln der Musterreihe doppelt so groß wurden, stutzten die Dorffrauen eifrig jedes Beet.",
+            "ko": "Unangekündigtes Abknipsen erzürnte erst einen Besitzer, bis ruhiges Erklären die Wogen glättete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag12",
+      "m": "scene",
+      "title": "Spätherbst-Tiefpflügen bei {a} testen",
+      "ladder": [
+        "einem abgeernteten trockenen Hangfeld",
+        "einem alten Kiesstück am Dorfschrein",
+        "dem Herbstpflug-Berghof in Goesan",
+        "dem Rotlehm-Versuchsdorf Boeun",
+        "den Großfeldern in Sangjus Nakdong-Ebene",
+        "dem Garnisonsland am Daedonggang bei Pyongyang",
+        "dem Schädlings-Testfeld in Ost-Hwanghae",
+        "dem Pflug-Versuchsgut des Magistrats Suwon",
+        "dem Übungsfeld am Königlichen Pflugaltar",
+        "dem Normpflugfeld des Zentralen Agraramts"
+      ],
+      "scene": {
+        "setup": "Bei {a} schützt harter Stoppelboden vor dem Winter Stängelbohrer und Engerlinge. Tiefes Pflügen vor dem Frost legt Schädlinge für Kälte und Vögel frei und lockert schwere Schollen.",
+        "opts": [
+          {
+            "t": "Eine schwere Tiefpflug-Schar tief eintreiben, um festen Unterboden, Engerlinge und Wurzeln hochzuwenden.",
+            "stat": "str",
+            "ok": "Vogelschwärme und beißender Frost tilgten die Larven und halbierten die Schäden im nächsten Jahr.",
+            "ko": "Ein verborgener Felsbrocken brach die Eisenschar an und machte einen Gang zur Schmiede nötig."
+          },
+          {
+            "t": "Aufgebrochene Schollen grob liegen lassen, damit Schnee und Frost sie von innen her zermürben.",
+            "stat": "int",
+            "ok": "Ständiges Frieren und Tauen zerlegte harte Schollen bis zum Frühjahr in aschefeinen Lehm.",
+            "ko": "Gerade Hangfurchen abwärts ließen das Tauwasser feine Krume vom oberen Streifen fortspülen."
+          },
+          {
+            "t": "Grindelwinkel und Zugstränge dem Boden anpassen, damit gleichmäßige Tiefe weniger Zugkraft kostet.",
+            "stat": "cra",
+            "ok": "Sauberes Gleiten schonte den Ochsen und zog Furchen von schnurgerader, gleichmäßiger Tiefe.",
+            "ko": "Zu steiler Winkel grub die Schar fest ein, bis die Stränge um eine Kerbe gelockert wurden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag13",
+      "m": "scene",
+      "title": "Hochdamm-Entwässerungsgräben bei {a} ziehen",
+      "ladder": [
+        "einem tiefen Gartenbeet unterhalb des Brunnens",
+        "einem feuchten Bohnenfeld am Bach",
+        "einem Tiefland-Trockenfeldbauhof in Nonsan",
+        "dem Entwässerungsdorf der Iksan-Ebene",
+        "dem Fluss-Saatguthof am Baekmagang in Buyeo",
+        "der Feuchtland-Erschließung am Hangang in Gimpo",
+        "den Hochwasserschutz-Musterfeldern von West-Gyeonggi",
+        "dem entwässerten Gartenfeld des Königlichen Gemüseamts",
+        "den sturmfesten Sonderfeldern der Hofschatzkammer",
+        "dem Zentralen Versuchsfeld für Tiefland-Entwässerung"
+      ],
+      "scene": {
+        "setup": "Auf dem tiefen Boden bei {a} staut sich bei jedem Unwetter Regenwasser in den Furchen, erstickt die Wurzeln und fördert Nassfäule. Vor der Regenzeit müssen die Dämme erhöht und Abflussgräben zum Bach frei geräumt werden.",
+        "opts": [
+          {
+            "t": "Feine Bodenneigung mit einer Wasserschalen-Waage messen, sodass Regenwasser direkt in Randgräben abfließt",
+            "stat": "tac",
+            "ok": "Wolkenbrüche flossen sauber ab und brachten jede einzelne Pflanze ohne Wurzelfäule durch die Regenzeit.",
+            "ko": "Da die Auslassschwelle etwas unter dem Bachhochwasser lag, musste ein Rückstau-Brett angebracht werden."
+          },
+          {
+            "t": "Furchen mit Zugspaten und Hacken knietief ausheben und die Dammwände fest gegen Einsturz stampfen",
+            "stat": "str",
+            "ok": "Auf den felsenfesten Hochbeeten atmeten die Wurzeln trocken auf und trieben kräftige, dicke Halme.",
+            "ko": "Locker gestampfte Sandwände rutschten im peitschenden Regen ab, bis Grassoden sie fest verankerten."
+          },
+          {
+            "t": "Nässetoleranten Taro auf feuchte untere Stufen setzen, Chili und Sesam auf rasch trocknende obere Beete",
+            "stat": "int",
+            "ok": "Durch die geländeangepasste Pflanzenwahl trug das gesamte Feld reiche Ernte ohne jeden Verlust.",
+            "ko": "Breite Taroblätter beschatteten niedrige Nachbarpflanzen, bis ein breiterer Pfad Licht zwischen die Reihen ließ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag14",
+      "m": "scene",
+      "title": "Ginseng-Schattenvorhänge bei {a} ausrichten",
+      "ladder": [
+        "einem geheimen Kräutersammler-Beet im Bergwald",
+        "einem kleinen Setzlingsbeet am Eichenwald",
+        "einem Ginsenggarten am Fuß des Songaksan bei Gaeseong",
+        "dem Heilwurzelhof am Jinaksan bei Geumsan",
+        "dem Ginsengdorf am Sobaeksan bei Punggi",
+        "den Versuchs-Ginsengbeeten am Goryeosan auf Ganghwa",
+        "dem Tribut-Ginsenggarten von Ganggye in Pyeongan",
+        "den eigenen Kräuterbeeten des Öffentlichen Heilamts",
+        "dem Rotginseng-Garten der Königlichen Hofapotheke",
+        "dem Königlichen Kronforst-Heilwurzelgarten"
+      ],
+      "scene": {
+        "setup": "Bei {a} verbrennen grelle Mittagssonne und Dachlecks die Ginsengblätter und überziehen die Wurzeln mit rostigen Flecken. Schattenvorhänge und Waldhumus müssen für kühle Brisen und sanft gefiltertes Licht angepasst werden.",
+        "opts": [
+          {
+            "t": "Beete nach Nordosten ausrichten und Pfostenhöhen so neigen, dass nur mildes Morgenlicht schräg einfällt",
+            "stat": "int",
+            "ok": "Die Mittagsglut zog vorbei, während kühle Talwinde die Blätter sattgrün und die Wurzeln jadefest hielten.",
+            "ko": "Zu tiefe hintere Pfosten bremsten den Luftzug, sodass die Rückklappen nachmittags leicht aufgerollt wurden."
+          },
+          {
+            "t": "Dicht gewebte Silbergras- und Strohmatten schichten, damit Starkregen in die Furchen statt aufs Beet rinnt",
+            "stat": "cra",
+            "ok": "Selbst im Monsun blieb die Beeterde trocken und vertrieb Rostflecken und Fäulnis vollständig.",
+            "ko": "Zwei locker gebundene Obermatten flatterten im Sturm, bis zähe Kudzuranken sie festzurrten."
+          },
+          {
+            "t": "Beete mit gut verrottetem Eichenlaub-Mulch aus dem Herbst bedecken, für tiefes Aroma und festes Wurzelfleisch",
+            "stat": "biz",
+            "ok": "Wildginseng-Duft und hohe Dichte erzielten Spitzenbewertungen auf Heilmärkten und in der Hofapotheke.",
+            "ko": "Halb verrottetes Frischlaub im Mulch erzeugte unerwünschte Hitze und musste rasch ausgetauscht werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag15",
+      "m": "scene",
+      "title": "Obstbaum-Edelreiser bei {a} veredeln",
+      "ladder": [
+        "einem alten Wildbirnbaum im Hof einer Strohhütte",
+        "einem alten Kakibaum hinter der Dorfschule",
+        "dem Obstgarten in Naju Geumcheon",
+        "dem Dörrkaki-Hain in Sangju Namjang",
+        "dem Jujubenhain am Fuß des Songnisan bei Boeun",
+        "dem Tribut-Obstgehölz des Amtsbezirks Anbyeon",
+        "dem Birnenzuchtgarten von Bongsan bei Hwangju",
+        "dem Zeremonial-Obsthain des Opferamts",
+        "dem Königlichen Tafelobst-Garten des Hofobstamts",
+        "dem Edelobst-Zuchthain im Palast-Hintergarten"
+      ],
+      "scene": {
+        "setup": "Kräftig wurzelnde Wildbäume bei {a} beanspruchen viel Platz, tragen aber nur kleine, herbe Früchte. Wenn im Frühjahr der Saft steigt, müssen süße Edelreiser Rinde an Rinde veredelt werden, damit das innere Kambium sauber verwächst.",
+        "opts": [
+          {
+            "t": "Mit scharfem Messer glatte Schrägschnitte bis zum grünen Kambium in einem Zug führen und mit Hanfbast abbinden",
+            "stat": "cra",
+            "ok": "Die Schnittflächen verwuchsen nahtlos und trieben bei neun von zehn Bäumen kräftige grüne Schösslinge.",
+            "ko": "Mehrfaches Nachschnitzen raute einige Schnitte auf und ließ den Saft trocknen, bis frische Reiser sie ersetzten."
+          },
+          {
+            "t": "Ruhende, kräftige Jahrestriebe vor dem Saftanstieg in kühlem, feuchtem Sand lagern, um punktgenau zu veredeln",
+            "stat": "int",
+            "ok": "Die ruhenden Reiser trafen genau auf saftvolle Unterlagen, sogen Nährstoffe auf und wuchsen rasch an.",
+            "ko": "Bündel in sonnigem Sand trieben zu früh aus, sodass Reservebündel aus dem schattigen Kellersand einsprangen."
+          },
+          {
+            "t": "Veredelungsstellen gegen austrocknende Böen mit geknetetem Lehm und Bienenwachs versiegeln und mit Bambus schienen",
+            "stat": "tac",
+            "ok": "Die Veredelungsstellen hielten rauen Frühlingswinden und Regen stand und wuchsen zu schwer tragenden Bäumen.",
+            "ko": "Unterhalb der Veredelungsstelle sprießende Wildtriebe bremsten das Wachstum des Edelreises kurzzeitig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag16",
+      "m": "scene",
+      "title": "Gründünger bei {a} unterpflügen",
+      "ladder": [
+        "einem ausgedörrten Rodungsfeld am Hang",
+        "einem fernen Bergreisfeld jenseits jeder Traglast",
+        "dem Tragant-Versuchsreisfeld in der Ebene von Jangheung",
+        "dem Terrassenfeld-Bodenerholungsdorf in Boseong",
+        "einem Berg-Gründüngerhof bei Hapcheon",
+        "den Bodenschutzfeldern am Fuß des Jirisan bei Namwon",
+        "den düngerfreien Versuchsreisfeldern von West-Jeolla",
+        "den fernen Garnisonsfeldern des Heeresproviantamts",
+        "den Fruchtbarkeitsfeldern am Königlichen Pflugaltar",
+        "dem Zentralinstitut für Naturfruchtbarkeit der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Steile Pässe fern der Häuser machen den Transport von schwerem Stallmist hinauf zu {a} fast unmöglich. Gesäter Tragant und Hülsenfrüchte müssen zur Blütezeit direkt untergepflügt werden, damit sie zu reichem Pflanzendünger verrotten.",
+        "opts": [
+          {
+            "t": "Stängel genau zur Vollblüte unterpflügen, solange sie zart sind, und früh genug fluten für vollständige Verrottung",
+            "stat": "int",
+            "ok": "Die Stängel lösten sich vor dem Umpflanzen sauber im schwarzen Schlamm auf und ließen ohne eine Fuhre Mist üppigen Reis gedeihen.",
+            "ko": "Kurz vor der Pflanzung untergepflügte Flächen entwickelten Faulgas und mussten zum Kühlen der Wurzeln zwischendurch abgelassen werden."
+          },
+          {
+            "t": "Hüfthohes Dickicht erst mit der Sichel flach schlagen, dann tief und fest unterpflügen, damit kein Stängel aufschwimmt",
+            "stat": "str",
+            "ok": "Jeder Stängel blieb gleichmäßig im Schlamm begraben und machte den Boden weich und fruchtbar wie ein Mooskissen.",
+            "ko": "Ungeschnittene Ranken wickelten sich fest um den Pflugbaum und erzwangen schweißtreibendes Entwirren."
+          },
+          {
+            "t": "Zweiflern, die das saftige Futter lieber ans Vieh verfüttert hätten, durch das herbstliche Korngewicht das Gegenteil beweisen",
+            "stat": "spe",
+            "ok": "Angesichts um dreißig Prozent höherer Erträge ohne Schinderei blühte im nächsten Frühjahr das ganze Tal voller Tragant.",
+            "ko": "Ein vorbeiziehender Hirte ließ seinen Ochsen an einer Ecke grasen, bis hohe Markierungspfähle die Versuchsgrenze zeigten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag17",
+      "m": "scene",
+      "title": "Neuland-Watt bei {a} entsalzen",
+      "ladder": [
+        "einem neuen eingedeichten Wattreisfeld",
+        "brackigen Feldern nahe der Hafenmündung",
+        "dem Neuland von Seondupo auf Ganghwa",
+        "der Küsten-Neulandstation an der Namyang-Bucht",
+        "dem Deich-Garnisonsgut Anmyeondo bei Taean",
+        "den neu eingedeichten Feldern der Julpo-Bucht bei Buan",
+        "dem Küsten-Neulandgebiet von Bupyeong bei Incheon",
+        "den Heeresreis-Wattfeldern der Verwaltung Ganghwa",
+        "dem großen Westmeer-Gut des Ausgleichsdienstamts",
+        "dem Staatlichen Zentrum für Küsten-Neulandbau"
+      ],
+      "scene": {
+        "setup": "Seedeiche halten bei {a} die Meeresflut ab, doch im Schlick sitzt noch altes Salz, das gepflanzten Reis rostrot verbrennt. Süßwasserspülungen und salztolerante Pionierpflanzen müssen den Boden schrittweise zähmen.",
+        "opts": [
+          {
+            "t": "Regenfluten tief stauen, den Schlick gründlich eggen, um Salz zu lösen, und bei Ebbe die Schleusentore weit öffnen",
+            "stat": "tac",
+            "ok": "Wiederholtes Spülen mit Süßwasser wusch die Salzschärfe restlos fort und ließ grünen Reis kräftig wurzeln.",
+            "ko": "Ein etwas zu spät geschlossenes Fluttor ließ Meerwasser zurücksickern und erzwang eine weitere Spülung."
+          },
+          {
+            "t": "Zuerst salzfeste Hühnerhirse und Riedgras anbauen, um die Sole herauszuziehen, bevor auf Reis umgestellt wird",
+            "stat": "int",
+            "ok": "Das Flechten von Riedmatten brachte guten Ertrag und senkte zugleich den Salzgehalt für volle Reisernten im Folgejahr.",
+            "ko": "Zu früh in ein Nebenfeld gesetzter Normalreis verbrannte an den Spitzen und wurde durch salzfesten Rotreis ersetzt."
+          },
+          {
+            "t": "Tiefe Rand-Sperrgräben ausheben und mit Reisspelzen mulchen, damit tiefe Sole nicht wieder nach oben zieht",
+            "stat": "str",
+            "ok": "Selbst unter trockener Sonne bildete sich oben keine weiße Salzkruste mehr, und die größte Plage des Küstenneulands war besiegt.",
+            "ko": "Weiche Wattschlick-Grabenwände sackten ein, bis geflochtene Reisigmatten und Pfähle sie abstützten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag18",
+      "m": "scene",
+      "title": "Reifezeitpunkt für Ramie bei {a} bestimmen",
+      "ladder": [
+        "dem Weberinnen-Feld am Bambushain",
+        "einem schattigen Faserbeet am Bach",
+        "einem Feinramie-Hof in Hansan Sogok-ri",
+        "dem Faserpflanzen-Dorf Biin bei Seocheon",
+        "dem Hanftuch-Rohfaserfeld in Imha bei Andong",
+        "der Hanfernte-Station in Gyeombaek bei Boseong",
+        "dem Tributstoff-Musterfeld von West-Chungcheong",
+        "dem Faserhof des Königlichen Tuchversorgungsamts",
+        "dem Feinramie-Garten des Königlichen Gewandamts",
+        "dem Kron-Norminstitut für Tribut-Faserpflanzen"
+      ],
+      "scene": {
+        "setup": "Zu frühes Schneiden von Ramie-Stängeln bei {a} ergibt reißende Fäden, zu spätes hinterlässt Rinde, die für feines Tuch zu grob ist. Bräunung am Stängelfuß und Dauer der Bachwässerung müssen genau passen.",
+        "opts": [
+          {
+            "t": "Genau schneiden, wenn untere Stängel hellbraun werden und Bodenblätter bei höchster Faserzähigkeit von selbst abfallen",
+            "stat": "int",
+            "ok": "Libellenflügel-feine und doch zähe Fasern lösten sich ab und ernteten einhelliges Lob der Meisterweber.",
+            "ko": "Miternten schattiger grüner Randstängel machte die Garnfarbe fleckig und erforderte Sortierung nach Güte."
+          },
+          {
+            "t": "Geschnittene Stängel nach Dicke bündeln, in klarem, fließendem Bachwasser einweichen und heben, sobald sich die Rinde löst",
+            "stat": "cra",
+            "ok": "Außenrinde und Mark trennten sich seidenweich auf einen Griff und halbierten den Aufwand beim Faserspalten.",
+            "ko": "Etwas zu langes Einweichen am warmen Nachmittag weichte die Fasern auf, sodass künftig früher gehoben wurde."
+          },
+          {
+            "t": "Dreimal geschnittene Wurzelstöcke im Winter mit Spelzen und Kompost abdecken, um Frühjahrsertrag und Feinheit zu steigern",
+            "stat": "biz",
+            "ok": "Kein Wurzelstock erfror, gerade Frühjahrsstriebe schossen gleichmäßig auf und brachten Höchstpreise pro Stoffballen.",
+            "ko": "Zu spätes Abnehmen des Wintermulchs ließ blasse, krumme Triebe zurück, die behutsam an der Sonne abgehärtet werden mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag19",
+      "m": "scene",
+      "title": "Sesamreife und Erntezeitpunkt bei {a} bestimmen",
+      "ladder": [
+        "einem kiesigen Feldrain am Berghang",
+        "den Zwischenreihen der Sojabohnenbeete",
+        "einem Ölsaaten-Hof in Yonggung bei Yecheon",
+        "dem Sesam- und Perilladorf Pungsan bei Andong",
+        "dem Ölpflanzen-Saatguthof in Nammyeon bei Hongcheon",
+        "den Ölsaatenfeldern in Cheongcheon bei Goesan",
+        "dem Tribut-Ölsaaten-Musterfeld der Provinz Gangwon",
+        "dem Tafelöl-Saatguthof des Königlichen Küchenamts",
+        "den Duftöl-Feldern des Opferamts",
+        "dem Palast-Saatgutzentrum für klares Tributöl"
+      ],
+      "scene": {
+        "setup": "Bei {a} fallen die Sesamblüten von unten nach oben ab. Wartet man auf die Kronenkapseln, platzen die unteren auf und die Saat fällt auf die Erde. Richtige Schnittzeit und stehendes Trocknen müssen Samenverlust verhindern.",
+        "opts": [
+          {
+            "t": "Sofort schneiden, sobald zwei bis drei untere Kapseln leicht aufspringen und pralle Samen zeigen",
+            "stat": "int",
+            "ok": "Untere Schoten hielten dicht, während obere Kapseln beim Trocknen aus dem Stängelsaft nachreiften und höchste Ölausbeute brachten.",
+            "ko": "Das Warten auf grüne Kronenkapseln ließ den trockenen Wind einen guten Teil der unteren Saat verwehen."
+          },
+          {
+            "t": "Kleine Garben zeltförmig auf geflochtenen Matten gegeneinander lehnen und in drei Durchgängen sanft mit einem Stock ausklopfen",
+            "stat": "cra",
+            "ok": "Kein Stäubchen vermischte sich mit den prallen, nussigen Körnern, sodass reicher Ölduft weithin strömte.",
+            "ko": "Zu dick gebundene Garben hielten innen Feuchtigkeit fest, bis man sie öffnete und zu schmalen Bündeln schnürte."
+          },
+          {
+            "t": "Vor plötzlichen Herbstböen luftige Scheunentraufen freiräumen, um Trockenmatten rasch ins Innere zu holen",
+            "stat": "tac",
+            "ok": "Das flinke Bergen der Matten unters trockene Vordach beim ersten Regen bewahrte jedes Korn vor Schimmel.",
+            "ko": "Böen warfen einige Bündel am Hofrand um, sodass Helfer weggesprungene Körner zurück auf die Matte fegten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag20",
+      "m": "scene",
+      "title": "Haupttriebe der Rankpflanzen stutzen: {a}",
+      "ladder": [
+        "eine Kürbisgrube am Buschkleezaun",
+        "der Sommergarten hinter der Soßentopf-Terrasse",
+        "ein Melonen- und Kürbishof vor Suwons Stadtmauer",
+        "ein Gemüsegarten am Fuß des Baebongsan in Yangju",
+        "der Gemüse-Gildenhof an der Haengju-Fähre in Goyang",
+        "das Frühmelonendorf Gangdong in Gimhae",
+        "das Sommerkürbisfeld des Königlichen Gemüseamts",
+        "der Rankpflanzen-Zuchtgarten des Königlichen Obsthofs",
+        "die Melonenbeete für die Hoftafel im Inneren Palast",
+        "das Ganzjahres-Gemüseinstitut der Königlichen Küche"
+      ],
+      "scene": {
+        "setup": "Bei {a} verheddern sich Ranken auf feuchtem Boden, werfen dichten Schatten und tragen nur männliche Blüten, während junge Früchte faulen. Hauptspitzen müssen gekappt und Nebentriebe auf stabile Spaliere gehoben werden.",
+        "opts": [
+          {
+            "t": "Haupttriebe nach dem fünften Knoten kappen, damit fruchttragende Seiten- und Nebentriebe austreiben",
+            "stat": "int",
+            "ok": "An jedem neuen Seitentrieb drängten sich weibliche Blüten, bis die Erntekörbe überquollen.",
+            "ko": "Das versehentliche Kappen einer Haupttrieb-Sorte verzögerte den Fruchtansatz, bis Seitentriebe nachwuchsen."
+          },
+          {
+            "t": "Stabile Spaliere aus Bambus und Buschklee kreuzweise binden und Ranken locker mit Strohgarn fixieren",
+            "stat": "cra",
+            "ok": "Sonne und Wind erreichten jedes Blatt, beendeten Fäulnis durch Erdspritzer und zogen gerade, schöne Kürbisse.",
+            "ko": "Zu flach gesetzte Spalierpfosten neigten sich unter der Fruchtlast, bis Querstreben sie abstützten."
+          },
+          {
+            "t": "Morgens Pollen männlicher Blüten von Hand auf weibliche Narben tupfen, für sicheren Fruchtansatz auch ohne Bienen",
+            "stat": "tac",
+            "ok": "Selbst unter grauem Monsunhimmel setzte jede Blüte an und lieferte begehrtes Frischgemüse in knapper Zeit.",
+            "ko": "Bestäuben direkt nach dem Regen mit feuchtem Pollen brachte wenig Erfolg und erforderte am nächsten Morgen Nacharbeit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag21",
+      "m": "scene",
+      "title": "Notzeiten-Tarosäume pflanzen: {a}",
+      "ladder": [
+        "eine feuchte Brachecke neben dem Brunnen",
+        "ein schattiger Randstreifen unter dem Reisfelddamm",
+        "ein Notfrucht-Weiler am Seomjingang in Gokseong",
+        "ein Vorratsacker im Kreis Nagan bei Suncheon",
+        "ein krisensicherer Berghof in Cheongsong",
+        "ein Notgarten am Fuß des Irwolsan in Yeongyang",
+        "ein Ödland-Versuchsfeld der Provinz Chungcheong",
+        "das Nebenfeld am Dorfspeicher des Hilfsamts",
+        "das Notfrucht-Prüffeld des Steuerministeriums",
+        "die Zentrale für Notfrüchte der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Bei {a} liegen schattige, sumpfige Winkel brach, wo Getreide versagt, doch jede Handvoll Notnahrung rettet im kargen Frühjahr Leben. Schädlingsfreie Knollenfrüchte sollen diese Ränder füllen, ohne das Hauptgetreide zu verdrängen.",
+        "opts": [
+          {
+            "t": "Schatten- und nässefeste Taro-Knollen nach Hilfshandbüchern an Grabenrändern und Mauerschatten setzen",
+            "stat": "int",
+            "ok": "Faustgroße Knollen aus einst ungenutzten Ecken brachten alle Hütten satt über die magere Frühlingszeit.",
+            "ko": "Direkt in schnellen Grabenkurven gesetzte Horste verloren bei Hochwasser Erde, bis Steinränder sie schützten."
+          },
+          {
+            "t": "Im Sommer nur äußere Blattstiele für Suppen ernten und Erde hoch anhäufeln, damit die Knollen schwellen",
+            "stat": "cra",
+            "ok": "Getrocknete Sommerstiele lieferten Beilagen, während im Herbst dichte Tochterknollen an den Mutterwurzeln hingen.",
+            "ko": "Wer zu viele grüne Stiele für Suppe schnitt, schwächte das Wurzelwachstum und erntete kleinere Herbstknollen."
+          },
+          {
+            "t": "Zögernden Dörflern zeigen, wie man Knollen in Reiswaschwasser abkocht, um Schärfe für Brei und Fladen zu nehmen",
+            "stat": "spe",
+            "ok": "Überzeugt vom nussigen, zarten Geschmack bepflanzten alle Höfe jeden freien Zaunschatten im Dorf.",
+            "ko": "Ein ungeduldiger Koster biss in einen halbgaren Stiel und spürte Kratzen im Hals, bis langes Kochen Sicherheit bewies."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag22",
+      "m": "scene",
+      "title": "Saatgutspeicher vor Kornkäfern schützen: {a}",
+      "ladder": [
+        "eine Korntruhe in der Ecke der Hauptveranda",
+        "Saatgutkrüge im reetgedeckten Schuppen",
+        "ein Saatgutspeicher-Gehöft in Icheon Janghowon",
+        "das Getreidesaat-Gildenhaus am Hafen Ganggyeong",
+        "der Gemeinschafts-Saatgutspeicher im Dorf Jeonju",
+        "das Nebensaatgut-Gewölbe Gaheungchang in Chungju",
+        "der Provinz-Saatgutspeicher des Tributamts",
+        "das Reserve-Saatgutlager des Heeresproviantamts",
+        "der Zeremonial-Saatgutspeicher des Ritualamts",
+        "das Ständige Saatgutarchiv des Königlichen Heiligen Felds"
+      ],
+      "scene": {
+        "setup": "Bei {a} regen sich Käfer und Kornmotten im kostbaren Saatgut fürs nächste Jahr, während Mauselöcher feuchte Luft an die Keime lassen. Lagertricks müssen Schädlinge und Nässe bannen, ohne der Keimkraft zu schaden.",
+        "opts": [
+          {
+            "t": "Knochentrockene Eichenholzkohle und Branntkalk-Beutel unter Krüge legen und Saat mit Szechuanpfeffer, Chili und Ginkgoblättern abdecken",
+            "stat": "int",
+            "ok": "Würziger Kräuterduft und trockene Luft hielten bis zur Frühjahrsaussaat jeden einzelnen Kornkäfer fern.",
+            "ko": "Dünner Hanf eines Kalkbeutels ließ etwas Staub auf die Spelzen rieseln, was doppelt genähte Baumwollsäcke nötig machte."
+          },
+          {
+            "t": "Wandrisse mit Dachziegelbruch und Kalkmörtel stopfen und Krugmündungen mit Maulbeerpapier und Lehm fest versiegeln",
+            "stat": "cra",
+            "ok": "Die lückenlose Versiegelung beendete winterliche Mäuseplagen völlig und hielt die Keimrate über fünfundneunzig Prozent.",
+            "ko": "Ein zu früh verschlossener Krug mit sonnenwarmem Saatgut zog innen Kondenswasser und musste auf Matten neu lüften."
+          },
+          {
+            "t": "Holztäfelchen mit Sorte und Erntejahr an jeden Krug hängen und an klaren Tagen schattige Lüftungsrunden ansetzen",
+            "stat": "tac",
+            "ok": "Dutzende seltene Landsorten blieben sortenrein ohne ein einziges fremdes Korn und behielten volle Keimkraft.",
+            "ko": "Einfache Tintenschilder verwischten beim Anfassen, bis geschnitzte und eingebrannte Zeichen sie dauerhaft machten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag23",
+      "m": "scene",
+      "title": "Pegelmarken am Schleusenwehr setzen: {a}",
+      "ladder": [
+        "ein kleines Steinwehr im Bergtal",
+        "der Grenzgraben zwischen Ober- und Unterdorf",
+        "der Bewässerungsbund Daejeji in Uiseong",
+        "der Unterlandkanal von Uirimji in Jecheon",
+        "das Verteilerwehr Manseokgeo in Suwon",
+        "die Hauptkanal-Gabelung der Gimje-Ebene",
+        "das staatliche Wasseramt Namdaeji in Yeonan",
+        "die Schlichtungsstelle für Wasserstreit in Gyeonggi",
+        "das Großwehr-Kontrollhaus des Speicheramts",
+        "das Normamt für Bewässerung der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Nach langer Dürre bei {a} brechen und sperren Bauern oberer und unterer Felder nachts die Dämme, kurz vor Prügeleien mit Hacken. Eine gerechte Mengenverteilung nach Fläche und Wasserstand muss die Wut ablösen.",
+        "opts": [
+          {
+            "t": "Stauvolumen und Feldflächen vermessen, Pegelkerben in einen Granitpfeiler meißeln und Torbreiten genau festlegen",
+            "stat": "int",
+            "ok": "Eindeutige Steinregeln beendeten Willkür und leiteten Wasser gleichmäßig bis zu den entlegensten Unterfeldern.",
+            "ko": "Unterschätzte Versickerung auf Sandstreifen erforderte eine Nachmessung vor Ort, um ihren Anteil zu erweitern."
+          },
+          {
+            "t": "Dicke Eichenbohlen in Nuten einpassen, die einzeln gleiten, um den Durchfluss exakt zu dosieren",
+            "stat": "cra",
+            "ok": "Anders als undichte Lehm- und Steindämme regelten dichte Eichenbretter die Schwellenhöhe mühelos ohne Tropfenverlust.",
+            "ko": "Aufgequollene Bretter klemmten in den Nuten, bis Keilgriffe und Talg sie wieder leichtgängig machten."
+          },
+          {
+            "t": "Älteste beider Seiten versammeln, um einen Tag-und-Nacht-Wechselpakt samt gemeinsamer Wache zu besiegeln",
+            "stat": "cha",
+            "ok": "Verbittertes nächtliches Misstrauen schwand, als beide Dörfer gemeinsam das Kanalunkraut jäteten.",
+            "ko": "Ein ahnungsloser Bursche aus dem Unterdorf griff in der Dämmerung einen Damm an, bis Älteste Ruhe schufen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag24",
+      "m": "scene",
+      "title": "Sonnenhänge für Sonderkulturen wählen: {a}",
+      "ladder": [
+        "der Bambushain-Rand am Hinterhügel",
+        "ein wolkenumspielter Hang unter einem Bergtempel",
+        "eine Teerodung im Hwagae-Tal von Hadong",
+        "ein Hang-Teeversuchsgarten in Boseong",
+        "ein Hochland-Tragant-Standort in Jeongseon",
+        "der Schisandra-Wald am Saejae in Mungyeong",
+        "die Tribut-Grünteepflanzung der Provinz Jeolla",
+        "das Bergkräuter-Prüfgebiet der Armenapotheke",
+        "der Hoftee-Garten des Königlichen Küchenamts",
+        "das Prüfamt für Edelkulturen der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Bei {a} warten edle Teesträucher und Heilsetzlinge aufs Einpflanzen, doch Windschneisen oder nasser Lehm töten Wurzeln im Winter. Sonnenwinkel, Morgennebel und kiesiger Untergrund müssen den rechten Ort weisen.",
+        "opts": [
+          {
+            "t": "Einen Südosthang mit Morgennebel wählen, von einem Kamm vor Nordböen geschützt und auf gut drainierendem Kies",
+            "stat": "int",
+            "ok": "Kein einziger Frostschaden traf die tief wurzelnden Büsche, was eine berühmte Quelle edler Blätter und Kräuter schuf.",
+            "ko": "Ein Westhügel verbrannte die Blätter in der Nachmittagshitze, bis Bambus-Windschutzreihen Schatten spendeten."
+          },
+          {
+            "t": "Vier Fuß tiefe Probegruben ausheben, um Felsplatten und Staunässe zu prüfen, und dabei Kudzuwurzeln roden",
+            "stat": "str",
+            "ok": "Das Aufspüren versteckter Felsbänke unter trügerischem Oberboden rettete Hunderte Setzlinge vor dem Siechtum.",
+            "ko": "Offen gelassene Probegruben fingen vor einem Schauer Regenwasser auf und dienten zugleich als Abflusstest."
+          },
+          {
+            "t": "Saatgut und Setzlinge von heimischen, angepassten Mutterbäumen sammeln, um Kosten und Nachpflanzungen zu sparen",
+            "stat": "biz",
+            "ok": "Günstiger als fremde Ware und viel schneller angewurzelt, sicherten heimische Setzlinge frühe, stabile Ernten.",
+            "ko": "Saat von überalterten Bäumen keimte träge, sodass man frische Samen von kräftigen jungen Beständen las."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ag25",
+      "m": "scene",
+      "title": "Agrarbücher erläutern: {a}",
+      "ladder": [
+        "der Pavillonbaum-Platz vor dem Dorftor",
+        "eine Dorf-Gemeindestube am Winterabend",
+        "das Bauernforum am Markttag in Anseong",
+        "die Agrarhalle der Konfuzius-Schule in Naju",
+        "das Versammlungshaus der Garnison Hwaseong in Suwon",
+        "die Halle der vierzig Kreisbeamten in Chungcheong",
+        "der Lehrsaal der siebzig Bezirke in Gyeongsang",
+        "das Praxis-Agrarseminar am Sungkyunkwan",
+        "der Klassiker-Lehrsaal am Königlichen Pflugaltar",
+        "der Hofrat für Wohlfahrt der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Bei {a} versammeln sich Bauern und Kreisschreiber, doch schwere Klassiker verstauben im Regal, während alte Fehler fortbestehen. Jahreszeitliche Regeln und frühere Missgriffe müssen anschaulich und volksnah fürs Feld vermittelt werden.",
+        "opts": [
+          {
+            "t": "Joseon-Agrarklassiker in leicht merkbare Volkslieder der vierundzwanzig Sonnenperioden und Sprichwörter fassen",
+            "stat": "spe",
+            "ok": "Selbst schriftunkundige Pflüger summten die Jahreszeiten-Verse und trafen Aussaat und Jäten auf den Tag.",
+            "ko": "Lange Klassikerzitate zu Beginn ließen die hinteren Reihen gähnen, bis kernige Sprichwörter alle wachrüttelten."
+          },
+          {
+            "t": "Unpassende fremde Bräuche aussieben und Bildblätter mit drei auf den Heimatschlag abgestimmten Neuerungen drucken",
+            "stat": "int",
+            "ok": "Klare Zeichnungen zu Pflugtiefe und Düngermischungen verbreiteten sich rasch und hoben kreisweit die Erträge.",
+            "ko": "Das rechtzeitige Entdecken südlicher Doppelernte-Daten für nördliche Druckstöcke ersparte eiligen Neuschnitt."
+          },
+          {
+            "t": "Erfahrene Altbauern zuerst über Feldweisheit sprechen lassen und diese mit Gelehrsamkeit für freiwillige Testfelder verbinden",
+            "stat": "cha",
+            "ok": "Geehrte Älteste stellten ihre besten Felder als Versuchsbeete bereit und entfachten kreisweiten Reformeifer.",
+            "ko": "Der Spott eines Altbauern über Stubengelehrte verflog sofort beim Anblick von der Hacke verschwielter Hände."
+          }
+        ]
+      }
+    }
+  ]
+}

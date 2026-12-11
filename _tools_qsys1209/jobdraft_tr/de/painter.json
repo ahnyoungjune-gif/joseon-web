@@ -1,0 +1,808 @@
+{
+  "job": "painter",
+  "name": "Maler",
+  "chapters": [
+    "Tusche-reibender Laufbursche",
+    "Alaunleim-Grundierlehrling",
+    "Skizzenmaler vom Marktplatz",
+    "Dorf-Stellwandmaler",
+    "Kreis-Sittenbildmaler",
+    "Gastmaler vornehmer Herrenhäuser",
+    "Wahre-Ansichten-Landschaftsmaler",
+    "Geprüfter Maler des Hofmalereiamts",
+    "Leitender Hofmaler für Staatsprotokolle",
+    "Hauptmeister des Königsporträts"
+  ],
+  "templates": [
+    {
+      "id": "pn01",
+      "m": "scene",
+      "title": "Alaunleim-Grundierung gleichmäßig auftragen: {a}",
+      "ladder": [
+        "Halber Bogen grobes Maulbeerpapier",
+        "Reines Aufziehpapier vom Markt",
+        "Starkes Maulbeer-Trägerpapier",
+        "Weißes Baumwollpapier der Kunststube",
+        "Feinfaseriges Namwon-Hanji-Papier",
+        "Rohseide für eine Herrenhaus-Bildrolle",
+        "Achtteiliges Großformat-Malpapier",
+        "Veredelte Tributseide des Hofmalereiamts",
+        "Erlesenes Spezialpapier für Staatsprotokolle",
+        "Feinste Hofseide für ein Königsporträt"
+      ],
+      "scene": {
+        "setup": "Grundierung — {a}: Damit Tusche nicht ausblutet und Farben tief einziehen, muss mit Alaun versetztes Leimwasser ebenmäßig aufgetragen und getrocknet werden. Sammelt sich der Auftrag an einer Stelle, ruinieren Flecken den kostbaren Malgrund.",
+        "opts": [
+          {
+            "t": "Einen breiten Grundierpinsel maßvoll tränken und mit gleichmäßigem Druck längs und quer zur Faser streichen",
+            "stat": "cra",
+            "ok": "Makellos glatt und trommelstraff gespannt entstand ein Grund, der selbst haarfeine Tuschelinien gestochen scharf trägt.",
+            "ko": "An einer Ecke staute sich leicht Leimwasser und hinterließ nach dem Trocknen einen blassen Schatten, sodass der Rand beschnitten werden musste."
+          },
+          {
+            "t": "Den Bogen flach an einem schattigen, luftigen Platz auslegen und Luftfeuchte sowie Trocknungstempo genau überwachen",
+            "stat": "int",
+            "ok": "Das Verhältnis von Alaun und Leim passte ideal zur Witterung und verlieh der Papierfaser seidig feste Spannkraft.",
+            "ko": "Eine falsch eingeschätzte Zugluft wellte eine Ecke vorzeitig und erforderte mühsames Nachglätten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn02",
+      "m": "pact",
+      "title": "Sittenbild-Album anfertigen: {a}",
+      "ladder": [
+        "Waschplatz am Dorfbrunnen",
+        "Schlagholzspiel der Kinder in der Gasse",
+        "Blasebalg-Feuerstelle der Dorfschmiede",
+        "Reissuppenschenke an der Fähre",
+        "Sommerliche Lernstube der Dorfschule",
+        "Bunte Hausiererstände auf dem Landmarkt",
+        "Ringkampfplatz am Bach zum Dano-Fest",
+        "Herbstlicher Dreschplatz auf weitem Feld",
+        "Belebte Marktläden am Glockenturm der Hauptstadt",
+        "Großer Festplatz des friedlichen Volkes"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn03",
+      "m": "scene",
+      "title": "Natürliche Mineralfarbe fein anreiben: {a}",
+      "ladder": [
+        "Gepresster Kiefernruss-Tuscheblock",
+        "Rote Ockerkörner vom Hinterberg",
+        "Gebranntes Muschelkalk-Weißpulver",
+        "Fermentierter Indigoblatt-Farbstoff",
+        "Gehärtetes Gummigutt-Gelbharz",
+        "Zerstoßener grüner Malachit aus Kupfererz",
+        "Tiefblauer Azurit-Mineralstein",
+        "Leuchtend roter Zinnober für Balkenmalerei",
+        "Westlicher Ultramarin-Lapislazuli aus dem Fernhandel",
+        "Reines Echtgoldpulver für Werke vor dem Thron"
+      ],
+      "scene": {
+        "setup": "Farbanreiben — {a}: Im Porzellanmörser muss der Rohstoff staubfein zerrieben und mit warmem Tierleim zur leuchtenden Malfarbe angerührt werden. Grobes Korn blättert später vom Bildgrund ab, während zu dicker Leim die Pinselspitze zäh verklebt.",
+        "opts": [
+          {
+            "t": "Mit kräftigem Handgelenk geduldig den Stößel führen und nur feinste Schwebeteilchen aus dem oberen Aufguss abschöpfen",
+            "stat": "str",
+            "ok": "Edelsteinklar und samtig trat ein tiefer Farbton hervor, dessen Leuchtkraft niemals verblassen wird.",
+            "ko": "Ungeduldiges Zerstoßen mit bloßer Armkraft ließ gröbere Körnchen durchrutschen und machte den Farbauftrag leicht rau."
+          },
+          {
+            "t": "Wärme und Zähigkeit des im Wasserbad gelösten Leims mit der Fingerspitze prüfen und tropfengenau beimischen",
+            "stat": "cra",
+            "ok": "Die geschmeidige Bindung schmiegte sich perfekt ums Pinselhaar und ergab selbst in vielen Schichten klaren Glanz.",
+            "ko": "Bereits leicht abgekühlter Leim ließ die Farbe stocken, sodass alles behutsam neu erwärmt und gelöst werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn04",
+      "m": "pact",
+      "title": "Feinpinsel pflegen und herrichten: {a}",
+      "ladder": [
+        "Ausgefranster Ziegenhaar-Übungspinsel",
+        "Schafshaarpinsel mit Bambusschaft",
+        "Spannkräftiger Wieselhaar-Feinpinsel",
+        "Feinspitziger Feldhasenhaar-Pinsel",
+        "Kräftiger Dachshaar-Konturenpinsel",
+        "Haarfeiner Gesichtspinsel für Augenbrauen",
+        "Breiter Flachpinsel für weite Bildgründe",
+        "Meistergefertigter Eichhörnchenhaar-Langpinsel",
+        "Erstklassiger Dienstpinsel des Hofmalereiamts",
+        "Höchster Meisterpinsel der Hofmaler vor dem Thron"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pn05",
+      "m": "scene",
+      "title": "Landschaft nach der Natur vor Ort malen: {a}",
+      "ladder": [
+        "Kiefernwald-Hügel hinter dem Dorf",
+        "Nebelverhangene Felsklippe am Flussufer",
+        "Schroffe Felsgipfel am Fuß des Inwang-Berges",
+        "Seidenraupenkopf-Felsen am gewundenen Han-Fluss",
+        "Wasserfallschlucht im Samgak-Gebirge",
+        "Kiefernbewachsene Küstenklippen von Gwandong",
+        "Wolkenumspielte Oksun-Felsnadeln von Danyang",
+        "Basaltsäulen-Küste am Chongseok-Pavillon",
+        "Zehntausend-Formen-Felsen am Hauptgipfel des Geumgang-Gebirges",
+        "Schneebedeckte zwölftausend Zinnen des winterlichen Gaegol-Gebirges"
+      ],
+      "scene": {
+        "setup": "Freilichtstudie — {a}: Mit umgehängter Pinseltasche auf halber Höhe sitzend gilt es, das mächtige Knochengerüst der Natur direkt aufs Papier zu bannen. Plötzliche Talwinde und ziehende Nebelschwaden verwandeln das Felsgesicht mit jedem Augenblick.",
+        "opts": [
+          {
+            "t": "Mit wuchtigen Axthieb-Strichen wie gespaltener Fels die rohe Wucht des Berges in einem einzigen Schwung festhalten",
+            "stat": "cra",
+            "ok": "Lebendig atmende Felswände und rauschende Kiefern drängten so kraftvoll aufs Blatt, als sprengten sie den Bildrand.",
+            "ko": "Überschäumender Schwung ließ dem fernen Himmel zu wenig Freiraum und erzwang einen frischen Papierbogen."
+          },
+          {
+            "t": "Das Aufreißen des Nebels und die Tiefenstaffelung geduldig beobachten, um nur die tragenden Hauptlinien herauszuschälen",
+            "stat": "tac",
+            "ok": "Klare Auswahl zwischen Weglassen und Betonen offenbarte auf einen Blick die erhabene Klarheit heimischer Berge.",
+            "ko": "Zu langes Warten auf bestes Licht ließ die Sonne sinken, sodass feine Einzelheiten erst in der Herberge aus dem Gedächtnis ergänzt wurden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn06",
+      "m": "pact",
+      "title": "Vier-Edle-Faltwand bemalen: {a}",
+      "ladder": [
+        "Stube des Dorfschulmeisters",
+        "Hauptstube eines reichen Großbauern im Nachbarkreis",
+        "Lehrveranda der konfuzianischen Kreisschule",
+        "Ehrengastgemach des amtlichen Gästehauses",
+        "Große Außenhalle eines vornehmen Adelshauses",
+        "Amtshalle des Provinzgouverneurs",
+        "Großer Empfangsraum eines Hauptstadtministers",
+        "Versammlungsraum der Königlichen Akademie",
+        "Privatbibliothek im Anwesen eines Königlichen Prinzen",
+        "Rückwand hinter dem Arbeitsthron des Herrschers"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "pn07",
+      "m": "scene",
+      "title": "Lebendigen Geist im Porträt einfangen: {a}",
+      "ladder": [
+        "Ehrenfest feiernder ländlicher Dorfvorsteher",
+        "Sanftmütiger betagter Kreisgelehrter",
+        "Scharfblickender Vorsteher des Lokalrats",
+        "Stattlicher Militäroffizier der Garnison",
+        "Tiefgelehrter Vorsteher einer Privatakademie",
+        "Strenger Oberzensor des Kontrollamts",
+        "Kampferprobter Flottenbefehlshaber dreier Südprovinzen",
+        "Weißhaariger ehrwürdiger Oberster Staatsrat",
+        "Hochverdienter Staatsmann ersten Ranges",
+        "Vom ganzen Volk verehrter regierender König"
+      ],
+      "scene": {
+        "setup": "Porträtsitzung — {a}: Aufrecht gegenüber sitzend gilt es, nicht bloß die Gesichtszüge, sondern auch die innere Würde im Blick unversehrt auf Seide zu bannen. Sitzt auch nur ein Barthaar oder eine Falte falsch, droht Zurückweisung wegen fehlender Beseeltheit.",
+        "opts": [
+          {
+            "t": "Mit angehaltenem Atem und haarfeinem Gesichtspinsel jedes einzelne Barthaar samt Altersflecken Schicht um Schicht aufbauen",
+            "stat": "cra",
+            "ok": "Spiegelgleiche Hauttöne und funkelnde Augen erwachten zum Leben und entlockten allen Anwesenden staunende Rufe.",
+            "ko": "Übermäßige Vertiefung in kleinste Fältchen ließ den Blick leicht erstarren, sodass der letzte Pupillenpunkt neu gesetzt werden musste."
+          },
+          {
+            "t": "Durch ungezwungenes Gespräch die starre Miene lösen und genau den Moment einfangen, in dem Wesen und Charakter aufscheinen",
+            "stat": "cha",
+            "ok": "Die verkrampfte Mundpartie entspannte sich weich, und unverwechselbare persönliche Würde zog tief ins Bildnis ein.",
+            "ko": "Lebhaftes Plaudern verschob die Haltung ein wenig, sodass Beamtenhut und Gewandwinkel neu ausgerichtet werden mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn08",
+      "m": "pact",
+      "title": "Dancheong-Balkenmuster farbig fassen: {a}",
+      "ladder": [
+        "Kleiner Pavillon am Dorfeingang",
+        "Einsäulentor einer stillen Bergklause",
+        "Außentor-Dachgesims der konfuzianischen Kreisschule",
+        "Aussichtsreicher großer Flusspavillon",
+        "Haupthallenbalken eines uralten Bergklosters",
+        "Mächtiger Torturm des Südtors der Kreisstadt",
+        "Deckengebälk im Haupttorturm der Provinzverwaltung",
+        "Schrein- und Geistertor-Gesims eines Königsgrabes",
+        "Mittleres Konsolengebälk des Großen Südtors der Hauptstadt",
+        "Drachenbaldachin über dem Thron des Hauptpalasts"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "pn09",
+      "m": "scene",
+      "title": "Feierlichen Zeremonialzug im Staatsprotokoll festhalten: {a}",
+      "ladder": [
+        "Amtsantrittszug eines neuen Kreislandrats",
+        "Inspektionsgefolge eines Provinzgouverneurs",
+        "Aufbruchszug einer diplomatischen Auslandsgesandtschaft",
+        "Feierliche Zeremonie zur Ernennung des Kronprinzen",
+        "Sänftenkolonne der Brautgaben einer Königlichen Hochzeit",
+        "Königliche Wagengarde auf dem Weg zum Ahnenschrein",
+        "Großer Staats-Trauerzug für einen verstorbenen Herrscher",
+        "Prachtvolles Königsgefolge zur Festung Hwaseong",
+        "Feierliches Hofbankett im Königspalast",
+        "Große Huldigungsversammlung zur Thronbesteigung eines neuen Königs"
+      ],
+      "scene": {
+        "setup": "Protokollbildrolle — {a}: Hunderte Reiter, Pferde und Banner in Reih und Glied müssen streng nach höfischer Ordnung bis ins kleinste Detail verzeichnet werden. Schon eine falsche Gewandfarbe oder vertauschte Lanzenhaltung zieht einen Verweis wegen Ritenbruchs nach sich.",
+        "opts": [
+          {
+            "t": "Vorab die Register und Zeremonialschriften des Ritenamts abgleichen, um Rangfarben und Ehrenzeichen lückenlos einzuteilen",
+            "stat": "int",
+            "ok": "Unzählige Figuren und Geräte standen ohne geringste Abweichung in vollkommener Ordnung und wurden als Vorbild gerühmt.",
+            "ko": "Gründlichstes Aktenstudium drängte den Abschluss dicht ans Fristende, sodass beim Schein der Öllampe fieberhaft gemalt werden musste."
+          },
+          {
+            "t": "Auf sauber gezogenem Maßraster jedem Hufwinkel und jeder Schrittbewegung lebendige Spannkraft einhauchen",
+            "stat": "cra",
+            "ok": "Selbst inmitten strengster Etikette schienen Trommelschlag und Hufgetrappel förmlich aus der Bildrolle zu klingen.",
+            "ko": "Der Helmschmuck eines hinteren Wachsoldaten geriet im falschen Ton, musste mit Muschelweiß überdeckt und sauber korrigiert werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn10",
+      "m": "pact",
+      "title": "Alte Meisterwerke kopieren und Pinselführung schulen: {a}",
+      "ladder": [
+        "Vom Lehrmeister hinterlassenes Tuschebambus-Vorlagenheft",
+        "Landschafts-Skizzenalbum eines früheren Hofmalers",
+        "Nachbildung der Traumreise ins Pfirsichblütenland nach An Gyeon",
+        "Bildrolle des Wasser betrachtenden Gelehrten nach Kang Hui-an",
+        "Farbstudie der Gräser und Insekten nach Sin Saimdang",
+        "Kühnes Bodhidharma-Tuscheblatt nach Kim Myeong-guk",
+        "Feinlinige Selbstbildnis-Vorlage nach Yun Du-seo",
+        "Jeong Seons Wahre-Ansichten-Panorama des Geumgang-Gebirges",
+        "Geheimes Unsterblichen-Rollbild des Hofmalereiamts nach Kim Hong-do",
+        "Schatzgleich gehütete Original-Meisterwerke aus der Königlichen Sammlung"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn11",
+      "m": "scene",
+      "title": "Entwurf nach eigenwilligen Kundenwünschen überarbeiten: {a}",
+      "ladder": [
+        "Auf Standesehre bedachter reicher Großbauer",
+        "Wählerischer Vorsteher eines Hauptstadt-Marktladens",
+        "Streng auf Feng-Shui achtender Ältester einer Dolmetscherfamilie",
+        "Auf strikte Riten pochender Stammhalter eines Hauptgeschlechts",
+        "Kennerhafter Dichter und Tuschefreund aus dem Südviertel",
+        "Quellenkritischer Gelehrter des Königlichen Berateramts",
+        "Vornehme Würde schätzende Hausherrin einer Adelsfamilie",
+        "Kritteliger Sekretär aus dem Ritenministerium",
+        "Unnachgiebig auf Vorschriften achtender Hofkommissar",
+        "Ästhetisch anspruchsvoller Würdenträger des Königshauses"
+      ],
+      "scene": {
+        "setup": "Entwurfsprüfung — {a}: Kaum liegt die Weidenkohle-Vorzeichnung vor, stößt die Anordnung samt Faltenwurf auf skeptisches Kopfschütteln. Blindes Nachgeben tötet die Spannkraft des Werks, doch sturer Widerspruch lässt den Auftrag platzen.",
+        "opts": [
+          {
+            "t": "Die gewünschte Glückssymbolik und Würde klug aufzeigen und überzeugend den tieferen Sinn des Bildaufbaus darlegen",
+            "stat": "spe",
+            "ok": "Begeistert schlug sich das Gegenüber aufs Knie, bekannte freimütig den eigenen engen Blick und legte großzügiges Honorar drauf.",
+            "ko": "Zu gelehrte Kunsttheorie kränkte den Stolz des Auftraggebers und zog wiederholte Änderungswünsche im Detail nach sich."
+          },
+          {
+            "t": "Die Kohlestriche leicht abfegen und vor Ort flink einen Kompromiss skizzieren, der Wunsch und Pinselschwung vereint",
+            "stat": "biz",
+            "ok": "Der mühelos vor den Augen neu erstehende Entwurf überzeugte sofort und brachte gleich den nächsten Faltwand-Auftrag ein.",
+            "ko": "Zusätzliches Zierwerk füllte zum Gefallen des Kunden den Freiraum, hinterließ im eigenen Herzen jedoch leises Bedauern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn12",
+      "m": "pact",
+      "title": "Neujahrs-Schutzbilder malen: {a}",
+      "ladder": [
+        "Reisigpforte des Nachbarhauses",
+        "Holztor der Stammschenke",
+        "Speichertür des Hafenmaklers",
+        "Mitteltor eines Kreisbeamtenhauses",
+        "Ragendes Haupttor eines Gutsherrn",
+        "Amtsportal des Garnisonskommandanten",
+        "Eingangstore der Sechs Ministerien der Hauptstadt",
+        "Hauptportal des Anwesens eines Königssippenherrn",
+        "Seitentor der Kronprinzenhalle",
+        "Neujahrs-Türflügel der Haupthalle des Königspalasts"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn13",
+      "m": "scene",
+      "title": "Auswahlprüfung für Hofmaler erfolgreich bestehen: {a}",
+      "ladder": [
+        "Grundstrich-Eingangsfach der Malschülerstube",
+        "Praktische Tuschebambus-Prüfung für Nachwuchsmaler",
+        "Darstellungswettstreit für Blumen, Vögel und Tiere",
+        "Perspektivaufgabe zu Landschaft und Pavillonbau",
+        "Prüfung zu Gewandfalten und lebendiger Figurenhaltung",
+        "Reguläre Besoldungsprüfung für die obere Rangstufe",
+        "Sonderauswahl-Wettstreit um den ersten Berufungsplatz",
+        "Königliche Sonderprüfung für Maler in Bereitschaft",
+        "Eignungsprüfung für abgeordnete Maler der Protokollbehörde",
+        "Endauswahl zum obersten leitenden Hofmalermeister"
+      ],
+      "scene": {
+        "setup": "Hofmalerprüfung — {a}: Noch ehe das Räucherstäbchen niederbrennt, muss ein vollendetes Gemälde passend zum gestellten Gedichtvers vorliegen. Wer sich vom raschen Pinselscharren der Nachbarn hetzen lässt, verliert zuerst die Ruhe im Tuschestrich.",
+        "opts": [
+          {
+            "t": "Klassische Anspielung und verborgenen Hintersinn des Prüfverses scharf durchdringen und eine frische Komposition wählen",
+            "stat": "int",
+            "ok": "Der kühne und zugleich edle Bildaufbau traf den Kern des Verses so genau, dass sämtliche Prüfer die Höchstnote vergaben.",
+            "ko": "Tiefes Durchdenken ließ zum Schluss wenig Spielraum, sodass der Freiraum rund ums Ecksiegel etwas knapp geriet."
+          },
+          {
+            "t": "Ganz dem tausendfach geschulten Fingerspitzengefühl vertrauen und mit kühnem Ein-Atemzug-Pinselstrich voller Tonstufen glänzen",
+            "stat": "cra",
+            "ok": "Ohne Zaudern tanzten Bambusblätter und Felsadern von der Pinselspitze und sicherten einstimmig den ersten Rang.",
+            "ko": "Überschäumende Kraft ließ ein winziges Tröpfchen Tusche spritzen, das geistesgegenwärtig als Felsmoos getarnt die Lage rettete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn14",
+      "m": "pact",
+      "title": "Erinnerungsbild einer Gelehrtenzusammenkunft malen: {a}",
+      "ladder": [
+        "Ehemaligentreffen der konfuzianischen Kreisschule",
+        "Jahrgangstreffen der erfolgreichen Lizentiatenprüflinge",
+        "Abschiedsbankett für einen scheidenden Landrat",
+        "Zusammenkunft junger Gelehrter der Königlichen Lesehalle",
+        "Geselliges Mahl der Schreiber des Königlichen Sekretariats",
+        "Kollegiales Bankett der Inspektoren des Kontrollamts",
+        "Han-Fluss-Bootsausflug der Beamten des Finanzministeriums",
+        "Aufnahmefeier der Sechs Minister in den Ältestenrat",
+        "Dankesfest erfolgreicher Staatsprüflinge für ihre Prüfer",
+        "Großes Ehrenbankett verdienter greiser Staatsminister"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "pn15",
+      "m": "scene",
+      "title": "Beschädigtes Kulturgut restaurieren und neu kaschieren: {a}",
+      "ladder": [
+        "Feucht gewellte alte Hängerolle einer Dorfschule",
+        "Von Motten angefressene Erbstück-Faltwand eines Stammhauses",
+        "Rußgeschwärzter Großbanner-Entwurf eines alten Bergklosters",
+        "An den Ecken ausgefranstes Bilderalbum eines berühmten Gelehrten",
+        "Schimmelbefallenes Ahnenbildnis eines verdienten Würdenträgers",
+        "Von Regenwasser durchzogene Gebietskarte des Bezirksamts",
+        "Verblasstes Drei-Generationen-Gemäldealbum einer Adelsfamilie",
+        "Sich ablösende alte Landkarte der Königlichen Hofbibliothek",
+        "Abgenutzte Einfassung eines Königlichen Stammbaumregisters",
+        "Durch Brandschaden gezeichnetes Bildnis eines früheren Königs"
+      ],
+      "scene": {
+        "setup": "Restaurierung — {a}: Brüchiger Bildträger und abblätternde Farbe verlangen behutsames Zerlegen, um dem fragilen Erbstück neues Leben einzuhauchen. Ein einziger Fehlgriff beim Ablösen der alten Rückpapierschicht zerreißt die erhaltenen Pinselstriche unwiederbringlich.",
+        "opts": [
+          {
+            "t": "Alten Kleister mit lauwarmem Wasserdampf geduldig lösen und mit der Bambusklinge Schicht um Schicht vorsichtig abheben",
+            "stat": "cra",
+            "ok": "Kein einziger Originalstrich nahm Schaden, und auf frischem Maulbeerpapier gelang die Retusche im exakt gleichen Altton.",
+            "ko": "Am mürbsten Rand zeigte sich ein haarfeiner Riss, der mit hauchdünnem Reparaturpapier unsichtbar hinterlegt wurde."
+          },
+          {
+            "t": "Zuerst historische Pigmente und Papierfasern analysieren, um völlig bruchlose Restaurierungsmaterialien abzustimmen",
+            "stat": "int",
+            "ok": "Keine Spur des Eingriffs blieb sichtbar, die alte Würde erstrahlte neu, und der Sammler ergriff tief gerührt beide Hände.",
+            "ko": "Passendes gealtertes Papier aufzutreiben kostete doppelte Mühe, bewahrte das Werk dafür aber sicher vor jedem Verziehen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn16",
+      "m": "pact",
+      "title": "Tier- und Blumenbild in feiner Manier malen: {a}",
+      "ladder": [
+        "Spatzen und Wildchrysanthemen neben den Sojakrügen",
+        "Pirol auf grünendem Weidenzweig im Frühling",
+        "Unter Gartenblüten nach Schmetterlingen lauernde Katze",
+        "Auf dem Lotosteich schwimmendes Mandarinenten-Paar",
+        "Prächtiger Pfau inmitten blühender Pfingstrosen",
+        "Scharfblickender Jagdfalke auf knorrigem Kiefernast",
+        "Wildgänseschar über mondbeschienenem Schilffeld",
+        "Auf steiler Felsklippe brüllender Bergtiger",
+        "Langes Leben verheißende alte Kiefer mit weißen Kranichen",
+        "Glückverheißendes Phönixpaar im Blauglockenbaum"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn17",
+      "m": "scene",
+      "title": "Bei geselliger Dichtrunde aus dem Stegreif Tuschebild malen: {a}",
+      "ladder": [
+        "Mondschau-Runde der Gelehrten aus der Nachbarschaft",
+        "Frühlingsblüten-Dichtertreffen im Uferpavillon",
+        "Pflaumenblüten-Runde kunstsinniger Freunde im Bambushain",
+        "Vom Kreislandrat gegebenes Lotosblüten-Bankett",
+        "Sommerlicher Dichterkreis beim Füßekühlen am Gebirgsbach",
+        "Herbstliches Laternen-Literatentreffen im Südviertel",
+        "Schneeschau-Weinrunde vornehmer Herren im Nordviertel",
+        "Literarisches Empfangsbankett zu Ehren fremder Gesandter",
+        "Dichtertreffen der Gelehrten der Königlichen Hofbibliothek",
+        "Blütenschau-Dichterfest vor dem Thron im Palastgarten"
+      ],
+      "scene": {
+        "setup": "Stegreifmalerei — {a}: Wo Weinschalen und frisch gedichtete Verse kreisen, soll mitten im Saal ein Tuschebild entstehen, das den Klang der Dichtung aufnimmt. Dutzende Kenneraugen ruhen gespannt auf der Pinselspitze und dulden kein Zögern.",
+        "opts": [
+          {
+            "t": "Den frischen Vers leise nachsprechen, seinen Nachklang aufnehmen und mit luftigem Ausdrucksbild voller schöner Leere antworten",
+            "stat": "cha",
+            "ok": "Gedicht und Tusche verschmolzen wie aus einem Guss, Beifall brandete auf, und die gesellige Kunstfreude erreichte ihren Gipfel.",
+            "ko": "Vom Schwung berauscht gezogene Linien streiften das Schriftfeld, sodass der Dichter seine Widmung in feiner Kleinschrift setzte."
+          },
+          {
+            "t": "Stimmung der Runde und Geschmack des Ehrengastes rasch erfassen und ohne Stocken ein glückverheißendes Jahreszeitenmotiv malen",
+            "stat": "tac",
+            "ok": "Würde des Anlasses und Jahreszeit trafen so rein zusammen, dass der Ehrengast das Blatt sofort zum Familienschatz erklärte.",
+            "ko": "Das bewährte Motiv gelang zwar tadellos, ließ jedoch jüngere Literaten, die auf kühnen Bruch gehofft hatten, leicht bedauernd zurück."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn18",
+      "m": "pact",
+      "title": "Naturgetreue Landkarte zeichnen: {a}",
+      "ladder": [
+        "Bewässerungswehre und Feldwege des Unterdorfs",
+        "Schiffskanäle und Anlegestellen rund um die Nachbarfähre",
+        "Amtsgebäude und Marktstraßen des Kreishauptorts",
+        "Bergfestungsmauern und Zugangswege zum Signalfeuerberg",
+        "Östliche Postrouten durch neun Kreise von Gwandong",
+        "Seewege der Steuergetreideschiffe aus den Südprovinzen",
+        "Grenzfestungen und Verteidigungslinien im hohen Norden",
+        "Detailplan sämtlicher Viertel der fünf Hauptstadtbezirke",
+        "Große Gesamtkarte der Berge und Flüsse aller Acht Provinzen",
+        "Militärische Grenzkarte des Grenzverteidigungsrats für den König"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "pn19",
+      "m": "scene",
+      "title": "Gelehrtenregal-Stillleben mit Rückseitenfärbung vollenden: {a}",
+      "ladder": [
+        "Reibstein und Bücherstapel auf einem Gelehrtentisch",
+        "Blauweiße Porzellanvase mit blühenden Narzissen",
+        "Antikes Bronze-Räuchergefäß samt Schriftrollen",
+        "Mit Pfauenfeder bestückter Pinselbecher und Siegelsteine",
+        "Obstschale voller Granatäpfel und Fingerzedernfrüchte",
+        "Kostbares Bücherregal mit Brille und Schlaguhr",
+        "Vierteiliges symmetrisches Studierzimmer-Schätze-Gemälde",
+        "Sechsteiliges Schmuckbild für die Bibliothek eines Adelshauses",
+        "Achtteilige Prachtfaltwand für das Bücherarchiv bei Hofe",
+        "Zehnteiliges Großes Bücherregal-Gemälde hinter dem Königsthron"
+      ],
+      "scene": {
+        "setup": "Rückseitenmalerei — {a}: Nach exaktem Maßraster angelegt, gewinnt die Darstellung ihre plastische Tiefe durch Farbaufträge von der Rückseite des Malgrunds. Wer das Durchscheinen zwischen Vorder- und Rückseite falsch berechnet, lässt die Gefäße stumpf und flach wirken.",
+        "opts": [
+          {
+            "t": "Von der Rückseite sanfte Grundtöne mehrschichtig aufbauen und vorn präzise Licht- und Schattenstufen darüberlegen",
+            "stat": "cra",
+            "ok": "Bücher und Porzellan leuchteten in so greifbarer Tiefe, als könne man die Hand direkt ins Regal ausstrecken.",
+            "ko": "Die rückseitige Farbe zog eine Spur zu kräftig durch, sodass vorn mit hellem Muschelweiß behutsam nachgelichtet werden musste."
+          },
+          {
+            "t": "Fluchtpunkte und Fachproportionen messerscharf berechnen, damit selbst mehrere Bahnen nebeneinander wie ein einziger Raum wirken",
+            "stat": "int",
+            "ok": "Freie räumliche Tiefe öffnete jedes Regalfach und verwandelte das ganze Zimmer in ein würdevolles Gelehrtenkabinett.",
+            "ko": "Strenge Maßberechnung drängte die Gegenstände in einer Ecke etwas dicht zusammen und erforderte schweißtreibendes Ausgleichen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn20",
+      "m": "pact",
+      "title": "Buddhistisches Rollbild schaffen: {a}",
+      "ladder": [
+        "Berggeist-Rollbild einer kleinen Gebirgsklause",
+        "Sieben-Sterne-Altarbild eines dörflichen Schutztempels",
+        "Zehn-Könige-Rollen für die Gerichtshalle eines Klosters",
+        "Wundertätiges Wasser-Mond-Avalokiteshvara-Rollbild",
+        "Drei-Welten-Buddha-Altarbild für eine große Tempelhalle",
+        "Acht-Lebensszenen-Großgemälde für die Geiergipfel-Halle",
+        "Nektarkönig-Rollbild für eine Wasser-und-Land-Seelenmesse",
+        "Neun-Stufen-Paradiesbild für einen Königlichen Gebetstempel",
+        "Riesiges Freiluft-Zeremonialbanner eines Reichsschutzklosters",
+        "Goldlinien-Amitabha-Gemälde für die Königliche Palastkapelle"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "pn21",
+      "m": "scene",
+      "title": "Abendstimmung und warmen Laternenschein einfangen: {a}",
+      "ladder": [
+        "Gesellige Vollmond-Weinrunde im Dorfpavillon",
+        "Schwimmende Papierlaternen auf dem Frühlingsbach",
+        "Lotoslaternen-Hof eines Bergklosters zum Buddha-Fest",
+        "Im Fackelschein auslaufende Fischerboote im Hafen",
+        "Zitherspiel-Abend im Hintergarten eines Adelshauses",
+        "Abendliches Bootsbankett auf dem Teich der Provinzverwaltung",
+        "Prachtvoll erleuchtete Jongno-Straße zum Laternenfest",
+        "Feierrunde der Akademieschüler nach einer Sonderprüfung",
+        "Feierliches Hofbankett zum Geburtstag des Kronprinzen",
+        "Königliches Abendfest am Buyong-Teich im Changdeok-Palast"
+      ],
+      "scene": {
+        "setup": "Laternenschein — {a}: Flackernde Lichter im Dunkel müssen allein durch feine Tuschestufen und zarte Farbschleier zum Leuchten erwachen. Ein zu finsterer Grund verschluckt die Gestalten, während übertriebene Helligkeit den Zauber der Dämmerung zerstört.",
+        "opts": [
+          {
+            "t": "Verdünnte Helltusche ruhig in vielen Lagen zur tiefen Dämmerung schichten und nur rund um die bernsteinfarbenen Laternen Licht aussparen",
+            "stat": "cra",
+            "ok": "Förmlich spürbare Wärme strömte aus dem Blatt und vollendete ein geheimnisvoll leuchtendes Abendbild.",
+            "ko": "Ein zweiter Auftrag vor völligem Trocknen hinterließ einen feinen Rand, der geschickt als zarter Dunstschleier eingebunden wurde."
+          },
+          {
+            "t": "Vom Feuerschein erhellte Gesichter und den Winkel der Schlagschatten scharf erfassen, um lebendige Festnähe zu wecken",
+            "stat": "tac",
+            "ok": "Aus dem Dunkel schienen Gelächter und Festmusik herüberzuwehen — ein Meisterstück voller sprühendem Leben.",
+            "ko": "Starke Konzentration auf die Mienen ließ ferne Bergkämme etwas finster versinken, bis silberne Mondkonturen sie wieder heraushoben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn22",
+      "m": "pact",
+      "title": "Holzschnitt-Vorzeichnungen für Bücher anfertigen: {a}",
+      "ladder": [
+        "Tausend-Zeichen-Klassiker-Fibel für Kinder",
+        "Bäuerlicher Monatsratgeber für die Feldarbeit",
+        "Volkstümliche Markt-Holzdruckausgabe des Chunhyang-Romans",
+        "Beliebte Leihbuch-Ausgabe der Erzählung von Simcheong",
+        "Bebildertes Kampfkunst-Handbuch für Speer und Schwert",
+        "Von Kreisschulen verteiltes Buch vorbildlicher Kindestreue",
+        "Staatlich herausgegebenes Tugendbuch der Fünf Pflichten",
+        "Heilkundliches Kompendium mit Heilkräuterzeichnungen",
+        "Hofmusik-Handbuch mit Abbildungen von Instrumenten und Gerät",
+        "Bebildertes Staatsritualwerk der Fünf Königlichen Zeremonien"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pn23",
+      "m": "scene",
+      "title": "Sommerliche Tuschelandschaft auf ein Fächerblatt setzen: {a}",
+      "ladder": [
+        "Schlichter weißer Papierfächer eines Dorfältesten",
+        "Handlicher Faltfächer eines Gelehrten vom Marktplatz",
+        "Feinrippiger Bambusfächer aus Jeonju",
+        "Bemalter Tanzfächer einer berühmten Unterhaltungskünstlerin",
+        "Großer Königsbambus-Faltfächer aus Naju",
+        "Lackierter Geschenkfächer zum Dano-Fest",
+        "Fünfzigrippiger Tribut-Großfaltfächer eines Provinzgouverneurs",
+        "Blattvergoldeter Geschenkfächer einer Auslandsgesandtschaft",
+        "Fächer des Königlichen Fächeramts für einen Geheiminspektor",
+        "Erlesener geölter Tributfächer zum Dano-Fest vor dem Königsthron"
+      ],
+      "scene": {
+        "setup": "Fächermalerei — {a}: Über dicht gesetzte Bambusrippen wölbt sich das Fächerpapier wellig auf und ab und verlangt dennoch flüssige Gebirgs- und Wasserlinien. Bleibt die Pinselspitze an einer Rippe hängen und verspritzt Tusche, ist das kostbare Stück unbrauchbar.",
+        "opts": [
+          {
+            "t": "Mit frei schwebendem Handgelenk geschmeidig über die Bambusrippen gleiten und schwungvolle Bögen ziehen",
+            "stat": "cra",
+            "ok": "Entlang der Fächerrundung breiteten sich kühler Flusswind und stürzende Wasserfälle aus, die beim Aufklappen jede Hitze vertrieben.",
+            "ko": "An der kräftigen Mittelrippe federte die Spitze leicht ab, doch zwei winzige Spritzer verwandelten sich gewitzt in fliegende Schwalben."
+          },
+          {
+            "t": "Den schmalen unteren Bogen frei lassen und Kiefern samt Felsen allein im breiten oberen Rund ausgewogen anordnen",
+            "stat": "tac",
+            "ok": "Beim Auf- und Zuklappen enthüllte der elegante Freiraum die Szenerie Stück für Stück und entzückte jeden Empfänger.",
+            "ko": "Etwas zu großzügig gelassene Leere wirkte anfangs karg, fand durch kleines Siegel und kurzen Bildspruch am Rand aber volle Balance."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn24",
+      "m": "pact",
+      "title": "Werkstatt-Malschüler in der Pinselführung unterweisen: {a}",
+      "ladder": [
+        "Tusche reiben lernender jüngster Werkstattknabe",
+        "Gerade Linien übender frischer Lehrling",
+        "Farbmischungen erprobender junger Nachwuchsmaler",
+        "Felsstruktur-Striche schulender junger Kunsthandwerker",
+        "Feine Porträtlinien übender eifriger Malschüler",
+        "Aufnahme in die Malschülerstube anstrebender Anwärter",
+        "Balkenmuster lernender Schüler eines Zimmerermeisters",
+        "Den Prüfungssieg anstrebender jüngerer Maler des Hofamts",
+        "Mit Protokollbildrollen betrauter stellvertretender Hofmaler",
+        "Die Traditionslinie der Schule erbender Meisterschüler"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn25",
+      "m": "scene",
+      "title": "Wahre Meisterschaft im offenen Malwettstreit beweisen: {a}",
+      "ladder": [
+        "Auf dem Nachbarmarkt bekannter alter Kunstmaler",
+        "Erfahrener Tuschekenner aus der Kunststube des Kreises",
+        "Selbstbewusst auftretender fahrender Maler aus der Fremde",
+        "Streng der südlichen Literatenmalerei verschriebener Gelehrter",
+        "Für prachtvolle Mineralfarben berühmter Maler aus dem Norden",
+        "In westlicher Schattentechnik geschulter Dolmetscher-Maler",
+        "Traditionsbewusster altgedienter Meister des Hofmalereiamts",
+        "Von reichen Hauptstadtsammlern gefeiertes Ausnahmetalent",
+        "Eine Gesandtschaft begleitender ausländischer Hofmaler-Vertreter",
+        "Im ganzen Reich als unerreicht geltender Großmeister der Malerei"
+      ],
+      "scene": {
+        "setup": "Malwettstreit — {a}: Vor dicht gedrängten Zuschauern und Kunstkennern hängt das eigene Hauptwerk unmittelbar neben dem Bild des Herausforderers zum offenen Vergleich. Bloße Fingerfertigkeit blendet hier niemanden — nur lebendige Beseeltheit, die den Atem stocken lässt, entscheidet.",
+        "opts": [
+          {
+            "t": "Meisterhaft geschulte heimische Landschaftstusche und kühne Hell-Dunkel-Kontraste mit voller Wucht auf dem Bildgrund entfesseln",
+            "stat": "cra",
+            "ok": "Vor solch überwältigender Lebenskraft und klarer Würde neigte selbst der Rivale ehrerbietig das Haupt.",
+            "ko": "Ebenbürtige Pinselkraft erntete hohes Lob, doch ein etwas rauer Abschlussstrich ließ den Wettstreit unentschieden enden."
+          },
+          {
+            "t": "Zuerst die Vorzüge des gegnerischen Stils achtungsvoll würdigen und danach gelassen den eigenen schöpferischen Bildgedanken erläutern",
+            "stat": "cha",
+            "ok": "Großmütige Künstlerhaltung und tiefe Philosophie gewannen den gesamten Kreis und krönten das eigene Werk zum Spitzenstück.",
+            "ko": "Ehrende Worte schufen zwar herzliches Einvernehmen, ließen jedoch Schaulustige, die auf einen scharfen Sieg gehofft hatten, leicht enttäuscht zurück."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><base href="../../"><title>lm1124 test</title>
+<script>window.LANG = new URLSearchParams(location.search).get('lang') || 'ko';</script>
+<script src="nar6.js"></script>
+<script src="lm1124.js"></script>
+<body style="background:#222;color:#eee;font-family:sans-serif">
+<div id="box" class="im" style="width:720px;height:405px;background:#3a2a1a"></div>
+<p id="log"></p>
+<script>
+const id = new URLSearchParams(location.search).get('id') || 'gbg';
+window.addEventListener('load', () => setTimeout(() => { LM1124.show(id, document.getElementById('box'), true);
+  setTimeout(() => { const v = document.querySelector('#box video'), c = document.querySelector('#box .lmcap');
+    document.getElementById('log').textContent = JSON.stringify({ lang: LANG, vid: !!v, vidReady: v ? v.readyState : -1, cap: c ? c.textContent : null, hasLm: !!(NAR6.idx && NAR6.idx.lm && NAR6.idx.lm[id]) }); }, 2500); }, 300));
+</script>

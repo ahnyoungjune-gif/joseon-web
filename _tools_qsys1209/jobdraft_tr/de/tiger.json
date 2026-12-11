@@ -1,0 +1,808 @@
+{
+  "job": "tiger",
+  "name": "Tigerjäger",
+  "chapters": [
+    "Junger Bergtreiber",
+    "Luntenschloss-Lehrling",
+    "Fährtenleser am Bergpass",
+    "Palisadenwächter des Bergdorfs",
+    "Tigerwächter der Poststraße",
+    "Bergschütze der Garnison",
+    "Chefschütze der Hochgipfel-Expedition",
+    "Provinz-Großtigerbezwinger",
+    "Vorhut-Hauptmann der Tigerjäger",
+    "Königlicher Oberbefehlshaber der acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "ti01",
+      "m": "scene",
+      "title": "{a} vor Nässe schützen und warten",
+      "ladder": [
+        "eine geerbte abgenutzte leichte Muskete",
+        "eine kurzläufige Übungsbüchse",
+        "eine geschmiedete Infanterie-Luntenflinte",
+        "eine Berglangbüchse mit gefeiltem Korn",
+        "eine Jägerbüchse mit Zelkovenschaft",
+        "eine wetterfeste lackierte Luntenmuskete",
+        "eine Elite-Weitschussbüchse der Waffenkammer",
+        "eine Großtiger-Muskete mit Silbereinlage",
+        "eine Spezialflinte des königlichen Lagers",
+        "eine vom König verliehene gravierte Meisterbüchse"
+      ],
+      "scene": {
+        "setup": "Vor dem Aufbruch in eine nebeldichte Schlucht gilt es, {a} bis ins kleinste Teil zu prüfen. Dringt Feuchtigkeit in die Zündpfanne ein, steht bei einem Versager im Ernstfall das Leben auf dem Spiel.",
+        "opts": [
+          {
+            "t": "Die Zündpfanne in Bienenwachs-Ölpapier wickeln und die Luntenschnur knochentrocken festbinden",
+            "stat": "cra",
+            "ok": "Selbst im Nieselregen glimmt die Glut hell weiter und bleibt jederzeit schussbereit.",
+            "ko": "Zu dick gewickeltes Ölpapier klemmt am Pfannendeckel und erfordert rasches Neuwickeln."
+          },
+          {
+            "t": "Talwinde und Luftfeuchte abschätzen, um das Zündpulver exakt abzustimmen",
+            "stat": "int",
+            "ok": "Die ideale Zündladung blitzt selbst in feuchtklammer Bergluft ohne Zögern auf.",
+            "ko": "Zu wenig Zündkraut liefert nur einen schwachen Funken und zwingt zum Nachfüllen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti02",
+      "m": "hunt",
+      "title": "Schleichende Raubtiere rund um {a} aufspüren",
+      "ladder": [
+        "den Kastanienhang des Unterdorfs",
+        "die gegenüberliegende Silbergras-Anhöhe",
+        "den Kieferngrat hinter der Köhlerhütte",
+        "einen steilen Kräutersammler-Pass",
+        "eine Felsschlucht über der alten Tempelruine",
+        "einen schroffen Händler-Bergkamm",
+        "eine Nebelschlucht unter dem Leuchtfeuer",
+        "steile Felswände an der Bezirksgrenze",
+        "ein schneeumtostes Baekdu-Hochplateau",
+        "verbotene Tiefgipfel hinter den Königsgräbern"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti03",
+      "m": "scene",
+      "title": "{a} untersuchen und Größe des Raubtiers schätzen",
+      "ladder": [
+        "flache Tatzenabdrücke im Schlamm",
+        "Prankenspuren auf bereiftem Laub",
+        "Krallenschrammen in Kiefernrinde",
+        "Schrittspuren auf einer Bach-Sandbank",
+        "eine schwere Schneise durch geknickten Buschklee",
+        "Sprungschrammen über bemoosten Fels",
+        "fünfzehige Furchen im frischen Nachtschnee",
+        "hoch am Altbaum geritzte Revierkerben",
+        "riesige Tatzenabdrücke im geborstenen Flusseis",
+        "vom Bergherrn losgetretenes Klippengeröll"
+      ],
+      "scene": {
+        "setup": "Am Waldrand kniest du nieder und nimmst {a} genau in den Blick. Einsinktiefe und Schrittabstand verraten Gewicht und Zugrichtung der Beute so klar wie Handlinien.",
+        "opts": [
+          {
+            "t": "Eindrucktiefe und Balance vergleichen, um Gewicht und Beinzustand ruhig abzuschätzen",
+            "stat": "int",
+            "ok": "Ein Alt-Tiger schont sein linkes Hinterbein, was Tempo und Hinterhalt exakt verrät.",
+            "ko": "Ein Kiesel unter Laub verfälscht die Tiefe und lässt die Bestie kleiner wirken."
+          },
+          {
+            "t": "Witterung im Wind und geknickte Grashalme deuten, um das Versteck rasch einzugrenzen",
+            "stat": "tac",
+            "ok": "Noch warme Spuren zu den Nordklippen verschaffen einen entscheidenden Vorsprung.",
+            "ko": "Wirbelnde Schluchtwinde verwirren die Grashalme und erschweren die Richtungssuche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti04",
+      "m": "hunt",
+      "title": "Tigerangriffe rund um {a} abwehren",
+      "ladder": [
+        "eine einsame Lehmhütte am Bergfuß",
+        "ein Bach-Gehöft mit Reisigtor",
+        "eine Brandrodungs-Kartoffelhütte",
+        "einen Poststall auf dem Bergkamm",
+        "einen Ochsenkarren-Rastplatz am Marktrand",
+        "den Hinterhof einer Bergtempelküche",
+        "einen staatlichen Pferdekoppelzaun",
+        "einen Nachtwachhof der Poststation",
+        "den Zugang zum Bergfestungs-Speicher",
+        "die äußere Küchenmauer eines Königspalasts"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "ti05",
+      "m": "scene",
+      "title": "{a} anführen und eine Treiberlinie lenken",
+      "ladder": [
+        "fünf Dorfburschen mit Messinggongs",
+        "einen Trupp fackeltragender Rodungsbauern",
+        "kräftige Passschenken-Männer mit Gongschlägeln",
+        "eine Schar Holzfäller mit Holzklappern",
+        "eine Bürgerwehr mit angespitzten Spießen",
+        "eingespielte Veteranen aus dem Bergdorf",
+        "eine Abteilung Wachsoldaten des Bezirksamts",
+        "im Trommeltakt marschierende Garnisonsfußtruppen",
+        "kampferprobte Elitespürer aus den Südprovinzen",
+        "eine disziplinierte Kolonne königlicher Gardisten"
+      ],
+      "scene": {
+        "setup": "Du stellst {a} an beiden Flügeln des Kamms auf und alle warten auf das Startsignal. Öffnet die Furcht auch nur eine Lücke in der Reihe, bricht ein wütendes Raubtier direkt hindurch.",
+        "opts": [
+          {
+            "t": "Zitternde Nerven mit dröhnendem Befehl festigen, damit die Linie eisern dicht bleibt",
+            "stat": "cha",
+            "ok": "Unsichere Blicke werden entschlossen, und der Kessel schließt sich lückenlos.",
+            "ko": "Ein tiefes Brüllen im Dickicht lässt zwei Flankenposten zögern, was rasches Eingreifen fordert."
+          },
+          {
+            "t": "Lärm und Fackelzeichen über Höhen und Senken staffeln, um das Tier in eine Enge zu treiben",
+            "stat": "tac",
+            "ok": "Von Lichtschein und Messingklang bedrängt, läuft das Tier direkt den Schützen in der Felsenge zu.",
+            "ko": "Schluchtecho lässt den fernen Gong zu früh ertönen, und die Beute entkommt über einen Seitenpfad."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti06",
+      "m": "hunt",
+      "title": "Jagdhinterhalt bei {a} legen",
+      "ladder": [
+        "einem Trittsteinübergang am kleinen Bach",
+        "einem engen Pfad voller Pfeilwurzranken",
+        "einer zugigen Spalte zwischen Zwillingsfelsen",
+        "einer Quellmulde als Wildtränke",
+        "einem Zelkovahügel über Buchweizenfeldern",
+        "einem Kieshang hinab zur Fähre",
+        "einer Daegwallyeong-Kehre der Kurierreiter",
+        "einem Seitenpfad neben dem Joryeong-Pass",
+        "dem nördlichen Wachpass bei Cheollyeong",
+        "dem verborgenen Ausfalltor von Bukhansanseong"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti07",
+      "m": "scene",
+      "title": "{a} prüfen und Bannseil-Warnpfähle setzen",
+      "ladder": [
+        "einen Buschklee-Schlingenzaun am Pfadeingang",
+        "eine flache Baumstammfalle am Kräuterpfad",
+        "eine schwere Steinschlagfalle hinter dem Viehstall",
+        "eine laubbedeckte Fallgrube abseits des Nebenwegs",
+        "einen Einleiner-Stolperrahmen in der Schlucht",
+        "eine Dornenbarrikade unterhalb einer Klippe",
+        "einen Doppelgitterkäfig an der Passumgehung",
+        "ein schweres Holzgehege nahe dem Leuchtfeuer",
+        "einen eisenbewehrten Sperrbalken vor der Steinburg",
+        "eine Dreifach-Fanganlage an der Sperrgebietsgrenze"
+      ],
+      "scene": {
+        "setup": "Nach Wind und Regen müssen Stützen und Stolperschnüre rund um {a} sorgfältig nachjustiert werden. Gut sichtbare Warnpfähle müssen fest daneben stehen, damit Kräuter suchende Dorfbewohner niemals fehlgehen.",
+        "opts": [
+          {
+            "t": "Gelockerte Keile und Seilknoten straff anziehen, damit nichts verrutscht oder fehlzündet",
+            "stat": "cra",
+            "ok": "Der schwere Deckbalken rastet sauber ein und schnappt nur bei großer Beute zu.",
+            "ko": "Durchnässtes Seil dehnt sich aus, und zweimaliges Knoten hinterlässt wunde Handflächen."
+          },
+          {
+            "t": "Gefahrenzonen in Gemeindestuben und an Markttoren ausrufen, um Passanten fernzuhalten",
+            "stat": "spe",
+            "ok": "Alt und Jung merken sich genau, welche Schluchten zu meiden sind, was Unfälle verhindert.",
+            "ko": "Ein unachtsamer Kräutersammler nähert sich dennoch und muss scharf zurückgepfiffen werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti08",
+      "m": "hunt",
+      "title": "Nachtpfade rund um {a} patrouillieren",
+      "ladder": [
+        "den Hinterhügel-Zugang im Mondsichelschein",
+        "dunkle Steinmauergassen des Unterdorfs",
+        "den bereiften Rand eines Jujubehains",
+        "neblige Flusswälder hinter dem Fähranleger",
+        "eine Ulmenlichtung als Lager der Salzhändler",
+        "den Rückweg hinter dem Amtshaus-Gasthof",
+        "einen Küstenkamm über dem Getreidekahn-Hafen",
+        "einen Abschnitt der Provinzreiter-Poststraße",
+        "äußeren Wald jenseits einer Grenzfestungsmauer",
+        "einen Außenkamm zum Schutz des Königsgrab-Lagers"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "ti09",
+      "m": "scene",
+      "title": "Schilfpfeifensignale mit {a} einüben",
+      "ladder": [
+        "einem gelben Welpen mit spitzen Ohren",
+        "einem flinken gestromten Berghund",
+        "einer spürsicheren schwarzen Fährtenhündin",
+        "einem tieflautenden Leitrüden",
+        "einem weißen Pungsan-Schneeläufer",
+        "einem eingespielten Brüderpaar von Jagdhunden",
+        "einem erfahrenen Wildschweinjagd-Leithund",
+        "einer furchtlosen Jagdhundmeute, die selbst vor Großkatzen nicht weicht",
+        "einem fünfköpfigen Eliterudel von den Schneegipfeln des Nordens",
+        "der Spitzenmeute des Reichs, erwählt für die königliche Jagd"
+      ],
+      "scene": {
+        "setup": "Mit {a} an der Leine gilt die Übung dem Stoppen und Einkreisen der Beute auf den Klang einer Knochenpfeife. Blindes Vorpreschen endet böse, daher sichert Abstand und gezieltes Verbellen im Kreis das Überleben.",
+        "opts": [
+          {
+            "t": "Nacken kraulen und Trockenfleisch teilen, bis ein einziger Blick vollen Gehorsam lenkt",
+            "stat": "cha",
+            "ok": "Ein Handzeichen lässt das ganze Rudel abtauchen, ehe es blind vertrauend wie Pfeile ausschwärmt.",
+            "ko": "Der Duft des Trockenfleischs raubt jede Konzentration und macht die Übung zur schwanzwedelnden Komödie."
+          },
+          {
+            "t": "Kurze und lange Pfiffe drillen, bis Ausschwärmen und Rückzug zum reinen Reflex werden",
+            "stat": "tac",
+            "ok": "Selbst außer Sicht hinter dichtem Gestrüpp riegeln die Pfiffe alle Fluchtwege sauber ab.",
+            "ko": "Eine Windböe schluckt den kurzen Pfiff, sodass ein scharfer Ruf einen vorpreschenden Hund bremsen muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti10",
+      "m": "hunt",
+      "title": "Verborgene Bestienlager in {a} durchsuchen",
+      "ladder": [
+        "einer brombeerumrankten Erdmulde",
+        "dem Wurzelwerk eines gestürzten Uraltbaums",
+        "einer flachen Felshöhle voller Fledermäuse",
+        "einer moosigen Geröllspalte am Felshang",
+        "einer rankenbehangenen Halbmond-Klippenhöhle",
+        "einer finsteren Steingrotte hinter dem Wasserfall",
+        "einem eingestürzten Stollen einer alten Mine",
+        "einer wolkenverhangenen Tropfsteinhöhle",
+        "einem eisigen Felsspalt hoch im Schneegebirge",
+        "der legendären Königstiger-Hochburg am Hochgipfel"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "ti11",
+      "m": "scene",
+      "title": "Vor der Jagd einen Berggeist-Ritus vor {a} feiern",
+      "ladder": [
+        "dem Steinhaufen-Schrein am Dorfeingang",
+        "einem kleinen Altar unter dem Dreiwege-Uraltbaum",
+        "einem Felsgebetplatz an einer klaren Quelle",
+        "einem Heiligen Baum mit Fünffarb-Tüchern am Pass",
+        "einer kerzenerhellten Geisterhütte am Klippenfuß",
+        "einem wolkenumwehten Himmelsaltar auf dem Grat",
+        "einem geheimen Jägerschrein alter Generationen",
+        "einem berühmten Bergaltar, den selbst der Amtmann ehrt",
+        "dem Hochheiligtum auf einem der Fünf Heiligen Gipfel",
+        "dem Reichsaltar der Berge und Ströme für den Frieden"
+      ],
+      "scene": {
+        "setup": "Vor dem Gang ins tiefe Gebirge reinigt kaltes Quellwasser Leib und Geist, während reines Wasser und gedämpfter Reiskuchen auf {a} ruhen. Das Gelübde, maßloses Töten zu meiden und nur die Not des Volkes zu lindern, eint alle Jäger.",
+        "opts": [
+          {
+            "t": "Das Gebet tief und ehrfürchtig anstimmen, um Geschwätz zu zügeln und das Bergrecht zu wahren",
+            "stat": "spe",
+            "ok": "Selbst ungestüme Burschen neigen ernst das Haupt und schwören strenge Bergdisziplin.",
+            "ko": "Klamme Lippen stolpern in der Kälte über eine alte Formel und stören kurz die Feierlichkeit."
+          },
+          {
+            "t": "Aufsteigenden Weihrauch und Wolkenzug deuten, um das Wetter über dem Zielgrat abzuschätzen",
+            "stat": "int",
+            "ok": "Zeichen einer Nordwestböe mahnen rechtzeitig zur Wahl eines sicheren Umgehungsgrats.",
+            "ko": "Wirbelnder Rauch verweht unberechenbar und erfordert doppelte Wachen an den Windschluchten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti12",
+      "m": "hunt",
+      "title": "Schneespuren-Kordon in {a} enger ziehen",
+      "ladder": [
+        "leicht verschneiten Gerstenfurchen",
+        "einem vom ersten Schnee bedeckten Eichenhügel",
+        "einem dünn vereisten Bergbachufer",
+        "einem tief verschneiten Birkenwald",
+        "einem schneesturmgepeitschten Kiefernpass",
+        "einem eiszapfengesäumten Klippenpfad",
+        "einem schneebedeckten Hochlandbecken",
+        "einem eisigen Taebaek-Schneegrat",
+        "einem eisumwallten Waldmeer des Kaema-Plateaus",
+        "ewig verschneiten Wäldern am Berg Baekdu"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti13",
+      "m": "scene",
+      "title": "Tigerabwehr-Zäune bei {a} verstärken",
+      "ladder": [
+        "einem einsamen Strohdach-Hof am Berghang",
+        "einer Ziegenhirten-Hütte am Hang",
+        "einem Gemeinschaftsstall für zehn Ochsen",
+        "einem Brandrodungsdorf mit zwanzig Höfen",
+        "einem Rastdorf für Maultiere fahrender Händler",
+        "einer Passherberge für Salzträger",
+        "einer Staatsweide für Kavalleriepferde",
+        "einer großen Kurierstation mit Pferdewechsel",
+        "einem äußeren Kornspeicherdorf unter einer Bergfestung",
+        "einer Siedlung der Königsgrab-Wächter"
+      ],
+      "scene": {
+        "setup": "Ein Rundgang mit den schlaflosen Bewohnern von {a} deckt schwache Zaunstellen auf, an denen nächtliches Gebrüll droht. Feste Mauerecken und gespannte Messingglocken warnen die Wache früh vor Mitternachtsangriffen.",
+        "opts": [
+          {
+            "t": "Dichte Bitterorangen-Dornen höher auf die Mauern flechten und Messingglocken-Schnüre spannen",
+            "stat": "cra",
+            "ok": "Ruhig im Bergwind, doch hell klingend bei jeder Berührung entsteht eine verlässliche Warnleine.",
+            "ko": "Zu straff gespannt bimmeln die Glocken bei jedem Nachthauch, bis die Leine richtig gelockert wird."
+          },
+          {
+            "t": "Brennholz und Wachleute fair auf alle Haushalte verteilen, um wechselnde Posten zu besetzen",
+            "stat": "biz",
+            "ok": "Ein fairer Wachplan und gestapeltes Fackelholz halten beruhigendes Feuerlicht am Zaun wach.",
+            "ko": "Streit darum, welcher Hof die erste Abendwache übernimmt, erfordert geduldige Vermittlung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti14",
+      "m": "hunt",
+      "title": "Bedrohliche Raubtiere von {a} vertreiben",
+      "ladder": [
+        "einem Eichenwald mit Tragegestellen der Holzfäller",
+        "einem Hang, an dem Dorffrauen Wildkräuter sammeln",
+        "dem Hinterhof einer Töpferbrennerei",
+        "einem Rotkiefernhain voller Kiefernpilze",
+        "einer Rindenhütte von Wildginseng-Suchern",
+        "einem flussaufwärts gelegenen Flößerlager",
+        "einer Eisenschmelze im Gebirge",
+        "einem staatlichen Trockenhof für Tributkräuter",
+        "einem Forstposten zum Schutz königlicher Kiefern",
+        "einem Bannbezirk mit königlichem Plazenta-Schrein"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti15",
+      "m": "scene",
+      "title": "Zielschießen mit ruhiger Hand auf {a}",
+      "ladder": [
+        "einem taufeuchten Grashügel hinter dem Feld",
+        "einer windumwehten Fluss-Kiesbank",
+        "einem steilen Hang aus verwittertem Granit",
+        "einem glitschigen, moosigen Talfelsen",
+        "einem sturmumtosten Messerklingen-Grat",
+        "einem schwankenden Baumstamm-Steg",
+        "einem schattigen, eisglatten Felssims",
+        "einer sturmgepeitschten Lichtung am Mittelhang",
+        "einer wolkenumhüllten Felsnadel am Hochgipfel",
+        "einem schneesturmumtobten Abgrundrand"
+      ],
+      "scene": {
+        "setup": "Wenn das Leben an einem einzigen Luntenschloss-Schuss hängt, darf unebener Grund den Lauf nicht verziehen. Beide Füße fest auf {a} gestemmt, ruht der Atem auf einem fern baumelnden Kiefernzapfen.",
+        "opts": [
+          {
+            "t": "Schwerpunkt tief in Hüfte und Schenkel senken, um dem harten Rückstoß unbeweglich zu trotzen",
+            "stat": "str",
+            "ok": "Selbst nach dem Donnerknall weicht der Körper keinen Zoll zurück und durchschlägt den Zapfen mittig.",
+            "ko": "Ein kleines Rutschen lenkt den Rückstoß in eine Schulter, sodass der Schuss nur einen Zweig streift."
+          },
+          {
+            "t": "Beim halben Ausatmen Kimme und Ziel deckungsgleich ausrichten und den Abzug ruhig durchziehen",
+            "stat": "cra",
+            "ok": "Atem und Zündung verschmelzen zu einer Bewegung und landen trotz Böen einen sicheren Volltreffer.",
+            "ko": "Zu langes Luftanhalten trübt den Blick im entscheidenden Moment und lässt den Schusszeitpunkt verstreichen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti16",
+      "m": "hunt",
+      "title": "Plündernde Bestien wie {a} bezwingen",
+      "ladder": [
+        "eine junge Wildkatze nahe den Hühnerställen",
+        "einen ausgehungerten Rothund am Hofzaun",
+        "einen gefleckten Leoparden, der Ziegen schreckt",
+        "einen listigen Jungtiger, der Hunde austrickst",
+        "einen einäugigen, fallenkundigen Bergtiger",
+        "einen breitgestreiften Tiger auf Ochsenkarren-Wegen",
+        "einen alten Großtiger, der viele Schützen narrte",
+        "einen goldenen Riesentiger aus drei Bezirken",
+        "einen weißbrauigen Geistertiger, Herr der Gipfel",
+        "den in acht Provinzen gesuchten Königstiger"
+      ],
+      "n": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "ti17",
+      "m": "scene",
+      "title": "Angespannte Konfrontation bei {a} entschärfen",
+      "ladder": [
+        "einer engen Biegung im nebligen Bambushain",
+        "einem mannshoch überwucherten Brachfeld",
+        "dem jenseitigen Ufer einer tosenden Stromschnelle",
+        "tiefen Tannenschatten fern vom Mondlicht",
+        "einem schmalen Felssims um eine Felsenecke",
+        "einem leeren Kohlenmeiler als Schutz vor dem Regen",
+        "einer nächtlichen Passhöhe mit erloschener Fackel",
+        "einer engen, lawinengezeichneten Schneeschlucht",
+        "einem rauchigen Waldpfad nahe dem Flächenbrand",
+        "einem windstillen Urwald in totenstiller Ruhe"
+      ],
+      "scene": {
+        "setup": "Noch ehe Glut die Lunte berührt, starren eiskalte Goldaugen bei {a} direkt herüber. Wer den Rücken kehrt, provoziert den Sprung, also muss selbst das Herzklopfen hinter eisernen Nerven verborgen bleiben.",
+        "opts": [
+          {
+            "t": "Beide Füße in den Boden stemmen, Kurzspeer vorstrecken und die Bestie mit festem Blick niederringen",
+            "stat": "str",
+            "ok": "Von Stahl und Entschlossenheit gewarnt, knurrt die Großkatze tief und gleitet zurück in die Bäume.",
+            "ko": "Die Waden krampfen und kalter Schweiß rinnt den Rücken hinab, doch das Standhalten wehrt den Angriff ab."
+          },
+          {
+            "t": "Blickkontakt halten und halbe Schritte leewärts weichen, um Raum zum Anblasen der Luntenglut zu schaffen",
+            "stat": "tac",
+            "ok": "Felsdeckung im Rücken zu sichern und die Glut hell anzufachen überzeugt das Biest zum Verschwinden.",
+            "ko": "Ein dürrer Zweig knackt unter der Ferse und lässt die Bestie atemraubend zusammenzucken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti18",
+      "m": "hunt",
+      "title": "Gemeinsame Treibjagd in {a} durchführen",
+      "ladder": [
+        "den Grenzhügeln zwischen zwei Dörfern",
+        "einem Schreinpass an der Kreuzung dreier Bergpfade",
+        "einer überwucherten alten Weideebene",
+        "einem Zusammenfluss von fünf Schluchten",
+        "einem Südgrat, an dem Bezirksschützen sammeln",
+        "dichtem Waldland zweier Nachbarbezirke",
+        "einem Vulkankessel mit Garnisons-Verstärkung",
+        "einem Binnengebirge mit vereinten Provinzjägern",
+        "schroffe Gyeonggi-Gipfel im Einsatzgebiet der Fünf Kommandos",
+        "königliche Jagdgründe unter Leitung des Königslager-Tigerkorps"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "ti19",
+      "m": "scene",
+      "title": "Belohnungen und gerechte Anteile für {a} regeln",
+      "ladder": [
+        "einen kleinen Hilfsschein von einem Gemeindeschreiber",
+        "drei Ballen Baumwolle vom Bezirks-Strafschreiber",
+        "fünf Säcke Amtsreis vom Speicherverwalter",
+        "ein zwischen zwei Kreisen umstrittenes Grenzkopfgeld",
+        "ein vom Lageroffizier geprüftes Tigerfell-Verdienstbuch",
+        "einen von Ortsvornehmen gesammelten Dankesbeutel",
+        "eine im Provinzamt verbuchte Verdiensturkunde erster Klasse",
+        "zwanzig Ballen Tuch und Silber aus dem Hauptquartier",
+        "ein vom Steuerministerium gezahltes Tigerjagd-Soldgeld",
+        "ein bei Hof verliehenes Beförderungsedikt samt Silber"
+      ],
+      "scene": {
+        "setup": "Nach einer harten Expedition muss um {a} sauber abgerechnet werden. Kleinliche Schreibertricks dürfen hart erkämpften Verdienst nicht schmälern, doch jeder durchgefrorene Kamerad verdient seinen fairen Anteil ohne Groll.",
+        "opts": [
+          {
+            "t": "Prämienstufen des Staatsgesetzbuchs Punkt für Punkt zitieren, um jeden unrechtmäßigen Abzug des Schreibers abzublocken",
+            "stat": "biz",
+            "ok": "Beeindruckt von der sicheren Gesetzeskenntnis rückt der Schreiber Lohnkorn und Tuch anstandslos in vollem Maß heraus.",
+            "ko": "Kleinliche Nörgelei an einem verschmierten Siegelabdruck zwingt zu einem weiteren Weg für einen frischen Zeugenschein."
+          },
+          {
+            "t": "Zuerst vom eigenen Anteil etwas auf den Lohn der Vorhut-Späher und Treiber an den gefährlichsten Engpässen legen",
+            "stat": "cha",
+            "ok": "Tief gerührt heben die Kameraden ihre Schalen und schwören, beim nächsten Zug auf jeden Gipfel zu folgen.",
+            "ko": "Nach der großzügigen Verteilung bleibt im eigenen Beutel kaum genug Münze für frisches Pulver, was ein schiefes Grinsen entlockt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti20",
+      "m": "hunt",
+      "title": "Geleitrouten vor {a} auskundschaften",
+      "ladder": [
+        "einer Kolonne dörflicher Kraxenträger auf dem Marktweg",
+        "einem Brautsänften-Zug über einen Bergkamm",
+        "einem Ochsenkarren-Konvoi mit Steuergetreide",
+        "einer Schar Gelehrter auf Prüfungsreise nach Hanyang",
+        "einem Tributtrupp mit feinem Ramie-Tuch",
+        "dem Einzugsgefolge eines neu ernannten Amtmanns",
+        "einem Wagenzug mit Heeresstoffen zur Grenze",
+        "dem Inspektionszug eines Provinzgouverneurs",
+        "einem Empfangsgefolge für ausländische Gesandte",
+        "einer königlichen Vorhut auf dem Weg nach Schloss Onyang"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti21",
+      "m": "scene",
+      "title": "{a} sicher vom Berg hinabführen",
+      "ladder": [
+        "einen jungen Dorfburschen hoch auf einem Kiefernast",
+        "Mutter und Tochter samt Ballonblumenwurzeln auf einem Felsabsatz",
+        "einen alten Köhler im Gebälk einer leeren Hütte",
+        "einen jungen Ginsengsucher in einer Felsspalte",
+        "zwei Hausierer-Brüder im Geäst über abgeworfener Last",
+        "verirrte, zitternde Klosternovizen abseits des Tempelpfads",
+        "verknackste Holzfäller in einer verrammelten Felshöhle",
+        "im dichten Kammnebel verstreute Poststationsreiter",
+        "am Hang eingeschneite Landvermesser des Bezirksamts",
+        "bei einem Umweg um einen Felssturz gestrandete Gesandtenhelfer"
+      ],
+      "scene": {
+        "setup": "Hallendes Brüllen bannt Gestrandete wie {a} starr vor Angst in ihr Versteck. Da sich unten im Gebüsch noch die Bestie regt, muss erst die Gefahr verscheucht werden, bevor man die Nerven für den Abstieg beruhigt.",
+        "opts": [
+          {
+            "t": "Einen blinden Pulverschuss in den Himmel feuern und Schwefelrauch mit dem Wind treiben lassen, damit der Schleicher von selbst abzieht",
+            "stat": "tac",
+            "ok": "Donnernder Knall und beißender Qualm jagen die Bestie über einen fernen Kamm und machen den Heimweg frei.",
+            "ko": "Vom Schuss aufgeschreckt schreien die Gestrandeten laut auf und lassen sich erst mit hastigen Handzeichen beruhigen."
+          },
+          {
+            "t": "Mit ruhiger, fester Stimme Mut zusprechen und warmes Ingwerwasser für erstarrte Beine herumreichen",
+            "stat": "spe",
+            "ok": "In die blassen Wangen kehrt Farbe zurück, und alle steigen auf Wanderstöcke gestützt geordnet hinab.",
+            "ko": "Einem vor Panik entkräfteten Wanderer knicken die Beine weg, sodass er abwechselnd huckepack den Pfad hinabgetragen wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti22",
+      "m": "hunt",
+      "title": "Äußere Wälle rund um {a} auskundschaften",
+      "ladder": [
+        "zerfallende Erdwälle einer alten Festungsstätte",
+        "eine kleine aufgeschichtete Steinschanze",
+        "eine Flucht-Steinfeste hinter dem Amtssitz",
+        "die Zitadelle Doksan über der Flussbiegung",
+        "Sangdangsanseong als Wacht der Südkreuzung",
+        "Geumjeongsanseong hoch auf schroffen Klippen",
+        "die wolkennahe Passfeste Joryeongsanseong",
+        "Namhansanseong am Südzugang der Hauptstadt",
+        "Munsusanseong zum Schutz der Ganghwa-Enge",
+        "die große Rückzugsfeste zum Schutz des Königshofs"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti23",
+      "m": "scene",
+      "title": "{a} von Hand gießen und verfeinern",
+      "ladder": [
+        "zwanzig kleine Bleikugeln für Zielübungen",
+        "eine Handvoll grobes Schrot für dichtes Gestrüpp",
+        "mit Bienenwachs versiegelte Kugeln für Regenmärsche",
+        "windschneidende, exakt runde Bleigeschosse",
+        "Zinnlegierungskugeln für dicke Tierhäute",
+        "präzise abgewogenes Schwarzpulver für Weitschüsse",
+        "hochreines feines Zündpulver für strengen Winter",
+        "eine Hundert-Schuss-Munitionskiste für Feldzüge",
+        "schwere Spezial-Eisenkernkugeln gegen Großtiger",
+        "königliche Meistermunition für die Hofjagdschau"
+      ],
+      "scene": {
+        "setup": "Beim Anfachen der Holzkohle im Becken richtet sich alle Konzentration darauf, {a} vorzubereiten. Selbst eine winzige Luftblase im geschmolzenen Metall lenkt die Flugbahn ab und verdirbt den kurzen Schuss.",
+        "opts": [
+          {
+            "t": "Die gusseiserne Form auf gleichmäßiger Hitze halten, um glatte, nahtlose Kugeln ohne Gussgrat zu gießen",
+            "stat": "cra",
+            "ok": "Reihe um Reihe perlglatter Geschosse entsteht, im Gewicht so gleichmäßig wie mit der Waage abgemessen.",
+            "ko": "Da die erste Kelle vor dem Durchwärmen der Form gegossen wird, bleiben die Oberflächen narbig und wandern zurück in den Tiegel."
+          },
+          {
+            "t": "Eichenkohle, Salpeter und Schwefel durch feine Seide sieben, um das Mischverhältnis exakt abzustimmen",
+            "stat": "int",
+            "ok": "Wenig Rauch und scharfer Schub ergeben eine saubere Mischung mit gestreckter Flugbahn auf weite Distanz.",
+            "ko": "Ein plötzlich unterdrücktes Niesen beim Sieben treibt die Röte ins Gesicht, rettet aber gerade noch den feinen Staub."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti24",
+      "m": "hunt",
+      "title": "Jagdauftrag für {a} erfüllen",
+      "ladder": [
+        "den Notruf eines Dorfvorstehers wegen eines Nachtschleichers",
+        "die Meldung eines Poststallmeisters über einen Pferderäuber",
+        "die Bitte einer Kräuterhändlergilde um freie Sammelpfade",
+        "das Gesuch eines Bergabts um sichere Pilgerwege",
+        "den Aushang eines Amtmanns zur Entlastung des Volks",
+        "die Depesche eines Postvorstehers für offene Kurierwege",
+        "den Garnisons-Jagdbefehl eines Stadtstatthalters",
+        "den Säuberungserlass eines Provinz-Heerführers",
+        "den Befriedungsbefehl des Grenzrats für acht Provinzen",
+        "ein vom König persönlich erlassenes Sonderedikt"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti25",
+      "m": "scene",
+      "title": "{a} Bergwissen und Wildwechsel weitergeben",
+      "ladder": [
+        "einem zerzausten Bergburschen mit seinem ersten Gewehr",
+        "einem unerfahrenen Neuling aus dem Nachbardorf",
+        "zwei schüchternen jungen Poststationsgehilfen",
+        "einem scharfäugigen Jungjäger aus der Jägerhütte",
+        "einem weit gereisten, neu eingetroffenen Wanderschützen",
+        "einem frisch entsandten Schützentrupp des Bezirksamts",
+        "einem Garnisonsoffizier beim Felssteige-Training",
+        "erlesenen Anwärtern aus den Südprovinzen",
+        "Kriegsprüflingen vor der Königlichen Tigerjäger-Probe",
+        "künftigen Hauptmanns-Anwärtern für Acht-Provinz-Jagden"
+      ],
+      "scene": {
+        "setup": "Die Wacht über schroffe Grate kann nie auf einem einzelnen Jäger ruhen, darum entsteht vor {a} eine Sandkasten-Karte. Erst das Wissen um wechselnde Windsättel und die Achtung vor der Ordnung des Berges formen wahre Fährtenleser.",
+        "opts": [
+          {
+            "t": "Jahreszeitliche Quellenpfade und Tigerwechsel in lebhafte Jagdgeschichten weben, die tief im Gedächtnis bleiben",
+            "stat": "spe",
+            "ok": "Nickend zeigen die Neulinge bald von selbst auf tückische Windschneisen und sichere Lauerfelsen.",
+            "ko": "Im Schwung alter Jagdgeschichten rutscht die wichtige Einweisung in Fluchtwege ganz ans Ende der Runde."
+          },
+          {
+            "t": "Grat- und Schluchtskizzen samt Handzeichen zu einem handlichen Taschenleitfaden verdichten",
+            "stat": "int",
+            "ok": "Ein glasklares Pfadhandbuch sorgt dafür, dass selbst auf fremden Gipfeln niemand die Orientierung verliert.",
+            "ko": "Zu viele kleine Gräben lassen die Tuschelinien verschwimmen, sodass die Hauptkämme sauberer nachgezeichnet werden müssen."
+          }
+        ]
+      }
+    }
+  ]
+}

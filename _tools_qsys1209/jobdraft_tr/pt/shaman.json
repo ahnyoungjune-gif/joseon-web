@@ -1,0 +1,808 @@
+{
+  "job": "shaman",
+  "name": "Xamã",
+  "chapters": [
+    "Ajudante de Água Pura do Altar",
+    "Iniciada dos Guizos de Latão",
+    "Adivinha da Entrada da Aldeia",
+    "Oficiante de Proteção do Bairro",
+    "Xamã Sazonal da Comarca",
+    "Médium Convidada de Portos e Feiras",
+    "Grande Xamã Célebre do Sul",
+    "Xamã Exclusiva das Alas Nobres",
+    "Primeira Sacerdotisa do Santuário Real",
+    "Grande Xamã da Paz do Reino"
+  ],
+  "templates": [
+    {
+      "id": "shm01",
+      "m": "scene",
+      "title": "Estender corda sagrada e celebrar rito comunitário em: {a}",
+      "ladder": [
+        "zelkova frondosa de aldeia isolada na serra",
+        "lódão antigo além do riacho da aldeia baixa",
+        "altar de pedras empilhadas no topo da ladeira",
+        "velha árvore sagrada erguida no meio da planície",
+        "árvore venerável da vila ribeirinha do cais",
+        "santuário da montanha guardiã de grande comarca",
+        "capela tutelar ancestral das terras férteis do sul",
+        "santuário conjunto de oito portos pesqueiros da costa",
+        "Santuário Guksadang nas encostas do monte Namsan",
+        "Grande Altar Protetor dos Quatro Rumos da capital"
+      ],
+      "scene": {
+        "setup": "Marco sagrado cercado pelos moradores unidos: {a}. Passa-se em volta a corda trançada à esquerda com tiras brancas de papel para rogar pela paz comum. Se faltar devoção ou restarem mágoas entre vizinhos, a harmonia enfraquece.",
+        "opts": [
+          {
+            "t": "Oferecer a primeira água do poço e bolo branco no vapor unindo os corações com bênçãos melodiosas",
+            "stat": "cha",
+            "ok": "Comovidos pelas palavras calorosas, até vizinhos distantes deram as mãos rindo em plena alegria.",
+            "ko": "O canto estendeu-se enquanto crianças conversavam no fundo, exigindo pausa firme para retomar a atenção."
+          },
+          {
+            "t": "Alinhar de antemão cada etapa ritual com os anciãos para conduzir a cerimônia sem falhas até o amanhecer",
+            "stat": "tac",
+            "ok": "Sem nenhum tropeço, o rito solene e festivo renovou a certeza de fartura e tranquilidade.",
+            "ko": "Divergências entre anciãos sobre a ordem das oferendas atrasaram um pouco a abertura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm02",
+      "m": "pact",
+      "title": "Oferecer prece de boa pesca e retorno seguro para: {a}",
+      "ladder": [
+        "canoa marisqueira de pequena enseada costeira",
+        "barco de rede de anchovas do porto do canavial",
+        "embarcação pesqueira de corvinas do Mar Oeste",
+        "frota pesqueira do arquipélago meridional",
+        "barco de pesca de escada nas ondas bravas do Mar Leste",
+        "navio mercante de camarão salgado da rota de Ganghwa",
+        "nau de tributos reais cruzando o estreito de Jeju",
+        "frota transportadora de grãos fiscais das províncias do sul",
+        "navio diplomático de intérpretes rumo à ilha fronteiriça",
+        "grande esquadra de embaixadores atravessando o mar aberto"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "shm03",
+      "m": "scene",
+      "title": "Dançar com lenço branco para aliviar a mágoa de: {a}",
+      "ladder": [
+        "lavrador abatido suspirando pela colheita fraca",
+        "mãe idosa aguardando notícias do filho distante",
+        "mulher do porto cujo marido partiu para o mar largo",
+        "mãe viúva exausta de cuidar de enfermo em casa",
+        "mercador da feira desanimado com a queda nos negócios",
+        "funcionário local esgotado após demanda judicial injusta",
+        "família de oficial militar partindo para posto de fronteira",
+        "fidalgo enlutado que chora a perda da esposa",
+        "família de magistrado exaurida no socorro contra a fome",
+        "damas da corte entristecidas pelas aflições do reino"
+      ],
+      "scene": {
+        "setup": "Pessoa consumida por nó profundo no peito: {a}. Diante dela solta-se no ar o lenço de seda branca em curvas suaves. Passos pesados demais agravam a tristeza, enquanto movimentos levianos não alcançam o coração ferido.",
+        "opts": [
+          {
+            "t": "Conduzir o fôlego calmo dos pés às pontas dos dedos atando e soltando o lenço como nuvem leve",
+            "stat": "cra",
+            "ok": "A dança sublime acolheu a dor e converteu-a em esperança, fazendo todos enxugarem o pranto com um sorriso.",
+            "ko": "Mergulhar fundo na emoção prendeu a ponta da seda na manga antes de um giro sereno soltá-la."
+          },
+          {
+            "t": "Entregar ao final palavras ternas de consolo assegurando que dias claros estão prestes a raiar",
+            "stat": "spe",
+            "ok": "Sentindo o peso sumir do peito como por encanto, segurou ambas as mãos agradecendo repetidas vezes.",
+            "ko": "O zelo em consolar alongou demais a fala quando quem ouvia desejava recolher-se em silêncio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm04",
+      "m": "pact",
+      "title": "Elevar prece de Ano-Novo contra infortúnios para: {a}",
+      "ladder": [
+        "casal de velhos lavradores de um casebre de palha",
+        "família do ferreiro ao pé da ladeira da serra",
+        "jovem casal da loja de tecidos da praça",
+        "numerosa família de tropeiro da estação de posta",
+        "três gerações da casa de um lavrador rico local",
+        "família atacadista de sedas das grandes guildas",
+        "clã de um comandante de guarnição provincial",
+        "ala interna da residência de um ministro do Bairro Norte",
+        "casa principal de alto dignitário da linhagem real",
+        "recinto interno do palácio rogando saúde perene à coroa"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "shm05",
+      "m": "scene",
+      "title": "Ler bandeiras de cinco cores e varetas divinatórias diante de: {a}",
+      "ladder": [
+        "mãe sem sono preocupada com o casamento da filha",
+        "jovem mascate escolhendo nova praça de comércio",
+        "camponês desbravador buscando bom ponto para cavar poço",
+        "família de escrivão local escolhendo data favorável de mudança",
+        "mãe de letrado prestes a partir para os exames reais",
+        "armador do porto prestes a construir grande embarcação",
+        "grande mercador de Gaeseong iniciando comércio de ginseng",
+        "esposa de magistrado às vésperas de posse no interior",
+        "nobre senhora decidindo assunto crucial da linhagem",
+        "alto oficial do Santuário Real consultando datas propícias"
+      ],
+      "scene": {
+        "setup": "Consulente de semblante carregado de dúvidas: {a}. Cumpre interpretar com serenidade a cor da bandeira puxada e o desenho das varetas. Palavras assustadoras só aumentam a angústia, e promessas vãs destroem a fé.",
+        "opts": [
+          {
+            "t": "Pesar com lucidez os sinais e os rumos da estação apontando cautelas claras e o melhor caminho",
+            "stat": "int",
+            "ok": "Aliviado com uma resposta lúcida na encruzilhada, saiu de rosto iluminado deixando farta oferenda.",
+            "ko": "Detalhar cada fundamento por demais fez o cliente ansioso pedir logo a conclusão direta."
+          },
+          {
+            "t": "Escutar fundo a aflição real escondida nos suspiros antes de oferecer conselho que acalme a alma",
+            "stat": "tac",
+            "ok": "Uma frase certeira de compreensão marejou os olhos e aliviou um fardo pesado do coração.",
+            "ko": "Ouvir todo o desabafo deixou os próximos clientes esperando inquietos do lado de fora da varanda."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm06",
+      "m": "pact",
+      "title": "Celebrar rito de boas-vindas ao espírito guardião do lar em: {a}",
+      "ladder": [
+        "casebre rural com telhado novo de palha trançada",
+        "prédio recém-erguido do moinho d'água à beira do riacho",
+        "taberna de esquina reformada na entrada da feira",
+        "ala principal recém-coberta de telhas de lavrador abastado",
+        "grande celeiro de grãos do corretor portuário",
+        "salão nobre da academia após erguer a viga mestra",
+        "pórtico restaurado da sede administrativa provincial",
+        "mansão de noventa e nove vãos de grande mercador da capital",
+        "pavilhão anexo recém-concluído de um príncipe real",
+        "espaço sob a viga central de pavilhão reconstruído no palácio"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "shm07",
+      "m": "scene",
+      "title": "Purificar com fumaça de artemísia e água cristalina: {a}",
+      "ladder": [
+        "ala lateral de criados coberta de teias de aranha",
+        "cabana abandonada na serra onde o vento uiva",
+        "armazém ribeirinho fechado desde as cheias de verão",
+        "casa de telha de beco que trocou de dono várias vezes",
+        "velho quiosque ao lado de árvore atingida por raio",
+        "chácara ao pé do monte mantida trancada e deserta",
+        "loja de esquina recém-consertada na rua do mercado",
+        "alojamento silencioso de estação de posta afastada",
+        "antiga residência vazia de alto dignitário na capital",
+        "galeria restaurada de antigo palácio secundário"
+      ],
+      "scene": {
+        "setup": "Imóvel evitado por boatos de ruídos estranhos à noite: {a}. Queima-se artemísia cheirosa no pátio aspergindo água fresca da aurora com ramo de pinheiro. Só dissipando o receio da vizinhança o calor humano regressa.",
+        "opts": [
+          {
+            "t": "Escancarar todas as janelas expulsando o mofo com toque firme de guizos de latão e prece límpida",
+            "stat": "str",
+            "ok": "A sombra pesada dissipou-se no aroma puro de ervas, fazendo os vizinhos sorrirem aliviados.",
+            "ko": "Queimar artemísia em excesso levantou fumaça forte que provocou tosse e exigiu ventilar mais."
+          },
+          {
+            "t": "Inspecionar frestas de portas e encaixes de telhas onde o vento assobiava provando o fim do mau agouro",
+            "stat": "int",
+            "ok": "Esclarecida na hora a origem do barulho misterioso, os boatos sumiram e logo entrou morador novo.",
+            "ko": "Apontar onde faltava papel de vedação deixou o dono sem jeito calculando o gasto com carpinteiro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm08",
+      "m": "pact",
+      "title": "Dedicar prece de saúde e vida longa com faixa branca para: {a}",
+      "ladder": [
+        "bebê temporão de família de lavradores da serra",
+        "filho único do ferreiro às vésperas do primeiro aniversário",
+        "filhinha franzina da dona da taberna de estrada",
+        "família camponesa da aldeia baixa abençoada com gêmeos",
+        "precioso neto primogênito da casa de funcionário local",
+        "herdeiro único de três gerações de mercador de Gaeseong",
+        "filho de magistrado recém-recuperado de enfermidade",
+        "criança muito aguardada nascida na casa de um ministro",
+        "pequeno sucessor principal de clã aparentado à realeza",
+        "altar palaciano de votos de longevidade aos filhos reais"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "shm09",
+      "m": "scene",
+      "title": "Conduzir prece solene pedindo chuva benfazeja em: {a}",
+      "ladder": [
+        "terraços de arroz rachados num vale montanhês",
+        "colina de cevada com nascente totalmente seca",
+        "açude de irrigação cortado no meio da várzea",
+        "campos do sul com plantio de mudas atrasado",
+        "baixio pedregoso exposto no leito seco do grande rio",
+        "rochedo do poço fundo onde sete vilas se reúnem",
+        "altar em montanha célebre com presença do governador",
+        "margem fluvial de preces às águas em Yanghwajin",
+        "plataforma de súplicas no alto do monte Bugak",
+        "altar oficial de preces por chuva junto ao recinto sagrado de Estado"
+      ],
+      "scene": {
+        "setup": "Solo ressequido sob céu escaldante: {a}. Vestindo branco puro, erguem-se ramos de salgueiro e potes de água limpa implorando chuva mansa. Antes de tudo, cumpre confortar o coração aflito dos lavradores exaustos.",
+        "opts": [
+          {
+            "t": "Manter postura inabalável sob o sol ardente fazendo reverências até o fim com canto cristalino",
+            "stat": "str",
+            "ok": "Tamanha devoção pareceu tocar o céu quando nuvens escuras e gotas frescas surgiram a oeste no entardecer.",
+            "ko": "O mormaço causou leve tontura momentânea, logo vencida com um gole frio para concluir o rito."
+          },
+          {
+            "t": "Proferir mensagem inspiradora pedindo que repartam canais de água e unam forças para vencer a seca",
+            "stat": "cha",
+            "ok": "As brigas por valas cessaram e toda a aldeia juntou braços para cavar um poço comum.",
+            "ko": "Alguns camponeses mais impacientes por chuva imediata continuaram olhando ansiosos para as nuvens."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm10",
+      "m": "pact",
+      "title": "Ofertar água pura de Ano-Novo ao guardião do fogão em: {a}",
+      "ladder": [
+        "borda de barro do fogão de humilde casebre",
+        "cozinha movimentada de taberna de sopa na estrada",
+        "fornalha do grande caldeirão do moinho de bolos de arroz",
+        "cozinha central da ala interna de família numerosa",
+        "fogão impecável do refeitório de um mosteiro",
+        "copa de preparo de banquetes da pousada oficial",
+        "grande cozinha para sessenta convidados de mansão fidalga",
+        "fornalha de queima das oficinas reais de porcelana",
+        "cozinha interna dirigida pela nora principal de um ministro",
+        "fogão dos mestres cozinheiros na cozinha real do palácio"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "shm11",
+      "m": "scene",
+      "title": "Acertar compasso e respiração ritual junto com: {a}",
+      "ladder": [
+        "tocador rural de pequeno gongo novato em ritos",
+        "jovem percussionista de tambor de cintura dado a correr",
+        "flautista de bambu de melodia expressiva da vila vizinha",
+        "veterano rabequista de duas cordas de grandes cerimônias",
+        "conjunto tradicional herdeiro dos ritos de Gyeonggi",
+        "grupo instrumental autêntico de improviso das terras do sul",
+        "músicos experientes dos festivais costeiros do Mar Leste",
+        "conjunto de mestres dos seis instrumentos famoso no país",
+        "anciãos mestres da música ritual ligados ao Santuário Real",
+        "corpo principal de músicos das cerimônias de Estado"
+      ],
+      "scene": {
+        "setup": "Músicos parceiros nas doze etapas da grande cerimônia: {a}. Desde a batida grave do gongo até o menor floreio, todos precisam respirar num só pulso. Desencontrar meio tempo entre passo e toque quebra o encanto solene.",
+        "opts": [
+          {
+            "t": "Sinalizar cada virada de andamento com precisão abrindo o leque e modulando a força dos guizos",
+            "stat": "tac",
+            "ok": "Do compasso lento ao turbilhão veloz tudo encaixou com exatidão, fazendo os presentes moverem os ombros.",
+            "ko": "O tambor adiantou meio compasso na subida de ritmo até um toque forte de guizos alinhar a batida."
+          },
+          {
+            "t": "Servir bolos mornos e chá antes de começar para honrar os músicos e criar sintonia natural",
+            "stat": "biz",
+            "ok": "Animados pelo bom trato, sustentaram melodias vibrantes e brados certeiros sem esmorecer.",
+            "ko": "A conversa cordial esticou um pouco o intervalo e exigiu agilizar as etapas finais."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm12",
+      "m": "pact",
+      "title": "Zelar e polir com esmero os objetos cerimoniais: {a}",
+      "ladder": [
+        "guizos de latão das Sete Estrelas polidos pelo uso",
+        "flores brancas de nenúfar dobradas em papel artesanal",
+        "leque de cinco cores com varetas firmes de bambu",
+        "colete cerimonial azul-escuro de bons auspícios",
+        "espelho sagrado de bronze de ressonância cristalina",
+        "chocalho cerimonial com doze sinetas sonoras",
+        "túnica de seda carmesim bordada com peônias",
+        "cortinas de papel recortadas em rendilhados finos de altar",
+        "manto amarelo de grande gala ornado com folha de ouro",
+        "arca suprema de alfaias herdada pela grande xamã do reino"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "shm13",
+      "m": "scene",
+      "title": "Demover com cortesia e sinceridade a oposição de: {a}",
+      "ladder": [
+        "mestre-escola do bairro dado a longos sermões",
+        "ancião rígido do clã obcecado com formalidades",
+        "jovem encarregado distrital fiscalizando barulho",
+        "estudante confuciano da escola local de testa franzida",
+        "escrivão rigoroso de ritos brandindo normas oficiais",
+        "novo magistrado desconfiado de costumes populares",
+        "patriarca de linhagem nobre apegado às regras da casa",
+        "oficial da província em ronda de inspeção disciplinar",
+        "inspetor do Censorado famoso pela severidade implacável",
+        "ministro inflexível que dita os rumos do Ministério dos Ritos"
+      ],
+      "scene": {
+        "setup": "Autoridade contrariada tentando interromper o encontro: {a}. Trata-se de prece sincera para consolar aflitos, mas tacham o costume de algazarra. Gritar de volta atrai punição oficial, e recuar desaponta o povo esperançoso.",
+        "opts": [
+          {
+            "t": "Prestar reverência cortês e expor com lógica que devoção filial e concórdia partilham a raiz confuciana",
+            "stat": "spe",
+            "ok": "Diante da etiqueta impecável e de razões sensatas, assentiu pedindo só ordem e seguiu caminho.",
+            "ko": "A longa troca de argumentos obrigou a baixar gongos e tambores para seguir em tom discreto."
+          },
+          {
+            "t": "Mostrar primeiro a mesa singela e os bolos partilhados provando ausência de luxo ou embuste",
+            "stat": "tac",
+            "ok": "Vendo o altar modesto e o olhar sincero do povo, reconheceu o valor de confortar os súditos e recuou.",
+            "ko": "Com a condição de reduzir o som, o encerramento seguiu apenas com cânticos suaves sem percussão."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm14",
+      "m": "pact",
+      "title": "Abençoar fogueira ritual da primeira lua cheia em: {a}",
+      "ladder": [
+        "beira do riacho de povoado ao pé da serra",
+        "terreiro comunitário ao lado dos campos de cevada",
+        "banco de areia largo junto ao cais do rio",
+        "margem aberta do ribeirão na vila da feira",
+        "quebra-mar varrido pela brisa marinha no porto",
+        "amplo descampado fora do portão sul da muralha",
+        "dique de divisa entre cinco comarcas da várzea sul",
+        "praça da grande ponte diante da sede provincial",
+        "extenso areal branco de Noryangjin à beira do rio Han",
+        "Ponte Gwangtong sobre o canal central repleta de povo"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "shm15",
+      "m": "scene",
+      "title": "Celebrar prece serena para afastar pesadelos de: {a}",
+      "ladder": [
+        "criança vizinha assustada por trovões e relâmpagos",
+        "jovem lenhador que se perdeu na mata escura",
+        "barqueiro iniciante recém-salvo de tormenta no mar",
+        "caixeiro de loja abalado após presenciar grande incêndio",
+        "estudante debilitado após reprovação no exame real",
+        "senhora enfraquecida e sem sono após dar à luz",
+        "dono de estalagem esgotado por disputa judicial dura",
+        "velho soldado de volta da guarda nas fronteiras do norte",
+        "alto oficial ministerial exausto de encargos e cuidados",
+        "Rainha Viúva abatida após rigoroso luto de Estado"
+      ],
+      "scene": {
+        "setup": "Pessoa que desperta banhada em suor frio por maus sonhos: {a}. Acende-se incenso suave nos aposentos entoando melodia branda para acalmar o peito sobressaltado. Só quando a alma sossega vem o sono reparador.",
+        "opts": [
+          {
+            "t": "Entoar canto protetor manso como acalanto e pendurar sachê de artemísia e canela à cabeceira",
+            "stat": "cha",
+            "ok": "No aroma delicado e na toada calma os ombros tensos cederam a um sono profundo até raiar o sol.",
+            "ko": "O perfume intenso de canela causou estranheza inicial até pendurar o sachê mais perto da janela."
+          },
+          {
+            "t": "Clarear cantos sombrios do quarto e ajustar a posição do biombo contra correntes frias de ar",
+            "stat": "int",
+            "ok": "O ambiente acolhedor serenou o olhar inquieto e devolveu cor saudável ao rosto na manhã seguinte.",
+            "ko": "Mudar móveis de lugar movimentou os criados e atrasou um pouco o recolhimento ao leito."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm16",
+      "m": "pact",
+      "title": "Celebrar rito sazonal estival de cálamo aromático em: {a}",
+      "ladder": [
+        "lavadouro sombreado por salgueiros à beira do riacho",
+        "sombra fresca da zelkova onde as mulheres se reúnem",
+        "altar de verão erguido ao lado da arena de luta local",
+        "fonte cristalina no vale da fortaleza da montanha",
+        "grande altar festivo junto ao rio Namdaecheon em Gangneung",
+        "praça cerimonial sazonal de grande vila do sudeste",
+        "pavilhão elegante à beira do lago em cidade do sudoeste",
+        "clareira de boas-vindas ao verão na encosta do Namsan",
+        "altar preventivo contra o calor dirigido pelo Santuário Real",
+        "recinto palaciano de bênçãos sazonais junto à clínica régia"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "shm17",
+      "m": "scene",
+      "title": "Desfazer rixa antiga com oferenda de reconciliação entre: {a}",
+      "ladder": [
+        "vizinhos de cima e de baixo brigados pela água da várzea",
+        "dois donos de barco do porto em disputa por áreas de rede",
+        "feirantes ressentidos por limites de bancas na praça",
+        "famílias de dois irmãos afastadas por partilha de bens",
+        "duas aldeias opostas pelo mutirão de reparo do açude",
+        "famílias aparentadas rompidas por mal-entendido nupcial",
+        "corretores mercantis rivais em acirrada disputa comercial",
+        "anciãos de um clã divididos sobre normas cerimoniais",
+        "duas comarcas vizinhas em atrito por marcos de divisa",
+        "duas linhagens ilustres da capital separadas por velha rusga"
+      ],
+      "scene": {
+        "setup": "Partes rompidas sentadas na mesma esteira sem trocar olhar: {a}. É preciso repartir bolo fumegante no vapor e proferir votos de paz. Qualquer palavra que soe parcial fará virarem a mesa e irem embora na hora.",
+        "opts": [
+          {
+            "t": "Reconhecer primeiro o esforço de ambos e brincar com graça que a sorte só pousa em bolo repartido",
+            "stat": "spe",
+            "ok": "O gracejo certeiro desarmou as testas franzidas em risos sem jeito e brindes fraternos.",
+            "ko": "Moderar demais o humor evitou gargalhadas, mas preservou o decoro para brindarem em paz."
+          },
+          {
+            "t": "Equilibrar sem o menor desvio a ordem das taças e o peso dos elogios salvando a honra igual dos dois lados",
+            "stat": "biz",
+            "ok": "Sem margem para melindres, até os mais teimosos abriram o coração e estenderam a mão.",
+            "ko": "Tanto rigor cerimonial esticou o rito até os mais moços mexerem as pernas dormentes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm18",
+      "m": "pact",
+      "title": "Erguer totens guardiões e mastros de aves sagradas em: {a}",
+      "ladder": [
+        "trilha estreita de entrada de povoado na encosta",
+        "margem oposta logo após as pedras de cruzar o riacho",
+        "cume escarpado da passagem alta da serra",
+        "bifurcação de estradas na entrada da estação de posta",
+        "alameda de abetos que leva a um antigo mosteiro",
+        "barranco elevado do rio onde atracam barcas grandes",
+        "quatro acessos cardeais da vila cercada de muralhas",
+        "encruzilhada da grande pousada na estrada principal",
+        "portal de Hongjewon onde chegam comitivas estrangeiras",
+        "marco inicial da grande estrada tronco rumo às províncias do sul"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "shm19",
+      "m": "scene",
+      "title": "Dobrar flores rituais de papel artesanal compondo: {a}",
+      "ladder": [
+        "singelas flores brancas de ameixeira para pequena mesa",
+        "botões alvos de lótus para o altar das Sete Estrelas",
+        "crisântemos amarelos tingidos com gardênia para o lar",
+        "hortênsias de cinco cores para enfeitar bordas de barcos",
+        "peônias rubras de cártamo para preencher a capela tutelar",
+        "flores imaculadas de consolo para cerimônia de alívio",
+        "cem flores brancas em forma de grou para grande pavilhão costeiro",
+        "ramalhetes fartos de magnólias para festa em mansão fidalga",
+        "pedestal de lótus de nove andares para solenidade em Guksadang",
+        "flores supremas de seda e papel para o altar interno do palácio"
+      ],
+      "scene": {
+        "setup": "Ornamento floral moldado à mão com papel tingido naturalmente: {a}. Cada pétala exige pregas delicadas e montagem limpa. Cola acumulada ou dobra torta apagam num segundo a dignidade sagrada do recinto.",
+        "opts": [
+          {
+            "t": "Manter o calor exato na ponta do ferro pequeno frisando cada folha com curvas vivas de flor natural",
+            "stat": "cra",
+            "ok": "Desabrocharam flores tão viçosas que pareciam atrair borboletas, arrancando suspiros de encanto.",
+            "ko": "O ferro quente demais tostou a beirada de uma pétala, obrigando a recortar folha nova."
+          },
+          {
+            "t": "Harmonizar as cinco cores tradicionais e a altura dos ramos segundo a solenidade da cerimônia",
+            "stat": "int",
+            "ok": "O equilíbrio vistoso e reverente rendeu rasgados elogios dos mais velhos da família.",
+            "ko": "Ramos fartos demais chegaram perto dos castiçais, exigindo afastar o arranjo por prudência."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm20",
+      "m": "pact",
+      "title": "Ofertar primícias de grãos novos de outono em: {a}",
+      "ladder": [
+        "chácara de encosta que colheu painço e sorgo",
+        "casa de meeiro rural com o primeiro feixe de arroz",
+        "moinho comunitário iniciando o beneficiamento da safra",
+        "casa de lavrador rico da várzea de celeiros cheios",
+        "pomar de pereiras carregado de frutas frescas de outono",
+        "armazém de corretor de cereais antes da abertura da feira",
+        "pátio de recebimento de arroz novo do celeiro distrital",
+        "salão de ação de graças do primogênito de clã antigo",
+        "recinto de estocagem de arroz fiscal da superintendência",
+        "altar de apresentação da safra nova da intendência real"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "shm21",
+      "m": "scene",
+      "title": "Entoar bênção de partida segura em longa jornada para: {a}",
+      "ladder": [
+        "jovem mascate saindo em sua primeira rota comercial",
+        "pobre letrado rural caminhando rumo ao exame na capital",
+        "grupo de colhedores de ervas cruzando a serra nevada",
+        "frota de barqueiros de Ganggyeong iniciando transporte fluvial",
+        "soldados em marcha para render a guarda na fronteira norte",
+        "comitiva do novo governador de Jeju embarcando pelo mar",
+        "caravana mercantil de Uiju rumo ao posto fronteiriço",
+        "embaixada diplomática de solstício partindo na longa rota continental",
+        "enviados oficiais prestes a cruzar ondas bravias rumo ao arquipélago",
+        "cortejo do comandante supremo saindo em inspeção por ordem do rei"
+      ],
+      "scene": {
+        "setup": "Viajantes diante de estrada árdua e incerta: {a}. Põem-se água límpida e saquinhos de cinco grãos rogando regresso são e salvo. Firmeza serena e palavras confiantes tornam mais leves os passos de quem parte.",
+        "opts": [
+          {
+            "t": "Erguer voz clara e potente abrindo caminhos nos quatro rumos para inflamar o ânimo da comitiva",
+            "stat": "cha",
+            "ok": "O canto vibrante firmou até o olhar dos ajudantes receosos, pondo a fila em marcha vigorosa.",
+            "ko": "Soltar a voz contra o vento engoliu fumaça e provocou breve tosse antes de fechar com firmeza."
+          },
+          {
+            "t": "Entremear nas bênçãos avisos sábios sobre clima sazonal e cuidados com águas estranhas da rota",
+            "stat": "tac",
+            "ok": "Grato pelo amparo espiritual somado a conselhos práticos de estrada, o chefe curvou-se profundamente.",
+            "ko": "Alertas minuciosos deixaram um jovem carregador tenso, precisando de tapinha amigo no ombro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm22",
+      "m": "pact",
+      "title": "Transmitir cânticos tradicionais e passos rituais a: {a}",
+      "ladder": [
+        "ajudante caçula aprendendo a empunhar os guizos",
+        "aprendiz iniciante treinando abrir e fechar o leque",
+        "jovem novata ensaiando os primeiros passos básicos",
+        "discípula dedicada memorizando votos de Ano-Novo",
+        "iniciada experiente alinhando canto ao tambor",
+        "praticante estudando longas narrativas de fartura",
+        "aluna avançada lapidando giros do lenço branco",
+        "sacerdotisa adjunta pronta a conduzir doze etapas",
+        "sucessora escolhida para herdar a freguesia tradicional",
+        "discípula suprema prestes a ser indicada ao Santuário Real"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "shm23",
+      "m": "scene",
+      "title": "Concluir até o fim cerimônia sob tenda açoitada pelo vento em: {a}",
+      "ladder": [
+        "pequeno toldo sob árvore antiga na encosta",
+        "terreiro aberto de cascalho ao lado do riacho",
+        "altar na areia da praia sob vento marinho cortante",
+        "tenda provisória erguida na colina do cais",
+        "amplo pátio diante da capela no alto da serra",
+        "grande praça festiva no ancoradouro de aldeia insular",
+        "plataforma aberta de preces sobre a muralha do forte",
+        "grande tenda comunitária na margem larga do rio",
+        "pátio elevado de Guksadang a meia-encosta do Namsan",
+        "grande pavilhão de lona nos arredores para prece oficial"
+      ],
+      "scene": {
+        "setup": "Local ao ar livre atingido por rajadas e chuva no meio do rito: {a}. As chamas das velas tremem perigosamente. Encerrar às pressas assusta o povo como mau presságio, mas descuidar das cordas pode derrubar os mastros.",
+        "opts": [
+          {
+            "t": "Unir forças com auxiliares para refazer nós nas estacas, abrigar velas em lanternas e seguir firme",
+            "stat": "str",
+            "ok": "A luz inapagável e a dança serena em pleno temporal comoveram profundamente todos os moradores.",
+            "ko": "Reforçar as estacas respingou lama na barra da veste, mas cada etapa cumpriu-se até o fim."
+          },
+          {
+            "t": "Anunciar com presença de espírito que a chuva lava velhos males como bom sinal levando todos sob o beiral",
+            "stat": "spe",
+            "ok": "Ouvir que era chuva abençoada converteu o murmúrio tenso em alegria, fechando tudo em ordem no abrigo.",
+            "ko": "A mudança molhou parte das travessas, exigindo secar tudo com pano limpo e rearrumar a mesa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shm24",
+      "m": "pact",
+      "title": "Entoar a epopeia sagrada da Princesa Bari diante de: {a}",
+      "ladder": [
+        "roda de anciãos no salão comunitário do bairro",
+        "festa da aldeia homenageando nora exemplar",
+        "reunião de outono após cerimônia memorial de clã",
+        "assembleia solidária de famílias pesqueiras no porto",
+        "pátio de sucessão hereditária em grande comarca",
+        "palco externo de narrativas junto a cerimônia de mosteiro",
+        "encontro de consolo na entrega de arroz de socorro",
+        "recepção na ala interna oferecida por idosa dama nobre",
+        "grande certame na capital reunindo xamãs das oito províncias",
+        "grande vigília de devoção filial promovida pelo Santuário Real"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "shm25",
+      "m": "scene",
+      "title": "Presidir grande cerimônia pela paz do reino e do povo perante: {a}",
+      "ladder": [
+        "assembleia geral de moradores rogando boa safra",
+        "cerimônia cívica da vila saudando o novo magistrado",
+        "festa comunitária de gratidão após superar seca severa",
+        "rito de bonança em vila ribeirinha reconstruída após enchente",
+        "cerimônia conjunta de quartel e povo pela proteção das tropas",
+        "grande solenidade provincial assistida pelo governador",
+        "altar de gratidão dos cinco distritos após cessar epidemia",
+        "grande encontro de consolo do dispensário público da capital",
+        "solene celebração do Santuário Real por júbilo da coroa",
+        "grande altar nacional invocando paz e boas estações nas oito províncias"
+      ],
+      "scene": {
+        "setup": "Multidão silenciosa reunida em torno do altar central: {a}. Inicia-se a grande invocação pela harmonia das estações e bem-estar de todos. Somente postura impecável e prece sincera unem milhares de corações.",
+        "opts": [
+          {
+            "t": "Vestir traje cerimonial imaculado e erguer prece sonora com passos nobres rogando equilíbrio entre céu e terra",
+            "stat": "cha",
+            "ok": "A ressonância majestosa envolveu nobres e humildes, unindo mãos postas em profunda serenidade.",
+            "ko": "Intimidada pela solenidade, uma auxiliar novata atrasou o incensário até um olhar calmo guiá-la."
+          },
+          {
+            "t": "Conduzir como água fluida a circulação de centenas de presentes e a oferta de incenso sem tumulto",
+            "stat": "cra",
+            "ok": "Da primeira reverência à partilha final dos bolos tudo brilhou como exemplo supremo de ordem.",
+            "ko": "Compareceu muito mais gente que o previsto, exigindo mãos ágeis para fatiar os bolos em porções menores."
+          }
+        ]
+      }
+    }
+  ]
+}

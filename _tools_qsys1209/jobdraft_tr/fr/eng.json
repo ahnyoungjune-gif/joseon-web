@@ -1,0 +1,1018 @@
+{
+  "job": "eng",
+  "name": "Ingénieur",
+  "chapters": [
+    "Tireur de cordeau de carrière",
+    "Apprenti du maître charpentier",
+    "Artisan réparateur de village",
+    "Charron novateur du marché",
+    "Maître d'œuvre du magistrat",
+    "Inspecteur provincial des travaux",
+    "Officier du Bureau des travaux",
+    "Ingénieur en engins de rempart",
+    "Commissaire en chef des citadelles",
+    "Grand maître des mécaniques"
+  ],
+  "templates": [
+    {
+      "id": "en01",
+      "m": "scene",
+      "title": "Gréer les poulies de grue pour {a}",
+      "ladder": [
+        "un socle de lanterne du débarcadère",
+        "le parvis extérieur d'un sanctuaire",
+        "l'escalier d'un relais officiel",
+        "le mur d'une tour de garde du port",
+        "le perron de pierre préfectoral",
+        "la porte nord d'un fort de montagne",
+        "la terrasse d'un siège provincial",
+        "le socle de pierre de Sungnyemun",
+        "le rempart de Janganmun à Hwaseong",
+        "la grande terrasse du Geunjeongjeon"
+      ],
+      "scene": {
+        "setup": "Une grande grue est prête à hisser un lourd granit sur {a}, mais les cordages du haut et du bas s'entrecroisent mal et refusent de se tendre. Si la traction dévie, tout le bâti en bois risque de basculer.",
+        "opts": [
+          {
+            "t": "Recalculer le nombre de réas haut et bas et repasser le cordage selon les rapports mécaniques",
+            "stat": "int",
+            "ok": "La charge se répartit également sur chaque brin : une petite équipe hisse sans effort l'énorme bloc sous les cris admiratifs de la foule.",
+            "ko": "Un brin croisé manqué bloque les poulies en plein levage : il faut redescendre la pierre et tout renfiler."
+          },
+          {
+            "t": "Lisser les axes et gorges des poulies, puis graisser les paliers pour réduire les frottements",
+            "stat": "cra",
+            "ok": "Les roues grippées tournent sans un bruit, déposant le lourd bloc de pierre pile sur son repère.",
+            "ko": "L'excès de graisse souille le câble de halage : les mains glissent et le levage prend du retard."
+          },
+          {
+            "t": "Unifier les équipes des cabestans gauche et droit sous un même chant pour synchroniser l'enroulement",
+            "stat": "cha",
+            "ok": "Les deux cabestans tirent d'un même souffle, élevant le bloc bien droit sans le moindre balancement.",
+            "ko": "Des appels désaccordés enroulent un côté trop vite, imposant un arrêt brusque qui fait suer tout le monde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en02",
+      "m": "scene",
+      "title": "Bloquer le cliquet du treuil pour {a}",
+      "ladder": [
+        "un chantier de faîtage paysan",
+        "la réparation d'un clocher de village",
+        "la réfection d'écuries de relais",
+        "la remise en état d'un grenier",
+        "le chantier d'un portail de préfecture",
+        "l'agrandissement d'un arsenal",
+        "la réfection d'une vigie navale",
+        "la reconstruction du Myeongnyundang",
+        "les travaux du sanctuaire de Jongmyo",
+        "le chantier de l'Injeongjeon royal"
+      ],
+      "scene": {
+        "setup": "Pour {a}, en plein levage, le cliquet d'un treuil hissant de lourdes poutres s'est arrondi et menace de repartir en arrière. Les ouvriers pèsent de tout leur corps sur les barres pour retenir la charge.",
+        "opts": [
+          {
+            "t": "Enfoncer une grosse cale de chêne droit sous le tambour du treuil pour bloquer d'abord le retour",
+            "stat": "str",
+            "ok": "Plantée à pleins coups, la cale de chêne fige le tambour et libère sans danger les ouvriers épuisés.",
+            "ko": "Une cale glissée à la hâte se fend à la pointe, laissant le tambour reculer d'un demi-tour dans une belle frayeur."
+          },
+          {
+            "t": "Enrouler un câble de secours sur un poteau voisin pour transférer la charge avant de changer le cliquet",
+            "stat": "tac",
+            "ok": "Ce report de tension vous permet de monter un cliquet neuf sans même redescendre la poutre suspendue.",
+            "ko": "Des nœuds hésitants sur la corde de secours épuisent presque les bras de l'équipe avant le transfert."
+          },
+          {
+            "t": "Tailler au burin un angle plus vif sur le cliquet de fer émoussé pour qu'il morde bien les dents",
+            "stat": "cra",
+            "ok": "Bien affûté, le cliquet claque au fond des dents et maintient la charge sans bouger d'un poil.",
+            "ko": "Une pointe trop aiguë ébrèche le bord d'une dent, obligeant à limer de nouveau pour l'égaliser."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en03",
+      "m": "scene",
+      "title": "Poser la clé de voûte sur {a}",
+      "ladder": [
+        "un petit pont de pierre sur un ruisseau",
+        "un pont bas devant un temple",
+        "un pont d'auberge sur un ru",
+        "un pont à deux arches près du marché",
+        "un pont sur les douves sud d'un bourg",
+        "un pont militaire devant un campement",
+        "le pont Supyogyo sur le Cheonggyecheon",
+        "l'écluse à cinq arches d'Heunginjimun",
+        "l'écluse à sept arches d'Hwahongmun",
+        "le pont royal sur le ruisseau du palais"
+      ],
+      "scene": {
+        "setup": "Les deux arcs en pierre prévus pour {a} s'élèvent assise par assise, mais au moment de glisser la clé de voûte centrale, l'angle dévie d'un demi-chi. L'enfoncer à grands coups de maillet risque d'effondrer le cintre en bois dessous.",
+        "opts": [
+          {
+            "t": "Remesurer l'axe radial des deux arcs à la fausse équerre et retailler les flancs de la clé",
+            "stat": "int",
+            "ok": "Taillée aux nouveaux angles, la clé glisse sans jour et verrouille l'arche d'un bloc.",
+            "ko": "Un biseau trop entamé oblige à glisser une fine cale de pierre pour fermer le joint."
+          },
+          {
+            "t": "Relever peu à peu les coins sous le cintre en bois pour écarter doucement le sommet",
+            "stat": "cra",
+            "ok": "En montant d'un demi-pun à la fois, le bâti s'ouvre net et laisse la clé glisser en place.",
+            "ko": "Des coups inégaux ouvrent une fissure entre voussoirs voisins, exigeant du mortier frais."
+          },
+          {
+            "t": "Poser d'abord des étais sous le cintre, puis coordonner les maçons du haut et du bas",
+            "stat": "tac",
+            "ok": "Les solides étais portent l'arche tandis que les maçons d'en haut posent la clé sans hâte.",
+            "ko": "Des signaux confus abaissent les étais trop tôt, forçant les maçons à reprendre les joints."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en04",
+      "m": "scene",
+      "title": "Redresser l'axe d'une roue à eau pour {a}",
+      "ladder": [
+        "un moulin à eau isolé en montagne",
+        "un moulin à grain communal du bas-bourg",
+        "un moulin de cuisine d'un monastère",
+        "un moulin à grains d'un débarcadère",
+        "un atelier à grains de garnison",
+        "une rizerie sur le quai d'un grenier",
+        "un moulin à rations d'un relais du Sud",
+        "un moulin à poudre du Hullyeondogam",
+        "un moulin à salpêtre de l'Arsenal",
+        "la rizerie des Cuisines royales"
+      ],
+      "scene": {
+        "setup": "Chaque fois que le courant fait tourner la grande roue équipant {a}, son axe central en bois claque et les cames pressant les pilons dérapent trop tôt. Cette perte de force réduit le rendement de moitié.",
+        "opts": [
+          {
+            "t": "Régler la pente du canal et la prise des cames à proportion exacte du poids des pilons",
+            "stat": "int",
+            "ok": "Couple de la roue et masse des pilons s'équilibrent, assurant des coups francs même par faible courant.",
+            "ko": "Des palettes trop longues heurtent le rayon suivant à la descente, obligeant à les raccourcir."
+          },
+          {
+            "t": "Garnir les paliers de pierre usés de manchons en bouleau dur enduits de saindoux",
+            "stat": "cra",
+            "ok": "Tout claquement disparaît, laissant la lourde roue tourner sans heurt avec une force tranquille.",
+            "ko": "Le manchon trop serré freine d'abord la rotation jusqu'à ce que vous grattiez l'alésage."
+          },
+          {
+            "t": "Négocier avec une forge voisine pour coiffer de fer à bas prix la pointe des cames usées",
+            "stat": "biz",
+            "ok": "Renforcer les points d'usure à moindre coût donne une roue robuste prête pour de longs travaux.",
+            "ko": "La fonte bon marché rouille vite aux éclaboussures, exigeant un graissage constant."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en05",
+      "m": "scene",
+      "title": "Mettre de niveau le pivot sur {a}",
+      "ladder": [
+        "un moulin à orge à l'entrée du village",
+        "une presse à huile de périlla",
+        "une meule à soja d'atelier de tofu",
+        "un broyeur d'argile de potier",
+        "un concasseur de minerai de mine",
+        "un moulin à fourrage de haras royal",
+        "la meule à kaolin des fours de Bunwon",
+        "le battoir à mûrier du Bureau du papier",
+        "le broyeur à teintures de la Garde-robe",
+        "la meule à farine du Trésor royal"
+      ],
+      "scene": {
+        "setup": "Sur {a}, la lourde meule roulante penche vers l'intérieur en tournant, creusant un côté de la pierre dormante tout en épuisant le bœuf attelé. Il faut rectifier la mortaise du pivot et l'assise de la base.",
+        "opts": [
+          {
+            "t": "Soulever la lourde meule avec un long levier de bois et caler des pierres sous la base",
+            "stat": "str",
+            "ok": "Soulevée d'un trait, l'assise retrouve son niveau et la meule roule sans effort.",
+            "ko": "L'appui du levier s'enfonce dans la boue, faisant retomber la pierre et doublant la corvée."
+          },
+          {
+            "t": "Verser un peu d'eau sur la pierre dormante pour lire la pente, puis dresser les creux au ciseau",
+            "stat": "int",
+            "ok": "Suivre le niveau d'eau réduit l'écart à un pun et donne une mouture fine et régulière.",
+            "ko": "Des entailles trop rudes libèrent du gravier aux premiers tours, imposant un grand lavage."
+          },
+          {
+            "t": "Tailler un joug et une cheville en bois dur sans jeu pour guider la meule roulante",
+            "stat": "cra",
+            "ok": "Un joug bien ajusté supprime tout ballottement et guide la meule sur un cercle parfait.",
+            "ko": "Un léger jeu dans la cheville laisse un grincement tenace à chaque tour jusqu'à poser du cuir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en06",
+      "m": "scene",
+      "title": "Améliorer les planches de vanne pour {a}",
+      "ladder": [
+        "un petit barrage de rizières hautes",
+        "une prise d'eau de rizières en terrasses",
+        "une écluse de canal d'irrigation en plaine",
+        "une vanne de drainage de polders en aval",
+        "un partiteur de réservoir communal",
+        "la vanne Suyeogeo du Byeokgolje à Gimje",
+        "le pertuis de pierre du Susanje à Miryang",
+        "l'écluse du réservoir Manseokgeo à Suwon",
+        "l'écluse côtière de Seondupo à Ganghwa",
+        "le barrage de la plaine Salgoji près de Hanyang"
+      ],
+      "scene": {
+        "setup": "Dès qu'une averse grossit le flot sur {a}, le courant furieux courbe tant le panneau de bois d'un bloc qu'il refuse de monter ou descendre. Il faut refaire les rainures de pierre et le treuil pour réguler le débit.",
+        "opts": [
+          {
+            "t": "Remplacer le panneau unique par des batardeaux superposés retirés un à un par le haut",
+            "stat": "int",
+            "ok": "Retirer d'abord les planches du haut, où la pression est faible, rend le réglage très facile.",
+            "ko": "L'eau fuit plus que prévu entre les planches jusqu'à raboter des joints à rainure et languette."
+          },
+          {
+            "t": "Lisser les deux rainures de pierre au ciseau et poser une petite poulie de levage en haut",
+            "stat": "cra",
+            "ok": "Des rainures lisses et l'aide de la poulie permettent à un seul gardien d'ouvrir ou fermer la vanne.",
+            "ko": "Une rainure un peu trop large fait claquer les planches dans le courant jusqu'à poser des cales."
+          },
+          {
+            "t": "Convaincre les paysans d'amont et d'aval rivaux d'adopter des règles claires de jauge pour la vanne",
+            "stat": "spe",
+            "ok": "Les règles claires de niveau d'eau convainquent les deux camps et assurent une gestion paisible de la vanne.",
+            "ko": "Les querelles prolongent les débats et retardent la menuiserie de la vanne jusqu'au crépuscule."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en07",
+      "m": "scene",
+      "title": "Plans de bastion sans angle mort pour {a}",
+      "ladder": [
+        "un mur défensif de tour à feu portuaire",
+        "une palissade et un mur de col routier",
+        "l'angle ouest d'un rempart de bourg",
+        "un rempart côtier de camp naval",
+        "un mur de barrage en col escarpé",
+        "le mur extérieur Bongamseong de Namhansanseong",
+        "la redoute Gwangseongbo à Ganghwa",
+        "le mur nord Moranbong à Pyeongyang",
+        "la barbacane en croissant de Paldalmun à Hwaseong",
+        "le bastion Sukjeongmun du mur de Hanyang"
+      ],
+      "scene": {
+        "setup": "Des pillards collés au pied extérieur de l'ouvrage — {a} — disparaissent dans un angle mort invisible depuis le parapet. Il faut retracer à l'encre la longueur du bastion saillant et l'angle des meurtrières selon le relief.",
+        "opts": [
+          {
+            "t": "Espacer les saillants selon la portée des arcs et mousquets pour croiser les lignes de tir",
+            "stat": "int",
+            "ok": "Où que se collent les assaillants, les flancs voisins les dominent sur un plan sans faille.",
+            "ko": "Tracer la pente comme un terrain plat décale les piquets et impose de revoir le plan."
+          },
+          {
+            "t": "Parcourir la crête pour tracer un bastion posé directement sur la roche mère",
+            "stat": "tac",
+            "ok": "S'ancrer sur la roche vive réduit la pierre de moitié et supprime tout angle mort.",
+            "ko": "Négliger les suintements de la roche oblige à ajouter des barbacanes au plan tardivement."
+          },
+          {
+            "t": "Présenter des maquettes en bois au commandant et au maître maçon pour obtenir l'accord",
+            "stat": "spe",
+            "ok": "Les blocs en relief prouvent la fin des angles morts et décrochent l'ordre de bâtir.",
+            "ko": "Les tailleurs rechignent devant les angles aigus et vous font adoucir le tracé du flanc."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en08",
+      "m": "scene",
+      "title": "Dégager les conduits d'ondol sous {a}",
+      "ladder": [
+        "la petite annexe d'un vieil habitant",
+        "la chambre de garde d'un maître d'école",
+        "le dortoir des voyageurs d'une auberge",
+        "la cellule d'un vieux moine en montagne",
+        "le cabinet d'un notable de district",
+        "la salle de soins du Dispensaire public",
+        "le dortoir est des lettrés à Sungkyunkwan",
+        "la salle de garde du Secrétariat royal",
+        "le pavillon Tongmyeongjeon de Changgyeonggung",
+        "la chambre Gangnyeongjeon de Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "Allumer le foyer de ce logis, {a}, refoule une fumée âcre par les portes, noircit le bas du sol et laisse le fond glacé. Le seuil du foyer et le cendrier jurent, exigeant de refaire les conduits.",
+        "opts": [
+          {
+            "t": "Incliner doucement les conduits vers le fond et creuser un profond cendrier pour bloquer le froid",
+            "stat": "int",
+            "ok": "Les flammes rayonnent partout et chauffent toute la pièce avec un modeste fagot.",
+            "ko": "Une pente trop raide chasse la chaleur avant que les dalles de pierre n'emmagasinent le feu."
+          },
+          {
+            "t": "Soulever les dalles lâches et luter chaque joint d'argile salée lissée comme un miroir",
+            "stat": "cra",
+            "ok": "Pas un filet de fumée ne filtre du sol lisse, laissant l'air intérieur pur et frais.",
+            "ko": "Allumer un feu d'essai avant séchage fendille l'argile, exigeant de nouvelles retouches."
+          },
+          {
+            "t": "Adapter hauteur et place de la cheminée aux vents du toit pour bloquer tout refoulement",
+            "stat": "tac",
+            "ok": "Même quand le vent hurle, la fumée file droit hors du conduit sans aucun retour.",
+            "ko": "Des remous mal jaugés sous l'avant-toit obligent à rehausser d'une assise la cheminée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en09",
+      "m": "scene",
+      "title": "Renforcer les essieux du char transportant {a}",
+      "ladder": [
+        "un bloc de granit pour mortier villageois",
+        "une pierre d'assise de sanctuaire lignager",
+        "le fût d'une stèle d'hommage de magistrat",
+        "un bloc d'autel pour grand hall de temple",
+        "une crapaudine en pierre de porte fortifiée",
+        "une poutre en pierre de taille pour pont d'État",
+        "des dalles de cour pour tombeau royal",
+        "un linteau de meurtrière à Hwaseong",
+        "des pierres de rampe pour l'escalier de Jongmyo",
+        "la dalle royale au dragon de Geunjeongjeon"
+      ],
+      "scene": {
+        "setup": "En gravissant une côte boueuse avec {a} à bord, le lourd char fêle son essieu de bois tandis qu'un bandage de fer se desserre. Si la pierre taillée tombe dans les ornières, ses arêtes voleront en éclats : il faut réparer sur place.",
+        "opts": [
+          {
+            "t": "Caler de solides rondins sous le châssis pour soutenir la charge et changer vite l'essieu",
+            "stat": "str",
+            "ok": "Soulever le char sur les cales d'un coup permet de changer l'essieu sans rayer la pierre.",
+            "ko": "La boue glissante dérobe un rondin et fait pencher le plateau, mobilisant toute l'équipe."
+          },
+          {
+            "t": "Enfiler le bandage chauffé à rouge sur les jantes puis arroser d'eau froide pour serrer les rais",
+            "stat": "cra",
+            "ok": "Le fer rétracté soude moyeu et rais de chêne, propulsant le char par-dessus la crête.",
+            "ko": "Une trempe trop brutale fissure la jante, obligeant à poser des crampons de fer au marteau."
+          },
+          {
+            "t": "Faire passer de gros madriers devant les roues sur la boue molle pour éviter l'enlisement",
+            "stat": "tac",
+            "ok": "Relayer les planches de l'arrière vers l'avant fait rouler le char sans s'enfoncer.",
+            "ko": "Une roue ripe entre deux planches avec fracas, épuisant bœufs et manœuvres en sueur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en10",
+      "m": "scene",
+      "title": "Ajuster la roue à aubes pour irriguer {a}",
+      "ladder": [
+        "une pépinière de riz à flanc de coteau",
+        "des rizières à double récolte du bas-village",
+        "les champs pluviaux d'un régisseur de relais",
+        "les champs en terrasses d'une école locale",
+        "les rizières de garnison en bord de fleuve",
+        "les fermes irriguées de Daeyudun à Suwon",
+        "les polders agricoles de Gapgot à Ganghwa",
+        "la rizière du labour royal à Dongjeokjeon",
+        "l'étang Buyongji du jardin de Changdeokgung",
+        "l'étang aux lotus Gyeonghoeru de Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "Pour hisser l'eau du ruisseau vers {a} malgré la sécheresse, une roue à pédales est posée, mais plus de la moitié de l'eau fuit entre pales et goulotte. Les marches inégales font aussi glisser les pieds.",
+        "opts": [
+          {
+            "t": "Border chaque pale de chanvre et de cuir huilé au périlla pour étanchéifier la goulotte",
+            "stat": "cra",
+            "ok": "Les fuites cessent net et un gros flot jaillit de la goulotte à chaque coup de pédale.",
+            "ko": "Un cuir trop épais coince contre les planches jusqu'à ce que vous recoupiez les bords."
+          },
+          {
+            "t": "Régler l'inclinaison de la goulotte entre ruisseau et berge pour l'angle le moins fatigant",
+            "stat": "int",
+            "ok": "Réduire la pente limite le reflux, allège les pédales et double le débit d'eau.",
+            "ko": "La goulotte abaissée manque de peu la rive et exige une rallonge en bois."
+          },
+          {
+            "t": "Consolider la rampe d'appui et relayer des binômes pédalant à la même cadence",
+            "stat": "cha",
+            "ok": "Les chants cadencent les pas et inondent les sillons secs sans épuiser l'équipe.",
+            "ko": "Un binôme novice perd le rythme, fait reculer la roue et trempe ses habits."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en11",
+      "m": "scene",
+      "title": "Assembler un pont de bateaux sur {a}",
+      "ladder": [
+        "un passage de marché sur un bras d'eau",
+        "un sentier de bac sur un affluent",
+        "un débarcadère de grain du Namhangang",
+        "un gué militaire sur l'Imjingang à Paju",
+        "le passage officiel du Geumgang à Gongju",
+        "le pont d'envoyés du Daedonggang à Pyeongyang",
+        "la ligne de défense Yanghwajin du Hangang",
+        "le gué des courriers Gwangnaru du Hangang",
+        "le pont royal de Noryangjin sur le Hangang",
+        "le grand pont de bateaux royal vers Hwaseong"
+      ],
+      "scene": {
+        "setup": "Les coques flottent côte à côte sous le tablier traversant {a}, mais rafales et rapides écartent les barques et font tanguer le pont. Ancrages et traverses doivent tenir ferme pour passer.",
+        "opts": [
+          {
+            "t": "Aligner chaque proue face au courant et mouiller de lourdes ancres de pierre en diagonale",
+            "stat": "int",
+            "ok": "Les aussières croisées annulent la poussée du courant et stabilisent l'axe même par grand vent.",
+            "ko": "Une ancre chasse sur le fond sableux jusqu'à l'ajout de pierres de lest supplémentaires."
+          },
+          {
+            "t": "Tailler des assemblages à tenon et mortaise pour que les coques suivent la houle sans céder",
+            "stat": "cra",
+            "ok": "Les tenons souples amortissent les vagues et rendent la chaussée ferme comme la terre.",
+            "ko": "Des tenons trop serrés grincent au moindre clapot tant qu'on n'élargit pas le jeu."
+          },
+          {
+            "t": "Négocier un juste tarif avec les bateliers pour réunir des coques de même franc-bord",
+            "stat": "biz",
+            "ok": "Des coques uniformes évitent les cales hasardeuses et offrent un tablier bien droit.",
+            "ko": "Deux coques dépareillées s'y glissent, imposant d'épais chevrons sur cette travée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en12",
+      "m": "scene",
+      "title": "Percer des barbacanes dans la digue pour {a}",
+      "ladder": [
+        "un chemin de digue sur un ruisseau rural",
+        "un revêtement d'appontement de bac",
+        "une levée de rivière devant un marché local",
+        "un quai d'amarrage de grenier fiscal",
+        "la digue de Samnangjin sur le Nakdonggang",
+        "une digue à l'estuaire du Mangyeonggang",
+        "les talus curés le long du Cheonggyecheon",
+        "la digue Salgoji le long du Jungnangcheon",
+        "la digue fortifiée de Yeonmijeong sur l'île de Ganghwa",
+        "le mur anti-crue d'un domaine funéraire royal"
+      ],
+      "scene": {
+        "setup": "La mousson a gorgé d'eau la terre soutenant {a}, faisant gonfler le sol et bomber la paroi de pierre. Il faut vite percer des barbacanes et poser un filtre de gravier avant que le mur ne cède.",
+        "opts": [
+          {
+            "t": "Disposer les barbacanes en quinconce sur le bombement et tasser du gros gravier derrière",
+            "stat": "int",
+            "ok": "La terre reste retenue tandis que l'eau boueuse jaillit, relâchant aussitôt la poussée.",
+            "ko": "Des galets trop gros laissent fuir le limon jusqu'à l'ajout d'une couche de gravillons."
+          },
+          {
+            "t": "Retirer les pierres bombées et remonter en gradins avec de longues boutisses ancrées",
+            "stat": "cra",
+            "ok": "Les boutisses profondes s'ancrent au talus et résistent sans broncher aux crues.",
+            "ko": "Peaufiner les joints prolonge le chantier jusqu'à la nuit, fini aux torches sous la pluie."
+          },
+          {
+            "t": "Dévier d'abord les eaux en amont par des sacs de sable et répartir l'équipe en zones sûres",
+            "stat": "tac",
+            "ok": "Couper l'apport amont évite tout affouillement et laisse les maçons œuvrer sans risque.",
+            "ko": "Le barrage de fortune cède une fois, obligeant à empiler vite les sacs de sable."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en13",
+      "m": "scene",
+      "title": "Déboucher les ponceaux souterrains pour {a}",
+      "ladder": [
+        "le caniveau de cour d'un vieux manoir",
+        "un ponceau en pierre derrière un grand temple",
+        "une rigole de ruelle derrière les boutiques du marché",
+        "un drain au pied du mur de la Prison royale",
+        "une vanne d'eau sous la porte est d'un bourg",
+        "un conduit en pierre sous une place d'armes",
+        "le ponceau alimentant le Bansu de Sungkyunkwan",
+        "un égout maçonné enfoui sous la rue des Six Ministères",
+        "un drain de pierre près du pavillon royal de Jongmyo",
+        "le ponceau de pierre du jardin arrière de Jagyeongjeon"
+      ],
+      "scene": {
+        "setup": "Du limon et des feuilles mortes obstruent {a} sous terre, faisant jaillir une eau boueuse au milieu de la cour dès qu'il pleut. Sans soulever toutes les dalles, localisez le bouchon et rétablissez la pente.",
+        "opts": [
+          {
+            "t": "Sondez depuis les bouches amont et aval avec des tiges de bambou graduées pour n'ouvrir que le point obstrué",
+            "stat": "int",
+            "ok": "En levant deux dalles seulement, le bouchon de gravier cède et l'eau retenue s'engouffre avec fracas.",
+            "ko": "Oublier un coude souterrain oblige l'équipe à soulever une dalle voisine supplémentaire."
+          },
+          {
+            "t": "Nivelez les dalles affaissées pour supprimer les cuvettes et taillez des rigoles à sédiments latérales",
+            "stat": "cra",
+            "ok": "La pente retrouve son fil et le sable se dépose dans les rigoles latérales, prêt à être curé.",
+            "ko": "Les parois étroites gênent le ciseau, obligeant à reprendre deux fois le niveau d'une dalle."
+          },
+          {
+            "t": "Dégagez les lourdes dalles de granit d'un seul effort à l'aide de leviers et de cordes pour ouvrir l'accès",
+            "stat": "str",
+            "ok": "Les dalles qui faisaient peiner toute l'équipe pivotent net, achevant le curage en un rien de temps.",
+            "ko": "La boue glissante fait riper un levier une fois, imposant de glisser de nouvelles cales dessous."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en14",
+      "m": "scene",
+      "title": "Battage de pieux en sol mou pour {a}",
+      "ladder": [
+        "le terrain d'un grenier à sel riverain",
+        "un terrain d'annexe de halle aux poissons",
+        "le terrain d'un pavillon au bord du lac",
+        "le grand entrepôt d'un aubergiste du bac",
+        "un chantier naval de la flotte à grains",
+        "le site du Sebyeonggwan de l'Amirauté",
+        "un terrain de glacière sur le fleuve Han",
+        "un terrain de grenier à riz du Seonhyecheong",
+        "le bord de l'étang Yongyeon à Banghwasuryujeong",
+        "l'îlot du pavillon Hyangwonjeong à Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "La vase détrempée sur {a} tremble sous la masse de battage et engloutit les pierres de socle. Il faut enfoncer des pieux de pin vert bien serrés et les coiffer de couches damées de mortier de chaux et de gravats.",
+        "opts": [
+          {
+            "t": "Groupez les pieux en fleur de prunier sous les colonnes et coulez une chape de mortier à la chaux",
+            "stat": "int",
+            "ok": "Pieux et chaux durcie forment une dalle souterraine aussi ferme que le roc sous les lourds socles.",
+            "ko": "Un maillage trop lâche dans la travée centrale cède légèrement à l'essai, exigeant des pieux en plus."
+          },
+          {
+            "t": "Suspendez un lourd mouton en haut d'une charpente et ralliez vingt haleurs par un chant cadencé",
+            "stat": "cha",
+            "ok": "Portées par votre chant, vingt cordes montent et retombent d'un bloc, fichant les troncs en profondeur.",
+            "ko": "Un faux rythme fait dévier la masse sur le bord des pieux, fendant deux têtes de pin."
+          },
+          {
+            "t": "Achetez en gros des grumes de pin vert directement aux bûcherons de montagne pour réduire les coûts",
+            "stat": "biz",
+            "ok": "Le pin vert résineux durcit sous l'eau sans pourrir, achevant une assise de roc dans le budget.",
+            "ko": "Des troncs secs et cassants mêlés à un chargement doivent être triés et remplacés avant le battage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en15",
+      "m": "scene",
+      "title": "Réfection des voûtes isolées et drains dans {a}",
+      "ladder": [
+        "un cellier souterrain à poisson du port",
+        "une grotte de stockage d'herbes en montagne",
+        "une petite glacière de pierre de préfecture",
+        "la glacière fluviale d'Andong Yean",
+        "la glacière nord du rempart de Cheongdo",
+        "la glacière de pierre de Gyeongju Wolseong",
+        "la glacière d'État de Changnyeong Yeongsan",
+        "la glacière Dongbinggo de Dumopo à Hanyang",
+        "la glacière Seobinggo de Dunjisan à Hanyang",
+        "la glacière royale Naebinggo du palais"
+      ],
+      "scene": {
+        "setup": "À l'approche des chaleurs, l'air tiède s'infiltre entre les claveaux de la voûte dans {a} tandis que l'eau de fonte stagne au sol et ronge les blocs de glace. Il faut refaire ensemble les évents du plafond et les rigoles en pente.",
+        "opts": [
+          {
+            "t": "Étagez les conduits d'aération au sommet pour évacuer l'air chaud montant et garder l'air froid au fond",
+            "stat": "int",
+            "ok": "La convection naturelle chasse la chaleur haute et préserve un froid hivernal jusqu'en plein été.",
+            "ko": "Des fentes trop larges aux coiffes d'évents laissent filtrer le soleil avant d'être colmatées de gazon."
+          },
+          {
+            "t": "Creusez une rigole centrale en pente douce vers l'extérieur et couvrez le sol d'une épaisse couche de balle de riz",
+            "stat": "cra",
+            "ok": "L'eau de fonte disparaît aussitôt et la balle de riz isole chaque arête des blocs de glace.",
+            "ko": "Un déflecteur trop bas à la sortie laisse passer des courants d'air chaud avant d'être courbé en siphon."
+          },
+          {
+            "t": "Instaurez un sas à double porte afin que la chaleur extérieure ne s'engouffre jamais d'un coup",
+            "stat": "spe",
+            "ok": "Les officiers saluent ce sas alterné et adoptent aussitôt votre règlement de manœuvre.",
+            "ko": "Les porteurs râlent devant les virages étroits du sas jusqu'à ce que vous élargissiez le seuil."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en16",
+      "m": "scene",
+      "title": "Câbles de frein pour traîneaux sur {a}",
+      "ladder": [
+        "un sentier de halage de tuiles vers un ermitage",
+        "une pente de chantier vers un sanctuaire de col",
+        "une glissière à pierres au bas d'une carrière",
+        "un sentier de briques vers un fanal sommital",
+        "une rampe d'approvisionnement du poste ouest",
+        "la rampe de Daeseongmun à Bukhansanseong",
+        "la côte de Sueojangdae à Namhansanseong",
+        "la pente du rempart d'Inwangsan à Hanyang",
+        "la rampe de Paldalsan Seojangdae à Hwaseong",
+        "une rampe de halage d'autel vers un tertre royal"
+      ],
+      "scene": {
+        "setup": "En halant des matériaux sur {a} très raide, les rondins glissent et manquent de précipiter un traîneau chargé dans la pente. Poulies de faîte et câbles à contrepoids doivent réguler chaque montée et descente.",
+        "opts": [
+          {
+            "t": "Reliez le câble du traîneau descendant par une poulie de sommet à un traîneau lesté de pierres",
+            "stat": "int",
+            "ok": "La charge descendante hisse celle qui monte sans à-coup, réduisant l'effort et tout risque d'emballement.",
+            "ko": "Doser le lest selon chaque charge reste délicat jusqu'à ce que vous suspendiez un barème gradué."
+          },
+          {
+            "t": "Posez des rails en bois crantés munis de cliquets d'arrêt pivotants à intervalles rapprochés",
+            "stat": "cra",
+            "ok": "Même si un câble se détend, les cliquets bloquent aussitôt les patins et rassurent les équipes.",
+            "ko": "Un joint saillant secoue le traîneau et fêle plusieurs tuiles avant d'être raboté à fleur."
+          },
+          {
+            "t": "Établissez un code de fanions entre poulies du sommet et chargeurs du bas pour synchroniser les départs",
+            "stat": "tac",
+            "ok": "Freinage et lâcher s'enchaînent sans faute aux signaux des fanions, rendant le halage fluide.",
+            "ko": "Une brume soudaine masque les fanions, obligeant à passer en hâte aux signaux du gong de bronze."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en17",
+      "m": "scene",
+      "title": "Régler les évents de tirage dans {a}",
+      "ladder": [
+        "une fosse à tuiles de village au pied des monts",
+        "un four à tuiles creuses pour un temple",
+        "une briqueterie de tuiles rondes de préfecture",
+        "un four à briques de parapet d'enceinte",
+        "un four à tuiles d'avant-toit provincial",
+        "le four à briques de parapet de Namhansanseong",
+        "la tuilerie royale du Waseo à Hanyang",
+        "les fours nord hors des murs de Hwaseong",
+        "le four à dalles du sanctuaire principal de Jongmyo",
+        "le four royal aux tuiles vernissées bleues"
+      ],
+      "scene": {
+        "setup": "Dans {a} où cuisent briques et tuiles, l'ardeur du foyer avant gauchit les pièces tandis que l'arrière reste friable. Il faut revoir la hauteur du pont de feu et les carneaux de voûte pour égaliser la chaleur.",
+        "opts": [
+          {
+            "t": "Relevez l'autel de feu et calibrez les évents arrière pour guider les flammes le long de la voûte",
+            "stat": "int",
+            "ok": "Avant et arrière rougeoient d'un même éclat cerise, donnant des briques denses qui sonnent comme le fer.",
+            "ko": "Des évents arrière un peu trop serrés freinent le tirage initial et compliquent l'allumage."
+          },
+          {
+            "t": "Façonnez des registres coulissants en argile blanche réfractaire pour moduler les conduits selon la flamme",
+            "stat": "cra",
+            "ok": "Ces registres coulissants laissent le maître-tuilier doser la chaleur à sa guise et éviter les rebuts.",
+            "ko": "La fournaise rétracte un registre qui prend du jeu, exigeant un joint d'argile humide."
+          },
+          {
+            "t": "Passez des bûches de pin résineux à des charges cadencées de menu bois et de braise pour une chauffe stable",
+            "stat": "tac",
+            "ok": "Une cuisson douce et pénétrante durcit l'argile à cœur sans fissures ni déformations.",
+            "ko": "L'alimentation rapide en brindilles épuise les chauffeurs avant que vous n'instauriez des relais."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en18",
+      "m": "scene",
+      "title": "Rectifier les crapaudines de pierre sous {a}",
+      "ladder": [
+        "une haute porte de maison aînée",
+        "une porte extérieure du temple confucéen local",
+        "une poterne défensive de relais postal",
+        "une porte sud à échauguette de bourg fortifié",
+        "une porte principale de camp naval côtier",
+        "une porte à étage de quartier général",
+        "la porte Daenammun de Bukhansanseong",
+        "la porte Donuimun du mur de Hanyang",
+        "la grande porte Janganmun de Hwaseong",
+        "la porte royale centrale de Gwanghwamun"
+      ],
+      "scene": {
+        "setup": "À chaque manœuvre, {a} fait grincer de biais son pivot inférieur en fer dans la pierre de granit et bloque à mi-course même sous la poussée de quatre hommes robustes. Sans dégonder le vantail, il faut le soulever un peu et rectifier la portée.",
+        "opts": [
+          {
+            "t": "Soulevez légèrement le lourd vantail avec des barres de chêne et des cales pour décharger le pivot d'un coup",
+            "stat": "str",
+            "ok": "Sans démonter le portail, le talon de fer se dégage de sa cuvette de pierre pour la réparation.",
+            "ko": "Le poids énorme du vantail écrase une cale de chêne, vous forçant à coupler deux leviers."
+          },
+          {
+            "t": "Incrustez une coupelle hémisphérique en fonte dans le logement usé pour réduire le frottement au point de contact",
+            "stat": "cra",
+            "ok": "Porté par la coupelle de fonte arrondie, le vantail géant pivote sans bruit d'une seule main.",
+            "ko": "Trop haute d'un demi-pun, la coupelle frotte le linteau supérieur jusqu'à ce que vous creusiez la mortaise."
+          },
+          {
+            "t": "Tendez un fil à plomb du collier haut à la crapaudine basse pour corriger le faux aplomb",
+            "stat": "int",
+            "ok": "Les pivots haut et bas s'alignent sur une verticale parfaite, supprimant dérive et blocages.",
+            "ko": "Un léger dévers du poteau découvert tard oblige à décaler la cuvette basse d'un demi-pun vers l'intérieur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en19",
+      "m": "scene",
+      "title": "Améliorer les clapets à double effet dans {a}",
+      "ladder": [
+        "le soufflet d'une forge d'outils du marché",
+        "une fonderie de chaudrons en fonte de montagne",
+        "une forge d'ancres de bateaux du port",
+        "un fourneau de fonte d'une mine de cuivre",
+        "un atelier d'État de bandages de roues",
+        "la fonderie de boulets de l'Amirauté",
+        "les fourneaux des pièces Sangpyeong à la Monnaie",
+        "la forge de canons à mèche du Hullyeondogam",
+        "la fonderie de grands traits de l'Arsenal royal",
+        "le haut fourneau royal des grandes cloches"
+      ],
+      "scene": {
+        "setup": "Tirer la tige du piston dans {a} aspire braises et cendres dans la boîte à vent, étouffant le feu du foyer. Clapets opposés et joints de piston doivent souffler vers l'avant en poussant comme en tirant.",
+        "opts": [
+          {
+            "t": "Disposez en quinconce des clapets unidirectionnels en aile de chauve-souris devant et derrière pour un souffle continu",
+            "stat": "int",
+            "ok": "Poussée comme traction propulsent une bourrasque continue qui porte les flammes au blanc éblouissant.",
+            "ko": "Des conduits un peu étroits alourdissent la traction jusqu'à ce que vous élargissiez les prises d'air."
+          },
+          {
+            "t": "Garnissez le pourtour du piston d'une bande de fourrure souple pour étancher les fuites internes",
+            "stat": "cra",
+            "ok": "Les fuites sifflantes cessent, propulsant chaque chi cube d'air aspiré droit hors de la tuyère.",
+            "ko": "La chaleur du foyer roussit le nez du soufflet, exigeant un tuyau de fonte plus long d'un empan."
+          },
+          {
+            "t": "Montrer aux forgerons la cadence à double effet sur toute la course pour éviter les à-coups sur les clapets",
+            "stat": "spe",
+            "ok": "Voir les flammes rugir pour moitié moins d'effort rallie aussitôt les forgerons au mouvement fluide.",
+            "ko": "Les vieilles secousses font claquer un clapet, imposant l'ajout de tampons amortisseurs en cuir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en20",
+      "m": "scene",
+      "title": "Corriger les relevés de niveau pour {a}",
+      "ladder": [
+        "une nouvelle cour de puits communal de village",
+        "une cour de battage de grenier rural",
+        "un terrain de salle de cours d'académie locale",
+        "un site d'autel du Sol et des Grains de comté",
+        "un terrain de pavillon d'hôtes officiel de comté",
+        "une terrasse de stèle de chambre placentaire royale",
+        "un site d'allée sacrée à porte rouge de tombe royale",
+        "la terrasse du hall Bongsudang au palais de Hwaseong",
+        "le terrain de l'autel cérémoniel royal à Seonnongdan",
+        "la terrasse d'extension des chambres d'esprits à Jongmyo"
+      ],
+      "scene": {
+        "setup": "En taillant un large coteau pour aménager {a}, les lignes de piquets posées à l'œil dévient de plus de trois chi d'est en ouest. Des niveaux à auget d'eau et mires à fil à plomb doivent rétablir la cote exacte.",
+        "opts": [
+          {
+            "t": "Relayer de longs niveaux en auge de bois remplis d'eau et mires graduées section par section sur tout le terrain",
+            "stat": "int",
+            "ok": "Les lignes tirées depuis les flancs est et ouest se rejoignent au piquet central sans un pun d'erreur.",
+            "ko": "La brise ride l'eau des auges ouvertes jusqu'à la pose de pare-vent pour une seconde lecture nette."
+          },
+          {
+            "t": "Graver des repères Jucheok nets sur chaque piquet et tendre des cordeaux à encre lisibles d'un coup d'œil",
+            "stat": "cra",
+            "ok": "Des repères sans équivoque maintiennent terrassement et pose des socles parfaitement droits sur la terrasse.",
+            "ko": "Un cordeau trop long fléchit légèrement au milieu, imposant des piquets intermédiaires plus rapprochés."
+          },
+          {
+            "t": "Guider les équipes pour que la terre raclée en haut serve aussitôt de remblai damé en contrebas",
+            "stat": "tac",
+            "ok": "Équilibrer déblai et remblai supprime les longs charrois et réduit de moitié la peine du nivellement.",
+            "ko": "Les dameurs peinent à suivre les brouettes jusqu'à l'arrivée de renforts sur la ligne de remblai."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en21",
+      "m": "scene",
+      "title": "Tailler embrasures évasées et évents dans {a}",
+      "ladder": [
+        "un poste de garde côtier à fanal",
+        "une tourelle de guet de passage fluvial",
+        "une batterie côtière de commandant naval",
+        "une tour de défense de poterne en fort montagnard",
+        "la batterie côtière de Chojijin à Ganghwa",
+        "la batterie Namjang de Deokjinjin à Ganghwa",
+        "le bastion gauche porte Sud de Namhansanseong",
+        "le bastion creux nord-est de Hwaseong",
+        "le bastion creux nord-ouest de Hwaseong",
+        "la tour d'artillerie du fanal Namsan sur le mur de Hanyang"
+      ],
+      "scene": {
+        "setup": "Des tirs d'essai dans {a} révèlent que les sabords droits interdisent le tir plongeant sous le mur et retiennent une fumée suffocante freinant le rechargement. Il faut refaire ensemble ébrasements et conduits de fumée au plafond.",
+        "opts": [
+          {
+            "t": "Évaser les sabords dedans et les resserrer dehors pour le tir plongeant avec cheminées de tirage au plafond",
+            "stat": "int",
+            "ok": "Les fentes étroites dévient les flèches pendant que les fûts balaient la pente et que la fumée monte.",
+            "ko": "Un appui extérieur trop bas trahit la lueur des lanternes avant la pose d'un rebord de pierre."
+          },
+          {
+            "t": "Tailler d'épais blocs de granit en coins emboîtés pour bâtir des embrasures évasées antichocs",
+            "stat": "cra",
+            "ok": "Le souffle du canon n'ébranle pas un seul joint de l'embrasure en granit clavetée en coin.",
+            "ko": "Un bloc d'angle se fend selon le fil sous le ciseau, imposant de tailler une pierre neuve."
+          },
+          {
+            "t": "Séparer postes de poudre et de refoulement pour éviter tout heurt sur les échelles étroites",
+            "stat": "tac",
+            "ok": "Des postes ordonnés assurent des salves rapides sans accroc jusque dans les casemates exiguës.",
+            "ko": "Le seau d'écouvillon dans le passage fait trébucher un servant avant d'être logé dans une niche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en22",
+      "m": "scene",
+      "title": "Répartir la charge d'un pilier affaissé dans {a}",
+      "ladder": [
+        "un pavillon carré d'anciens du quartier",
+        "un pavillon hexagonal de poètes au ruisseau",
+        "un pavillon du Dharma à étage d'un temple",
+        "le plancher surélevé de Yeongnamnu à Miryang",
+        "le pavillon fluvial Chokseongnu à Jinju",
+        "le grand pavillon Gwanghallu à Namwon",
+        "la grande galerie Bubyeongnu à Pyeongyang",
+        "le pavillon sur roc de Jukseoru à Samcheok",
+        "le pavillon Banghwasuryujeong à Hwaseong",
+        "la salle haute des banquets de Gyeonghoeru à Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "Dans {a}, le sol s'est affaissé d'un demi-chi sous le pilier d'angle sud, faisant geindre les consoles et glisser les tuiles. Sans démonter la toiture, il faut étayer l'avant-toit pour reprendre la base en sous-œuvre.",
+        "opts": [
+          {
+            "t": "Monter des étais sous quatre travées voisines et frapper des doubles coins opposés pour soulever le toit d'égal niveau",
+            "stat": "int",
+            "ok": "Le poids du toit se répartit sur quatre travées, libérant pannes tordues et portes à treillis.",
+            "ko": "Une paire de coins frappée trop vite cambre le plancher voisin jusqu'à un doux rééquilibrage."
+          },
+          {
+            "t": "Glisser une cale en zelkova sec au fil assorti entre le pied du pilier relevé et son socle",
+            "stat": "cra",
+            "ok": "Ajustée à fleur comme un seul fût, la cale de zelkova rend à l'avant-toit sa courbe élégante.",
+            "ko": "Des bords rugueux risquent d'absorber l'humidité avant d'être scellés à l'huile de périlla et laque."
+          },
+          {
+            "t": "Peser ensemble sur quatre lourds leviers en bois des quatre côtés pour relever l'angle affaissé d'un coup",
+            "stat": "str",
+            "ok": "L'effort unanime soulève nettement la lourde toiture, dégageant l'espace sous le pilier affaissé.",
+            "ko": "La pression brusque enfonce une cale d'appui dans le gazon, exigeant de larges semelles de fer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en23",
+      "m": "scene",
+      "title": "Ériger une grue pivotante sur {a}",
+      "ladder": [
+        "un petit débarcadère de village fluvial",
+        "une anse de barges à sel en crique à marée",
+        "un quai de courtier en poisson à Ganggyeong",
+        "le quai fiscal du grain Gaheungchang à Chungju",
+        "le quai du grenier fluvial Heungwonchang à Wonju",
+        "le port céréalier Seongdangchang à Iksan",
+        "le quai du grenier Beopseongpo à Yeonggwang",
+        "le quai métropolitain Gyeongchang à Mapo",
+        "le quai des vivres militaires Gunjagam à Yongsan",
+        "le quai royal d'approvisionnement Mallichang à Hanseong"
+      ],
+      "scene": {
+        "setup": "Lors du déchargement de lourdes caisses et pierres sur {a}, les porteurs à hotte glissent sans cesse sur les étroites planches. Une grue à mât pivotant et poulie en flèche doit hisser la charge droit de la cale vers la berge.",
+        "opts": [
+          {
+            "t": "Équilibrer la portée de flèche par un caisson de pierre arrière pour que le mât pivotant reste d'aplomb",
+            "stat": "int",
+            "ok": "Même en faisant tourner de pleines caisses, le mât pivote droit et triple la cadence de déchargement.",
+            "ko": "Une flèche ambitieuse fait légèrement fléchir le mât à pleine charge avant la pose d'un étai oblique."
+          },
+          {
+            "t": "Polir le pivot bas en fer et le collier haut en bois pour qu'un seul homme manœuvre la flèche chargée",
+            "stat": "cra",
+            "ok": "La charge suspendue, une simple traction sur le câble guide la dépose droit sur les charrettes.",
+            "ko": "De fortes rafales fluviales font tourner la flèche seules avant la pose de pieux d'amarrage."
+          },
+          {
+            "t": "Rassurer les porteurs inquiets pour leur paie en les formant comme grutiers et conducteurs de charrettes",
+            "stat": "cha",
+            "ok": "Manier plus de tonnage sans se briser le dos augmente le gain journalier et rallie toute l'équipe.",
+            "ko": "Des porteurs sceptiques grommellent devant l'engin inconnu jusqu'à ce qu'un levage d'essai les convainque."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en24",
+      "m": "scene",
+      "title": "Damer l'étanchéité à trois chaux dans {a}",
+      "ladder": [
+        "un bassin communal sur brûlis en piedmont",
+        "une citerne d'eau potable d'ermitage montagnard",
+        "une mare d'abreuvoir pour chevaux de relais de col",
+        "le bassin sommital de Haengjusanseong",
+        "l'étang central de garnison à Geumjeongsanseong",
+        "l'étang près du palais à Namhansanseong",
+        "le bassin de rétention de Jungheungsa à Bukhansanseong",
+        "l'étang militaire devant Hwayangnu à Hwaseong",
+        "le bassin supérieur alimentant Gwallamji à Changdeokgung",
+        "la citerne du jardin d'Amisan à Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "L'eau retenue dans {a} s'échappe par les fissures du socle rocheux, ne laissant que de la boue. Un mortier à trois chaux mêlé de mucilage d'orme doit être damé en couches étanches derrière un caisson filtrant en gravier.",
+        "opts": [
+          {
+            "t": "Doser chaux vive, argile rouge et sable fin tout en ajoutant un bac filtrant à charbon et sable à l'entrée",
+            "stat": "int",
+            "ok": "Durci comme la pierre, le revêtement retient chaque goutte d'une eau filtrée claire comme un miroir.",
+            "ko": "Un mortier un peu sableux sèche rugueux en surface, exigeant un fin enduit de chaux pure."
+          },
+          {
+            "t": "Battre le lit de chaux sans vides au maillet de bois puis lisser à la truelle avant la prise",
+            "stat": "cra",
+            "ok": "Pas une craquelure en écaille ne raye le fond luisant, qui garde sans peine sa pleine hauteur d'eau.",
+            "ko": "Les angles au soleil sèchent vite et faïencent avant d'être ombragés de paillassons humides et relissés."
+          },
+          {
+            "t": "Démarcher fours et herboristes voisins pour acheter en gros chaux vive et écorce d'orme à bas prix",
+            "stat": "biz",
+            "ok": "Un mucilage d'orme abondant lie un mortier épais et cohésif sur tout le bassin dans le budget.",
+            "ko": "Plusieurs sacs de chaux éteinte par l'humidité s'y glissent, imposant un tamisage avant le gâchage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en25",
+      "m": "scene",
+      "title": "Compiler plans éclatés et plannings dans {a}",
+      "ladder": [
+        "un manuel rural de réparation de moulin à eau",
+        "un album comtal de réfection de pont de pierre",
+        "un registre magistral de modernisation d'écluse",
+        "un guide de construction de grue de quai à grains",
+        "un recueil de construction de batterie côtière navale",
+        "un registre de réparation de parapet de fort montagnard",
+        "le manuel illustré du curage de Cheonggyecheon",
+        "le règlement du Bureau des ponts flottants du Hangang",
+        "le manuel des machines des travaux de Hwaseong",
+        "le protocole royal de reconstruction du palais"
+      ],
+      "scene": {
+        "setup": "En achevant de grands travaux, vous devez consigner cotes des machines, normes de pierre et équipes dans {a}, mais chaque maître emploie des unités locales différentes. Des échelles Jucheok et vues éclatées unifiées s'imposent.",
+        "opts": [
+          {
+            "t": "Convertir chaque pièce en unités Jucheok standard et joindre vues avant montage et notes mécaniques",
+            "stat": "int",
+            "ok": "Cotes claires et principes forment un traité illustré faisant autorité, salué par les jeunes bâtisseurs.",
+            "ko": "Deux cotes de consoles reflètent d'anciens plans, exigeant de nouvelles mesures sur place."
+          },
+          {
+            "t": "Tracer au tire-ligne et au compas des traits fins rendant poulies et mortaises fidèles au réel",
+            "stat": "cra",
+            "ok": "Même charpentiers et maçons illettrés saisissent d'un regard l'assemblage sur vos planches réalistes.",
+            "ko": "Une goutte d'encre gâche une feuille, vous clouant sous la lampe à huile jusqu'à l'aube pour la refaire."
+          },
+          {
+            "t": "Persuader les maîtres secrets de chaque métier de dicter leurs tours de main pour la postérité",
+            "stat": "cha",
+            "ok": "Promettre une mention officielle en frontispice pousse les maîtres à livrer sans réserve leurs secrets.",
+            "ko": "Un ancien têtu garde le silence, vous forçant à observer ses gestes dans la cour pour recalculer."
+          }
+        ]
+      }
+    }
+  ]
+}

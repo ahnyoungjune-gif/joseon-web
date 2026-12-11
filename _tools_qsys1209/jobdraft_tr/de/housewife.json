@@ -1,0 +1,1018 @@
+{
+  "job": "housewife",
+  "name": "Hausfrau",
+  "chapters": [
+    "Junge Küchenbraut",
+    "Jungvermählte der Strohhütte",
+    "Haushälterin der Gasse",
+    "Sparsame Dorfhausfrau",
+    "Hausherrin im Ziegelhaus",
+    "Dame des reichen Innenhofs",
+    "Älteste eines Landadelshauses",
+    "Stammmutter eines Adelsklans",
+    "Matriarchin eines Hauptstadt-Anwesens",
+    "Vorbild der Acht-Provinz-Hauskunst"
+  ],
+  "templates": [
+    {
+      "id": "hw01",
+      "m": "scene",
+      "title": "Am Neujahrs-Glückstag {a} ansetzen",
+      "ladder": [
+        "frische Sojasauce im glasierten Krug",
+        "fermentierte Bohnenpaste im Hüttenhof",
+        "gereifte Saat-Sojasauce des Gassenhauses",
+        "Gersten-Bohnenpaste für das Oberdorf-Haus",
+        "klare Suppen-Sojasauce vor der Ziegelhalle",
+        "dunkle Sojasauce auf sonniger Gutsterrasse",
+        "geheime Kochsauce eines Landadelshauses",
+        "überlieferte Schichtsauce des Stammhauses",
+        "Fisch-Sojasauce für die Ministertafel",
+        "edle Klansojasauce eines berühmten Adelshauses"
+      ],
+      "scene": {
+        "setup": "Gut gereifte Sojablocks werden sauber abgebürstet und in Salzlake gelegt, um den Grundgeschmack für {a} zu setzen. Schwimmende Holzkohle, rote Chilis und Jujuben wehren Unheil ab, während genaues Würzen über die Küche des Jahres entscheidet.",
+        "opts": [
+          {
+            "t": "Ein Ei in der Lake schwimmen lassen und den Salzgehalt nach der Schalenhöhe abstimmen",
+            "stat": "int",
+            "ok": "Der Salzgehalt stimmte haargenau und brachte ohne Schimmel tiefe, herzhafte Würze hervor.",
+            "ko": "Zu schwache Lake bildete oben einen weißen Film, sodass die Flüssigkeit erneut eingekocht werden musste."
+          },
+          {
+            "t": "Glühende Eichenkohle und getrocknete Chilis rasch in den Krug geben und das Bannseil straff binden",
+            "stat": "cra",
+            "ok": "Fehlgerüche verflogen und ein klarer Bernsteinglanz entstand, was den Ältesten hohes Lob entlockte.",
+            "ko": "Lose Holzkohleasche verteilte sich in der Flüssigkeit und musste mehrfach fein abgeseiht werden."
+          },
+          {
+            "t": "Die Küchenhelfer ruhig anleiten, damit Wasserkrüge und Salzsäcke geordnet eintreffen",
+            "stat": "cha",
+            "ok": "Alle arbeiteten Hand in Hand und füllten jeden Tonkrug sauber, noch bevor die Sonne hoch stand.",
+            "ko": "Ungeschickte Schritte verschütteten Lake im Hof und ließen das Meersalz knapp werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw02",
+      "m": "scene",
+      "title": "Unter klarer Sonne {a} lüften und polieren",
+      "ladder": [
+        "den kleinen Krug hinter der Küche",
+        "die Zwillingskrüge unter der Lehmmauer",
+        "den Chilipasten-Krug neben dem Zaun",
+        "mittlere Tonkrüge am Gartenrand",
+        "siebenstufige Saucenkrüge im Osthof",
+        "bauchige Großkrüge auf der inneren Steinterrasse",
+        "sonnige Saucenkrüge im hinteren Adelsgarten",
+        "weiße Porzellangefäße auf dem Steinhof",
+        "die dreistufige Krugterrasse des Prachtgartens",
+        "alte Erbkrüge des ehrwürdigen Stammhauses"
+      ],
+      "scene": {
+        "setup": "Nach dem Regen breitet sich klare Sonne aus und bringt frische Brise sowie Wärme in {a}. Salzkristalle abzuwischen und Vögel fernzuhalten bewahrt den reinen Geschmack.",
+        "opts": [
+          {
+            "t": "Staub und Salzbelag mit trockenem Baumwolltuch entlang der Maserung polieren, bis die Glasur glänzt",
+            "stat": "cra",
+            "ok": "Warmes Sonnenlicht durchdrang die spiegelglatte Fläche gleichmäßig und erfüllte den Hof mit nussigem Duft.",
+            "ko": "Hastiges Reiben mit feuchtem Lappen hinterließ Schlieren und ließ fast Nässe über den Rand dringen."
+          },
+          {
+            "t": "Die ziehenden Wolken vor einem plötzlichen Schauer beobachten, um die Deckel rechtzeitig zu schließen",
+            "stat": "tac",
+            "ok": "Dunkle Wolken zogen auf, und jeder Deckel schloss sofort, sodass kein Tropfen die Sauce traf.",
+            "ko": "Ein plötzlicher Regenguss überraschte die offenen Krüge und zwang zum Abkochen der Oberschicht."
+          },
+          {
+            "t": "Die alte Kruste mit einem Holzspatel dünn vom Innenrand abschöpfen, damit der Sud atmet",
+            "stat": "int",
+            "ok": "Die stockende Gärung belebte sich rasch und verlieh der Sauce sichtlich mehr Klarheit und Glanz.",
+            "ko": "Zu tiefes Abschöpfen vergeudete wertvolle Paste und brachte scharfen Tadel der Ältesten ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw03",
+      "m": "scene",
+      "title": "Vor dem kalten Wind {a} mit feiner Baumwolle steppen",
+      "ladder": [
+        "die Baumwollweste des jüngsten Kindes",
+        "die Winter-Unterhose für den Hausherrn",
+        "eine Seidenjacke für die Schwiegermutter",
+        "einen warmen Mantel für den Schulsohn",
+        "gefütterte Socken für die Hausfamilie",
+        "eine fein gesteppte Weste für den alten Herrn",
+        "eine Wochenbettdecke für die Schwägerin",
+        "einen ärmellosen Reisemantel für den Klanerben",
+        "eine seidene Festjacke für den Altminister",
+        "eine feierliche Unterjacke für Ahnenriten"
+      ],
+      "scene": {
+        "setup": "Der frühe Frost ist da, also muss frisch gezupfte Baumwollwatte glatt ausgelegt werden, um {a} fertigzunähen. Gerade Heftstiche und gleichmäßige Reihen halten die Watte luftig und die Form nach dem Waschen sauber.",
+        "opts": [
+          {
+            "t": "Mit einem Bambuslineal saubere Linien ziehen und Reihe um Reihe winzig und gleichmäßig steppen",
+            "stat": "cra",
+            "ok": "Bauschige Bahnen wölbten sich gleichmäßig und ergaben ein leichtes Gewand gegen eisigen Nordwind.",
+            "ko": "Müde Augen bei Lampenschein ließen die Reihen verrutschen, sodass neu geheftet werden musste."
+          },
+          {
+            "t": "An Schultern und Knien dünner polstern und den Rücken für gute Beweglichkeit kräftiger füttern",
+            "stat": "int",
+            "ok": "Das Gewand fiel schlank und ohne Fülle und begeisterte durch mühelose Bewegungsfreiheit.",
+            "ko": "Zu dick gestopfte Achseln machten das Heben der Arme steif und sorgten bei der Anprobe für Murren."
+          },
+          {
+            "t": "Wattezupfen und Einfädeln unter Näherinnen und Mägden aufteilen, um die Stimmung zu heben",
+            "stat": "cha",
+            "ok": "Warmer Kakiblatt-Tee und ruhige Gespräche vertrieben die Müdigkeit und sicherten pünktliche Arbeit.",
+            "ko": "Eine einnickende Helferin verschüttete Lampenöl auf den Saum und löste hastiges Fleckentfernen aus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw04",
+      "m": "scene",
+      "title": "Mit Birkenhölzern {a} glatt walken",
+      "ladder": [
+        "ein gestärktes Baumwolltuch",
+        "das Hanf-Ausgehhemd des Herrn",
+        "eine ungebleichte Altartischdecke",
+        "einen Ramie-Matratzenbezug für Gäste",
+        "das weiße Gelehrtengewand aus dem Vorbau",
+        "Rohseidenstoff für den Rock der Dame",
+        "Reisegewänder für den Prüfling der Staatsprüfung",
+        "Festtags-Schreingewänder für den Klanerben",
+        "das weiße Ramie-Audienzgewand eines Ministers",
+        "Prunkgewänder für das Bankett des Stammältesten"
+      ],
+      "scene": {
+        "setup": "Zwei Personen sitzen einander am Granit-Walkstein gegenüber und legen {a} feucht gefaltet zwischen sich. Gleichmäßiger Takt schont das Gewebe und entlockt ihm einen weichen, seidigen Glanz.",
+        "opts": [
+          {
+            "t": "Anfangs kräftig schlagen, um Falten zu glätten, dann mit schnellen Schlägen die Struktur straffen",
+            "stat": "str",
+            "ok": "Schmerzende Unterarme zahlten sich mit messerscharfen Falten und seidigem Schimmer aus.",
+            "ko": "Ungleiche Wucht traf eine Ecke zu stark und franselte den Stoffrand leicht aus."
+          },
+          {
+            "t": "Auf das Walkholz des Partners hören und jeden Schlag und Takt wie fließendes Wasser angleichen",
+            "stat": "tac",
+            "ok": "Klarer Takt hallte in die Nacht, während sich jede letzte Falte glattlegte.",
+            "ko": "Ein falscher Takt ließ die Holzspitzen aufeinanderprallen, prellte ein Handgelenk und stoppte alles."
+          },
+          {
+            "t": "Trockene Stellen beim Wenden des Tuchs fein wie Nebel aus dem Mund befeuchten",
+            "stat": "cra",
+            "ok": "Die Feuchte verteilte sich gleichmäßig ohne Stärke-Klumpen und schuf ein festes, weiches Finish.",
+            "ko": "Dicke Tropfen spritzten auf den Stoff und hinterließen Stärkeflecken, die neu bearbeitet wurden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw05",
+      "m": "scene",
+      "title": "Mit ruhigen Rietstößen {a} fest weben",
+      "ladder": [
+        "einen Ballen groben Haushaltshanfs",
+        "Baumwolltuch für die Verwandtschaft",
+        "leichte Sommer-Ramie für die Kinder",
+        "feine Ramie für den Gassenmarkt",
+        "glatte Seide für Innenhof-Kissen",
+        "hauchfeine weiße Ramie als Brautgabe",
+        "Rohseiden-Grabtuch für einen Adelsältesten",
+        "gemusterte Gazeseide als Klantribut",
+        "gestreifte Seide für vornehme Hoftracht",
+        "edle Brokatseide von höchster Webkunst"
+      ],
+      "scene": {
+        "setup": "Kettfäden werden einzeln auf den Webstuhl gespannt, während das Schiffchen hin und her fliegt, um {a} zu weben. Schon ein gerissener Faden hinterlässt einen Fehler, und ungleiche Stöße verziehen die Breite.",
+        "opts": [
+          {
+            "t": "Tritt-Takt und Schiffchenwurf gleichmäßig halten, damit jeder Faden dicht und sauber liegt",
+            "stat": "cra",
+            "ok": "Erstklassiges Tuch, so fein wie Zikadenflügel, rollte lückenlos vom Webbaum.",
+            "ko": "Das Schiffchen verfing sich in der Kette und ließ nach dem Knüpfen sichtbare Knoten zurück."
+          },
+          {
+            "t": "Wasserschalen neben den Webstuhl stellen, um Luftzug auszugleichen und feine Fasern geschmeidig zu halten",
+            "stat": "int",
+            "ok": "Sanfte Feuchte hielt selbst die feinsten Fäden über den ganzen Ballen hinweg unversehrt.",
+            "ko": "Ein trockener Windstoß riss nacheinander Kettfäden und stoppte die Arbeit vor der Hälfte."
+          },
+          {
+            "t": "Trotz schmerzendem Rücken und Beinen gerade bleiben, um die Spannung bis zum Ende zu halten",
+            "stat": "str",
+            "ok": "Stetige Züge am Rietblatt hielten beide Webkanten kerzengerade wie ein Lineal.",
+            "ko": "Nachlassende Schulterkraft schwächte die letzten Schläge und ließ das Stoffende locker."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw06",
+      "m": "scene",
+      "title": "Mit genauem Salzmaß {a} füllen und würzen",
+      "ladder": [
+        "gesalzenen Kohl für die Hüttenfamilie",
+        "Rettich-Wasserkimchi für die betagte Mutter",
+        "gemischtes Rettich-Kohl-Kimchi der Gasse",
+        "ganzen Winterkohl für die kalte Zeit",
+        "eingehülltes Bossam-Kimchi für Gäste",
+        "Kohl mit Salz-Meeresfrüchten fürs Herrenhaus",
+        "mildes weißes Kimchi für Ahnenriten",
+        "Abalone-Lake-Kimchi des Stammhauses",
+        "Granatapfel-Kimchi eines Hauptstadt-Anwesens",
+        "Sojalake-Winterkimchi für den hohen Klan"
+      ],
+      "scene": {
+        "setup": "Abgetropftes Salzgut wartet auf Klebreispaste, Chilipulver und gereifte Meeresfrüchte, um {a} zu würzen. Genau richtiges Salzen und Würzen hält den Biss bis zum Frühling knackig und frisch.",
+        "opts": [
+          {
+            "t": "Das Salz zwischen den Lagen je nach Stängeldicke und Lagerzeit genau abstimmen",
+            "stat": "int",
+            "ok": "Selbst im tiefen Winter blieb der Biss knackig und die Brühe reifte klar und erfrischend.",
+            "ko": "Zu schwaches Salzen ließ den Vorrat bei Tauwetter säuern, sodass er früh im Eintopf landete."
+          },
+          {
+            "t": "Die Würzpaste gründlich zwischen alle Blätter streichen und die Außenblätter straff einschlagen",
+            "stat": "cra",
+            "ok": "Das Aroma drang tief bis ins Herz vor, während das feste Einwickeln die leuchtende Farbe bewahrte.",
+            "ko": "Lockere Außenblätter ließen die Würze in die Lake ausschwemmen, sodass die Herzen fade blieben."
+          },
+          {
+            "t": "Schneiden und Mischen unter Küchenmägden und Nachbarinnen aufteilen, um alle munter zu halten",
+            "stat": "cha",
+            "ok": "Bei heiterem Lachen eine Platte gekochtes Schweinefleisch zu teilen, ließ den Kohlberg im Nu verschwinden.",
+            "ko": "Jede Hand maß die Würzpaste anders ab, sodass jeder Tonkrug einen anderen Salzgehalt hatte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw07",
+      "m": "scene",
+      "title": "{a} vor der mageren Frühlingszeit schneiden und sonnentrocknen",
+      "ladder": [
+        "reife Kürbisstreifen vom hinteren Beet",
+        "frostgeküsste Rettichscheiben vom Feld",
+        "gespaltene Auberginenbänder unterm Zaun",
+        "frische Eichelgelee-Streifen vom Hinterhügel",
+        "Süßkartoffelscheiben unter dem Vordach",
+        "Flaschenkürbisstreifen auf Hoftabletts",
+        "Shiitake- und Kiefernreizkerscheiben vom Adelsgarten",
+        "Jujube- und Kakirollen vom Dachboden des Stammhauses",
+        "Bambussprossen und Tarostiele für eine große Speisekammer",
+        "neun getrocknete Bergkräuter für die Hilfsvorräte des Hauptclans"
+      ],
+      "scene": {
+        "setup": "Um den frühen Frühling zu überstehen, wenn frisches Grün schwindet, muss man bei der Herbsternte {a} sauber trocknen. Ungleiche Dicke oder Abendtau begünstigt Schimmel, der die fleißige Arbeit zunichtemacht.",
+        "opts": [
+          {
+            "t": "Jedes Stück gleichmäßig dick schneiden und ungestapelt auf Bambuskörben ausbreiten",
+            "stat": "cra",
+            "ok": "Die Stücke trockneten gleichmäßig bissfest und farbenfroh und dufteten im Frühlingswasser wie frisch.",
+            "ko": "Dicke Scheiben blieben innen feucht und setzten in den zugebundenen Vorratssäcken blauen Schimmel an."
+          },
+          {
+            "t": "Einen luftigen, sonnigen Platz wählen und jeden Korb vor Sonnenuntergang zuverlässig reinholen",
+            "stat": "tac",
+            "ok": "Vom Abendtau verschont, blieben die Trockenvorräte durch alle Jahreszeiten knackig und frei von Schädlingen.",
+            "ko": "Die Küchenarbeit verzögerte das Einsammeln bis nach dem Frost, sodass die Scheiben dunkel anliefen."
+          },
+          {
+            "t": "Trockenvorräte nach Kopfzahl und Hungerzeit-Rationen in beschriftete Papiersäcke aufteilen",
+            "stat": "biz",
+            "ok": "Geplante Einteilung hielt den Tisch reich an Beilagen, bis die ersten Frühlingskräuter sprossen.",
+            "ko": "Alles in einen großen Sack zu schütten führte zu frühem Verschleiß und einer leeren Kammer im Frühling."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw08",
+      "m": "scene",
+      "title": "Die Kammerschlüssel halten und {a} prüfen",
+      "ladder": [
+        "den kleinen Gerstenkrug in der Küchenecke",
+        "die halbe Reistruhe eines Strohdachhauses",
+        "den Mischgetreidekrug einer Gassenfamilie",
+        "den Erntereistopf eines Mittelbauern",
+        "die Kornkammer für zwanzig Esser im Ziegelhaus",
+        "den Sechzig-Sack-Kornspeicher eines reichen Anwesens",
+        "den Ritualreisspeicher eines Adelsclans",
+        "das Rationslager für Sippe und Diener eines Stammhauses",
+        "den großen Reisspeicher für hundert Schützlinge eines Ministers",
+        "den Dreihundert-Sack-Schatzspeicher eines großen Clans"
+      ],
+      "scene": {
+        "setup": "Mit dem Schlüsselbund am Gürtel prüft man {a} auf den letzten Vorrat. Schwund durch Mäuse oder Feuchtigkeit zu stoppen und Tagesrationen gegen Gastmähler abzuwägen hält das Familienvermögen gesund.",
+        "opts": [
+          {
+            "t": "Das Zählbuch Zeile für Zeile abgleichen und jedes Maß abstreichen, um versteckte Lücken zu schließen",
+            "stat": "biz",
+            "ok": "Verwirrte Getreidezahlen stimmten bis auf die letzte Schaufel und ließen reichlich Reserve im Lager.",
+            "ko": "Grobes Abschöpfen nach Augenmaß leerte zwei Extrasäcke viel früher als geplant."
+          },
+          {
+            "t": "Einen Sparkrug mit je einem Löffel pro Mahlzeit beiseitestellen, um für Notfälle vorzusorgen",
+            "stat": "int",
+            "ok": "Gesparte Löffel wuchsen zu einem Berg, der unverhoffte Gäste und Arznei ohne Schulden deckte.",
+            "ko": "Zu streng gekürzte Reisschalen weckten Unmut bei den Knechten und raubten dem Haus die Kraft."
+          },
+          {
+            "t": "An Fest- und Schwerarbeitstagen großzügig ausschenken, um Zucht und Wohlwollen zu wahren",
+            "stat": "cha",
+            "ok": "Selbst die Hausdiener hüteten die Vorräte wie eigene und vergeudeten kein einziges Korn.",
+            "ko": "Misstrauisches Zusperren verdarb die Stimmung im Innenhof und machte Alltagsarbeit halbherzig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw09",
+      "m": "scene",
+      "title": "{a} streng nach Ritenordnung anrichten",
+      "ladder": [
+        "den schlichten Hüttentisch mit Gedenkreis und Suppe",
+        "den Ahnenteetisch am Neujahrsmorgen",
+        "den Grabopfertisch zum Tag der Kalten Speisen",
+        "den fünfreihigen Erntemond-Opfertisch",
+        "eine Vier-Generationen-Gedenktafel im Ziegelhaus",
+        "einen großen Opfertisch mit drei Ritenwärtern",
+        "die saisonale Gedenktafel der Adelsverwandten",
+        "den Schreintisch für ewige Tafeln im Stammhaus",
+        "den Gedenktisch einer Edelfrau in einer Stadtresidenz",
+        "die große Schreintafel vor Gelehrten des ganzen Landes"
+      ],
+      "scene": {
+        "setup": "Wenn das Entzünden des Räucherwerks naht, werden sorgsam bereitete Gaben vor dem Wandschirm auf {a} gelegt. Jeder Verstoß gegen Familienriten oder Himmelsrichtung von Obst, Trockenfleisch und Spießen zieht scharfe Rügen der Clanältesten nach sich.",
+        "opts": [
+          {
+            "t": "Ritenbuch und Stellplan der Familie abrufen und jede Reihe exakt nach Himmelsrichtung ausrichten",
+            "stat": "int",
+            "ok": "Obst, Fisch, Fleisch, Suppen und Spieße standen wie aus dem Lehrbuch und ernteten das Nicken des Clanerben.",
+            "ko": "Ost und West waren bei Trockenfleisch und süßem Reistrunk vertauscht, was ein hastiges Umstellen erzwang."
+          },
+          {
+            "t": "Obst und Honiggebäck mit ruhiger, unerschütterlicher Balance auf hohe Fußschalen türmen",
+            "stat": "cra",
+            "ok": "Die hoch aufgetürmten Gaben standen würdevoll und fest, ohne bei den Verbeugungen zu verrutschen.",
+            "ko": "Birnen und Jujuben waren zu kühn gestapelt und stürzten beim Hereintragen des Tisches einseitig um."
+          },
+          {
+            "t": "Verwalter und Schwiegertöchter zwischen Küche und Halle mit stillen Blickzeichen lenken",
+            "stat": "tac",
+            "ok": "Dampfende Suppe und Reis kamen lautlos aufs Stichwort an und verliehen der Halle feierliche Würde.",
+            "ko": "Eine hastende Magd stolperte an der Schwelle, verschüttete Brühe aufs Tischtuch und verzögerte das Ritual."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw10",
+      "m": "scene",
+      "title": "{a} Hofsitten und Haushaltskunst beibringen",
+      "ladder": [
+        "einer jungen, neu in der Küche eingeteilten Magd",
+        "einer unerfahrenen Braut von nebenan",
+        "einer verspielten jüngsten Tochter von Gassenverwandten",
+        "einer unverheirateten Vorratsmagd der Innenhalle",
+        "einer ältesten Schwiegertochter am Eheanfang",
+        "der zweiten Schwiegertochter eines reichen Nebenhauses",
+        "jungen Adelsdamen vor der Hochzeit",
+        "der jungen Nachfolgeherrin beim Einzug ins Stammhaus",
+        "den Mägden und Näherinnen eines Ministeranwesens",
+        "den zum Lernen entsandten Schwiegertöchtern edler Häuser"
+      ],
+      "scene": {
+        "setup": "Familientradition und Kochkunst gehen von Hand zu Hand, daher beginnt man heute, {a} die Maßstäbe des Hauses beizubringen. Strenger Tadel macht zaghaft, laxe Aufsicht zersetzt die Ordnung, also ist kluge Führung gefragt.",
+        "opts": [
+          {
+            "t": "Feuerkontrolle, Würzen und Geschirrhandhabung persönlich Schritt für Schritt vormachen",
+            "stat": "cha",
+            "ok": "Sanfte, aber bestimmte Anleitung schärfte den Blick und machte die jungen Hände fast sofort sicher.",
+            "ko": "Zu viele barsche Befehle auf einmal erschütterten die Nerven und ließen eine Schale zu Boden krachen."
+          },
+          {
+            "t": "Jahreszeitliche Riten, Gastetikette und Soßengeheimnisse klar in einem volkssprachlichen Handbuch festhalten",
+            "stat": "int",
+            "ok": "Klare schriftliche Leitfäden minderten Fehler und wurden zum geschätzten Erbstück für Familienbräuche.",
+            "ko": "Steife klassische Ausdrücke verschleierten den Sinn und führten zu einem verworrenen Küchenmissgeschick."
+          },
+          {
+            "t": "Ein kleines Gedeck ganz anvertrauen, Gelungenes loben und Fehlendes leise verbessern",
+            "stat": "spe",
+            "ok": "Verdientes Selbstvertrauen schlug Wurzeln und weckte freiwilligen Fleiß im Morgengrauen ohne jede Mahnung.",
+            "ko": "Scharfer Tadel vor allen über ungeschickte Arbeit trieb die Schülerin weinend in eine Küchenecke."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw11",
+      "m": "scene",
+      "title": "{a} ordentlich für einen Familienanlass der Nachbarn einpacken",
+      "ladder": [
+        "Seetang und weißen Reis für eine junge Mutter nebenan",
+        "einen Topf Mungbohnenbrei für ein Trauerhaus",
+        "einen Zuber gedämpften Reiskuchen für ein Gassenfest",
+        "ein Tablett gestampfte Reiskuchen zum Sechzigsten",
+        "Holzplatten mit Gebäck zur Mündigkeit eines Verwandten",
+        "Kästchen mit Honig-Ginseng für einen kranken Bezirksältesten",
+        "fünffarbiges Pressgebäck für ein Treffen der Bezirksschule",
+        "Neun-Felder-Platten und Eintopffleisch für eine Hochzeit",
+        "dreifarbiges Schmalzgebäck und Trockenfleisch zur Ministertrauer",
+        "dreißig Sätze Reiskuchen und Stapeldosen für Clanfeiern"
+      ],
+      "scene": {
+        "setup": "Geteiltes Leid ist halbes Leid und geteilte Freude verdoppelt sich, daher muss man {a} sorgsam verpacken und gebührend abschicken. Sicheres Wickeltuch und bedachte Etikette wahren sowohl die Würde der Empfänger als auch den guten Ruf des Hauses.",
+        "opts": [
+          {
+            "t": "Kiefernnadeln und Ölpapier zwischen die Schalen legen und das Wickeltuch straff verknoten",
+            "stat": "cra",
+            "ok": "Selbst nach langem Tragen kam jedes Stück wie frisch angerichtet an und rührte die Gastfamilie tief.",
+            "ko": "Ein lockerer Knoten ließ unterwegs Brühe ins Wickeltuch sickern und kratzte am Familienstolz."
+          },
+          {
+            "t": "Die Gaben ohne Übermaß bedacht auf Mittel und Bräuche des anderen Hauses abstimmen",
+            "stat": "biz",
+            "ok": "In der Nachbarschaft sprach sich herum, wie großzügig die Herrin genau das Nötige gesandt hatte.",
+            "ko": "Ein übermäßig prunkvolles Lackservice überstrahlte den Anlass und brachte die Empfänger in Verlegenheit."
+          },
+          {
+            "t": "Mit dem Boten warme Trost- oder Segensworte einüben, damit nichts unbeholfen klingt",
+            "stat": "spe",
+            "ok": "Höfliche, herzliche Grüße begleiteten die Gabe makellos und vertieften die Freundschaft beider Häuser.",
+            "ko": "Der Laufbursche verhaspelte sich beim feierlichen Gruß und trübte die halbe Aufrichtigkeit der Gabe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw12",
+      "m": "scene",
+      "title": "{a} für Übernachtungsgäste frisch lüften und auslegen",
+      "ladder": [
+        "eine Baumwoll-Bodenmatte für den Onkel im Nebenzimmer",
+        "eine gesteppte Baumwolldecke für einen Gassenreisenden",
+        "ein Seidenkissen für besuchende Verwandte mütterlicherseits",
+        "blau-karmesinrotes Seidenbettzeug für Studiensaal-Dichter",
+        "Seiden-Bodenkissen für einen Clanältesten im Gartenpavillon",
+        "zehn Sätze Seidenbettzeug für eine reiche Vorhalle",
+        "Mandarinenten-Steppdecken für Gäste der Clanversammlung",
+        "bestickte Seidendecken für einen Königsinspektor im Stammhaus",
+        "bestickte Seiden-Bettvorhänge für fremde Gesandte im großen Anwesen",
+        "Vier-Jahreszeiten-Bettzeug für hundert gelehrte Gäste"
+      ],
+      "scene": {
+        "setup": "Müde Reisende unter diesem Dach verdienen frisch geheftete Krägen und glatte Bezüge für {a}. Muffige Gerüche oder zerknitterte Falten werfen ein schlechtes Licht auf die Herrin, denn selbst ein Nachtlager zeigt den Rang des Hauses.",
+        "opts": [
+          {
+            "t": "Das Bettzeug gründlich sonnentrocknen, Staub ausklopfen und straffe weiße Kragenbänder heften",
+            "stat": "cra",
+            "ok": "Warmer Sonnenduft und gestärktes Leinen schenkten dem Gast tiefen Schlaf und höchstes Lob.",
+            "ko": "Weite, lockere Heftstiche ließen den Überzug noch vor dem Morgen verrutschen und knüllen."
+          },
+          {
+            "t": "Bodenheizung und Zugluft vorab prüfen und warmes Röst-Reiswasser ans Kissen stellen",
+            "stat": "tac",
+            "ok": "Bedachtsam bereitgestelltes Wasser für die trockene Kehle im Morgengrauen beeindruckte den Reisenden tief.",
+            "ko": "Die Matte direkt über einer überhitzten Heizstelle auszubreiten ließ den Gast schweißgebadet wälzen."
+          },
+          {
+            "t": "Den Kissenbezug mäßig mit trockenen Chrysanthemenblättern und Buchweizenschalen füllen, um den Kopf zu kühlen",
+            "stat": "int",
+            "ok": "Zarter Chrysanthemenduft vertrieb die Reisemüdigkeit und erhellte morgens das Gesicht des Gastes.",
+            "ko": "Zu prall gestopfte Buchweizenschalen machten das Kissen zu hoch und führten zu einem steifen Nacken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw13",
+      "m": "scene",
+      "title": "{a} sauber neben der Öllampe flicken",
+      "ladder": [
+        "abgetragene Baumwollsockenspitzen der Kinder",
+        "fadenscheinige Knieflicken an einer Knechtsarbeitshose",
+        "ausgefranste Ärmelbündchen am Mantel des Hausherrn",
+        "eine geplatzte Naht am Hanf-Moskitonetz der Innenhalle",
+        "eine lockere Knopfschlaufe an einer Studierzimmer-Jacke",
+        "ein von Funken versengtes Loch in einem Seidenmantel",
+        "verblasste Kragenstreifen an den Gewändern betagter Eltern",
+        "ausgefranste Seidenränder an einem Sippen-Ritualwandschirm",
+        "eine vererbte Jade-Anhängerschnur vom Hofgewand eines Ahnen",
+        "uralte bestickte Brautgewänder aus dem Schatz der Hauptsippe"
+      ],
+      "scene": {
+        "setup": "Sparsamkeit zieht das Glück an, daher bleibt das Nähkörbchen bis spät in die Nacht offen, um {a} sorgsam auszubessern. Passender Fadenlauf und genau abgestimmtes Garn lassen jede Flickstelle spurlos verschwinden.",
+        "opts": [
+          {
+            "t": "Ein Stoffrest mit passender Webart und Farbe aus dem Bündel wählen und mit Überwendlichstich unsichtbar vernähen",
+            "stat": "cra",
+            "ok": "Selbst aus nächster Nähe blieb die Flickstelle unsichtbar, sodass das Stück wieder wie neu wirkte.",
+            "ko": "Ein leicht abweichender Garnfarbton fiel im hellen Tageslicht sofort störend auf."
+          },
+          {
+            "t": "Blütenblattförmige Flicken auf abgenutzte Ecken aufnähen, um Halt und Anmut zu verbinden",
+            "stat": "int",
+            "ok": "Die Zierflicken verdeckten die Schadstellen wie gewollte Ornamente und weckten Bewunderung für den feinen Geschmack.",
+            "ko": "Zu dicker Flickenstoff ließ die Faltkante steif abstehen."
+          },
+          {
+            "t": "Den Lampendocht höher schneiden, die Müdigkeit abschütteln und vor dem ersten Hahnenschrei fertig werden",
+            "stat": "str",
+            "ok": "Beharrliche Sorgfalt schloss die Arbeit vor dem Morgenaufbruch ab, sodass sich die Familie mühelos ankleiden konnte.",
+            "ko": "Vor Müdigkeit rutschte die Nadel ab und wäre beinahe im feinen Stoff hängen geblieben, ein gehöriger Schreck."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw14",
+      "m": "scene",
+      "title": "Am Dano-Tag Kalmuswasser kochen und {a} vorbereiten",
+      "ladder": [
+        "ein Bänderzöpfchen für die junge Tochter",
+        "Waschwasser und Beifußbündel für drei Hüttengeschwister",
+        "rotgeschminkte Schwertlilien-Haarnadeln für Gassenfrauen",
+        "karminrote Langlebigkeits-Haarnadeln für Hausmägde",
+        "fünffarbige Schutzfaden-Armbänder für Ziegelhaus-Enkel",
+        "Engelwurz-Haarzierrat für Verwandte im inneren Hof",
+        "bemalte Fächer und Beifuß-Radkuchen für Edelfräulein",
+        "Kräuter-Honigtrunk und duftendes Badewasser fürs Stammhaus",
+        "Mittsommerfest-Gewänder für dreißig Frauen eines großen Anwesens",
+        "Sippen-Beifußkuchen und Talismane für hundert Verwandtenhäuser"
+      ],
+      "scene": {
+        "setup": "Zum Fest des fünften Mondes, voller lichter Yang-Kraft, werden duftende Aufgüsse und Festtagsspeisen für {a} bereitet. Alte Bräuche halten Sommerhitze und Krankheit fern und erfüllen jeden Winkel mit reinem Duft.",
+        "opts": [
+          {
+            "t": "Taufrische Kalmusblätter und Wurzeln bei sanfter Flamme köcheln, um glänzendes Haarwaschwasser zu brauen",
+            "stat": "cra",
+            "ok": "Das Haar glänzte wie polierte Seide und bewahrte einen frischen Kräuterduft zur Freude der ganzen Familie.",
+            "ko": "Lodern der Flammen kochte den Topf ein und machte den Kräuterduft trüb, sodass frisches Brunnenwasser nötig war."
+          },
+          {
+            "t": "Schwertlilienwurzeln glatt schnitzen und karminrote Langlebigkeitszeichen für Schutz-Haarnadeln aufmalen",
+            "stat": "int",
+            "ok": "Fein geschnitzte Talisman-Nadeln erbaten Gesundheit und Glück und zauberten Lächeln ins ganze Haus.",
+            "ko": "Hastiges Schnitzen an der feuchten Wurzel brach die Spitze ab und hinterließ eine schiefe Form."
+          },
+          {
+            "t": "Kinder wie Bedienstete zusammenrufen, Beifuß-Reiskuchen teilen und herzliche Festtagssegen austauschen",
+            "stat": "cha",
+            "ok": "Selbst die jüngste Magd strahlte mit neuem Haarband und erfüllte den Innenhof mit Eintracht.",
+            "ko": "In der Hektik kamen die Anteile fürs Gesinde zu spät, was im Außentrakt enttäuschte Gesichter hinterließ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw15",
+      "m": "scene",
+      "title": "Wintersonnenwend-Rotbohnen für {a} köcheln",
+      "ladder": [
+        "eine kleine Breischale vor dem Küchenherdgott",
+        "schützendes Rotbohnenwasser am Reisigtor der Hütte",
+        "süße Bohnengrütze mit Reisbällchen für die Gassen-Nachbarn",
+        "Ritualgrütze für Soßenterrasse und Hofbrunnen",
+        "altersgezählte Reisbällchen-Schalen für eine Ziegelhaus-Familie",
+        "große Breikruken für Gesindequartiere und Kuhställe",
+        "karmesinrote Opferschalen für einen Adelsschrein",
+        "Rotbohnengrütze mit Pinienkernen für Stammhaus-Älteste",
+        "Armenspeisungs-Grütze für Großhaushalt und Straßenbettler",
+        "Kessel voll Sonnenwendgrütze für hungernde Bezirksleute"
+      ],
+      "scene": {
+        "setup": "In der längsten Winternacht köcheln rote Bohnen weich im Eisenkessel und Klebreisbällchen werden glatt gerollt für {a}. Stetes Rühren bis zum Kesselgrund verhindert Anbrennen und verleiht einen tiefen kastanienbraunen Glanz.",
+        "opts": [
+          {
+            "t": "Das lange Holzrührscheit trotz schmerzender Arme stetig in einer Richtung über den Kesselboden führen",
+            "stat": "str",
+            "ok": "Dicker, samtiger Bohnenbrei gelang ohne die geringste Brandspur und vertrieb mit jeder Schale die Winterkälte.",
+            "ko": "Ein kurzer Gang vom Herd weg ließ den Boden anbrennen und verdarb die würzige Brühe mit bitterem Rauch."
+          },
+          {
+            "t": "Heißwasser-Reisteig glatt kneten und unversehrte Reisbällchen passend zum Alter jedes Familienmitglieds formen",
+            "stat": "cra",
+            "ok": "Schneeweiße Kugeln tanzten leicht auf der roten Grütze und boten einen zähen Biss, den alle liebten.",
+            "ko": "Steifer Teig platzte beim Köcheln auf und trübte die Brühe."
+          },
+          {
+            "t": "Zuerst Schalen am Schrein und an den Tormauern opfern, dann alleinstehende Nachbarn vor allen anderen bedienen",
+            "stat": "cha",
+            "ok": "Rechte Bräuche und warme Großzügigkeit hüllten die ganze Nachbarschaft in unbeschwerte Geborgenheit.",
+            "ko": "Eine verwechselte Reihenfolge schickte einen frühen Nachbarn peinlicherweise mit leeren Händen heim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw16",
+      "m": "scene",
+      "title": "{a} mit Ziegelmehl von Grünspan befreien und polieren",
+      "ladder": [
+        "Messing-Reisschalen und Löffel für den Ältestentisch",
+        "ein kleines Messing-Waschbecken am Innengemach",
+        "ein siebenteiliges Messing-Gästegeschirr",
+        "Messing-Räuchergefäße und Leuchter für Festriten",
+        "eine geschmiedete Messing-Kohlenpfanne vom Herrenhaus",
+        "ein neunteiliges Braut-Messingservice eines reichen Guts",
+        "ein Sinseollo-Messinggefäß für Adels-Sippentreffen",
+        "vollständige Ritual-Messinggefäße für den Stammhausschrein",
+        "dreißig Gedecke geschmiedetes Bankett-Messinggeschirr",
+        "über hundert ererbte Messing-Ritualstücke einer großen Sippe"
+      ],
+      "scene": {
+        "setup": "Reisstroh-Schrubber und Ziegelpulver liegen auf der Holzveranda bereit, um {a} von dunklem Feuchtigkeitsanlauf zu scheuern. Grobe Körner ritzen tiefe Riefen, während halbherziges Reiben Flecken zurückkehren lässt.",
+        "opts": [
+          {
+            "t": "Feingesiebtes Ziegelmehl mit ein paar Tropfen Essig mischen und mit Stroh kreisförmig polieren",
+            "stat": "int",
+            "ok": "Hartnäckiger Grünspan verschwand restlos und gab einen warmen, blendend schönen Goldglanz frei.",
+            "ko": "Im grob gesiebten Pulver verbargen sich Sandkörner, die feine Kratzer in die Schale ritzten."
+          },
+          {
+            "t": "In kaltem Wasser abspülen und sofort mit einem weichen Seidentuch knochentrocken reiben",
+            "stat": "str",
+            "ok": "Kein einziger Wasserfleck blieb zurück, was die Würde des Hauses beim Decken sofort hob.",
+            "ko": "Das Stapeln noch leicht feuchter Schalen ließ bis zum Morgen dunkle Wasserringe wiederkehren."
+          },
+          {
+            "t": "Maulbeerpapier zwischen gestapelte Teile legen und tief in einem trockenen Schrank verstauen",
+            "stat": "cra",
+            "ok": "Das trockene Papier hielt Feuchtigkeit fern und bewahrte den frischen Glanz bis zum nächsten Festmahl.",
+            "ko": "Direkt gestapeltes Messing verkeilte die Ränder fest ineinander und erschwerte das Trennen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw17",
+      "m": "scene",
+      "title": "Nach dem Monsun {a} auslüften und mit Mottenkräutern schützen",
+      "ladder": [
+        "Baumwollkleidung in einem Weidenkoffer",
+        "Winter-Baumwolldecken auf der Truhe im Innengemach",
+        "Seidenröcke im Blauglockenbaum-Schrank der Schwiegermutter",
+        "Fibeln und Bücherbündel des jungen Lernschülers",
+        "Ahnenbände und Urkundenkästen in der äußeren Halle",
+        "Brautseidenballen auf dem Dachboden eines Reichenhauses",
+        "Ahnenporträts und Hängerollen eines Adelshauses",
+        "königliche Ernennungsedikte und Briefe im Stammhaus-Gewölbe",
+        "Vier-Jahreszeiten-Hofgewänder und Hutkästen eines Ministers",
+        "alte Klassiker und Zeremonialgewänder auf dem Schatzboden der Sippe"
+      ],
+      "scene": {
+        "setup": "Die Monsunwolken sind endlich unter heller Sommersonne gewichen, und für {a} beginnt das große Lüften gegen Feuchtigkeit. Schattige Brisen verhindern Ausbleichen, während Duftkräuter Silberfischchen und Motten fernhalten.",
+        "opts": [
+          {
+            "t": "Schilfmatten im luftigen Traufschatten ausrollen, um Feuchte ohne Ausbleichen feiner Farben zu entziehen",
+            "stat": "tac",
+            "ok": "Modriger Schimmelgeruch verflog völlig, während Seidenfarben und Papierfasern lebendig und straff blieben.",
+            "ko": "Grelle Mittagssonne bleichte den feinen Farbton aus, ehe es jemand bemerkte."
+          },
+          {
+            "t": "Seidensäckchen mit getrocknetem Kalmus, Brenndolde und Engelwurz zwischen die Falten stecken gegen Motten",
+            "stat": "int",
+            "ok": "Ein zarter Kräuterduft durchdrang jede Lage und verhinderte über die Jahreszeiten jedes Mottenloch.",
+            "ko": "Leicht feuchte Kräutersäckchen hätten beinahe Wasserflecken auf dem Futter hinterlassen."
+          },
+          {
+            "t": "Truhen innen trocken ausbürsten, mit frischem Maulbeerpapier auslegen und Holzschilder anhängen",
+            "stat": "biz",
+            "ok": "Jedes Fach war auf einen Blick übersichtlich, sodass Dringendes ohne Wühlen griffbereit lag.",
+            "ko": "Die vergessene Ordnung brachte die Truhen durcheinander und erzwang später langes Suchen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw18",
+      "m": "scene",
+      "title": "{a} mit Honig und Malz ausgewogen reifen lassen",
+      "ladder": [
+        "Grünpflaumen-Sirup gegen Kinder-Bauchweh",
+        "ein Honig-Birnenglas gegen Husten der betagten Mutter",
+        "süßliches Malzreisgetränk für erhitzte Gassenverwandte",
+        "Yuja-Punschsirup für Gäste des äußeren Studierzimmers",
+        "Ingwer-Zimt-Sirup gegen Winterfrösteln",
+        "Honig-Quittenkonserven aus dem reichen Innenhof",
+        "Kakipunsch- und Süßreis-Krüge für Adelsfeiertage",
+        "Omija- und Kochbirnen-Sirup eines Stammhauses",
+        "Süßpunsch mit Kakiduft für große Hauptstadt-Bankette",
+        "sieben Heilfruchtsirupe im Vorrat einer Adelssippe"
+      ],
+      "scene": {
+        "setup": "Da hinter den Toren kein Apotheker weilt, werden Saisonfrüchte und Gerstenmalz verarbeitet, um {a} gegen Familienleiden anzusetzen. Ein einziger Tropfen Wasser oder ungleiche Hitze lässt sauren Schaum steigen und verdirbt den Ansatz.",
+        "opts": [
+          {
+            "t": "Jeden Stiel sauber entfernen, alle Nässe gründlich trocknen und Frucht mit Honig exakt abwiegen",
+            "stat": "cra",
+            "ok": "Bernsteinklarer Auszug reifte ohne ein Schaumbläschen und beruhigte unruhige Mägen sofort.",
+            "ko": "Versteckte Feuchte an den Stielen machte die obere Schicht säuerlich, sodass rasches Aufkochen und Abkühlen nötig war."
+          },
+          {
+            "t": "Glutwärme gleichmäßig halten, bis aufsteigende Reiskörner volle Malzverzuckerung zeigen",
+            "stat": "tac",
+            "ok": "Tiefe, milde Süße entfaltete sich ohne Zucker und leerte jede Schale von den Ältesten bis zu den Kindern.",
+            "ko": "Zu heiße Kohlen töteten die Malzkraft früh ab und ließen die Süße fade."
+          },
+          {
+            "t": "Maulbeerpapier-Zettel mit Datum und Wirkung um jeden Krughals binden und kühl im Schatten lagern",
+            "stat": "int",
+            "ok": "Sobald Magengrummeln oder Kratzen im Hals auftrat, half der passende Krug sogleich weiter.",
+            "ko": "Unbeschriftete Krüge verwechselten alte und neue Ansätze, sodass ein unreifer Krug zu früh geöffnet wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw19",
+      "m": "scene",
+      "title": "{a} mit feinem Seidengarn für eine künftige Braut besticken",
+      "ladder": [
+        "ein schlichtes Löffelfutteral mit Pfingstrosenmuster",
+        "Glücksbeutel für den Bräutigam",
+        "ein Lotusblatt-Einschlagtuch für Schwiegereltern-Gaben",
+        "Kissenenden mit Kranichpaar für das Brautgemach",
+        "ein Wildgans-Decktuch für die Brauttruhe",
+        "Zehn-Langlebigkeits-Mandarinentendecken für reiche Mitgift",
+        "pflaumenblütenbestickte Kissen für Schwiegereltern vom Adel",
+        "eine phönixbestickte Faltwand für die älteste Enkelin",
+        "ein Hundert-Segen-Seidenwickeltuch für eine Ministerhochzeit",
+        "höfische Blumen-und-Vogel-Mitgifttruhen für eine Königssippen-Ehe"
+      ],
+      "scene": {
+        "setup": "Mit Gebeten für Wohlstand und Eintracht im neuen Leben der Tochter spannt sich der Stoff straff über den Rahmen, um {a} zu besticken. Gleichmäßiger Fadendrall und edle Farbharmonie zeigen der angeheirateten Familie die Erziehung der Braut.",
+        "opts": [
+          {
+            "t": "Seidenfäden haarfein teilen und zwirnen, um Licht und Schatten Stich für Stich sanft abzustufen",
+            "stat": "cra",
+            "ok": "Blütenblätter und Federn schienen sich lebendig zu regen und entlockten der Schwiegermutter bewundernde Rufe.",
+            "ko": "Zu straffe Fadenspannung zog den Seidengrund beim Lösen vom Rahmen faltig zusammen."
+          },
+          {
+            "t": "Glückverheißende Motive für Kindersegen, Eintracht und Langlebigkeit nach höfischer Form anordnen",
+            "stat": "int",
+            "ok": "Würdevolle Symbolik erhob das Werk über bloße Zierde hinaus und brachte Lob von der ganzen Sippe ein.",
+            "ko": "Unpassende Motive brachten milde Kritik der Ältesten ein und erforderten teilweises Auftrennen."
+          },
+          {
+            "t": "Die Braut neben den Stickrahmen setzen, gemeinsam sticken und ruhige Lebensweisheit für die Ehe teilen",
+            "stat": "cha",
+            "ok": "Mütterliche Fürsorge floss in jeden Stich, trocknete die Tränen der Braut und stärkte ihr Herz.",
+            "ko": "Ängstliches Sorgen schlug in endloses Nörgeln um und ließ schweres Schweigen zwischen Mutter und Tochter zurück."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw20",
+      "m": "scene",
+      "title": "Den Herdzug pflegen, um die Wärme in {a} zu halten",
+      "ladder": [
+        "der winzigen Nebenkammer einer betagten Hüttenmutter",
+        "der warmen Bodenecke, in der ein Neugeborenes schläft",
+        "der beheizten Seitenstube dreier Gassengeschwister",
+        "der beheizten Studierstube eines lesenden Jungherrn",
+        "dem großen Hauptgemach für betagte Eltern",
+        "den winterlichen Gesindestuben für durchreisende Gäste",
+        "einer adligen Wochenstube vor der Geburt",
+        "den Schreinkammern für trauernde Sippenbesucher",
+        "den frostkalten Gemächern von sechs Hallen eines Hauptstadtanwesens",
+        "zwanzig beheizten Innenhofkammern eines windumtosten Stammhauses"
+      ],
+      "scene": {
+        "setup": "Bittere Nordböen rütteln an den Papiergittern, während Feuerstellen und Rauchzüge versorgt werden, um die Wärme in {a} bis zum Morgengrauen zu halten. Blindes Aufhäufen von Feuerholz verschwendet Brennstoff; gleichmäßiges Lenken der Flamme und Bedecken glühender Kohlen sperrt die Kälte aus.",
+        "opts": [
+          {
+            "t": "Ruß aus den Rauchkanälen kratzen, den Zug der Feuerstelle verengen und Glut unter dicker Asche begraben",
+            "stat": "tac",
+            "ok": "Selbst wenig Feuerholz hielt die Bodensteine bis zum Morgen angenehm warm und schenkte ruhigen Schlaf.",
+            "ko": "Zu frühes Verschließen der Feueröffnung erstickte die Glut und ließ den Boden vor Morgengrauen vereisen."
+          },
+          {
+            "t": "Zuerst trockene Kiefernzweige für schnelle Hitze verbrennen, vor dem Schlafengehen dichte Eichenscheite nachlegen",
+            "stat": "biz",
+            "ok": "Anhaltende Hitze halbierte den Winterholzverbrauch und bewies sparsame Haushaltskunst.",
+            "ko": "Feuchtes Frischholz trieb beißenden Rauch zurück in den Raum und zwang zum weiten Öffnen der Fenster."
+          },
+          {
+            "t": "Frische Maulbeerpapierstreifen über Gitterritzen kleben und schwere Vorhänge gegen Deckenzug aufhängen",
+            "stat": "cra",
+            "ok": "Kein Hauch eisiger Zugluft drang ein, sodass Älteste und Kinder von Wintererkältungen verschont blieben.",
+            "ko": "Halb trockene Papierstreifen lösten sich im Nachtwind und klapperten laut."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw21",
+      "m": "scene",
+      "title": "Nach dem Waschen {a} gleichmäßig ohne Anbrennen rösten",
+      "ladder": [
+        "eine Kelle Perillasamen aus der Gartenecke",
+        "zwei Maß frischen Sesam aus dem Hüttenhof",
+        "tiefschwarze Sesamkörner eines Gassenhauses",
+        "Herbstsesam für gewürztes Gemüsesalz",
+        "weißen Sesam für klares Ritualöl im Ziegelhaus",
+        "geschälte Perillasamen für Süßwaren im reichen Haus",
+        "dreifach gereinigten Sesam für Adelsbeilagen",
+        "erlesenen Neusesam für Honiggebäck des Stammhauses",
+        "fünf Scheffel Ölsesam für einen großen Innenhof",
+        "zehn Säcke Erntesesam für Sippenriten und Bankette"
+      ],
+      "scene": {
+        "setup": "Nach sieben Spülgängen in klarem Wasser mit einem Bambussieb erhitzt sich der Eisenkessel, um {a} zu rösten. Winzige Körner verbrennen bei der kleinsten Ablenkung schwarz oder schmecken roh, wenn man sie zu früh herausnimmt.",
+        "opts": [
+          {
+            "t": "Zuerst bei starker Flamme die Feuchtigkeit verdampfen, dann Hitze drosseln und sofort ausschütten, sobald die Körner prall aufplatzen",
+            "stat": "tac",
+            "ok": "Goldene Körner rösteten ohne jede Bitterkeit und schickten reichen Nussduft die Gasse hinab.",
+            "ko": "Ein zu spätes Herunternehmen ließ die Restwärme des Eisens die unterste Schicht bitter verkohlen."
+          },
+          {
+            "t": "Zwei Holzspatel unaufhörlich vom Rand zur Mitte bewegen, damit jedes Korn gleich viel Hitze abbekommt",
+            "stat": "cra",
+            "ok": "Kein einziges Korn verbrannte oder blieb roh, sodass sich kristallklares Öl pressen ließ.",
+            "ko": "Kurzes Verlangsamen wegen eines schmerzenden Handgelenks versengte eine Seite dunkel."
+          },
+          {
+            "t": "Die heißen Körner dünn auf breiten Bambustabletts auskühlen lassen, bevor sie in papierverkorkte Krüge kommen",
+            "stat": "int",
+            "ok": "Kein eingeschlossener Dampf bedeutete kein ranziges Öl und bewahrte den frischen Röstgeschmack bis in den Sommer.",
+            "ko": "Das Abfüllen noch warmer Körner schloss Kondenswasser ein und ließ die Bodenschicht feucht verklumpen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw22",
+      "m": "scene",
+      "title": "Für einen gebrechlichen Ältesten schonend {a} köcheln",
+      "ladder": [
+        "dünnen Weißreisschleim zur Beruhigung des Morgenmagens",
+        "schwarzen Sesambrei für einen appetitlosen Schwiegervater",
+        "Ginkgonussbrei für eine hustende betagte Mutter",
+        "eine Schale Pinienkernbrei zur Genesung",
+        "Morgen- und Abendmilchbrei für ein Ziegelhaus-Oberhaupt",
+        "kräftigenden Abalone-Innereienbrei für einen alten Herrn",
+        "Ginseng-Jujuben-Brei für einen adligen Großvater",
+        "klare Karauschenbrühe und Mungbohnenbrei für eine greise Matrone",
+        "Seegurken-Pinienkern-Schleim für eine neunzigjährige Adelsmutter",
+        "nahrhafte Festbreie zu Ehren achtzigjähriger Sippenältester"
+      ],
+      "scene": {
+        "setup": "Für einen Ältesten mit schwachen Zähnen und empfindlicher Verdauung wird eingeweichter Reis im Morgengrauen fein gemahlen, um {a} zu köcheln. Grobe Körnchen kratzen im Hals, während starke Hitze die Stärke wässrig zersetzt, was kindliche Sorgfalt erfordert.",
+        "opts": [
+          {
+            "t": "Eingeweichtes Korn auf dem Mahlstein fein mahlen, zweimal durch ein feines Sieb streichen und über schwacher Glut köcheln",
+            "stat": "cra",
+            "ok": "Seidige Beschaffenheit und herzhafte Wärme verlockten den zögerlichen Ältesten, die ganze Schale zu leeren.",
+            "ko": "Einmaliges Sieben hinterließ körnige Reste, sodass der Älteste den Löffel früh niederlegte."
+          },
+          {
+            "t": "Den Teint des Ältesten deuten und die Schale nur mit leichten Beilagen sowie klarer Rettichbrühe reichen",
+            "stat": "int",
+            "ok": "Die Verdauung blieb leicht, neue Kraft kehrte zurück und gesunde Farbe belebte die alten Wangen.",
+            "ko": "Üppige, ölige Beilagen reizten den Magen und ließen das Abendtablett abweisen."
+          },
+          {
+            "t": "Die Messingschale heiß abdecken, das kleine Tablett selbst tragen und sanfte Morgengrüße entbieten",
+            "stat": "cha",
+            "ok": "Warme Worte und die rechte Temperatur besänftigten den Ältesten und erfüllten das Haus mit Frieden.",
+            "ko": "Die Magd allein zu schicken ließ die Schale auf dem Flur auskühlen und eine feste Haut bilden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw23",
+      "m": "scene",
+      "title": "Mit Honig geknetete {a} sauber in Birkenholzformen pressen",
+      "ladder": [
+        "geröstete Sojabohnen-Pressplätzchen für Kindersnacks",
+        "schwarze Sesam-Pressplätzchen für einen Hüttenfeiertag",
+        "goldene Kiefernpollen-Plätzchen für Teegäste der Gasse",
+        "Stärke-Pressplätzchen für Teerunden im Außengemach",
+        "fünffarbige Blumenplätzchen für ein reiches Geburtstagsfest",
+        "Kastanien- und Röstmehl-Plätzchen für adlige Hochzeitsgrüße",
+        "chrysanthemengeprägte Kiefernpollen-Plätzchen für Schreintee-Riten",
+        "angelikaduftende fünffarbige Plätzchen für hauptstädtische Dichtersalons",
+        "Langlebigkeits-Konfektteller für das Bankett einer Edelfrau",
+        "achtfarbige Hof-Pressplätzchen für Staatsgäste im Stammhaus"
+      ],
+      "scene": {
+        "setup": "Feine Pulver werden mit Reissirup und Honig fest geknetet, um {a} für Ehrengäste und jahreszeitliche Riten zu formen. Geölte Birkenholzformen müssen scharfe Schriftzeichen und Pflaumenblüten prägen, um eine geschickte Hand zu beweisen.",
+        "opts": [
+          {
+            "t": "Pulver dreimal durch feine Seide sieben und Honig tropfenweise dosieren, bis der Teig nicht mehr an den Händen klebt",
+            "stat": "cra",
+            "ok": "Jeder Langlebigkeitsstrich und jedes Pflaumenblatt trat scharf wie ein Relief hervor und erntete Bewunderung.",
+            "ko": "Zu viel Honig machte den Teig klebrig und verwischte die geschnitzten Muster beim Herauslösen."
+          },
+          {
+            "t": "Gelbe Kiefernpollen, karmesinroten Beerensaft und tiefschwarzen Sesam in Fünffarbenharmonie abwechseln",
+            "stat": "int",
+            "ok": "Anmutige Fünffarben-Stufen zierten die Fußschale und hoben die gesamte Teetafel.",
+            "ko": "Dunkle Töne nebeneinander zu setzen dämpfte die feinen geprägten Motive."
+          },
+          {
+            "t": "Junge Schwiegertöchter und Kinder versammeln, um gemeinsam Formen zu ölen und Stücke zu prägen",
+            "stat": "cha",
+            "ok": "Manieren wurden geübt und süße Krümel fröhlich geteilt, während Hunderte Stücke rasch fertig wurden.",
+            "ko": "Ein Kleinkind stieß eine fertige Platte um, sodass ein ganzer Schwung neu geknetet werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw24",
+      "m": "scene",
+      "title": "In klaren Blütenaufgüssen {a} gleichmäßig färben",
+      "ladder": [
+        "gardeniengelben Jackenstoff fürs Kinder-Neujahr",
+        "blassrosa Balsaminentücher für eine Hüttenbraut",
+        "schlichtes Sappanholz-Haarbandtuch für ein Gassenmädchen",
+        "kühles Indigoramie für Sommerdecken der Innenhalle",
+        "gardeniengoldene Seide für die Mündigkeitsfeier eines Jungherrn",
+        "gallapfelviolette Ausgehseide für eine reiche Herrin",
+        "saflorkarmesinrote Rockseide für eine Adelsbraut",
+        "doppelt gefärbten jadeblauen Gewandstoff für Schreinriten",
+        "tiefroten Saflor-Zeremonialrockstoff für eine Ministerhalle",
+        "zwölffach getauchte fünffarbige Festseiden einer großen Sippe"
+      ],
+      "scene": {
+        "setup": "Blütenblätter und Wurzeln ziehen in Färbebottichen, um {a} für Festkleider und Zeremonialgewänder zu färben. Ungleiche Aschelaugen-Beize oder unregelmäßiges Kneten hinterlässt Streifen oder wäscht sich beim ersten Spülen blass.",
+        "opts": [
+          {
+            "t": "Den Stoff faltenfrei im Bottich ausbreiten, unablässig kneten und zwischen wiederholtem Eintauchen gleichmäßig lüften",
+            "stat": "str",
+            "ok": "Tiefe, leuchtende Naturfarbe durchtränkte jeden Faden ohne einen einzigen Fleck.",
+            "ko": "Das Ausruhen müder Arme ließ gefalteten Stoff im Bottich liegen und prägte dunkle Knicklinien ein."
+          },
+          {
+            "t": "Bohnenschoten-Aschelauge und Alaunbeize genau abstimmen, damit leuchtende Töne dauerhaft haften",
+            "stat": "int",
+            "ok": "Wiederholtes Waschen trübte den Ton nie; stattdessen vertiefte sich über die Jahreszeiten stille Würde.",
+            "ko": "Zu scharfe Lauge machte das Gewebe steif und ließ den Farbton merklich trüber ausfallen als geplant."
+          },
+          {
+            "t": "Überschüssige Farbe in einem klaren Bach ausspülen und im schattigen Luftzug straff spannen",
+            "stat": "cra",
+            "ok": "Kein loser Farbstoff färbte auf Unterkleider ab, während ein sanfter Glanz den Ballen nähbereit machte.",
+            "ko": "Unvollständiges Ausspülen färbte beim Walken ein weißes Einschlagtuch rot."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hw25",
+      "m": "scene",
+      "title": "Knappes Korn in magerer Hungersnot mit {a} strecken",
+      "ladder": [
+        "Rettichlaub-Brei im Vier-Personen-Hüttentopf",
+        "gezupfter Eichelmehlsuppe eines Gassenhauses",
+        "gedämpftem Beifuß-Gerstenschleim für acht Verwandte",
+        "Kiefernnadel-Kürbisbrei für zwanzig Ziegelhaus-Münder",
+        "Pfeilwurz-Hirse-Notkost für Gutsbedienstete",
+        "Tofu-Trester-Kräuterbrei für arme Adelsverwandte",
+        "Notbrühe-Kesseln für fünfzig Stammhaus-Diener und Gäste",
+        "rationierter Notkost für hundert hauptstädtische Schützlinge",
+        "Sippen-Hilfskesseln für hungernde Bezirksverwandte",
+        "großen Stammclan-Kesseln für dreihundert mittellose Nachbarn"
+      ],
+      "scene": {
+        "setup": "Schwere Dürre halbierte die Ernte und legte die Pflicht, alle mit {a} satt zu bekommen, direkt in die Hände des Innenhofs. Knappes Getreide zu strecken und zugleich bittere Giftstoffe aus Wildkräutern zu lösen, verlangt ruhige Weisheit.",
+        "opts": [
+          {
+            "t": "Herbe Giftstoffe aus Wildkräutern, Eicheln und Kiefernnadeln in Aschenwasser und Reisspülwasser auslaugen",
+            "stat": "int",
+            "ok": "Herzhafte, sättigende Mahlzeiten hielten jeden Magen gesund und trugen den Haushalt sicher durch die Knappheit.",
+            "ko": "Kurzes Einweichen ließ strenge Bitterkeit zurück, sodass kleine Kinder würgten und weinten."
+          },
+          {
+            "t": "Vom Hauptgemach bis zur Gesindestube ohne Luxus dieselben Notschalen auftischen",
+            "stat": "cha",
+            "ok": "Zu sehen, wie die Herrin zuerst den groben Brei aß, einte das ganze Haus ohne eine einzige Klage.",
+            "ko": "Getrennte Kost zwischen Innenhalle und Gesindestuben brach die Moral und säte Groll."
+          },
+          {
+            "t": "Gelagerte Seide und Schmuck auf dem Markt für grobes Korn verkaufen und Saatgut unberührt bewahren",
+            "stat": "biz",
+            "ok": "Bewahrter Saatreis ließ das Gut rasch aufblühen, sobald die nächste Ernte gedieh.",
+            "ko": "Aus Panik an die Saatgutkrüge zu gehen erzwang im Frühjahr teure hochverzinste Saatdarlehen."
+          }
+        ]
+      }
+    }
+  ]
+}

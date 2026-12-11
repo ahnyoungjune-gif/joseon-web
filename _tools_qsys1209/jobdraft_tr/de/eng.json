@@ -1,0 +1,1018 @@
+{
+  "job": "eng",
+  "name": "Ingenieur",
+  "chapters": [
+    "Schnurhalter am Bauplatz",
+    "Lehrling beim Baumeister",
+    "Dorfhandwerker für Bauwerke",
+    "Wagenbauer auf dem Marktplatz",
+    "Tiefbaumeister des Landrats",
+    "Bauaufseher der Provinzverwaltung",
+    "Technischer Beamter des Bauamts",
+    "Maschinenplaner der Festungsbauhütte",
+    "Oberster Bauleiter der Festungswerke",
+    "Großmeister der Mechanik im Reich"
+  ],
+  "templates": [
+    {
+      "id": "en01",
+      "m": "scene",
+      "title": "Flaschenzug am Hebekran einrichten: {a}",
+      "ladder": [
+        "Steinlaternen-Sockelplatz an der Fähre",
+        "Außentor-Fundament der Kreisschule",
+        "Steintreppe des amtlichen Gästehauses",
+        "Stützmauer des Hafenwachturms",
+        "Steinterrasse der Kreisamtshalle",
+        "Nordtor-Bauplatz der Bergfestung",
+        "Hochterrasse der Provinzamtshalle",
+        "Steinsockel des Stadttors Sungnyemun",
+        "Wallterrasse am Janganmun von Hwaseong",
+        "Steinterrasse von Geunjeongjeon"
+      ],
+      "scene": {
+        "setup": "{a} — Um schweren Granit hinaufzuziehen, wurde das große Krangerüst errichtet, doch die oberen und unteren Flaschenzugseile überkreuzen sich und greifen nicht straff ineinander. Zieht das Tauwerk einseitig, droht das gesamte Balkengerüst zu kippen.",
+        "opts": [
+          {
+            "t": "Die Rollenzahl oben und unten sowie die Seilführung exakt nach den Gesetzen der Mechanik neu berechnen und einziehen",
+            "stat": "int",
+            "ok": "Die Last verteilt sich gleichmäßig auf jeden Strang, sodass wenige kräftige Männer den gewaltigen Stein mühelos emporheben und ringsum Staunen auslösen.",
+            "ko": "Eine übersehene Seilkreuzung blockiert die Rollen mitten im Hub, sodass der Stein abgelassen und das Seil von Grund auf neu eingefädelt werden muss."
+          },
+          {
+            "t": "Rollenachsen und Rillen glatt hobeln und mit Öl schmieren, um die Reibung zu senken",
+            "stat": "cra",
+            "ok": "Die zuvor schwergängigen Räder drehen sich lautlos wie geschmiert, und der Felsblock setzt kerzengerade an seinem Platz auf.",
+            "ko": "Das Schmieröl greift auf das Zugseil über, sodass die Hände beim Ziehen abrutschen und sich das Heben verzögert."
+          },
+          {
+            "t": "Die Arbeiter an beiden Winden mit einem gemeinsamen Kommando im gleichen Zugtempo anleiten",
+            "stat": "cha",
+            "ok": "Linker und rechter Zug greifen wie ein einziger Atemzug ineinander, sodass der Stein völlig waagerecht und ohne Schwanken aufsteigt.",
+            "ko": "Die Rufe geraten aus dem Takt, eine Seite wickelt schneller auf, und alle müssen unter Schweißperlen hastig gegenhalten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en02",
+      "m": "scene",
+      "title": "Sperrklinke der Seilwinde sichern: {a}",
+      "ladder": [
+        "Richtplatz am Herrenhaus eines Dorfes",
+        "Reparaturplatz des Glockenturms im Tempeldorf",
+        "Umbauplatz der Pferdeställe an der Poststation",
+        "Sanierungsplatz des Kreisspeichers",
+        "Neubauplatz des Amtshaustores",
+        "Ausbauplatz der Garnisonswaffenkammer",
+        "Gerüst am Flotten-Küstenwachturm",
+        "Wiederaufbauplatz der Myeongnyundang",
+        "Reparaturwerk der Haupthalle im Jongmyo",
+        "Bauplatz der Thronhalle Injeongjeon"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten beim Hochziehen eines schweren Balkens nutzt sich die eiserne Sperrklinke der Seilwinde ab und das Tau droht rückwärts abzulaufen. Die Arbeiter stemmen sich mit ganzem Leib gegen die Griffstangen, sodass sofort gehandelt werden muss.",
+        "opts": [
+          {
+            "t": "Einen dicken Eichenkeil fest unter die Windenachse treiben, um das Rückwärtsdrehen sofort zu blockieren",
+            "stat": "str",
+            "ok": "Der mit voller Wucht eingeschlagene Keil hält die Trommel unverrückbar fest, sodass die erschöpften Arbeiter sicher loslassen können.",
+            "ko": "Die hastig eingeschobene Keilspitze splittert, und die Trommel ruckt eine halbe Drehung zurück, ehe sie knapp zum Stehen kommt."
+          },
+          {
+            "t": "Ein Hilfsseil um den Nachbarpfosten schlingen, die Last umlagern und danach eine neue Sperrklinke einsetzen",
+            "stat": "tac",
+            "ok": "Dank der sicheren Lastverteilung lässt sich die Sperrklinke sauber tauschen, ohne den schwebenden Balken abzulassen.",
+            "ko": "Das Umbinden des Hilfsseils geht schleppend voran, sodass den haltenden Arbeitern beinahe die Kräfte in den Armen versagen."
+          },
+          {
+            "t": "Den Greifwinkel des abgenutzten Eisenhakens mit dem Meißel tiefer nachschärfen und wieder einrasten lassen",
+            "stat": "cra",
+            "ok": "Der frisch geschärfte Haken rastet satt in die Zahnlücke ein und hält der vollen Last ohne jedes Nachgeben stand.",
+            "ko": "Die zu spitz gemeißelte Hakenspitze schlägt eine Zahnkante schartig, sodass nochmals nachgefeilt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en03",
+      "m": "scene",
+      "title": "Schlussstein ins Bogengewölbe einsetzen: {a}",
+      "ladder": [
+        "Kleine Steinbrücke über den Hinterbach",
+        "Flache Trittsteinbrücke am Tempeleingang",
+        "Bachbrücke vor der Postherberge",
+        "Doppelbogenbrücke am Markteingang",
+        "Südliche Grabenbrücke der Kreisstadtmauer",
+        "Nachschubbrücke vor dem Heerlager",
+        "Steinbrücke Supyogyo am Bach Cheonggyecheon",
+        "Fünfbogiges Wassertor nahe Heunginjimun",
+        "Siebenbogiges Wassertor Hwahongmun in Hwaseong",
+        "Königsbrücke am Verbotenen Bach"
+      ],
+      "scene": {
+        "setup": "{a} — Die keilförmigen Bogensteine beider Seiten sind sauber aufgeschichtet, doch genau beim Einsetzen des mittleren Schlusssteins weicht der Fugenwinkel um einen halben Fingerbreit ab. Schlägt man ihn gewaltsam hinein, droht das hölzerne Lehrgerüst darunter einzubrechen.",
+        "opts": [
+          {
+            "t": "Die Mittellinienneigung beider Bogenseiten mit dem Winkelmaß nachmessen und die Flanken des Schlusssteins passend behauen",
+            "stat": "int",
+            "ok": "Der nach dem neu berechneten Winkel zugerichtete Schlussstein gleitet fugenlos hinein und lässt den gesamten Halbkreis wie aus einem Guss erstarren.",
+            "ko": "Eine Flanke gerät etwas zu schräg, sodass ein dünner Steinspan beigelegt werden muss, um den Sitz zu schließen."
+          },
+          {
+            "t": "Die Stützkeile unter dem hölzernen Lehrgerüst behutsam anheben, um die obere Lücke fein zu weiten",
+            "stat": "cra",
+            "ok": "Das Lehrgerüst hebt sich gleichmäßig um Haaresbreite, und der Schlussstein gleitet mühelos an seinen Platz.",
+            "ko": "Ungleichmäßig geschlagene Keile öffnen eine Nachbarfuge leicht, sodass frischer Kalkmörtel eingestrichen werden muss."
+          },
+          {
+            "t": "Unter dem Lehrgerüst zusätzliche Stützbalken aufstellen lassen und die Steinmetztrupps oben und unten geordnet anweisen",
+            "stat": "tac",
+            "ok": "Während die Zusatzstützen die Last sicher abfangen, setzen die oberen Steinmetze den Schlussstein ruhig und sauber ein.",
+            "ko": "Ein Missverständnis bei den Zurufen lässt das Lehrgerüst zu früh lockern, sodass die Fugenlinie nochmals gerichtet werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en04",
+      "m": "scene",
+      "title": "Verzogene Wasserradwelle richten: {a}",
+      "ladder": [
+        "Abgelegene Wassermühle im Bergtal",
+        "Gemeinschaftsmühle des Unterdorfes",
+        "Küchenwassermühle des Bergklosters",
+        "Getreidemühle an der Fähranlegestelle",
+        "Staatliche Schälmühle der Garnisonsfelder",
+        "Reismühle am Steuerkornspeicher",
+        "Heeresproviantmühle der südlichen Postroute",
+        "Schwarzpulvermühle des Truppenübungsamtes",
+        "Salpetermühle der Waffenmanufaktur",
+        "Hofreismühle des Königlichen Küchenamtes"
+      ],
+      "scene": {
+        "setup": "{a} — Bei jeder Drehung des großen Wasserrads in der Strömung klappert die hölzerne Mittelwelle, und die breiten Nocken gleiten immer wieder von den Stößelhebeln ab. Durch den Kraftverlust ist die Stampfleistung unter die Hälfte gesunken.",
+        "opts": [
+          {
+            "t": "Gefällewinkel der Wasserrinne und Eingriffslänge der Nocken im richtigen Verhältnis neu abstimmen",
+            "stat": "int",
+            "ok": "Drehkraft und Stößelgewicht greifen tadellos ineinander, sodass die Stampfer selbst bei schwacher Strömung kraftvoll auf und ab schlagen.",
+            "ko": "Die zu lang bemessenen Nocken stoßen beim Niedergehen des Stößelhebels an die nächste Speiche und müssen nachgekürzt werden."
+          },
+          {
+            "t": "In die ausgeschlagenen Steinlagerringe Ringe aus hartem Birkenholz samt Schweineschmalz einpassen",
+            "stat": "cra",
+            "ok": "Das klappernde Schlingern verschwindet restlos, und das schwere Rad dreht sich satt und geschmeidig.",
+            "ko": "Der zu stramm eingepasste Holzring macht den Anlauf schwerfällig, sodass die Innenseite nochmals ausgeschabt werden muss."
+          },
+          {
+            "t": "Mit der nahen Schmiede feilschen, um nur die stark beanspruchten Nockenspitzen preiswert mit Eisenkappen zu beschlagen",
+            "stat": "biz",
+            "ok": "Mit geringem Aufwand werden genau die Verschleißstellen mit Eisen verstärkt und machen das Rad äußerst widerstandsfähig.",
+            "ko": "Billige Gusseisenstücke setzen im Spritzwasser rasch Rost an und verlangen zusätzliche Mühe beim Einfetten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en05",
+      "m": "scene",
+      "title": "Mittelachse der Göpelmühle ins Lot bringen: {a}",
+      "ladder": [
+        "Gerstenschälmühle am Dorfeingang",
+        "Perillasamen-Ölpresse der Ölmühle",
+        "Sojabohnen-Mahlwerk der Tofuküche",
+        "Tonknetwalze der Töpferwerkstatt",
+        "Erzbrechwerk der Bergbausiedlung",
+        "Futtermühle des staatlichen Gestüts",
+        "Weißton-Schlämmmühle der Hofmanufaktur",
+        "Maulbeerfaser-Stampfwerk des Papieramtes",
+        "Farbstoffmühle des Hofgewandamtes",
+        "Abgabengetreidemühle der Hofschatzkammer"
+      ],
+      "scene": {
+        "setup": "{a} — Der runde Läuferstein rollt einseitig geneigt im Kreis, gräbt eine Seite des Bodensteins tief aus und erschöpft das Zugtier im Joch rasch. Sowohl der Zapfensitz der Mittelsäule als auch die Waagerechte des Untersteins müssen neu gerichtet werden.",
+        "opts": [
+          {
+            "t": "Den schweren Läuferstein mit einer langen Hebelstange wuchtig anheben und Unterlegsteine unter den Bodenstein schieben",
+            "stat": "str",
+            "ok": "Mit einem kräftigen Hub ist die Waagerechte wiederhergestellt, und der Läuferstein rollt spürbar leichter im Kreis.",
+            "ko": "Der Stützblock des Hebels sinkt im weichen Lehm ein, sodass der Stein zurücksackt und doppelte Kraft nötig wird."
+          },
+          {
+            "t": "Flaches Wasser auf den Bodenstein gießen, die Neigung exakt ablesen und die vertieften Stellen mit dem Meißel abrichten",
+            "stat": "int",
+            "ok": "Am Wasserspiegel entlang wird jede Abweichung haargenau beseitigt, sodass das Mahlgut gleichmäßig und fein herausrieselt.",
+            "ko": "Zu grobe Meißelspuren mischen bei den ersten Runden Steinstaub ins Mahlgut, sodass der Bodenstein gründlich nachgewaschen werden muss."
+          },
+          {
+            "t": "Jochrahmen und Drehbolzen für den Läuferstein aus frischem Hartholz spielfrei schnitzen und einsetzen",
+            "stat": "cra",
+            "ok": "Dank des passgenauen Jochrahmens verkantet der Läuferstein nicht mehr und zieht eine exakte Kreisbahn.",
+            "ko": "Ein leichtes Spiel im Bolzenloch hinterlässt bei jeder Runde ein Quietschen, bis ein Lederstreifen unterlegt wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en06",
+      "m": "scene",
+      "title": "Staubretter am Schleusentor verbessern: {a}",
+      "ladder": [
+        "Kleines Grabenwehr der oberen Reisfelder",
+        "Wassereinlass der Terrassenfelder im Bergtal",
+        "Hauptkanal-Einlauf in der weiten Ebene",
+        "Entwässerungstor der trockengelegten Küstenfelder",
+        "Verteilerschleuse des Gemeindestaubeckens",
+        "Überlaufschleuse am Damm Byeokgolje von Gimje",
+        "Steindurchlass am Damm Susanje von Miryang",
+        "Dammhaupttor am Staubecken Manseokgeo in Suwon",
+        "Gezeitenschleuse am Küstendeich Seondupo auf Ganghwa",
+        "Bewässerungswehr der Ebene Salgoji vor Hanyang"
+      ],
+      "scene": {
+        "setup": "{a} — Bei starkem Regen drückt reißende Strömung gegen das einteilige Holztor, sodass es sich unter dem Wasserdruck durchbiegt und weder heben noch senken lässt. Die steinernen Führungsnuten und die Hebevorrichtung müssen für eine leichte Regulierung umgebaut werden.",
+        "opts": [
+          {
+            "t": "Statt einer durchgehenden Torplatte schmale Einzelbohlen übereinandersetzen, die sich einzeln von oben abheben lassen",
+            "stat": "int",
+            "ok": "Da man oben bei geringstem Wasserdruck Brett für Brett abnimmt, gelingt die Abflussregelung spielend leicht.",
+            "ko": "Zwischen den einzelnen Bohlen sickert mehr Wasser durch als gedacht, sodass Falzkanten nachgehobelt werden müssen."
+          },
+          {
+            "t": "Die Nuten beider Steinpfeiler glatt meißeln und oben eine kleine Seilrolle zum Hochziehen anbringen",
+            "stat": "cra",
+            "ok": "Geringere Reibung im Stein und die Zugkraft der Rolle erlauben es einer einzelnen Person, das Wassertor mühelos zu bedienen.",
+            "ko": "Eine etwas zu breit ausgehauene Steinnut lässt die Bohlen in der Strömung klappern, bis Holzkeile nachgeschoben werden."
+          },
+          {
+            "t": "Zwischen streitenden Oberliegern und Unterliegern klare Pegelregeln für die umgebaute Schleuse aushandeln",
+            "stat": "spe",
+            "ok": "Die schlüssige Erklärung der Wasserstandsmarken überzeugt beide Seiten, sich auf die neue Torordnung zu einigen.",
+            "ko": "Das hitzige Wortgefecht zieht sich hin, sodass die eigentliche Handwerksarbeit am Tor erst in der Abenddämmerung endet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en07",
+      "m": "scene",
+      "title": "Bastionsplan ohne toten Winkel zeichnen: {a}",
+      "ladder": [
+        "Schutzmauer des Hafen-Signalfeuerturms",
+        "Palisaden-Steinmauer am Poststraßenpass",
+        "Westecke der Kreisstadtmauer",
+        "Außenwall des Küstenflottenlagers",
+        "Sperrmauer am steilen Gebirgspass",
+        "Außenwall Bongamseong bei Namhansanseong",
+        "Küstenschanze Gwangseongbo auf Ganghwa",
+        "Nordmauer am Moranbong der Festung Pyeongyang",
+        "Halbmond-Vorwerk am Paldalmun von Hwaseong",
+        "Geschwungene Bastion am Sukjeongmun der Hauptstadtmauer"
+      ],
+      "scene": {
+        "setup": "{a} — Unter der äußeren Mauerecke liegt ein toter Winkel, in dem dicht heranrückende Angreifer von der Brustwehr oben nicht zu sehen sind. Passend zum Geländeverlauf müssen Vorsprungslänge und seitliche Schießschartenwinkel mit Tuschelinien neu entworfen werden.",
+        "opts": [
+          {
+            "t": "Abstand der Mauerflanken sowie Bogen- und Geschützreichweite geometrisch berechnen, um sich kreuzende Schusslinien anzulegen",
+            "stat": "int",
+            "ok": "Ein lückenloser Verteidigungsgrundriss entsteht, bei dem jeder Mauerfuß von beiden Nachbarflanken frei einsehbar ist.",
+            "ko": "Die Hangneigung wurde wie flacher Boden geschätzt, sodass die Pflöcke im Gelände abweichen und der Plan nachgebessert werden muss."
+          },
+          {
+            "t": "Den Höhenrücken persönlich abgehen und einen Mauervorsprung entwerfen, der unmittelbar auf dem gewachsenen Fels aufsitzt",
+            "stat": "tac",
+            "ok": "Der natürliche Felsgrund spart die Hälfte an Werksteinen ein und beseitigt zugleich jeden toten Winkel.",
+            "ko": "Übersehene Wasseradern in Felsspalten erfordern einen nachträglichen Eintrag von Abflusslöchern im Bauplan."
+          },
+          {
+            "t": "Dem Wachkommandanten und dem Obersteinmetz den neuen Aufbau anhand geschnitzter Holzklötzchen vorführen, um die Freigabe zu erhalten",
+            "stat": "spe",
+            "ok": "Das räumliche Holzmodell macht sofort begreiflich, wie der tote Winkel verschwindet, und bringt die umgehende Baufreigabe.",
+            "ko": "Die Steinmetze scheuen den spitzen Eckzuschnitt, sodass ein Kompromiss mit etwas sanfterem Flankenwinkel nötig wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en08",
+      "m": "scene",
+      "title": "Rauchzüge der Fußbodenheizung freilegen: {a}",
+      "ladder": [
+        "Kleine Nebenstube eines Dorfältesten",
+        "Wachstube des Lehrers der Dorfschule",
+        "Gemeinschaftsstube für Reisende in der Schenke",
+        "Mönchsklause eines betagten Tempelmeisters",
+        "Amtsstube des Vorstehers im Kreisbeirat",
+        "Krankenstube der öffentlichen Armenapotheke",
+        "Östliche Gelehrtenstube der Akademie Sungkyunkwan",
+        "Nachtwachstube der Hofkanzlei",
+        "Schlafgemach der Halle Tongmyeongjeon",
+        "Königsgemach der Halle Gangnyeongjeon"
+      ],
+      "scene": {
+        "setup": "{a} — Sobald Feuer im Heizloch brennt, dringt beißender Rauch rückwärts durch die Türritzen, während nur der vordere Boden verkohlt heiß wird und das hintere Ende eiskalt bleibt. Feuerschwelle und Aschengrube unter dem Schornstein stimmen nicht überein, sodass die Heizkanäle neu angelegt werden müssen.",
+        "opts": [
+          {
+            "t": "Die Kanalsohle nach hinten sanft ansteigen lassen und die Schornsteingrube tief ausheben, um kalte Luft abzufangen",
+            "stat": "int",
+            "ok": "Die Flammen breiten sich fächerförmig bis in jeden Winkel aus und wärmen mit wenig Brennholz die ganze Stube wohlig durch.",
+            "ko": "Ein zu steiles Gefälle lässt den heißen Rauch zu rasch entweichen, sodass die gespeicherte Wärme rasch nachlässt."
+          },
+          {
+            "t": "Gelockerte Heizsteinplatten abheben und jede Fuge mit gesalzenem Lehmmörtel spiegelglatt und luftdicht verputzen",
+            "stat": "cra",
+            "ok": "Kein einziges Rauchfähnchen dringt mehr durch den glatten Stubenboden, und die Raumluft bleibt klar und angenehm.",
+            "ko": "Ein Probefeuer vor dem völligen Trocknen des Lehms reißt feine Risse auf, die nochmals überstrichen werden müssen."
+          },
+          {
+            "t": "Standort und Höhe des Schornsteins auf die Windströmung über dem Dach abstimmen, um Rückstau bei Gegenwind auszuschließen",
+            "stat": "tac",
+            "ok": "Selbst bei kräftigem Talwind zieht der Rauch sauber aus der Esse ab, ohne jemals zurückzuschlagen.",
+            "ko": "Falsch eingeschätzte Luftwirbel unter der Traufe machen es nötig, die Schornsteinkrone um eine Steinlage zu erhöhen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en09",
+      "m": "scene",
+      "title": "Radachse des Schwerlastkarrens verstärken: {a}",
+      "ladder": [
+        "Granitblock fürs Dorfmühlenbecken",
+        "Sockelstein für den Ahnenschrein eines Stammhauses",
+        "Ehrenstele für einen verdienten Landrat",
+        "Altarstein für die Haupthalle eines Bergtempels",
+        "Türangelstein für den Torturm der Kreisstadt",
+        "Längsträgerstein für den Pfeiler einer Staatsbrücke",
+        "Hofpflaster fürs Königsgrab-Schreinhaus",
+        "Schießschartenstein für den Hohlturm in Hwaseong",
+        "Treppenwangenstein für die Ahnenhalle im Jongmyo",
+        "Drachenrampenstein der Geunjeongjeon"
+      ],
+      "scene": {
+        "setup": "{a} — Auf dem schlammigen Anstieg zeigt die dicke Achse des schwer beladenen Steinkarrens einen Riss, und auch der eiserne Radreifen sitzt locker, sodass der Wagen einzubrechen droht. Stürzt der Werkstein auf den Weg, splittern seine Kanten, weshalb sofort an Ort und Stelle repariert werden muss.",
+        "opts": [
+          {
+            "t": "Dicke Baumstämme als Stütze unter den Karren schieben, das Gewicht abfangen und rasch die Ersatzachse einbauen",
+            "stat": "str",
+            "ok": "Mit Bärenkraft ist das Wagengestell aufgebockt, und die geborstene Achse wird getauscht, ohne dem Stein einen Kratzer zuzufügen.",
+            "ko": "Auf dem rutschigen Schlamm gleitet ein Stützholz weg, der Wagen neigt sich und lässt sich nur mit vereinten Kräften wieder aufrichten."
+          },
+          {
+            "t": "Einen glühenden Eisenreifen auf das Rad ziehen und kaltes Wasser darübergießen, damit die Schrumpfkraft die Speichen festspannt",
+            "stat": "cra",
+            "ok": "Beim Abkühlen presst der Eisenreifen Eichennabe und Speichen felsenfest zusammen, sodass der Karren den Hügel mühelos bezwingt.",
+            "ko": "Zu hastiges Abschrecken zieht einen Haarriss in den Reifen, der mit eingeschlagenen Eisenklammern gesichert werden muss."
+          },
+          {
+            "t": "Auf dem Morastabschnitt abwechselnd dicke Bohlen vor die Räder legen, damit der Wagen nirgends einsinkt",
+            "stat": "tac",
+            "ok": "Das Umlegen der hinteren Bohlen nach vorn klappt reibungslos, und der Karren rollt sicher über den tiefen Schlamm.",
+            "ko": "An einem Bohlenstoß rutscht ein Rad ruckartig ab und treibt Zugochsen wie Arbeitern den Schweiß auf die Stirn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en10",
+      "m": "scene",
+      "title": "Schaufelkammern des Tretschöpfrads anpassen: {a}",
+      "ladder": [
+        "Reissaatbeet am trockenen Berghang",
+        "Zweitfrucht-Reisfeld nach der Gerstenernte im Unterdorf",
+        "Regengespeistes Pachtfeld beim Postdorf",
+        "Terrassenfeld des Schulguts der Kreisschule",
+        "Staatliches Hilfsreisfeld am Flussufer",
+        "Bewässertes Staatsgut Daeyudun bei Suwon",
+        "Eingedeichtes Küstenackerland bei Gapgot auf Ganghwa",
+        "Königliches Zeremonialfeld am Altar Dongjeokjeon",
+        "Teich Buyongji im Changdeokgung-Garten",
+        "Palastteich am Pavillon Gyeonghoeru"
+      ],
+      "scene": {
+        "setup": "{a} — Um bei Dürre Bachwasser von unten hinaufzuschöpfen, wurde ein Tretschöpfrad aufgestellt, doch zwischen hölzernen Schaufeln und Rinne schwappt über die Hälfte des Wassers wieder zurück. Zudem stehen die Trittsprossen ungleichmäßig, sodass die Treter häufig abrutschen.",
+        "opts": [
+          {
+            "t": "Die Schaufelkanten mit festem Hanftuch und geöltem Leder einfassen, um den Spalt zur Wasserrinne abzudichten",
+            "stat": "cra",
+            "ok": "Der Wasserverlust hört schlagartig auf, und mit jedem Tritt schießt ein dicker Wasserschwall oben aus der Rinne.",
+            "ko": "Zu dick aufgelegtes Leder klemmt an der Rinnenwand, sodass die Ränder nochmals schmaler beschnitten werden müssen."
+          },
+          {
+            "t": "Den Neigungswinkel der Rinne zwischen Wasserspiegel und Böschungskante auf den kräfteschonendsten Winkel umstellen",
+            "stat": "int",
+            "ok": "Die flachere Neigung bremst den Rückfluss und erleichtert das Treten, wodurch sich die Fördermenge verdoppelt.",
+            "ko": "Die Rinne reicht oben knapp nicht bis über die Kante, sodass ein kurzes Holzgerinne angestückelt werden muss."
+          },
+          {
+            "t": "Ein stabiles Haltegeländer errichten und Zweierteams einteilen, die im festen Takt abwechselnd treten",
+            "stat": "cha",
+            "ok": "Zu schwungvollen Rufen passen die Schritte tadellos zusammen, und ohne Ermüdung füllt sich der ausgedörrte Boden mit Wasser.",
+            "ko": "Ein ungeübtes Paar verliert den Takt, das Rad schlägt kurz rückwärts und durchnässt bloß die Gewandsäume."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en11",
+      "m": "scene",
+      "title": "Verbindungsrahmen der Schiffsbrücke verzurren: {a}",
+      "ladder": [
+        "Händlerübergang über einen Seitenfluss",
+        "Fährweg über einen Nebenarm",
+        "Entladeplatz der Steuerkähne am Namhangang",
+        "Heeresvormarschroute über den Imjingang bei Paju",
+        "Amtsübergang über den Geumgang bei Gongju",
+        "Gesandtenweg über den Daedonggang bei Pyeongyang",
+        "Verteidigungslinie Yanghwajin am Hangang",
+        "Kurierroute bei Gwangnaru am Hangang",
+        "Königliche Prozessions-Schiffsbrücke bei Noryangjin",
+        "Königliche Schiffsbrücke für den Hofzug nach Hwaseong"
+      ],
+      "scene": {
+        "setup": "{a} — Kähne liegen nebeneinander im Wasser und tragen bereits die Deckbohlen, doch Flusswind und Stromschnellen treiben die Boote auseinander und lassen die Brückenmitte heftig schwanken. Ankertauwinkel und Jochbalken müssen fest verzurrt werden, um eine sichere Überquerung zu gewährleisten.",
+        "opts": [
+          {
+            "t": "Alle Schiffsschnäbel genau gegen die Strömung ausrichten und schwere Steinanker schräg stromaufwärts nach beiden Seiten auswerfen",
+            "stat": "int",
+            "ok": "Die schrägen Ankertaue heben den Strömungsdruck gegenseitig auf, sodass die Brückenachse selbst bei steifem Flusswind ruhig liegt.",
+            "ko": "Ein Anker schleift leicht über den Sandgrund und muss mit schwereren Zusatzsteinen beschwert werden."
+          },
+          {
+            "t": "In die verbindenden Jochbalken Zapfen und Schlitze schneiden, damit die Kähne den Wellen folgen, ohne sich auszuhängen",
+            "stat": "cra",
+            "ok": "Die bewegliche Zapfenverbindung fängt jeden Wellenstoß weich ab und lässt die Fahrbahn ruhig wie einen Landweg wirken.",
+            "ko": "Zu stramm geschnittene Zapfen ächzen schon bei kleinen Wellen, sodass etwas mehr Spielraum ausgestemmt werden muss."
+          },
+          {
+            "t": "Mit privaten Flussschiffern einen vernünftigen Fährlohn aushandeln, um ausschließlich Boote gleicher Bordwandhöhe einzureihen",
+            "stat": "biz",
+            "ok": "Gleich hohe Kähne machen wackelige Unterlegklötze überflüssig und ergeben auf Anhieb eine ebene, feste Brückenbahn.",
+            "ko": "Zwei Kähne mit abweichender Bordhöhe geraten dazwischen und erfordern auf diesem Abschnitt einen dicken Stützrahmen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en12",
+      "m": "scene",
+      "title": "Entwässerungslöcher durch die Ufermauer treiben: {a}",
+      "ladder": [
+        "Uferdammweg am Dorfbach",
+        "Uferbefestigung am Fähranleger",
+        "Flussdeich vor dem Markt der Kreisstadt",
+        "Anlegemauer am Ufer des Steuerkornspeichers",
+        "Hochwasserdamm bei Samnangjin am Nakdonggang",
+        "Mündungsdeich am Fluss Mangyeonggang",
+        "Erdwall-Ufermauer am Bach Cheonggyecheon",
+        "Hochwasserdeich von Salgoji am Jungnangcheon",
+        "Küstenschanzendeich beim Pavillon Yeonmijeong auf Ganghwado",
+        "Äußere Schutzmauer des Sperrbezirks am Königsgrab"
+      ],
+      "scene": {
+        "setup": "{a} — Durch heftige Regengüsse hat sich das Erdreich hinter der Mauer vollgesogen, quillt auf und drückt die vordere Steinwand bauchig nach außen. Rasch müssen Abflusslöcher geschaffen und eine Kiesschicht dahinter verdichtet werden, um den Einsturz abzuwenden.",
+        "opts": [
+          {
+            "t": "Über die gewölbte Stelle versetzt im Zickzack Wasserlöcher anlegen und dahinter groben Filterkies einfüllen",
+            "stat": "int",
+            "ok": "Die Erde bleibt zurück, während das gestaute Schlammwasser kräftig abfließt und der Druck auf die Steinmauer augenblicklich weicht.",
+            "ko": "Zu grobe Kiesel lassen feine Erde mit ausspülen, sodass eine zusätzliche Lage Feinkies dahintergelegt werden muss."
+          },
+          {
+            "t": "Die herausgedrückten Frontsteine herausnehmen und lange Bindersteine tief ins Erdreich greifend stufenförmig neu aufschichten",
+            "stat": "cra",
+            "ok": "Die tief im Hintergrund verzahnten Bindersteine stützen einander ab und trotzen fortan selbst wuchtigen Fluten.",
+            "ko": "Sorgfältiges Ausrichten der Fugen verzögert die Arbeit, sodass im strömenden Regen bei Fackelschein fertiggebaut wird."
+          },
+          {
+            "t": "Den oberen Wasserzulauf zuerst mit Sandsäcken umleiten und die Bautrupps geordnet nach Sicherheitszonen einsetzen",
+            "stat": "tac",
+            "ok": "Das rechtzeitige Absperren des Zulaufs verhindert weiteren Erdrutsch und ermöglicht eine rundum sichere Instandsetzung.",
+            "ko": "Der provisorische Sandsackdamm bricht einmal durch und bindet Kräfte beim erneuten Aufschichten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en13",
+      "m": "scene",
+      "title": "Verstopften unterirdischen Steinkanal öffnen: {a}",
+      "ladder": [
+        "Innenhof-Abzugsrinne eines alten Herrenhauses",
+        "Steinkanal hinter der Haupthalle eines Tempels",
+        "Hintergassen-Abwasserkanal der Marktläden",
+        "Mauerdurchlass unter der Gefängnismauer",
+        "Unterirdisches Wassertor am Osttor der Kreisstadt",
+        "Steinerner Abzugskanal unter dem Exerzierplatz",
+        "Zulaufkanal zum Halbmondteich der Akademie Sungkyunkwan",
+        "Unterirdischer Steinkanal der Ministerienstraße",
+        "Äußerer Steinkanal am Vorbereitungsbau des Jongmyo",
+        "Steinerner Gartenabfluss hinter der Halle Jagyeongjeon im Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "{a} — Im unterirdisch gemauerten Kanal haben sich Schlamm und Laub festgesetzt, sodass bei Regen trübes Wasser mitten auf dem Hof emporsprudelt. Ohne sämtliche Deckplatten aufzureißen, gilt es die Engstelle genau zu orten und das Gefälle zu richten.",
+        "opts": [
+          {
+            "t": "Von oberer und unterer Öffnung lange Bambusstangen einschieben, die Strecke abmessen und nur die verstopfte Stelle öffnen",
+            "stat": "int",
+            "ok": "Lediglich zwei Decksteine werden abgehoben, der festsitzende Kiespfropf wird geräumt, und das gestaute Wasser schießt rauschend frei.",
+            "ko": "Eine unterirdische Biegung blieb unbedacht, sodass daneben noch eine weitere Deckplatte angehoben werden muss."
+          },
+          {
+            "t": "Abgesackte Bodenplatten unterfüttern, Staustufen glätten und seitliche Schlammfangrinnen einmeißeln",
+            "stat": "cra",
+            "ok": "Das Gefälle läuft wieder glatt durch, und Sand sammelt sich fortan sauber in den Fangrinnen zum leichten Ausschöpfen.",
+            "ko": "Im engen Steinspalt fällt das Meißeln beschwerlich aus, sodass eine Bodenplatte zweimal ausgerichtet werden muss."
+          },
+          {
+            "t": "Die schweren steinernen Deckbalken mit Brechstangen und Seilen in einem Ruck abheben, um reichlich Arbeitsraum zu schaffen",
+            "stat": "str",
+            "ok": "Decksteine, an denen mehrere Männer ächzten, liegen im Nu beiseite und erlauben ein rasches Ausbaggern der Sohle.",
+            "ko": "Am schlammigen Steinrand rutscht der Hebel einmal ab, sodass die Stützsteine neu unterlegt werden müssen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en14",
+      "m": "scene",
+      "title": "Gründungspfähle in weichen Baugrund rammen: {a}",
+      "ladder": [
+        "Bauplatz des Salzlagers im Flussdorf",
+        "Bauplatz der Fischmarkt-Nebenhalle am Hafen",
+        "Fundamentplatz des Seepavillons",
+        "Bauplatz des großen Speichers der Fährherberge",
+        "Bauplatz der Reparaturhalle an der Steuerkahnwerft",
+        "Baugrund der Halle Sebyeonggwan im Flottenhauptquartier",
+        "Bauplatz des Eislagers am Ufer des Hangang",
+        "Bauplatz des Reisspeichers der Abgabenbehörde",
+        "Ufergrund am Drachenteich des Pavillons Banghwasuryujeong",
+        "Inselgrund des Pavillons Hyangwonjeong im Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "{a} — Auf dem durchnässten Schlammboden wogt der Untergrund selbst unter schweren Rammgewichten, und die Sockelsteine sinken immer wieder ein. Frische Kiefernpfähle müssen dicht an dicht eingerammt und mit Kalkmörtel sowie Schotter schichtweise verdichtet werden.",
+        "opts": [
+          {
+            "t": "Unter den Hauptlastpunkten der Säulen Pfähle im Pflaumenblütenmuster anordnen und mit dreiteiligem Kalkmörtel überdecken",
+            "stat": "int",
+            "ok": "Pfähle und Kalkschicht verbinden sich zu einer felsenharten Platte im Untergrund, die selbst gewaltige Sockelsteine mühelos trägt.",
+            "ko": "Im Mittelfeld geriet der Pfahlabstand etwas zu weit, was beim Belastungstest auffällt und zusätzliche Pfähle erfordert."
+          },
+          {
+            "t": "Einen schweren Rammklotz am hohen Turmgerüst aufhängen und mit kräftigem Rammgesang den Schwung der Arbeiter anfeuern",
+            "stat": "cha",
+            "ok": "Zum dröhnenden Arbeitslied ziehen zwanzig Mann wie ein einziger Leib an den Seilen und treiben die Pfähle tief in den Grund.",
+            "ko": "Der Takt gerät kurz ins Stolpern, der Rammklotz trifft schräg auf die Kante und spaltet zwei Pfahlköpfe."
+          },
+          {
+            "t": "Im Schlamm unverrottbares frisches Kiefernholz preiswert als Gesamtposten direkt vom Bergschlag beschaffen",
+            "stat": "biz",
+            "ok": "Unter Wasser steinhart werdendes Kiefernholz steht reichlich bereit und ermöglicht ein festes Fundament im Rahmen der Mittel.",
+            "ko": "Einige trockene Stämme geraten unter die Lieferung und müssen vor dem Einrammen aussortiert und getauscht werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en15",
+      "m": "scene",
+      "title": "Dämmgewölbe und Bodenabfluss instand setzen: {a}",
+      "ladder": [
+        "Erdgewölbe zur Fischlagerung am Hafen",
+        "Felskammer zur Kräuteraufbewahrung im Bergdorf",
+        "Kleiner Steineiskeller des Kreisamtes",
+        "Ufer-Eiskeller von Yean bei Andong",
+        "Nördlicher Steineiskeller der Stadtmauer von Cheongdo",
+        "Steineiskeller innerhalb der Festung Wolseong in Gyeongju",
+        "Staatlicher Steineiskeller von Yeongsan bei Changnyeong",
+        "Osteiskeller Dongbinggo bei Dumopo",
+        "Westeiskeller Seobinggo am Dunjisan",
+        "Innerer Hofeiskeller Naebinggo im Palastbezirk"
+      ],
+      "scene": {
+        "setup": "{a} — Mit steigender Wärme dringt heiße Luft durch Fugen der Deckenbogensteine ein, während Schmelzwasser am Boden steht und die eingelagerten Eisblöcke rasch schwinden lässt. Deckenlüftung und geneigte Bodenrinne müssen gemeinsam ausgebessert werden.",
+        "opts": [
+          {
+            "t": "Die Abluftschächte in der Decke gestuft anlegen, damit warme Luft oben abzieht und kalte Luft unten gefangen bleibt",
+            "stat": "int",
+            "ok": "Natürlicher Auftrieb führt nur die obere Hitze ab und bewahrt selbst in größter Sommerglut eisige Kühle im Inneren.",
+            "ko": "Ein zu breiter Spalt unter dem Deckstein des Schachtes lässt Sonnenwärme einfallen, bis dichter Rasensoden darübergelegt wird."
+          },
+          {
+            "t": "Eine sanfte Mittelrinne für sofortigen Schmelzwasserabfluss ziehen und den Boden dick mit Reishülsen auslegen",
+            "stat": "cra",
+            "ok": "Kein Tropfen Nässe staut sich mehr, und das Luftpolster der Reishülsen hält die Kanten der Eisblöcke messerscharf.",
+            "ko": "Ein zu flach gesetzter Windschutzstein am Abflussende lässt Außenluft eindringen und muss zu einem gekrümmten Siphon umgebaut werden."
+          },
+          {
+            "t": "Einen zweigeteilten Vorraum durchsetzen, damit beim Betreten und Verlassen weniger Außenwärme eindringt",
+            "stat": "spe",
+            "ok": "Die Schleuse mit versetzt geöffneten Außen- und Innentüren beeindruckt die Beamten und wird sofort zur festen Betriebsregel.",
+            "ko": "Die Lastenträger klagen über enge Wendungen im Vorraum, sodass die Türschwelle etwas verbreitert werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en16",
+      "m": "scene",
+      "title": "Bremsseile für Lastschlitten am Steilhang spannen: {a}",
+      "ladder": [
+        "Dachziegel-Transportpfad zur Bergklause",
+        "Instandsetzungsweg zum Passgipfel-Schutzschrein",
+        "Untere Abfuhrbahn des Steinbruchs",
+        "Ziegeltransportweg zum Gipfel-Signalfeuerturm",
+        "Versorgungsrampe zur westlichen Befehlsplattform der Bergfestung",
+        "Mauerbaupfad am Tor Daeseongmun von Bukhansanseong",
+        "Ausbausteige zur Befehlsplattform Sueojangdae von Namhansanseong",
+        "Mauerreparaturhang am Berg Inwangsan der Hauptstadt",
+        "Bauweg zur Befehlsplattform Seojangdae am Paldalsan in Hwaseong",
+        "Ziehbahn für den Altarstein am Hügel des Königsgrabes"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Hinaufschaffen von Baumaterial über den steilen Hang rutschen Rundholzrollen weg, sodass ein beladener Schlitten beinahe in die Tiefe rast. Umlenkrolle am Gipfelpfahl und Gegengewicht müssen eingerichtet werden, um die Fahrt sicher zu bremsen.",
+        "opts": [
+          {
+            "t": "Am Gegenende des Talseils einen leeren Schlitten samt Ballaststeinen anhängen, um das Tempo durch Gewichtsausgleich zu zügeln",
+            "stat": "int",
+            "ok": "Die Talfahrt zieht den Gegenschlitten von selbst bergauf, spart Muskelkraft und bannt jede Absturzgefahr.",
+            "ko": "Bei wechselndem Ladegewicht erweist sich das Abzählen der Ballaststeine als umständlich, bis eine übersichtliche Maßtabelle ausgehängt wird."
+          },
+          {
+            "t": "Entlang des Hangs hölzerne Führungsschienen mit Rastkerben und schwenkbaren Sperrhölzern dicht hintereinander einbauen",
+            "stat": "cra",
+            "ok": "Selbst wenn ein Tau erschlafft, fängt das Sperrholz die Schlittenkufe sofort ab, sodass die Trupps unbesorgt arbeiten.",
+            "ko": "Ein vorstehender Schienenstoß lässt den Schlitten hart rucken und zieht Risse in einige Dachziegel, bis die Kante glattgehobelt ist."
+          },
+          {
+            "t": "Zwischen oberem Rollenposten und unterem Ladetrupp ein Flaggensystem einführen, um gleichzeitiges Anfahren zu steuern",
+            "stat": "tac",
+            "ok": "Auf die Flaggensignale greifen Bremsen und Anfahren fehlerlos ineinander, und der Hangtransport läuft wie am Schnürchen.",
+            "ko": "Aufziehender Bergnebel verschluckt die Sicht auf die Flaggen, sodass eilends auf Gongschläge umgestellt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en17",
+      "m": "scene",
+      "title": "Luftzüge der Brennkammer abstimmen: {a}",
+      "ladder": [
+        "Dachziegel-Brenngrube der Bauernhäuser am Berghang",
+        "Unterziegel-Brennofen für die Tempelreparatur",
+        "Oberziegel-Brennplatz der Kreisverwaltung",
+        "Ziegelbrennofen für die Brustwehr der Kreisstadtmauer",
+        "Traufziegel-Werkstatt des Provinzialbauamtes",
+        "Brustwehrziegel-Brennofen von Namhansanseong",
+        "Staatliche Ziegelmanufaktur Waseo in Hanyang",
+        "Ziegelbrennerei vor dem Nordwall der Festung Hwaseong",
+        "Bodenziegel-Werkstatt für die Haupthalle des Jongmyo",
+        "Königlicher Brennofen für blau glasierte Palastziegel"
+      ],
+      "scene": {
+        "setup": "{a} — Im Brennofen für Mauerziegel und Dachwerk überhitzt die vordere Kammer so stark, dass sich das Brenngut verzieht, während die hintere Kammer halb gar und bröselig bleibt. Feuerstufenhöhe und Deckenabzüge müssen neu bemessen werden, um die Glut gleichmäßig zu verteilen.",
+        "opts": [
+          {
+            "t": "Den Winkel der Feuerbrücke anheben und die hinteren Abzugsöffnungen anpassen, damit die Flammen am Gewölbe entlang nach hinten streichen",
+            "stat": "int",
+            "ok": "Von vorn bis hinten glüht der Ofen gleichmäßig kirschrot und liefert feste Mauerziegel mit hellem Eisenklang.",
+            "ko": "Etwas zu eng gestellte Hinterabzüge lassen den Anfangsrauch träge abziehen und erschweren das Anfeuern."
+          },
+          {
+            "t": "Aus feuerfestem Weißton passgenaue Schieber formen, um die Luftkanäle je nach Flammenstärke zu öffnen oder zu schließen",
+            "stat": "cra",
+            "ok": "Der Brennmeister regelt die Hitze jeder Kammer nach Belieben per Schieber, sodass kaum noch Ausschuss entsteht.",
+            "ko": "In der Glut schrumpft ein Tonschieber leicht und lässt einen Spalt offen, der mit feuchtem Lehm abgedichtet werden muss."
+          },
+          {
+            "t": "Statt harziger Kiefernhölzer Reisig und Holzkohle in abgestimmter Reihenfolge nachlegen lassen, um gleichmäßige Hitze zu halten",
+            "stat": "tac",
+            "ok": "Ohne plötzlichen Hitzeschock brennt das Gut bis in den Kern gleichmäßig durch, und Risse wie Verformungen verschwinden.",
+            "ko": "Die rasche Nachlegefolge beim Reisig ermüdet die Heizer stark, bis ein sauberer Schichtwechsel eingerichtet wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en18",
+      "m": "scene",
+      "title": "Steinerne Türangelpfanne ausrichten: {a}",
+      "ladder": [
+        "Hohes Haupttor eines Stammhauses",
+        "Außentor der Haupthalle in der Kreisschule",
+        "Wehrhafte Seitenpforte der Poststation",
+        "Südliches Wachturmtor der Kreisstadtmauer",
+        "Wehrhaftes Haupttor des Küstenflottenlagers",
+        "Zweistöckiges Haupttor des Heerlagers",
+        "Südtor Daenammun von Bukhansanseong",
+        "Westliches Stadttor Donuimun von Hanyang",
+        "Hauptfestungstor Janganmun von Hwaseong",
+        "Mittleres Königstor am Gwanghwamun des Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Öffnen und Schließen des schweren Tores reibt der untere Eisenzapfen schräg im ausgehöhlten Angelstein, dröhnt laut und lässt sich selbst von vier kräftigen Männern nur halb aufschieben. Ohne den Torflügel auszuhängen, muss er an Ort und Stelle leicht angehoben und das Lager gerichtet werden.",
+        "opts": [
+          {
+            "t": "Mit langen Eichenhebeln und Keilen den schweren Torfuß leicht anheben, um die Achslast auf einen Schlag freizugeben",
+            "stat": "str",
+            "ok": "Ganz ohne Abbau des Torflügels schwebt der Drehzapfen frei über dem Angelstein und gibt Raum für die Reparatur.",
+            "ko": "Das gewaltige Torgewicht quetscht einen Keil platt, sodass ein doppelter Hebel angesetzt werden muss."
+          },
+          {
+            "t": "In die ausgeschliffene Steinmulde eine halbkugelige Gusseisenschale exakt einlassen, um die Reibung durch Punktauflage zu senken",
+            "stat": "cra",
+            "ok": "Auf der glatten Eisenschale gleitet der Zapfen so leicht, dass sich der mächtige Torflügel mit einer Hand lautlos öffnen lässt.",
+            "ko": "Die Schale sitzt eine Spur zu hoch und streift oben am Türsturz, bis die obere Führungsnut etwas tiefer ausgestemmt wird."
+          },
+          {
+            "t": "Mit dem Senklot die Abweichung zwischen oberem Türsturzloch und unterem Angelstein messen, um die Schiefstellung zu beheben",
+            "stat": "int",
+            "ok": "Obere und untere Drehachse fluchten exakt im Lot, sodass das Tor weder klemmt noch von selbst zufällt.",
+            "ko": "Eine feine Einwärtsneigung des Torpfostens fällt erst spät auf, sodass der untere Angelstein nochmals um Haaresbreite versetzt wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en19",
+      "m": "scene",
+      "title": "Rückschlagklappen am Kastengebläse verbessern: {a}",
+      "ladder": [
+        "Ackergeräte-Schmiede auf dem Marktplatz",
+        "Gusseisenkessel-Gießerei im Bergdorf",
+        "Schiffsanker-Schmiede am Hafen",
+        "Kupferschmelzofen der Bergwerkssiedlung",
+        "Staatliche Schmiede für eiserne Wagenreifen",
+        "Eisenkugel-Gießerei des Flottenhauptquartiers",
+        "Münzgießerei für Sangpyeong-Münzen",
+        "Luntenschloss-Gewehrschmiede des Truppenübungsamtes",
+        "Großpfeil-Gießerei der Königlichen Waffenmanufaktur",
+        "Königliche Gießhütte für große Tempelglocken"
+      ],
+      "scene": {
+        "setup": "{a} — Jedes Mal, wenn man den Kolbengriff am Gebläse zurückzieht, saugt der Windkasten glühende Funken und Asche rückwärts ein, sodass die Schmiedeglut kaum an Hitze gewinnt. Beidseitige Rückschlagklappen und Dichtungen müssen so umgebaut werden, dass Schieben wie Ziehen kräftigen Wind liefert.",
+        "opts": [
+          {
+            "t": "In vorderer und hinterer Luftkammer gegenläufig öffnende Flügelklappen einsetzen, um einen durchgehenden Luftstrom zu erzeugen",
+            "stat": "int",
+            "ok": "Beim Drücken wie beim Ziehen strömt ununterbrochen scharfer Wind aus und lässt das Herdfeuer augenblicklich weiß auflodern.",
+            "ko": "Ein etwas zu enger Luftkanal macht den Rückzug schwergängig, sodass die Ansaugöffnungen weiter aufgebohrt werden müssen."
+          },
+          {
+            "t": "Den Rand der Kolbenplatte im Windkasten lückenlos mit weichem Fellleder einfassen, um jede undichte Ritze zu schließen",
+            "stat": "cra",
+            "ok": "Das pfeifende Entweichen verstummt, und die gesamte angesaugte Luft schießt restlos durch die Düse ins Feuer.",
+            "ko": "Strahlungshitze vom Herd versengt die nahe gelegene Düse, sodass das gusseiserne Blasrohr um eine Spanne verlängert wird."
+          },
+          {
+            "t": "Den Schmieden die neue doppeltwirkende Arbeitsweise und die richtige Hublänge vorführen, um alte Ruckgewohnheiten abzugewöhnen",
+            "stat": "spe",
+            "ok": "Beim Anblick der hochaufschießenden Flammen schlagen die Handwerker begeistert ein und übernehmen sofort die neue Führung.",
+            "ko": "Aus alter Gewohnheit schlägt ein Schmied den Kolben bis zum Anschlag durch, sodass eine Klappe gepolstert werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en20",
+      "m": "scene",
+      "title": "Höhenvermessung zur Geländeplanierung berichtigen: {a}",
+      "ladder": [
+        "Hofplatz des neuen Dorfbrunnens",
+        "Getreidehof des ländlichen Gemeindespeichers",
+        "Baugrund der Lehrhalle einer Provinzakademie",
+        "Altarplatz für Erd- und Getreidegötter der Kreisstadt",
+        "Neubaugrund der Haupthalle des amtlichen Gästehauses",
+        "Steinterrasse der königlichen Nachgeburtskammer",
+        "Prozessionsweg vor dem roten Ehrentor des Königsgrabes",
+        "Baugrund der Haupthalle Bongsudang im Nebenpalast Hwaseong",
+        "Königlicher Altarplatz am Pflugaltar Seonnongdan",
+        "Erweiterungsgrund der Ahnenkammern im Schrein Jongmyo"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Abtragen eines breiten Hangs für das Fundament weicht die nach Augenmaß gespannte Pflocklinie zwischen Ost- und Westende um mehr als drei Fuß in der Höhe ab. Mit Wasserrinnen-Nivelliergerät und Fluchtstäben samt Senklot muss die Bezugshöhe neu eingemessen werden.",
+        "opts": [
+          {
+            "t": "Lange wassergefüllte Holzrinnen und maßgeteilte Visierstäbe Abschnitt für Abschnitt aneinanderreihen, um die Waagerechte zu ziehen",
+            "stat": "int",
+            "ok": "Die von Ost und West gestarteten Messlinien treffen sich am Mittelpflock ohne die geringste Abweichung.",
+            "ko": "Wind kräuselt den Wasserspiegel in der offenen Rinne, sodass ein Windschutzdeckel aufgelegt und nochmals abgelesen werden muss."
+          },
+          {
+            "t": "In jeden Richtpflock saubere Maßstriche nach dem amtlichen Fußmaß schneiden und straffe Tuscheschnüre für die Steinmetze schnellen",
+            "stat": "cra",
+            "ok": "Dank der weithin sichtbaren Maßpflöcke schreiten Erdabtrag und Steinsetzung über die gesamte Fläche schnurgerade voran.",
+            "ko": "Eine zu weit gespannte Tuscheschnur hängt in der Mitte leicht durch und verlangt dichter gesetzte Zwischenpflöcke."
+          },
+          {
+            "t": "Die Erdarbeiter so leiten, dass oben abgetragene Erde ohne Umwege direkt zum Aufschütten der tieferen Seite dient",
+            "stat": "tac",
+            "ok": "Abtrag und Aufschüttung greifen unmittelbar am Platz ineinander und halbieren den Aufwand für die Planierung.",
+            "ko": "Der Stampftrupp auf der Aufschüttseite kommt dem raschen Antransport kaum nach, sodass eilends weitere Stampfer zugeteilt werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en21",
+      "m": "scene",
+      "title": "Schießschartenwinkel und Rauchabzüge anlegen: {a}",
+      "ladder": [
+        "Wachposten am Küstensignalfeuer",
+        "Überwachungsturm an der Flussfähre",
+        "Küstenbatterie des Flottenstützpunkts",
+        "Wehrturm an der nordwestlichen Geheimtür der Bergfestung",
+        "Küstengeschützstellung Chojijin auf Ganghwa",
+        "Südbatterie von Deokjinjin auf Ganghwa",
+        "Linker Geschützturm am Südtor von Namhansanseong",
+        "Nordöstlicher Hohlgeschützturm von Hwaseong",
+        "Nordwestlicher Hohlgeschützturm von Hwaseong",
+        "Geschützturm an der Signalfeuerstation am Namsan in Hanyang"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Probeschießen der Geschütze im Inneren zeigt sich, dass gerade geschnittene Scharten den Hang direkt unter der Mauer nicht erfassen und dichter Pulverdampf im Raum hängt, was das Nachladen hemmt. Trichterförmige Schartenneigung und Deckenlüftung müssen gemeinsam nachgebessert werden.",
+        "opts": [
+          {
+            "t": "Einen innen weiten und außen schmalen Trichterquerschnitt für steilen Tiefschuss anlegen und mit Deckenabzügen auf Durchzug abstimmen",
+            "stat": "int",
+            "ok": "Feindliche Pfeile prallen außen ab, der untere Hang liegt frei im Visier, und der Pulverdampf zieht augenblicklich durch die Decke ab.",
+            "ko": "Eine zu tief gesetzte Außenkante ließe Lampenschein nach außen dringen, weshalb eine flache Steinblende vorgesetzt wird."
+          },
+          {
+            "t": "Dicke Granitblöcke passgenau zu schrägen Keilsteinen behauen, um erschütterungsfeste Schrägscharten zu mauern",
+            "stat": "cra",
+            "ok": "Selbst unter dem Rückstoß schwerer Geschütze rührt sich keine einzige Fuge der glatten, festgekeilten Schrägscharte.",
+            "ko": "Ein Eckstein bricht beim Meißeln entlang der Maserung weg und muss mühsam aus einem neuen Block nachgehauen werden."
+          },
+          {
+            "t": "Pulverträgern und Ladern feste Plätze zuweisen, damit die Kanoniere auf den engen Zwischenleitern nicht zusammenstoßen",
+            "stat": "tac",
+            "ok": "Geordnete Plätze für Richtschützen und Lader lassen das Salvenfeuer selbst auf engstem Raum reibungslos rollen.",
+            "ko": "Ein im Durchgang abgestellter Löscheimer wird zur Stolperfalle, bis eine eigene Mauernische dafür ausgehauen ist."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en22",
+      "m": "scene",
+      "title": "Last einer abgesackten Säule abfangen: {a}",
+      "ladder": [
+        "Viereckiger Rastpavillon der Dorfältesten",
+        "Sechseckiger Dichter-Pavillon am Bachufer",
+        "Zweistöckige Versammlungshalle des Bergtempels",
+        "Hochboden des Pavillons Yeongnamnu in Miryang",
+        "Flusspavillon Chokseongnu in Jinju",
+        "Hauptbau des Pavillons Gwanghallu",
+        "Haupthalle des Pavillons Bubyeongnu",
+        "Felspavillon Jukseoru in Samcheok",
+        "Aussichtspavillon Banghwasuryujeong in Hwaseong",
+        "Zweistöckige Festhalle Gyeonghoeru im Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "{a} — An der Südecke des alten Bauwerks ist ein mächtiger Holzpfeiler durch Bodensenkung um einen halben Fingerbreit abgesackt, sodass Gebälk und Pfetten ächzen und Dachziegel abzurutschen drohen. Ohne das Dach abzutragen, muss die Traufe abgestützt und der Säulenfuß unterfüttert werden.",
+        "opts": [
+          {
+            "t": "Unter den Balken der vier Nachbarfelder Stützgerüste errichten und Gegenkeile behutsam eintreiben, um die Dachlast gleichmäßig anzuheben",
+            "stat": "int",
+            "ok": "Das einseitig drückende Dachgewicht verteilt sich rundum gleichmäßig, und verzogene Gittertüren wie Pfetten finden wieder in ihre Flucht.",
+            "ko": "Zu rasch geschlagene Keile auf einer Seite wölben die Nachbardielen leicht auf und müssen behutsam zurückgenommen werden."
+          },
+          {
+            "t": "Zwischen angehobenem Säulenfuß und Sockelstein eine maserungsgleiche, abgelagerte Zelkovenholzplatte fugenlos einpassen",
+            "stat": "cra",
+            "ok": "Das Einsatzstück fügt sich ein, als wäre es aus einem Stamm gewachsen, und gibt der Traufe ihren klaren Schwung zurück.",
+            "ko": "Etwas raue Schnittkanten am Einsatzholz werden vorsorglich zweimal mit Perillaöl und Lack gegen Feuchtigkeit versiegelt."
+          },
+          {
+            "t": "Vier dicke Hebelbalken gleichzeitig von allen Seiten niederdrücken, um die abgesackte Traufenecke in einem Zug anzuheben",
+            "stat": "str",
+            "ok": "Im Gleichklang mit kräftigen Männern hebt sich das wuchtige Dach sauber an und öffnet sofort den nötigen Spalt am Säulenfuß.",
+            "ko": "Unter der geballten Last drückt sich ein Stützklotz tief in die Erde, sodass breite Eisenplatten untergelegt werden müssen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en23",
+      "m": "scene",
+      "title": "Schwenkbaren Hafenkran am Kai errichten: {a}",
+      "ladder": [
+        "Kleine Fährlände eines Flussdorfes",
+        "Salzkahn-Anleger im Gezeitenpriel",
+        "Entladeplatz der Fischhändler von Ganggyeong",
+        "Steuerkornkai Gaheungchang in Chungju",
+        "Steuergetreidelände Heungwonchang in Wonju",
+        "Getreidehafen Seongdangchang in Iksan",
+        "Staatlicher Speicherkai Beopseongpo in Yeonggwang",
+        "Hauptstädtische Speicherlände Gyeongchang am Mapo-Ufer",
+        "Heeresproviantkai Gunjagam in Yongsan",
+        "Königlicher Versorgungskai Mallichang in Hanseong"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Löschen schwerer Kisten und Werksteine von den Schiffen rutschen Lastenträger mit Rückengestellen immer wieder auf den schmalen Laufplanken aus. Ein um die Mittelachse schwenkbarer Auslegerkran mit Flaschenzug soll die Fracht direkt vom Bordrand auf die Uferhöhe heben.",
+        "opts": [
+          {
+            "t": "Auslegerlänge und hinteres Steingegengewicht nach dem Hebelgesetz berechnen, damit der Drehmast unter Last niemals kippt",
+            "stat": "int",
+            "ok": "Selbst mit schwerer schwebender Fracht dreht sich der Mittelmast völlig ruhig und verdreifacht das Entladetempo.",
+            "ko": "Ein etwas zu lang gewählter Ausleger lässt den Mast unter Volllast leicht nachgeben, bis eine schräge Strebe ergänzt wird."
+          },
+          {
+            "t": "Den unteren Eisenzapfen und den oberen Holzkragen des Drehmastes glatt ausarbeiten, damit eine einzige Person den Kran schwenken kann",
+            "stat": "cra",
+            "ok": "Ein leichter Zug am Führungsseil genügt, um die schwebende Last exakt über den bereitstehenden Uferkarren zu drehen.",
+            "ko": "Bei kräftigem Flusswind dreht sich der Ausleger von selbst, sodass am Boden zusätzliche Haltepflöcke eingeschlagen werden."
+          },
+          {
+            "t": "Die um ihren Lohn bangenden Lastenträger überzeugen und sie zu Kranführern sowie Wagenmannschaften umschulen",
+            "stat": "cha",
+            "ok": "Die Aussicht auf höhere Einkünfte durch größere Frachtmengen ohne Rückenschäden gewinnt die Arbeiter sofort für den neuen Kran.",
+            "ko": "Anfangs misstraut eine Gruppe dem ungewohnten Gerät, bis ein gelungener Probehub alle Zweifel zerstreut."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en24",
+      "m": "scene",
+      "title": "Kalkmörtel-Dichtschicht im Wasserbecken stampfen: {a}",
+      "ladder": [
+        "Gemeinsames Sammelbecken der Brandrodungsbauern am Hang",
+        "Steinerner Trinkwasserbehälter einer Bergklause",
+        "Pferdetränke-Teich an der Pass-Poststation",
+        "Gipfel-Sammelbecken der Bergfestung Haengjusanseong",
+        "Mittlerer Heeresteich der Festung Geumjeongsanseong",
+        "Teich neben dem Nebenpalast von Namhansanseong",
+        "Staubecken vor dem Tempel Jungheungsa in Bukhansanseong",
+        "Militärteich vor dem Pavillon Hwayangnu in Hwaseong",
+        "Oberes Zulaufbecken am Teich Gwallamji im Changdeokgung",
+        "Wasserbecken am Hintergartenhügel Amisan im Gyeongbokgung"
+      ],
+      "scene": {
+        "setup": "{a} — Durch feine Felsspalten am Grund des ausgehobenen Beckens versickert das gestaute Wasser so rasch, dass bald wieder der nackte Boden trockenliegt. Dreiteiliger Kalkmörtel aus Branntkalk, Tonerde und Ulmenrindensaft muss schichtweise festgestampft und durch eine Kiesfilterkammer ergänzt werden.",
+        "opts": [
+          {
+            "t": "Das Mischverhältnis aus Branntkalk, Lehm und Feinsand genau abstimmen und am Zulauf ein Kohle-Sand-Filterbecken anlegen",
+            "stat": "int",
+            "ok": "Der steinhart abgebundene Boden lässt keinen Tropfen mehr entweichen, und das gefilterte Wasser schimmert spiegelklar.",
+            "ko": "Ein etwas hoher Sandanteil lässt die Oberfläche rau auftrocknen, sodass obenauf eine feine Kalkschlämme nachgezogen wird."
+          },
+          {
+            "t": "Die Kalkmörtelschicht mit Holzschlägeln lückenlos verdichten und die Oberfläche vor dem Trocknen mit der Kelle glänzend glätten",
+            "stat": "cra",
+            "ok": "Ohne den geringsten Trockenriss entsteht eine spiegelglatte Dichtsohle, die den vollen Wasserstand mühelos hält.",
+            "ko": "Eine stark besonnte Ecke trocknet rascher und zeigt feine Haarrisse, bis sie unter feuchten Strohmatten nachgeglättet wird."
+          },
+          {
+            "t": "Bei umliegenden Brennöfen und Kräuterhändlern hochwertigen Branntkalk sowie Ulmenrinde preiswert in großen Mengen beschaffen",
+            "stat": "biz",
+            "ok": "Reichlich zäher Pflanzenschleim steht bereit, um die gesamte weite Beckensohle dick und geschmeidig auszukleiden.",
+            "ko": "Einige feucht gewordene Kalksäcke geraten in die Lieferung und kosten auf der Baustelle zusätzliche Mühe beim Aussieben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "en25",
+      "m": "scene",
+      "title": "Zerlegezeichnungen und Bauablaufpläne verfassen: {a}",
+      "ladder": [
+        "Reparaturheft für ländliche Wassermühlen",
+        "Umbau-Bildband der steinernen Kreisbrücke",
+        "Bauchronik zur Schleusenerneuerung des Kreisamtes",
+        "Bauleitfaden für den Hafenkran am Kornspeicher",
+        "Konstruktionsmappe für Küstenbatterien des Flottenlagers",
+        "Instandsetzungsregister für Brustwehren der Bergfestung",
+        "Illustriertes Bauhandbuch zur Ausbaggerung des Cheonggyecheon",
+        "Dienstvorschrift des Schiffsbrückenamtes am Hangang",
+        "Maschinenhandbuch zum Festungsbau Hwaseong",
+        "Hofbauprotokoll der Behörde zum Wiederaufbau des Hauptpalastes"
+      ],
+      "scene": {
+        "setup": "{a} — Zum Abschluss eines großen Bauwerks sollen neue Maschinenmaße, Steinnormen und Arbeitseinteilungen schriftlich festgehalten werden, doch jeder Handwerksmeister rechnet in eigenen Maßstrichen. Einheitliche Fußmaße und anschauliche Zerlegebilder müssen alles zusammenführen, damit spätere Baumeister jedes Werk allein nach Zeichnung nachbauen können.",
+        "opts": [
+          {
+            "t": "Sämtliche Bauteillängen auf das amtliche Einheitsmaß umrechnen und Zerlegeansichten samt mechanischen Grundlagen Punkt für Punkt niederschreiben",
+            "stat": "int",
+            "ok": "Ein gestochen klares Lehrwerk entsteht, das Maße wie Wirkprinzipien auf einen Blick zeigt und künftigen Baumeistern als Vorbild dient.",
+            "ko": "Zwei Nebenmaße stammen noch aus dem Entwurf vor dem Umbau und müssen am fertigen Stück nachgemessen und berichtigt werden."
+          },
+          {
+            "t": "Mit feinem Tuschepinsel und Reißzeug die Querschnitte von Rollen und Zapfenverbindungen naturgetreu als Feinzeichnung ausführen",
+            "stat": "cra",
+            "ok": "Selbst leseunkundige Zimmerleute und Steinmetze erkennen an den lebendigen Tafeln sofort die genaue Passform jeder Fuge.",
+            "ko": "Ein verlaufener Tuschefleck verdirbt ein Blatt, sodass es beim Schein der Öllampe von Grund auf neu gezeichnet werden muss."
+          },
+          {
+            "t": "Verschlossene Obermeister aller Gewerke überzeugen, ihre wichtigsten Handgriffe bereitwillig für das Werk zu diktieren",
+            "stat": "cha",
+            "ok": "Das Versprechen, ihre Namen ehrenvoll am Buchanfang zu nennen, bewegt die Meister dazu, ihre bestgehüteten Kniffe preiszugeben.",
+            "ko": "Ein eigensinniger Altmeister schweigt beharrlich, sodass seine Handgriffe auf dem Werkplatz beobachtet und die Maße rückberechnet werden müssen."
+          }
+        ]
+      }
+    }
+  ]
+}

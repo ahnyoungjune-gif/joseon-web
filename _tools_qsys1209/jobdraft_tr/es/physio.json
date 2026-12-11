@@ -1,0 +1,1018 @@
+{
+  "job": "physio",
+  "name": "Fisiólogo",
+  "chapters": [
+    "Recadero del Aula de Vitalidad",
+    "Discípulo de Energía y Sangre",
+    "Aprendiz comarcal de régimen",
+    "Estudioso de cuatro biotipos",
+    "Guía de gimnasia respiratoria",
+    "Compilador de atlas de meridianos",
+    "Erudito provincial de régimen",
+    "Lector fisiólogo de Sungkyunkwan",
+    "Asesor vital de la Clínica Real",
+    "Gran maestro de régimen vital"
+  ],
+  "templates": [
+    {
+      "id": "ps01",
+      "m": "scene",
+      "title": "Identificación de las cuatro constituciones: {a}",
+      "ladder": [
+        "alumnos de la escuela del callejón",
+        "vecinas reunidas junto al pozo",
+        "barqueros del embarcadero fluvial",
+        "buhoneros de telas del mercado",
+        "mensajeros de la posta real",
+        "monjes ascetas del templo serrano",
+        "escribanos de sede provincial",
+        "eruditos del ala este de Sungkyunkwan",
+        "compiladores de Gyujanggak",
+        "ancianos nobles del clan Jongchinbu"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Al examinar complexión ósea y temperamento para dividirlos en Gran Yang, Gran Yin, Pequeño Yang y Pequeño Yin, la simple apariencia confunde los casos dudosos y exige criterios fisiológicos precisos.",
+        "opts": [
+          {
+            "t": "Medir la proporción entre tórax y cintura y cotejarla con la forma habitual de sudar",
+            "stat": "int",
+            "ok": "Las medidas del torso encajaron con el equilibrio de los órganos internos, separando con claridad los cuatro biotipos.",
+            "ko": "Confundir la corpulencia carnosa con el hueso ancho obligó a rehacer desde cero la tabla clasificatoria."
+          },
+          {
+            "t": "Guiar una charla serena para descubrir de modo natural si su carácter es vivo o pausado",
+            "stat": "spe",
+            "ok": "El tono de voz y la mirada revelaron la tendencia de su energía vital, despejando incluso los biotipos ambiguos.",
+            "ko": "Las preguntas rígidas pusieron en guardia a la gente y ocultaron su verdadero temperamento tras respuestas corteses."
+          },
+          {
+            "t": "Ofrecer té caliente y agua fresca por turnos para observar cuál asienta mejor el estómago",
+            "stat": "tac",
+            "ok": "El color del rostro y el alivio gástrico tras beber marcaron con nitidez la naturaleza fría o cálida de sus órganos.",
+            "ko": "No igualar antes si estaban en ayunas enturbió la comparación de las reacciones digestivas ante el agua."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps02",
+      "m": "scene",
+      "title": "Diseño de tabla dietética a medida: {a}",
+      "ladder": [
+        "viuda de la choza de paja",
+        "matrimonio obrero del molino",
+        "internos de la academia privada",
+        "vocales del santuario comarcal",
+        "soldados de defensa del fuerte",
+        "cuadrilla remera de barcazas",
+        "consejeros locales del juzgado",
+        "escribas de los Seis Ministerios",
+        "oficiales de tutoría del Príncipe",
+        "damas de la cocina real de palacio"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Vas a componer una pauta alimentaria cotidiana escogiendo cereales y verduras de estación acordes con su cuerpo; equilibrar alimentos frescos y cálidos según su temple interno evitará molestias digestivas.",
+        "opts": [
+          {
+            "t": "Sopesar el vigor de los cinco órganos para combinar cereales sin excesos de frío ni calor",
+            "stat": "int",
+            "ok": "El mijo, el arroz glutinoso y el alforfón armonizaron con cada constitución y dejaron los estómagos reconfortados.",
+            "ko": "Abusar de cereales de naturaleza fría provocó quejas inmediatas de enfriamiento en el bajo vientre."
+          },
+          {
+            "t": "Armar un menú económico con verduras de estación y pastas fermentadas fáciles de hallar",
+            "stat": "biz",
+            "ok": "Sin hierbas costosas, las verduras del mercado y las salsas caseras lograron un régimen espléndido que todos celebraron.",
+            "ko": "Anotar ingredientes raros y caros volvió impracticable la dieta y solo cosechó reproches."
+          },
+          {
+            "t": "Escuchar con cercanía sus gustos habituales y proponer sustituciones suaves paso a paso",
+            "stat": "cha",
+            "ok": "Respetar el paladar familiar cambiando guarniciones con suavidad permitió que la pauta arraigara en su rutina.",
+            "ko": "Exigir cortar de golpe sus platos favoritos hizo que volvieran enseguida a sus viejas costumbres de mesa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps03",
+      "m": "scene",
+      "title": "Trazado de mapas de meridianos: {a}",
+      "ladder": [
+        "cuaderno manuscrito del pabellón",
+        "rollo colgante del aula vecinal",
+        "cartilla de la botica rural",
+        "manual de vitalidad de la villa",
+        "álbum ilustrado de la academia",
+        "edición xilográfica provincial",
+        "compendio médico meridional",
+        "tratado ilustrado de Jeonju",
+        "impreso tipográfico de Imprenta Real",
+        "biombo policromado para el monarca"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: Estás dibujando los doce canales de energía vital y sangre junto con sus puntos principales; si falla la proporción ósea de frente, espalda o perfil, quien consulte la lámina errará el punto exacto.",
+        "opts": [
+          {
+            "t": "Variar el grosor del trazo de tinta con pigmentos bermellón y añil para distinguir flujos ascendentes y descendentes",
+            "stat": "cra",
+            "ok": "Los canales yin y yang se distinguen de un vistazo, logrando una lámina magistral que ningún principiante confunde.",
+            "ko": "La tinta fresca se corrió en los cruces y fundió dos canales vecinos en un solo manchón oscuro."
+          },
+          {
+            "t": "Cotejar la regla clásica de medidas óseas para espaciar con exactitud los puntos entre articulaciones",
+            "stat": "int",
+            "ok": "Quedó fijada una escala proporcional exacta que cualquiera puede medir en su cuerpo con sus propios nudillos.",
+            "ko": "Un desvío de cálculo en los tramos de brazos y piernas desplazó puntos clave hacia tendones equivocados."
+          },
+          {
+            "t": "Añadir en los márgenes versos breves y rítmicos fáciles de recitar de memoria",
+            "stat": "spe",
+            "ok": "Gracias a las rimas cadenciosas, cualquiera memoriza de corrido la compleja secuencia de los doce meridianos.",
+            "ko": "Cargar los versos con cultismos oscuros volvió las glosas mucho más arduas que el propio dibujo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps04",
+      "m": "scene",
+      "title": "Enseñanza de gimnasia matinal Daoyin: {a}",
+      "ladder": [
+        "ancianos de paseo por el barrio",
+        "hilanderas jóvenes del telar",
+        "artesanos laqueadores del taller",
+        "novicios del monasterio serrano",
+        "estibadores de fardos del puerto",
+        "ordenanzas de turno en la posta",
+        "copistas de pinceles capitalinos",
+        "eruditos de guardia en Hongmungwan",
+        "asistentes de turno del patio real",
+        "ministros veteranos del Giroso"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Te toca dirigir ejercicios Daoyin matutinos para soltar articulaciones rígidas y activar la energía vital y sangre; hay que ordenar bien la secuencia para que los cuerpos entumecidos no sufran tirones.",
+        "opts": [
+          {
+            "t": "Ponerse al frente y mostrar con porte firme la extensión completa de brazos y el giro de cintura",
+            "stat": "str",
+            "ok": "Tu postura impecable concentró las miradas y todos imitaron con rectitud hasta el ángulo de manos y pies.",
+            "ko": "Por exceso de entusiasmo mostraste flexiones demasiado profundas y los más rígidos desistieron sentándose en el suelo."
+          },
+          {
+            "t": "Marcar voces suaves al compás de la exhalación para que todos sigan el movimiento sin esfuerzo",
+            "stat": "cha",
+            "ok": "Al fundirse aliento y gesto con el conteo pausado, los hombros tensos cedieron entre sonrisas de alivio.",
+            "ko": "El ritmo desigual del conteo hizo que varios contuvieran el aire doblando el cuerpo a tirones."
+          },
+          {
+            "t": "Avanzar por etapas desde giros ligeros de muñecas y nuca hasta el estiramiento dorsal completo",
+            "stat": "tac",
+            "ok": "Calentar primero las articulaciones menores antes de estirar grandes músculos dejó a todos ligeros y sin calambres.",
+            "ko": "Alargar en exceso el calentamiento menor dejó sin practicar a fondo la apertura lumbar y de meridianos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps05",
+      "m": "scene",
+      "title": "Corrección de respiración del bajo vientre: {a}",
+      "ladder": [
+        "mozo endeble de la casa vecina",
+        "aspirante escolar a examen menor",
+        "joven herborista de la sierra",
+        "discípulos lectores del santuario",
+        "aprendices de arco del campo",
+        "centinelas del fuerte montañés",
+        "escribas de la Secretaría Real",
+        "lectores del aula académica real",
+        "oficiales montados de Adiestramiento",
+        "príncipes alumnos de Escuela del Clan"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Su respiración queda flotando en lo alto del pecho, de modo que al menor esfuerzo alzan los hombros y pierden fuelle; deben aprender a asentar la energía vital con calma bajo el ombligo.",
+        "opts": [
+          {
+            "t": "Posar la palma bajo el ombligo y acompañar juntos una inhalación honda y una retención serena",
+            "stat": "str",
+            "ok": "Al acompasar tu aliento firme a su lado, el pecho agitado bajó y brotó un calor denso en el bajo vientre.",
+            "ko": "Apurarlos a retener demasiado el aire solo les encendió el rostro y les dejó el pecho más oprimido."
+          },
+          {
+            "t": "Usar el símil de avivar brasas en el brasero para explicar la medida pareja entre inhalar y exhalar",
+            "stat": "spe",
+            "ok": "Al comprender que un fuelle brusco apaga la brasa, todos afinaron un aliento tan quieto que ni rozaba la nariz.",
+            "ko": "Concentrarte solo en la metáfora te impidió corregir a los que encorvaban la espalda sobre la esterilla."
+          },
+          {
+            "t": "Tomar las marcas de una varilla fina de incienso como guía visual para alargar la exhalación con suavidad",
+            "stat": "cra",
+            "ok": "Seguir la voluta serena de humo disipó la prisa y profundizó el aliento tramo a tramo en cada sesión.",
+            "ko": "El aire cerrado del cuarto se cargó de humo de incienso y la tos desbarató el ritmo respiratorio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps06",
+      "m": "scene",
+      "title": "Estudio del sueño según las estaciones: {a}",
+      "ladder": [
+        "hermanos labriegos de la cabaña",
+        "horneros del taller de tinajas",
+        "familia rozadora de la montaña",
+        "mercaderes de papel del mercado",
+        "salineros de las calderas costeras",
+        "alguaciles judiciales del juzgado",
+        "serenos de ronda en la capital",
+        "cronistas de la Oficina de Anales",
+        "contables del Tesoro Privado Real",
+        "damas de escolta de la Princesa"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: Comparas la hondura del descanso nocturno y el vigor matutino en cada cambio estacional para aclarar cómo resguarda el cuerpo su energía yang cuando crece la luz frente a las noches invernales.",
+        "opts": [
+          {
+            "t": "Cotejar en tablas el momento de acostarse y madrugar con la firmeza del pulso matinal y el brillo ocular",
+            "stat": "int",
+            "ok": "Obtuviste pruebas claras de que levantarse en armonía con la luz solar estacional preserva mejor la energía yang.",
+            "ko": "Omitir en el registro las cenas pesadas y la dureza de la faena previa impidió aislar el efecto puro del sueño."
+          },
+          {
+            "t": "Igualar la ausencia de corrientes y la altura de almohadas de alforfón antes de comparar el descanso",
+            "stat": "tac",
+            "ok": "Cortar el aire frío en la nuca con almohadas bajas redujo los giros y reveló la diferencia estacional neta.",
+            "ko": "El fuego dispar del suelo radiante ondol despertó a unos de calor y a otros de frío, arruinando el cotejo."
+          },
+          {
+            "t": "Recomendar antes de acostarse calentar los pies y despejar cavilaciones con una rutina serena",
+            "stat": "cha",
+            "ok": "Con el ánimo sosegado y sueños apacibles, los participantes llenaron con esmero cada registro matutino.",
+            "ko": "Varios hallaron engorroso el ritual vespertino, saltaron anotaciones y dejaron abundantes casillas vacías."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps07",
+      "m": "scene",
+      "title": "Registro de hábitos de mesa longevos: {a}",
+      "ladder": [
+        "abuela octogenaria del barrio bajo",
+        "ermitaño canoso del pie del monte",
+        "matrimonio anciano de aldea fluvial",
+        "ancianos vigorosos del valle Cheonghak",
+        "maestros ancianos de té en Jirisan",
+        "pescadores longevos del puerto austral",
+        "ancianos nonagenarios de Danyang",
+        "aldeanos centenarios de costa Tamna",
+        "sabios venerables de provincias del sur",
+        "ministros eméritos retirados de corte"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: Anotas al detalle sus raciones cotidianas y variedad de guarniciones para hallar la clave de una vejez vigorosa sin tónicos caros, escondida en las costumbres sencillas de su mesa.",
+        "opts": [
+          {
+            "t": "Compartir su mesa codo con codo y preguntar con afecto en qué orden toman el caldo y las verduras",
+            "stat": "cha",
+            "ok": "Soltar la cuchara con el estómago a ocho décimas y priorizar verduras escaldadas brillaron como claves vivas de longevidad.",
+            "ko": "Por agasajar al visitante sirvieron un banquete graso e inusual que ocultó por completo su comida cotidiana."
+          },
+          {
+            "t": "Explicar según los cinco órganos la combinación de pastas fermentadas añejas y cereales integrales de estación",
+            "stat": "int",
+            "ok": "Sistematizaste cómo la pasta de soja curada y los brotes silvestres blindan bazo y estómago sosteniendo la sangre senil.",
+            "ko": "Encajar los datos a la fuerza en teorías librescas pasó por alto las diferencias locales de agua y clima."
+          },
+          {
+            "t": "Pesar con rigor las tres comidas cotidianas en medidas de grano para fijar un estándar de sobriedad",
+            "stat": "biz",
+            "ok": "Quedó lista una tabla de raciones por edad y actividad que servirá de pauta valiosa en los manuales de salud.",
+            "ko": "Medir cada cuenco con rasero frío incomodó a los mayores, que perdieron la confianza y cerraron la boca."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps08",
+      "m": "scene",
+      "title": "Medición del pulso tras carrera intensa: {a}",
+      "ladder": [
+        "joven leñador de fuera del portal",
+        "muchachos recaderos de la feria",
+        "carreteros de carga del embarcadero",
+        "batidores ágiles de cetrería",
+        "correos pedestres de senda serrana",
+        "remeros navales del campamento",
+        "aspirantes marciales a prueba previa",
+        "infantes de Guardia de Guarnición",
+        "jinetes escoltas de Caballería Real",
+        "capitanes selectos de Guardia Interna"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Mides cuánto se disparan y cuán pronto se asientan el jadeo y el pulso de la muñeca justo tras correr, buscando tasar con cifras la recuperación entre corazones vigorosos y débiles.",
+        "opts": [
+          {
+            "t": "Contar sin perder un latido las pulsaciones frente al goteo regular del reloj de agua",
+            "stat": "cra",
+            "ok": "El intervalo constante de gotas trazó una curva nítida donde los cuerpos entrenados recuperan un pulso sereno.",
+            "ko": "El jadeo brusco sacudió las muñecas apoyadas e hizo perder la cuenta en pleno pico de latidos."
+          },
+          {
+            "t": "Hacerlos correr idéntica distancia y sentarlos juntos a la sombra para comparar el orden en que calma el aliento",
+            "stat": "tac",
+            "ok": "Bajo condiciones idénticas destacaron de inmediato los cuerpos corpulentos por fuera pero lentos al recobrar el aire.",
+            "ko": "La rivalidad encendió una carrera a todo gas y desniveló por completo la intensidad del esfuerzo."
+          },
+          {
+            "t": "Cruzar la cantidad de sudor en frente y espalda con la fuerza del pulso para clasificar su vigor",
+            "stat": "int",
+            "ok": "Separaste con nitidez el sudor frío con pulso disperso por flaqueza frente al sudor franco que deja frescura vital.",
+            "ko": "Tomar las muestras en un sitio ventoso secó al vuelo el sudor e impidió reflejar la transpiración real."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps09",
+      "m": "scene",
+      "title": "Detección de alimentos incompatibles: {a}",
+      "ladder": [
+        "mesa de sopa en taberna rural",
+        "banquete nupcial serrano de tofu",
+        "mesa natalicia del magistrado",
+        "cocina comunal del monasterio",
+        "rancho militar del campamento",
+        "mesa de huéspedes del gremio",
+        "comedor escolar de Sungkyunkwan",
+        "banquete diplomático de Ritos",
+        "cocina dietética de Clínica Real",
+        "mesa regia de banquete palaciego"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: Investigas entre sus platos qué combinaciones sabrosas dañan a comensales de vientre frío o exceso de calor, buscando destapar mezclas que merman en secreto la energía de los órganos.",
+        "opts": [
+          {
+            "t": "Cotejar la naturaleza fría, caliente, tibia o fresca de cada ingrediente para señalar parejas opuestas",
+            "stat": "int",
+            "ok": "Explicar cómo chocan carnes grasas con frutas frías dando cólicos culminó en una tabla clarísima de incompatibilidades.",
+            "ko": "Confiar sin filtro en viejos rumores populares metió por error combinaciones inocuas de verduras en la lista prohibida."
+          },
+          {
+            "t": "Explicar con tacto a los cocineros por qué ciertos biotipos sufren indigestión y proponer especias correctoras",
+            "stat": "spe",
+            "ok": "Mostrar cómo una pizca de jengibre o canela templa platos fríos despertó la admiración de toda la cocina.",
+            "ko": "Tu tono sonó a reproche contra recetas tradicionales y levantó el rechazo frontal de los cocineros veteranos."
+          },
+          {
+            "t": "Retirar uno por uno los platos sospechosos en comensales de digestión lenta para comprobar el alivio",
+            "stat": "tac",
+            "ok": "En cuanto quitaste la guarnición fría culpable cesó el dolor abdominal tras comer, probando el choque en la práctica.",
+            "ko": "Cambiar varias guarniciones a la vez impidió saber cuál de todas causaba realmente el malestar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps10",
+      "m": "scene",
+      "title": "Cotejo de saburra lingual y brillo ocular: {a}",
+      "ladder": [
+        "viajeros al portal de la botica",
+        "lectores de clásicos del aula",
+        "carboneros de hornos del monte",
+        "pescaderos de lonja portuaria",
+        "celadores de cárcel comarcal",
+        "alfareros del horno cerámico real",
+        "calculistas de Hacienda Real",
+        "músicos de Oficina de Música",
+        "intérpretes de Oficina de Lenguas",
+        "lectores regios de audiencia real"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Examinas el color de la capa lingual y la limpidez de las pupilas para clasificar el vigor de los cinco órganos, reuniendo muestras de cómo asoman el calor húmedo y la sequedad interna.",
+        "opts": [
+          {
+            "t": "Emparejar el grosor de la saburra blanca o amarilla con las venillas oculares para tasar bazo e hígado",
+            "stat": "int",
+            "ok": "Vincular la punta lingual rojiza y el ojo inyectado con fuego cardíaco y calor hepático fijó nueve tipos claros.",
+            "ko": "Confundir el rastro de un té oscuro recién bebido con saburra amarilla obligó a descartar parte de las notas."
+          },
+          {
+            "t": "Reproducir a plena luz solar los matices sutiles en un álbum policromado de trazo fino",
+            "stat": "cra",
+            "ok": "Las diferencias delicadas entre blanco ceniza y rosa vivo quedaron plasmadas en una guía visual de gran valor.",
+            "ko": "Fallar en la aguada del pigmento tiñó incluso las lenguas sanas de un morado oscuro y enfermizo."
+          },
+          {
+            "t": "Tranquilizar con trato afable a quienes sienten reparo al abrir la boca y sostener la mirada",
+            "stat": "cha",
+            "ok": "Tu sonrisa cordial y palabras amables soltaron la tensión, logrando muestras abundantes de jóvenes y ancianos.",
+            "ko": "Mirar rostros de cerca con gesto serio incomodó a personas celosas de su decoro, que se marcharon molestas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps11",
+      "m": "scene",
+      "title": "Medición invernal de calor en manos y pies: {a}",
+      "ladder": [
+        "lavanderas del arroyo helado",
+        "leñadores invernales de la sierra",
+        "pescadores fluviales sobre hielo",
+        "caminantes de taberna del puerto",
+        "cortadores de hielo del almacén este",
+        "centinelas de frontera norteña",
+        "correos provinciales de Hamgyeong",
+        "capitanes fronterizos de Pyeongan",
+        "séquito de embajada del solsticio",
+        "guardias de ronda nívea en palacio"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Pruebas con qué rapidez recobran calor las puntas de manos y pies bajo frío cortante, buscando distinguir constituciones cuya energía yang llega al extremo frente a las que se repliegan.",
+        "opts": [
+          {
+            "t": "Tras exponerlos al viento frío, sentarlos en sala caldeada ondol y observar el retorno del rubor hasta las uñas",
+            "stat": "tac",
+            "ok": "La medición directa captó diferencias netas en rapidez y orden de calentamiento entre biotipos Pequeño Yin y Gran Yin.",
+            "ko": "No impedir que acercaran manos heladas directo al brasero arruinó la observación natural del retorno sanguíneo."
+          },
+          {
+            "t": "Sistematizar la relación directa entre la tibieza habitual del bajo vientre y la frialdad profunda de extremidades",
+            "stat": "int",
+            "ok": "Demostraste con claridad que un fuego firme en el centro abdominal impulsa el calor vital hasta dedos y talones.",
+            "ko": "Pasar por alto el distinto grosor de pellizas y calzado dejó fisuras en la comparación térmica."
+          },
+          {
+            "t": "Poner en sus palmas papel hanji con fina capa de cera de abeja para medir el calor según la huella fundida",
+            "stat": "cra",
+            "ok": "El cerco traslúcido de cera fundida exhibió a simple vista el calor palmar como una escala indiscutible.",
+            "ko": "Dar una capa demasiado gruesa de cera casi no dejó marca ni en manos tibias y obligó a repetir la prueba."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps12",
+      "m": "scene",
+      "title": "Comparación del sudor en plena canícula: {a}",
+      "ladder": [
+        "escardadores de lindes arroceras",
+        "herreros de fuelle en la fragua",
+        "fogoneros de hornos de tejas",
+        "cocineros de fideos del mercado",
+        "martilladores de latón del taller",
+        "mineros de galerías subterráneas",
+        "fundidores de Casa de la Moneda",
+        "artificieros de pólvora de Armería",
+        "alfareros reales de hornos Bunwon",
+        "cuidadores de invernadero real"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Comparas cómo brota el sudor estival en frente, pecho y espalda bajo el bochorno canicular, separando a quienes quedan ligeros tras sudar de quienes caen agotados por pérdida de energía.",
+        "opts": [
+          {
+            "t": "Cruzar las zonas donde perla el sudor con la sed de agua fría para separar calor interno y flaqueza vital",
+            "stat": "int",
+            "ok": "Clasificaste con precisión el biotipo que suda solo en nariz y pecho frente al que transpira parejo por todo el cuerpo.",
+            "ko": "Comparar volumen de sudor olvidando el distinto calor de cada puesto de trabajo mezcló los biotipos."
+          },
+          {
+            "t": "Preparar abundantes jarras de infusión de esquisandra y ophiopogon para cotejar el vigor tras reponer fluidos",
+            "stat": "biz",
+            "ok": "Servir bebida fresca restauradora calmó la sed, estabilizó el pulso en las tablas y ganó vítores de los obreros.",
+            "ko": "Las jarras preparadas se agotaron pronto bajo el bochorno y quedaron en blanco las columnas vespertinas."
+          },
+          {
+            "t": "Anotar al secar el sudor a la sombra la diferencia de escalofríos con abanico rápido o aire quieto",
+            "stat": "tac",
+            "ok": "Confirmaste la regla vital de que abanicarse brusco con poros abiertos enfría la piel y encierra el calor interno.",
+            "ko": "Los obreros sofocados se echaron encima cubos de agua helada del pozo, frustrando el ensayo a la sombra."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps13",
+      "m": "scene",
+      "title": "Comparación de caudal vocal y alcance de aliento: {a}",
+      "ladder": [
+        "escolares recitadores de cartilla",
+        "vendedores de melcocha con tijeras",
+        "barqueros cantores de salomas",
+        "cantores errantes de pansori",
+        "monjes de cántico matinal serrano",
+        "guardias voceadores del portón",
+        "instructores de mando militar",
+        "maestros rituales del templo Jongmyo",
+        "cantores cortesanos de Música Real",
+        "heraldos de audiencia matinal regia"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Cotejas la resonancia de la voz y la capacidad de sostener un sonido limpio en una sola toma de aire para aclarar cómo se enlazan energía pulmonar, empuje abdominal y claridad vocal.",
+        "opts": [
+          {
+            "t": "Hacerlos soplar por cañas de bambú en cuencos de agua levantando burbujas parejas para medir la exhalación",
+            "stat": "cra",
+            "ok": "El hilo continuo de burbujas distinguió en el acto el sostén pulmonar firme de quienes solo fuerzan la garganta.",
+            "ko": "El calibre desigual de las cañas talladas impidió comparar en igualdad la fuerza del aire soplado."
+          },
+          {
+            "t": "Analizar la amplitud torácica y el sostén muscular del vientre en quienes proyectan voz clara sin enronquecer",
+            "stat": "int",
+            "ok": "Fundaste la doctrina vocal de que el sonido impulsado desde el bajo vientre al paladar protege las cuerdas vocales.",
+            "ko": "Fijarte solo en el timbre innato de garganta te hizo pasar por alto el apoyo clave de costados y abdomen."
+          },
+          {
+            "t": "Dar ejemplo recitando de un solo aliento un pasaje extenso para mostrar cómo afirmar el abdomen",
+            "stat": "str",
+            "ok": "Tu recitación potente y fluida animó a los participantes a desplegar sin reservas su máxima voz y aliento.",
+            "ko": "Forzar una nota demasiado aguda te cerró tu propia garganta y dejó la demostración en un trance incómodo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps14",
+      "m": "scene",
+      "title": "Examen de postura sedente y eje dorsal: {a}",
+      "ladder": [
+        "anciano trenzador de sandalias",
+        "costureras del taller de aguja",
+        "copistas confucianos comarcales",
+        "archiveros de legajos del juzgado",
+        "artesanos de nácar en banco bajo",
+        "monjes copistas de sutras dorados",
+        "aprendices de Oficina de Pintura",
+        "escribas diplomáticos de Seungmunwon",
+        "compiladores de Oficina de Anales",
+        "editores regios de Gyujanggak"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Observas su postura sentada habitual para localizar dónde se encorva el espinazo y se anudan los hombros, averiguando cómo la altura del pupitre y las rodillas frenan el canal gobernador.",
+        "opts": [
+          {
+            "t": "Palpar con las yemas vértebra por vértebra desde la nuca al coxis para cartografiar los nudos de bloqueo",
+            "stat": "int",
+            "ok": "Descubriste una ley constante que une el ángulo de inclinar el cuello con la tensión en puntos cervicales y dorsales.",
+            "ko": "Palpar por encima de ropas gruesas impidió detectar desviaciones finas en los nudos medios del espinazo."
+          },
+          {
+            "t": "Probar distintas alturas de pupitre y grosores de cojín para medir el ángulo en que la espalda se yergue sola",
+            "stat": "cra",
+            "ok": "Hallaste la medida ideal donde un cojín algo alzado atrás y un pupitre a buena vista abren el flujo dorsal.",
+            "ko": "El soporte recién ajustado cojeaba al escribir y los copistas molestos volvieron a sus mesas originales."
+          },
+          {
+            "t": "Enseñar con amabilidad un estiramiento breve juntando omóplatos en pausas del trabajo",
+            "stat": "cha",
+            "ok": "Al poder hacerse sin dejar la esterilla, todos lo imitaron gustosos celebrando el alivio inmediato de espalda.",
+            "ko": "Aconsejar levantarse a cada paso en plena entrega urgente solo te ganó miradas de fastidio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps15",
+      "m": "scene",
+      "title": "Registro de lúnulas ungueales y color palmar: {a}",
+      "ladder": [
+        "niños juguetones de la calleja",
+        "cargadores de grano del molino",
+        "aldeanas secadoras de hierbas",
+        "pescadores remendadores de redes",
+        "corredores de arroz de la feria",
+        "mozos de cuadra de la posta",
+        "carpinteros de obras del juzgado",
+        "internos del ala oeste de Sungkyunkwan",
+        "eunucos de turno del servicio real",
+        "genealogistas reales de Jongbusi"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Anotas con esmero las medias lunas blancas en la raíz de las diez uñas y el rubor de las palmas para estudiar qué señales periféricas deja la abundancia de sangre hepática y energía vital.",
+        "opts": [
+          {
+            "t": "Calcar con pincel fino el tamaño de las lúnulas y estrías verticales junto con su resistencia cotidiana",
+            "stat": "cra",
+            "ok": "Completaste un álbum detallado probando que las lúnulas nítidas del pulgar al meñique van unidas a firmeza ante el frío.",
+            "ko": "Dibujar uñas sin limpiar restos de tierra o tinta mezcló las estrías reales con simples manchas de labor."
+          },
+          {
+            "t": "Presionar y soltar la palma de la mano para tasar la circulación según la rapidez con que vuelve el color",
+            "stat": "int",
+            "ok": "Demostraste que el retorno rosado instantáneo sobre la huella blanca guarda proporción exacta con el vigor del pulso.",
+            "ko": "Apretar con fuerza desigual en cada mano volvió irregular la comparación del retorno sanguíneo."
+          },
+          {
+            "t": "Acertar por el solo matiz de sus dedos si duermen y comen parejo para despertar el entusiasmo del grupo",
+            "stat": "spe",
+            "ok": "Tus aciertos asombrosos hicieron que todos tendieran las manos en fila, llenando de muestras el cuaderno entero.",
+            "ko": "Creyendo que leías la buenaventura en las líneas de la mano, el gentío pidió presagios y atrasó las notas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps16",
+      "m": "scene",
+      "title": "Comparación digestiva según masticación: {a}",
+      "ladder": [
+        "viajeros apurados de venta serrana",
+        "plantadores en merienda campestre",
+        "escolares en almuerzo vecinal",
+        "buhoneros del puesto de sopa",
+        "monjes en comida formal de cuencos",
+        "soldados en relevo de rancho",
+        "escribas de obras en almuerzo",
+        "oficiales de guardia en desayuno",
+        "licenciados cenando en Sungkyunkwan",
+        "ministros asistentes a almuerzo real"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Haces variar las masticaciones por cada cucharada de arroz para comparar la pesadez bajo la boca del estómago, verificando cuánto suaviza la saliva vital la digestión del grano.",
+        "opts": [
+          {
+            "t": "Dividir entre quienes mastican más de treinta veces y quienes tragan rápido para anotar modorra y eructos",
+            "stat": "tac",
+            "ok": "En el grupo de masticación pausada cayeron de forma notable la hinchazón de vientre y el sopor tras comer.",
+            "ko": "No controlar la costumbre de sorber arroz deshecho en caldo desdibujó la frontera entre ambos grupos."
+          },
+          {
+            "t": "Ordenar con lógica el principio de que la saliva vital mezclada con el cereal alivia la carga de bazo y estómago",
+            "stat": "int",
+            "ok": "Fundamentaste con claridad la eficacia de los preceptos clásicos que mandan envolver bien cada bocado en saliva.",
+            "ko": "Omitir que el picante y la sal de las guarniciones alteran la salivación dejó un hueco en tu explicación."
+          },
+          {
+            "t": "Guiar con calma a quienes comen deprisa para que posen la cuchara y saboreen el dulzor natural del arroz",
+            "stat": "cha",
+            "ok": "Soltar la cuchara entre bocados concentrándose en el sabor trajo saciedad honda con poca ración y causó asombro.",
+            "ko": "Hacerlos contar números en la mesa espantó el gusto de la comida y solo levantó murmullos de queja."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps17",
+      "m": "scene",
+      "title": "Examen de vaivenes emocionales y rubor facial: {a}",
+      "ladder": [
+        "rivales ante tablero de janggi",
+        "mercaderes regateando en la plaza",
+        "alumnos de academia en disputa",
+        "aspirantes abatidos tras suspender",
+        "marineros vueltos de temporal",
+        "guardas ante auditoría de grano",
+        "escribas ante rumor de inspector",
+        "censores en pugna de acusaciones",
+        "examinandos orales ante palacio",
+        "eruditos debatiendo ante el trono"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Observas el calor que sube a mejillas y lóbulos junto al cambio del aliento cuando agitan ira, pesar o júbilo, reuniendo pruebas vivas de cómo las siete emociones mueven hígado y corazón.",
+        "opts": [
+          {
+            "t": "Explicar el latido grueso del cuello en plena exaltación según el ascenso y nudo de los cinco órganos",
+            "stat": "int",
+            "ok": "Clasificaste con nitidez cómo la ira sube encendiendo orejas mientras la congoja anuda el pecho en suspiros.",
+            "ko": "No distinguir el bochorno del brasero interior frente al rubor emocional embrolló las notas del cuaderno."
+          },
+          {
+            "t": "Serenar los ánimos con té aromático y charla apacible observando cómo el aliento vuelve a su cauce",
+            "stat": "cha",
+            "ok": "El aroma suave del té y una palabra templada enfriaron las sienes rojas, probando el poder de templar las emociones.",
+            "ko": "Dar consejos bruscos a quien seguía herido avivó su enojo y echó a perder toda la observación."
+          },
+          {
+            "t": "Anotar por fases el semblante justo tras una disputa viva y tras reposar en calma para medir su recuperación",
+            "stat": "tac",
+            "ok": "Captaste que en biotipos Yang el calor sube y cede rápido, mientras que en Gran Yin persiste tenazmente.",
+            "ko": "Llegar a mirar los rostros cuando la agitación ya se había enfriado te hizo perder el pico del cambio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps18",
+      "m": "scene",
+      "title": "Ensayo circulatorio de baño tibio de pies: {a}",
+      "ladder": [
+        "lavanderas tras colada en agua fría",
+        "buhoneros llegados por senda nívea",
+        "letrados de vista cansada nocturna",
+        "ayudantes de fuelle cansados de pie",
+        "herboristas de vuelta de la cumbre",
+        "mozos fluviales de sacos fiscales",
+        "escribanos comarcales de vela",
+        "oficiales de ronda de Hanseong",
+        "lectores nocturnos de Hongmungwan",
+        "eruditos ancianos del Giroso"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Les haces sumergir los pies en agua tibia para comprobar cómo desciende el calor agolpado en la cabeza, verificando el principio vital de pies cálidos y mente fresca.",
+        "opts": [
+          {
+            "t": "Dividir entre tinas hasta el tobillo y tinas hasta la pantorrilla para comparar el sudor leve en la frente",
+            "stat": "tac",
+            "ok": "Hallaste el nivel óptimo demostrando que calentar sobre el punto Sanyinjiao despeja mucho antes la pesadez craneal.",
+            "ko": "Calentar el agua en exceso enrojeció los pies y aceleró palpitaciones en el pecho, obligando a cortar la prueba."
+          },
+          {
+            "t": "Ajustar tinas gruesas de cedro sobre brasas suaves para que el agua conserve tibieza uniforme",
+            "stat": "cra",
+            "ok": "El calor parejo sostenido de principio a fin permitió medir limpio el ascenso térmico desde plantas a espalda.",
+            "ko": "El agua caliente se filtró por rendijas de la madera mojando el suelo mientras el baño quedaba tibio."
+          },
+          {
+            "t": "Esquematizar la ruta del meridiano renal desde el punto Yongquan plantar haciendo bajar el calor flotante",
+            "stat": "int",
+            "ok": "Dejaste láminas claras para cualquiera sobre cómo entibiar la raíz del pie atrae hacia abajo el fuego superior.",
+            "ko": "Absorto en redactar la teoría descuidaste abrigar los pies tras secarlos y el aire frío arruinó el cierre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps19",
+      "m": "scene",
+      "title": "Medición del arco de flexión articular: {a}",
+      "ladder": [
+        "niños pateando volante en el patio",
+        "luchadores jóvenes de arena",
+        "labradores maduros de secano",
+        "maestros carpinteros cincuentones",
+        "cazadores serranos sexagenarios",
+        "ancianos septuagenarios del quiosco",
+        "arqueros curtidos de la cancha",
+        "generales retirados de Academia",
+        "doctores decanos de Sungkyunkwan",
+        "mayores ancianos del clan Jongchinbu"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Mides con regla cuánto doblan y estiran hombros, cintura y rodillas cotejándolo con la edad para aclarar qué articulaciones se endurecen primero al mermar los fluidos de tendones.",
+        "opts": [
+          {
+            "t": "Aplicar escuadras graduadas de bambú y plomada para anotar con exactitud flexión lumbar y alzada de brazos",
+            "stat": "cra",
+            "ok": "Completaste tablas medias por franja de edad creando un baremo claro para saber si tendones y huesos siguen jóvenes.",
+            "ko": "No advertir que doblaban levemente las rodillas al inclinar el tronco falseó las cifras de flexibilidad."
+          },
+          {
+            "t": "Mostrar sin forzar cómo enlazar ambas manos tras la espalda para observar asimetrías entre izquierda y derecha",
+            "stat": "str",
+            "ok": "Detectaste el rasgo notable de que el hombro del brazo diestro dominante se endurece antes que el opuesto.",
+            "ko": "Por afán excesivo hiciste tirar de las manos a la fuerza y un tendón del hombro sufrió un tirón doloroso."
+          },
+          {
+            "t": "Comparar la soltura articular entre oficios de movimiento variado y labores fijas en una sola postura",
+            "stat": "int",
+            "ok": "Estableciste la base clave de que la variedad cotidiana de movimiento pesa más que la edad en la flexibilidad.",
+            "ko": "Mezclar mediciones tomadas con el entumecimiento fresco matinal y a pleno sol enturbió la comparación."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps20",
+      "m": "scene",
+      "title": "Recuperación de lucidez tras guardia nocturna: {a}",
+      "ladder": [
+        "jóvenes letrados ante examen real",
+        "contables nocturnos de posada ferial",
+        "portadores en velatorio fúnebre",
+        "soldados de almenara de señales",
+        "copistas nocturnos del juzgado",
+        "vigías de atalaya del cuartel",
+        "astrónomos del Observatorio Real",
+        "secretarios de vela de Seungjeongwon",
+        "redactores nocturnos de Yemungwan",
+        "comandantes de guardia palaciega"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Observas cuánto reviven la mirada turbia y las manos torpes tras velar sin dormir gracias a un breve descanso meridional, buscando probar su efecto reparador sobre el ánimo.",
+        "opts": [
+          {
+            "t": "Comparar en una prueba de hallar erratas a quienes cierran los ojos al mediodía frente a quienes aguantan con té",
+            "stat": "tac",
+            "ok": "Probaste con rotundidad que una breve pausa meridional casi duplica la rapidez y puntería al revisar textos.",
+            "ko": "Dejar que el descanso ligero pasara a sueño pesado los dejó al despertar aún más aturdidos que antes."
+          },
+          {
+            "t": "Registrar cómo la sangre cardíaca y energía hepática gastadas bajo el candil se reponen en el cruce meridional",
+            "stat": "int",
+            "ok": "Sistematizaste las reglas del cuidado vital mostrando que la quietud en medianoche y mediodía desata nudos internos.",
+            "ko": "No igualar los tentempiés nocturnos ni el brillo de lámparas desniveló la fatiga inicial entre sujetos."
+          },
+          {
+            "t": "Enseñar digitopresión suave alrededor de cejas y sienes para despejar por sí mismos la fatiga ocular",
+            "stat": "cha",
+            "ok": "Masajear los puntos Cuanzhu y Taiyang despejó en el acto la vista borrosa y los guardias aprendieron la técnica con avidez.",
+            "ko": "Pasar por alto que algunos frotaron párpados con dedos manchados de tinta dejó varios ojos irritados y rojos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps21",
+      "m": "scene",
+      "title": "Clasificación de tersura cutánea y poros: {a}",
+      "ladder": [
+        "mozos chapoteando en el arroyo",
+        "tejedoras de cáñamo de aldea baja",
+        "montañeses salidos del horno carbonero",
+        "galanes asiduos a sedas de Hanyang",
+        "jóvenes isleños criados al viento marino",
+        "alfareros de porcelana de Gwangju",
+        "artistas cortesanas provinciales",
+        "inspectores censores de Saheonbu",
+        "costureras del Guardarropa Real",
+        "damas asistentes de Corte Interna"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Separas pieles ásperas y secas frente a cutis suaves y húmedos para armar perfiles de biotipo, ordenando la diferencia vital entre poros cerrados de poco sudor y poros abiertos.",
+        "opts": [
+          {
+            "t": "Clasificar la tendencia a agrietarse con el viento estacional según el dominio pulmonar sobre piel y vello",
+            "stat": "int",
+            "ok": "Fijaste un criterio claro que une la densidad de los poros con la fuerza defensiva frente al viento externo.",
+            "ko": "No detectar quiénes usaban aceite de camelia o polvos cosméticos llevó a juzgar mal la sequedad natural."
+          },
+          {
+            "t": "Aplicar tiras de papel aceitado fino y papel hanji seco en la cara interna del antebrazo para medir la humedad",
+            "stat": "cra",
+            "ok": "Cutis que a simple vista parecían iguales se separaron nítidamente por sus cercos en papel como prueba firme.",
+            "ko": "Medir solo el dorso de la mano curtido por la intemperie distorsionó el estado real de los poros corporales."
+          },
+          {
+            "t": "Explicar con claridad cómo ajustar tibieza del baño y roce de toalla según la naturaleza de cada piel",
+            "stat": "spe",
+            "ok": "Todos asintieron al entender que la piel seca pide agua tibia que cuide fluidos y la húmeda abrir paso al sudor.",
+            "ko": "Abusar de jerga médica enrevesada hizo que pocos recordaran al final los consejos prácticos de baño."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps22",
+      "m": "scene",
+      "title": "Verificación del paseo suave tras comer: {a}",
+      "ladder": [
+        "amo anciano tras almorzar en salón",
+        "letrados tras comer en academia",
+        "mercaderes alojados en posada",
+        "vocales tras almuerzo en Hyangcheong",
+        "monjes ancianos saliendo del refectorio",
+        "magistrados tras comer en su salón",
+        "alumnos de Myeongnyundang en Sungkyunkwan",
+        "parientes reales tras festín en Donnyeongbu",
+        "consejeros tras almuerzo de Estado",
+        "chambelanes tras mesa de corte interna"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Comparas la modorra digestiva cuando se recuestan nada más comer frente a cuando dan cien pasos lentos por el patio, comprobando si el paseo suave ayuda al descenso gástrico.",
+        "opts": [
+          {
+            "t": "Dividir el paso en tres ritmos para hallar la zancada suave que asienta el vientre sin punzadas en el costado",
+            "stat": "tac",
+            "ok": "Fijaste la pauta de que solo pasear sin prisa y con manos a la espalda hace descender en paz la energía gástrica.",
+            "ko": "Hacerlos marchar a paso vivo recién comidos provocó flato en el costado y recaídas de pesadez estomacal."
+          },
+          {
+            "t": "Mostrar juntos cómo caminar frotando con palma tibia alrededor del ombligo en sentido suave y circular",
+            "stat": "cha",
+            "ok": "Acariciar el vientre tibio dando vueltas al patio soltó eructos francos, despejó la mente y se adoptó como rutina.",
+            "ko": "Hacerlos apretar con demasiada fuerza el abdomen lleno al andar desató quejas inmediatas de náuseas."
+          },
+          {
+            "t": "Redactar la patología visceral explicando por qué tumbarse recién comido empuja hacia arriba el aire gástrico",
+            "stat": "int",
+            "ok": "Respaldaste con lúcida teoría de flujo orgánico el viejo adagio que elogia cien pasos lentos tras la mesa.",
+            "ko": "Olvidar la excepción de ancianos muy débiles que sí precisan recostarse erguidos atrajo réplicas agudas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps23",
+      "m": "scene",
+      "title": "Comparación de capacidad pulmonar vecinal: {a}",
+      "ladder": [
+        "aldea rozadora del monte y vado del arroyo",
+        "chozas de Daegwallyeong y calas de Gangneung",
+        "aldeas carboneras de Sobaeksan y puerto Nakdong",
+        "aldeas herbarias de Jirisan y puertos de Namhae",
+        "cañadas de Songnisan y vados del río Geumgang",
+        "altos de Myohyangsan y salinas del mar Oeste",
+        "cumbres de Taebaek y costas del mar del Este",
+        "aldeas de la meseta Gaema y puerto de Wonsan",
+        "laderas medias de Hallasan y costa de Tamna",
+        "comarcas serranas y costeras de las ocho provincias"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: Mides hombro con hombro el contorno torácico y el aire exhalado de un soplo entre sus habitantes para estudiar cómo curten el pulmón el aire fino de cumbre y la brisa húmeda marina.",
+        "opts": [
+          {
+            "t": "Usar tinajas vidriadas llenas de agua y cañas de carrizo para medir con exactitud el volumen desplazado al soplar",
+            "stat": "cra",
+            "ok": "El ingenioso medidor hidráulico reveló en cifras la extraordinaria capacidad pulmonar de serranos y buceadores costeros.",
+            "ko": "El aire escapó por la junta floja del carrizo y el agua desplazada marcó mucho menos que el soplo real."
+          },
+          {
+            "t": "Vincular con el entorno local el grado de jadeo cuesta arriba y el rubor de mejillas entre sierra y costa",
+            "stat": "int",
+            "ok": "Demostraste con solidez que el resuello hondo serrano y la apnea larga costera son adaptaciones vitales distintas.",
+            "ko": "No emparejar edades ni oficios volvió borroso si la fuerza pulmonar nacía del relieve o del trabajo físico."
+          },
+          {
+            "t": "Subir juntos una cuesta empinada para experimentar en persona cómo acompasan el aliento ambos vecindarios",
+            "stat": "str",
+            "ok": "Recogiste sobre el terreno la técnica serrana de tomar aire dos veces por nariz y soltarlo largo por la boca.",
+            "ko": "Quedarte tú mismo sin aliento a media subida te dejó sentado viendo alejarse de espaldas a los lugareños."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps24",
+      "m": "scene",
+      "title": "Examen de zancada y equilibrio bilateral: {a}",
+      "ladder": [
+        "mozas llevando cántaros en la cabeza",
+        "zagales leñadores de angarillas a un hombro",
+        "corredor de feria apoyado en una pierna",
+        "arqueros tensando cuerdas en el pabellón",
+        "barqueros de espadilla a un solo remo",
+        "portadores de palanquín a paso vivo",
+        "aprendices marciales de alabarda pesada",
+        "correos pedestres con fardo de pliegos",
+        "guardias de honor con estandartes regios",
+        "portadores del cortejo del sello real"
+      ],
+      "scene": {
+        "setup": "Consulta — {a}: Examinas el desgaste de sus suelas y la anchura de sus pisadas sobre arena fina para leer desequilibrios del cuerpo y aclarar cómo usar un solo lado tuerce pelvis y meridianos dorsales.",
+        "opts": [
+          {
+            "t": "Alisar arena fina amarilla para medir con precisión la hondura del talón y el ángulo de apertura del pie",
+            "stat": "cra",
+            "ok": "Captaste la huella inequívoca donde el lado cargado hunde más el talón y abre hacia fuera la punta del pie.",
+            "ko": "La humedad desigual del lecho de arena te llevó a interpretar mal la hondura entre tramos duros y blandos."
+          },
+          {
+            "t": "Cotejar los talones gastados en sandalias de paja y zapatos de cuero para leer la tensión de meridianos laterales",
+            "stat": "int",
+            "ok": "Fundaste un método original que lee la tirantez de los canales yin y yang del talón según el desgaste del calzado.",
+            "ko": "No tener en cuenta si pisaban pedregales o sendas de tierra desvió el análisis del desgaste de suelas."
+          },
+          {
+            "t": "Recetar alternar el hombro de carga junto con estiramientos Daoyin del lado opuesto para observar la corrección",
+            "stat": "tac",
+            "ok": "Con la práctica constante alternando ambos lados, la altura dispareja de los hombros se niveló a simple vista.",
+            "ko": "Hacerlos cargar peso pleno de golpe sobre el hombro poco habituado casi los hizo tropezar y levantó quejas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ps25",
+      "m": "scene",
+      "title": "Corrección de erratas en tratados vitales: {a}",
+      "ladder": [
+        "álbum vital deteriorado de librería vieja",
+        "manual Daoyin copiado en aula rural",
+        "crónica añeja de archivo del santuario",
+        "rollo respiratorio guardado en templo",
+        "cuaderno familiar de médico letrado",
+        "lámina de vitalidad de la academia Yeongnam",
+        "impreso antiguo de archivo provincial",
+        "atlas raro de Jongyeonggak en Sungkyunkwan",
+        "álbum de figura de bronce de Clínica Real",
+        "gran compendio regio colacionado en Gyujanggak"
+      ],
+      "scene": {
+        "setup": "Caso — {a}: Has detectado medidas contradictorias de puntos y versos respiratorios invertidos en sus copias; debes verificar las proporciones humanas reales para que los futuros discípulos no se extravíen.",
+        "opts": [
+          {
+            "t": "Colacionar letra por letra varias ediciones conservadas para destapar rótulos yin-yang y cifras transpuestas",
+            "stat": "int",
+            "ok": "El cotejo de textos antiguos descubrió tres unidades trocadas por cinco, enmendando un viejo error repetido en copias.",
+            "ko": "Confundir el cambio histórico de la vara de medir con erratas de copista te llevó a una enmienda precipitada."
+          },
+          {
+            "t": "Ejecutar con tu propio cuerpo las respiraciones y posturas escritas para comprobar si la energía fluye sin trabas",
+            "stat": "str",
+            "ok": "Invertir la orden errada de inhalar y exhalar despejó al acto el ahogo del pecho abriendo un flujo limpio y fresco.",
+            "ko": "Imitar a la fuerza una postura mal copiada te provocó un fuerte tirón en el costado que trabó el torso."
+          },
+          {
+            "t": "Abrir un coloquio con eruditos presentando mediciones corporales reales junto con citas de clásicos médicos",
+            "stat": "spe",
+            "ok": "Ante las pruebas anatómicas y textuales impecables, los maestros decanos asintieron y aprobaron la edición corregida.",
+            "ko": "Los letrados más rígidos clamaron contra tocar libros antiguos y aplazaron la adopción del texto enmendado."
+          }
+        ]
+      }
+    }
+  ]
+}

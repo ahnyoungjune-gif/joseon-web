@@ -1,0 +1,75 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>두 손 무기 시험 (창·월도·조총, 왼손 IK)</title>
+<style>
+html,body{margin:0;height:100%;background:#1c1a17;color:#eadfc8;font:14px "Malgun Gothic",sans-serif;overflow:hidden}
+#c{position:absolute;left:0;top:0;width:calc(100% - 300px);height:100%}
+#win{position:absolute;right:0;top:0;width:300px;height:100%;background:#2a251e;border-left:2px solid #6b5636;padding:10px;box-sizing:border-box}
+.row{display:flex;gap:6px;margin:8px 0}button{flex:1;padding:8px;background:#3b3022;color:#eadfc8;border:1px solid #6b5636;border-radius:4px;cursor:pointer}button.act{background:#7a4b1d;color:#fff}
+#st{font-size:12px;color:#b9a98a;line-height:1.5}</style></head><body>
+<canvas id="c"></canvas>
+<div id="win"><b>두 손 무기</b>
+<div class="row"><button data-w="spear">창</button><button data-w="woldo">월도</button><button data-w="gun">조총</button><button data-w="">없음</button></div>
+<div class="row"><button data-p="stand">서기</button><button data-p="walk">걷기</button><button data-p="attack">공격</button></div>
+<div class="row"><button id="ik">왼손 IK 켬</button></div><div id="st">로딩…</div></div>
+<script src="lib/three.min.js"></script><script src="lib/GLTFLoader.js"></script><script src="lib/meshopt_decoder.js"></script>
+<script>
+const cv=document.getElementById('c'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true});R.setPixelRatio(1);R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=0.85;
+const S=new THREE.Scene();S.background=new THREE.Color(0x56595c);S.add(new THREE.HemisphereLight(0xffffff,0x4a4a55,0.55));const dl=new THREE.DirectionalLight(0xfff2e0,0.9);dl.position.set(2,4,3);S.add(dl);
+const cam=new THREE.PerspectiveCamera(35,1,0.1,50);let az=0.0,el=0.1,dist=3.4,ty=0.95;
+function fit(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}addEventListener('resize',fit);fit();
+const L=new THREE.GLTFLoader();L.setMeshoptDecoder(MeshoptDecoder);const load=u=>new Promise((ok,ng)=>L.load(u,ok,undefined,ng));
+const CLIP={spear:'AttackThrust',woldo:'Attack',gun:'AttackGun'};      // 무기별 공격 동작
+const FILE={spear:['wpn_spear2','wpn_spear2s'],woldo:['wpn_woldo2','wpn_woldo2s'],gun:['wpn_gun2','wpn_gunback3']};
+const parts={},boneBy={};let main,mixer,actions={},bodyMesh,weapon='',pose='stand',ikOn=true,curAct=null,axisRest=null,restQ=null;
+function fixMat(mt){if(mt.map){mt.map.encoding=THREE.sRGBEncoding}if(mt.metalness>0.3){mt.metalness=Math.min(mt.metalness,0.45);mt.roughness=Math.max(mt.roughness,0.45)}mt.needsUpdate=true}
+function bindPart(g){const out=[];g.scene.traverse(o=>{if(o.isSkinnedMesh)out.push(o)});const res=[];
+ for(const m of out){const bs=m.skeleton.bones.map(b=>boneBy[b.name]);if(bs.some(b=>!b)){console.warn('missing bones',m.skeleton.bones.map(b=>b.name));continue}
+  const sk=new THREE.Skeleton(bs,m.skeleton.boneInverses);m.parent&&m.parent.remove(m);m.position.copy(bodyMesh.position);m.quaternion.copy(bodyMesh.quaternion);m.scale.copy(bodyMesh.scale);m.updateMatrix();
+  [].concat(m.material).forEach(fixMat);bodyMesh.parent.add(m);m.bind(sk,bodyMesh.bindMatrix);m.frustumCulled=false;m.visible=false;res.push(m)}return res}
+const V=THREE.Vector3,Q=THREE.Quaternion;const B=n=>boneBy[n]||boneBy[n.replace(':','')];
+const wp=b=>b.getWorldPosition(new V()),wq=b=>b.getWorldQuaternion(new Q());
+function palm(side){const h=B('mixamorig:'+side+'Hand'),m=B('mixamorig:'+side+'HandMiddle1');return wp(h).add(wp(m)).multiplyScalar(0.5)}
+// ---- 두 뼈 IK: 어깨(root)–팔꿈치(mid)–손목(end) 을 손목이 target 에 오도록 굽힌다
+function rotateWorld(bone,qWorld){const pq=bone.parent?wq(bone.parent):new Q();const cur=wq(bone);const want=qWorld.clone().multiply(cur);bone.quaternion.copy(pq.clone().invert().multiply(want));bone.updateMatrixWorld(true)}
+function ik2(root,mid,end,target){const a=wp(root),b=wp(mid),c=wp(end);const l1=a.distanceTo(b),l2=b.distanceTo(c);
+ let d=a.distanceTo(target);d=Math.min(Math.max(d,Math.abs(l1-l2)+1e-3),l1+l2-1e-3);const u=target.clone().sub(a).normalize();
+ const cosA=(l1*l1+d*d-l2*l2)/(2*l1*d),sinA=Math.sqrt(Math.max(0,1-cosA*cosA));
+ let p=b.clone().sub(a);p.sub(u.clone().multiplyScalar(p.dot(u)));if(p.lengthSq()<1e-8)p.set(0,0,-1);p.normalize();
+ const elbow=a.clone().add(u.clone().multiplyScalar(l1*cosA)).add(p.multiplyScalar(l1*sinA));
+ rotateWorld(root,new Q().setFromUnitVectors(b.clone().sub(a).normalize(),elbow.clone().sub(a).normalize()));
+ const b2=wp(mid),c2=wp(end);rotateWorld(mid,new Q().setFromUnitVectors(c2.clone().sub(b2).normalize(),target.clone().sub(b2).normalize()))}
+function applyIK(){
+ if(!ikOn||!weapon||!axisRest)return;if(pose==='stand'||(weapon==='gun'&&pose!=='attack'))return;       // 서기·등에 멘 총엔 IK 없음
+ const rh=B('mixamorig:RightHand');const dq=wq(rh).multiply(restQ.clone().invert());const ax=axisRest.clone().applyQuaternion(dq).normalize();
+ const rp=palm('Right'),lp=palm('Left');const t=THREE.MathUtils.clamp(lp.clone().sub(rp).dot(ax),-0.9,0.9);const targetPalm=rp.clone().add(ax.multiplyScalar(t));
+ const arm=B('mixamorig:LeftArm'),fore=B('mixamorig:LeftForeArm'),hand=B('mixamorig:LeftHand');
+ const off=lp.clone().sub(wp(hand));ik2(arm,fore,hand,targetPalm.clone().sub(off))}
+function weaponAxis(ms){let best=null;for(const m of ms){m.geometry.computeBoundingBox();const bb=m.geometry.boundingBox,s=bb.getSize(new V());const L=Math.max(s.x,s.y,s.z);if(!best||L>best.L){best={L,ax:s.x>=s.y&&s.x>=s.z?new V(1,0,0):s.y>=s.z?new V(0,1,0):new V(0,0,1)}}}return best.ax}
+function fileKey(){if(weapon==='gun')return pose==='attack'?'wpn_gun2':'wpn_gunback3';return pose==='stand'?FILE[weapon][1]:FILE[weapon][0]}
+function show(){Object.keys(parts).forEach(k=>parts[k].forEach(m=>m.visible=false));
+ if(weapon){(parts[fileKey()]||[]).forEach(m=>m.visible=true)}}
+function setAxis(){axisRest=null;if(!weapon||pose==='stand'||(weapon==='gun'&&pose!=='attack')){playPose();return}const k=weapon==='gun'?'wpn_gun2':FILE[weapon][0];
+ Object.values(actions).forEach(a=>a.stop());mixer.update(0);main.updateMatrixWorld(true);restQ=wq(B('mixamorig:RightHand'));
+ // 쉬는 자세에서 자루 방향(부품 좌표) → 세계 방향
+ const ax=weaponAxis(parts[k]);axisRest=ax.clone().transformDirection(bodyMesh.matrixWorld);playPose()}
+function playPose(){Object.values(actions).forEach(a=>a.stop());curAct=null;
+ if(pose==='stand')curAct=actions['Idle'];else if(pose==='walk')curAct=actions['Walk'];else if(pose==='attack')curAct=weapon?actions[CLIP[weapon]]:actions['Attack'];
+ if(curAct){curAct.reset().play()}}
+function set(w,p){if(w!==undefined)weapon=w;if(p)pose=p;show();setAxis();
+ document.querySelectorAll('[data-w]').forEach(b=>b.classList.toggle('act',b.dataset.w===weapon));document.querySelectorAll('[data-p]').forEach(b=>b.classList.toggle('act',b.dataset.p===pose));
+ document.getElementById('st').textContent='무기:'+(weapon||'없음')+' 자세:'+pose+' IK:'+(ikOn?'켬':'끔')}
+let fpsN=0,fpsT=0,fps=0;const clk=new THREE.Clock();let freeze=null;
+function frame(){const d=clk.getDelta();if(freeze===null){if(mixer)mixer.update(d)}else{if(curAct)curAct.time=freeze;mixer.update(0)}
+ main&&main.updateMatrixWorld(true);applyIK();
+ cam.position.set(Math.sin(az)*Math.cos(el)*dist,ty+Math.sin(el)*dist,Math.cos(az)*Math.cos(el)*dist);cam.lookAt(0,ty,0);R.render(S,cam);
+ fpsN++;fpsT+=d;if(fpsT>=1){fps=fpsN/fpsT;fpsN=0;fpsT=0}}
+(function loop(){requestAnimationFrame(loop);if(main)frame()})();
+document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>set(b.dataset.w));document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>set(undefined,b.dataset.p));
+document.getElementById('ik').onclick=e=>{ikOn=!ikOn;e.target.textContent='왼손 IK '+(ikOn?'켬':'끔');set()};
+(async()=>{const g=await load('gear3d_glb/body2.glb');main=g.scene;S.add(main);main.traverse(o=>{if(o.isSkinnedMesh&&!bodyMesh)bodyMesh=o;if(o.isBone)boneBy[o.name]=o});
+ bodyMesh.skeleton.bones.forEach(b=>boneBy[b.name]=b);bodyMesh.frustumCulled=false;mixer=new THREE.AnimationMixer(main);g.animations.forEach(a=>actions[a.name]=mixer.clipAction(a));
+ for(const k of ['wpn_spear2','wpn_woldo2','wpn_gun2','wpn_gunback3','wpn_spear2s','wpn_woldo2s']){parts[k]=bindPart(await load('gear3d_glb/'+k+'.glb?v='+Date.now()))}
+ set('','stand');
+ // 시험용: 고정 시각 자세 캡처 / fps 측정
+ window.T={ikcost:n=>{const t=performance.now();for(let i=0;i<n;i++)applyIK();return (performance.now()-t)/n},snap:()=>{frame();return cv.toDataURL('image/png')},set,ik:v=>{ikOn=v;set()},freeze:t=>{freeze=t},fps:()=>fps,clips:Object.keys(actions),dur:n=>actions[n]&&actions[n].getClip().duration,ready:true};
+})().catch(e=>{document.getElementById('st').textContent='오류: '+e;console.error(e)});
+</script></body></html>

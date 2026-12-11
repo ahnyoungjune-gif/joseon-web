@@ -1,0 +1,240 @@
+/* ==== wildhunt1207.js (12/07 사용자): 고을 근처 짐승 사냥 → 전리품 → 장터 판매
+   짐승: 설계3 숫자층 BioLayer1207 에서 이 고을 칸의 종류·수를 받아 오늘 보이는 짐승(sample, 날마다 같은 표본)을 보여 준다.
+   종류별 미니게임(공통 틀): 꿩·토끼·여우 = 활 타이밍 / 사슴 = 움직이는 과녁(추적) / 멧돼지 = 반응(실패하면 받힘) / 곰·범·표범 = 일기토(전투실험실 1:1, 실패하면 크게 다침).
+   잡으면 take(고을, id, 1) — 남획하면 다음 달 그 고을 짐승이 줄어든다(숫자층 로지스틱이 처리).
+   전리품 표 LOOT: 가죽은 기존 사냥 가죽(PELTS) 이름으로(늑대·삵 같은 털짐승은 여우 털가죽 품목으로, 표에 없는 작은 새·물고기·쥐 따위는 사냥 목록에 안 나온다), 고기·꿩 깃털·녹용·웅담은 PELTS 에 새 품목으로 더해 장터 교역 창·사냥꾼 매입에 그대로 나온다(흥정 미니게임도 그대로).
+   값: 기존 가죽 값(고을 수요·물량) × 계절(겨울 털가죽↑ · 여름 고기↓) × 희귀도(이 고을에 그 종류가 적을수록↑).
+   금렵: 두루미·황새·수달·산양·사향노루 같은 귀한 짐승은 「금렵」 표시, 잡으면 악명. 범은 착호(捉虎) — 잡으면 명성(조선 착호갑사 제도).
+   마을 2D 화면에 짐승 그림을 그리는 것은 아직(목록 창으로 보여 줌). minigame1207 · chase1207 · bio1207 뒤에서 동작(부르는 때 확인). */
+(function () {
+'use strict';
+const MG = () => window.Minigame1207;
+const L = (k, o) => (MG() ? MG().L(k, o) : k);
+
+/* ---------- 상수표 ---------- */
+const STA = 15, DAYS = 1;
+const SHOW_MAX = 40, LIST_MAX = 8;
+const PASS_SCORE = 0.5;
+const NOT_HUNT = /whale|seal|dolphin|porpoise|shark|fish|turtle|crab|octopus|squid|salmon|eel|frog|snake|lizard|insect|butterfly|bee|beetle|moth|ant$|spider|coral|jelly|shell|clam|oyster/i;
+const PROTECTED = /crane|stork|otter|goral|musk|ibis|spoonbill|swan|eagle|owl/i;
+const NOTOR_PROTECTED = 5;
+const TIGER_FAME = 8;
+const COUNTER_STA = { boar: 20, big: 40 };
+const STR_GROW = { bird: 0.3, small: 0.4, deer: 0.6, boar: 0.8, big: 1.5, other: 0.4 };
+// 종류 분류 (생물 id 로) · 미니게임 · 전리품(가죽은 PELTS 순서 번호: 0 토끼 1 여우 2 사슴 3 멧돼지 4 곰 5 범)
+const KINDS = [
+  { id: 'rare',  re: PROTECTED, game: 'bar', loot: [['feather', 1]] },
+  { id: 'bird',  re: /pheasant|quail|grouse|partridge|pigeon|dove|mallard|duck|goose|teal|bustard/i, game: 'bar', loot: [['meat', 1], ['feather', 2]] },
+  { id: 'small', re: /hare$|rabbit/i, game: 'bar', pelt: 0, loot: [['meat', 1]] },
+  { id: 'small', re: /fox$/i, game: 'bar', pelt: 1, loot: [] },
+  { id: 'deer',  re: /deer$|^roe|elk$|muntjac|moose|wapiti|chital|damadama|waterdeer/i, game: 'track', pelt: 2, loot: [['meat', 3], ['antler', 1]] },
+  { id: 'boar',  re: /boar$|warthog/i, game: 'react', pelt: 3, loot: [['meat', 4]] },
+  { id: 'big',   re: /bear$/i, game: 'duel', pelt: 4, loot: [['meat', 4], ['gall', 1]] },
+  { id: 'big',   re: /tiger$|leopard$/i, game: 'duel', pelt: 5, loot: [], tiger: true },
+  { id: 'other', re: /wolf$|leopardcat|badger|marten|weasel|sable|lynx|raccoon|civet|mink|dhole|jackal/i, game: 'bar', pelt: 1, loot: [['meat', 1]] }
+];
+const LOOT_BASE = { meat: 20, feather: 8, antler: 300, gall: 500 };
+const SEASON = { fur: [1.0, 0.85, 1.05, 1.3], meat: [1.0, 0.85, 1.0, 1.1], other: [1, 1, 1, 1] };
+const RARITY_K = 0.6, RARITY_MAX = 1.6;
+const GAME_CFG = { bar: { rounds: 2, speed: 1.0, zoneW: 0.12 }, track: { rounds: 3, speed: 0.85, zoneW: 0.13, zoneAmp: 0.3, zoneSpeed: 0.4 }, react: { rounds: 2, windowMs: 420 } };
+const DUEL_POW = { bear: 70, tiger: 85 };
+const AUTO = { base: 0.35, statDiv: 250 };
+const PCT = 100;
+
+/* ---------- 도우미 ---------- */
+const P = () => (typeof G !== 'undefined' && G ? G.p : null);
+const stat = k => { try { return typeof eff === 'function' ? (Number(eff(k)) || 0) : 0; } catch (e) { return 0; } };
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const kindOf = id => KINDS.find(k => k.re.test(id));
+const spName = id => { try { const k = 'an_' + id; if (MG() && FB_NAMES[k]) return L(k); return (window.Species1124 && Species1124.name && Species1124.name(id)) || id; } catch (e) { return id; } };
+const peltKey = i => { try { return Object.keys(PELTS)[i]; } catch (e) { return null; } };
+function lootKey(k) { return L('loot_' + k); }
+function seasonIdx() { const m = (G && G.m) || 1; return m <= 3 ? 0 : m <= 6 ? 1 : m <= 9 ? 2 : 3; }
+// 새 전리품을 PELTS 에 품목으로 더한다 (언어마다 그 언어 이름으로 — 기존 가죽도 번들마다 그 언어 이름이다)
+function ensureLoot() { try { for (const k in LOOT_BASE) { const n = lootKey(k); if (PELTS && !(n in PELTS)) PELTS[n] = LOOT_BASE[k]; } } catch (e) {} }
+
+
+// 숫자층이 없는 판(체험판 등): 조선 산에 흔한 짐승 표에서 날마다 같은 표본을 낸다 (기대 마릿수)
+const FALLBACK = [['pheasant', 5], ['koreanhare', 4], ['fox', 2], ['waterdeer', 3], ['wildboar', 2], ['asiaticblackbear', 0.4], ['tiger', 0.2]];
+const FB_NAMES = {
+ an_pheasant:'꿩|Pheasant|キジ|雉鸡|雉雞|Faisán|Faisão|Fasan|Faisan|Фазан|Gà lôi|Burung pegar|Sülün|Bażant|Fagiano|Фазан|ไก่ฟ้า|تدرج',
+ an_koreanhare:'멧토끼|Korean hare|チョウセンノウサギ|高丽兔|高麗兔|Liebre coreana|Lebre-coreana|Koreahase|Lièvre de Corée|Корейский заяц|Thỏ rừng Triều Tiên|Kelinci Korea|Kore tavşanı|Zając koreański|Lepre coreana|Корейський заєць|กระต่ายป่าเกาหลี|أرنب كوري',
+ an_fox:'여우|Fox|キツネ|狐狸|狐狸|Zorro|Raposa|Fuchs|Renard|Лиса|Cáo|Rubah|Tilki|Lis|Volpe|Лисиця|สุนัขจิ้งจอก|ثعلب',
+ an_waterdeer:'고라니|Water deer|キバノロ|獐子|獐子|Ciervo acuático|Veado-d’água|Wasserreh|Hydropote|Водяной олень|Hoẵng nước|Rusa air|Su geyiği|Jelonek błotny|Idropote|Водяний олень|กวางน้ำ|غزال الماء',
+ an_wildboar:'멧돼지|Wild boar|イノシシ|野猪|野豬|Jabalí|Javali|Wildschwein|Sanglier|Кабан|Lợn rừng|Babi hutan|Yaban domuzu|Dzik|Cinghiale|Кабан|หมูป่า|خنزير بري',
+ an_asiaticblackbear:'반달가슴곰|Asiatic black bear|ツキノワグマ|亚洲黑熊|亞洲黑熊|Oso negro asiático|Urso-negro-asiático|Kragenbär|Ours à collier|Гималайский медведь|Gấu ngựa|Beruang hitam Asia|Asya kara ayısı|Niedźwiedź himalajski|Orso dal collare|Гімалайський ведмідь|หมีควาย|الدب الأسود الآسيوي',
+ an_tiger:'범|Tiger|トラ|老虎|老虎|Tigre|Tigre|Tiger|Tigre|Тигр|Hổ|Harimau|Kaplan|Tygrys|Tigre|Тигр|เสือ|نمر'
+};
+function fallbackSeen() {
+  const seed = [G.y, G.m, G.d, G.p && G.p.city].join(':'); let h = 0; for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const rnd = () => { h = (h * 1103515245 + 12345) >>> 0; return h / 4294967296; };
+  const out = [];
+  for (const [id, mean] of FALLBACK) { let n = 0; const tries = Math.ceil(mean * 2) + 1; for (let i = 0; i < tries; i++) if (rnd() < mean / tries) n++; if (n > 0) out.push({ id, n, role: 'prey', kind: kindOf(id), prot: PROTECTED.test(id), fb: true }); }
+  return out;
+}
+/* ---------- 오늘 보이는 짐승 ---------- */
+function seen(city) {
+  const B = window.BioLayer1207; if (!B) return fallbackSeen();
+  let smp = []; try { smp = B.sample(city, 'hunt', SHOW_MAX) || []; } catch (e) { smp = []; }
+  const cnt = {};
+  for (const s of smp) { if (NOT_HUNT.test(s.id)) continue; const k = kindOf(s.id); if (!k) continue; cnt[s.id] = (cnt[s.id] || 0) + 1; }
+  let cell = null; try { cell = B.cell(city); } catch (e) {}
+  return Object.keys(cnt).map(id => { const e = cell && cell.species ? cell.species.find(x => x.id === id) : null; return { id, n: cnt[id], role: e ? e.role : 'prey', kind: kindOf(id), prot: PROTECTED.test(id) }; })
+    .filter(x => x.role !== 'plant').sort((a, b) => b.n - a.n).slice(0, LIST_MAX);
+}
+
+/* ---------- 사냥 한 판 ---------- */
+async function play(s, a) {
+  const k = a.kind;
+  if (k.game === 'duel') {
+    s.box.parentNode.style.display = 'none';
+    let w = false;
+    try { w = window.Chase1207 && Chase1207.duel ? await Chase1207.duel(spName(a.id), k.tiger ? 'champion' : 'expert') : false; } catch (e) { w = false; }
+    s.box.parentNode.style.display = '';
+    return w ? 1 : 0;
+  }
+  const c = GAME_CFG[k.game] || GAME_CFG.bar;
+  const label = L('wh_aim', { n: spName(a.id) });
+  const scn = 'hunt', animal = a.id, ease = 1 + 0.6 * clamp(stat('str') / PCT, 0, 1);   // 종목 무대(설계7 12/08): 숲·짐승 그림 — 그림 없으면 옛 화면
+  if (k.game === 'react') return MG().reaction(s, { label, rounds: c.rounds, windowMs: c.windowMs * (1 + 0.5 * clamp(stat('str') / PCT, 0, 1)), scene: scn, animal, kind: k.id });
+  return MG().timingBar(s, { label, ins: L(k.game === 'track' ? 'wh_track' : 'wh_bow'), rounds: c.rounds, speed: c.speed, zoneW: c.zoneW * ease, zoneAmp: c.zoneAmp, zoneSpeed: c.zoneSpeed, scene: scn, animal, kind: k.id, ease });
+}
+function giveLoot(p, a) {
+  const k = a.kind, got = [];
+  p.goods = p.goods || {};
+  const add = (name, n) => { if (!name || n <= 0) return; p.goods[name] = (p.goods[name] || 0) + n; got.push(name + ' ' + n); };
+  if (k.pelt != null) add(peltKey(k.pelt), 1);
+  for (const [lk, n] of k.loot) add(lootKey(lk), n);
+  return got;
+}
+async function wildHunt(preset) {
+  const p = P(); if (!p || !MG()) return;
+  const city = p.city;
+  ensureLoot();
+  const list = preset ? [preset] : seen(city);
+  if (!list.length) { await say(L('wh_none')); return; }
+  if (typeof useDay === 'function' && !(await useDay(STA))) return;
+  const s = MG().session({ title: L('wh_title') });
+  let a = null, sc = null;
+  if (s) {
+    const i = preset ? 0 : await MG().choice(s, { text: L('wh_pick'), options: list.map(x => ({ label: spName(x.id) + ' ×' + x.n + (x.prot ? ' · ' + L('wh_prot') : ''), desc: L('wh_kind_' + x.kind.id) })) });
+    if (i !== null) { a = list[i]; sc = await play(s, a); }
+  }
+  if (!a) a = list[0];
+  if (sc === null) sc = Math.random() < clamp(AUTO.base + (stat('str') + stat('tac')) / AUTO.statDiv, 0.05, 0.95) ? 1 : 0;
+  const ok = sc >= PASS_SCORE, lines = [];
+  if (ok) {
+    try { if (window.BioLayer1207) window.BioLayer1207.take(city, a.id, 1); } catch (e) {}
+    const got = giveLoot(p, a);
+    lines.push(L('wh_got', { n: spName(a.id), g: got.join(', ') }));
+    if (a.prot) { p.notor = (p.notor || 0) + NOTOR_PROTECTED; lines.push(L('wh_notor', { v: NOTOR_PROTECTED })); }
+    if (a.kind.tiger) { p.fame = (p.fame || 0) + TIGER_FAME; lines.push(L('wh_tiger', { v: TIGER_FAME })); }
+    if (typeof grow === 'function') grow('str', STR_GROW[a.kind.id] || STR_GROW.other);
+  } else {
+    lines.push(L('wh_miss', { n: spName(a.id) }));
+    const hurt = a.kind.id === 'big' ? COUNTER_STA.big : a.kind.id === 'boar' ? COUNTER_STA.boar : 0;
+    if (hurt) { p.sta = Math.max(0, (p.sta || 0) - hurt); lines.push(L('wh_hurt', { v: hurt })); }
+  }
+  if (s) { await MG().result(s, { head: ok ? L('bg_win') : L('bg_lose'), lines }); s.close(); }
+  if (G.news) G.news.push(lines.join(' '));
+  if (preset && preset.onDone) preset.onDone(ok);
+  if (typeof spend === 'function') await spend(DAYS, STA);
+}
+
+/* ---------- 값: 계절 · 희귀도 ---------- */
+function priceMult(g) {
+  const si = seasonIdx(); let m = 1, cat = null;
+  const lootNames = {}; for (const k in LOOT_BASE) lootNames[lootKey(k)] = k;
+  const pi = Object.keys(PELTS || {}).indexOf(g);
+  if (lootNames[g] === 'meat') m *= SEASON.meat[si];
+  else if (pi >= 0 && pi < 6) { m *= SEASON.fur[si]; cat = KINDS.find(k => k.pelt === pi); }
+  else if (lootNames[g] === 'antler') cat = KINDS.find(k => k.id === 'deer');
+  else if (lootNames[g] === 'gall') cat = KINDS.find(k => k.pelt === 4);
+  try {
+    const c = cat && window.BioLayer1207 && G.p && BioLayer1207.cell(G.p.city);
+    if (c && c.species) { const sp = c.species.filter(e => cat.re.test(e.id)); const n = sp.reduce((a, e) => a + e.n, 0), K = sp.reduce((a, e) => a + e.K, 0); if (K > 0) m *= clamp(1 + RARITY_K * (1 - n / K), 1, RARITY_MAX); else m *= RARITY_MAX; }
+  } catch (e) {}
+  return m;
+}
+function installPrice() {
+  if (typeof peltPrice !== 'function' || peltPrice.__wh1207) return false;
+  const _pp = peltPrice;
+  const w = function (c, g) { const v = _pp.apply(this, arguments); try { return Math.max(1, Math.round(v * priceMult(g))); } catch (e) { return v; } };
+  w.__wh1207 = true; peltPrice = w; return true;
+}
+function installMenu() {
+  if (typeof bActions !== 'function' || bActions.__wh1207) return false;
+  const _ba = bActions;
+  const w = function (id, c) { const A = _ba.apply(this, arguments) || []; try { if (id === 'hunt' && G && G.p) { ensureLoot(); A.splice(1, 0, { l: L('wh_btn'), fn: wildHunt, day: 1, __lf1207: true }); } } catch (e) {} return A; };
+  w.__wh1207 = true; bActions = w; return true;
+}
+
+/* ---------- 2D 고을 화면에 돌아다니는 짐승 ----------
+   오늘 표본(seen)에서 최대 ROAM_MAX 마리를 고을 바깥쪽 빈 땅에 놓고 느리게 배회시킨다. 밤엔 수가 줄고 밤짐승(여우·멧돼지·삵·올빼미 등) 위주.
+   누르면 바로 그 짐승 사냥 미니게임. 그림이 오기 전엔 이모지 실루엣(ROAM_ICON). 3D 마을(설계4)은 건드리지 않는다 — 큰 화면(#view)에 2D 를 그릴 때만. */
+const ROAM_MAX = 6, NIGHT_MULT = 0.5;
+const ROAM_KIND_MAX = { big: 1, rare: 1, boar: 2 };   // 마을 가에 맹수가 떼로 서성이지 않게
+const NOCTURNAL = /fox|boar|leopardcat|badger|owl|raccoon|marten|weasel|tiger|leopard|deer/i;
+const ROAM_SPEED = 0.35, ROAM_PAUSE = [1.5, 4], EDGE = 0.25;
+const ROAM_ICON = { bird: '🐦', small: '🐇', deer: '🦌', boar: '🐗', big: '🐻', rare: '🦢', other: '🐺' };
+const ROAM_ICON_ID = [[/fox$/i, '🦊'], [/tiger$|leopard$/i, '🐅'], [/pheasant/i, '🐓']];
+const HIT_R = 1.1;
+const SWALLOW_MS = 500;
+let swallowUntil = 0;
+const night = () => { try { return typeof isNightT === 'function' && isNightT(); } catch (e) { return false; } };
+const icon = a => { for (const [re, ch] of ROAM_ICON_ID) if (re.test(a.id)) return ch; return ROAM_ICON[a.kind.id] || '🐾'; };
+let ROAM = null;
+function roamKey() { return [G.y, G.m, G.d, G.p.city, night() ? 'n' : 'd'].join(':'); }
+function roamBuild(N, road) {
+  const list = seen(G.p.city).filter(x => !night() || NOCTURNAL.test(x.id));
+  const pool = []; for (const x of list) for (let i = 0; i < x.n; i++) pool.push(x);
+  const cap = Math.round(ROAM_MAX * (night() ? NIGHT_MULT : 1));
+  const out = [];
+  for (let i = 0; i < pool.length * 2 && out.length < cap; i++) { const x = pool[(i * 7) % pool.length]; if (out.filter(o => o.a === x).length >= x.n) continue; const km = ROAM_KIND_MAX[x.kind.id]; if (km != null && out.filter(o => o.a.kind.id === x.kind.id).length >= km) continue; const [gx, gy] = spot(N, road); out.push({ a: x, gx, gy, tx: gx, ty: gy, wait: Math.random() * ROAM_PAUSE[1], face: 1 }); }
+  return out;
+}
+function spot(N, road) { for (let k = 0; k < 40; k++) { const gx = Math.random() * N, gy = Math.random() * N; const edge = Math.min(gx, gy, N - gx, N - gy) < N * EDGE; if (edge && !(road && road.has(Math.floor(gx) + ',' + Math.floor(gy)))) return [gx, gy]; } return [0.5, 0.5]; }
+let lastT = 0;
+function roamDraw(cv, UIST, t) {
+  if (!cv || cv.id !== 'view' || typeof UI === 'undefined' || UI.mode !== 'town' || !G || !G.p) return;
+  const L2 = UIST.layout; if (!L2 || typeof TOWN === 'undefined') return;
+  const N = TOWN.N, key = roamKey();
+  if (!ROAM || ROAM.key !== key) ROAM = { key, list: roamBuild(N, L2.road) };
+  const now = performance.now(), dt = lastT ? Math.min(0.1, (now - lastT) / 1000) : 0; lastT = now;
+  const g = cv.getContext('2d'), W = cv.width, H = cv.height;
+  const sc = Math.min(W / (N * 64 + 30), H / (N * 32 + 110)), hw = 32 * sc, hh = 16 * sc, ox = W / 2, oy = (H - N * 2 * hh) / 2 + 30 * sc;
+  const Pp = (gx, gy) => [ox + (gx - gy) * hw, oy + (gx + gy) * hh];
+  for (const r of ROAM.list) {
+    if (r.wait > 0) r.wait -= dt;
+    else { const dx = r.tx - r.gx, dy = r.ty - r.gy, d = Math.hypot(dx, dy); if (d < 0.05) { const [nx, ny] = spot(N, L2.road); r.tx = Math.max(0, Math.min(N, r.gx + (nx - r.gx) * 0.3)); r.ty = Math.max(0, Math.min(N, r.gy + (ny - r.gy) * 0.3)); r.wait = ROAM_PAUSE[0] + Math.random() * (ROAM_PAUSE[1] - ROAM_PAUSE[0]); } else { const st = Math.min(d, ROAM_SPEED * dt); r.gx += dx / d * st; r.gy += dy / d * st; r.face = (dx - dy) >= 0 ? 1 : -1; } }
+    const [x, y] = Pp(r.gx, r.gy); r.sx = x; r.sy = y; r.sr = hh * HIT_R * 2;
+    g.save(); g.globalAlpha = 0.25; g.fillStyle = '#000'; g.beginPath(); g.ellipse(x, y, hh * 0.9, hh * 0.35, 0, 0, Math.PI * 2); g.fill(); g.restore();
+    g.save(); g.translate(x, y - hh * 0.9); g.scale(r.face, 1); g.font = Math.round(hh * 1.8) + 'px serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(icon(r.a), 0, Math.sin(now / 250 + r.gx) * hh * 0.08); g.restore();
+  }
+}
+function roamHit(e) {
+  if (!ROAM || typeof UI === 'undefined' || UI.mode !== 'town' || UI.busy) return;
+  const cv = document.getElementById('view'); if (!cv || e.target !== cv) return;
+  const rc = cv.getBoundingClientRect(), x = (e.clientX - rc.left) * cv.width / rc.width, y = (e.clientY - rc.top) * cv.height / rc.height;
+  const r = ROAM.list.find(o => o.sx != null && Math.hypot(o.sx - x, o.sy - o.sr / 2 - y) < o.sr);
+  if (!r) return;
+  e.stopImmediatePropagation(); e.preventDefault(); swallowUntil = performance.now() + SWALLOW_MS;
+  UI.busy = true;
+  wildHunt(Object.assign({}, r.a, { onDone: ok => { if (ok && ROAM) ROAM.list = ROAM.list.filter(o => o !== r); } })).finally(() => { UI.busy = false; try { if (typeof refresh === 'function') refresh(); } catch (e2) {} });
+}
+function installRoam() {
+  if (typeof drawTown !== 'function' || drawTown.__wh1207) return false;
+  const _dt = drawTown;
+  const w = function (cv, G2, UIST, t) { const r = _dt.apply(this, arguments); try { roamDraw(cv, UIST, t); } catch (e) {} return r; };
+  w.__wh1207 = true; drawTown = w;
+  document.addEventListener('pointerdown', roamHit, true);
+  // 짐승을 누른 뒤 따라오는 click 은 건물 누르기로 넘어가지 않게 막는다
+  document.addEventListener('click', e => { if (performance.now() < swallowUntil && e.target && e.target.id === 'view') { e.stopImmediatePropagation(); e.preventDefault(); } }, true);
+  return true;
+}
+
+function install() { if (MG()) MG().addDict(FB_NAMES); const a = installMenu(), b = installPrice(), d = installRoam(); return a && b && d; }
+
+window.WildHunt1207 = { wildHunt, seen, priceMult, KINDS, LOOT_BASE, PROTECTED, roam: () => ROAM };
+if (!install()) window.addEventListener('load', install);
+})();

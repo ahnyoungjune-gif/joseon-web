@@ -1,0 +1,1018 @@
+{
+  "job": "boxer",
+  "name": "Faustkämpfer",
+  "chapters": [
+    "Hofschüler der Faustkunst",
+    "Strohpfahl-Übender",
+    "Marktplatz-Trittkämpfer",
+    "Kreismeister des Faustkampfs",
+    "Lehrmeister der Kampfhalle",
+    "Hauptstadt-Faustmeister",
+    "Rottenführer der Garnison",
+    "Drillmeister der Leibgarde",
+    "Oberlehrer der Hofkampfhalle",
+    "Großmeister aller acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "bx01",
+      "m": "scene",
+      "title": "Dreieckige Schrittarbeit einüben: {a}",
+      "ladder": [
+        "Schmaler Lehmboden hinter dem Haus",
+        "Feines Kiesufer neben dem Bach",
+        "Steiler Kiefernnadelhang",
+        "Pflasterhof der städtischen Übungshalle",
+        "Bretterboden der Fährherberge",
+        "Steinplatz am Klosterglockenturm",
+        "Weiter Exerzierplatz des Ausbildungsamts",
+        "Steinwehrgang der Bergfestung",
+        "Hauptübungsplatz der Königlichen Leibgarde",
+        "Große Dielenhalle der Palastwache"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten auf dem Platz markieren drei Eckpunkte das Dreiecksmuster für die Füße. Mit federnden Knien gleitet der Schwerpunkt geschmeidig dahin, damit kein Ansturm das Gleichgewicht erschüttert.",
+        "opts": [
+          {
+            "t": "Die Knie tief beugen, mit der ganzen Sohle den Boden spüren und im festen Takt treten",
+            "stat": "tac",
+            "ok": "Die Dreiecksbahn fließt wie Wasser, bereit zum Vorstoß oder Ausweichen in jede Richtung.",
+            "ko": "Ungleiche Schrittweiten lassen den Oberkörper bei jedem Richtungswechsel schwanken."
+          },
+          {
+            "t": "Waden und Schenkel anspannen und die Bahn hundertmal in raschem Tempo ablaufen",
+            "stat": "str",
+            "ok": "Tiefe Wurzeln im Unterkörper halten die Haltung selbst bei harten Wendungen felsenfest.",
+            "ko": "Ein plötzlicher Wadenkrampf erzwingt den Abbruch, um das Bein zu lockern und Luft zu holen."
+          },
+          {
+            "t": "Den Lehrspruch des Meisters innerlich aufsagen und jeden Fußwinkel genau ausrichten",
+            "stat": "int",
+            "ok": "Das Begreifen der Fersendrehung lässt den Körper selbst auf engstem Raum leicht kreisen.",
+            "ko": "Zu viel Grübeln verheddert die Füße, sodass ein Spann fast über den anderen stolpert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx02",
+      "m": "scene",
+      "title": "Geraden Fauststoß durch Schlagtraining härten: {a}",
+      "ladder": [
+        "Mit Reishülsen gefüllter Hanfsack",
+        "Mit Gerstenstroh umwickeltes Holzfass",
+        "Mit Hanfseil verschnürter Eichenpfahl",
+        "Mit Flusssand gepackter Baumwollsack",
+        "Mit feinem Kies gefüllter Lederbeutel",
+        "Mit Kordel umwundene Birkensäule",
+        "Doppelter Leinensack mit Eisensandfüllung",
+        "Mit Rohleder bezogener Zelkovenstamm",
+        "Schlagpfahl aus Weißeiche im Heerlager",
+        "Siebenlagiger Geheim-Rotkiefernpfahl"
+      ],
+      "scene": {
+        "setup": "{a} — Davor im Hof richten sich Faustknöchel und Handgelenk schnurgerade aus. Mit lockeren Schultern schnellt der Schlag kurz und scharf aus der Hüftdrehung, ohne die Gelenke zu verletzen.",
+        "opts": [
+          {
+            "t": "Den Schwung aus Hüfte und Rückgrat bündeln und schwere gerade Stöße ins Zentrum treiben",
+            "stat": "str",
+            "ok": "Mit dumpfem Krachen dringt die Wucht bis ins Mark und härtet die Knöchel wie Gusseisen.",
+            "ko": "Reiner Armdruck wirft den Rückstoß direkt zurück und lässt das Handgelenk schmerzen."
+          },
+          {
+            "t": "Den Winkel des Handgelenks fein abstimmen, damit nur Zeige- und Mittelfingerknöchel treffen",
+            "stat": "cra",
+            "ok": "Jeder Treffer sitzt haargenau, ohne dass auch nur ein Stück Haut aufscheuert.",
+            "ko": "Der Ringfingerknöchel streift zuerst entlang und schürft den Handrücken brennend rot auf."
+          },
+          {
+            "t": "Kurze Kampfschreie beim Ausatmen exakt mit dem Moment des Aufpralls vereinen",
+            "stat": "tac",
+            "ok": "Atem und Faust verschmelzen zu einem Takt und entfesseln ermüdungsfreie Schlagserien.",
+            "ko": "Der Atem reißt zu früh ab, sodass den letzten Schlägen jede Spannkraft fehlt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx03",
+      "m": "scene",
+      "title": "Stürmischen Frontalangriff geschmeidig ableiten: {a}",
+      "ladder": [
+        "Ungestümer Anfänger aus der Gasse",
+        "Draufgängerischer jüngerer Mitschüler",
+        "Kräftiger Träger vom Herbergshof",
+        "Großer Kampfschüler aus der Fremde",
+        "Stämmiger Fährmann vom Flussanleger",
+        "Heißblütiger Truppführer aus dem Heerlager",
+        "Starker Offizier der Hauptstadtwache",
+        "Kampferprobter Faustkämpfer der Nordgrenze",
+        "Sonderkrieger der Vorhut des Gardelagers",
+        "Fremdländischer Wachoffizier einer Gesandtschaft"
+      ],
+      "scene": {
+        "setup": "{a} — Mit ungestümer Wucht stürmt das Gegenüber frontal heran und schleudert eine schwere Faust. Statt Kraft gegen Kraft zu setzen, lenken Handfläche und Unterarm die Bahn schräg ab und öffnen eine Lücke.",
+        "opts": [
+          {
+            "t": "Einen halben Schritt seitwärts weichen und das Handgelenk mit dem Handrücken in Laufrichtung weiterleiten",
+            "stat": "tac",
+            "ok": "Vom eigenen Schwung getragen stolpert der Angreifer ins Leere und gibt den Rücken preis.",
+            "ko": "Das Ausweichen kommt einen halben Takt zu spät, sodass die Schulter streift und der Stand wankt."
+          },
+          {
+            "t": "Die Außenseite des Ellbogens weich mit der Handfläche fassen und per Hüftdrehung umlenken",
+            "stat": "cra",
+            "ok": "Wie ein Weidenzweig im Wind gleitet der Schlag ins Leere und entlockt den Zuschauern Staunen.",
+            "ko": "Verkrampfte Finger machen aus dem Ableiten einen harten Zusammenprall, der den Unterarm betäubt."
+          },
+          {
+            "t": "Schulter- und Fußspitzen früh lesen und dicht unter die Deckung schlüpfen, bevor die Faust streckt",
+            "stat": "int",
+            "ok": "Noch ehe Wucht entsteht, ist der Nahraum besetzt und zwingt das Gegenüber erschrocken zurück.",
+            "ko": "Eine Finte lenkt den Blick ab, sodass ein Schlag von der anderen Seite den Stand zurückdrängt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx04",
+      "m": "scene",
+      "title": "Freundschaftlicher Trittkampf im Ring: {a}",
+      "ladder": [
+        "Vollmondtreffen im Unterdorf",
+        "Eingang des städtischen Fünftagemarkts",
+        "Frühlingsfest am Ufer des Nam-Flusses",
+        "Sommerfestplatz vor den Mauern von Songdo",
+        "Herbstring vor dem Provinzamt von Jeonju",
+        "Abendrunde an der Kreuzung am Glockenturm",
+        "Neujahrsvollmondfest am Aeogae-Pass",
+        "Frühlingswettstreit am Berg Mokmyeok",
+        "Acht-Provinzen-Turnier am Osttor",
+        "Vorführungsring vor den Augen des Königs"
+      ],
+      "scene": {
+        "setup": "{a} — Schaulustige bilden einen dichten Kreis, während wiegende Schritte den Wettkampf eröffnen. Strenge Höflichkeit bewahrt vor Verletzungen, doch saubere Fußfeger und Handstöße entscheiden den Sieg.",
+        "opts": [
+          {
+            "t": "Mit weitem Armschwung den Blick nach oben ziehen und dann leicht den inneren Knöchel fegen",
+            "stat": "tac",
+            "ok": "Vom verspielten Armschwung getäuscht verliert der Gegner den Halt und landet sanft auf dem Boden.",
+            "ko": "Zu ausladendes Fuchteln verrät die Absicht, sodass der Gegner mühelos hochspringt und ausweicht."
+          },
+          {
+            "t": "Mit höflicher Verbeugung und fließender Eleganz Stimmung und Würde des Rings heben",
+            "stat": "cha",
+            "ok": "Tadellose Etikette und schwungvolle Technik ernten ringsum kräftigen Beifall und hohes Lob.",
+            "ko": "Eitles Prunken öffnet eine Lücke am Gewandsaum und endet mit verlegenem Lächeln im Rückzug."
+          },
+          {
+            "t": "Gewohnheiten und Gewichtsverlagerung ruhig beobachten und im Einbeinstand gegen die Brust stoßen",
+            "stat": "int",
+            "ok": "Ein leichter Stoß mit flacher Hand treibt den Gegner drei Schritte zurück und sichert klaren Sieg.",
+            "ko": "Zu zögerliches Abwarten ruft Spott der Menge hervor und treibt zu einem hastigen Vorstoß."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx05",
+      "m": "scene",
+      "title": "Geschwollene Faustgelenke heilsam umwickeln: {a}",
+      "ladder": [
+        "Heißes Baumwolltuch mit Salzwasser",
+        "Gedämpfter Beifußwickel aus Hanfleinen",
+        "Zerstoßene frische Molchschwanzblätter",
+        "Warmer Umschlag aus Reisweintrester",
+        "Dampftuch mit Mutterwurzelsud",
+        "Umschlag aus Färberdistel und Engelwurz",
+        "Kiefernharzpflaster mit Spreublumenwurzel",
+        "Kräuterwickel der Volksapotheke",
+        "Geheime Knochensalbe der Hofärzte",
+        "Sehnenpulver der Hofapotheke"
+      ],
+      "scene": {
+        "setup": "{a} — Nach hartem Schlagtraining brennen Handrücken und Fingerknöchel steif und heiß. Der sorgsam bereitete Umschlag muss mit richtiger Wärme aufgelegt werden, um Blutstau zu lösen und Sehnen zu beruhigen.",
+        "opts": [
+          {
+            "t": "Mit dem Daumen gleichmäßig die Druckpunkte jedes Gelenks massieren und den Wickel sauber binden",
+            "stat": "cra",
+            "ok": "Der dunkle Stau weicht restlos, und die Finger lassen sich spürbar geschmeidiger schließen.",
+            "ko": "Der Verband sitzt zu stramm, sodass die Fingerspitzen kribbeln und alles neu gewickelt werden muss."
+          },
+          {
+            "t": "Heilwirkung und Wärmehaltung aus Heilschriften beachten und rasch ein Decktuch darüberlegen",
+            "stat": "int",
+            "ok": "Milde Wärme zieht tief bis an die Knochen und lässt die Schwellung sichtbar abklingen.",
+            "ko": "Falsch geschätzte Hitze rötet beinahe den Handrücken und zwingt zum schnellen Abnehmen."
+          },
+          {
+            "t": "Beim Stammkräuterhändler reichlich gute Ware aushandeln und auch die Mitschüler versorgen",
+            "stat": "biz",
+            "ok": "Große Mengen zu fairem Preis bewahren die gesamte Übungshalle vor Handgelenksbeschwerden.",
+            "ko": "Sparsamkeit am falschen Ort bringt überlagerte Kräuter mit starkem Geruch, aber schwacher Wirkung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx06",
+      "m": "scene",
+      "title": "Bewaffneten Unruhestifter auf engem Raum überwältigen: {a}",
+      "ladder": [
+        "Schäbige Hinterstube einer Gassenschenke",
+        "Seidenladen hinter den Marktbuden",
+        "Dachkammer einer Hafenherberge",
+        "Gitterflur im örtlichen Pfandhaus",
+        "Enge Kräuterkammer in der Apothekergasse",
+        "Kajüte auf einem Ausflugsboot am Fluss",
+        "Hinterstube am Leihbuchladen der Ämter",
+        "Rechnungsstube im Stammhaus einer Handelsgilde",
+        "Schmaler Aktenflur im Bezirksamt",
+        "Schlafhallengang im Gesandtenhof Taepyeonggwan"
+      ],
+      "scene": {
+        "setup": "{a} — In der engen Ecke, wo kaum ein Fuß Platz findet, fuchtelt ein Grobian mit kurzem Messer vor den Leuten. Da weite Bewegungen unmöglich sind, müssen kurze Schritte und ein Handkantenschlag sofort entscheiden.",
+        "opts": [
+          {
+            "t": "Pfeiler und Hausrat als Deckung nutzen, dicht heranrücken und mit der Handkante aufs Handgelenk schlagen",
+            "stat": "tac",
+            "ok": "Klirrend fällt die Klinge zu Boden, und ein rascher Armhebel drückt den Täter reglos nieder.",
+            "ko": "Der Ellbogen stößt an eine Tischkante, sodass der Hieb verfehlt und der Ärmelsaum reißt."
+          },
+          {
+            "t": "Aus kürzester Distanz einen explosiven Kurzstoß direkt auf das Sonnengeflecht setzen",
+            "stat": "str",
+            "ok": "Ohne Ausholbewegung trifft der Schlag ins Ziel und lässt den Randalierer ohnmächtig zusammensacken.",
+            "ko": "Im allzu dichten Gedränge fehlt die Wucht, sodass erst zwei Nachstöße den Gegner fällen."
+          },
+          {
+            "t": "Mit tiefem, scharfem Befehlston den Blick fesseln, damit Verängstigte zuerst nach hinten entkommen",
+            "stat": "spe",
+            "ok": "Im kurzen Zögern des Grobians weichen alle sicher zurück und geben die Angriffslinie frei.",
+            "ko": "Aufgeschreckt vom Ruf schlägt der Mann wild um sich und zertrümmert etliches Geschirr."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx07",
+      "m": "scene",
+      "title": "Innere Schlagkraft ohne Berührung prüfen: {a}",
+      "ladder": [
+        "Mit Fensterpapier bespannter Holzrahmen",
+        "Windgeschützter Docht einer Öllampe",
+        "Hanfvorhang unter dem Dachvorsprung",
+        "Bündel aus drei Lagen Maulbeerpapier",
+        "Mit klarem Wasser gefüllte Tonschale",
+        "An Seidenfaden hängendes Kupferwindspiel",
+        "Fünflagiger Vorhang aus Bambusstäben",
+        "Mit Perillaöl getränktes Papierfenster",
+        "Doppelte Lederzieltafel der Übungshalle",
+        "Weißer Papierschirm für die Großmeisterprüfung"
+      ],
+      "scene": {
+        "setup": "{a} — Eine Spanne davor hält die Faust inne, während sich die Kraft tief im Unterbauch sammelt. Wahre Entladungskraft zeigt sich erst, wenn allein Faustwind und scharfe Erschütterung ohne Kontakt Wirkung erzielen.",
+        "opts": [
+          {
+            "t": "Die Kraft von der Fußsohle über Hüfte und Schulter bis in die Knöchel in einem Blitz bündeln",
+            "stat": "cra",
+            "ok": "Mit reißendem Luftknall erbebt das Ziel exakt, und der zusehende Lehrmeister nickt anerkennend.",
+            "ko": "Verspannte Schultersehnen zerstreuen den Faustwind, sodass sich am Ziel rein gar nichts regt."
+          },
+          {
+            "t": "Mit tiefem, stillem Einatmen den Unterbauch füllen und den Schlag blitzartig ausatmend abfeuern",
+            "stat": "int",
+            "ok": "Atem und Kraftentladung greifen nahtlos ineinander und beweisen Wucht ohne jede Berührung.",
+            "ko": "Zu langes Luftanhalten treibt nur Röte ins Gesicht und lässt die Bewegung stumpf abbrechen."
+          },
+          {
+            "t": "Den Unterkörper wie Fels verankern und mit ganzer Muskelkraft scharfen Faustwind nach vorn pressen",
+            "stat": "str",
+            "ok": "Ein heftiger Luftstoß fegt geradewegs nach vorn und versetzt das Ziel deutlich in Bewegung.",
+            "ko": "Übereifer schiebt die Faust zu weit vor, sodass die Knöchel die Fläche direkt anstupsen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx08",
+      "m": "scene",
+      "title": "Grundlagen der Selbstverteidigung lehren: {a}",
+      "ladder": [
+        "Schüchterner Strubbelkopf aus der Nachbarschaft",
+        "Kleine Dorfschüler auf dem Heimweg",
+        "Laufbursche der Kräuterapotheke im Abenddienst",
+        "Junges Geschwisterpaar im Gefolge von Hausierern",
+        "Stalljunge an den Trögen der Poststation",
+        "Junge Gehilfen vom Trockenfischmarkt",
+        "Bücherboten aus den Gassen der Hauptstadt",
+        "Junger Diener aus dem Innenhof eines Adelshauses",
+        "Frisch aufgenommene Knabenklasse der Kampfhalle",
+        "Junge Königssprosse der Hofsippen-Schule"
+      ],
+      "scene": {
+        "setup": "{a} — Zum Schutz auf unsicheren Wegen versammelt sich die junge Schar zum Einüben einfacher Abwehrgriffe. Da die Knochen noch zart sind, geht geschicktes Losreißen und Hilferufen vor roher Gewalt.",
+        "opts": [
+          {
+            "t": "Freundlich auf Augenhöhe gehen und vorzeigen, wie man sich über die Daumenlücke aus Griffen dreht",
+            "stat": "cha",
+            "ok": "Ängstliche Mienen hellen sich auf, und paarweise gelingt das Befreien des Handgelenks sofort.",
+            "ko": "Allzu sanfte Nachsicht lässt das Üben in Herumalbern kippen und kostet Mühe beim Ordnen."
+          },
+          {
+            "t": "Kurze, einprägsame Rufverse mit drei Schritten aus Abwehr und Rückzug verbinden",
+            "stat": "spe",
+            "ok": "Mit lautem Mitrufen bewegt sich der Körper wie von selbst, sodass die Griffe im Ernstfall sitzen.",
+            "ko": "Zu lange Merksprüche verwirren die Zunge, während Hände und Füße durcheinandergeraten."
+          },
+          {
+            "t": "Je nach Wuchs und Armlänge einzeln die Ellbogendeckung vor empfindlichen Stellen korrigieren",
+            "stat": "cra",
+            "ok": "Selbst schmächtige Gestalten finden eine feste, flinke Deckung ohne offene Blößen.",
+            "ko": "Einzelkorrekturen lassen die hintere Reihe unruhig werden und die Aufmerksamkeit schwinden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx09",
+      "m": "scene",
+      "title": "Unsaubere Haltung einer klassischen Kampfform richten: {a}",
+      "ladder": [
+        "Vorhandstoß der Spähpferd-Form",
+        "Schräge Ellbogenabwehr der Wirbelform",
+        "Einbeiniger Lockstand des Hängefußes",
+        "Eindringender Konterstoß des Fließellbogens",
+        "Hoch-Tief-Deckung der Sieben-Sterne-Faust",
+        "Gedrehte Körperwende des Umkehrdrachens",
+        "Tiefe Lauerstellung des Kauernden Tigers",
+        "Lückenstoß der Abwärtsklinge",
+        "Wickelhebel der Umarmenden Faust",
+        "Frontaler Gegenstoß der Vier-Mitten-Form"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Üben nach dem klassischen Kampfbuch weichen Fingerspitzenhöhe und hinterer Fußwinkel leicht ab. Ein Abgleich alter Holzschnitte und Randnotizen soll den echten Kampfsinn wiederbeleben.",
+        "opts": [
+          {
+            "t": "Wort für Wort den Lehrvers deuten, um das Ineinandergreifen von Angriff und Schutz zu ergründen",
+            "stat": "int",
+            "ok": "Sobald der verborgene Sinn klar wird, verbinden sich die Übergänge blitzschnell miteinander.",
+            "ko": "Reines Textgrübeln macht die tatsächliche Ausführung am Ende hölzern und abgehackt."
+          },
+          {
+            "t": "Vor einem spiegelglatten Wasserkrug Schulterlinie und Kniehöhe hunderte Male verfeinern",
+            "stat": "cra",
+            "ok": "Makellose Lehrbuchhaltung geht in Fleisch und Blut über und schließt jede kleinste Lücke.",
+            "ko": "Bloßes Feilen am äußeren Bild nimmt dem Fauststoß spürbar die schwere Wucht."
+          },
+          {
+            "t": "Mit einem Kameraden lebendig kreuzen und Distanz sowie Winkel praxisnah anpassen",
+            "stat": "tac",
+            "ok": "Im echten Schlagabtausch wandelt sich ein sperriger Schritt zur idealen Konterstellung.",
+            "ko": "Steigender Eifer drängt das Buchstudium beiseite und mündet in freies Übungsgefecht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx10",
+      "m": "scene",
+      "title": "Standfuß des Gegners mit präzisem Fußfeger brechen: {a}",
+      "ladder": [
+        "Flinkfüßiger Raufbold aus dem Viertel",
+        "Wendiger Gaukler vom Marktplatz",
+        "Wanderkampfkünstler aus der Fremde",
+        "Ungeschlagener Seriensieger des Kreisrings",
+        "Fußtechnik-Könner vom Sandufer",
+        "Junger Auswahlkämpfer der Hauptstadt",
+        "Leichtfüßiger Späher der Ausbildungsbehörde",
+        "Behänder Plänkler des Garderegiments",
+        "Berufener Kampflehrer aus der Festung Hwaseong",
+        "Letzter Endgegner beim Turnier der acht Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Das Gegenüber bewegt sich auf so flinken Sohlen, dass vorschnelle Fauststöße nur Luft schneiden. Genau im Bruchteil der Belastung eines Beins muss der Knöchel sauber eingehakt und weggezogen werden.",
+        "opts": [
+          {
+            "t": "Mit hoher Handfinte den Blick binden und dann mit der Fußwölbung den vorderen Knöchel angeln",
+            "stat": "tac",
+            "ok": "Während die Hände oben abwehren, gleitet das Standbein weg und wirft den Gegner in den Sand.",
+            "ko": "Die flache Finte wird durchschaut, sodass der Gegner zurückspringt und nur die Zehen streifen."
+          },
+          {
+            "t": "Mit feinem Zehengespür die gegnerische Ferse kurz vor dem Aufsetzen sanft wegdrehen",
+            "stat": "cra",
+            "ok": "Fast ohne Kraftaufwand verliert das Gegenüber den Tritt und sinkt rudernd auf ein Knie.",
+            "ko": "Etwas zu frühes Eintreten lässt Schienbein auf Schienbein prallen, sodass beide das Gesicht verziehen."
+          },
+          {
+            "t": "Den Schrittrhythmus auszählen und den Fangfuß vorab genau in die Bahn des dritten Tritts stellen",
+            "stat": "int",
+            "ok": "Der Gegner läuft selbst in die gestellte Falle und verliert überrumpelt das Gleichgewicht.",
+            "ko": "Ein plötzlicher Tempowechsel bringt die Zählung durcheinander und drängt in den Rückwärtsgang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx11",
+      "m": "scene",
+      "title": "Mit verbundenen Augen heransausenden Treffern entgehen: {a}",
+      "ladder": [
+        "Fünf geworfene Kiefernzapfen",
+        "Geflochtener Strohball",
+        "Rotes Bohnen-Wurfsäckchen",
+        "Stoffumwickelte Bambusstockspitze",
+        "Aus acht Richtungen fliegende Tuchbündel",
+        "Versetzte Stöße mit dem Holzschwert",
+        "Schwere Knoten am Hanfseilende",
+        "Beidseitig schwingende Polsterkeulen",
+        "Rasch aufeinanderfolgende Rattangerten",
+        "Aus totem Winkel gestoßene Langstange"
+      ],
+      "scene": {
+        "setup": "{a} — Schwarzes Leinen verdeckt beide Augen, während ringsum unvermittelt Geschosse und Stöße heranfliegen. Allein feines Luftschneiden und leise Sohlen müssen genügen, um Richtung zu ahnen und geschmeidig auszuweichen.",
+        "opts": [
+          {
+            "t": "Den Atem lautlos halten und allein nach dem Luftzug an Ohr und Wange den Kopf neigen",
+            "stat": "int",
+            "ok": "Wie mit unsichtbarem Blick gleitet ein Streifzug nach dem anderen haarscharf am Ohr vorbei.",
+            "ko": "Überreizte Nerven zucken schon bei fallendem Laub zusammen und verleiten zu Fehlbewegungen."
+          },
+          {
+            "t": "Hüfte und Knie locker halten, um den Rumpf bei jedem Anflug einen halben Takt früher wegzudrehen",
+            "stat": "tac",
+            "ok": "Nur der Gewandsaum flattert leicht, während sämtliche Treffer ins Leere schneiden.",
+            "ko": "Dem ersten Anflug gelingt das Ausweichen, doch beim Aufrichten trifft der zweite Schlag die Schulter."
+          },
+          {
+            "t": "Über die Fußsohlen feinste Bodenschwingungen der gegnerischen Schritte erspüren",
+            "stat": "cra",
+            "ok": "Noch vor dem Abwurf wird die Richtung erkannt und mit einem Schritt in den toten Winkel gemieden.",
+            "ko": "Mehrere Schritte ringsum vermischen die Erschütterung und lenken das Ducken auf die falsche Bahn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx12",
+      "m": "scene",
+      "title": "Umklammertes Handgelenk geschickt herausdrehen: {a}",
+      "ladder": [
+        "Übermütiger Mitschüler aus dem Jahrgang",
+        "Betrunkener Zecher mit Griff am Ärmel",
+        "Armstarker Schmiedegehilfe",
+        "Streitsüchtiger Marktplatz-Raufbold",
+        "Beidhändig zupackender Hafenstrolch",
+        "Wie mit Fangseil zudrückender Gerichtsdiener",
+        "Hebelkundiger Kämpfer einer fremden Schule",
+        "Lederbehandschuhter Ausbilder der Truppe",
+        "Zwei kräftige Männer an beiden Handgelenken",
+        "Für Griffkunst berühmter Altmeister"
+      ],
+      "scene": {
+        "setup": "{a} — Wie eine Eisenzange presst der fremde Griff das Handgelenk zusammen, sodass bloßes Ziehen nichts bewegt. Über die schwächste Nahtstelle zwischen Daumen und Fingern muss der Ellbogen das Gelenk heraushebeln.",
+        "opts": [
+          {
+            "t": "Die Finger strecken und den Ellbogen wie einen Hebel genau durch die Daumenlücke hochführen",
+            "stat": "cra",
+            "ok": "Selbst der härteste Griff öffnet sich sanft, und das Handgelenk schlüpft glatt wie ein Fisch heraus.",
+            "ko": "Ein schiefer Drehwinkel drückt gegen die vier dicken Finger und löst die Klammer nicht sofort."
+          },
+          {
+            "t": "Rückzug antäuschen, dann einen halben Schritt vorgehen und das Gelenk im Gegenzug verriegeln",
+            "stat": "tac",
+            "ok": "Der gegenhaltende Greifer verliert die Mitte und gerät selbst in einen hilflosen Gegenhebel.",
+            "ko": "Zu langsames Vorgehen erlaubt der freien Hand des Gegners, auch noch nach dem Kragen zu greifen."
+          },
+          {
+            "t": "Mit gelassener Miene und schlagfertigem Scherz die Spannung lockern und blitzschnell herausziehen",
+            "stat": "cha",
+            "ok": "Ein kurzes Stutzen lockert die Finger gerade genug, um lächelnd und mühelos freizukommen.",
+            "ko": "Unbeeindruckt vom Spruch drückt die Faust noch fester zu und hinterlässt rote Abdrücke."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx13",
+      "m": "scene",
+      "title": "Lehrtafeln und Merkverse übersichtlich verfassen: {a}",
+      "ladder": [
+        "Einzelblatt der Grundhaltungen",
+        "Spurenheft für Dreischritt-Bewegung",
+        "Einführungsentwurf der Dreistufen-Deckung",
+        "Zwölfteiliges Heft der Ketten-Schnellfaust",
+        "Geheimschrift des weichen Ableitens",
+        "Lehrrolle für Atemführung und Schlagkraft",
+        "Bildband zur waffenlosen Entwaffnung",
+        "Band der sechsunddreißig Faustgänge",
+        "Standardlehrbuch der Garnisons-Faustkunst",
+        "Gesamtkompendium der Faustkunst für den Königshof"
+      ],
+      "scene": {
+        "setup": "{a} — Damit hart erarbeitete waffenlose Kunst nicht in Vergessenheit gerät, beginnt die Niederschrift. Reihenfolge, Schrittrichtung und Atemtakt müssen für kommende Schüler auf einen Blick verständlich sein.",
+        "opts": [
+          {
+            "t": "Fußabdrücke mit durchgezogenen und gepunkteten Linien trennen und Faustbahnen fein tuschen",
+            "stat": "cra",
+            "ok": "Anschauliche Zeichnungen lassen Leser allein über die Fußspuren flüssig in jede Form finden.",
+            "ko": "Überlagerte Tuschlinien bei Drehungen machen linke und rechte Fußzeichen schwer unterscheidbar."
+          },
+          {
+            "t": "Sperriges Gelehrtenchinesisch streichen und in vierhebige, leicht singbare Merkverse fassen",
+            "stat": "int",
+            "ok": "Selbst Leseanfänger sprechen die Verse laut mit und begreifen sofort den Kern jeder Bewegung.",
+            "ko": "Strenges Silbenzählen lässt feine Hinweise zur richtigen Muskelspannung unter den Tisch fallen."
+          },
+          {
+            "t": "Papierhändler und Holzschneider aufsuchen, um haltbare Ausgaben auf festem Papier zu drucken",
+            "stat": "biz",
+            "ok": "Kluge Kostenplanung liefert robuste Bände, die auch bei eifrigem Blättern nicht verschleißen.",
+            "ko": "Zu dünnes Papier lässt Tusche auf die Rückseite durchschlagen und erzwingt Abschriften."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx14",
+      "m": "scene",
+      "title": "Empfindliches Gut unversehrt durch Angriffe tragen: {a}",
+      "ladder": [
+        "Am Brunnen geschöpfter Wasserkrug",
+        "Frisch aufgekochte Arzneiflasche aus Porzellan",
+        "Weicher Bohnenquark auf kleinem Tablett",
+        "Randvoll mit Öl gefüllte Lampenschale",
+        "Frisch gebrannte weiße Porzellanschüssel",
+        "Neu gefasster Kasten mit Schriftrollen",
+        "Seladon-Räuchergefäß für Ahnenriten",
+        "Kristallweinkanne für die Festtafel",
+        "Königliches Schriftalbum für die Hofbibliothek",
+        "Weiße Jadebüchse mit Tribut-Bergwurzel"
+      ],
+      "scene": {
+        "setup": "{a} — Mit dieser zerbrechlichen Kostbarkeit auf einer Hand stellen sich plötzlich grobe Streitsucher mit Fäusten in den Weg. Kein Stoß darf das Gut erschüttern, während freie Glieder allein die Angreifer abweisen.",
+        "opts": [
+          {
+            "t": "Die tragende Hand waagerecht an der Hüfte fixieren und nur mit freiem Ellbogen und Schulter abwehren",
+            "stat": "cra",
+            "ok": "Ohne dass ein Tropfen schwappt, prallen drei Angriffe hintereinander sauber ab.",
+            "ko": "Der Rückstoß wandert über die Schulter und lässt das kostbare Stück bedenklich klappern."
+          },
+          {
+            "t": "Mit gleitendem Schritt auf gleicher Höhe in tote Winkel kreisen und Knie per Fronttritt fernhalten",
+            "stat": "tac",
+            "ok": "Wie auf glattem Eis bleibt der Rumpf waagerecht und hält jeden Dränger sicher auf Abstand.",
+            "ko": "Hastiges Rückwärtsgehen bleibt an einem Stein hängen, sodass die Last knapp vor der Brust gerettet wird."
+          },
+          {
+            "t": "Wert und schwere Folgen streng benennen, um den Angreifern vor dem ersten Schlag den Mut zu nehmen",
+            "stat": "spe",
+            "ok": "Eisige Ruhe und klare Warnung lassen die Störenfriede vor der Verantwortung zurückweichen.",
+            "ko": "Während vorn geredet wird, greift hinten ein Kumpan zu und erzwingt ein knappes Wegdrehen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx15",
+      "m": "scene",
+      "title": "Morgendliches Fausttraining in klirrender Kälte: {a}",
+      "ladder": [
+        "Dünn überfrorener Brunnenrand",
+        "Bereifter Pfad im Bambushain",
+        "Eiskalte Sandbank im Flusswind",
+        "Bergpavillon im leichten Schneegestöber",
+        "Mit Eiszapfen behangener Festungsweg",
+        "Zugefrorenes Wasserfallbecken im Gebirge",
+        "Sturmumtoster Leuchtturm auf dem Pass",
+        "Schneegepeitschter Posten der Nordgrenze",
+        "Dicke Eisdecke auf dem Winterfluss",
+        "Steinterrasse des Himmelsaltars am Schneegipfel"
+      ],
+      "scene": {
+        "setup": "{a} — Beim ersten Hahnenschrei gefriert der Atem weiß, als das Gewand festgegürtet wird. Klamme Finger und steife Gelenke müssen von innen her erwärmen, damit bitterer Frost keinen Fauststoß lähmt.",
+        "opts": [
+          {
+            "t": "Mit ruhiger Atmung und weichem Armkreisen innere Wärme wecken und erst dann das Tempo steigern",
+            "stat": "int",
+            "ok": "Wärme steigt aus dem Unterbauch bis in die Finger und treibt heißen Schweiß über den Rücken.",
+            "ko": "Ein hastiger Tritt mit noch kalten Gelenken zieht schmerzhaft in die Kniekehlensehne."
+          },
+          {
+            "t": "Der Kälte trotzen und hundert verkettete Formen ohne Pause durchziehen, um den Frost zu brechen",
+            "stat": "str",
+            "ok": "Wuchtige Kampfschreie lassen weißen Dampf aufsteigen, bis der ganze Leib wie ein Kohlenbecken glüht.",
+            "ko": "Zu hastig eingesogene Eisluft sticht kalt in der Brust und löst heftigen Hustenreiz aus."
+          },
+          {
+            "t": "Glattes Eis und Reif mit gekrallten Zehen greifen, um feinstes Gleichgewicht zu schärfen",
+            "stat": "tac",
+            "ok": "Auf tückischem Grund geschulter Tritt verleiht fortan auf jedem glatten Boden sicheren Stand.",
+            "ko": "Bei einer Drehung rutscht die Ferse weg, sodass nur ausgebreitete Arme den Sturz verhindern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx16",
+      "m": "scene",
+      "title": "Ohne Streifen durch engste Zwischenräume schlüpfen: {a}",
+      "ladder": [
+        "Mit Wäscheleinen verspannte Hintergasse",
+        "Dichter Stangenwald der Marktzelte",
+        "Windbewegter Hain aus Riesenbambus",
+        "Übungsfeld mit glockenbehangenen Pfählen",
+        "Schmaler Lagergang zwischen hohen Warenballen",
+        "Mit frischer Tusche bestrichenes Seillabyrinth",
+        "Schwingendes Holzgerüst mit Pendelgewichten",
+        "Lagerpalisade aus gekreuzten Lanzenschäften",
+        "Drehbares Holzpuppenfeld mit Übungsklingen",
+        "Neunfach gewundene Pflaumenblüten-Pfahlreihe"
+      ],
+      "scene": {
+        "setup": "{a} — Am Eingang bleibt kaum eine Schulterbreite Platz, doch kein Gewandsaum darf beim Durchqueren anstoßen. Eingeklappte Schultern und drehende Hüften entscheiden über das Überleben eines Faustkämpfers.",
+        "opts": [
+          {
+            "t": "Die Schultern schräg eindrehen und wie ein Fisch im Wasser durch jeden engen Spalt gleiten",
+            "stat": "tac",
+            "ok": "Ohne ein einziges Glöckchen zu rühren ist die Gegenseite erreicht und versetzt alle in Staunen.",
+            "ko": "An der letzten Biegung bleibt der Ärmelsaum leicht hängen und hinterlässt ein feines Zittern."
+          },
+          {
+            "t": "Vor dem Start die gesamte Anordnung und den Fluss freier Lücken fünf Schritte voraus einprägen",
+            "stat": "int",
+            "ok": "Jede Sackgasse wird gemieden und der freieste Pfad in einem einzigen Zug durchquert.",
+            "ko": "Wechselnder Schwungtakt der Hindernisse verwirrt den Plan im Kopf und lässt den Schritt stocken."
+          },
+          {
+            "t": "Allein auf den Fußballen federleicht abspringen und landen, um Geräusch und Schwingung zu tilgen",
+            "stat": "cra",
+            "ok": "Unhörbar leichte Sprünge tragen spurlos durch das gesamte Hindernisfeld.",
+            "ko": "Beim Aufkommen gibt der Knöchel leicht nach, sodass ein Knie seitlich das Holz streift."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx17",
+      "m": "scene",
+      "title": "Tobenden Unruhestifter über Pulsdruckpunkte stilllegen: {a}",
+      "ladder": [
+        "Betrunken lärmender Bursche aus dem Dorf",
+        "In der Schenke randalierender Würfelspieler",
+        "Vor Kränkung außer sich geratener Bittsteller",
+        "Beim Fest in Streit geratener Fremder",
+        "Aufgebrachter Verwandter vor dem Gefängnistor",
+        "Angetrunkener Müßiggänger auf einer Festmatte",
+        "Streitender Prüfling vor dem Militärprüfungsplatz",
+        "Mit Gong in einen Amtszug stürmender Bürger",
+        "Im Drill überhitzter junger Rekrut",
+        "Bei Hofbankett handgreiflicher Adelsspross"
+      ],
+      "scene": {
+        "setup": "{a} — Aufgepeitschte Wut lässt das Gegenüber blindlings mit den Armen schlagen und droht alles ins Chaos zu stürzen. Da Wunden oder Brüche übles Nachspiel hätten, müssen Druckpunkte an Puls und Schulter sanft die Kraft nehmen.",
+        "opts": [
+          {
+            "t": "Pulstor am inneren Handgelenk und Lähmpunkt unter der Achsel präzise mit den Fingerspitzen drücken",
+            "stat": "cra",
+            "ok": "Sofort erschlaffen die kribbelnden Arme, und verdutzt lässt sich der Streithahn auf eine Bank nieder.",
+            "ko": "Dicke Kleidung verschiebt den Griff um Fingerbreite, sodass ein zweiter Armriegel nötig wird."
+          },
+          {
+            "t": "Unter den Schwung tauchen, beide Arme sanft auf dem Rücken kreuzen und ruhig zureden",
+            "stat": "cha",
+            "ok": "Ohne Verletzungsabsicht gehalten, beruhigt sich der schwere Atem und der Aufruhr legt sich.",
+            "ko": "Beruhigende Worte wirken wie Belehrung und kosten schweißtreibendes Festhalten gegen heftiges Zerren."
+          },
+          {
+            "t": "Gaffer streng zurückweisen und den Hitzkopf zur Wahrung seines Gesichts leise ins Nebenzimmer führen",
+            "stat": "spe",
+            "ok": "Ohne fremde Blicke wahrt das Gegenüber Haltung, kühlt ab und schildert ehrlich seine Not.",
+            "ko": "Noch mehr Neugierige strömen murmelnd herbei und stacheln den Trotz erst recht an."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx18",
+      "m": "scene",
+      "title": "Beidhändige Doppelfaust-Serien im Wechsel schlagen: {a}",
+      "ladder": [
+        "Zwei Strohbälle unter dem Dachvorsprung",
+        "Verschieden hoch hängende Leinensäcke",
+        "Drei an Schnüren aufgereihte Flaschenkürbisse",
+        "Im Wind flatternde rote Seidenbahn",
+        "Lederpolster in einem Vierpfostenrahmen",
+        "Wattebäusche auf federnden Bambusstäben",
+        "Vierflügeliges drehbares Holzrad",
+        "Mit Bronzeglocken bestücktes Zielgestell",
+        "Offene Handflächen einer Sechsarm-Holzpuppe",
+        "Nach acht Seiten kreisende Rattanscheibe"
+      ],
+      "scene": {
+        "setup": "{a} — Vor dem wild hin und her springenden Ziel gilt es, rechte und linke Faust in exakt gleichem Tempo und Gewicht zu verketten. Nur ohne einseitige Schwäche entsteht ein lückenloser Fausthagel.",
+        "opts": [
+          {
+            "t": "Den Rückzug der rechten Faust direkt als Federung nutzen, um die linke pausenlos vorzuschnellen",
+            "stat": "tac",
+            "ok": "Zwei Fäuste treffen wie vier im Dauerfeuer und lassen dem Ziel keinen Raum zum Ausbrechen.",
+            "ko": "Ein zurückschnellendes Ziel prallt gegen den Takt auf die Faust und reißt den Fluss ab."
+          },
+          {
+            "t": "Bahn und Handgelenkspannung der seltener genutzten Linken bewusst angleichen",
+            "stat": "cra",
+            "ok": "Beide Seiten klingen im Aufprall völlig gleich und beweisen ausgewogene Schlagkraft.",
+            "ko": "Volle Aufmerksamkeit auf links lässt die rechte Deckung sinken und öffnet die Brust."
+          },
+          {
+            "t": "Bis Schultern und Rückenmuskeln brennen das Höchsttempo gnadenlos durchhalten",
+            "stat": "str",
+            "ok": "Jenseits der Atemnot bewegen sich die Arme wie von selbst im blitzschnellen Schlagwirbel.",
+            "ko": "Gegen Ende werden die Arme bleischwer, sodass die Fausthöhe merklich absackt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx19",
+      "m": "scene",
+      "title": "Waffenloser Wettstreit mit angereistem Gast: {a}",
+      "ladder": [
+        "Trittkampf-Meister aus der Nachbarstadt",
+        "Wandernder Faustkampfkönner aus dem Süden",
+        "Kampfmönch aus einem entlegenen Bergkloster",
+        "Kampferprobter Kämpfer aus Pyeongan",
+        "Angereister Krieger von der Insel Tamna",
+        "Ausbilder der Karawanenwache aus Songdo",
+        "Einsiedler-Altmeister aus Gangwon",
+        "Kampfbegleiter der Liaodong-Gesandten",
+        "Meister der leeren Hand aus dem Gefolge von Ryukyu",
+        "Trittkampf-Meister der Südprovinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Vom guten Ruf angelockt, tauscht der weitgereiste Gast im Hof eine höfliche Verbeugung zum Übungskampf. Ungewohnte Takte und Handgriffe der fremden Schule müssen durchschaut und mit heimischer Meisterschaft beantwortet werden.",
+        "opts": [
+          {
+            "t": "Die ersten drei Gänge einen halben Schritt nachgeben, um Lieblingsgriffe und Atemlänge zu prüfen",
+            "stat": "int",
+            "ok": "Eigenwillige Gegenrhythmen werden rasch durchschaut und mit präzisem Konter sauber gekontert.",
+            "ko": "Während des Abtastens drängt eine fremde Schlagkette unbequem bis in die Hofecke."
+          },
+          {
+            "t": "Mit klassischer Schrittarbeit und gerader Faust aufrecht dagegenhalten und würdevoll dominieren",
+            "stat": "tac",
+            "ok": "Unerschütterliche Grundschule bricht jede Finte, bis der Gast bewundernd beide Hände reicht.",
+            "ko": "Eine ungewohnte Handkantenbahn durchdringt einmal die Deckung und zeichnet Staub ans Revers."
+          },
+          {
+            "t": "Nach dem Kampf Tee und Gebäck reichen, offen Geheimnisse austauschen und Freundschaft schließen",
+            "stat": "cha",
+            "ok": "Tiefe Fachgespräche schenken wertvolle Einsichten und einen treuen Freund in der Kampfwelt.",
+            "ko": "Gekränkter Stolz nach der Niederlage bleibt unbemerkt und sorgt für einen kühlen Abschied."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx20",
+      "m": "scene",
+      "title": "Fingerspitzen durch senkrechte Handkantenstöße stählen: {a}",
+      "ladder": [
+        "Holzbottich voll Buchweizenspelzen",
+        "Irdenes Gefäß mit ungeschälter Gerste",
+        "Tonkrug voll gerösteter Mungbohnen",
+        "Weite Schüssel voll grobem Flusssand",
+        "Großer Krug mit roten Bohnen und Kieselsteinen",
+        "Eisenkessel voll warmem grobem Salz",
+        "Eichenfass voll runder Bachsteine",
+        "Schwarzer Sandkrug mit Eisenkugeln",
+        "In Kräutersud erhitzter Eisensandbottich",
+        "Großer Geheimkrug mit Fünfkorn und Eisensand"
+      ],
+      "scene": {
+        "setup": "{a} — Im tiefen Reiterstand davor stoßen vier geschlossene Finger senkrecht wie eine Klinge hinein. Fingerspitzen und Handkante müssen hart wie Bambusspeerspitzen werden, um selbst Rüstungsfugen zu durchdringen.",
+        "opts": [
+          {
+            "t": "Vier Fingerspitzen bündig ausrichten und kerzengerade einstoßen, ohne das Nagelbett abzuknicken",
+            "stat": "cra",
+            "ok": "Wie eine Pfeilspitze gleiten die Finger glatt und tief bis zum Handgelenk hinab.",
+            "ko": "Die leicht gekrümmte Mittelfingerspitze knickt beim Eintauchen ein und schmerzt unter dem Nagel."
+          },
+          {
+            "t": "Brennende Reibung ertragen und links wie rechts fünfhundert Stöße ohne Unterbrechung vollenden",
+            "stat": "str",
+            "ok": "Trotz rauer Hitze bildet sich an beiden Handkanten feste, glatte Hornhaut.",
+            "ko": "Übertriebener Eifer scheuert die Haut zwischen den Fingern wund und erzwingt eine Übungspause."
+          },
+          {
+            "t": "Beim Einstoßen scharf ausatmen und beim Herausziehen fest zupacken, um auch den Krallengriff zu schulen",
+            "stat": "int",
+            "ok": "Stechende Speerhand und packende Adlerklaue reifen zugleich zu doppeltem Nutzen heran.",
+            "ko": "Zwei Abläufe gleichzeitig überfordern das Handgelenk und bremsen das Tempo stark ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx21",
+      "m": "scene",
+      "title": "Klassische Faustkunst vor großem Publikum vorführen: {a}",
+      "ladder": [
+        "Frühjahrstreffen der Dorfschule",
+        "Gelehrtentreffen der Kreisakademie",
+        "Begrüßungsschau für den neuen Landrat",
+        "Truppenparade vor dem Provinzialkommandanten",
+        "Decksinspektion im Flottenlager",
+        "Vorprüfungsplatz am Ausbildungsamt",
+        "Truppenübung auf der Festung Namhan",
+        "Militärprüfungsplatz an der Mohwagwan",
+        "Palastgarde-Auswahl auf Chundangdae",
+        "Hofvorführung vor dem König"
+      ],
+      "scene": {
+        "setup": "{a} — Unter zahllosen Blicken nach vorn gerufen, gilt es alle vierundzwanzig waffenlosen Formen vorzuführen. Unbeugsamer Geist und echte Kampfkraft müssen in jeder Bewegung sichtbar werden.",
+        "opts": [
+          {
+            "t": "Mit donnerndem Kampfschrei gestochen scharfe Formen zeigen, die den ganzen Platz den Atem anhalten lassen",
+            "stat": "cha",
+            "ok": "Wie ein einziger Windstoß fließt alles bis zum Schlussgruß und erntet tosendes Lob vom Podium.",
+            "ko": "Lampenfieber versteinert die Miene, sodass trotz guter Technik die gelassene Meisterwürde fehlt."
+          },
+          {
+            "t": "Nach hohen Sprüngen und Drehtritten ohne jedes Wanken stehen und vollkommene Kontrolle beweisen",
+            "stat": "cra",
+            "ok": "Hoch aufspringen und ohne ein Staubkorn landen versetzt die Prüfer in ehrfürchtiges Staunen.",
+            "ko": "Nach der Luftdrehung rutscht die Landeferse leicht weg und zieht eine Spur durch den Sand."
+          },
+          {
+            "t": "Jede Form mit knapper mündlicher Erklärung begleiten, welche Waffe sie abwehrt und bricht",
+            "stat": "spe",
+            "ok": "Selbst skeptische Waffenoffiziere erkennen den Kampfwert und bitten eifrig um Unterweisung.",
+            "ko": "Zu ausführliche Worte ziehen den Ablauf in die Länge, bis das Podium Ungeduld signalisiert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx22",
+      "m": "scene",
+      "title": "Verkrampfte Schulterhaltung beim Fauststoß lösen: {a}",
+      "ladder": [
+        "Weit ausholender jüngster Schüler",
+        "Atemloser Anfänger im Grundkurs",
+        "Allein auf Muskelkraft bauender Jungspund",
+        "Nach Niederlagenserie hastiger Herausforderer",
+        "Vom Speerdrill gewechselter neuer Soldat",
+        "Vor der Beförderung stehender Oberstufenschüler",
+        "Nach alter Prellung verkrampfter Faustkämpfer",
+        "Aus der Provinz entsandter Drillführer",
+        "Vor dem Ernstfall stehender Leibgardist",
+        "Vor einer Schau angespannter Meisterschüler"
+      ],
+      "scene": {
+        "setup": "{a} — Vor lauter Ehrgeiz ziehen sich Nacken und Rücken steif zusammen und machen jeden Faustschlag hölzern. Erst gelöste Knoten lassen die Fäuste wie Peitschen schnellen und ermüdungsfrei kämpfen.",
+        "opts": [
+          {
+            "t": "Schulter und Ellbogen leicht mit den Fingerspitzen antippen, damit blockierte Gelenke spürbar werden",
+            "stat": "int",
+            "ok": "Sobald das Loslassen begriffen ist, peitschen die Fäuste mit scharfem Zischen durch die Luft.",
+            "ko": "Der Kopf versteht den Rat, doch der steife Leib lässt die Schläge noch ungelenker wirken."
+          },
+          {
+            "t": "Handfläche an Handfläche sanft schieben und nachgeben üben, bis weicher Kraftfluss spürbar wird",
+            "stat": "cra",
+            "ok": "Nach wenigen fließenden Runden löst sich der starre Oberkörper geschmeidig wie ein Weidenzweig.",
+            "ko": "Sturer Siegeswille macht aus der Übung ein Kraftdrücken und erzwingt einen Neustart."
+          },
+          {
+            "t": "Ungeduld beruhigen und eigene frühe Missgeschicke erzählen, um den Leistungsdruck zu nehmen",
+            "stat": "cha",
+            "ok": "Ein Lächeln löst die starren Züge, vertieft den Atem und weckt die natürliche Schnelligkeit.",
+            "ko": "Ausgedehnte Trostworte lassen die Sonne sinken, ehe genug Raum für gemeinsame Übung bleibt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx23",
+      "m": "scene",
+      "title": "Unter lange Stangenwaffe in den Nahkampf tauchen: {a}",
+      "ladder": [
+        "Langer Wanderstab aus Eschenholz",
+        "Dicker Reiskuchenschlägel vom Marktplatz",
+        "Sechs Fuß langer Übungsstab aus Pappelholz",
+        "Mit Stroh gepolsterter Bambus-Übungsspeer",
+        "Fünf Fuß langer Sechskantknüppel der Nachtwache",
+        "Eisenbeschlagene Räuberkeule",
+        "Hölzerne Dreizackgabel für das Lagergefecht",
+        "Ledergepolsterte Reiterlanze der Übungstruppe",
+        "Langes Holzgroßschwert aus dem Handelsposten",
+        "Neun Fuß lange Schwerstange für Schaukämpfe"
+      ],
+      "scene": {
+        "setup": "{a} — Mit weit überlegener Reichweite zerteilt die Spitze die Luft und sperrt jeden Zugang scharf ab. Zögern auf halber Distanz bringt nur Nachteil; direkt nach einem weiten Schwung führt nur der Sprint in den toten Winkel zum Ziel.",
+        "opts": [
+          {
+            "t": "Im Moment des Vorbeipfeifens tief abtauchen und mit drei gleitenden Schritten dicht aufrücken",
+            "stat": "tac",
+            "ok": "Dicht vor der Brust wird der lange Schaft nutzlos, und ein einziger Ellbogenstoß wendet den Kampf.",
+            "ko": "Zu hastiges Vorrücken lässt den zurückkehrenden Schaft seitlich die Rippen streifen."
+          },
+          {
+            "t": "Mit dem äußeren Unterarm schräg gegen den Schaft schlagen und zugleich mit der Vorhand die Mitte packen",
+            "stat": "str",
+            "ok": "Ein kräftiger Ruck am gepackten Schaft reißt das verdutzte Gegenüber mühelos aus dem Gleichgewicht.",
+            "ko": "Der Griff in den drehenden Schaft scheuert die Handfläche heiß und stößt den Arm kribbelnd zurück."
+          },
+          {
+            "t": "Hinterhand und Schrittweite lesen, um Stich oder Schwung früh zu erkennen und seitlich einzutreten",
+            "stat": "int",
+            "ok": "Vorausgesehene Bahn lässt den Hieb ins Leere schlagen und öffnet mühelos die ungedeckte Flanke.",
+            "ko": "Ein weiter Seitenschwung wird mit einem Stich verwechselt und erzwingt eine hastige Rolle rückwärts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx24",
+      "m": "scene",
+      "title": "Nächtlichen Hinterhalt mit bloßen Händen abschütteln: {a}",
+      "ladder": [
+        "Unbeleuchteter Mauerschatten einer Hintergasse",
+        "Nebelverhangenes Schilfufer an der Fähre",
+        "Regengepeitschte verlassene Tuchmarktgasse",
+        "Windumbrauster Gebirgspass unter Kiefern",
+        "Mondlose Steinbrücke unter der Stadtmauer",
+        "Menschenleerer Wald hinter der Poststation",
+        "Rauchverhangene Gasse zwischen Ziegeldächern",
+        "Gasse am Glockenturm vor Sperrstunde",
+        "Geheimes Festungstor auf verdecktem Botengang",
+        "Palastmauerpfad mit Verschlussbrief"
+      ],
+      "scene": {
+        "setup": "{a} — Aus stockdunklem Schatten stürzt plötzlich ein schwarzer Schemen mit hastigen Schritten in den Rücken. Da zum Umdrehen keine Gelegenheit bleibt, muss ein eingeprägter Rückenkonter augenblicklich sitzen.",
+        "opts": [
+          {
+            "t": "Noch vor dem Kopfdrehen tief sinken und Fersen-Rücktritt samt Ellbogenstoß nach hinten abfeuern",
+            "stat": "tac",
+            "ok": "Volltreffer in Bauch und Brust strecken den Angreifer mit einem kurzen Keuchen zu Boden.",
+            "ko": "In der Finsternis fehlt eine halbe Spanne, sodass nur Tuch streift und rasches Wenden nötig wird."
+          },
+          {
+            "t": "Die nach der Schulter greifende Hand packen und den Angreifer wuchtig über den Rücken zu Boden werfen",
+            "stat": "str",
+            "ok": "Hart aufgeschlagen ringt der Vordermann nach Luft, worauf die übrigen Schatten sofort fliehen.",
+            "ko": "Der Angreifer zieht die Hand blitzschnell zurück, sodass der Griff ins Leere fasst."
+          },
+          {
+            "t": "Den Rücken an eine Mauer sichern, die Augen ans Dunkel gewöhnen und Atemzüge ruhig abzählen",
+            "stat": "int",
+            "ok": "Der erkannte Zangenangriff wird in eine enge Gassenmündung gelockt und einzeln ausgeschaltet.",
+            "ko": "Umsichtiges Prüfen gibt den Lauernden Gelegenheit, Ascherauch zu werfen und unerkannt zu fliehen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx25",
+      "m": "scene",
+      "title": "Kampfausrüstung vor großem Wettkampf sorgfältig richten: {a}",
+      "ladder": [
+        "Ungebleichte Baumwollbinden für die Knöchel",
+        "Fersenfeste Sandalen aus Pfeilwurzfasern",
+        "Schweißgetränkte Schienbeinwickel aus Hanf",
+        "Doppellagige Baumwollstulpen für die Handgelenke",
+        "Dicht geflochtene Strohschuhe mit Hanfschnur",
+        "Breiter indigoblauer Flechtgürtel für die Hüfte",
+        "Mit Kiefernharz gehärtete Hanf-Handriemen",
+        "Knöchelschützende Strümpfe aus Hirschleder",
+        "Blaue ärmellose Kampfweste für Vorführungen",
+        "Weiße Meisterschärpe für die feierliche Übergabe"
+      ],
+      "scene": {
+        "setup": "{a} — Am Vorabend eines großen Auftritts wird im Lampenschein jede Naht der vertrauten Ausrüstung geprüft. Schon ein loser Faden oder lockerer Knoten kann im entscheidenden Augenblick den Stand kosten.",
+        "opts": [
+          {
+            "t": "Offene Säume dicht vernähen und den Sitz so abstimmen, dass nichts rutscht und das Blut frei fließt",
+            "stat": "cra",
+            "ok": "Wie eine zweite Haut sitzt jedes Stück und erlaubt am nächsten Morgen höchste Beweglichkeit.",
+            "ko": "Zu stramm gezogene Knoten spannen bei jeder Regung auf der Haut und müssen neu gebunden werden."
+          },
+          {
+            "t": "Tuchbuden und Schuhläden auf dem Markt abgehen, um preiswert guten Ersatz gegen Risse zu sichern",
+            "stat": "biz",
+            "ok": "Hochwertiger Vorrat zu vernünftigem Preis schenkt wohltuende Ruhe vor dem Wettkampf.",
+            "ko": "Aufbruch kurz vor Marktschluss lässt keine Stücke in der gewünschten Stoffstärke mehr übrig."
+          },
+          {
+            "t": "Jedes Teil ruhig säubern und falten, während Ablauf der Formen und innere Haltung geklärt werden",
+            "stat": "int",
+            "ok": "Zerstreute Gedanken schwinden, das Kampfbild steht klar vor Augen und tiefe Gelassenheit kehrt ein.",
+            "ko": "Endloses Durchspielen zahlloser Varianten lässt im Bett kaum erholsamen Schlaf zu."
+          }
+        ]
+      }
+    }
+  ]
+}

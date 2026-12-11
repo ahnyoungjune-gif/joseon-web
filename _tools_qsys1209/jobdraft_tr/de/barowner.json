@@ -1,0 +1,1018 @@
+{
+  "job": "barowner",
+  "name": "Schenkwirt",
+  "chapters": [
+    "Krugverkäufer an der Fährstelle",
+    "Strohgedeckte Landstraßenschenke",
+    "Dreiwegeschenke unter Strohdach",
+    "Suppenschenke am Markteingang",
+    "Pferdestationsschenke an der Poststraße",
+    "Große Schenke vor dem Bezirksamt",
+    "Brauhausschenke am Kreismarkt",
+    "Ziegelgedeckter Kaufmannsgasthof an der Heerstraße",
+    "Großwirtshaus vor dem Hauptstadttor",
+    "Meisterbrauhaus der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "bo01",
+      "m": "scene",
+      "title": "Weizenhefeblöcke festtreten und zur Reife bringen: {a}",
+      "ladder": [
+        "Kräftiger trüber Gerstenwein",
+        "Rustikaler Kolbenhirsetrunk",
+        "Sämiger Rispenhirsewein",
+        "Schwimmkornwein aus roter Sorghumhirse",
+        "Süßlicher Mais-Reiswein",
+        "Blütenreicher Jungreiswein",
+        "Dreifach gebrauter Klebreiswein",
+        "Klarer Kiefernnadelwein",
+        "Duftender süßer Chrysanthemenwein",
+        "Frühlingsklarer Lotosblattwein"
+      ],
+      "scene": {
+        "setup": "{a} — Zur Brauzeit wird grob geschrotetes Weizenmehl geknetet, in Hanftuch eingeschlagen und mit den Füßen festgetreten. Da der Nachtwind abkühlt, müssen Wärme und Feuchte in der Gärkammer stimmen, damit die würzige Hefeblüte gleichmäßig bis in den Kern reift.",
+        "opts": [
+          {
+            "t": "Die Laibe dick mit Strohbündeln zudecken und regelmäßig wenden, damit die innere Wärme gleichmäßig kreist",
+            "stat": "cra",
+            "ok": "Goldgelbe Hefeblüten durchzogen den Teig bis ins Innerste und erfüllten den Schuppen mit nussigem Duft.",
+            "ko": "Weil der rechte Wendepunkt verpasst wurde, trocknete außen die Kruste, während der feuchte Kern klumpte und neu getreten werden musste."
+          },
+          {
+            "t": "Zugige Türritzen abdichten und mit glimmender Kohlenbeckenasche sanfte, gleichbleibende Wärme halten",
+            "stat": "int",
+            "ok": "Temperatur und Feuchte harmonierten tadellos und brachten erstklassige Trethefe ohne jeden Fehlgeruch hervor.",
+            "ko": "Zu starke Glut ließ die unteren Ränder säuerlich umschlagen, sodass nur die gesunden Mittelstücke taugten."
+          },
+          {
+            "t": "Gemeinsam mit kräftigen Knechten abwechselnd treten, um dichte, gleichmäßig feste Laibe zu formen",
+            "stat": "str",
+            "ok": "Ohne Luftblasen fest verdichtet, reiften die Blöcke rissfrei durch und versprachen vollmundige Würze.",
+            "ko": "Ungeübter Krafteinsatz presste den Rand steinhart zusammen und bremste das gleichmäßige Aufblühen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo02",
+      "m": "scene",
+      "title": "Dampfende Rinderbrühsuppe mit Reis aus dem Kessel schöpfen: {a}",
+      "ladder": [
+        "Flößer von der Fähranlegestelle",
+        "Kräutersammler aus den Bergtälern",
+        "Salzträger mit schweren Rückenkörben",
+        "Wandernde Packhändlerschar",
+        "Eilboten der Poststation",
+        "Gelehrte auf dem Weg zur Staatsprüfung",
+        "Amtsdiener auf Bezirksrundgang",
+        "Flussschiffer der Steuergetreidekähne",
+        "Geleitwache des südlichen Tributzugs",
+        "Heimkehrende Grenzgesandtschaft"
+      ],
+      "scene": {
+        "setup": "{a} — Nach weitem Fußmarsch drängt sich die hungrige Schar mit knurrenden Mägen auf allen Holzbänken im Hof. Im eisernen Großkessel geht die kräftige Knochenbrühe zur Neige, sodass Feuerhitze und Einlagen flink eingeteilt werden müssen.",
+        "opts": [
+          {
+            "t": "Den Reis in den Tonschalen mehrfach mit heißer Brühe durchwärmen, Rindfleisch sowie Kohl gerecht auflegen und rasch austeilen",
+            "stat": "cra",
+            "ok": "Siedend heiße Brühe durchzog jedes Reiskorn, und jeder Gast hob nach geleerter Schale begeistert den Daumen.",
+            "ko": "In der Hast fiel das Durchwärmen zu kurz aus, was prompt Murren über lauwarme Suppe einbrachte."
+          },
+          {
+            "t": "Den Reservekrug voll Grundbrühe nachgießen und das Holzfeuer hochschüren, um vollen Geschmack herauszukitzeln",
+            "stat": "tac",
+            "ok": "Sprudelnd kräftige Brühe floss ohne Unterbrechung und sättigte auch die zuletzt eingetroffenen Gäste reichlich.",
+            "ko": "Allzu heftige Flammen ließen den Würzsatz am Kesselboden leicht ansetzen, sodass eilig nachgesalzen werden musste."
+          },
+          {
+            "t": "Knackigen Rettich- und Schnittlauchkimchi vorab auftragen, um während des Wartens den Appetit anzuregen",
+            "stat": "cha",
+            "ok": "Das Lob über den frischen Kimchi hielt die Stimmung in der Wirtsstube trotz des Hochbetriebs heiter.",
+            "ko": "Die Beilagen waren rasch verputzt, während die Hauptschalen auf sich warten ließen und Ungeduldige laut drängten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo03",
+      "m": "scene",
+      "title": "Gärkrüge in drückender Sommerhitze vor dem Umkippen kühlen: {a}",
+      "ladder": [
+        "Kleiner glasierter Tonkrug unter der Dachtraufe",
+        "Ausgusskrug in der kühlen Küchenecke",
+        "Dickbauchiger Krug im Schatten des Hinterhofs",
+        "Zweihenkelkrug neben der Schenkstube",
+        "Bläulicher Ascheglasurkrug an der Steinmauer",
+        "Großer Tonbottich im hinteren Vorratsschuppen",
+        "Zwölf-Scheffel-Fass im Hof des Brauhauses",
+        "Kühler Erdkellerkrug unter dem Ziegelschuppen",
+        "Mächtiger Hauptkrug im Weinspeicher",
+        "Weißer Porzellankrug für königlichen Hoftribut"
+      ],
+      "scene": {
+        "setup": "{a} — In brütender Hochsommerhitze schäumt der gärende Inhalt im Inneren heftig auf. Bleibt die Mittagshitze ungehindert stehen, schlägt der süße Trunk in scharfen Essiggeschmack um und verdirbt den gesamten Sud.",
+        "opts": [
+          {
+            "t": "In eiskaltes Brunnenwasser getauchte grobe Hanfmatten mehrlagig eng um den Krugbauch wickeln",
+            "stat": "cra",
+            "ok": "Das verdunstende Wasser entzog die Hitze und bewahrte den duftenden, mildsüßen Geschmack unversehrt.",
+            "ko": "Als zu spät auffiel, dass die Matten rasch trockneten, zeigte die oberste Schicht bereits eine leicht säuerliche Note."
+          },
+          {
+            "t": "Die Windrichtung berechnen, Bambusrollos spannen und den Boden dick mit kühlem Sand bestreuen",
+            "stat": "int",
+            "ok": "Schatten und Bodenkühle wirkten zusammen und ließen den wilden Schaum ruhig und gleichmäßig absinken.",
+            "ko": "Ein falsch ausgerichtetes Rollo ließ nachmittags schräge Sonnenstrahlen herein und trieb allen den Schweiß auf die Stirn."
+          },
+          {
+            "t": "Mit kräftigen Burschen Holzhebel ansetzen und das schwere Gefäß gleich in eine kühle Erdgrube versetzen",
+            "stat": "str",
+            "ok": "Geborgen in kühler Erde behielt der Trunk über den ganzen Hochsommer seine taufrische Klarheit.",
+            "ko": "Beim Umsetzen schwappte der schwere Bauch auf und wirbelte den bereits abgesetzten Trub wieder empor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo04",
+      "m": "scene",
+      "title": "Durchnässten Reisenden im Nachtsturm trockene Kammern zuweisen: {a}",
+      "ladder": [
+        "Betagter fahrender Markthändler",
+        "Wanderndes Seiltänzergeschwisterpaar",
+        "Leinentuchhändler mit schweren Tragbündeln",
+        "Junge Gelehrte auf dem Weg zur Provinzprüfung",
+        "Packpferdetreiber samt triefnassen Tieren",
+        "Kreisbeamtenfamilie auf dem Weg zum neuen Dienstort",
+        "Schreiber der Hofschatzkammer mit amtlichen Schreiben",
+        "Sänftenzug eines reichen Großgrundbesitzers aus dem Süden",
+        "Gefolge eines königlichen Geheiminspektors auf Rundreise",
+        "Empfangsbeamter des Ritenamtes samt Begleitzug"
+      ],
+      "scene": {
+        "setup": "{a} — In stockfinsterer Regennacht klopft die völlig durchnässte Gruppe ans Reisigtor und bittet dringend um Obdach. Da frühere Gäste bereits fast alle Kammern belegen, müssen Schlafplätze und Kleidertrocknen klug geregelt werden.",
+        "opts": [
+          {
+            "t": "Bereits einquartierte Gäste höflich um Zimmerteilung bitten und dampfenden Ingwertee herumreichen",
+            "stat": "spe",
+            "ok": "Gewinnende Worte stimmten die früheren Gäste hilfsbereit, sodass alle eine warme, einträchtige Nacht verbrachten.",
+            "ko": "Zwei gewaltige Schnarcher landeten in derselben Kammer, worauf nebenan die ganze Nacht unruhiges Wälzen zu hören war."
+          },
+          {
+            "t": "Auf der Holzveranda Wandschirme, dicke Binsenmatten und Kohlenbecken zu einem behaglichen Notlager herrichten",
+            "stat": "tac",
+            "ok": "Windgeschützt schliefen alle vortrefflich, die Kleider trockneten sauber, und am Morgen gab es reichliches Quartiergeld.",
+            "ko": "Im Morgengrauen zog kühle Luft durch feine Papierritzen, sodass zusätzliche Decken herausgegeben werden mussten."
+          },
+          {
+            "t": "Haupt- und Nebenstube räumen und offen einen angemessenen Aufschlag für das Sonderquartier aushandeln",
+            "stat": "biz",
+            "ok": "Zufrieden mit der zuvorkommenden Bewirtung zahlten die Gäste großzügig Zimmerpreis samt Frühstückstafel.",
+            "ko": "Weil zuerst der hohe Preis genannt wurde, erntete man schiefe Blicke wegen vermeintlicher Habgier und musste nachlassen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo05",
+      "m": "scene",
+      "title": "Futter und Tränktröge im Wirtshausstall sorgsam versorgen: {a}",
+      "ladder": [
+        "Hinkender kleiner Packesel",
+        "Mit Bündeln beladenes Bergpony",
+        "Tonkrüge schleppendes Maultier",
+        "Gescheckte Stute einer Hausierergruppe",
+        "Eilpferd des amtlichen Kurierdienstes",
+        "Apfelschimmel eines Offiziers von der Insel Jeju",
+        "Drei Schimmel aus dem Geleit des Landrats",
+        "Fünf falbe Leitpferde einer großen Handelskarawane",
+        "Gepanzertes Streitross eines Gardeboten",
+        "Nordländische Geleitpferde einer Gesandtschaft"
+      ],
+      "scene": {
+        "setup": "{a} — Nach dem Marsch über den steilen Gebirgspass stehen die erschöpften Tiere schwer schnaufend an den Stallpfosten. Wer ihre Kräfte stärkt, während die Herren in der Schenke rasten, sichert einen guten Aufbruch und mehrt den Ruf des Stalls.",
+        "opts": [
+          {
+            "t": "Gekochte Bohnen mit fein gehäckseltem Stroh zu warmem Futter mischen und jeden Trog mit klarem Wasser füllen",
+            "stat": "cra",
+            "ok": "Gierig fraßen die Tiere das dampfende Bohnenfutter leer und standen bald wieder mit glänzendem Fell da.",
+            "ko": "Etwas zu hart gebliebene Bohnen lagen einem Tier schwer im Magen, sodass ihm bis spät der Bauch gerieben werden musste."
+          },
+          {
+            "t": "Schlammverkrustete Hufe und verschwitzte Rücken mit einer Strohbürste säubern, um Druckstellen vorzubeugen",
+            "stat": "str",
+            "ok": "Als sogar eingeklemmte Steinchen aus den Hufen gelöst wurden, staunten die Reiter und versprachen treue Wiederkehr.",
+            "ko": "Ein nervöser Hinterhuftritt stieß den Wassereimer um, sodass das gesamte Bodenstroh frisch eingestreut werden musste."
+          },
+          {
+            "t": "Gefräßige und völlig erschöpfte Tiere durch Trennwände scheiden, damit am Trog kein Futterstreit ausbricht",
+            "stat": "int",
+            "ok": "Im Stall herrschte die ganze Nacht friedliche Ruhe, sodass auch die Pferdeknechte tief und sorglos schliefen.",
+            "ko": "Ein zu locker geknüpfter Halfterknoten ließ zwei Nachbartiere schnaubend um denselben Futtertrog rangeln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo06",
+      "m": "scene",
+      "title": "Offene Zechschulden mit Fingerspitzengefühl eintreiben: {a}",
+      "ladder": [
+        "Junger Holzfäller aus dem Nachbardorf",
+        "Alter Strohschuhflechter vom Bachufer",
+        "Großspuriger Makler vom Fischmarkt",
+        "Müllermeister aus dem Unterdorf",
+        "Unverheirateter Torwächter der Kreisstadt",
+        "Müßiger junger Gelehrter neben der Konfuziusschule",
+        "Hausgast des örtlichen Gerichtsschreibers",
+        "Aufseher einer Seidenhandlung der Sechs Gilden",
+        "Jungoffizier der hauptstädtischen Ausbildungsbehörde",
+        "Hausverwalter im Empfangstrakt eines Machthabers"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Aufschlagen des Schuldbuchs vor dem Monatsabschluss zeigt sich ein stattlicher unbezahlter Zechposten. Nun braucht es feines Geschick, die fälligen Kupfermünzen einzuziehen, ohne den Stammgast vor anderen bloßzustellen.",
+        "opts": [
+          {
+            "t": "Unauffällig eine Schale frisch geschöpften klaren Kostwein reichen und ihm die offene Summe leise ins Ohr flüstern",
+            "stat": "spe",
+            "ok": "Dankbar für die Wahrung seiner Ehre leerte der Gast den Beutel und beglich die Schuld auf die letzte Münze.",
+            "ko": "Den Gratiswein trank er schmunzelnd aus, vertröstete auf den nächsten Markttag und machte sich still davon."
+          },
+          {
+            "t": "Falls Bargeld knapp ist, einen praktischen Ausgleich zur Hälfte in nützlichen Waren oder Hofarbeit vorschlagen",
+            "stat": "biz",
+            "ok": "Brauchbare Sachgüter samt Münzen kamen herein und strichen eine hartnäckige Zeile sauber aus dem Schuldbuch.",
+            "ko": "Die mitgebrachte Tauschware wurde etwas zu großzügig angerechnet, sodass unter dem Strich ein kleiner Abschlag blieb."
+          },
+          {
+            "t": "Sich lächelnd danebensetzen, herzlich nach dem Befinden fragen und mit menschlicher Wärme ans Gewissen rühren",
+            "stat": "cha",
+            "ok": "Beschämt von so viel Gutmütigkeit zog der Stammgast von selbst eine Münzschnur hervor und zahlte lachend.",
+            "ko": "Vor lauter geduldigem Zuhören bei seinen Alltagssorgen fand sich am Ende gar keine Gelegenheit mehr, das Geld anzusprechen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo07",
+      "m": "scene",
+      "title": "Angeheiterte Streithähne am Schenktisch herzlich versöhnen: {a}",
+      "ladder": [
+        "Knecht aus dem Oberdorf und Viehtreiber aus dem Unterdorf",
+        "Tonwarenhändler und eiserner Kesselflicker",
+        "Flussfährmann und Lastenträger vom Anleger",
+        "Tuchhändler und Heilkräutermakler",
+        "Kreisschreiber und Rottenführer der Poststation",
+        "Gescheiterter Prüfling und ländlicher Dorflehrer",
+        "Auswärtiger Kaufmann und einheimischer Großhändler",
+        "Militärprüfungsabsolvent und Wachtmeister der Stadtwache",
+        "Händler aus dem Südosten und Kaufmann aus Gaeseong",
+        "Sonderkrieger der Drei Garnisonen und Wachoffizier"
+      ],
+      "scene": {
+        "setup": "{a} — Nach einigen Runden Wein entzündet sich zwischen den beiden Tischnachbarn an einem schroffen Wort lauter Streit. Fliegen erst die Fäuste, geht Geschirr zu Bruch und alle friedlichen Gäste ergreifen die Flucht.",
+        "opts": [
+          {
+            "t": "Auf Kosten des Hauses einen dampfenden Teller Schweinefleisch in die Mitte stellen und beiden die Schalen füllen",
+            "stat": "cha",
+            "ok": "Deftige Kost und launige Worte lösten verlegenes Lachen aus, bis beide einander versöhnt zutranken.",
+            "ko": "Der Gratisteller war rasch geleert, doch keiner gab nach, sodass beide an weit getrennte Tische gesetzt werden mussten."
+          },
+          {
+            "t": "Mit humorvollen Trinksprüchen Heimat und Beruf beider Seiten gleichermaßen rühmen und ihren Stolz besänftigen",
+            "stat": "spe",
+            "ok": "Schallendes Gelächter ringsum in der Schenke ließ die gereizte Stimmung wie Frühlingsschnee dahinschmelzen.",
+            "ko": "Weil das Lob einer Seite ungewollt wärmer klang, flammte das Wortgefecht erst recht von Neuem auf."
+          },
+          {
+            "t": "Unauffällig eine breite Holzbank zwischen beide Tische schieben und kühles Brunnenwasser zur Abkühlung reichen",
+            "stat": "tac",
+            "ok": "Ein tiefer Zug kaltes Wasser kühlte die erhitzten Köpfe, und beide stellten verlegen ihre Schalen ab.",
+            "ko": "Beim Verrücken kippte eine Weinflasche auf einen Gewandsaum und sorgte für hektisches Trockentupfen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo08",
+      "m": "scene",
+      "title": "Reisendengerüchte am Schenktisch klug für das Geschäft nutzen: {a}",
+      "ladder": [
+        "Gesperrte Fährroute an den nahen Stromschnellen",
+        "Sprunghaft gestiegener Gerstenpreis im Nachbarkreis",
+        "Räuberbande am steilen Gebirgspass gesichtet",
+        "Knapp gewordenes frisches Meersalz im Südhafen",
+        "Neuer Landrat mit gesenkter Fronlast",
+        "Angekündigte außerordentliche Herbststaatsprüfung",
+        "Vorverlegte Ausfahrt der Steuergetreideschiffe",
+        "Steil kletternde Kornpreise auf den Märkten der Hauptstadt",
+        "Geöffnetes Handelstor an der nördlichen Grenze",
+        "Festgelegte Reiseroute des königlichen Grabbesuchs"
+      ],
+      "scene": {
+        "setup": "{a} — Unter den Gästen in der Wirtsstube macht diese Neuigkeit halblaut die Runde. Wer am Knotenpunkt der Straßen Nachrichten früh aufschnappt und Wahres von Prahlerei trennt, zieht beim Einkauf großen Gewinn daraus.",
+        "opts": [
+          {
+            "t": "Berichte mehrerer Hausierer nüchtern gegeneinander abgleichen, um Übertreibungen von echtem Wissen zu scheiden",
+            "stat": "int",
+            "ok": "Die wahre Lage war rasch erkannt, Vorräte wurden rechtzeitig gesichert und Reisende erhielten verlässlichen Rat.",
+            "ko": "Ein prahlerisches Falschgerücht wurde für bare Münze genommen und füllte die Kammer mit unnützen Zutaten."
+          },
+          {
+            "t": "Dem redseligen Wanderer eine kostenlose Beilage hinstellen und behutsam die genauen Hintergründe erfragen",
+            "stat": "cha",
+            "ok": "Von der Gastfreundschaft gelöst verriet der Reisende wertvolle Einzelheiten, die sonst noch niemand im Ort kannte.",
+            "ko": "Zu viel Wein ließ die Erzählung in wirres Geschwätz abgleiten, aus dem nichts Brauchbares mehr zu holen war."
+          },
+          {
+            "t": "Sofort mit Marktmaklern verhandeln und Zutaten sowie Braugetreide sichern, ehe sie knapp werden",
+            "stat": "biz",
+            "ok": "Der rasche Zugriff füllte den Speicher noch vor dem Preissprung und bescherte eine stattliche Spanne.",
+            "ko": "Übereilte Vorkasse traf auf überraschend reichlichen Nachschub, sodass am Ende nur der Einstand heraussprang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo09",
+      "m": "scene",
+      "title": "Flechtsieb in den reifen Gärkrug senken und klaren Erstwein schöpfen: {a}",
+      "ladder": [
+        "Kolbenhirse-Ansatzkrug direkt neben dem Herd",
+        "Weizenkleie-Gärkrug in der Ecke des Lehmvorplatzes",
+        "Zweifach gebauter Krug im Stroh des Schuppens",
+        "Klebreiskrug auf der warmen Stubenstelle",
+        "Gereifter Hefekrug im steinernen Vorratsbau",
+        "Großer Dreifachbraukrug hinter der Holzveranda",
+        "Traditionskrug für lang gereiften Edelwein in der Kühlkammer",
+        "Kiefernduftender Sommerhaltbarkrug aus gebranntem Ton",
+        "Kräuterdurchzogener Lackkrug für Duftwein",
+        "Überwinterter Großkrug voll Birnenblütenwein"
+      ],
+      "scene": {
+        "setup": "{a} — Das leise Blubbern der Gärung verstummt, und unter dem Deckel strömt ein tiefer, süßer Duft hervor. Nur wenn das geflochtene Buschklee-Sieb lotrecht in die rechte Tiefe gleitet, sammelt sich bernsteinklarer Oberwein ohne jeden Trub.",
+        "opts": [
+          {
+            "t": "Mit feinem Fingerspitzengefühl den Bodensatz ertasten und das Flechtsieb langsam genau senkrecht in die Mitte drehen",
+            "stat": "cra",
+            "ok": "Im Korb sammelte sich goldklarer Wein spiegelblank, sodass Krug um Krug feinster Erstschöpfung gefüllt wurde.",
+            "ko": "Das Sieb neigte sich leicht zur Seite und ließ feinen Satz einsickern, weshalb alles nochmals ruhen musste."
+          },
+          {
+            "t": "Duft und Farbe geduldig prüfen und mit dem Öffnen warten, bis die Reife ihren vollkommenen Gipfel erreicht",
+            "stat": "int",
+            "ok": "Süße und Fülle verschmolzen makellos, sodass jeder Gast schon nach dem ersten Schluck ins Schwärmen geriet.",
+            "ko": "Ein wenig zu früh abgedeckt, fehlte dem Nachklang noch das letzte Quäntchen runder Tiefe."
+          },
+          {
+            "t": "Die kristallklare Oberschicht in Kürbisflaschen für Ehrengäste füllen und den unteren Sud als kräftigen Hauswein ausschenken",
+            "stat": "biz",
+            "ok": "Die kluge Preisstaffelung stellte vornehme Gelehrte wie Marktträger zufrieden und trieb den Umsatz kräftig nach oben.",
+            "ko": "Bei der Zahl der Kürbisflaschen verschätzt, fehlte am Ende ein Krug Klarwein für die Ehrentafel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo10",
+      "m": "scene",
+      "title": "Bei Schmuddelwetter herzhafte Pfannkuchen braten und Gäste anlocken: {a}",
+      "ladder": [
+        "Buchweizenpfannkuchen mit frischem Chinakohl",
+        "Gebratene Fladen aus kräftigem Gerstenmehl",
+        "Knusprige Kartoffelstreifenpfannkuchen",
+        "Mühlstein-Mungbohnenküchlein",
+        "Wildfarnpfannkuchen aus den Bergen",
+        "Saftige Austern-Lauch-Pfannkuchen",
+        "Kimchipfannkuchen aus Schweineschmalz",
+        "Goldbraune Seelachspfannkuchen",
+        "Dünne Rindfleischpfannkuchen",
+        "Duftpilzpfannkuchen mit Pinienkernen"
+      ],
+      "scene": {
+        "setup": "{a} — Kalter Herbstregen lässt die Schritte der Passanten schwer werden, also wird vor der Schenke die gusseiserne Bratplatte erhitzt. Sobald lautes Brutzeln und nussiger Ölduft bis zur Straßenecke ziehen, kehren durchfrorene Wanderer von selbst ein.",
+        "opts": [
+          {
+            "t": "Die Glut unter der Platte gleichmäßig halten und jeden Fladen mit einem Schwung wenden, bis der Rand knuspert",
+            "stat": "cra",
+            "ok": "Außen kross und innen saftig gebacken, füllten die Fladen im Nu sämtliche Bänke mit hungrigen Gästen.",
+            "ko": "Auf noch nicht heiß genuges Öl gegossen, klebte der Teig zäh an und riss beim Wenden entzwei."
+          },
+          {
+            "t": "Vorübergehenden ein heißes Häppchen zum Probieren reichen und sie freundlich ins Warme bitten",
+            "stat": "spe",
+            "ok": "Vom ersten würzigen Bissen verführt, traten die Wanderer ein und bestellten Kanne um Kanne Reiswein.",
+            "ko": "Gar mancher schnappte sich nur das Probestück und eilte ohne Einkehr weiter durch den Regen."
+          },
+          {
+            "t": "Ein volles Maß Trübwein samt großem Pfannkuchenteller als herzhaftes Regenwettergedeck zum Festpreis anbieten",
+            "stat": "biz",
+            "ok": "Bequeme Abrechnung und üppige Portionen ließen den Tagesumsatz trotz Regenwetter auf Markttagsniveau klettern.",
+            "ko": "Der angerührte Teigvorrat war zu knapp bemessen, sodass das beliebte Gedeck vorzeitig ausverkauft war."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo11",
+      "m": "scene",
+      "title": "Rauchende Fugen der Fußbodenheizung vor Einbruch der Nacht abdichten: {a}",
+      "ladder": [
+        "Einzelne Durchreisekammer neben dem Lehmvorplatz",
+        "Schmale Oberstube über der Küche",
+        "Lehmwandkammer für Wanderer am Hofende",
+        "Gemeinschaftsstube für Lastenträger im Hinterhof",
+        "Pferdeknechtskammer gegenüber dem Stall",
+        "Beheizte Kaufmannsstube hinter dem Mitteltor",
+        "Ruhige Gelehrtenstube im östlichen Nebenhaus",
+        "Große Südkammer im ziegelgedeckten Haupthaus",
+        "Vornehmes Gastzimmer im Empfangstrakt",
+        "Sonderzimmer mit Blick auf den Gartenpavillon"
+      ],
+      "scene": {
+        "setup": "{a} — Zum ersten Nachtfrost wurde eingeheizt, doch unter dem Ölpapierboden quillt beißender Rauch herauf. Wenn Heizkanäle und Steinplattenfugen nicht vor Sonnenuntergang abgedichtet sind, kann dort heute niemand übernachten.",
+        "opts": [
+          {
+            "t": "Das Bodenpapier abheben, anhand der Rußspuren die Risse aufspüren und fest mit gesalzenem Lehm verstreichen",
+            "stat": "cra",
+            "ok": "Kein Hauch Rauch drang mehr durch, und behagliche Wärme zog gleichmäßig durch die ganze Kammer.",
+            "ko": "Zu dünn angerührter Lehm bekam beim Trocknen feine Schwundrisse und musste mühsam nachgestrichen werden."
+          },
+          {
+            "t": "Die angesammelte Asche aus der Schornsteingrube restlos ausschaufeln, damit Flamme und Rauch frei abziehen",
+            "stat": "int",
+            "ok": "Mit freiem Zug erhitzte schon wenig Brennholz den Steinboden wohlig bis in jede Ecke.",
+            "ko": "Ohne Blick auf die Windrichtung wurde die Schornsteinhaube zu tief gesetzt, worauf Gegenwind Rauch zurückdrückte."
+          },
+          {
+            "t": "Die abgesackte schwere Heizplatte eigenhändig anheben und mit neuen Stützsteinen waagerecht unterkeilen",
+            "stat": "str",
+            "ok": "Auf dem eben gerichteten Boden schliefen die Gäste tief und fest ohne jedes Drücken im Rücken.",
+            "ko": "Beim Absetzen brach eine Ecke der schweren Platte ab, sodass eilig Ersatz beschafft werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo12",
+      "m": "scene",
+      "title": "In der Abenddämmerung ein Leuchtzeichen hochziehen und Wanderer rufen: {a}",
+      "ladder": [
+        "Altes aus Stroh geflochtenes Weinsiebzeichen",
+        "Mit Bambuszweigen gebundener Buschkleebesen",
+        "Hohe Stange mit flatterndem rotem Tuchstreifen",
+        "Vierkantige Laterne mit hellem Ölpapier",
+        "Im Abendwind wogender blauer Schenkenvorhang",
+        "Mit Tusche beschriebenes hölzernes Wirtshausschild",
+        "Doppellaterne mit blauroter Seidenbespannung",
+        "Kupfernes Windspiel samt Lampe an der Traufe",
+        "Fünffarbige Seidenfahne vor dem großen Hoftor",
+        "Hoher Messinglaternenmast an der Hauptweggabelung"
+      ],
+      "scene": {
+        "setup": "{a} — Während die Sonne hinter den Bergen versinkt und Dämmerung über den Feldweg fällt, wird das Zeichen weithin sichtbar hergerichtet. Ein vertrauenerweckendes Licht weist späten Wanderern sicher den Weg unter unser Dach.",
+        "opts": [
+          {
+            "t": "Es fest an der höchsten Dachstange verzurren, damit es von der Passhöhe wie von der Kreuzung sofort ins Auge fällt",
+            "stat": "tac",
+            "ok": "Späte Reisende erspähten den Schein schon aus der Ferne und atmeten auf wie beim Anblick einer Quelle.",
+            "ko": "Kräftiger Nachtwind verdrehte den Knoten, sodass die Stange schief hing und neu verzurrt werden musste."
+          },
+          {
+            "t": "Den Öldocht reichlich nachstellen und die Hülle blank wischen, damit ein sanfter, warmer Schein ausstrahlt",
+            "stat": "cra",
+            "ok": "Die gepflegte Erscheinung flößte selbst einem vornehmen Adelszug Vertrauen ein, durch unser Tor einzukehren.",
+            "ko": "Der zu weit herausgezogene Docht rußte stark und schwärzte das Ölpapier, das mitten am Abend gesäubert werden musste."
+          },
+          {
+            "t": "Unter dem Zeichen eine kleine Strohmatte samt Gerstenteekrug aufstellen, damit Durstige von selbst rasten",
+            "stat": "biz",
+            "ok": "Wer auf einen Schöpflöffel Trunk anhielt, sog den deftigen Suppenduft ein und blieb gleich als zahlender Gast.",
+            "ko": "Mehr Fußgänger als gedacht leerten nur dankbar den kühlen Gerstentee und zogen ohne Einkehr weiter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo13",
+      "m": "scene",
+      "title": "Herzhafte Wegzehrung für Gäste beim Aufbruch im Morgengrauen packen: {a}",
+      "ladder": [
+        "Leicht gesalzene Gerstenreisbällchen",
+        "Mit Würzbohnenpaste bestrichene Klebreiskugeln",
+        "In geröstetem Sojamehl gewälzte Reiskuchen",
+        "Lotosblatt-Reispäckchen mit eingelegtem Gemüse",
+        "Warmer Zimt-Morgentrunk zur Stärkung",
+        "Getrocknete Rindfleischstreifen und Malzgebäck",
+        "Klarer Bambusblattwein im dichten Bambusrohr",
+        "In Ölpapier eingeschlagener Süßreis mit Reiskräckern",
+        "Silberfläschchen voll kräftigem Ginsengwein",
+        "Kürbisflasche Edelwein samt gestapelter Trockenfleischdose"
+      ],
+      "scene": {
+        "setup": "{a} — Gäste, die beim ersten Hahnenschrei über den steilen Pass aufbrechen müssen, bitten um haltbare Wegkost für unterwegs. Nur was beim Marschieren weder ausläuft noch verdirbt und kräftig sättigt, trägt den Ruf unserer Küche durchs ganze Land.",
+        "opts": [
+          {
+            "t": "Alles feuchtigkeitsdicht in Bambusblätter und Ölpapier einschlagen und straff mit Hanfschnur verschnüren",
+            "stat": "cra",
+            "ok": "Selbst mittags oben auf dem Bergpass ausgepackt, schmeckte alles so frisch und sauber wie direkt aus der Küche.",
+            "ko": "Ein zu lockerer Knoten ließ das Päckchen im Tragbündel verrutschen und schief zusammendrücken."
+          },
+          {
+            "t": "Würzig-salzige Beilagen gegen den Durst beilegen und eine auf die Wegstrecke abgestimmte reichliche Portion berechnen",
+            "stat": "biz",
+            "ok": "Begeistert von der umsichtigen Zusammenstellung hinterlegte eine Kaufmannsgruppe sofort Anzahlung für die Rückreise.",
+            "ko": "Vor lauter Gutmütigkeit fiel das Paket so schwer aus, dass es beim steilen Aufstieg als Ballast empfunden wurde."
+          },
+          {
+            "t": "Die Aufbrechenden bis vors Tor begleiten und ihnen schwierige Wegstellen sowie frische Bergquellen genau beschreiben",
+            "stat": "cha",
+            "ok": "Gerührt vom herzlichen Geleit rühmten die Wanderer unsere Gastfreundschaft vor jedem, dem sie unterwegs begegneten.",
+            "ko": "Halb verschlafen im Morgengrauen wurde eine Abzweigung verwechselt, sodass man eilig nachlaufen und es berichtigen musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo14",
+      "m": "scene",
+      "title": "Anvertrautes Kaufmannsgut im Speicher sicher durch die Nacht hüten: {a}",
+      "ladder": [
+        "Traggestellbündel eines Tonwarenhändlers",
+        "Zwanzig eingeschlagene Ballen Baumwolltuch",
+        "Verschnürte Packlasten voll Trockenfisch",
+        "Holzkisten voll glänzendem Messinggeschirr",
+        "Ladung gusseiserner Kochkessel aus Anseong",
+        "Versiegelte Packtaschen mit Trockenginseng aus Geumsan",
+        "Abrechnungsgeldsäcke einer Karawane aus Gaeseong",
+        "Doppelte Traglasten feiner Seide aus Jinju",
+        "Amtlich versiegelte Tributkisten der Kreisverwaltung",
+        "Silbergeschirrtruhen für den hauptstädtischen Hof"
+      ],
+      "scene": {
+        "setup": "{a} — Weitgereiste Kaufleute haben ihr kostbares Frachtgut unserem Speicher anvertraut und schlafen fest, als spät nachts verdächtige Schritte an der Außenmauer streifen. Fehlt am Morgen auch nur ein Faden, ist unser lebenslang aufgebautes Vertrauen zerstört.",
+        "opts": [
+          {
+            "t": "Doppelte Eisenschlösser vorlegen und gemeinsam mit einem losgebundenen Wachhund abwechselnd Nachtwache halten",
+            "stat": "tac",
+            "ok": "Abgeschreckt von der lückenlosen Wache floh der Eindringling unverrichteter Dinge, was morgens sattes Lagergeld einbrachte.",
+            "ko": "Im Morgengrauen kurz eingenickt, schreckte man erst beim lauten Hundegebell hoch und eilte verspätet zur Mauer."
+          },
+          {
+            "t": "Schon bei der Annahme Stückzahl und Siegel gemeinsam mit dem Besitzer prüfen und gespaltene Holztäfelchen austauschen",
+            "stat": "int",
+            "ok": "Dank des genauen Abgleichs verlief die morgendliche Übergabe ohne das geringste Missverständnis.",
+            "ko": "Ähnlich markierte Bündel gerieten durcheinander und sorgten frühmorgens für hektisches Suchen nach dem rechten Herrn."
+          },
+          {
+            "t": "Mit schwerem Eichenknüppel kraftvoll über den Hof schreiten und jedes lauernde Gesindel durch bloße Präsenz einschüchtern",
+            "stat": "str",
+            "ok": "Wuchtige Schritte und entschlossenes Auftreten vertrieben den herumschleichenden Schatten spurlos hinter der Mauer.",
+            "ko": "Im Dunkeln wurde ein Brennholzstapel für einen Dieb gehalten, und der laute Hieb weckte die schlafenden Gäste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo15",
+      "m": "scene",
+      "title": "Vor Tagesanbruch makelloses Brauwasser für edlen Geschmack schöpfen: {a}",
+      "ladder": [
+        "Felsquellwasser vor dem Dorfeingang",
+        "Heilquellwasser unter den Kiefern am Hinterberg",
+        "Tiefer Steinbrunnen im Hinterhof",
+        "Frühes Morgenwasser aus dem Klostertal",
+        "Durch Kies gefiltertes klares Ufergrundwasser",
+        "Kaltes Quellwasser vom schattigen Nordhang",
+        "Kristallwasser über glattem Granitfels",
+        "Eiskaltes Bergquellwasser aus dem Eichental",
+        "Morgenwasser aus dem berühmten Jadebach des Kreises",
+        "Süßes Felsklosterwasser vom Rang eines Königsbrunnens"
+      ],
+      "scene": {
+        "setup": "{a} — Selbst bestes Korn und feine Hefe taugen nichts bei schalem Wasser, weshalb vor Morgengrauen zum Schöpfen aufgebrochen wird. Nur eiskaltes Erstwasser ohne Laub oder Staub verleiht dem Wein seine reine Tiefe.",
+        "opts": [
+          {
+            "t": "Die Eimer am Schulterjoch ruhig ausbalancieren und ohne einen einzigen verschütteten Tropfen über den Hang tragen",
+            "stat": "str",
+            "ok": "Taufrisches, kaltes Klarwasser füllte jeden Krug bis zum Rand und hob die Frische des Grundsuds spürbar.",
+            "ko": "Am steilen Pfad blieb der Fuß an einem Stein hängen, die halbe Last schwappte über und der Weg musste doppelt gegangen werden."
+          },
+          {
+            "t": "Mit der Schöpfkelle jedes Schwimmblättchen abnehmen und das Wasser nochmals durch feines Hanftuch seihen",
+            "stat": "cra",
+            "ok": "Aus kristallklarem Wasser gebraut, gelang ein edler Tropfen ohne jede Spur von dumpfem Nachgeschmack.",
+            "ko": "Ein zuvor nicht ausgekochtes Hanftuch gab feine Stärkereste ab, sodass das ganze Wasser frisch gefiltert werden musste."
+          },
+          {
+            "t": "Trübe Tage nach Regenfällen meiden und Schwere sowie Süße des Wassers mit der Zungenspitze prüfen",
+            "stat": "int",
+            "ok": "Genau der Morgen mit dem schwersten, süßesten Wasser wurde getroffen, was Gärung und Blume prächtig entfaltete.",
+            "ko": "Unbemerkt hatte nächtlicher Bergregen die Quelle getrübt, sodass der Gang mit leeren Eimern endete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo16",
+      "m": "scene",
+      "title": "Laute Störenfriede besonnen hinausgeleiten, ehe Geschirr zerbricht: {a}",
+      "ladder": [
+        "Von einer einzigen Schale Landwein berauschter Vagabund",
+        "Rauflustige Burschen nach Marktschluss",
+        "Verärgerte Ringer nach verlorenem Armdrücken",
+        "Rauer Pferdeknecht aus einem fremden Bezirk",
+        "Auftrumpfender Platzhirsch vom Marktviertel",
+        "Verbitterter Gelehrter nach verfehlter Staatsprüfung",
+        "Trunksüchtiger ehemaliger Amtsschreiber",
+        "Am Schwertgriff nestelnder Garnisonsoffizier",
+        "Halbstarker, der sich als Diener eines Machthabers ausgibt",
+        "Hochmütiger Verwalter aus dem Haus eines Ministers"
+      ],
+      "scene": {
+        "setup": "{a} — Vom Wein erhitzt schlägt der Zecher auf den Tisch und brüllt nach noch stärkerem Trunk. Offener Streit verwüstet die Stube, doch tatenloses Zusehen vertreibt sämtliche friedlich speisenden Gäste.",
+        "opts": [
+          {
+            "t": "Seinem Stolz großzügig schmeicheln, den Magen mit kühlem Honigwasser beruhigen und ihn höflich vors Tor geleiten",
+            "stat": "spe",
+            "ok": "Besänftigt lachte der Zecher dröhnend auf, legte reichlich Münzen hin und trat aus freien Stücken den Heimweg an.",
+            "ko": "Er hielt die freundlichen Worte für Schwäche, blieb breitbeinig sitzen und verlangte erst recht einen neuen Tisch."
+          },
+          {
+            "t": "Das zum Schlag erhobene Handgelenk ruhig, aber mit eiserner Kraft festhalten und jede Regung unterbinden",
+            "stat": "str",
+            "ok": "Erschrocken über den bärenstarken Griff ließ der Randalierer allen Übermut fahren und zog sich still zurück.",
+            "ko": "Der Griff reizte seinen Trotz zum Kräftemessen, wobei ein Tischchen kippte und zwei Schalen zerbrachen."
+          },
+          {
+            "t": "Beiläufig bemerken, draußen auf der Hauptstraße ziehe gerade die Nachtwache vorbei, um ihn zum Gehen zu bewegen",
+            "stat": "tac",
+            "ok": "Beim Wort Stadtwache sofort ernüchtert, strich der Zecher sein Gewand glatt und verschwand lautlos.",
+            "ko": "Ein Blick vor die Tür zeigte eine menschenleere Straße, worauf er brummend über die Finte schimpfte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo17",
+      "m": "scene",
+      "title": "Ausgesiebten Weintrester sparsam zu würzigem Morgentrunk einkochen: {a}",
+      "ladder": [
+        "Abgesiebter Trester vom groben Gerstenwein",
+        "Ausgepresster Satz vom trüben Kolbenhirsewein",
+        "Bodensatz aus dem Weizenkleie-Gärkrug",
+        "Durchgesiebte Rückstände vom Sorghumwein",
+        "Gehaltvoller Außensatz rund ums Zweifachbrausieb",
+        "Sämiger Klebreistrester vom Schwimmkornwein",
+        "Feiner Satz nach dem Schöpfen des Dreifachbrauweins",
+        "Harzduftender Bodensatz vom Kiefernnadelwein",
+        "Süßer Rückstand vom Honigkastanien-Süßtrunk",
+        "Feiner Edeltrester vom lang gereiften Meisterwein"
+      ],
+      "scene": {
+        "setup": "{a} — Nachdem der klare Oberwein abgeschöpft ist, steckt im Bodensatz des Kruges noch jede Menge würziger Geschmack und Kraft. Mit Ingwer, Zimt und Jujuben sanft aufgekocht, entsteht daraus ein wärmender Morgentrunk gegen die Frühkälte.",
+        "opts": [
+          {
+            "t": "Bei kleiner Flamme unentwegt mit dem Holzlöffel über den Kesselboden rühren, bis der Alkohol verfliegt und milde Süße bleibt",
+            "stat": "cra",
+            "ok": "Zimtduftend und samtweich im Abgang gelang der Morgentrunk so trefflich, dass Frühaufsteher Schlange standen.",
+            "ko": "Einen Augenblick unachtsam, setzte der Boden an und Brandgeruch zog hoch, sodass nur die obere Schicht zu retten war."
+          },
+          {
+            "t": "Zur morgendlichen Rinderbrühsuppe eine heiße Schale Morgentrunk als kräftigendes Frühgedeck mitverkaufen",
+            "stat": "biz",
+            "ok": "Was sonst als Rest übrig blieb, wurde zum gefeierten Verkaufsschlager und verdoppelte den Morgenumsatz.",
+            "ko": "Der Preis war etwas zu niedrig angesetzt, sodass viel Küchenmühe nur bescheidenen Zusatzgewinn brachte."
+          },
+          {
+            "t": "Aus dem übrigen Teil gleich noch duftenden traditionellen Gärungsessig für erfrischende Sommergerichte ansetzen",
+            "stat": "int",
+            "ok": "Kluge Vorratswirtschaft ließ kein einziges Korn verkommen und schenkte der Küche feinen Hausessig für alle Jahreszeiten.",
+            "ko": "Nachlässiges Öffnen des Essigkruges ließ fremde Keime hinein, wodurch die Säure ungleichmäßig geriet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo18",
+      "m": "scene",
+      "title": "Feuerzug der Küchenherde vor dem großen Markttag instand setzen: {a}",
+      "ladder": [
+        "Einzelner Herdblock aus Lehm und Feldstein",
+        "Kleiner Eckfeuerherd an der Hofmauer",
+        "Zweilochherd unter den großen Suppenkesseln",
+        "Dampfherd zum Garen des Braureises",
+        "Seitenherd zum Warmhalten neben der Schenkstube",
+        "Dreikesselherd für die Suppenküche",
+        "Durchgehende Feuerungsreihe für sechs Gastkammern",
+        "Brennherd unter der Destillierglocke des Brauhauses",
+        "Großer Achtlochherd der inneren Hauptküche",
+        "Hauptherd für den Großkessel zu hundert Portionen"
+      ],
+      "scene": {
+        "setup": "{a} — Ein Blick ins Innere vor dem nahenden Großmarkt zeigt dicken Rußbelag und bröckelnden Lehm am Kesselrand. Schwächelt mitten im Kundenansturm die Hitze, geraten Reisdämpfen und Brühekochen gleichzeitig ins Stocken.",
+        "opts": [
+          {
+            "t": "Die Kessel herausheben und den Feuerkanal so nachformen, dass die Flammen schon mit wenig Holz den Boden voll umschließen",
+            "stat": "cra",
+            "ok": "Die Zugkraft wuchs gewaltig und hielt den ganzen Markttag über sprudelnde Brühe und körnigen Braureis bereit.",
+            "ko": "Die Luftöffnung geriet etwas zu eng, sodass Rauch in die Küche zurückschlug und nachgebessert werden musste."
+          },
+          {
+            "t": "Knochentrockenes Eichenscheitholz und harziges Kiefernanmachholz nach Größe sortiert reichlich unter der Traufe stapeln",
+            "stat": "str",
+            "ok": "Gut abgelagerte Eiche brannte ruhig ohne Funkenflug und trug die Küche mühelos durch den größten Ansturm.",
+            "ko": "Untergemischtes feuchtes Grünholz zischte widerspenstig und hüllte den Hof in beißenden Qualm."
+          },
+          {
+            "t": "Dämpfkessel und Suppenkessel zeitlich staffeln, damit sich die Laufwege der Küchenhelfer nirgends kreuzen",
+            "stat": "tac",
+            "ok": "Wie am Schnürchen lief jeder Handgriff in der Küche, und selbst Dutzende Bestellungen gingen ohne Verzug hinaus.",
+            "ko": "Holzträger und Suppenträger kreuzten denselben engen Gang und stießen im Gedränge beinahe zusammen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo19",
+      "m": "scene",
+      "title": "Mittellosen Reisenden Arbeit gegen eine warme Mahlzeit gewähren: {a}",
+      "ladder": [
+        "Wandernder Bursche mit Geschick im Strohschuhflechten",
+        "Armer junger Gelehrter mit schwungvoller Pinselhand",
+        "Kräftiger Bergbursche, der Brennholz hacken will",
+        "Fahrender Flickhandwerker für gesprungenes Geschirr",
+        "Entlassener Soldat auf dem weiten Heimweg",
+        "Von Taschendieben ausgeraubter Hausierer",
+        "Im Sturm um seine Fracht gebrachter Kornschiffer",
+        "Bergkräutersammler mit einem Bündel Wildwurzeln",
+        "Alter Gelehrter, der ein neues Wirtshausschild schreiben will",
+        "Verarmter Edelmann mit einer Seidenmalerei als Pfand"
+      ],
+      "scene": {
+        "setup": "{a} — Mit völlig leerem Beutel steht der Fremde zögernd am Hofrand und bittet, für eine Schale Essen arbeiten oder sein Handwerk einsetzen zu dürfen. Hartherziges Abweisen ziemt sich nicht, doch blindes Verschenken bringt die Kasse durcheinander.",
+        "opts": [
+          {
+            "t": "Zuerst eine heiße Schale Reissuppe zur Stärkung vorsetzen und ihm danach ehrliche Hofarbeit auftragen",
+            "stat": "cha",
+            "ok": "Satt und tief gerührt leistete der Reisende mehr als den doppelten Gegenwert und zog dankbar seines Weges.",
+            "ko": "Kaum war der Magen voll, klagte er über Kreuzschmerzen, schwang lustlos den Besen und trottete davon."
+          },
+          {
+            "t": "Fingerfertigkeit oder angebotenes Stück sachkundig schätzen und einen für beide Seiten gerechten Tausch schließen",
+            "stat": "biz",
+            "ok": "Das Haus erhielt nützliche Arbeit und der Gast speiste erhobenen Hauptes, sodass beide Seiten zufrieden waren.",
+            "ko": "Aus Mitleid wurde ein wenig brauchbares Stück zu hoch angerechnet und verstaubte fortan in der Speicherecke."
+          },
+          {
+            "t": "Mit ruhigem Menschenblick Wahrheit von Ausrede scheiden und nur redlichen Leuten Kost und Logis gewähren",
+            "stat": "int",
+            "ok": "Nur aufrichtigen Seelen wurde geholfen, und einer kehrte später wohlhabend zurück, um die Wohltat reichlich zu vergelten.",
+            "ko": "Allzu misstrauisches Ausfragen kränkte den Stolz des Hungrigen, sodass er schweigend auf dem Absatz kehrtmachte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo20",
+      "m": "scene",
+      "title": "Amtliche Nachforschungen nach Durchreisenden besonnen beantworten: {a}",
+      "ladder": [
+        "Dorfvorsteher auf örtlichem Kontrollgang",
+        "Marktaufseher beim Einziehen der Standabgaben",
+        "Amtsbote der Kreisverwaltung im Dienstauftrag",
+        "Räuberjäger der Garnison auf Verbrecherspur",
+        "Erfahrener Häscher der örtlichen Strafkammer",
+        "Schreiber der Poststation bei der Passkontrolle",
+        "Offizier der Provinzverwaltung auf Inspektionsritt",
+        "Leutnant der Hauptstadtwache auf verdeckter Streife",
+        "Inkognito reisender Schreiber eines Geheiminspektors",
+        "Häscher des Staatsgerichtshofs mit Haftbefehl"
+      ],
+      "scene": {
+        "setup": "{a} — Mit scharfem Blick lässt sich der Beamte auf der Hofbank nieder und fragt nach dem Aussehen verdächtiger Fremder. Unbedachte Worte können unnötigen Ärger heraufbeschwören oder arglose Gäste verschrecken.",
+        "opts": [
+          {
+            "t": "Eine kühle Schale Landwein reichen und ruhig sowie geordnet ausschließlich sicher Beobachtetes berichten",
+            "stat": "spe",
+            "ok": "Klare Auskunft ohne Prahlerei oder Verheimlichung trug amtlichen Dank ein, worauf der Trupp friedlich weiterzog.",
+            "ko": "Halb vergessene Vermutungen wurden leichtfertig angehängt und zogen ein schweißtreibendes Kreuzverhör nach sich."
+          },
+          {
+            "t": "Herbergsbuch und Straßennachrichten sauber abgleichen, um genau den für den Dienstauftrag nötigen Hinweis zu liefern",
+            "stat": "int",
+            "ok": "Beeindruckt vom wachen Blick machte der Beamte unser Haus zum verlässlichen Stützpunkt unter seinem Schutz.",
+            "ko": "Verschwommene Tusche im Herbergsbuch führte fast zu einer Datumsverwechslung und einer falschen Wegangabe."
+          },
+          {
+            "t": "Die Befrager zuerst unauffällig in eine stille Ecke der Nebenstube bitten, damit die übrigen Gäste ruhig weiterspeisen",
+            "stat": "tac",
+            "ok": "Die heitere Stimmung am Schenktisch blieb völlig ungestört, während die Befragung diskret erledigt wurde.",
+            "ko": "Allzu geheimnistuerisches Hineinführen weckte erst recht die Neugier und das Getuschel der anderen Gäste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo21",
+      "m": "scene",
+      "title": "Neu angeschaffte Braukrüge über Reisstrohrauch gründlich ausräuchern: {a}",
+      "ladder": [
+        "Kleiner Gebrauchskrug vom Töpferstand",
+        "Frischer Tonkrug mit roter Lehmglasur",
+        "Im Kiefernholzofen gebrannter Schwarzglasurkrug",
+        "Bauchiger Ansatzkrug zu zwei Scheffeln",
+        "Glänzend ascheglasierter mittlerer Gärkrug",
+        "Bestellter Zweihenkelkrug aus den Öfen von Namwon",
+        "Per Flussschiff aus Yeoju herangeschaffter Großkrug",
+        "Dickwandiger Erdkrug zum Eingraben im Boden",
+        "Weißporzellankrug aus Meisterhand der Hofbrennerei",
+        "Schwerer Erbkrug des Brauhauses für Generationen"
+      ],
+      "scene": {
+        "setup": "{a} — Um mehr Wein anzusetzen, steht das neue Gefäß im Hof, doch Erdgeruch und fremde Keime im Inneren verbieten sofortiges Befüllen. Erst muss trockener Reisstrohrauch jede Pore reinigen und eine genaue Prüfung feinste Haarrisse ausschließen.",
+        "opts": [
+          {
+            "t": "Den Krug kopfüber über glimmendes Reisstroh stellen, das Innere tief ausräuchern und danach mit klarem Wasser spülen",
+            "stat": "cra",
+            "ok": "Jeder Erdgeruch verschwand restlos, und schon der allererste Sud im neuen Gefäß entfaltete reinen, tiefen Geschmack.",
+            "ko": "Zu hoch loderndes Strohfeuer setzte am Krugrand dicken schwarzen Ruß an, der mühsam abgeschrubbt werden musste."
+          },
+          {
+            "t": "Das Gefäß über Nacht randvoll mit Wasser füllen und die Außenwand Zoll für Zoll auf feuchte Schwitzstellen absuchen",
+            "stat": "int",
+            "ok": "Ein mit bloßem Auge unsichtbarer Haarriss fiel rechtzeitig auf, sodass der Töpfer das Stück kostenlos umtauschte.",
+            "ko": "Weil der Unterboden ungeprüft blieb, zeigte sich erst nach dem Einfüllen des Ansatzes ein langsames Durchsickern."
+          },
+          {
+            "t": "Zu zweit im gleichen Takt den schweren Bauch behutsam rollen und auf dem sonnigen Steinsockel aufstellen",
+            "stat": "str",
+            "ok": "Ohne jeden Kratzer in der Sonne getrocknet, thronte der Krug fest auf seinem Platz und bereicherte den Speicher.",
+            "ko": "Beim Absetzen stieß die Unterkante an den Stein und sprengte ein kleines Stückchen Glasur ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo22",
+      "m": "scene",
+      "title": "Kornreife und Trockenheit vor dem Ankauf von Braugetreide prüfen: {a}",
+      "ladder": [
+        "Zwei Sack frische Hangfeldgerste",
+        "Drei Ballen Klebhirse vom Bergacker",
+        "Rote Sorghumhirse vom sandigen Flussufer",
+        "Fünf Ballen klebrige Rispenhirse aus der Ebene",
+        "Zehn Ballen früher Reis aus dem Süden",
+        "Zwanzig Ballen Klebreis aus fruchtbarer Marsch",
+        "Dreißig Ballen Tributreis aus Icheon",
+        "Erstklassiger Weißreis von den Küstenfeldern auf Ganghwa",
+        "Schneeweißer Spitzenreis aus der Kornkammer des Südwestens",
+        "Allerfeinstes südliches Neukorn von Hoftributgüte"
+      ],
+      "scene": {
+        "setup": "{a} — Zur Erntezeit rollen Getreidehändler mit hochbeladenen Karren in den Hof und bieten ihre Säcke zum Ankauf an. Wer sich vom bloßen Anschein täuschen lässt und feuchtes oder taubes Korn kauft, bringt trotz bester Hefe keinen guten Wein zustande.",
+        "opts": [
+          {
+            "t": "Einen Bambusstechspieß tief in die Säcke stoßen, Proben aus der Mitte ziehen und zwischen den Backenzähnen auf Trockenheit prüfen",
+            "stat": "int",
+            "ok": "Im Sackinneren verstecktes feuchtes Korn flog sofort auf, sodass nur pralle, sonnenharte Körner gekauft wurden.",
+            "ko": "Allein nach der obersten Handvoll beurteilt, fiel erst später auf, dass am Sackboden viel Bruchkorn beigemischt war."
+          },
+          {
+            "t": "Sofortige Barzahlung bei Großabnahme bieten und dafür einen Preis spürbar unter dem Marktpreis aushandeln",
+            "stat": "biz",
+            "ok": "Die Bauern freuten sich über die volle Summe auf die Hand, und unser Speicher füllte sich günstig mit bestem Rohstoff.",
+            "ko": "Ein gar zu knauseriges Gebot trieb den besten Ernteposten direkt in die Hände eines schnelleren Konkurrenzbrauhauses."
+          },
+          {
+            "t": "Den anliefernden Bauern großzügig Landwein und Reissuppe vorsetzen und das Vorkaufsrecht für die nächste Ernte sichern",
+            "stat": "cha",
+            "ok": "Angetan von der herzlichen Bewirtung versprachen die Bauern, künftig stets zuerst die beste Ernte hierher zu bringen.",
+            "ko": "Bewirtet wurde reichlich, doch ohne schriftliche Abmachung blieb die Lieferzusage für die nächste Ernte unverbindlich."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo23",
+      "m": "scene",
+      "title": "Kohlenbecken und Röstkastanien für eingeschneite Gäste bereitstellen: {a}",
+      "ladder": [
+        "Vor vereisten Stromschnellen aufgehaltener Salzhändler",
+        "Am Fuß des Passes festsitzender Traggestellträger",
+        "Auf verschneiter Straße gestrandete Mutter samt Tochter",
+        "Nach Marktschluss abgeschnittene Marktleute",
+        "Abgesattelte Pferdetreiber aus dem Norden",
+        "Südliche Gelehrte auf dem Weg zu einer Akademielesung",
+        "Provinzboten mit dringenden Jahresendschreiben",
+        "Auf der Reise in die Hauptstadt blockierte Lokalbeamte",
+        "Soldaten der Palastgarde im Begleitschutz",
+        "Dolmetscher des Übersetzeramtes im Tross der Wintergesandtschaft"
+      ],
+      "scene": {
+        "setup": "{a} — Hüfthoher Neuschnee hat den Gebirgspass über Nacht unpassierbar gemacht, sodass die Festsitzenden beklommen seufzen. Wer Kälte und Sorge in wohlige Geborgenheit verwandelt, knüpft aus schlechtem Wetter eine lebenslange Verbundenheit.",
+        "opts": [
+          {
+            "t": "Über der Holzkohlenglut Kastanien und Süßkartoffeln rösten und mit alten Geschichten die trüben Gedanken vertreiben",
+            "stat": "cha",
+            "ok": "Nussiger Kastanienduft und fröhliches Lachen ließen alle Sorgen schwinden und machten die Gäste zu treuen Freunden.",
+            "ko": "Eine unangeritzte Kastanie platzte knallend in der Glut und ließ einen schlummernden Gast erschrocken hochfahren."
+          },
+          {
+            "t": "Die Vorräte im Speicher genau einteilen, damit Brei und Reissuppe bis zur Öffnung des Passes sicher reichen",
+            "stat": "tac",
+            "ok": "Trotz unaufhörlichen Schneefalls musste niemand hungern, was dem Haus höchstes Lob für kluge Wirtschaft einbrachte.",
+            "ko": "Am ersten Abend wurden die Beilagen zu freigebig aufgetragen, sodass zuletzt nur noch Kimchi und Trockengrün blieben."
+          },
+          {
+            "t": "Gemeinsam mit kräftigen Dorfburschen den Weg bis zum Passeingang freischaufeln und als Erste eine Gasse bahnen",
+            "stat": "str",
+            "ok": "Als der verschneite Pfad endlich frei lag, verneigten sich die eiligen Reisenden tief zum Dank.",
+            "ko": "Beim Schneeschaufeln auf glattem Eis ausgerutscht, musste ein schmerzendes Heilpflaster aufs Kreuz geklebt werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo24",
+      "m": "scene",
+      "title": "Am großen Markttag alle Hände im Haus reibungslos einteilen: {a}",
+      "ladder": [
+        "Einwohnender junger Wasserträger",
+        "Feuerschürende Küchenfrau am Herd",
+        "Aufgeweckter Laufbursche beim Weinausschank",
+        "Erfahrene Küchenmutter am Suppenkessel",
+        "Alter Pferdeknecht im Wirtshausstall",
+        "Junger Schreiber am Rechenbrett",
+        "Zweite Braumeisterin für den Grundansatz",
+        "Hausmutter für das hintere Nebengebäude",
+        "Kellermeister über sämtliche Gärspeicher",
+        "Oberwirtin an der Spitze von zwanzig Hausleuten"
+      ],
+      "scene": {
+        "setup": "{a} — Am größten Jahrmarkt drängt sich schon früh die Menge vor dem Tor, sodass eine Kraft allein die Bestellflut niemals bewältigt. Nur wenn der Wirt Aufgaben und Laufwege klar ordnet, geht der Großkampftag ohne Scherben über die Bühne.",
+        "opts": [
+          {
+            "t": "Auftragen, Abräumen und Kassieren streng nach Bereichen trennen, damit niemand im Gedränge zusammenstößt",
+            "stat": "tac",
+            "ok": "Nahtloses Zusammenspiel beschleunigte den Tischwechsel und bescherte Rekordumsatz, ohne dass ein Gast warten musste.",
+            "ko": "Die Reihenfolge beim Abräumen geriet kurz ins Stocken, sodass neue Gäste versehentlich vor leeren Schalen Platz nahmen."
+          },
+          {
+            "t": "Den Helfern zwischendurch kühlen Röstkorntrunk und aufmunternde Worte reichen, um die Laune hochzuhalten",
+            "stat": "cha",
+            "ok": "Beflügelt packten alle an, als gehöre ihnen das Haus selbst, und bis zum Abend verstummte das Lachen nicht.",
+            "ko": "Vor lauter Lob blieb ein kleiner Bestellfehler unbemerkt, wodurch einmal zwei Tische vertauscht wurden."
+          },
+          {
+            "t": "Nach Torschluss jedem entsprechend dem Tagesumsatz und seinem Einsatz ein gerechtes Sonderentgelt auszahlen",
+            "stat": "biz",
+            "ok": "Die großzügige Belohnung stärkte die Treue derart, dass beim nächsten Großmarkt alle ungefragt alles vorbereiteten.",
+            "ko": "Feine Unterschiede bei der Prämienhöhe verstimmten einen Knecht, der erst unter vier Augen besänftigt werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo25",
+      "m": "scene",
+      "title": "Ganze Krüge unseres geheimen Meisterweins zur Festtafel liefern: {a}",
+      "ladder": [
+        "Abschlussfeier der dörflichen Feldarbeitsgemeinschaft",
+        "Großes Hochzeitsmahl im Stammhaus des Nachbarorts",
+        "Antrittsbankett des Hausierermeisters",
+        "Frühlingsdichterfest der Konfuziusschule",
+        "Willkommensbankett für den neu ernannten Landrat",
+        "Großes Ehrenfest für die ältesten Greise des Kreises",
+        "Heimkehrfeier eines frisch gekürten Staatsprüfungssiegers",
+        "Anerkennungsbankett für den Provinzgouverneur auf Rundreise",
+        "Ehrenmahl für verdiente Altminister der Hauptstadt",
+        "Staatsempfang des Ritenamtes für ausländische Gesandte"
+      ],
+      "scene": {
+        "setup": "{a} — Auf der Suche nach dem edelsten Tropfen für eine würdige Festtafel hat man unserem Brauhaus einen großen Ehrenauftrag erteilt. Vom Fuhrwerk bis zum Aufbrechen des Siegels müssen Duft und Klarheit makellos bleiben, um unseren Ruhm zu krönen.",
+        "opts": [
+          {
+            "t": "Die Krugöffnung luftdicht mit Ölpapier und Lehm versiegeln und den Wagenboden dick mit Strohpolstern auslegen",
+            "stat": "cra",
+            "ok": "Als im Festsaal das Siegel brach, erfüllte betörender Duft die Halle und entlockte allen Gästen lautes Staunen.",
+            "ko": "Das Rumpeln über den Pass wirbelte leichten Bodensatz auf, sodass der Krug vor dem Einschenken erst ruhen musste."
+          },
+          {
+            "t": "Mit gewandter Rede die Harmonie zu den Festgerichten sowie die Brautradition erläutern und den Rang des Weins heben",
+            "stat": "spe",
+            "ok": "Begeistert von der geistreichen Einführung erfragten vornehme Gäste unseren Namen und baten um regelmäßige Lieferung.",
+            "ko": "Die feierliche Ansprache geriet etwas zu lang, sodass der Ehrengast mit erhobener Schale warten musste."
+          },
+          {
+            "t": "Klaren Edelwein für die Ehrentafel mit reichlich kräftigem Landwein für das Gefolge zu einem stimmigen Festvertrag bündeln",
+            "stat": "biz",
+            "ok": "Hohe Herren wie Dienerschaft tranken hochzufrieden, und unser Brauhaus gewann satten Ertrag samt landesweitem Ruhm.",
+            "ko": "Die Zahl der Begleiter war zu knapp geschätzt, sodass gegen Festende eilig Ersatzfässer herangeschafft werden mussten."
+          }
+        ]
+      }
+    }
+  ]
+}

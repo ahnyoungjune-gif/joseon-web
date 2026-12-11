@@ -1,0 +1,1018 @@
+{
+  "job": "shop",
+  "name": "Ladenbesitzer",
+  "chapters": [
+    "Laufbursche im Gassenkrämerladen",
+    "Standhändler auf der Marktgasse",
+    "Krämermeister der Kreisstadt",
+    "Getreidehändler am Marktplatz",
+    "Tuchhändler an der Hauptstraße",
+    "Vorsteher der städtischen Papiergilde",
+    "Konzessionierter Kaufmann der Hauptstraße",
+    "Meister des Seidenhauses der Sechs Gilden",
+    "Oberältester der hauptstädtischen Marktgilden",
+    "Großhandelsherr der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "sh01",
+      "m": "scene",
+      "title": "Morgendliche Ladenöffnung und schmucke Auslage: {a}",
+      "ladder": [
+        "Strohschuhe und Binsenmatten",
+        "Porzellanschalen und Messinglöffel",
+        "Fünffarbige Garnspulen und bestickte Fingerhüte",
+        "Glänzender neuer Reis und rote Adzukibohnen",
+        "Feines Baumwolltuch und Hanfgewebe aus Andong",
+        "Ramie aus Hansan und Seide aus Namyang",
+        "Reinweißes Maulbeerpapier und geblümte Farbbögen",
+        "Wieselhaarpinsel und Tuschestangensatz aus Haeju",
+        "Karmesinrote Seide und Blattgoldstoffe für die Aussteuer",
+        "Königliches Weißporzellan und Seidenballen aus dem Westen"
+      ],
+      "scene": {
+        "setup": "{a} — Kaum erklingt die Morgenglocke, werden die Holzläden abgenommen und die Waren geordnet auf dem breiten Ladentisch ausgebreitet. Farben und Höhen müssen stimmig abgestimmt sein, damit Passanten auf der Marktgasse unwillkürlich stehen bleiben.",
+        "opts": [
+          {
+            "t": "Die farbenprächtigsten Stücke vorn ins schräge Morgenlicht rücken, um alle Blicke anzuziehen",
+            "stat": "tac",
+            "ok": "Unter dem Sonnenschein am Dachvorsprung glänzte jedes Stück prächtig und lockte früh die ersten Käufer herein.",
+            "ko": "Zur Mittagsstunde brannte die pralle Sonne zu grell herab, sodass eilig ein Sonnensegel gespannt und alles umgeräumt werden musste."
+          },
+          {
+            "t": "Jedes Staubkorn mit einem trockenen Tuch abwischen und die Stücke streng der Größe nach ausrichten",
+            "stat": "cra",
+            "ok": "Beeindruckt von der makellosen Ordnung lobte der Verwalter eines Adelshauses die Sorgfalt und gab eine Großbestellung auf.",
+            "ko": "Über dem pingeligen Ausrichten der Reihen zog die erste geschäftige Welle der Morgenkundschaft ungenutzt vorbei."
+          },
+          {
+            "t": "Gefragte Alltagswaren griffbereit nach außen legen und Stammkunden mit herzlichem Lächeln begrüßen",
+            "stat": "cha",
+            "ok": "Kunden, die gleich an der Schwelle ungezwungen die Ware prüften, öffneten dank der Gastlichkeit bereitwillig ihre Börsen.",
+            "ko": "Weil die Außenkante zu dicht bestückt war, blieb der Saum eines Passanten hängen und riss mehrere Stücke zu Boden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh02",
+      "m": "scene",
+      "title": "Ehrliches Maß und Gewicht für festes Kundenvertrauen: {a}",
+      "ladder": [
+        "Streichholz zum glatten Abmessen der Gerste",
+        "Halbmaßschöpfkelle für Sesamsaat",
+        "Hölzerner Scheffelkasten für Meersalz",
+        "Große Balkenwaage für Trockenfisch",
+        "Bambuselle zum Abmessen von Baumwolltuch",
+        "Feine Steigbügelwaage für Heilkräuter",
+        "Messingmaßstab für edle Seidenbahnen",
+        "Präzisionswaage für Silberbarren",
+        "Amtlich geeichtes Kornmaß für Steuergetreide",
+        "Bronzenes Eichgewicht der Sechs Gilden"
+      ],
+      "scene": {
+        "setup": "{a} — Da hart erworbenes Vertrauen kostbarer ist als schneller Tagesumsatz, wird das Messgerät ruhig vor den Augen der Kundschaft angesetzt. Nur wer Maß und Gewicht ohne jeden Kniff einhält, baut ein Handelshaus für Generationen auf.",
+        "opts": [
+          {
+            "t": "Auf Augenhöhe den waagerechten Balken deutlich vorzeigen und großzügig eine Handvoll obendrauf geben",
+            "stat": "cha",
+            "ok": "Ehrliches Wiegen samt herzlicher Dreingabe brachte dem Laden in der ganzen Gasse den Ruf höchster Redlichkeit ein.",
+            "ko": "Weil jedem Käufer gar zu üppig nachgeschenkt wurde, fiel der Reingewinn beim abendlichen Kassensturz recht schmal aus."
+          },
+          {
+            "t": "Jeden Morgen am amtlichen Eichmaß prüfen, ob Feuchte oder Abnutzung eine Abweichung verursacht haben",
+            "stat": "cra",
+            "ok": "Selbst bei einer unangemeldeten Prüfung des Marktaufsichtsamtes zeigte sich keinerlei Fehlmaß, was eine Auszeichnung einbrachte.",
+            "ko": "Trockenes Holz hatte sich unbemerkt leicht verzogen, sodass einem peniblen Kunden noch einmal frisch nachgewogen werden musste."
+          },
+          {
+            "t": "Ruhig darlegen, warum volles Gewicht dem Kunden mehr nützt als vermeintlich billige Mogelware vom Nebenstand",
+            "stat": "biz",
+            "ok": "Käufer, die daheim nachwogen, erkannten die Wahrheit sofort und kauften fortan nur noch in unserem Laden ein.",
+            "ko": "Der Vergleich klang zu sehr nach übler Nachrede über den Nachbarn, worauf ein feinfühliger Kunde wortlos weiterging."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh03",
+      "m": "scene",
+      "title": "Rechtzeitige Bevorratung im Speicher vor dem Festtagsansturm: {a}",
+      "ladder": [
+        "Knackwalnüsse zum ersten Vollmondfest",
+        "Kalmusbündel zur Haarwäsche am Frühlingsfest",
+        "Weizenmehl für die sommerliche Ahnenzeremonie",
+        "Brauhefe für den Landwein der Erntehelfer",
+        "Frische Jujuben und Kastanien für den Herbstaltar",
+        "Rote Adzukibohnen für den Brei zur Wintersonnenwende",
+        "Getrockneter Oktopus für festliche Jahresendgaben",
+        "Buntgestreifte Seide für festliche Neujahrsgewänder",
+        "Dicke Papierbögen für die Staatsprüfungszeit",
+        "Blaurote Seidenballen zur königlichen Vermählung"
+      ],
+      "scene": {
+        "setup": "{a} — Vor großen Feiertagen reißen sich die Stadtbewohner um diese Ware, bis sie auf dem Markt restlos vergriffen ist. Wer frühzeitig Kapital einsetzt und den Speicher vor dem Preisanstieg füllt, sichert sich den gesamten Festtagsumsatz.",
+        "opts": [
+          {
+            "t": "Alte Verkaufsbücher gründlich auswerten, um Absatzmenge und fairen Einkaufspreis genau zu berechnen",
+            "stat": "biz",
+            "ok": "Am Vorabend des Festes war auch das letzte Bündel verkauft, das Lager leer und die Geldkiste prall gefüllt.",
+            "ko": "Eine schwache Ernte wurde zu vorsichtig eingerechnet, sodass die Vorräte noch vor dem Höhepunkt des Ansturms ausgingen."
+          },
+          {
+            "t": "Noch vor der Konkurrenz einen Packpferdeboten ins Erzeugergebiet schicken und die beste Ware sichern",
+            "stat": "spe",
+            "ok": "Während andere Markthändler mit leeren Händen heimkehrten, drängte sich vor unserer Spitzenware die Kundschaft.",
+            "ko": "Durch den gar zu frühen Einkauf fielen spürbar höhere Löhne für die Bewachung des Speichers an."
+          },
+          {
+            "t": "Den Bestand nicht auf einmal verschleudern, sondern jeden Morgen gleichmäßig auslegen, um den Marktpreis stabil zu halten",
+            "stat": "tac",
+            "ok": "Auch späte Käufer erhielten noch Ware zum gerechten Preis, was Gewinn und Ansehen gleichermaßen mehrte.",
+            "ko": "Ungeduldige Stammkunden witterten künstliche Zurückhaltung und begannen vor dem Ladentisch ein hitziges Wortgefecht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh04",
+      "m": "scene",
+      "title": "Abendlicher Abgleich der Anschreibebücher zum Monatsende: {a}",
+      "ladder": [
+        "Offene Brennholzschuld der Gassensuppenküche",
+        "Ausstehendes Garngeld der benachbarten Nähstube",
+        "Monatsrechnung für Pinsel und Tusche des Dorflehrers",
+        "Offene Holzkohlesäcke der örtlichen Schmiede",
+        "Trockenfischposten der Köchin aus dem Ziegelhaus",
+        "Bohnen- und Futterabrechnung der Postpferdestation",
+        "Ritualwarenverzeichnis der örtlichen Konfuziusschule",
+        "Restbetrag für Brautseide einer Amtsschreiberfamilie",
+        "Lieferabrechnung für das Landhaus eines Würdenträgers",
+        "Jahresabschlussbuch der Amtslieferungen der Papiergilde"
+      ],
+      "scene": {
+        "setup": "{a} — In der letzten Nacht des Monats wird der Lampendocht höher gezogen und Posten für Posten auf dem Rechenbrett geprüft. Außenstände müssen pünktlich eingezogen und Rechenfehler bereinigt werden, damit das Kapital für frische Ware fließt.",
+        "opts": [
+          {
+            "t": "Belege und Rechenperlen dreimal gegeneinander prüfen, damit keine einzige Kupfermünze verloren geht",
+            "stat": "int",
+            "ok": "Ein falsch eingetragener Betrag des Laufburschen fiel sofort auf und bewahrte den Laden vor einem ärgerlichen Verlust.",
+            "ko": "Vor lauter Zahlenprüfen bis zum Hahnenschrei fielen am Morgen hinter dem Ladentisch immer wieder die Augen zu."
+          },
+          {
+            "t": "Klammen Geschäftspartnern Zahlungsaufschub gewähren und flexibel nützliche Sachwerte als Tilgung annehmen",
+            "stat": "biz",
+            "ok": "Dankbar für den Spielraum sicherte der Händler unserem Haus gleich sämtliche Bestellungen der kommenden Saison zu.",
+            "ko": "Die angenommenen Naturalien mussten erst wieder auf dem Marktplatz mühsam zu klingender Münze gemacht werden."
+          },
+          {
+            "t": "An stolze Adelshäuser keinen Laufburschen schicken, sondern eigenhändig ein höfliches Mahnschreiben aufsetzen",
+            "stat": "cha",
+            "ok": "Erfreut über den taktvollen Ton sandte der Hausverwalter gleich am nächsten Morgen eine volle Ladung Münzen.",
+            "ko": "Die gar zu blumig umschriebene Bitte wirkte überhaupt nicht eilig, sodass sich die Zahlung deutlich verzögerte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh05",
+      "m": "scene",
+      "title": "Wilde Straßenhändler mit echter Spitzenqualität übertrumpfen: {a}",
+      "ladder": [
+        "Klares Perillaöl für Stubenlampen",
+        "Duftender fetter Reis aus Icheon",
+        "Robuste Reiskellen aus hartem Birkenholz",
+        "Dicht gewebtes, ausfransfestes Baumwolltuch",
+        "In Aschenlauge fein gekochtes Rohramie",
+        "Schneeweißes Schreibpapier ohne Tuscheverlauf",
+        "Farbecht mit Indigo gefärbter Stoff",
+        "Geruchsfrei getrockneter Tintenfisch aus Yeongdeok",
+        "Auch nach mehrmaligem Waschen glänzende Reinseide",
+        "Verbürgter violetter Reibstein aus Haeju"
+      ],
+      "scene": {
+        "setup": "{a} — Fliegende Händler türmen am Straßenrand Ramschware auf und schreien lautstark um Kundschaft, bis es vor unserem festen Laden still wird. Nun gilt es, den wahren Wert unseres Aushängeschilds überzeugend vorzuführen und Kenner zurückzugewinnen.",
+        "opts": [
+          {
+            "t": "Billige Straßenware neben unser Spitzenstück legen, damit jeder den Unterschied in der Verarbeitung sofort sieht",
+            "stat": "tac",
+            "ok": "Wer beide Stücke eigenhändig befühlte, erkannte den Qualitätsabstand sofort und griff lieber zu unserer Ware.",
+            "ko": "Der bloßgestellte Straßenverkäufer zettelte direkt vor unserer Tür ein lautstarkes Gezänk an, das erst geschlichtet werden musste."
+          },
+          {
+            "t": "Ein gestempeltes Bürgschaftstäfelchen mitgeben, das bei jedem Mangel anstandslosen Umtausch verspricht",
+            "stat": "biz",
+            "ok": "Die Gewissheit, anders als bei flüchtigen Hausierern jederzeit vorsprechen zu können, ließ den Umsatz kräftig steigen.",
+            "ko": "Material und Aufwand für die Bürgschaftstäfelchen schmälerten die Gewinnspanne je Stück ein klein wenig."
+          },
+          {
+            "t": "Stammkunden in der Stube warmen Tee reichen und bei freundlichem Gespräch nach dem Wohl der Familie fragen",
+            "stat": "cha",
+            "ok": "Vornehme Damen zogen die ruhige Holzveranda dem Straßenlärm vor und kauften gleich ganze Bündel ein.",
+            "ko": "Manch Schaulustiger trank gemütlich den kostenlosen Tee, plauderte ausgiebig und ging mit leeren Händen davon."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh06",
+      "m": "scene",
+      "title": "Einem jungen Laufburschen vollendete Ladenmanieren beibringen: {a}",
+      "ladder": [
+        "Nachbarsfrau beim Überschreiten der Schwelle",
+        "Kleines Dienstkind auf Botengang",
+        "Schwerhöriger betagter Wanderer",
+        "Durchnässter Reisender im Regenschauer",
+        "Schwer beladener Hausierer aus der Fremde",
+        "Wählerischer junger Gelehrter aus der Studierstube",
+        "Küchenmeisterin eines Adelshauses auf Aussteuersuche",
+        "Kaufmann der japanischen Handelsstation samt Dolmetscher",
+        "Verdeckter Prüfer des Marktaufsichtsamtes",
+        "Hofbeamter bei der Abnahme von Palastwaren"
+      ],
+      "scene": {
+        "setup": "{a} — Der frisch eingestellte, noch unbeholfene Gehilfe gerät vor dieser Kundschaft ins Stottern und weiß kaum wohin mit den Händen. Da der Bursche das Aushängeschild des Hauses ist, muss ihm ruhiges, formvollendetes Auftreten beigebracht werden.",
+        "opts": [
+          {
+            "t": "Vormachen, wie man unabhängig von der Kleidung des Gastes die Hände faltet und sich ehrerbietig verneigt",
+            "stat": "cha",
+            "ok": "Dass selbst ein kleines Botenkind höflich bedient wurde, trug dem Laden herzliches Lob der Nachbarschaft ein.",
+            "ko": "Vor lauter Aufregung verbeugte sich der Bursche zu hastig, stieß mit der Stirn an die Tischkante und sorgte für Gelächter."
+          },
+          {
+            "t": "Lagerplätze und Preisklassen im flotten Wechselgespräch wie einen eingängigen Singsang auswendig üben lassen",
+            "stat": "int",
+            "ok": "Schon bald holte der aufgeweckte Gehilfe auf jede Kundenfrage ohne Zögern das passende Stück hervor.",
+            "ko": "Bei der Fülle an Sorten verwechselte er anfangs Ober- und Mittelklassepreise, sodass man danebenstehen und aushelfen musste."
+          },
+          {
+            "t": "Münzschnürezählen und Einschlagen in Packtücher in ruhigen Pausen hundertfach bis zur vollen Sicherheit trainieren",
+            "stat": "cra",
+            "ok": "Mit flinken Fingern fertigte er selbst am belebten Markttag jeden Ansturm reibungslos ohne Wartezeit ab.",
+            "ko": "Übungsschnüre und Packpapier nutzten sich vom vielen Knoten arg ab, sodass abends frische Kordeln gedreht werden mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh07",
+      "m": "scene",
+      "title": "Schutz der Vorräte im hinteren Speicher vor Ratten und Motten: {a}",
+      "ladder": [
+        "Strohsäcke voll frischer Gerste",
+        "Aufgehängte Bündel getrockneter Tintenfische",
+        "Tonkrüge voll Trockenkakis und Jujuben",
+        "Holztruhen voll geschichtetem Maulbeerpapier",
+        "Sojabohnenblöcke und Bohnensäcke neben dem Dämpfer",
+        "Aufgerollte Rohramieballen auf dem Regal",
+        "Bunte Seidentücher in der Paulowniatruhe",
+        "Feuchtigkeitsempfindliche Leim- und Tuschekästen",
+        "Goldbestickter roter Brautgewandstoff",
+        "Großballen erlesener Trockenginseng"
+      ],
+      "scene": {
+        "setup": "{a} — Aus dem dunklen Hinterspeicher drangen über Nacht leises Rascheln und moderiger Erdgeruch nach vorn. Wenn Nagespuren oder Schimmel die sorgsam gehüteten Bestände befallen, ist der Ertrag einer ganzen Saison dahin.",
+        "opts": [
+          {
+            "t": "Luftige Holzgestelle über dem Boden zimmern und jede Mauerritze dicht mit Ziegelscherben und Kalkmörtel verschließen",
+            "stat": "cra",
+            "ok": "Kein Schlupfloch blieb offen und frische Luft zog frei hindurch, sodass alle Vorräte selbst nach dem Regen unversehrt blieben.",
+            "ko": "Weil die Truhen eingeräumt wurden, ehe der Kalkmörtel ganz trocken war, bestäubte weißes Pulver die unteren Einschlagtücher."
+          },
+          {
+            "t": "Säckchen mit Bergpfeffer, Beifuß und Minze an jedes Fach hängen und eine flinke getigerte Katze halten",
+            "stat": "int",
+            "ok": "Der kräftige Kräuterduft hielt jedes Ungeziefer fern, und dank der Katze ließen sich auch keine Ratten mehr blicken.",
+            "ko": "Der herbe Beifußgeruch drohte auf die feinen Waren überzugehen, weshalb alle Lüftungsluken weit geöffnet werden mussten."
+          },
+          {
+            "t": "An klaren Sonnentagen gemeinsam mit den Gehilfen sämtliche schweren Truhen zum Lüften in den Hof tragen",
+            "stat": "str",
+            "ok": "Mit kräftigen Armen wurden Dutzende Kisten ins Freie geschafft, bis jede Spur von Klammheit verflogen war.",
+            "ko": "Vom pausenlosen Schleppen schmerzte das Kreuz, sodass am nächsten Tag ein Schemel hinter den Ladentisch musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh08",
+      "m": "scene",
+      "title": "Reklamation geschickt schlichten und einen Stammkunden gewinnen: {a}",
+      "ladder": [
+        "Porzellanschale mit angeblich angeschlagenem Rand",
+        "Halber Baumwollballen mit vermeintlichem Loch",
+        "Bündel Seetang, das klamm geworden sein soll",
+        "Paar Erwachsenensocken mit angeblich zu kurzem Schnitt",
+        "Buchpapier, auf dem Tusche verlaufen soll",
+        "Blassrosa Rockstoff mit angeblich verblichener Farbe",
+        "Seidener Geldbeutel mit aufgegangener Naht",
+        "Schachtel Sandelholzräucherwerk mit zu schwachem Duft",
+        "Deckel eines Jadereibsteins mit feinem Haarriss",
+        "Festlicher Gewandsaum mit abgelöstem Blattgold"
+      ],
+      "scene": {
+        "setup": "{a} — Ein aufgebrachter Käufer hält früher erworbene Ware hoch und fordert mitten vor dem Ladentisch lautstark sein Geld zurück. Während Schaulustige zusammenlaufen, schadet Ungeschick dem Ruf, doch blindes Nachgeben lockt dreiste Nachahmer an.",
+        "opts": [
+          {
+            "t": "Den Gast erst bei warmem Tee ins Nebenzimmer bitten und dort Ausgangsstempel sowie Schadensursache ruhig prüfen",
+            "stat": "int",
+            "ok": "Als sich höflich zeigte, dass die Macke daheim beim Klopfen entstand, zahlte der verlegene Kunde willig das Ausbessern.",
+            "ko": "Die gar zu messerscharfe Beweisführung beschämte den Käufer derart, dass er den Laden fortan verlegen mied."
+          },
+          {
+            "t": "Ohne Streit um die Schuld freundlich um Verzeihung bitten und das Stück anstandslos gegen Neuware tauschen",
+            "stat": "cha",
+            "ok": "Gerührt von solcher Großzügigkeit ließ der Kunde allen Zorn fahren und kaufte gleich zwei weitere Bündel dazu.",
+            "ko": "Vom Gerücht angelockt erschien prompt ein dreister Schlitzohr mit abgenutzter Altware und kostete viel Überredungsmühe."
+          },
+          {
+            "t": "Statt Bargelderstattung vorschlagen, gegen einen kleinen Aufpreis gleich auf ein edleres Spitzenstück umzusteigen",
+            "stat": "biz",
+            "ok": "Der Kunde wahrte sein Gesicht und der Laden steigerte sogar den Umsatz, sodass beide Seiten hochzufrieden waren.",
+            "ko": "Der sparsame Käufer scheute jeden Aufpreis und ließ sich erst nach zähem Feilschen auf einen gleichen Umtausch ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh09",
+      "m": "scene",
+      "title": "Fristgerechte Erfüllung eines amtlichen Tributliefervertrags: {a}",
+      "ladder": [
+        "Fensterpapier zur Ausbesserung der Bezirksamtshalle",
+        "Trockenfleischstreifen für die Opferfeier der Konfuziusschule",
+        "Starkes Urkundenpapier für das Archiv der Provinzverwaltung",
+        "Zähes blaues Baumwolltuch für Garnisonsuniformen",
+        "Gelbe Kastanien und Pinienkerne für Hofbankette",
+        "Feines Prüfungsbogenpapier für die Königliche Akademie",
+        "Blumenbinsenmatten zum Empfang fremder Gesandter",
+        "Rote Seidengewänder für die Hofmusiker",
+        "Weiße Seidenbahnen für das Königliche Gewandamt",
+        "Erstklassige Seidenrollen für die Hofschatzkammer"
+      ],
+      "scene": {
+        "setup": "{a} — Nach strenger Zulassungsprüfung gelang der Abschluss, der Behörde diese Lieferung pünktlich zum Stichtag bereitzustellen. Jedes Fehlmaß zieht Prügelstrafe nach sich, doch tadellose Abgabe wird reichlich mit Steuerreis vergütet.",
+        "opts": [
+          {
+            "t": "Mit amtlich abgeglichenen Maßen und Waagen jedes einzelne Stück über Nacht prüfen und sorgfältig versiegeln",
+            "stat": "cra",
+            "ok": "Der Prüfer des Finanzamtes fand nicht den geringsten Makel und setzte sofort das Siegel der höchsten Güteklasse.",
+            "ko": "Weil ein Packknoten von der Amtsform abwich, mussten vor dem Behördentor sämtliche Ballen schwitzend neu geschnürt werden."
+          },
+          {
+            "t": "Gegen Wolkenbrüche oder Achsenbruch die Fracht frühzeitig auf zwei getrennte Transportwege aufteilen",
+            "stat": "tac",
+            "ok": "Plötzlicher Starkregen hielt andere Lieferanten auf, doch unsere Ware traf pünktlich ein und gewann volles Vertrauen.",
+            "ko": "Nach zu früher Ankunft war der Amtsspeicher noch belegt, sodass ein Gasthofhof zum Bewachen gemietet werden musste."
+          },
+          {
+            "t": "Den Abstand zwischen Einkauf im Ursprungsgebiet und Auszahlung des Amtsreises genau kalkulieren, um Zinsen zu sparen",
+            "stat": "biz",
+            "ok": "Der erhaltene Steuerreis wurde bei steigendem Kornpreis verkauft und brachte mehr ein als die eigentliche Liefermarge.",
+            "ko": "Weil sich die amtliche Auszahlung verzögerte, zehrte ein kurzfristiges Überbrückungsdarlehen etwas am Gewinn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh10",
+      "m": "scene",
+      "title": "Weithin sichtbares Wahrzeichen unter den Dachvorsprung hängen: {a}",
+      "ladder": [
+        "Geflochtene Reiswaschschwinge am Getreideladen",
+        "Kleine Sesammühle als Zeichen der Ölmühle",
+        "Geschnitzter Holzfisch vor dem Trockenfischstand",
+        "Überlebensgroßer Strohschuh vor der Schuhmacherei",
+        "Fünffarbige Papierquasten am Dach des Papierladens",
+        "Riesiger Bambuspinsel am Pfosten des Schreibwarenladens",
+        "Blaurote Stoffbahnen unter dem Vordach des Tuchladens",
+        "Rote Kürbisflasche am Türpfosten der Kräuterapotheke",
+        "Glänzender runder Messinggong vor dem Gelbgießerladen",
+        "Goldbeschriftetes Zelkovenholzschild am Sechs-Gilden-Markt"
+      ],
+      "scene": {
+        "setup": "{a} — In einer endlosen Reihe gleichförmiger Ziegeldächer soll dieses Kennzeichen selbst Ortsfremden sofort unseren Laden weisen. Auch wer keine Schriftzeichen liest, erkennt das Haus schon von der fernen Straßenkreuzung aus.",
+        "opts": [
+          {
+            "t": "Drei Schichten Perillaöl und Lack gegen Wind und Wetter auftragen und das Zeichen an schweren Eisenringen befestigen",
+            "stat": "cra",
+            "ok": "Im Sonnenschein nach einem Regenguss funkelte das Schild kräftig und zog schon am Gasseneingang alle Blicke an.",
+            "ko": "Da der Lack beim Aufhängen noch nicht völlig durchgehärtet war, klebte vom Wind verwehter Blütenstaub auf der Fläche."
+          },
+          {
+            "t": "Blickhöhe und Winkel der vom Stadttor hereinströmenden Menge berechnen und die Ausrichtung passend wählen",
+            "stat": "tac",
+            "ok": "Unverdeckt von Nachbardächern war das Zeichen hundert Schritt weit sichtbar und lockte spürbar mehr Reisende an.",
+            "ko": "Etwas zu tief aufgehängt, streifte es beinahe hochbeladene Ochsenkarren und musste höher versetzt werden."
+          },
+          {
+            "t": "Kalligrafen und Tischlermeister beauftragen und zur Einweihung Reiskuchen in der ganzen Gasse verteilen",
+            "stat": "cha",
+            "ok": "Das schmucke neue Wahrzeichen samt freigebigem Reiskuchen machte unseren Laden zum Tagesgespräch des Marktplatzes.",
+            "ko": "Neugierige strömten zwar dicht herbei, doch viele nahmen nur den Reiskuchen mit und ließen die Ware liegen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh11",
+      "m": "scene",
+      "title": "Brandschutzprüfung zum Schutz der dicht gedrängten Ladenzeile: {a}",
+      "ladder": [
+        "Gusseiserner Deckel für das Kohlenbecken im Hinterhof",
+        "Großer Regenwasserbottich an der Hausecke",
+        "Gefüllte Sandsäcke unter dem Dachgesims",
+        "Lange Bambusbesen zum Ausschlagen von Funken",
+        "Dicke Lehmschutzwand neben den Ölfässern",
+        "Steinerne Brandmauer zum benachbarten Ziegelhaus",
+        "Schwere eiserne Feuerhaken für den Nachtrundgang",
+        "Schöpfeimer und Hanfseil am Gemeinschaftsbrunnen",
+        "Eisentür und kalkgedichtete Fugen am Seidenspeicher",
+        "Durchgehende Alarmglockenleine über die gesamte Ladenreihe"
+      ],
+      "scene": {
+        "setup": "{a} — Wo sich auf dem Marktplatz Traufe an Traufe drängt, kann eine einzige umgestoßene Öllampe Dutzende Läden in Asche legen. Bevor trockene Winterwinde aufkommen, muss jede Schutzvorrichtung gründlich instand gesetzt werden.",
+        "opts": [
+          {
+            "t": "Abends vor dem Verschließen mit den Gehilfen nach fester Prüfliste kontrollieren, ob nichts vereist oder morsch ist",
+            "stat": "int",
+            "ok": "Als nachts Funken aus einem Nachbarschornstein herüberflogen, war das Löschgerät sofort griffbereit und verhütete Schlimmes.",
+            "ko": "Die gar zu kleinteilige Prüfliste verleitete müde Gehilfen zum blinden Abhaken, bis es bei einer Nachschau aufflog."
+          },
+          {
+            "t": "Schwere Wasserkübel und Sandsäcke eigenhändig an jede rasch erreichbare Ecke des Durchgangs schleppen",
+            "stat": "str",
+            "ok": "Angesichts der sichtbaren Vorsorge fassten vorsichtige Geldgeber Vertrauen und gaben bedenkenlos Kommissionsware in Verwahrung.",
+            "ko": "Zu viele gestapelte Säcke im engen Gang wurden tagsüber für ein- und ausgehende Käufer zum Stolperhindernis."
+          },
+          {
+            "t": "Die Nachbarläden zu beiden Seiten überzeugen, einen gemeinsamen Nachtwach- und Löschdienst einzurichten",
+            "stat": "cha",
+            "ok": "Da die gesamte Gasse vereint Wache hielt, stieg in der ganzen Saison kein einziges Wölkchen Rauch unbemerkt auf.",
+            "ko": "Ein träger Nachbar drückte sich vor seiner Nachtschicht, sodass eine zusätzliche Runde übernommen werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh12",
+      "m": "scene",
+      "title": "Großhandelspreise senken durch Direkteinkauf im Ursprungsgebiet: {a}",
+      "ladder": [
+        "Alltagsporzellan aus den Brennöfen von Yeoju",
+        "Blumengemusterte Binsenmatten von Bauernhöfen auf Ganghwa",
+        "Indigogefärbtes Baumwolltuch aus Färbereien in Naju",
+        "Feines ungebleichtes Hanftuch aus Webdörfern bei Andong",
+        "Frische weiße Papierbündel aus den Maulbeerfeldern von Wonju",
+        "Neuer Seetang und Trockenalgen aus Fischerdörfern bei Wando",
+        "Lackiertes Holzopfergeschirr aus Werkstätten in Namwon",
+        "Feine Bambuskämme und Flechtkörbe aus Damyang",
+        "Wellengemusterte Gazeseide aus Webstuben in Jinju",
+        "Erstklassiger Brokat direkt vom Grenzhandelstor"
+      ],
+      "scene": {
+        "setup": "{a} — Weil zahlreiche Zwischenhändler und Makler mitverdienen, klettern die Einkaufspreise und schmälern die Ladenmarge. Ein direkter Abnahmevertrag mit den Handwerksmeistern vor Ort spart die teuren Vermittlungsgebühren.",
+        "opts": [
+          {
+            "t": "Auch in ruhigen Zeiten feste Abnahmemengen zusichern und drei Zehntel Anzahlung für verlässliche Planung bieten",
+            "stat": "biz",
+            "ok": "Von Absatzsorgen befreit lieferten die Meister bevorzugt Spitzenware deutlich unter dem üblichen Marktpreis.",
+            "ko": "Durch das in Anzahlungen gebundene Kapital fehlte flüssiges Geld, als anderswo plötzlich ein günstiger Sonderposten auftauchte."
+          },
+          {
+            "t": "Mit profunder Kenntnis von Rohstoffen und Fertigungsschritten den Stolz der Handwerksmeister würdigen",
+            "stat": "int",
+            "ok": "Erfreut über einen Kaufmann mit echtem Kennerblick gab der Meister sogar streng gehütete Sonderstücke heraus.",
+            "ko": "Allzu detailliertes Nachfragen zur Werkstatttechnik wirkte kurz wie Einmischung und ließ die Miene des Meisters versteinern."
+          },
+          {
+            "t": "Die Fracht weiterhin der angestammten Packpferdegilde übertragen, damit übergangene Makler keinen Ärger stiften",
+            "stat": "tac",
+            "ok": "Ohne jeden Reibungsverlust entlang der Handelsroute sanken die reinen Einkaufskosten spürbar.",
+            "ko": "Großzügig bemessene Frachtlöhne für die Fuhrleute zehrten einen Teil der erhofften Ersparnis wieder auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh13",
+      "m": "scene",
+      "title": "Befestigung des schlammigen Ladeneingangs für sauberen Zutritt: {a}",
+      "ladder": [
+        "Dicke geflochtene Strohmatte direkt an der Türschwelle",
+        "Steinerne Abflussrinne unter der Dachtraufe",
+        "Reihe flacher Trittsteine aus Granit",
+        "Schattenspendendes Schilfdach gegen grelle Mittagssonne",
+        "Gepflegter Vorplatz zum Besprengen gegen Staubwolken",
+        "Breite Zelkovenholzbank zum Abstellen schwerer Traglasten",
+        "Rutschfeste Reishülsenmatte für verschneite Wege",
+        "Steinerne Anbindepfähle für Reittiere neben der Mauer",
+        "Breiter Steinplattenhof zum Halten vornehmer Sänften",
+        "Überdachter Laubengang entlang der Sechs-Gilden-Straße"
+      ],
+      "scene": {
+        "setup": "{a} — Wenn Regen oder Schnee die Straße in tiefen Morast verwandeln, meiden Kunden in feinen Seidenschuhen jede schmutzige Schwelle. Wer den Zugang vor dem Gegenüber sauber herrichtet, öffnet der Kundschaft einen einladenden Weg.",
+        "opts": [
+          {
+            "t": "Gefälle und Wasserlauf exakt ausmessen und den Boden feststampfen, damit nirgends eine Pfütze stehen bleibt",
+            "stat": "cra",
+            "ok": "Selbst direkt nach einem Platzregen blieb kein Krümel Schlamm an den Schuhen, was vornehme Käufer scharenweise anzog.",
+            "ko": "Die Abflussrinne fiel seitlich zu steil ab und leitete Regenwasser vor den Nachbarladen, wofür um Nachsicht gebeten werden musste."
+          },
+          {
+            "t": "Frühmorgens mit den Gehilfen die Ärmel hochkrempeln und schwere Steine noch vor Marktbeginn verlegen",
+            "stat": "str",
+            "ok": "Als der Morgenmarkt öffnete, staunte die ganze Straße über den blitzsauber hergerichteten Eingangsbereich.",
+            "ko": "Die frühe Kraftanstrengung machte Arme und Beine schwer, sodass nachmittags im Sitzen bedient werden musste."
+          },
+          {
+            "t": "Den Vorplatz weit öffnen, damit auch Passanten ungezwungen Schutz vor Regen oder Sonnenglut finden",
+            "stat": "cha",
+            "ok": "Wanderer, die dankbar unter dem Vordach verschnauften, kauften beim Aufbruch gern noch ein paar Waren ein.",
+            "ko": "Rastende drängten sich zeitweise so dicht vor dem Tisch, dass eilige Käufer sich mühsam hindurchzwängen mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh14",
+      "m": "scene",
+      "title": "Falschgeld aussortieren und die Geldkiste vor Schaden bewahren: {a}",
+      "ladder": [
+        "Dünne Kupfermünzen mit rauem, ausgefranstem Rand",
+        "Dumpf klingende Falschmünzen mit hohem Bleianteil",
+        "Münzschnur mit schief gestanzten Vierkantlöchern",
+        "Alte Münzen mit Lehmkruste zur Gewichtstäuschung",
+        "Abblätternde vergoldete Großwertmünzen",
+        "Ausgehöhlte und mit Eisen gefüllte Silberbarren",
+        "Auswärtige Wechselscheine mit verschwommenem Siegel",
+        "Untergewichtige beschnittene Silberstücke",
+        "Gefälschte Zahlungsanweisungen mit nachgeahmtem Amtssiegel",
+        "Unreine Silberklumpen aus dunklen Hinterhofgeschäften"
+      ],
+      "scene": {
+        "setup": "{a} — Gerüchte über heimlich gegossenes Falschgeld auf dem Markt lassen bei jeder Abrechnung höchste Vorsicht walten. Nimmt man im dichten Gedränge achtlos schlechte Münze an, zerfällt sauer verdienter Gewinn über Nacht zu wertlosem Tand.",
+        "opts": [
+          {
+            "t": "Münzen auf eine Steinplatte fallen lassen und am hellen Metallklang sowie der Prägetiefe sofort prüfen",
+            "stat": "int",
+            "ok": "Sieben raffiniert untergemischte Falschstücke wurden zielsicher aus einem großen Münzbündel gefischt und Schaden abgewendet.",
+            "ko": "Übertriebenes Misstrauen wies auch bloß abgegriffene echte Altmünzen zurück und löste unnötigen Unmut aus."
+          },
+          {
+            "t": "Um den Käufer nicht bloßzustellen, höflich andeuten, er habe das Stück wohl anderswo irrtümlich erhalten",
+            "stat": "cha",
+            "ok": "Ein ahnungsloser Edelmann dankte herzlich für die Wahrung seiner Ehre und wurde zum treuesten Stammgast.",
+            "ko": "Ein dreister Betrüger hielt den sanften Ton für Schwäche und versuchte erst recht, seine Fälschung durchzudrücken."
+          },
+          {
+            "t": "Für hohe Summen verbindlich nur noch geprüfte Gildenwechsel oder vollgewichtiges Silber akzeptieren",
+            "stat": "biz",
+            "ok": "Das Falschgeldrisiko sank auf null, und ohne endloses Münzenzählen gingen Großgeschäfte ungleich rascher vonstatten.",
+            "ko": "Ein wohlhabender Landedelmann, der nur Kupfermünzschnüre bei sich trug, wanderte bedauerlicherweise zum Laden gegenüber ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh15",
+      "m": "scene",
+      "title": "Standesgemäßes Einschlagen und kunstvolles Verknoten der Ware: {a}",
+      "ladder": [
+        "Bruchfest geflochtenes Strohgebinde für frische Eier",
+        "Geruchsdichtes Lotosblattpaket für Trockenfisch",
+        "Mit Ölpapier umhülltes Bücherbündel",
+        "Rote Maulbeerpapierschachtel für Brautsocken",
+        "Blaues Baumwolltuch für ein Gelehrtengeschenk",
+        "Trageschlaufe aus Pfeilwurzranke für Festtagsfleisch",
+        "Maßgefertigtes Paulowniakästchen für edle Pinsel und Tusche",
+        "Besticktes Seideneinschlagtuch für adlige Brautgaben",
+        "Mit Bienenwachs versiegelte Holzkiste für Fernfracht",
+        "Zinnoberrote Seidenschatulle mit Doppelknoten für Hofgaben"
+      ],
+      "scene": {
+        "setup": "{a} — Selbst gleichwertige Ware bereitet ganz unterschiedliche Freude, je nachdem, in welcher Gestalt sie den Laden verlässt. Mit einer taktvollen Frage nach dem Anlass wird jedes Stück formvollendet verpackt überreicht.",
+        "opts": [
+          {
+            "t": "Jede Ecke faltenfrei glattziehen und einen Zierknoten schlingen, der unterwegs fest hält und sich leicht löst",
+            "stat": "cra",
+            "ok": "Allein an der edlen Faltkunst erkannte das beschenkte Haus unseren Laden und schickte sofort nach weiteren Einkäufen.",
+            "ko": "Der gar zu kunstvoll verschlungene Knoten ließ einen eiligen Kunden ungeduldig von einem Fuß auf den anderen treten."
+          },
+          {
+            "t": "Eigenbedarf und Geschenke trennen, Sparsamen das Packgeld erlassen und bei Ehrengaben die Ausstattung veredeln",
+            "stat": "biz",
+            "ok": "Sparsame Bürger wie ehrbewusste Adlige zeigten sich gleichermaßen angetan, und der Umsatz stieg ohne Materialverschwendung.",
+            "ko": "Schlichte Kleidung verleitete zum einfachen Packvorschlag, bis sich das Stück als hohe Ehrengabe erwies und eilig Seide hermusste."
+          },
+          {
+            "t": "Einen kurzen Segensspruch auf feinem Papier samt einem duftenden Kalmusblatt behutsam in die Tuchfalte legen",
+            "stat": "cha",
+            "ok": "Wer daheim beim Öffnen zarten Duft und herzliche Worte entdeckte, war gerührt und kehrte immer wieder zurück.",
+            "ko": "Ein geruchsempfindlicher Gast rümpfte die Nase, weshalb fortan vor dem Beilegen von Duftblättern höflich gefragt wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh16",
+      "m": "scene",
+      "title": "Abgabenverteilung und Marktordnung im Gildenrat aushandeln: {a}",
+      "ladder": [
+        "Umlage für Gassenreinigung und Nachtwächterlohn",
+        "Beitragserlass für betagte Kleinststandhändler",
+        "Arbeitseinteilung für die Ausbesserung der Hauptstraße",
+        "Kostenanteile für Empfangszelte ausländischer Gesandter",
+        "Abkommen gegen ruinöse Preiskämpfe nach Warengruppen",
+        "Aufnahmeprüfung eines neu eröffneten Nachbarladens",
+        "Gemeinsame Reisspende der Gilde für arme Viertelbewohner",
+        "Grenzen gegen Wildstände und Ausgleich mit Kleinhändlern",
+        "Lieferreihenfolge für das staatliche Bestattungsamt",
+        "Amtswechsel des Oberältesten und Kassenprüfung der Sechs Gilden"
+      ],
+      "scene": {
+        "setup": "{a} — Auf der Monatsversammlung der Kaufmannsgilde, die Fronpflichten und Steuern gemeinsam trägt, steht dieser Punkt zur Debatte. Wenn große Häuser und kleine Stände nur auf ihren eigenen Vorteil pochen, wankt die Ordnung des gesamten Viertels.",
+        "opts": [
+          {
+            "t": "Einen gerechten Stufenschlüssel nach Ladengröße und jüngstem Umsatz vorlegen",
+            "stat": "biz",
+            "ok": "Große Häuser gewannen Ehre und kleine Läden atmeten auf, sodass der Vorschlag einstimmig angenommen wurde.",
+            "ko": "Zwei schlaue Besitzer wollten ihre Umsätze kleinrechnen, was eine hitzige Debatte über die Buchprüfung auslöste."
+          },
+          {
+            "t": "Mit gutem Beispiel vorangehen und freiwillig einen zusätzlichen Pflichtanteil übernehmen, um Zugeständnisse anzustoßen",
+            "stat": "cha",
+            "ok": "Beschämt von solcher Großzügigkeit öffneten auch die übrigen Meister ihre Börsen, und die Sitzung endete einträchtig.",
+            "ko": "Das Ansehen in der Gilde wuchs gewaltig, doch die laufenden Ladenausgaben fielen diesmal spürbar höher aus."
+          },
+          {
+            "t": "Anhand alter Marktsatzungen und Gildenurkunden zuerst mit der Behörde über eine Senkung überzogener Lasten verhandeln",
+            "stat": "int",
+            "ok": "Vor den stichhaltigen Rechtsbelegen senkte das Amt die Quote und entlastete sämtliche Läden der Gasse.",
+            "ko": "Über dem nächtlichen Wälzen alter Urkunden musste das Tagesgeschäft am Ladentisch ganz dem ersten Gehilfen überlassen werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh17",
+      "m": "scene",
+      "title": "Liegengebliebene Altbestände klug bündeln und Kapital retten: {a}",
+      "ladder": [
+        "Baumwollreste mit leicht ausgefransten Kanten",
+        "Übriggebliebene Bambusfächer nach dem Sommer",
+        "Leicht verbeulte kleine Messingschälchen",
+        "Verblichene Lagen gefärbtes Maulbeerpapier",
+        "Einzeln übriggebliebene lederne Herrenschuhe",
+        "Fein zerbröckelte Stücke Trockenseetang",
+        "Seidenballen mit aus der Mode gekommenem Muster",
+        "Einzelne hölzerne Opferteller ohne vollständigen Satz",
+        "Seidenbeutelzuschnitte mit gelöster Kordel",
+        "Reststücke geblümter Binsenmatten nach Großlieferung"
+      ],
+      "scene": {
+        "setup": "{a} — In einer hinteren Speicherecke blockieren unverkaufte Restposten wertvollen Platz für frische Saisonware. Wegwerfen wäre schade ums Geld, doch billiges Verschleudern drückt das Ansehen des Hauses.",
+        "opts": [
+          {
+            "t": "Geschickte Näherinnen und Handwerker rufen, um die Reste zu praktischen Kleinteilen oder Suppenpaketen umzuarbeiten",
+            "stat": "cra",
+            "ok": "Zu schmucken Fingerhüten, Flickentüchern und Brühebündeln verwandelt, war der gesamte Posten im Nu ausverkauft.",
+            "ko": "Der Arbeitslohn für das Umarbeiten fiel höher aus als gedacht, sodass knapp der Einstand heraussprang, aber das Lager frei wurde."
+          },
+          {
+            "t": "Die Stücke zahlungskräftigen Käufern teurer Hauptwaren als aufmerksame Treuegabe beilegen",
+            "stat": "biz",
+            "ok": "Die Freude über das Geschenk verdoppelte den Absatz der Hauptware und räumte das Altlager restlos leer.",
+            "ko": "Sparsame Kunden bettelten darum, die Zugaben einzeln billig zu kaufen, und ließen sich nur mit Engelsgeduld abweisen."
+          },
+          {
+            "t": "Den gesamten Posten zum Einkaufspreis an Wanderhändler abgeben, die über ländliche Märkte ziehen",
+            "stat": "tac",
+            "ok": "Was in der Hauptstadt als überholt galt, fand auf dem Land reißenden Absatz und brachte rasch flüssiges Kapital zurück.",
+            "ko": "Da die Hausierer auf Kredit mitnahmen, dauerte es bis zur nächsten Marktrunde, ehe das Bargeld in der Kiste lag."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh18",
+      "m": "scene",
+      "title": "Herkunft und Güte vor einem kundigen Hausverwalter beweisen: {a}",
+      "ladder": [
+        "Fein gewelltes Edelramie aus Hansan",
+        "Langfaseriges schweres Maulbeerpapier aus Jeonju",
+        "Kiefernharzduftende Rußtusche aus Haeju",
+        "Rötlich schimmernder Edelginseng aus Geumsan",
+        "Aus Winterbambus geschnitzter Feinkamm aus Damyang",
+        "Dichtmaseriger Wolkenstein-Reibstein aus Nampo",
+        "Neunfach gerösteter junger Grüntee",
+        "Goldschimmernde Gelbjadedose aus Chuncheon",
+        "Klar und hell klingendes Maßmessinggeschirr aus Anseong",
+        "Erstklassiger Wolkenmusterbrokat aus Suzhou"
+      ],
+      "scene": {
+        "setup": "{a} — Ein mit allen Kostbarkeiten des Landes vertrauter Verwalter eines Adelshauses prüft streng, ob unser Stück seinen stolzen Namen verdient. Hohles Gerede bringt Schande, doch echtes Kennerwissen gewinnt die Belieferung der gesamten Sippe.",
+        "opts": [
+          {
+            "t": "Das Stück ins Sonnenlicht halten und Webdichte, typischen Glanz sowie feinen Eigenduft Punkt für Punkt belegen",
+            "stat": "int",
+            "ok": "Hingerissen vom meisterhaften Sachverstand schloss der Verwalter noch an Ort und Stelle einen großen Liefervertrag ab.",
+            "ko": "Allzu weitschweifige Fachbegriffe langweilten den Verwalter sichtlich, sodass rasch auf den Kern gekürzt werden musste."
+          },
+          {
+            "t": "Ein ähnlich aussehendes Mittelklassestück danebenlegen und ihn den Unterschied mit eigenen Fingerspitzen erfühlen lassen",
+            "stat": "tac",
+            "ok": "Der klare Griffunterschied überzeugte mehr als hundert Worte, und der Verwalter zahlte anstandslos den vollen Preis.",
+            "ko": "Weil selbst unsere Mittelklasse trefflich gefertigt war, griff der sparsame Verwalter unerwartet zur günstigeren Stufe."
+          },
+          {
+            "t": "Einen Herkunftsnachweis mit dem Namen des berühmten Meisters und der Fertigungsgeschichte vorlegen",
+            "stat": "biz",
+            "ok": "Hocherfreut über die lückenlos verbürgte Herkunft bestellte er gleich zwei weitere Sätze als Geschenk für seinen Herrn.",
+            "ko": "Beim Klang des Meisternamens blitzte im Blick des schlauen Verwalters kurz die Überlegung auf, direkt beim Erzeuger anzufragen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh19",
+      "m": "scene",
+      "title": "Ersparte Gewinne gezielt in den Ladenausbau stecken: {a}",
+      "ladder": [
+        "Ausbesserung undichter Dachziegel an der Traufe",
+        "Kippfenster zur Aufhellung des dunklen Verkaufstisches",
+        "Breite Holzveranda zum Verweilen der Kundschaft",
+        "Steingepflasterter Hinterspeicher gegen Bodenfeuchte",
+        "Helles Vordach zur besseren Geltung feiner Seidenfarben",
+        "Doppelte Zelkovenholztür zum Schutz vor Einbrechern",
+        "Ankauf und Bebauung des freien Nachbargrundstücks",
+        "Eigene Ochsenkarren und Packpferde für den Warentransport",
+        "Eigenes Lagerhaus direkt am Flusshafen",
+        "Zweistöckiges großes Eckhandelshaus an der Hauptkreuzung"
+      ],
+      "scene": {
+        "setup": "{a} — Fleißig ersparte Münzen füllen die Truhe, doch statt totes Metall zu vergraben, soll ein kluger Ausbau das Haus vergrößern. Zimmerleute und Bauholz müssen umsichtig eingesetzt werden, ohne das laufende Betriebskapital auszuzehren.",
+        "opts": [
+          {
+            "t": "Baukosten auf dem Rechenbrett genau gegen künftigen Kundenzuwachs und Lagergewinn abwägen",
+            "stat": "biz",
+            "ok": "Der kräftig gestiegene Umsatz spielte die gesamten Baukosten bald samt sattem Überschuss wieder herein.",
+            "ko": "Ein zu knapp bemessener Voranschlag traf auf steigende Holzpreise, sodass die Notreserve angetastet werden musste."
+          },
+          {
+            "t": "Sich nicht blind auf den Baumeister verlassen, sondern Maße und Holzmaserung persönlich prüfen",
+            "stat": "cra",
+            "ok": "Pfosten und Zapfen griffen fugenlos ineinander und schufen ein stattliches Bauwerk von unverwüstlicher Festigkeit.",
+            "ko": "Staubbedeckt auf der Baustelle eingespannt, musste man die Betreuung treuer Stammkunden den Gehilfen überlassen."
+          },
+          {
+            "t": "Die Arbeiten gebündelt in eine ruhige Geschäftsflaute legen, damit der Laden kaum schließen muss",
+            "stat": "tac",
+            "ok": "Frisch herausgeputzt vor der Hauptsaison öffnete das Haus seine Tore und war voller neugieriger Käufer.",
+            "ko": "Durch den straffen Bauplan hing bei der Wiedereröffnung noch Lackgeruch in der Luft, sodass alle Fenster offen bleiben mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh20",
+      "m": "scene",
+      "title": "Türsicherung und Nachtwache gegen Einbrecher verstärken: {a}",
+      "ladder": [
+        "Schwerer Eichenquerriegel für die hölzernen Ladenläden",
+        "Dichte Dornenhecke oben auf der Hintermauer",
+        "Schweres eisernes Karpfenschloss für die Geldtruhe",
+        "Engmaschige Eisenstäbe vor den Lüftungsfenstern",
+        "Wachstube für den Schichtdienst der Gehilfen",
+        "Knirschender feiner Kiesweg über den Innenhof",
+        "Beleuchteter Wachpfad mit heißer Nachtkost für Patrouillen",
+        "Schwere Eisentruhe mit doppeltem Schlüsselloch",
+        "Durchgehende Alarmglockenschnur über fünf Nachbarläden",
+        "Eigene bewaffnete Wachmannschaft für die Ladenzeile"
+      ],
+      "scene": {
+        "setup": "{a} — Seit Gerüchte über edle Waren und volle Geldkisten umgehen, schleichen nachts verdächtige Schatten um die Außenmauer. Von heute Abend an muss die Sicherung so fest sitzen, dass kein Dieb auch nur einen Versuch wagt.",
+        "opts": [
+          {
+            "t": "Schlossmechanik und Riegel ölen und zusätzlich einen verdeckten Innenhaken anbringen",
+            "stat": "cra",
+            "ok": "Ein nächtlicher Dieb stocherte zwar mit Draht am Schloss, scheiterte jedoch am Innenhaken und floh mit leeren Händen.",
+            "ko": "Der verdeckte Haken klemmte anfangs so stramm, dass selbst beim morgendlichen Öffnen kräftig gerüttelt werden musste."
+          },
+          {
+            "t": "Passend zur Runde der Stadtwache vor dem Tor die Laterne entzünden und heiße Brühe ausschenken",
+            "stat": "cha",
+            "ok": "Dankbar für die Stärkung schauten die Wächter jede Nacht dreimal vorbei und hielten alles Gesindel fern.",
+            "ko": "Vom nächtlichen Plaudern mit den Wächtern wurden tagsüber hinter dem Ladentisch die Augenlider bleischwer."
+          },
+          {
+            "t": "Große Summen verteilt in Geheimkrügen unter den Dielen verbergen und im äußeren Kasten nur Wechselgeld lassen",
+            "stat": "tac",
+            "ok": "Da das Stammkapital selbst im Ernstfall unangreifbar blieb, ließen sich Großgeschäfte völlig unbesorgt führen.",
+            "ko": "Bei vier getrennten Verstecken mussten für eiligen Geldbedarf erst zweimal Dielenbretter hochgehebelt werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh21",
+      "m": "scene",
+      "title": "Notleidenden Nachbarn in magerer Zeit helfen und Ansehen mehren: {a}",
+      "ladder": [
+        "Sauber zusammengefegter Bruchreis aus den Korntruhen",
+        "Nussiger Sesampresskuchen aus der Ölgewinnung",
+        "Warmer Sojabohnentrester frisch aus dem Tofukessel",
+        "Heißer Rettichblätterbrei am frostigen Morgen vor dem Tor",
+        "Baumwollwattereste für frierende Nachbarskinder",
+        "Papierabschnitte zum Schreibenüben für arme Dorfschüler",
+        "Heilkräuterbruch zum Aufkochen für kranke Alte",
+        "Geflochtene Strohmatten für regengeschädigte Dächer",
+        "Zinslose Hilfsgerste gegen den Frühjahrshunger",
+        "Hundert Sack weißer Reis für das amtliche Hilfswerk"
+      ],
+      "scene": {
+        "setup": "{a} — Dürre und Kälte lassen hungrige Leute unter unserem Vordach verweilen und sehnsüchtig auf die Auslage blicken. Gemäß der alten Kaufmannslehre, dass gehorteter Reichtum wie Unrat verdirbt, ist es Zeit zum Teilen.",
+        "opts": [
+          {
+            "t": "Die Gaben im Morgengrauen oder in der Abenddämmerung still in Säcken überreichen, um niemandes Scham zu verletzen",
+            "stat": "cha",
+            "ok": "Tief gerührt von der Wahrung ihrer Würde standen die Nachbarn fortan wie ein schützender Wall hinter unserem Laden.",
+            "ko": "Weil völlig geräuschlos geholfen wurde, hielt das Bezirksamt unseren Laden anfangs irrtümlich für knauserig."
+          },
+          {
+            "t": "Nicht bloß Almosen verteilen, sondern Hofkehren und Packarbeiten gegen ehrlichen Kornlohn vergeben",
+            "stat": "biz",
+            "ok": "Die Nachbarn trugen stolz verdientes Korn heim und der Laden gewann fleißige Hände zum Wohle beider Seiten.",
+            "ko": "Eigens kleine Hilfsarbeiten zu erfinden und jeden Handgriff zu erklären hielt die Gehilfen ordentlich auf Trab."
+          },
+          {
+            "t": "Wohlhabende Nachbarn und andere Gildenmeister gewinnen, um eine gemeinsame Hilfskasse der ganzen Gasse zu gründen",
+            "stat": "tac",
+            "ok": "Zehnmal mehr Hilfskorn kam zusammen, als ein Einzelner vermocht hätte, und niemand im Viertel litt bitteren Hunger.",
+            "ko": "Den geizigen Nachbarhändler zu überzeugen erforderte zahllose Vorsprachen und zähe Überredungskunst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh22",
+      "m": "scene",
+      "title": "Übergriffiges Gefolge abwehren, das Ware zum Spottpreis erpresst: {a}",
+      "ladder": [
+        "Prächtiger großer Trockenfisch für den Ahnenaltar",
+        "Fünf geblümte Binsenmatten für einen Festhof",
+        "Seidenvorhänge für die Sänfte einer vornehmen Dame",
+        "Altes Bronzeräuchergefäß für das Empfangszimmer",
+        "Zähes Wildkatzenfell für einen Jagdausflug",
+        "Zehn Krüge wilder Felsenhonig für Landhausgäste",
+        "Bestickter Wandschirm für die Hochzeit eines Machthabers",
+        "Vom Palastmakler vorgemerktes Spitzenramie",
+        "Westliche Glasbecher für das Bankett eines Ministers",
+        "Königliche Hofseide, die der Diener eines Verwandten beansprucht"
+      ],
+      "scene": {
+        "setup": "{a} — Knechte, die mit dem Namen eines mächtigen Hauses prahlen, machen sich auf der Veranda breit, werfen ein paar Münzen hin und fordern die Herausgabe. Gewalt führt vors Amtsgericht, doch kleinliches Nachgeben ruiniert das Geschäft.",
+        "opts": [
+          {
+            "t": "Höflich das amtliche Lieferschild vorzeigen und erklären, der Posten sei bereits als Hoftribut versiegelt verbucht",
+            "stat": "tac",
+            "ok": "Aus Furcht, sich an staatlichem Tributgut zu vergreifen, zogen die großspurigen Knechte kleinlaut ab.",
+            "ko": "Sie verlangten misstrauisch einen schriftlichen Nachweis, sodass eilig eine Bestätigung vom Finanzschreiber geholt werden musste."
+          },
+          {
+            "t": "Den Gildengong schlagen, bis Dutzende Nachbarhändler zusammenströmen und die Störenfriede unter aller Augen stehen",
+            "stat": "cha",
+            "ok": "Als die versammelte Menge vernehmlich murrte, zahlten die Diener lieber den vollen Preis, um ihren Herrn nicht zu blamieren.",
+            "ko": "Der Auflauf rief auch die Marktwächter auf den Plan und legte den Verkauf vorübergehend lahm."
+          },
+          {
+            "t": "Heimlich einem aufrechten Gelehrten im Haushalt jenes Würdenträgers schreiben und den Amtsmissbrauch der Diener melden",
+            "stat": "int",
+            "ok": "Der erzürnte Hausherr ließ die frechen Knechte abstrafen und übersandte unverzüglich den vollen Kaufpreis.",
+            "ko": "Bis das Schreiben sein Ziel erreichte, musste die kostbare Ware tief im hintersten Speicher versteckt bleiben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh23",
+      "m": "scene",
+      "title": "Brieflich bestellte Ware für auswärtige Stammkunden versenden: {a}",
+      "ladder": [
+        "Übungspapier für Schüler einer ländlichen Dorfschule",
+        "Klares Perillaöl für die Küche eines Bergklosters",
+        "Feine Wieselhaarpinsel für einen zurückgezogenen Gelehrten",
+        "Gazestoff für die Amtstracht eines Kreisschreibers",
+        "Seidener Bettdeckenstoff für das Haus eines Küstenherrn",
+        "Sandelholzkerzen für die Opferfeier einer Akademie",
+        "Blaurote Brauttruhen für ein traditionsreiches Südhaus",
+        "Pelzgefütterte Westen für Offiziere der Grenzgarnison",
+        "Modischer Schmuckanhänger für die Gattin des Gouverneurs",
+        "Edles Schreibzeugset für das Studierzimmer eines Verbannten"
+      ],
+      "scene": {
+        "setup": "{a} — Selbst aus weiter Ferne vertraut ein treuer Kunde unserem Ruf und schickt per Bote Wechselschein samt Kaufgesuch. Wer unbesehen aus der Ferne kauft, verdient erst recht noch makellosere Ware als am Ladentisch.",
+        "opts": [
+          {
+            "t": "Makellose Spitzenstücke auslesen und ein mit dem Ladensiegel versehenes Verzeichnis über Menge und Güte beilegen",
+            "stat": "cra",
+            "ok": "Begeistert von der überragenden Qualität schickte der auswärtige Stammkunde gleich einen Stapel Bestellungen seiner Verwandten.",
+            "ko": "Über der gründlichen Suche nach dem allerbesten Stück im Speicher zog die erste Packpferdekarawane ohne unser Paket ab."
+          },
+          {
+            "t": "Die Sendung mit Reishülsen und Ölpapier dreifach wasserdicht gegen Regen und Sattelschläge abpolstern",
+            "stat": "int",
+            "ok": "Trotz heftiger Regengüsse auf der weiten Reise kam das Paket so trocken und frisch an wie direkt vom Ladentisch.",
+            "ko": "Durch die wuchtige Polsterung verlangte der Packpferdeführer den doppelten Frachtsatz für Übergröße."
+          },
+          {
+            "t": "Mit dem verlässlichsten Poststationsführer einen festen Vertrag samt Schadensersatzzusage abschließen",
+            "stat": "biz",
+            "ok": "Vergünstigte Fracht und pünktliche Zustellung erschlossen den landesweiten Fernhandel als einträgliche neue Geldquelle.",
+            "ko": "Weil die Karawane noch auf eine große Beiladung wartete, verzögerte sich der Aufbruch und erforderte einen höflichen Zwischenbrief."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh24",
+      "m": "scene",
+      "title": "Gemeinsam mit Teilhabern eine Zweigstelle eröffnen und Anteile regeln: {a}",
+      "ladder": [
+        "Kleiner Salzstand an der Fährkreuzung",
+        "Getreidezweigstelle beiderseits des Stadttores",
+        "Buchladen am Eingang des Gelehrtenviertels",
+        "Großhandlung für Trockenfisch direkt am Hafen",
+        "Buntgarnstube für feine Aussteuernäherei",
+        "Kräutergroßlager am Zugang zum Arzneimarkt",
+        "Messingwarenfachgeschäft im Bund mit Schmiedemeistern",
+        "Ginsengniederlassung in Verbindung mit Kaufleuten aus Gaeseong",
+        "Großes Getreidehaus auf dem Markt vor dem Südtor",
+        "Kette aus zehn Läden in den Handelsstädten aller Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Um ein Marktgebiet zu erobern, das für eine einzelne Börse zu groß ist, tun sich Geldgeber und tätiger Kaufmann zur Neueröffnung zusammen. Klare Regeln für Kapitaleinlage und Arbeitsanteil bewahren von Beginn an die Eintracht.",
+        "opts": [
+          {
+            "t": "Kapitalanteil und tätigen Führungsanteil wortgleich in zwei zusammengehörigen Spaltverträgen festhalten",
+            "stat": "biz",
+            "ok": "Beim Jahresabschluss zeigte ein Blick ins Hauptbuch jedem seinen gerechten Anteil, sodass das Geschäft völlig streitfrei blühte.",
+            "ko": "Über der Klausel zur Verlustteilung in mageren Erntejahren grübelte der Partner lange nach, was die Eröffnung verschob."
+          },
+          {
+            "t": "Zu jedem Monatsbeginn sämtliche Teilhaber einladen und Rechenbücher wie Lagerbestände rückhaltlos offenlegen",
+            "stat": "cha",
+            "ok": "Überzeugt von der glasklaren Ehrlichkeit verdoppelten die Geldgeber ihr Kapital und ließen das Haus rasch wachsen.",
+            "ko": "Ein branchenfremder Geldgeber hinterfragte jede winzige Ausgabe für Tee und Packkordel und kostete viel Geduld."
+          },
+          {
+            "t": "Warenklassen und Einzugsgebiete sauber trennen, damit Stammhaus und Zweigstelle einander keine Kunden abjagen",
+            "stat": "tac",
+            "ok": "Beide Läden empfahlen einander wie zwei Schwingen passende Käufer weiter, wodurch die Umsätze auf beiden Seiten stiegen.",
+            "ko": "Stammkunden an der Viertelgrenze wussten anfangs nicht recht, wohin sie gehen sollten, bis eine klare Hinweistafel half."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh25",
+      "m": "scene",
+      "title": "Dem Nachfolger das Hausvermächtnis und wahre Kaufmannsehre übergeben: {a}",
+      "ladder": [
+        "Abgegriffenes Bambusrechenbrett samt Tuschefass",
+        "Seidengebundenes Hauptbuch langjähriger Stammkunden",
+        "Fehlerfreie bronzene Erbeichwaage der Familie",
+        "Mit Siegeln aller Provinzmeister versehene Lieferbriefe",
+        "Birkenholztafel mit dem Hauswahlspruch Vertrauen zuerst",
+        "Vertrauliches Handelsbuch vornehmer Adelsgeschlechter",
+        "Goldene Notfalltruhe zum Schutz des Hauses in Krisen",
+        "Von den Gildenältesten mitunterzeichnetes Beglaubigungstäfelchen",
+        "Altehrwürdiger eiserner Haupttorschlüssel des Stammhauses",
+        "Königliche Ehrentafel für das erste Handelshaus des Reiches"
+      ],
+      "scene": {
+        "setup": "{a} — Vom einfachen Laufburschen durch Stürme und Krisen aufgebaut, soll der Grundpfeiler des Hauses nun in die Hände eines verlässlichen Erben übergehen. Mehr noch als Besitz gilt es, ihm die wahre Haltung eines ehrbaren Kaufmanns mitzugeben.",
+        "opts": [
+          {
+            "t": "Anhand der Geschichten treuer Stammkunden lehren, dass ein wahrer Großkaufmann Menschen gewinnt statt bloß Münzen",
+            "stat": "cha",
+            "ok": "Mit feuchten Augen prägte sich der Erbe die Lehre tief ein und führte das Haus zu noch höherem Ansehen.",
+            "ko": "Die herzlichen Erinnerungen zogen sich bis tief in die Nacht, sodass der junge Nachfolger am Ende tapfer gegen das Gähnen kämpfte."
+          },
+          {
+            "t": "Die in Hungersnöten und Münzkrisen bewährten Grundsätze der Kapitalführung in drei eiserne Hausregeln fassen",
+            "stat": "int",
+            "ok": "Als später eine schwere Teuerung hereinbrach, meisterte der Erbe die Krise dank dieses Leitfadens ohne jedes Wanken.",
+            "ko": "Die gar zu streng betonte Vorsicht ließ den Nachfolger anfangs zögern, vielversprechende neue Waren auszuprobieren."
+          },
+          {
+            "t": "Sich still ins Hinterzimmer zurückziehen und den Erben sämtliche Verhandlungen und Abrechnungen eigenständig führen lassen",
+            "stat": "tac",
+            "ok": "Durch echte Bewährung am Ladentisch reifte sein Urteil rasch, und alle Handelspartner erkannten ihn als neuen Herrn an.",
+            "ko": "Einem unbeholfenen frühen Feilschen mit kleinem Verlust schweigend zuzusehen trieb hinter dem Wandschirm Schweiß auf die Handflächen."
+          }
+        ]
+      }
+    }
+  ]
+}

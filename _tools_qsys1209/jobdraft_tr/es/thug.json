@@ -1,0 +1,1018 @@
+{
+  "job": "thug",
+  "name": "Matón Callejero",
+  "chapters": [
+    "Recadero de callejón",
+    "Puño novato del mercado",
+    "Portero de taberna",
+    "Vanguardia de pandilla",
+    "Mediador de la plaza",
+    "Jefe del embarcadero",
+    "Centinela de feria comarcal",
+    "Cabecilla callejero capitalino",
+    "Protector de los Seis Gremios",
+    "Gran caudillo justiciero del reino"
+  ],
+  "templates": [
+    {
+      "id": "tg01",
+      "m": "scene",
+      "title": "Echar a un borracho pendenciero: {a}",
+      "ladder": [
+        "taberna de vino de arroz del recodo",
+        "puesto de fideos junto al arroyo",
+        "fonda de caldo fuera de la muralla",
+        "choza de gachas de pescado del vado",
+        "mesón de caldo de res junto a la posta",
+        "fonda de sopa detrás del juzgado",
+        "bodega de vino turbio de Baedari",
+        "taberna del cruce de Jongno",
+        "salón de licor fino de Namdaemun",
+        "mesón festivo ribereño de Mapo"
+      ],
+      "scene": {
+        "setup": "Local — {a}: un sujeto ebrio hasta las cejas vuelca la mesa de licor y lanza gritos desaforados. Los clientes retroceden asustados y el dueño teme ver hecha añicos toda su loza si nadie lo saca afuera cuanto antes.",
+        "opts": [
+          {
+            "t": "Agarrarlo del cinto y del pescuezo de un tirón, izarlo en vilo y dejarlo sobre el banco exterior",
+            "stat": "str",
+            "ok": "Sacado en volandas sin margen a patalear, el ebrio recibió la brisa fría y se puso a roncar mientras todos aplaudían.",
+            "ko": "El borracho se aferró a un pilar y volcó una mesa de caldo antes de que un fuerte empujón despejara la puerta."
+          },
+          {
+            "t": "Reír con desenfado, pasarle el brazo por el hombro y sacarlo con maña prometiendo un convite mejor",
+            "stat": "cha",
+            "ok": "Apaciguado al instante, salió por su propio pie llamando hermano a todos sin que se rompiera un solo plato.",
+            "ko": "Sospechar engaño lo hizo vociferar con más brío, alargando el forcejeo junto al umbral."
+          },
+          {
+            "t": "Tocarle el tobillo de apoyo en pleno braceo para que su propio impulso lo siente de golpe en tierra",
+            "stat": "tac",
+            "ok": "Caer sentado desinfló toda su bravuconería y los muchachos lo escoltaron dócilmente calle abajo.",
+            "ko": "Sus tambaleos erráticos esquivaron el barrido y derribaron un par de jarros de vino del mostrador."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg02",
+      "m": "scene",
+      "title": "Ahuyentar rufianes forasteros que acosan a un vendedor: {a}",
+      "ladder": [
+        "anciano tejedor de sandalias de paja",
+        "mozo despeinado con bandeja de melcocha",
+        "mujer con cesta de cuajada de soja",
+        "calderero ambulante con fuelle de remiendo",
+        "viuda con puesto de lienzos de algodón",
+        "arriero con angarillas de tinajas de barro",
+        "buhonero con estera de pescado seco",
+        "tratante que mide grano en el callejón arrocero",
+        "vendedor de pinceles y tinta bajo Gwangtonggyo",
+        "corredor mayorista de pescado de Chilpae"
+      ],
+      "scene": {
+        "setup": "Acoso — {a}: unos rufianes forasteros se han tumbado frente al puesto exigiendo a gritos pago por ocupar suelo. La mercancía dispuesta con tanto esmero corre peligro de rodar por el barro si nadie interviene.",
+        "opts": [
+          {
+            "t": "Retorcer con chasquido seco la muñeca del cabecilla y rugirles que desaparezcan al instante",
+            "stat": "str",
+            "ok": "Pálidos ante semejante tenaza de hierro, los matones pusieron pies en polvorosa entre vítores del mercado.",
+            "ko": "Los maleantes cargaron juntos de golpe y rasgaron un faldón en el forcejeo antes de ceder terreno."
+          },
+          {
+            "t": "Declarar con voz gélida las reglas del barrio y el nombre de nuestra cuadrilla para que retrocedan solos",
+            "stat": "spe",
+            "ok": "Impresionados por el aplomo y la mirada cortante, los forasteros carraspearon y se escurrieron cabizbajos.",
+            "ko": "Como venían de lejos ignoraron la fama del nombre y hubo que darles una lección a puño limpio."
+          },
+          {
+            "t": "Convocar a gritos a los feriantes vecinos para rodearlos en corro cerrado y ponerlos en vergüenza",
+            "stat": "tac",
+            "ok": "Cercados por decenas de miradas severas, los rufianes agacharon la frente y escaparon a toda prisa.",
+            "ko": "Los vendedores acobardados tardaron en acercarse, obligando a lidiar a solas contra tres en el polvo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg03",
+      "m": "scene",
+      "title": "Cobrar deuda atrasada a un moroso descarado: {a}",
+      "ladder": [
+        "cuenta fiada de licor del tendajo",
+        "jornal de forja de azadas en la herrería",
+        "paga de costura por encargo",
+        "tarifa de molienda de grano del molino",
+        "flete de cruce de carga en barca",
+        "gasto de forraje y cuadra en la posta",
+        "importe de vigas servidas por la maderería",
+        "deuda de sedas cortadas en la pañería",
+        "cuenta de ginseng decocido de la botica",
+        "flete fluvial de barcaza mayor alquilada"
+      ],
+      "scene": {
+        "setup": "Deuda — {a}: la fecha de pago quedó vencida con creces, pero un caradura finge demencia con total desfachatez. Angustiado, el modesto dueño acude suplicando ayuda para recuperar siquiera el capital neto.",
+        "opts": [
+          {
+            "t": "Plantarse de brazos cruzados con los muchachos frente a su portón para que el murmullo vecinal hiera su honra",
+            "stat": "cha",
+            "ok": "Sonrojado por los cuchicheos del barrio, el moroso salió presuroso entregando a dos manos la sarta de monedas.",
+            "ko": "El muy ladino escapó por un postigo trasero y dejó la guardia en blanco al caer la tarde."
+          },
+          {
+            "t": "Poner sobre la mesa libros y asientos detallados dándole a elegir entre pago inmediato o denuncia judicial",
+            "stat": "biz",
+            "ok": "Acorralado por cuentas irrefutables, el sujeto sacó íntegra la bolsa de cobre escondida bajo su arcón.",
+            "ko": "Pretendió saldar con cachivaches viejos en vez de moneda y tras agria porfía solo se rescató la mitad."
+          },
+          {
+            "t": "Levantar con una sola mano la piedra de molino del patio y cambiarla de sitio en silencio para mostrar poderío",
+            "stat": "str",
+            "ok": "Helado ante tal fuerza descomunal, el deudor tembló como hoja y abonó el atraso más una propina.",
+            "ko": "El alarde rozó y quebró la tapa de una tinaja de salsa en el patio, abriendo un pleito de indemnización."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg04",
+      "m": "scene",
+      "title": "Desbaratar timo callejero que despluma a un incauto: {a}",
+      "ladder": [
+        "anciano campesino que acaba de vender su buey",
+        "peón rural con su soldada anual en mano",
+        "mozo aldeano que guarda ahorros de boda",
+        "leñador con las monedas de su carga de leña",
+        "salinero ambulante de angarilla recién vaciada",
+        "buscador serrano tras vender su atado de ginseng",
+        "joven barquero recién pagado del barco fiscal",
+        "letrado provinciano venido a los exámenes reales",
+        "escribano rural encargado del tributo comarcal",
+        "dependiente enviado por una compañía de Gaeseong"
+      ],
+      "scene": {
+        "setup": "Víctima — {a}: en un rincón apartado, unos ganchos han tendido estera de juego apuntando directo a su bolsa. Hipnotizado por fichas trucadas, está a un paso de perder todo su caudal si nadie corta el engaño.",
+        "opts": [
+          {
+            "t": "Señalar con precisión la ficha doble oculta en la manga del tahúr y destapar la trampa ante el corro",
+            "stat": "int",
+            "ok": "Al caer dos fichas idénticas de su puño se rompió la partida al instante y el dinero quedó a salvo.",
+            "ko": "El taimado timador se tragó la ficha en un parpadeo, dejando todo sin prueba física y en pura gritería."
+          },
+          {
+            "t": "Pisar con estruendo el centro de la estera para frenar el juego y aferrar del cuello a dos cómplices",
+            "stat": "str",
+            "ok": "Amedrentados por aquella embestida feroz, los estafadores soltaron la banca entera y huyeron a la carrera.",
+            "ko": "Al dispersarse, los ganchos arrojaron monedas al aire y tocó recogerlas con fatiga entre la polvareda."
+          },
+          {
+            "t": "Meterse en el corro fingiendo candidez y atrapar en el acto la muñeca del tahúr justo al cambiar la pieza",
+            "stat": "tac",
+            "ok": "Cazado con las manos en la masa, el tramposo tuvo que devolver hasta lo esquilmado a víctimas anteriores.",
+            "ko": "Un vigía avispado gritó la señal de alerta antes de tiempo y la banda plegó su estera a todo correr."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg05",
+      "m": "scene",
+      "title": "Zanjar disputa territorial de cuadrillas en muelle: {a}",
+      "ladder": [
+        "descargadero fluvial fuera de la entrada aldeana",
+        "patio de leña bajo el puente del arroyo",
+        "depósito de carbón vegetal extramuros",
+        "parada de carretas de bueyes del cruce",
+        "atracadero de balsas madereras del vado",
+        "explanada de carros de la feria comarcal",
+        "embarcadero fiscal contiguo al granero real",
+        "muelle salinero del puerto de Seogang",
+        "acopio maderero ribereño de Yongsan",
+        "fondeadero de navíos mayores de Jemulpo"
+      ],
+      "scene": {
+        "setup": "Terreno — {a}: los costaleros veteranos del lugar y una cuadrilla recién llegada se encaran empuñando varas de angarilla. Cualquier chispa desatará una trifulca campal que arrojará la carga al agua y al lodo.",
+        "opts": [
+          {
+            "t": "Caminar decidido al centro de ambos bandos y partir a mano limpia el garrote más grueso para imponer silencio",
+            "stat": "str",
+            "ok": "Cayó un silencio helado al instante y ambos cabecillas bajaron sus palos pidiendo arbitraje justo.",
+            "ko": "Exaltados, ambos grupos empujaron a la vez y costó encajar un golpe en el hombro antes de separarlos."
+          },
+          {
+            "t": "Improvisar en el acto un cuadro de turnos que reparta en justicia barcas matinales y carros vespertinos",
+            "stat": "biz",
+            "ok": "Un cálculo diáfano sin perjuicio para nadie hizo asentir a las dos cuadrillas y estrecharse la mano.",
+            "ko": "La porfía por quedarse con los turnos más lucrativos embrolló las cuentas y trabó el arreglo."
+          },
+          {
+            "t": "Advertir con filo que si estropean los fardos peleando, los mercaderes cortarán el jornal a ambos bandos",
+            "stat": "spe",
+            "ok": "Entender que peligraba su sustento enfrió los ánimos de golpe y devolvió a cada cual a su faena.",
+            "ko": "Los mozos más fogosos gritaron que el orgullo valía más que el jornal y dejó ronca la garganta calmarlos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg06",
+      "m": "scene",
+      "title": "Despejar maleantes que cierran el paso: {a}",
+      "ladder": [
+        "estrecho sendero de tapia junto al pozo",
+        "callejuela trasera del árbol tutelar",
+        "puente de un solo tablón sobre el arroyo",
+        "vereda de ladera pasado el mojón sagrado",
+        "senda de bambú detrás de la escuela confuciana",
+        "camino del dique de sauces fuera de Puerta Sur",
+        "callejón trasero de casonas de Bukchon",
+        "cabecera del puente Supyogyo en Cheonggyecheon",
+        "camino de ronda junto a la muralla de Sungnyemun",
+        "camino nocturno de Wangsimni fuera de Puerta Este"
+      ],
+      "scene": {
+        "setup": "Paso — {a}: al caer el crepúsculo, unos sujetos de mala catadura se plantan en mitad de la vía chocando el hombro a los transeúntes para buscar camorra. Los vecinos asustados quedan bloqueados dando largos rodeos.",
+        "opts": [
+          {
+            "t": "Chocar hombro con hombro de frente contra el cabecilla para tumbarlo en tierra y abrir la vía de par en par",
+            "stat": "str",
+            "ok": "Al ver rodar por el suelo a su jefe tras un topetazo como peña, los secuaces huyeron despavoridos.",
+            "ko": "El rival tenía corpulencia pareja y solo cedieron paso tras un recio intercambio de puñetazos."
+          },
+          {
+            "t": "Soltar con picardía el falso aviso de que la patrulla nocturna de alguaciles dobla ya la esquina vecina",
+            "stat": "tac",
+            "ok": "Asustados de antemano con solo oír nombrar a los guardias, los maleantes se esfumaron por cuenta propia.",
+            "ko": "Uno avispado asomó la cabeza tras el recodo, descubrió el farol y obligó a resolverlo a empellones."
+          },
+          {
+            "t": "Reprenderlos con voz grave y pausada por dar espectáculo indigno en senda transitada por ancianos del barrio",
+            "stat": "cha",
+            "ok": "Impresionados por un porte de veterana autoridad, los buscabullas se apartaron en silencio y abrieron paso.",
+            "ko": "Envalentonados por el licor, desoyeron razones hasta que un buen zarandeo de solapas los puso en orden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg07",
+      "m": "scene",
+      "title": "Montar guardia nocturna contra ladrones: {a}",
+      "ladder": [
+        "troje trasera de grano de casa campesina",
+        "almacén de sésamo de prensa aceitera",
+        "choza de tinajas de fermentación de licorería",
+        "cobertizo de lingotes de hierro de la fragua",
+        "bodega textil de caravana de la feria",
+        "almacén de pescado seco de posada fluvial",
+        "depósito de hierbas del mercado medicinal",
+        "bóveda mayorista de sedas de los Seis Gremios",
+        "bodega de sacos de sal de navieros de Mapo",
+        "tesorería central de mercaderes de ginseng de Songdo"
+      ],
+      "scene": {
+        "setup": "Custodia — {a}: alarmado por rumores de rateros nocturnos, el propietario acude sin poder pegar ojo pidiendo vigilancia. Con la luna oculta tras densas nubes, hay que aguzar el oído ante cualquier pisada en la negrura.",
+        "opts": [
+          {
+            "t": "Apostar muchachos por relevos en sombras de tapia y accesos de tejado sin dejar pasar ni una hormiga",
+            "stat": "tac",
+            "ok": "Al filo del alba, un ladrón que saltaba el muro cruzó mirada con la emboscada y huyó aterrorizado.",
+            "ko": "En una cabezada de un vigía el intruso llegó a tocar el cerrojo, aunque se logró espantarlo por un pelo."
+          },
+          {
+            "t": "Encender hoguera en mitad del patio y plantarse firme apoyado en un grueso garrote de roble",
+            "stat": "str",
+            "ok": "Bastaron la silueta imponente y un carraspeo sonoro para que ningún ratero osara arrimarse a la cuadra.",
+            "ko": "Aguantar erguido bajo el frío rocío nocturno dejó las articulaciones tiesas como tablas al amanecer."
+          },
+          {
+            "t": "Tender cordeles tupidos con cascabeles sonoros entre candados y celosías para detectar cualquier roce",
+            "stat": "cra",
+            "ok": "Apenas tantearon el postigo trasero sonó el tintineo y bastó estirar la mano para atrapar al ladrón del cuello.",
+            "ko": "Un gato callejero rozó el hilo tres veces antes del alba, provocando carreras en falso y sobresaltos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg08",
+      "m": "scene",
+      "title": "Imponer disciplina a un subordinado desmandado: {a}",
+      "ladder": [
+        "recadero menor que dejó sin cumplir un encargo",
+        "hermano novato que dejó sopa sin pagar",
+        "secuaz callejero que tuteó con insolencia a feriantes",
+        "vanguardia que armó trifulca por mala borrachera",
+        "subalterno que intimidó a costaleros del embarcadero",
+        "hombre de choque visto rondando mesas de dados",
+        "grupo díscolo que cruzó al barrio vecino a buscar pleito",
+        "joven subjefe con cuentas atrasadas en tabernas capitalinas",
+        "jefe de escuadra holgazán durante escolta comercial",
+        "cabecilla de rama que usó nuestro nombre para exigir agasajos"
+      ],
+      "scene": {
+        "setup": "Falta — {a}: llegan quejas amargas de los mayores del vecindario por sus desmanes recientes. En una hermandad donde la lealtad y el honor son ley, molestar a gente humilde exige un escarmiento ejemplar.",
+        "opts": [
+          {
+            "t": "Hacerlo arrodillar ante toda la cuadrilla y enviarlo en persona a pedir mil perdones al vecino agraviado",
+            "stat": "cha",
+            "ok": "Avergonzado ante la reprimenda sincera, el muchacho enjugó lágrimas y hasta barrió limpio el patio del vecino.",
+            "ko": "Inclinó la frente por fuera pero rezongó a espaldas, obligando a llamarlo otra vez para reprenderlo con rigor."
+          },
+          {
+            "t": "Imponerle en castigo barrer callejones del mercado y acarrear pesados cubos de agua para pagar con sudor",
+            "stat": "tac",
+            "ok": "Sudando a mares bajo el yugo aguador comprendió en carne propia cuán duro se gana el pan la gente sencilla.",
+            "ko": "Sorprendido holgazaneando a hurtadillas, obligó a vigilarlo de cerca hasta el último cubo con doble faena."
+          },
+          {
+            "t": "Empuñar la vara en persona y aplicarle recios varazos en las pantorrillas para grabarle la ley del grupo",
+            "stat": "str",
+            "ok": "Un correctivo cortante como escarcha tensó de golpe el ánimo relajado de todos los presentes.",
+            "ko": "Asustado, el mozo corrió en círculos por el patio y atraparlo deslució un tanto la compostura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg09",
+      "m": "scene",
+      "title": "Atrapar a un carterista que huye con botín: {a}",
+      "ladder": [
+        "bolsita de monedas de la cintura de una abuela",
+        "faltriquera de seda con horquilla de recién casada",
+        "hatillo de lienzo con dinero de botica de campesina",
+        "faja monedera sudada de un buhonero",
+        "bolsa de placa de identidad del gabán de un letrado",
+        "escarcela de cuero con el jornal de un carpintero",
+        "faja de seda con pago de ginseng silvestre",
+        "cartera con letras de cambio de mercader gremial",
+        "morral de brocado con plata de un intérprete oficial",
+        "estuche sellado de pagarés y sello de un gran comerciante"
+      ],
+      "scene": {
+        "setup": "Robo — {a}: entre el apretujón del gentío, unos dedos ágiles sustraen la prenda y escapan veloces como el viento. Mientras la víctima llora en el suelo, hay que trazar en mente las callejas para cortarle el paso por atajo.",
+        "opts": [
+          {
+            "t": "Saltar de un brinco la tapia de un atajo conocido para plantarse de frente cerrándole la salida",
+            "stat": "tac",
+            "ok": "Toparse de bruces con un muro humano en la esquina sin salida hizo al ladrón entregar lo robado a dos manos.",
+            "ko": "Tropezar con tinajas apiladas en el pasadizo restó ventaja y obligó a correr a todo pulmón otra cuadra."
+          },
+          {
+            "t": "Abrirse paso como toro entre puestos y angarillas sin cejar en la carrera hasta pescarlo del pescuezo",
+            "stat": "str",
+            "ok": "Acosado por un fuelle incansable, al carterista le flaquearon las piernas jadeando y rodó solo por tierra.",
+            "ko": "El gentío cerró hueco tras rozarle apenas el faldón y hubo que desplegar a los muchachos para cercarlo."
+          },
+          {
+            "t": "Lanzar silbidos de aviso a los hermanos repartidos por la feria para cerrar el cerco como una red",
+            "stat": "cha",
+            "ok": "Muchachos surgidos de cada bocacalle bloquearon las salidas y apresaron al ratero como ratón en tinaja.",
+            "ko": "El fragor del mercado apagó el silbido en un flanco y el pillo escapó por allí dando doble trabajo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg10",
+      "m": "scene",
+      "title": "Frenar en la puerta un desahucio abusivo: {a}",
+      "ladder": [
+        "madre viuda inquilina de humilde cabaña",
+        "estudiante pobre alojado en cuarto de techo de paja",
+        "viejo herrero que arrienda un modesto taller de fragua",
+        "anciana que fermenta pasta de soja en cobertizo adaptado",
+        "matrimonio pastelero de arroz instalado en esquina",
+        "mesonera con caldero de sopa en rincón de la feria",
+        "escribano retirado con puesto de memoriales frente al juzgado",
+        "cuarto de costura contiguo al lavadero de Cheonggyecheon",
+        "anciano librero de alquiler en calleja trasera de Jongno",
+        "dispensario gratuito atendido por médicos humildes de Namchon"
+      ],
+      "scene": {
+        "setup": "Umbral — {a}: un casero codicioso trae matones a sueldo para arrojar a la calle todos los enseres domésticos. Quedando aún plazo pactado en vigor, toca plantarse con el propio cuerpo frente a la puerta para impedir el atropello.",
+        "opts": [
+          {
+            "t": "Plantarse firme como montaña entre las jambas advirtiendo que quien toque un trasto responderá ante estos puños",
+            "stat": "str",
+            "ok": "Intimidados por aquella estampa maciza, los bravucones contratados soltaron sus barras y dieron paso atrás.",
+            "ko": "Los matones cargaron juntos por ambos flancos haciendo crujir el marco antes de lograr contenerlos."
+          },
+          {
+            "t": "Exhibir recibos de renta junto a testigos del barrio exigiendo indemnización por romper el pacto",
+            "stat": "int",
+            "ok": "Ante razones claras y el reproche de los mayores del vecindario, el casero enrojeció y respetó el plazo.",
+            "ko": "El casero se tapó los oídos con terquedad cerril y forzó una agria disputa verbal bajo el sol abrasador."
+          },
+          {
+            "t": "Llamar aparte al jefe de los matones contratados y apelar al honor callejero para que deje de exprimir pobres",
+            "stat": "cha",
+            "ok": "Enterado de la verdad, el cabecilla rival arrojó la paga a los pies del casero y retiró a su gente.",
+            "ko": "Eran forasteros movidos solo por moneda sin pizca de código y hubo que repelerlos a viva fuerza."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg11",
+      "m": "scene",
+      "title": "Escoltar de noche una carreta de mercancías: {a}",
+      "ladder": [
+        "sacos de arroz nuevo rumbo al día de feria",
+        "piezas de algodón para colchas de casa nupcial",
+        "panes frescos de levadura destinados a la licorería",
+        "fardos de vajilla de bronce para tienda de menaje",
+        "cargas de abadejo seco para corredor portuario",
+        "rollos de papel de morera rumbo al depósito comarcal",
+        "cajas de asta de ciervo hacia el mercado herbolario",
+        "arcas de porcelana blanca para tiendas de la capital",
+        "esteras floridas de Ganghwa para entrega oficial",
+        "cofres de lingotes de plata hacia la bóveda central"
+      ],
+      "scene": {
+        "setup": "Carga — {a}: ante rumores de bandoleros y maleantes rondando el puerto serrano, el dueño pide escolta para la travesía nocturna. Si se pierde un solo bulto peligra el sustento de muchas familias, así que urge vigilar cada sombra.",
+        "opts": [
+          {
+            "t": "Arrojar piedras por delante hacia cada matorral de emboscada para quebrar de antemano el temple de posibles ladrones",
+            "stat": "tac",
+            "ok": "Los secuaces ocultos tras las peñas se creyeron descubiertos y escaparon sin asomar siquiera la nariz en el paso.",
+            "ko": "Batir arbustos vacíos al frente descuidó la retaguardia y obligó a repeler de prisa una salida sorpresiva."
+          },
+          {
+            "t": "Alzar bien alta la antorcha marchando en vanguardia con recia voz de alerta que quite toda gana de acercarse",
+            "stat": "str",
+            "ok": "El paso firme y el brío imponente hicieron retroceder las sombras del monte hasta llegar sin novedad.",
+            "ko": "Una rueda hundida en el lodazal agotó los brazos entre empujar la carreta y vigilar la espesura."
+          },
+          {
+            "t": "Trabar saludo previo con la cuadrilla de la fonda cumbrera para recibir guía segura en los tramos bravos",
+            "stat": "cha",
+            "ok": "Conocedores del monte alumbraron delante y detrás, volviendo el peligroso puerto un paseo apacible.",
+            "ko": "Convidar con largueza vino a la gente del puerto consumió la mitad de la soldada de escolta."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg12",
+      "m": "scene",
+      "title": "Reconciliar vecinos enfrentados por un puesto: {a}",
+      "ladder": [
+        "lavadero comunal a la entrada de la aldea",
+        "tarima sombreada de descanso junto al poste tutelar",
+        "compuerta que reparte agua del arroyo entre arrozales",
+        "esquina codiciada a la entrada de la feria quinquenal",
+        "punta del muelle donde se pregona pasaje de barca",
+        "pozo de cucharón de la fuente medicinal",
+        "tramo matinal de puestos de verdura frente a la muralla",
+        "solar de toldos de buhoneros en la plaza del Campanario",
+        "muelle pesquero de atraque en el puerto de Mapo",
+        "explanada de descarga frente a la nevera fluvial del Han"
+      ],
+      "scene": {
+        "setup": "Sitio — {a}: dos vecinos enfrentados por ocupar el lugar han subido el tono a un paso de agarrarse por el cuello. Más que imponer el puño, conviene salvar la honra de ambos fijando turnos y lindes claros sin rencor ulterior.",
+        "opts": [
+          {
+            "t": "Poner al centro una cántara de vino de arroz, escuchar a fondo a las dos partes y trazar línea a mitades iguales",
+            "stat": "cha",
+            "ok": "Templados por un buen cuenco fresco, ambos sonrieron con timidez y acataron de buen grado el lindero.",
+            "ko": "El ir y venir de tazas desenterró viejos agravios y costó sudor calmar de nuevo las quejas."
+          },
+          {
+            "t": "Tallar tablillas de turno justo que alternen el sitio delantero entre fechas pares e impares",
+            "stat": "int",
+            "ok": "Una fórmula ingeniosa donde nadie salía perdiendo arrancó aplausos hasta a los ancianos que miraban.",
+            "ko": "El cálculo de ferias grandes coincidentes reavivó roces menudos y exigió añadir cláusulas finas."
+          },
+          {
+            "t": "Arremangarse para despejar piedras y maleza contiguas ensanchando el solar para que quepan holgados los dos",
+            "stat": "str",
+            "ok": "Al ver sudar despejando suelo para ambos, los rivales se apenaron y desempacaron juntos en paz.",
+            "ko": "Una peña enterrada más hondo de lo previsto despellejó las palmas y dejó resentida la cintura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg13",
+      "m": "scene",
+      "title": "Anular pagaré usurario que asfixia a un humilde: {a}",
+      "ladder": [
+        "hogar de leñador endeudado por medicinas para su madre",
+        "aparcero que pidió prestada cebada en mala cosecha",
+        "tejedora que empeñó su telar para salir de apuros",
+        "viejo pescador cuyas redes quedaron retenidas en prenda",
+        "carretero con su yunta de bueyes hipotecada",
+        "alfarero pobre que guarda las brasas de su horno",
+        "barquero endeudado tras romper el temporal su barca",
+        "modesto tendero de Namdaemun que empeñó su ajuar",
+        "artesano broncista gremial arruinado por un incendio",
+        "armador portuario que perdió su flete en borrasca"
+      ],
+      "scene": {
+        "setup": "Afectado — {a}: un usurero sin escrúpulos reclama intereses inflados varias veces sobre el principal para arrebatarle sus herramientas de sustento. Urge desmontar la escritura adulterada con trampas numéricas y frenar el despojo.",
+        "opts": [
+          {
+            "t": "Señalar el tope legal de intereses y destapar cifras retintadas amenazando con llevar el fraude al juzgado",
+            "stat": "int",
+            "ok": "Sorprendido en falsificación, el prestamista palideció, cobró solo lo legal y rasgó el pagaré en el acto.",
+            "ko": "El astuto usurero exhibió un margen sellado en blanco y obligó a buscar más testigos para doblegarlo."
+          },
+          {
+            "t": "Golpear la mesa con el capital original reunido a escote por la cuadrilla y exigir la entrega inmediata del documento",
+            "stat": "biz",
+            "ok": "Ante el dinero contante y un temple glacial, el prestamista devolvió la prenda escrita sin chistar.",
+            "ko": "El avaro reclamó comisiones menudas adicionales y hubo que vaciar bolsillos para cerrar el trato."
+          },
+          {
+            "t": "Denunciar a voz en cuello frente a su tienda la usura despiadada para espantarle toda la clientela",
+            "stat": "spe",
+            "ok": "Temeroso de hundir su fama en la plaza, el usurero salió agitando las manos y condonó el recargo abusivo.",
+            "ko": "Los porteros a sueldo de la tienda trabaron gritería cruzada que dejó seca la garganta antes de ceder."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg14",
+      "m": "scene",
+      "title": "Sacar sin ruido a alborotadores de un festejo: {a}",
+      "ladder": [
+        "banquete de setenta cumpleaños del anciano vecino",
+        "boda tradicional en el patio comunal de la aldea",
+        "lavado festivo de cabellos con cálamo junto al arroyo",
+        "fogata comunal de la primera luna llena",
+        "ruedo de funambulistas ambulantes en el mercado",
+        "festejo musical de bienvenida al nuevo magistrado",
+        "desfile callejero de laureado en exámenes reales",
+        "tertulia poética de follaje otoñal en Namsangol",
+        "comitiva festiva sobre el puente Gwangtonggyo",
+        "recinto capitalino de danza tradicional de máscaras"
+      ],
+      "scene": {
+        "setup": "Festejo — {a}: en pleno júbilo se han colado unos indeseables que devoran viandas y buscan camorra. Hay que pescarlos con sigilo y sacarlos afuera sin aguar la alegría de los invitados.",
+        "opts": [
+          {
+            "t": "Acercarse al compás del estruendo de tambores y gongs, trabarles ambos brazos y escurrirlos a un rincón",
+            "stat": "tac",
+            "ok": "Sin que ningún asistente lo advirtiera, los intrusos acabaron en el callejón trasero con severa reprimenda.",
+            "ko": "Uno de los gamberros gritó resistiéndose y apenas alcanzó el fragor de los platillos para tapar su salida."
+          },
+          {
+            "t": "Susurrarles con astucia que detrás aguarda una mesa repleta de licor gratis para atraerlos fuera del patio",
+            "stat": "cha",
+            "ok": "Tentados por bebida sin pagar, los buscabullas salieron sonriendo y despejaron la fiesta sin roce.",
+            "ko": "Afuera exigieron a gritos el convite prometido y hubo que comprarles unos cuencos de vino para alejarlos."
+          },
+          {
+            "t": "Presionar con firmeza puntos clave de hombro y muñeca dejándolos mudos mientras caminan hacia la salida",
+            "stat": "str",
+            "ok": "Acobardados por una presa de hierro que entumecía los huesos, desfilaron mansos como corderos.",
+            "ko": "Apretar un punto más de la cuenta arrancó un chillido seco que hizo volver la vista a mesas cercanas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg15",
+      "m": "scene",
+      "title": "Expulsar a un buhonero estafador de géneros falsos: {a}",
+      "ladder": [
+        "botellas de aceite de perilla rebajadas con agua",
+        "cebada rancia mezclada con granos de arena",
+        "píldoras milagrosas amasadas con simple harina",
+        "cuencos blandos de latón bruñidos solo con cal",
+        "raíces comunes con barbas pegadas como ginseng silvestre",
+        "piezas de cáñamo podrido tiesas a fuerza de almidón",
+        "rejas de arado quebradizas mal fundidas en arrabio",
+        "cajitas de almizcle llenas de agua apenas perfumada",
+        "polvo de barro teñido vendido como cinabrio fino",
+        "lingotes de plomo recubiertos con fina hoja de plata"
+      ],
+      "scene": {
+        "setup": "Fraude — {a}: un charlatán de labia afilada reúne a vecinos crédulos pregonando pacotilla adulterada como tesoro legítimo a precio de oro. Antes de que abran sus bolsas, urge destapar el engaño y echarlo del mercado.",
+        "opts": [
+          {
+            "t": "Dar un paso al frente para probar olor y textura en vivo, exhibiendo cada rastro de falsedad ante el público",
+            "stat": "int",
+            "ok": "Al quedar desnuda la farsa, el grito indignado de los vecinos hizo huir al timador sin recoger siquiera su fardo.",
+            "ko": "El pillo escamoteó al frente una muestra genuina preparada y costó repetir dos pruebas para desenmascararlo."
+          },
+          {
+            "t": "Retar a voz en cuello al vendedor a tragar o golpear fuerte su propia mercancía para que lo delate el miedo",
+            "stat": "spe",
+            "ok": "Incapaz de probar su propio género y bañándose en sudor frío, el farsante devolvió el cobro y escapó.",
+            "ko": "El descarado hiló sofismas sin pudor y hubo que acorralarlo a viva voz antes de doblarlo."
+          },
+          {
+            "t": "Pescar por la nuca al cómplice infiltrado entre el público hasta que confiese que son de la misma banda",
+            "stat": "tac",
+            "ok": "Apenas cantó el falso comprador se derrumbó todo el montaje sin que nadie perdiera una moneda.",
+            "ko": "Por poco se toma por gancho a un curioso inocente, obligando a verificar señas con sumo cuidado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg16",
+      "m": "scene",
+      "title": "Acompañar sano y salvo a casa por calles oscuras: {a}",
+      "ladder": [
+        "muchacho vecino que vuelve con paquetes de hierbas",
+        "joven costurera que regresa tarde de su labor",
+        "anciana verdulera tras liquidar su último puesto",
+        "escolar pequeño que sale tarde de su lección",
+        "partera en camino urgente a asistir un alumbramiento",
+        "escribano local que porta legajos tributarios",
+        "mujer que vuelve tras llevar sustento a un preso",
+        "joven dependiente tras cerrar libros nocturnos de tienda",
+        "costurera palatina que concluye guardia en la Clínica Real",
+        "mayoral mercantil que lleva encima letras de alto valor"
+      ],
+      "scene": {
+        "setup": "Caminante — {a}: en las calles desiertas y sombrías rondan siluetas sospechosas que le hielan el paso de temor. Conviene escoltarlo en silencio vigilando frente y espalda hasta dejarlo seguro tras su propio umbral.",
+        "opts": [
+          {
+            "t": "Caminar unos pasos delante con farol encendido soltando bromas cordiales para espantar el miedo",
+            "stat": "cha",
+            "ok": "La charla amena disipó la tensión entre risas hasta que cruzó sin novedad el portón de su casa.",
+            "ko": "La cara ruda hizo que al principio desconfiara también del escolta y costó gestos amables tranquilizarlo."
+          },
+          {
+            "t": "Plantarse en seco volviendo mirada fiera y un sonoro carraspeo hacia los pasos furtivos que venían detrás",
+            "stat": "str",
+            "ok": "El ratero que acechaba en la sombra vio aquellas espaldas anchas y se esfumó al instante por una bocacalle.",
+            "ko": "Una jauría callejera salió ladrando de un rincón y ahuyentarla a garrotazos frenó el paso en la esquina."
+          },
+          {
+            "t": "Trazar un rodeo seguro por avenidas iluminadas donde patrullan con frecuencia los serenos nocturnos",
+            "stat": "tac",
+            "ok": "Esquivados todos los callejones ciegos, la familia salió descalza a la puerta inclinando la frente agradecida.",
+            "ko": "El rodeo resultó más largo de lo previsto y al cansarse sus piernas tocó cargar también con su bulto."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg17",
+      "m": "scene",
+      "title": "Pactar lindes de barrio copa en mano con jefe rival: {a}",
+      "ladder": [
+        "entrada del callejón del pozo de la aldea baja",
+        "calleja oriental de la feria quinquenal extramuros",
+        "barrio de tabernas al otro lado del puente Namcheon",
+        "explanada ferial frente a los pesebres de la posta",
+        "calle de pescaderías del embarcadero de Sampo",
+        "vía trasera de la posada oficial fuera de Puerta Norte",
+        "mercado de hortalizas pasado el collado de Aeogae",
+        "calle de pañerías de la gran feria de Baeogae",
+        "callejones orientales tras los Seis Gremios de Unjongga",
+        "franja naviera comercial de los ocho puertos del río Han"
+      ],
+      "scene": {
+        "setup": "Zona — {a}: crece la tirantez con una cuadrilla rival porque ambos bandos reclaman la tutela del sector. Para no hacer sangrar en balde a los muchachos, los dos jefes se sientan frente a frente con cuencos de vino a trazar raya limpia.",
+        "opts": [
+          {
+            "t": "Apurar de un trago un tazón colmado de licor fuerte predicando hermandad generosa y sustento compartido",
+            "stat": "cha",
+            "ok": "Rendido ante tal temple magnánimo, el jefe rival pidió copa de hermandad y cedió con gusto el lindero.",
+            "ko": "El duelo de brío derivó en brindar copa tras copa y dejó un dolor de cabeza atroz a la mañana siguiente."
+          },
+          {
+            "t": "Calcular al detalle cuotas de vigilancia y descarga para proponer un reparto donde coman bien ambos grupos",
+            "stat": "biz",
+            "ok": "Ante una oferta provechosa, el cabecilla opuesto tanteó cuentas en su ábaco y estampó su sello sin réplica.",
+            "ko": "Las cuentas chocaron tensas por una esquina lucrativa y se vaciaron platos de entremeses en largo tira y afloja."
+          },
+          {
+            "t": "Insinuar con tacto puntos flacos rivales y rondas oficiales para hacer ver quién pierde más si estalla gresca",
+            "stat": "tac",
+            "ok": "Tocado en lo vivo, el jefe contrario carraspeó y tendió primero la mano prometiendo evitar alborotos.",
+            "ko": "Tomó la indirecta por amenaza abierta, lo que enturbió el ambiente en la mesa y exigió calmarlo con brindis."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg18",
+      "m": "scene",
+      "title": "Lanzarse al rescate de enseres vecinales en siniestro: {a}",
+      "ladder": [
+        "choza de paja destechada por una racha violenta",
+        "cabaña ribereña inundada al romperse el dique",
+        "cobertizo de leña alcanzado por chispas del fogón",
+        "establo cuyo envigado cedió bajo intensa nevada",
+        "arrocería de zona baja anegada por el temporal",
+        "puestos del vado con toldos derribados por el vendaval",
+        "bodega de la posada oficial humeante tras caer un rayo",
+        "patio maderero del río Han con balsas arrastradas por crecida",
+        "callejón de aceiterías de Jongno envuelto en llamas",
+        "barcaza fiscal de Mapo suelta tras romperse el cable del ancla"
+      ],
+      "scene": {
+        "setup": "Siniestro — {a}: un desastre repentino ha sembrado el caos y los vecinos solo atinan a desesperarse sin saber qué hacer. Toca mandar a los curtidos muchachos de la cuadrilla para poner a salvo primero el ajuar más valioso.",
+        "opts": [
+          {
+            "t": "Abrazar a pulso los arcones y tinajas más pesados corriendo en cabeza para abrir brecha de salvamento",
+            "stat": "str",
+            "ok": "Al ver al jefe abrir camino con fuerza colosal, muchachos y jóvenes del barrio unieron brazos y salvaron todo.",
+            "ko": "Cargar por codicia dos bultos a la vez causó un resbalón en el barro, raspando rodillas y calando la ropa."
+          },
+          {
+            "t": "Formar a la cuadrilla en doble hilera pasando enseres de mano en mano para evacuarlos a toda prisa",
+            "stat": "tac",
+            "ok": "El desconcierto dio paso a una cadena impecable que puso a resguardo hasta la última escudilla sin roturas.",
+            "ko": "Vecinos presos del pánico se cruzaron entre las filas, enredando la cadena y obligando a recomponerla."
+          },
+          {
+            "t": "Conducir primero a una loma segura a la familia aterrada antes de dirigir con aplomo el rescate en el sitio",
+            "stat": "cha",
+            "ok": "Ver priorizar las vidas conmovió al vecindario entero y valió elogios hasta de ancianos antes recelosos.",
+            "ko": "El dueño porfió por volver adentro en busca de un hatillo querido y sujetarlo costó gotas de sudor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg19",
+      "m": "scene",
+      "title": "Hallar testigos para limpiar a un inocente calumniado: {a}",
+      "ladder": [
+        "mozo despeinado de al lado acusado de ladrón",
+        "fregona de taberna culpada de romper vajilla",
+        "palafrenero detenido por la herida de un caballo",
+        "hermano menor señalado como cabecilla de riña",
+        "arrocero sospechoso de trucar marcas de balanza",
+        "peón nocturno apresado por un candado forzado",
+        "anciana pobre denunciada por destilar licor prohibido",
+        "recadero gremial acusado de falsificar letras",
+        "remero de barcaza fiscal preso por merma de grano real",
+        "maestre portuario incriminado como jefe contrabandista"
+      ],
+      "scene": {
+        "setup": "Inocente — {a}: mientras el verdadero culpable anda suelto, este desvalido yace atado por los alguaciles a punto de recibir azotes. Hay que movilizar ojos y oídos de cada callejón para traer a quien presenció los hechos.",
+        "opts": [
+          {
+            "t": "Correr la voz entre mendigos y mesoneras para rastrear a todo caminante que cruzó aquel rincón en el suceso",
+            "stat": "cha",
+            "ok": "Gracias a favores sembrados de antaño, un viejo melcochero acudió de buen grado al juzgado y señaló al culpable.",
+            "ko": "El testigo temía pisar la alcaldía y costó prometerle resguardo personal varias veces antes de convencerlo."
+          },
+          {
+            "t": "Seguir a la inversa indicios caídos y rutas de peristas para atrapar al verdadero autor junto con el cuerpo del delito",
+            "stat": "int",
+            "ok": "Sorprender al ladrón real vendiendo el botín y presentarlo ante el oficial desató en el acto las sogas injustas.",
+            "ko": "El perista cerró la boca haciéndose el tonto y obligó a peinar tres vueltas más los callejones en busca de pistas."
+          },
+          {
+            "t": "Exponer el caso con respeto a un sargento conocido pidiendo un margen antes del castigo para aclarar la verdad",
+            "stat": "spe",
+            "ok": "El ruego sincero aplazó el interrogatorio lo justo para presentar al testigo a tiempo y limpiar el cargo.",
+            "ko": "Un alguacil inflexible invocó reglamentos apremiando el trámite y obligó a correr por toda la villa sin aliento."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg20",
+      "m": "scene",
+      "title": "Doblegar a un forzudo arrogante en duelo de fuerza: {a}",
+      "ladder": [
+        "corro de alzar piedras de apuesta bajo el olmo",
+        "ruedo de tirar del cable de ancla en el embarcadero",
+        "concurso de cargar morteros en el patio del molino",
+        "apuesta de portar troncos al hombro en el maderero",
+        "ruedo festivo de sujetar por el cabestro a un toro",
+        "corro de levantar el yunque férreo de la fragua",
+        "duelo de apilar sacos de arroz fuera de la muralla",
+        "prueba de mover piedras de ancla en el muelle fiscal",
+        "ruedo de pulsos en el arenal ribereño del Han",
+        "gran certamen de campeones de fuerza en el cruce de Jongno"
+      ],
+      "scene": {
+        "setup": "Ruedo — {a}: un gigantón forastero se pavonea burlándose de los mozos locales mientras barre con todo el dinero apostado. Es momento de arremangarse y bajarle los humos para que no decaiga el orgullo del barrio.",
+        "opts": [
+          {
+            "t": "Concentrar aliento en el vientre y chocar músculo contra músculo de frente sin ceder ni un dedo",
+            "stat": "str",
+            "ok": "Tras una pugna con las venas tensas al límite, el coloso hincó la rodilla y el clamor del público rozó el cielo.",
+            "ko": "El empuje brutal del rival forzó un empate agotador que dejó los antebrazos punzando de dolor."
+          },
+          {
+            "t": "Fingir ceder un poco al comienzo para confiarlo y volcarlo de un golpe justo cuando tome aire",
+            "stat": "tac",
+            "ok": "Tomado a contrapié en pleno respiro, el gigante cayó sentado y dejó hasta lo ganado para convite del pueblo.",
+            "ko": "Dosificar fuerza en exceso cedió demasiado ángulo al inicio y faltó un pelo para caer vencido."
+          },
+          {
+            "t": "Marcar compás a las palmas del corro para volcar todo el brío del público a nuestro favor y presionarlo",
+            "stat": "cha",
+            "ok": "Achicado por el estruendo unánime del gentío, el forastero perdió temple y soltó presa sin gloria.",
+            "ko": "El rival tenía nervios de piedra ante los abucheos y hubo que sudar tinta hasta el último empuje."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg21",
+      "m": "scene",
+      "title": "Allanar la guarida de un estafador prófugo: {a}",
+      "ladder": [
+        "tahúr Chilseong fugado al amparo de la noche",
+        "casamentero que rompió la caja dotal y escapó",
+        "corredor escondido tras quedarse el precio de un buey",
+        "capataz huido tras tragarse la paga de su cuadrilla",
+        "tesorero que vació el fondo mutuo vecinal",
+        "marinero oculto tras embolsarse el cobro del flete",
+        "intermediario fugado tras vender escrituras falsas",
+        "escribiente gremial desaparecido con fondos comunes",
+        "cambista oculto tras dar plomo por lingotes de plata",
+        "asentista fugitivo con anticipos del arroz tributario"
+      ],
+      "scene": {
+        "setup": "Prófugo — {a}: por fin se halló junto a una casa abandonada al pie del monte el rastro de quien huyó con los ahorros sudados del vecindario. Urge cercar las salidas antes de que escape por detrás y hacerle devolver el fardo entero.",
+        "opts": [
+          {
+            "t": "Apostar primero a los muchachos en gateras y tapia trasera antes de golpear el portón para que salte solo afuera",
+            "stat": "tac",
+            "ok": "Apenas brincó el muro trasero cayó directo en brazos de la espera abrazado todavía a la bolsa robada.",
+            "ko": "Se escurrió por un hueco junto a la chimenea del tejado y obligó a perseguirlo rodando ladera abajo."
+          },
+          {
+            "t": "Derribar de un hombrazo la puerta de tablas trancada e irrumpir de golpe para asegurar primero el equipaje",
+            "stat": "str",
+            "ok": "Pasmado por el asalto relámpago, el sujeto no atinó ni a mover mano y perdió intactos los sacos de moneda.",
+            "ko": "En la penumbra arrojó ceniza del fogón a los ojos y forzó una áspera refriega a tientas."
+          },
+          {
+            "t": "Rastrear con calma huecos bajo la tarima y cenizas del hogar fijándose hacia dónde tiembla su mirada",
+            "stat": "int",
+            "ok": "Cazar el desvío nervioso de sus pupilas llevó a desenterrar una vasija con todo el capital mientras juraba miseria.",
+            "ko": "Como repartió el botín con astucia en dos escondrijos, tocó levantar tablas por toda la ruina para hallar el resto."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg22",
+      "m": "scene",
+      "title": "Repartir caldo caliente a gente aterida y hambrienta: {a}",
+      "ladder": [
+        "niños mendigos cubiertos con esteras bajo el puente",
+        "costaleros del mercado del alba azotados por el cierzo",
+        "ancianos solitarios sin amparo en cuartos traseros",
+        "pequeños recaderos que trotan en pleno crudo invierno",
+        "barqueros que frotan manos heladas en el vado congelado",
+        "buhoneros foráneos bloqueados por la ventisca en el paso",
+        "desplazados reunidos en el albergue comarcal por mala cosecha",
+        "jornaleros pobres reclutados para dragar Cheonggyecheon",
+        "familias de enfermos junto al dispensario extramuros en invierno",
+        "vecinos hambrientos congregados en puesto de socorro de Samnam"
+      ],
+      "scene": {
+        "setup": "Amparo — {a}: sopla un viento helado como cuchillo y estas almas se encogen de frío sin una mísera brasa. La cuadrilla vaciará las bolsas ganadas con honor para encender leña bajo un gran caldero y repartir sopa humeante.",
+        "opts": [
+          {
+            "t": "Recorrer carnicerías y arrocerías amigas pregonando con garbo la buena obra para reunir abasto abundante",
+            "stat": "cha",
+            "ok": "Conmovidos, los comerciantes aportaron huesos de res y arroz nuevo hasta armar un festín que sació a todos.",
+            "ko": "Muchas tiendas andaban justas y hubo que sacudir hasta el fondo del propio bolsillo para completar el grano."
+          },
+          {
+            "t": "Bajar a cuestas con los muchachos cargas de leña seca del monte, colgar las calderas y avivar buen fuego",
+            "stat": "str",
+            "ok": "Un tazón de caldo espeso servido por manos callosas devolvió color y sonrisas a las mejillas heladas.",
+            "ko": "Troncos húmedos mezclados levantaron una humareda picante que hizo llorar los ojos al soplar las brasas."
+          },
+          {
+            "t": "Ordenar la fila dando prioridad a ancianos y niños y levantar cortavientos de esteras de paja",
+            "stat": "tac",
+            "ok": "Gracias al reparto ordenado y abrigado nadie quedó sin ración ni sufrió quemaduras al compartir calor.",
+            "ko": "El empujón ansioso de los hambrientos quebró el cucharón y obligó a servir con paleta plana de madera."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg23",
+      "m": "scene",
+      "title": "Tender emboscada nocturna para atrapar ladrones: {a}",
+      "ladder": [
+        "cerca de huerto frutal aislado al pie del cerro",
+        "callejón trasero de gallineros detrás de la aldea",
+        "calleja angosta sin salida tras las arrocerías",
+        "entrada del secadero portuario de pescado",
+        "esquina de tapias tejadas del barrio hidalgo local",
+        "patio de secado de hierbas del mercado medicinal",
+        "callejuela acomodada tras la colina de Seobinggo",
+        "vía trasera de las platerías de Jongno",
+        "calle de bodegas de grandes posadas fuera de Namdaemun",
+        "barrio de almacenes tributarios contiguo a los Seis Ministerios"
+      ],
+      "scene": {
+        "setup": "Ronda — {a}: llega soplo de que apenas se oculta la luna aparece una banda encapuchada forzando candados. El plan es contener el aliento ocultos en sombras de tejados y tapias para cazarlos a todos en plena faena.",
+        "opts": [
+          {
+            "t": "Cortar a la vez salidas delantera y trasera justo cuando tengan ambas manos ocupadas llenando costales",
+            "stat": "tac",
+            "ok": "Atrapada sin escape, la banda entera acabó atada en hilera y entregada con gusto a la patrulla del alba.",
+            "ko": "Un vigía divisó antes una sombra en el tejado y escapó la mitad, logrando apresar solo al cabecilla."
+          },
+          {
+            "t": "Saltar desde la penumbra directo sobre el jefe más corpulento para inmovilizarlo contra el suelo de golpe",
+            "stat": "str",
+            "ok": "Al ver aplastado a su capitán sin soltar un grito, los secuaces se arrodillaron temblando y tendieron las manos.",
+            "ko": "Un leve esguince al caer convirtió la captura en una ruda pelea revolcándose por tierra."
+          },
+          {
+            "t": "Estudiar pisadas y marcas de palanca previas para montar guardia justo frente a la casa más valiosa",
+            "stat": "int",
+            "ok": "Los ladrones acudieron directo al cerrojo previsto y cayeron todos de bruces en la red sin esfuerzo.",
+            "ko": "La banda asaltó primero un cobertizo modesto contiguo y hubo que correr tras oír el estrépito."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg24",
+      "m": "scene",
+      "title": "Bajarle los humos a un prepotente y exigir disculpas: {a}",
+      "ladder": [
+        "señorito menor malcriado de casa terrateniente",
+        "sobrino pendenciero del asesor local",
+        "alguacil engreído al amparo de la oficina fiscal",
+        "joven amo fanfarrón de familia acaudalada",
+        "hijo único insolente de un gran posadero",
+        "huésped altanero mantenido por un cacique rural",
+        "vividor que finge parentesco con altos ministros",
+        "hijo secundario revoltoso de magnate de Bukchon",
+        "capataz abusivo respaldado por monopolio gremial",
+        "mayordomo soberbio que trafica con nombre ministerial"
+      ],
+      "scene": {
+        "setup": "Abuso — {a}: escudado en el poder de su casa, humilló a un modesto tendero que ni siquiera osa presentar queja. Por muy alto respaldo que presuma, toca enseñarle bien claro que en la plaza se respeta al prójimo.",
+        "opts": [
+          {
+            "t": "Reprenderlo en voz alta en plena calle concurrida preguntando si pretende manchar la fama proba de sus mayores",
+            "stat": "spe",
+            "ok": "Aterrado de que llegara a oídos del patriarca familiar, olvidó su orgullo e inclinó la frente ante el tendero.",
+            "ko": "Enrojecido de cólera armó un ruidoso altercado que congregó curiosos antes de entrar en razón."
+          },
+          {
+            "t": "Apartar con soltura los brazos de sus criados escoltas y mirarlo fijo cara a cara con fría advertencia",
+            "stat": "str",
+            "ok": "Al ver a sus siervos desplazados sin esfuerzo, se desinfló de golpe, pagó el doble de daños y pidió perdón.",
+            "ko": "Los criados se aferraron desesperados a las perneras y descompusieron la ropa antes de soltarlos."
+          },
+          {
+            "t": "Mostrarle con discreción una nota con sus pasados escándalos dándole ocasión de arreglarlo sin ruido",
+            "stat": "int",
+            "ok": "Pillado en punto flaco, enjugó sudor frío, dejó limpia la tienda y prometió no volver a asomar por allí.",
+            "ko": "Presumiendo de letras quiso zafarse con argucias retorcidas y hubo que plantarle testigos delante."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg25",
+      "m": "scene",
+      "title": "Preparar un sustento honrado para un veterano que se retira: {a}",
+      "ladder": [
+        "viejo hermano mayor callejero que quedó cojo",
+        "amigo de igual edad que deja la lucha por cuidar a su madre",
+        "brazo derecho que lava sus manos antes de casarse",
+        "antiguo forzudo impedido de cargar por lesión lumbar",
+        "viejo vigía portuario desgastado cuidando los muelles",
+        "subjefe veterano que vuelve a su aldea a labrar tierra",
+        "recto hermano mayor recién salido de prisión",
+        "veterano canoso que pacificó antaño las calles de Hanyang",
+        "jefe retirado de escoltas herido en un paso serrano",
+        "venerable hermano mayor respetado en las ocho provincias"
+      ],
+      "scene": {
+        "setup": "Retiro — {a}: tras guardar lealtad en mil callejones duros, merece por fin un pequeño comercio donde ganarse el pan en paz. Reuniremos el afecto de la cuadrilla y de comerciantes amigos para brindarle un digno comienzo.",
+        "opts": [
+          {
+            "t": "Patear calles eligiendo un local vacío bien situado de renta justa y cuadrar al detalle su capital inicial",
+            "stat": "biz",
+            "ok": "Abrir un puesto de fideos en buena esquina llenó las mesas desde la apertura y le humedeció los ojos de gratitud.",
+            "ko": "Las reparaciones del local superaron lo previsto y obligaron a ajustar el cinto poniendo ahorros propios."
+          },
+          {
+            "t": "Invitar a tenderos agradecidos del barrio y viejos camaradas a un convite inaugural sencillo y afectuoso",
+            "stat": "cha",
+            "ok": "Los vecinos acudieron con sacos de arroz y un rótulo tallado bendiciendo su porvenir con honda emoción.",
+            "ko": "Acudieron tantos rostros queridos que se agotaron las fuentes y hubo que freír tortas a toda prisa."
+          },
+          {
+            "t": "Tomar sierra y martillo con los muchachos para enderezar aleros caídos y mostradores dejando todo como nuevo",
+            "stat": "cra",
+            "ok": "El local destartalado renació sólido y pulcro, ganando elogios dignos de carpinteros de oficio.",
+            "ko": "Manos hechas al puño y no al cepillo echaron a perder un par de tablas antes de cuadrar bien los cantos."
+          }
+        ]
+      }
+    }
+  ]
+}

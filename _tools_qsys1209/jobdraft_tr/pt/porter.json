@@ -1,0 +1,1018 @@
+{
+  "job": "porter",
+  "name": "Carregador de Armação",
+  "chapters": [
+    "Carregador de Armação de Beco",
+    "Carregador de Fardos de Feira",
+    "Estivador de Cais",
+    "Carregador de Passo Serrano",
+    "Carregador de Palanquim Nupcial",
+    "Condutor de Cargas de Estalagem",
+    "Carregador de Liteira Nobre",
+    "Carregador de Arroz Fiscal Fluvial",
+    "Capataz de Fretes de Posto Oficial",
+    "Mestre de Fretes das Oito Províncias"
+  ],
+  "templates": [
+    {
+      "id": "pt01",
+      "m": "scene",
+      "title": "Ajustar as Alças de {a}",
+      "ladder": [
+        "uma armação gasta de corda de palha",
+        "uma armação leve de galhos de freixo",
+        "uma armação com cesto de feira",
+        "uma armação de carvalho de armazém do cais",
+        "uma armação de pinho de longa travessia",
+        "uma armação de bordo de mensageiro do posto",
+        "uma armação de bétula de criadagem nobre",
+        "uma armação pesada de carvalho do celeiro fluvial",
+        "uma armação de zelkova de tributo provincial",
+        "uma armação de jujubeira de provisão real"
+      ],
+      "scene": {
+        "setup": "Antes de partir por uma longa estrada, as duas alças de {a} recém-consertada precisam ficar bem ajustadas às costas. Até uma leve inclinação para um lado força a cintura e entorta a carga a cada passo.",
+        "opts": [
+          {
+            "t": "Trançar as alças a olho e pelo tato para ajustar à almofada dorsal e à altura dos ombros",
+            "stat": "cra",
+            "ok": "As alças esquerda e direita abraçaram as costas com firmeza, mantendo cargas pesadas sem balanço.",
+            "ko": "Um nó direito meio frouxo cravou em um ombro, deixando uma dor surda por toda a marcha."
+          },
+          {
+            "t": "Carregar uma pedra pesada antes e caminhar pelo pátio para calcular o centro de gravidade",
+            "stat": "int",
+            "ok": "Achar o ponto exato dividiu o peso igualmente entre a coluna e os quadris de imediato.",
+            "ko": "O equilíbrio do pátio plano mudou na subida, exigindo parada na beira para reatar as alças."
+          },
+          {
+            "t": "Apertar bem as alças sobre os ombros musculosos e conter o desvio apoiando firme no cajado",
+            "stat": "str",
+            "ok": "A força firme das costas uniu armação e tronco como um só até na ladeira mais íngreme.",
+            "ko": "Forçar no braço esfolou a pele nua dos ombros, deixando vergões vermelhos ao anoitecer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt02",
+      "m": "scene",
+      "title": "Levar {a} por Passo Montanhoso Íngreme",
+      "ladder": [
+        "um saco de cevada da vila baixa",
+        "dois sacos de trigo-sarraceno serrano",
+        "três mal de painço do moinho da vila",
+        "dois fardos de sal grosso da estalagem fluvial",
+        "dois sacos de arroz novo da planície sul",
+        "três fardos de sal marinho do armazém costeiro",
+        "quatro mal de arroz integral da intendência militar",
+        "três sacos de arroz fiscal da repartição de tributos",
+        "quatro sacos de rações da guarnição do norte",
+        "cinco mal de arroz de tributo da cozinha real"
+      ],
+      "scene": {
+        "setup": "Encostas sinuosas se erguem adiante, e é preciso levar {a} em segurança ao outro lado antes do pôr do sol. Subidas implacáveis apertam o fôlego na garganta, tornando o ritmo constante essencial.",
+        "opts": [
+          {
+            "t": "Firmar bem pernas e cintura, subindo com passadas curtas e bem plantadas",
+            "stat": "str",
+            "ok": "Panturrilhas retesadas de força, cada passo pesado venceu o cume sem parar.",
+            "ko": "Gastar força demais no início fez as pernas dobrarem numa pedra a meia encosta."
+          },
+          {
+            "t": "Ziguezaguear na encosta para suavizar a subida e usar o cajado para cadenciar o fôlego",
+            "stat": "tac",
+            "ok": "Cortar a encosta na diagonal poupou os joelhos e manteve ritmo firme até o cume.",
+            "ko": "As curvas sinuosas renderam mais que o previsto, chegando ao destino só ao crepúsculo."
+          },
+          {
+            "t": "Trocar cantigas vigorosas de carregador com os colegas para unir os passos num só compasso",
+            "stat": "cha",
+            "ok": "Os cantos em coro abafaram o cansaço e levaram todo o grupo depressa pelo passo.",
+            "ko": "A falta de fôlego quebrou uma nota aguda no meio do verso, cortando o ritmo entre risos tímidos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt03",
+      "m": "scene",
+      "title": "Levar {a} Frágil Sem Solavancos",
+      "ladder": [
+        "um potinho de molho de soja da olaria",
+        "um atado de tigelas rústicas de taberna",
+        "um jogo de porcelana ritual de escola distrital",
+        "um vaso azul e branco para um solar abastado",
+        "um jarro de porcelana branca para banquete oficial",
+        "um incensário celadon para altar de templo",
+        "um conjunto de vasos rituais para casa principal",
+        "um aparelho de porcelana branca pura de fornos reais",
+        "um par de vasos de ameixeira para comitiva diplomática",
+        "um jarro branco pintado a ouro para o trono"
+      ],
+      "scene": {
+        "setup": "Até um leve toque pode rachar {a} no alto da armação em uma viela estreita de cascalho. Um passo em falso causaria um prejuízo impossível de pagar com o salário de um carregador.",
+        "opts": [
+          {
+            "t": "Preencher cada vão com palha seca e cascas de arroz macias para amortecer choques",
+            "stat": "cra",
+            "ok": "O enchimento firme absorveu cada tremor da estrada, entregando o esmalte sem um único lascado.",
+            "ko": "Pouca palha num canto deixou a porcelana tilintar baixo a cada passo, apertando o peito."
+          },
+          {
+            "t": "Manter os joelhos levemente flexionados e deslizar em passos curtos para nivelar o tronco",
+            "stat": "tac",
+            "ok": "Mover-se suave como quem equilibra uma tigela cheia de água deixou o cliente admirado.",
+            "ko": "Desviar de cascalho solto torceu de leve o tornozelo, dando suor frio para segurar o peso."
+          },
+          {
+            "t": "Conferir a embalagem antes junto ao dono e combinar termos claros para eventuais quebras",
+            "stat": "biz",
+            "ok": "A conferência minuciosa gerou confiança e rendeu moedas extras de cuidado além da paga base.",
+            "ko": "Discutir os termos atrasou a saída, obrigando passos lentos por uma trilha já escura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt04",
+      "m": "scene",
+      "title": "Carregar {a} em Passo Firme e Suave",
+      "ladder": [
+        "um palanquim de bambu de noiva aldeã",
+        "uma liteira nupcial da vila baixa",
+        "uma cadeira de cortina rubra da casa do escrivão",
+        "uma liteira florida bordada de filha de mercador",
+        "um palanquim com guizos da esposa do magistrado",
+        "uma liteira de quatro homens de matrona do clã",
+        "uma cadeira aberta da mãe do vice-ministro",
+        "uma liteira dupla do governador provincial",
+        "uma cadeira de estado de dama de ministro",
+        "um palanquim real laqueado em vermelhão"
+      ],
+      "scene": {
+        "setup": "Erguer nos ombros as varas de {a} em compasso com os carregadores da frente e de trás marca o início de um longo trajeto. Até um pequeno desacerto no passo entre frente e fundo enjoa quem vai dentro.",
+        "opts": [
+          {
+            "t": "Dar passos curtos em contratempo entre frente e trás para anular o balanço vertical",
+            "stat": "tac",
+            "ok": "O trajeto suave como nuvens rendeu gorjeta generosa quando as varas tocaram o chão no portão.",
+            "ko": "Passos embolados numa subida sacudiram forte as cortinas e arrancaram um resmungo de dentro."
+          },
+          {
+            "t": "Avisar pedras e buracos à frente em sinais baixos e nítidos para alertar o de trás cedo",
+            "stat": "spe",
+            "ok": "Sinais discretos e exatos guiaram os passos por cada buraco sem atrair olhares enviesados.",
+            "ko": "Falar alto demais atraiu um olhar ríspido do servente da escolta pedindo silêncio."
+          },
+          {
+            "t": "Manter a coluna bem ereta para nivelar as varas mesmo com as alças mordendo o ombro",
+            "stat": "str",
+            "ok": "Não houve um único desnível nem nas subidas íngremes, rendendo elogios pela resistência férrea.",
+            "ko": "Retesar demais os ombros deixou os antebraços dormentes na chegada, apressando o pouso."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt05",
+      "m": "scene",
+      "title": "Descarregar {a} por Prancha Instável",
+      "ladder": [
+        "sacos de sal de pequeno esquife fluvial",
+        "fardos de peixe seco de barco pesqueiro",
+        "atados de cerâmica de barcaça afluente",
+        "rolos de algodão de cargueiro do rio Nam",
+        "potes de conserva da balsa de Mapo no Han",
+        "sacos de arroz com casca de barco fiscal do Yeongsan",
+        "fardos de papel de amoreira de barco do rio Geum",
+        "arcas de ferro-gusa militar de navio de Ganghwa",
+        "grãos fiscais do sul de grande navio de Gyeonggang",
+        "cargas raras ultramarinas de junco do rio Yeseong"
+      ],
+      "scene": {
+        "setup": "Uma única prancha estreita liga a amurada oscilante à margem lamacenta para trazer {a} à terra firme. A madeira molhada sob os pés brilha escorregadia e verga forte a cada carga.",
+        "opts": [
+          {
+            "t": "Acertar o passo no impulso para cima da prancha flexível e saltar leve à margem",
+            "stat": "tac",
+            "ok": "Usar o balanço da prancha como trampolim esvaziou o porão mais rápido que toda a equipe do cais.",
+            "ko": "Pegar o rebote fora de hora jogou o corpo de lado, salvo por pouco ao agarrar a amurada."
+          },
+          {
+            "t": "Espalhar areia grossa de rio e palha picada na prancha molhada para cortar o deslize",
+            "stat": "int",
+            "ok": "A areia nova deu firmeza aos pés, deixando todos cruzarem a madeira molhada sem tropeços.",
+            "ko": "A areia saiu depressa sob as sandálias, exigindo novos punhados no meio da descarga."
+          },
+          {
+            "t": "Trocar varetas de bambu com precisão entre barqueiro e escrivão para fechar a contagem",
+            "stat": "biz",
+            "ok": "Zero erros na contagem garantiu o pagamento integral em fieiras de cobre ali mesmo no cais.",
+            "ko": "Derrubar uma vareta no rio obrigou a recontar toda a pilha desde o começo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt06",
+      "m": "scene",
+      "title": "Levar {a} aos Aposentos Sem Arranhões",
+      "ladder": [
+        "um cepo de bétula de casa recém-casada",
+        "uma escrivaninha de zelkova de mestre-escola",
+        "uma arca de caqui-negro de quarto abastado",
+        "um baú de roupas com latão de salão do clã",
+        "uma estante de três níveis de sala de escrivão",
+        "um armário com chifre bovino de dama letrada",
+        "uma mesa de sutras de paulônia de ancião",
+        "um guarda-roupa de madrepérola de ministro",
+        "um roupeiro embutido de parente da realeza",
+        "uma cadeira de trono vermelhão da rainha-mãe"
+      ],
+      "scene": {
+        "setup": "Portões internos estreitos e soleiras altas separam {a} do lugar devido lá dentro. Raspar um único canto contra um pilar rende bronca severa na hora.",
+        "opts": [
+          {
+            "t": "Acolchoar bem os quatro cantos com pano de algodão dobrado e almofadas de palha antes de amarrar",
+            "stat": "cra",
+            "ok": "Roçar um batente apertado não riscou um pingo da laca, deixando a senhora radiante.",
+            "ko": "Os nós grossos nos cantos estreitaram mais a passagem, exigindo panos mais finos."
+          },
+          {
+            "t": "Medir antes a largura e as diagonais da porta para planejar o ângulo exato de giro",
+            "stat": "int",
+            "ok": "Um corredor estreito em L passou limpo no primeiro giro, como se medido a esquadro.",
+            "ko": "Não notar uma argola de porta baixa forçou parada brusca no meio do giro para ajustar."
+          },
+          {
+            "t": "Dar avisos claros de altura e direção dos passos ao parceiro da outra ponta",
+            "stat": "spe",
+            "ok": "Levantamento e passos sincronizados ergueram a peça pesada até a varanda alta sem esforço.",
+            "ko": "Trocar esquerda por direita sem querer embaralhou os passos bem diante do limiar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt07",
+      "m": "scene",
+      "title": "Carregando {a} por uma Trilha de Gelo",
+      "ladder": [
+        "sacos de feijão pela ponte de pedra gelada",
+        "blocos de soja fermentada por viela sombria",
+        "sacos de carvão por encosta com geada",
+        "rabanetes de inverno por morro de neve firme",
+        "bandejas de tofu pela rampa gelada da muralha",
+        "caixotes de caqui seco pela crista invernal",
+        "fardos de ervas na subida gélida da estação",
+        "peles de tributo pelo Passo de Gwallyeong ventoso",
+        "fardos de algodão militar pelo gelo de Cheollyeong",
+        "bacalhau fresco real pelo gélido Daegwallyeong"
+      ],
+      "scene": {
+        "setup": "A neve compactada congelou lisa como espelho sob os pés, com {a} pesando no cesto das costas. Um único escorregão no gelo vivo arrisca ossos quebrados e carga destruída.",
+        "opts": [
+          {
+            "t": "Trançar corda de cânhamo áspera e rotim firme nas sandálias de palha como travas de gelo",
+            "stat": "cra",
+            "ok": "A corda trançada mordeu fundo o gelo duro, deixando rampas escorregadias firmes como terra seca.",
+            "ko": "Um nó grosso apertou bem sob a sola, forçando uma pausa mancando para refazer a amarração."
+          },
+          {
+            "t": "Encaixar uma ponta de ferro afiada no cajado para firmar apoio no gelo a cada passo",
+            "stat": "tac",
+            "ok": "Com três pontos de apoio e a ponta de ferro cravada, a descida íngreme no gelo seguiu sem vacilos.",
+            "ko": "O gelo azul duro desviou uma estocada para o lado, quase derrubando você sentado na trilha."
+          },
+          {
+            "t": "Concentrar força nos joelhos e coxas, pressionando a sola inteira firme contra o gelo",
+            "stat": "str",
+            "ok": "O equilíbrio firme das pernas manteve o centro estável, cruzando o trecho gelado sem um deslize.",
+            "ko": "Caminhar com as pernas rígidas pela tensão causou uma cãibra forte na panturrilha na chegada."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt08",
+      "m": "scene",
+      "title": "Erguendo {a} em Varas de Transporte em Equipe",
+      "ladder": [
+        "uma pedra de moinho inferior",
+        "uma bacia de poço em granito novo",
+        "uma estela de apear em granito da academia",
+        "uma pedra lateral de escada do templo",
+        "uma laje de viga de pilar de ponte",
+        "uma rocha ornamental de jardim nobre",
+        "uma base de tartaruga em pedra de monumento",
+        "um bloco de ameia para muralha de fortaleza",
+        "uma pedra de fundação do santuário real",
+        "uma enorme laje cerimonial para tumba real"
+      ],
+      "scene": {
+        "setup": "Impossível de mover sozinho, levar {a} exige varas grossas de carvalho e cordas sobre vários ombros firmes. Se um só carregador falhar, o peso esmagador recai sobre todos os outros.",
+        "opts": [
+          {
+            "t": "Ajustar os nós das cordas para frente e para trás conforme a altura e os ombros de cada um",
+            "stat": "int",
+            "ok": "Mesmo com alturas diferentes, o peso se dividiu por igual, deixando a equipe partir com fluidez.",
+            "ko": "Deixar a alça dianteira curta demais jogou peso extra nos ombros da frente na subida."
+          },
+          {
+            "t": "Puxar um canto de trabalho vigoroso para alinhar o erguer e os passos em um só fôlego",
+            "stat": "cha",
+            "ok": "O ritmo vibrante animou a equipe, tirando a pedra imensa do chão em um único impulso limpo.",
+            "ko": "Marcar o ritmo meio passo adiantado fez os carregadores de trás tropeçarem ao buscar firmeza."
+          },
+          {
+            "t": "Encaixar o ombro bem sob o ponto central mais pesado e cerrar os dentes para suster a carga",
+            "stat": "str",
+            "ok": "Firmar o centro como rocha estabilizou a fila vacilante e devolveu o passo firme na hora.",
+            "ko": "Assumir peso demais no centro deixou o ombro inchado e vermelho, pedindo compressas frias."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt09",
+      "m": "scene",
+      "title": "Protegendo {a} da Chuva Repentina",
+      "ladder": [
+        "dois rolos de tecido de algodão da feira",
+        "fardos de raiz de angélica seca de botica",
+        "pilhas de papel hanji para alunos da aldeia",
+        "trouxas de seda nupcial para boda nobre",
+        "cem rolos de papel da oficina do condado",
+        "sacos de salitre para o escritório de pólvora",
+        "resmas de papel branco para a imprensa real",
+        "baús de rami fino para o ministério fiscal",
+        "estojos de rascunhos para o arquivo histórico",
+        "caixas de cartas reais em seda para embaixada"
+      ],
+      "scene": {
+        "setup": "Nuvens negras se rompem sobre a planície vazia, açoitando com chuva pesada {a} às suas costas. Não há um único beiral ou telhado à vista na estrada.",
+        "opts": [
+          {
+            "t": "Sobrepor papel oleado com perila e capas de junco bem presos, abrindo vincos de escoamento",
+            "stat": "cra",
+            "ok": "As gotas escorreram em pérolas pelo papel oleado, mantendo os pacotes internos bem secos.",
+            "ko": "A água infiltrou por uma dobra inferior, deixando úmidas as bordas do envoltório externo."
+          },
+          {
+            "t": "Examinar o terreno rápido e correr para sob uma rocha abrigada ou árvore antiga fechada",
+            "stat": "int",
+            "ok": "Achar logo uma fenda na rocha protegida do vento manteve a carga seca até o temporal passar.",
+            "ko": "Os galhos folhosos deixaram cair pingos grossos pela copa, encharcando a roupa ao cobrir a carga."
+          },
+          {
+            "t": "Tirar o casaco de cima como proteção extra e acelerar o passo até o beiral da taverna à frente",
+            "stat": "str",
+            "ok": "Encharcado da cabeça aos pés como rato afogado, chegar com a carga seca rendeu muitos elogios.",
+            "ko": "Correr por sulcos lamacentos respingou barro marrom bem alto na lona externa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt10",
+      "m": "scene",
+      "title": "Cruzando Corredeiras Bravas com {a}",
+      "ladder": [
+        "um pote de pasta de soja para cabana isolada",
+        "sacos de batata-semente para roças da serra",
+        "pacotes de infusão de uma clínica ribeirinha",
+        "blocos de fermento para taverna do vau",
+        "cevada de socorro para aldeia alagada",
+        "malotes de correio além da ponte levada",
+        "baús oficiais no vau do rio Seomjin",
+        "grãos de socorro pelas corredeiras do Han Sul",
+        "caixotes de pontas de flecha para o rio Imjin",
+        "barris de pólvora sinalizadora da fronteira Yalu"
+      ],
+      "scene": {
+        "setup": "A correnteza cheia cobre as pedras até a coxa enquanto você atravessa a pé até a outra margem com {a}. Seixos lisos rolam sob os pés contra a força violenta da água.",
+        "opts": [
+          {
+            "t": "Sondar o fundo do rio com um bastão longo e avançar na diagonal contra a correnteza",
+            "stat": "tac",
+            "ok": "Contornar os poços fundos por bancos de cascalho firme levou a carga em segurança.",
+            "ko": "Pisar numa pedra chata com musgo fez os joelhos cederem num susto de gelar o peito."
+          },
+          {
+            "t": "Erguer o cesto bem alto nos ombros e cruzar firme com pernas sólidas feito pilares",
+            "stat": "str",
+            "ok": "A água agitada bateu na cintura em vão, e passadas largas venceram o vau sem molhar nada.",
+            "ko": "Enfrentar a água pesada de frente esgotou o fôlego, deixando você ofegante na margem."
+          },
+          {
+            "t": "Amarrar uma corda grossa de cânhamo entre as margens e passar a carga de mão em mão",
+            "stat": "cha",
+            "ok": "Mãos firmes passaram a carga com calma pela corda, vencendo as corredeiras sem aperto.",
+            "ko": "O rugido da água abafou os avisos, desencontrando os puxões na corda e atrasando tudo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt11",
+      "m": "scene",
+      "title": "Escoltando {a} com Tochas de Pinho no Passo Escuro",
+      "ladder": [
+        "sobras de fardos de mascates após a feira",
+        "uma caixa de presentes de boda noturna",
+        "pacotes de ginseng seco para botica local",
+        "fardos de seda noturnos para estalagem",
+        "baús de barras de prata pura de vila mineira",
+        "malotes noturnos urgentes da sede provincial",
+        "fieiras de moedas para o ministério do tesouro",
+        "caixotes noturnos de armas para guarnição",
+        "arcas seladas de tesouro do cofre secreto",
+        "estojos de anais reais para arquivo serrano"
+      ],
+      "scene": {
+        "setup": "As nuvens engolem até o luar no passo, enquanto a entrega urgente de {a} precisa chegar antes do amanhecer. Feras farfalham no mato e os degraus de pedra somem sob os pés.",
+        "opts": [
+          {
+            "t": "Distribuir tochas de nó de pinho à frente e atrás, batendo os cajados para manter a fila",
+            "stat": "tac",
+            "ok": "As batidas secas de madeira guiaram cada passo como faróis, cruzando o passo sem ninguém ficar para trás.",
+            "ko": "Uma rajada na crista apagou a tocha da frente, parando a fila brevemente para reacender o fogo."
+          },
+          {
+            "t": "Recordar de memória as curvas e pedras marcantes vistas de dia para guiar na frente",
+            "stat": "int",
+            "ok": "Mesmo no breu total, a pisada segura desviou dos buracos e levou todos direto para o outro lado.",
+            "ko": "Duas bifurcações idênticas causaram hesitação até os dedos acharem um marco entalhado."
+          },
+          {
+            "t": "Trocar piadas animadas e palavras firmes para espantar o medo noturno dos carregadores",
+            "stat": "cha",
+            "ok": "Com os ombros soltos e ânimo renovado, a carga chegou pontualmente ao clarear do dia.",
+            "ko": "Acalmar o carregador mais jovem assustado por uma coruja atrasou a marcha da fila."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt12",
+      "m": "scene",
+      "title": "Trançando {a} para Evitar Feridas nas Costas",
+      "ladder": [
+        "uma almofada de palha de arroz seca ao sol",
+        "um coxim macio de folhas de taboa",
+        "um encosto trançado duplo de junco",
+        "uma esteira de palha remendada em cânhamo",
+        "um apoio acolchoado de algodão com retalhos de rami",
+        "um estofado acolchoado com casca de trigo-sarraceno",
+        "um protetor grosso de pano recheado de algodão cru",
+        "um suporte dorsal macio revestido de couro de cervo",
+        "um apoio arejado de tiras de bambu e palha dupla",
+        "um apoio dorsal em seda acolchoada de capataz"
+      ],
+      "scene": {
+        "setup": "As cargas pesadas assaram e esquentaram a coluna, exigindo {a} recém-feito preso sob a armação. Suor preso ou nós duros vão ferir a pele e fazer perder dias de ganho.",
+        "opts": [
+          {
+            "t": "Pentear as fibras de palha sem nós duros e trançar um sulco oco ao longo da coluna",
+            "stat": "cra",
+            "ok": "Livrar a espinha e amparar os músculos laterais manteve cada passo firme até na estrada longa.",
+            "ko": "O sulco central raso apertou as vértebras sob o peso, trazendo a rigidez de volta."
+          },
+          {
+            "t": "Deixar canais de ar abertos para secar o suor rápido e costurar pano velho fervido na frente",
+            "stat": "int",
+            "ok": "As aberturas arejadas evitaram brotoejas mesmo sob o sol escaldante do meio-dia.",
+            "ko": "Frestas largas demais afinaram o enchimento, pedindo outra camada trançada de palha."
+          },
+          {
+            "t": "Pedir com respeito aos carregadores veteranos truques de trança que não cedem ao peso",
+            "stat": "cha",
+            "ok": "Um velho capataz mostrou de perto o trançado em corrente firme, passando um ofício para a vida.",
+            "ko": "Cada veterano defendia uma trama distinta, enrolando os testes até passar do meio-dia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt13",
+      "m": "scene",
+      "title": "Desviando de Deslizamento para Entregar {a}",
+      "ladder": [
+        "cargas de peixe salgado para feira serrana",
+        "sacos de ferramentas de ferro para aldeia mineira",
+        "sacos de arroz de oferenda para templo serrano",
+        "sacos de sal destinados a um condado remoto",
+        "potes de molho de soja para guarnição da serra",
+        "painço de socorro urgente do posto do condado",
+        "caixotes de arreios de muda para o posto",
+        "caixas de ginseng silvestre para tributo",
+        "arcas de balas de chumbo para forte da fronteira",
+        "víveres da mesa real para o paço provisório"
+      ],
+      "scene": {
+        "setup": "Chuvas fortes cobriram a estrada de lama e pedras, mas {a} precisa chegar no prazo. Dar a volta tomaria dias, restando apenas uma trilha íngreme de caçadores pela encosta.",
+        "opts": [
+          {
+            "t": "Ler sulcos d'água e o perfil da crista para achar uma trilha branda própria para carga",
+            "stat": "int",
+            "ok": "Seguir rastros de cervos pela crista firme contornou o desabamento quase tão rápido quanto a estrada.",
+            "ko": "Descer uma ravina levou a um paredão sem saída, obrigando uma escalada dura de volta ao cume."
+          },
+          {
+            "t": "Abrir os cipós densos com o cajado e calçar pedras de apoio para cortar caminho reto",
+            "stat": "tac",
+            "ok": "Apoios firmes abertos no mato fechado guiaram toda a fila de trás em segurança.",
+            "ko": "Espinhos rasgaram mangas e canelas, deixando o passo manco e ardido até o fim."
+          },
+          {
+            "t": "Reunir-se com o mensageiro do dono para negociar extra de risco pelo desvio e prazo justo",
+            "stat": "biz",
+            "ok": "Argumentos claros garantiram moedas extras pelo risco e boa folga na entrega.",
+            "ko": "A recusa firme em adiar o prazo obrigou a subir sem pausa, encharcado de suor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt14",
+      "m": "scene",
+      "title": "Atravessar Ponte de Ramos Bamba Carregando {a}",
+      "ladder": [
+        "uma trouxa de roupas de lavadeira do riacho",
+        "cestos de sementes para uma choupana do outro lado",
+        "sacos de farinha de trigo-sarraceno para a aldeia",
+        "fardos de potes de mel vindos de um vale fundo",
+        "cântaros de vinho de arroz para a taberna do rio",
+        "amarrados de telhas para reformar um templo serrano",
+        "rolos de cânhamo fiscal para o armazém da comarca",
+        "arcas de ferraduras para abastecer um posto",
+        "uma placa entalhada para o pavilhão da vila",
+        "utensílios reais para o paço das termas"
+      ],
+      "scene": {
+        "setup": "Trançada de galhos de pinho e varas sem corrimão, a ponte estreita balança a cada passo com {a} no alto das costas. Corredeiras verde-escuras fervem logo abaixo.",
+        "opts": [
+          {
+            "t": "Desviar o olhar da correnteza e fixar a estaca oposta com passos regulares",
+            "stat": "tac",
+            "ok": "Sem vertigem alguma, as botas firmes pisaram o centro dos troncos até a outra margem.",
+            "ko": "Olhar para os redemoinhos espumantes deu tontura, forçando uma pausa para recobrar o fôlego."
+          },
+          {
+            "t": "Espaçar os carregadores um a um para o balanço não se somar ao longo da ponte",
+            "stat": "int",
+            "ok": "Reduzir o balanço pela metade levou todo o grupo carregado ao outro lado sem sustos.",
+            "ko": "Um mascate apressado pisou cedo demais atrás, fazendo as varas sacudirem forte sob os pés."
+          },
+          {
+            "t": "Dividir na própria armação a carga do novato travado na cabeceira e guiar na frente",
+            "stat": "str",
+            "ok": "Cruzar firme com carga dupla animou o novato a criar coragem e seguir atrás.",
+            "ko": "O peso dobrado fez os apoios da ponte rangerem alto, causando suor frio nas costas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt15",
+      "m": "scene",
+      "title": "Amarrar Firme o Volume de {a} em Cume Ventoso",
+      "ladder": [
+        "uma torre de vinte cestos vazios de bambu",
+        "feixes altos de capim seco para colmo",
+        "rolos de esteiras de junco trançado da feira",
+        "pilhas de bandejas de bambu para bicho-da-seda",
+        "dois grandes potes de arroz da olaria",
+        "telas e tábuas de secar da oficina de papel",
+        "fardos de algas secas da vila costeira",
+        "um grande toldo de lona para o banquete oficial",
+        "panos de vela de junco trançado para a armada",
+        "estandartes de seda pintada para comitiva real"
+      ],
+      "scene": {
+        "setup": "Preso no alto da armação, o volume de {a} pegou vento contrário forte bem no cume. Tomar uma rajada de frente derrubará carga e carregador para trás como uma vela armada.",
+        "opts": [
+          {
+            "t": "Amarrar deixando frestas oblíquas ao vento e firmar o peso denso bem na base",
+            "stat": "cra",
+            "ok": "Rajadas fortes assobiaram pelas frestas sem abalar um só passo.",
+            "ko": "Um nó superior afrouxou, exigindo novo aperto abrigado atrás de uma rocha."
+          },
+          {
+            "t": "Agachar contra o vento e cruzar de lado como caranguejo pela sela exposta",
+            "stat": "tac",
+            "ok": "Reduzir o perfil ao vento venceu o passo enquanto outros cargueiros esperavam abaixo.",
+            "ko": "Uma rajada lateral súbita obrigou a fincar o cajado com as duas mãos para não escorregar."
+          },
+          {
+            "t": "Observar nuvens no vale e pinheiros ao vento para partir na calmaria entre rajadas",
+            "stat": "int",
+            "ok": "Acertar a pausa da brisa venceu o cume ventoso sem forçar um músculo.",
+            "ko": "Esperar as rajadas teimosas até tarde obrigou a marchar depressa depois."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt16",
+      "m": "scene",
+      "title": "Manobrar Carga Longa de {a} por Galerias de Pedra Estreitas",
+      "ladder": [
+        "tábuas longas de pinho para varanda de choupana",
+        "um estojo alto de vara de bambu para sala de aula",
+        "uma viga de carvalho para o sineiro do templo",
+        "madeira de caibro para reparo de um pavilhão",
+        "armação de biombo de seis folhas para salão nobre",
+        "tampo longo de mesa ritual para santuário confuciano",
+        "viga de reforço para o salão da prefeitura local",
+        "biombo de paisagem de oito folhas para altar do clã",
+        "moldura longa de placa para o Salão Sungkyunkwan",
+        "armação de biombo real dos cinco picos para o paço"
+      ],
+      "scene": {
+        "setup": "Muito mais alta que um homem, a carga de {a} deve descer escadas de pedra tortas sob beirais baixos em dupla. Girar olhando só à frente fará a ponta traseira bater em pilares ou telhas.",
+        "opts": [
+          {
+            "t": "Medir na mente altura e largura da curva para baixar a frente e erguer a ponta atrás",
+            "stat": "int",
+            "ok": "Passar entre beirais e gradis como fio em agulha venceu a curva sem um arranhão.",
+            "ko": "Não notar uma lanterna suspensa obrigou a parar de súbito e desenganchá-la antes."
+          },
+          {
+            "t": "Guiar quem vai de costas à frente com contagem seca de degraus e sinais de vão",
+            "stat": "spe",
+            "ok": "Descer às cegas como com olhos na nuca fez a curva girar suave como seda.",
+            "ko": "Errar a conta de um degrau final quase fez o dianteiro pisar no vazio."
+          },
+          {
+            "t": "Enrolar almofadas grossas de junco nas pontas e no meio contra raspões em paredes",
+            "stat": "cra",
+            "ok": "Roçar uma quina estreita de pedra não deixou marca graças aos protetores trançados.",
+            "ko": "O envoltório grosso enroscou no balaústre, exigindo recuar um passo para realinhar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt17",
+      "m": "scene",
+      "title": "Apoiar {a} de Pé para Tomar Fôlego à Sombra do Meio-Dia",
+      "ladder": [
+        "cestos de cevada e arroz para a roça",
+        "três panelas de barro empilhadas para vapor",
+        "feixes de relhas e enxadas da ferraria",
+        "fardos de peças de pano para o mercador",
+        "résteas de arenque seco do cais costeiro",
+        "sacos de peônia e alcaçuz da feira de ervas",
+        "caixas de lingotes de ferro da mina serrana",
+        "arcas de registros familiares da comarca",
+        "feixes de hastes de flecha para a guarnição",
+        "estojos lacrados de chifre de cervo para a corte"
+      ],
+      "scene": {
+        "setup": "O sol escaldante de verão deixa o fôlego curto sob {a}, pedindo parada sob a árvore do cume. Arrear a armação pesada no chão dobra o esforço das costas ao erguer de novo.",
+        "opts": [
+          {
+            "t": "Calçar o cajado bifurcado em tripé sob a base da armação para aliviar os ombros de pé",
+            "stat": "tac",
+            "ok": "Os ombros ficaram leves sem soltar as alças, devolvendo logo o vigor.",
+            "ko": "A terra fofa afundou a ponta do cajado, forçando um golpe rápido de ombro para não tombar."
+          },
+          {
+            "t": "Dividir água fresca da fonte à sombra com viajantes e sondar o estado da estrada adiante",
+            "stat": "cha",
+            "ok": "Um mascate descendo confirmou que a ponte do riacho adiante fora recém-consertada.",
+            "ko": "A conversa animada esticou demais a pausa à sombra, apressando a descida da tarde."
+          },
+          {
+            "t": "Medir a sombra do sol e a distância restante para racionar goles e pausas",
+            "stat": "int",
+            "ok": "Molhar a garganta sem encher a barriga garantiu marcha firme pelas cristas restantes.",
+            "ko": "Engolir água fria com avidez deixou o estômago pesado chacoalhando a cada passo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt18",
+      "m": "scene",
+      "title": "Empilhar {a} por Camadas sem Esmagar a Base",
+      "ladder": [
+        "sacas de casca de arroz no moinho da aldeia",
+        "caixas de blocos de soja no paiol da taberna",
+        "sacos de pimenta seca no depósito da estalagem",
+        "pilhas de fardos de sal no galpão do porto",
+        "arcas de caqui seco na despensa do templo",
+        "sacas de painço reserva no celeiro da comarca",
+        "fardos de arroz fiscal no entreposto fluvial",
+        "fardos de algodão no anexo do erário de tributo",
+        "caixotes de armadura de ferro no arsenal militar",
+        "arcas de tributo real no tesouro do palácio"
+      ],
+      "scene": {
+        "setup": "O frete de {a} só termina após empilhar tudo alto no depósito. Empilhar sem cuidado estoura as sacas de baixo ou derruba colunas inteiras.",
+        "opts": [
+          {
+            "t": "Cruzar os fardos densos em grade na base e recuar de leve as camadas superiores para dentro",
+            "stat": "cra",
+            "ok": "Camadas travadas e retas ficaram firmes como muralha, rendendo aprovação do armazenista.",
+            "ko": "Uma fileira estufada no meio obrigou a descer três camadas para aprumar a pilha."
+          },
+          {
+            "t": "Separar o que sai cedo perto da porta antes do estoque fundo, deixando um corredor livre",
+            "stat": "int",
+            "ok": "Corredores bem pensados agradaram tanto o estalajadeiro que ele já prometeu o próximo frete.",
+            "ko": "Encher demais os cantos estreitou a passagem, exigindo entrar de lado com a última carga."
+          },
+          {
+            "t": "Erguer fardos pesados acima da cabeça com as duas mãos em ritmo firme para fechar o topo",
+            "stat": "str",
+            "ok": "Impulsionar as cargas ao parceiro na escada concluiu o empilhamento bem antes do anoitecer.",
+            "ko": "Sem força nos braços na última caixa do topo, foi preciso ajuda ao lado para encaixá-la."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt19",
+      "m": "scene",
+      "title": "Conferir Guias para Entregar {a} sem Faltas",
+      "ladder": [
+        "trouxas de cânhamo consignadas das bancas locais",
+        "potes de peixe salgado confiados pela pousada",
+        "estojos de cartas da casa do escrivão local",
+        "arcas de seda para lojas licenciadas da capital",
+        "fardos de ervas silvestres da feira medicinal",
+        "pacotes lacrados de ofícios vindos de um posto",
+        "sacas lacradas de grãos fiscais no celeiro fluvial",
+        "arcas de produtos provinciais em trânsito oficial",
+        "fardos de ginseng mercantil em Dongnae Waegwan",
+        "bens de tributo da comitiva no portão de Uiju"
+      ],
+      "scene": {
+        "setup": "No posto final e na mesa de entrega, cada item de {a} deve bater peça por peça com as tabuletas de carga. Selos de nó rompidos ou faltas cortam o pagamento e geram pesada indenização.",
+        "opts": [
+          {
+            "t": "Conferir um a um os sinais dos nós anotados na saída com os números das tabuletas",
+            "stat": "biz",
+            "ok": "Contagem exata e selos intactos renderam recibo carimbado de entrega total na hora.",
+            "ko": "Tinta borrada pela chuva numa tabuleta obrigou a puxar as guias internas para conferir."
+          },
+          {
+            "t": "Explicar com clareza e cortesia os atrasos da estrada ao escrivão exigente do posto",
+            "stat": "spe",
+            "ok": "Respostas firmes e corteses renderam um aceno de aprovação e o carimbo de liberação na hora.",
+            "ko": "O tom ríspido irritou o escrivão, rendendo uma inspeção exaustiva até nos fardos do fundo."
+          },
+          {
+            "t": "Alinhe as cargas dos carregadores por ordem de etiqueta antes para cortar atrasos na vistoria",
+            "stat": "int",
+            "ok": "As fileiras organizadas agilizaram a contagem, fechando a quitação e a paga antes do pôr do sol.",
+            "ko": "Um companheiro retardatário chegou tarde, travando a assinatura final do último fardo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt20",
+      "m": "scene",
+      "title": "Dividir Cargas Atoladas para Levar {a} no Cargueiro",
+      "ladder": [
+        "sacos de adubo de um carrinho de arrozal",
+        "sacas de cevada de um jumento atolado na chuva",
+        "fardos de cerâmica de um boi de carga serrano",
+        "sacos de sal de um pônei da rota da balsa",
+        "fardos de algodão de uma carroça à beira do riacho",
+        "feixes de ervas de um cavalo de posta na encosta",
+        "sacos de arroz fiscal de um carroção do porto",
+        "arcas de tributo de uma montaria oficial de posta",
+        "sacas de ração militar de uma carroça atolada",
+        "caixas de insígnias reais de uma carruagem real"
+      ],
+      "scene": {
+        "setup": "A lama funda após a chuva forte engoliu rodas e cascos, forçando a descarga urgente de {a} para os cargueiros. Cada passo afunda até o tornozelo no lamaçal espesso.",
+        "opts": [
+          {
+            "t": "Estenda ramos secos de pinheiro e pedras chatas no lamaçal para abrir apoios firmes",
+            "stat": "int",
+            "ok": "A passagem firme venceu o atoleiro sem problemas, salvando cada carga sem sujar uma barra.",
+            "ko": "Os ramos postos às pressas afundaram sob o peso, causando dois passos em falso na lama."
+          },
+          {
+            "t": "Firme os pés na lama, erga os fardos pesados nos ombros de um só golpe e avance até o chão seco",
+            "stat": "str",
+            "ok": "O esforço de boi aliviou a carroça rápido o bastante para as rodas também saírem do sulco.",
+            "ko": "Ao puxar o pé da lama, uma sandália de palha ficou presa e o trecho final foi descalço."
+          },
+          {
+            "t": "Acalme carreteiros e carregadores nervosos, dividindo as turmas entre desatar e revezar",
+            "stat": "cha",
+            "ok": "O trabalho em equipe deu fim à confusão, salvando cada fardo em terra seca antes de escurecer.",
+            "ko": "Discutir pelos fardos mais leves deixou a voz rouca antes que todos entrassem na linha."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt21",
+      "m": "scene",
+      "title": "Vedar Contra Umidade para Levar {a} em Segurança",
+      "ladder": [
+        "um Clássico dos Mil Caracteres copiado por um mestre",
+        "volumes xilográficos de um erudito do condado",
+        "livros genealógicos antigos de um clã principal",
+        "clássicos raros do arquivo de uma academia",
+        "tratados médicos secretos de um doutor",
+        "registros censitários e cadastros do condado",
+        "livros reais copiados à mão para Gyujanggak",
+        "cartas diplomáticas do Ministério dos Ritos",
+        "clássicos e crônicas coligidos de Hongmungwan",
+        "selos reais e protocolos para o arquivo externo"
+      ],
+      "scene": {
+        "setup": "Desfiladeiros enevoados e margens úmidas aguardam à frente, com {a} às costas sob risco de umidade. Até a névoa fria da serra sem chuva empena folhas finas.",
+        "opts": [
+          {
+            "t": "Envolva duas vezes em papel hanji encerado dentro de caixa de paulownia e sele com resina",
+            "stat": "cra",
+            "ok": "Mesmo cruzando névoa densa do rio, cada folha dentro ficou firme como papel recém-secado.",
+            "ko": "Um canto solto da resina de pinheiro deixou leve umidade amolecer o invólucro externo."
+          },
+          {
+            "t": "Evite as baixadas enevoadas do rio e siga pelas trilhas arejadas e ensolaradas da crista",
+            "stat": "int",
+            "ok": "As cristas secas ao sol afastaram toda a umidade e ainda encurtaram a distância até o destino.",
+            "ko": "Encostas íngremes ao sol puxaram suor forte, exigindo acolchoamento para isolar a carga."
+          },
+          {
+            "t": "Peça ao escrivão que confira os invólucros e selos intactos na hora para evitar contestações",
+            "stat": "spe",
+            "ok": "A entrega impecável impressionou o escrivão, que pediu serviço exclusivo para futuros livros.",
+            "ko": "Um escrivão exigente mandou limpar a poeira da caixa externa antes de romper o selo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt22",
+      "m": "scene",
+      "title": "Firmar Descidas Pedregosas Sob o Peso de {a}",
+      "ladder": [
+        "sacos de batata colhidos em roça na encosta",
+        "jarras de vinho vazias da taberna do cume",
+        "duas pedras lavradas vindas de uma pedreira",
+        "caixas de vasos de latão doadas a um templo",
+        "cestos de raízes serranas de erveiros alpinos",
+        "arcas de sucata de ferro de um forte serrano",
+        "sacos de minério de cobre descidos da mina",
+        "um braseiro de ferro trocado de um farol",
+        "arcas de livros arejados descendo a serra",
+        "blocos de jade branco para túmulos reais"
+      ],
+      "scene": {
+        "setup": "Mais dura nos joelhos que qualquer subida, a descida rochosa faz o peso de {a} empurrar o tronco sem trégua para a frente. Se os passos embalarem, nada evita a queda.",
+        "opts": [
+          {
+            "t": "Incline o tronco um pouco para trás nos calcanhares e finque o cajado à frente como freio",
+            "stat": "tac",
+            "ok": "O equilíbrio recuado conteve o empuxo da descida, garantindo passos calmos no cascalho solto.",
+            "ko": "Pedrinhas soltas deslizaram sob o calcanhar, exigindo todo o peso no cajado para estacar."
+          },
+          {
+            "t": "Absorva o impulso da descida com coxas e joelhos firmes, pisando reto com técnica clássica",
+            "stat": "str",
+            "ok": "A força firme dos joelhos travou o embalo, mantendo a postura intacta até o terreno plano.",
+            "ko": "Os joelhos latejaram ao fim da trilha, pedindo uma boa massagem no banco da taberna."
+          },
+          {
+            "t": "Reamarre a carga bem baixa na prateleira inferior antes para reduzir o torque para a frente",
+            "stat": "cra",
+            "ok": "Baixar o centro de massa até o quadril acabou com os trancos para a frente no trecho íngreme.",
+            "ko": "Baixar demais a carga fez as hastes do cargueiro baterem nas panturrilhas a cada passo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt23",
+      "m": "scene",
+      "title": "Amarrar Firme {a} Antes de uma Longa Jornada",
+      "ladder": [
+        "um baú de vime com miudezas de mascate",
+        "caldeirões de ferro e panelas de mudança",
+        "pilhas de sacos de anchova seca do porto",
+        "um baú nupcial com colcha e caixa de costura",
+        "fardos de couro de uma estalagem para viagem",
+        "a caixa de livros e tinteiros de um candidato",
+        "pacotes de tecido rami de tributo do condado",
+        "arcas de prata para remessa da estação de posta",
+        "caixas de abalone e pepino-do-mar da província",
+        "baús de seda de presente de embaixada de mil li"
+      ],
+      "scene": {
+        "setup": "Com destino a uma longa estrada, é preciso atar firme {a} ao cargueiro com corda grossa de cânhamo. A vibração da marcha afrouxa nós frouxos aos poucos até a carga cair no meio da via.",
+        "opts": [
+          {
+            "t": "Dê laços corrediços tradicionais de carregador travados com uma cavilha de madeira",
+            "stat": "cra",
+            "ok": "Mesmo ao fim de uma estrada de cem li, cada corda seguia tensa como corda de cítara.",
+            "ko": "Torcer demais a cavilha fez uma tala externa do cesto de bambu ranger alto."
+          },
+          {
+            "t": "Apoie os dois pés nas hastes do cargueiro e puxe a corda com toda a força para zerar folgas",
+            "stat": "str",
+            "ok": "Carga e madeira travaram num bloco só, imóveis por mais que os ombros balançassem.",
+            "ko": "Puxar com força total rompeu um fio gasto de palha, exigindo nova amarração."
+          },
+          {
+            "t": "Separe fardos de parada acima da carga final em amarrações independentes em cima e embaixo",
+            "stat": "biz",
+            "ok": "Desatar só os volumes do topo nas paradas poupou as amarrações de baixo de qualquer toque.",
+            "ko": "Trocar a ordem de uma parada obrigou a soltar a rede externa no meio para tirar um fardo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt24",
+      "m": "scene",
+      "title": "Firmar Passo e Equilíbrio para {a}, Ainda Novato",
+      "ladder": [
+        "um jovem mensageiro despenteado do beco",
+        "um rapaz verde recém-chegado à feira",
+        "um ajudante novo no cais da balsa",
+        "um recruta de fora em seu primeiro passo serrano",
+        "um carregador traseiro novato de liteira",
+        "um auxiliar recém-contratado da estrebaria",
+        "um carregador dianteiro novato de liteira nobre",
+        "um estivador estreante do celeiro fluvial",
+        "um jovem carregador de equipe da estação",
+        "um subcapataz recém-nomeado de grande comboio"
+      ],
+      "scene": {
+        "setup": "Com os ombros tensos de pura empolgação, {a} já ofega e cambaleia mal saindo do portão. Sem correção, um mau jeito nas costas vai ferir o recruta e atrasar toda a coluna.",
+        "opts": [
+          {
+            "t": "Mostre a postura de coluna reta e quadril recolhido para os joelhos amortecerem o peso",
+            "stat": "tac",
+            "ok": "O ajuste na postura aliviou os passos na hora, deixando o novato acompanhar a coluna fácil.",
+            "ko": "Músculos travados não acompanhavam o aceno atento, exigindo orientação lado a lado na crista."
+          },
+          {
+            "t": "Conte gafes engraçadas dos primeiros dias de trilha para soltar os ombros tensos com risos",
+            "stat": "cha",
+            "ok": "Os risos baixaram a tensão dos ombros e abriram o fôlego, levando o recruta firme até o fim.",
+            "ko": "O ânimo leve ajudou, embora a falta de prática ainda pedisse ajustes nas alças a cada parada."
+          },
+          {
+            "t": "Regule a altura das alças e o tamanho do cajado ao porte e ao passo do recruta",
+            "stat": "cra",
+            "ok": "O equipamento ajustado iluminou o olhar do novato, que ergueu o cargueiro sem esforço.",
+            "ko": "Cortar o cajado um pouco curto obrigou a trocar de bastão nas descidas mais íngremes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt25",
+      "m": "scene",
+      "title": "Gerir Rotas e Pagamento de {a} como Capataz",
+      "ladder": [
+        "uma equipe de colheita de arroz da vila baixa",
+        "uma coluna conjunta de cargas da feira",
+        "uma turma de descarga de três barcaças",
+        "uma equipe de liteira de dote serra acima",
+        "uma comitiva de mudança longa de casa nobre",
+        "uma fileira da grande caravana da feira de ervas",
+        "um revezamento de cem homens para grãos fiscais",
+        "um comboio provincial de tributos rumo a Hanyang",
+        "uma tropa de suprimentos de mil li à fronteira",
+        "um cortejo real conjunto das oito províncias"
+      ],
+      "scene": {
+        "setup": "Liderar os carregadores reunidos de {a} da partida à entrega final não admite falhas. Qualquer injustiça no ritmo da rota ou na divisão da paga gera murmúrios na fileira.",
+        "opts": [
+          {
+            "t": "Divulgue turnos transparentes de revezamento e diárias justas conforme o peso e o trecho",
+            "stat": "biz",
+            "ok": "A conta justa calou qualquer queixa, unindo passos animados para bater o prazo de entrega.",
+            "ko": "Debater taxas entre fardos leves e volumosos e arcas pesadas exigiu mediação paciente."
+          },
+          {
+            "t": "Mapeie paradas à sombra e pontos de sopa em cada passo e balsa antes de partir para dosar o vigor",
+            "stat": "int",
+            "ok": "Sombra na hora certa e caldo quente aliviaram pernas cansadas, fechando sem nenhum ferido.",
+            "ko": "Outro comboio lotou a taberna escolhida antes, forçando marcha extra até o povoado seguinte."
+          },
+          {
+            "t": "Reúna todos os carregadores antes da partida para firmar pacto de segurança e camaradagem",
+            "stat": "spe",
+            "ok": "A fala firme do capataz reforçou a disciplina, movendo a longa fila como um só corpo.",
+            "ko": "O discurso longo consumiu o frescor da manhã antes de os pés enfim ganharem a estrada."
+          }
+        ]
+      }
+    }
+  ]
+}

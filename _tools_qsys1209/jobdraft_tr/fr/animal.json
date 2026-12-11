@@ -1,0 +1,1018 @@
+{
+  "job": "animal",
+  "name": "Érudit en élevage",
+  "chapters": [
+    "Apprenti fourrageur d'étable",
+    "Gardien de bétail villageois",
+    "Estimateur de bétail du marché",
+    "Instructeur d'élevage du district",
+    "Sélectionneur rural de lignées",
+    "Intendant adjoint des pâturages",
+    "Officier fourrageur de Ganghwa",
+    "Docteur du Bureau royal du bétail",
+    "Savant équin des Écuries royales",
+    "Grand maître d'élevage des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "an01",
+      "m": "scene",
+      "title": "Croisement des lignées équines : {a}",
+      "ladder": [
+        "une petite écurie au pied des monts",
+        "l'écurie des porteurs de l'embarcadère",
+        "l'enclos du relais de poste du bourg",
+        "le haras du commandant de garnison",
+        "les pâturages côtiers de Namyang",
+        "le pré de la garnison de Suwon Hwaseong",
+        "le haras d'État du mont Jingang à Ganghwa",
+        "le haras montagnard de Jeongui à Jeju",
+        "le pâturage royal de Salgoji à Hanyang",
+        "l'enclos des Écuries royales intérieures"
+      ],
+      "scene": {
+        "setup": "Dans {a}, il faut apparier juments et étalons pour la saison à venir. L'ossature et l'endurance des lignées passées exigent un examen attentif pour éviter la consanguinité et élever des poulains robustes.",
+        "opts": [
+          {
+            "t": "Comparer les registres de saillie et lignées maternelles pour unir deux sangs distincts",
+            "stat": "int",
+            "ok": "L'union de reproducteurs aux lignées bien distinctes donna au printemps suivant un poulain robuste aux jambes droites.",
+            "ko": "Une erreur de lecture sur une jument dans le registre usé obligea à refaire tout le plan des saillies."
+          },
+          {
+            "t": "Accoupler un étalon compact au souffle puissant avec une jument à forte ossature",
+            "stat": "tac",
+            "ok": "Héritant des atouts de ses deux parents, une belle lignée réputée pour son endurance et sa charpente vit le jour.",
+            "ko": "Réunir deux bêtes fougueuses dans un même enclos déclencha une pluie de ruades avant que les valets ne les séparent."
+          },
+          {
+            "t": "Convaincre les palefreniers obsédés par la taille de suivre les règles savantes d'élevage",
+            "stat": "cha",
+            "ok": "Une fois la méthode comprise et le calendrier respecté à la lettre, les naissances grimpèrent en flèche.",
+            "ko": "Des valets d'écurie têtus ignorèrent les consignes et laissèrent faire des saillies au hasard dans plusieurs enclos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an02",
+      "m": "scene",
+      "title": "Fourrage des bœufs de trait : {a}",
+      "ladder": [
+        "une chaumière isolée au fond du val",
+        "une ferme de métayer au bord du ru",
+        "l'étable commune du bas du village",
+        "l'étable aux bœufs près du marché",
+        "un grand domaine de la plaine de Pungsan",
+        "les étables collectives de la plaine de Gimje",
+        "la ferme de la garnison du district",
+        "le domaine céréalier du ministère des Finances",
+        "l'enclos bovin du Bureau royal du bétail",
+        "l'étable des bœufs sacrés de l'Autel royal du Labour"
+      ],
+      "scene": {
+        "setup": "Dans {a}, les bœufs de trait à l'aube des labours de printemps ont perdu vigueur et boudent leur auge. La paille de riz sèche ne suffit plus à leur rendre force sans un juste mélange de cosses de soja bouillies et de son.",
+        "opts": [
+          {
+            "t": "Doser paille de riz, cosses bouillies et saumure selon les proportions du traité vétérinaire",
+            "stat": "int",
+            "ok": "La rumination reprit de plus belle et des muscles luisants se formèrent, permettant aux bœufs de tirer de lourdes charrues sans peine.",
+            "ko": "Un excès de fèves ralentit la digestion et obligea à passer au brouet clair jusqu'à ce que leurs ventres se calment."
+          },
+          {
+            "t": "Racler les vieux restes de l'auge, hacher finement la paille et la cuire à la vapeur brûlante",
+            "stat": "cra",
+            "ok": "Attirés par la vapeur appétissante, les bœufs abattus plongèrent leur mufle dans l'auge et la léchèrent à blanc.",
+            "ko": "La paille hachée trop gros et un feu mal réglé brûlèrent le fond du chaudron de fonte."
+          },
+          {
+            "t": "Récupérer à bas prix son de riz et marc de tofu chez les moulins et marchands voisins",
+            "stat": "biz",
+            "ok": "Assurer un fourrage régulier et nourrissant à moindre coût ravit les intendants du domaine.",
+            "ko": "Acheter trop de marc humide par temps doux fit aigrir et gâcher la moitié du lot."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an03",
+      "m": "scene",
+      "title": "Couvaison des poules : {a}",
+      "ladder": [
+        "un nid de paille près de la haie",
+        "le poulailler d'une veuve montagnarde",
+        "la basse-cour arrière de l'auberge",
+        "la volière d'un riche villageois",
+        "un élevage de pondeuses d'Anseong",
+        "le poulailler des tributs de Chungju",
+        "la basse-cour provinciale du Gyeonggi",
+        "le dépôt avicole des Cuisines royales",
+        "la ferme avicole du Trésor royal",
+        "le poulailler des offrandes royales"
+      ],
+      "scene": {
+        "setup": "Les nids sont prêts à éclore pour les poussins de printemps dans {a}, mais l'air frais nocturne menace de refroidir et gâter les couvées. Chaleur régulière et retournement doux s'imposent pour réussir l'éclosion sans effaroucher les poules.",
+        "opts": [
+          {
+            "t": "Mirer chaque œuf à la lampe à huile dans le noir et garder ceux striés de fines veines",
+            "stat": "int",
+            "ok": "Écarter tôt les œufs clairs répartit bien la chaleur et de vifs poussins jaunes éclorent tous ensemble.",
+            "ko": "Trop s'attarder à l'air froid pendant le mirage affaiblit la vie sous les coquilles."
+          },
+          {
+            "t": "Tresser d'épais roseaux secs et de la paille douce autour du nid contre le froid nocturne",
+            "stat": "cra",
+            "ok": "Des nids douillets et secs gardèrent les couveuses sereines et donnèrent une éclosion exemplaire.",
+            "ko": "Tasser trop la paille boucha l'aération et rendit l'intérieur du nid humide."
+          },
+          {
+            "t": "Espacer mangeoires et abreuvoirs pour éviter toute querelle entre couveuses",
+            "stat": "tac",
+            "ok": "Les poules picorèrent tour à tour dans le calme et regagnèrent leur nid sans briser une seule coquille.",
+            "ko": "Placer les mangeoires trop loin laissa les œufs refroidir avant le retour des mères."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an04",
+      "m": "scene",
+      "title": "Capture d'essaim d'abeilles : {a}",
+      "ladder": [
+        "une faille rocheuse derrière la haie",
+        "l'avant-toit d'une cabane de défricheur",
+        "le jardin arrière d'un ermitage",
+        "la hutte d'un herboriste du mont Jiri",
+        "un rucher d'une vallée profonde d'Inje",
+        "le rucher des tributs du Gangwon",
+        "le dépôt public de cire de Yangyang",
+        "le rucher médicinal de la Clinique royale",
+        "le bosquet apicole du Verger royal",
+        "les ruches secrètes de l'Apothicairerie royale"
+      ],
+      "scene": {
+        "setup": "Une nouvelle reine émergeant dans {a}, une grappe sombre d'ouvrières s'accroche à une branche, prête à essaimer. Sans installation rapide dans un tronc creux neuf, toute la colonie s'envolera vers les collines.",
+        "opts": [
+          {
+            "t": "Enduire l'intérieur d'un tronc creux de cire d'abeille parfumée pour y attirer l'essaim",
+            "stat": "cra",
+            "ok": "Les éclaireuses sentirent la cire tiède et guidèrent calmement la grappe dans son nouveau foyer.",
+            "ko": "La suie brûlée empesta la cire fondue et fit rebrousser chemin aux abeilles dès l'entrée."
+          },
+          {
+            "t": "Apaiser la grappe d'une douce fumée d'armoise et recueillir d'abord la reine au filet",
+            "stat": "tac",
+            "ok": "Dès la reine posée dans le panier, des milliers d'ouvrières suivirent en file et emplirent la ruche.",
+            "ko": "Souffler d'épaisses bouffées de fumée dispersa l'essaim partout et fit perdre la moitié de la colonie."
+          },
+          {
+            "t": "Descendre sans à-coups la lourde grappe de la haute branche et la porter à l'ombre fraîche",
+            "stat": "str",
+            "ok": "Des bras fermes abaissèrent le rameau chargé sans heurt, assurant une ruche pleine sans aucune piqûre.",
+            "ko": "Un faux pas secoua la branche et irrita l'essaim, causant de cuisantes piqûres dans la retraite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an05",
+      "m": "scene",
+      "title": "Hivernage des ruches : {a}",
+      "ladder": [
+        "une chaumière en pisé près des pins",
+        "l'arrière-cour d'une charbonnerie",
+        "le coteau ensoleillé d'un ancien à Cheongseokgol",
+        "le rucher collectif montagnard de Danyang",
+        "une ferme apicole des crêtes de Pyeongchang",
+        "le rucher rituel de l'école de Hongcheon",
+        "le poste de miel des tributs du Yeongdong",
+        "le rucher d'altitude du Dispensaire public",
+        "le rucher de cire jaune du Sanctuaire ancestral",
+        "le sanctuaire du miel pur réservé au palais"
+      ],
+      "scene": {
+        "setup": "Des vents du nord mordants balaient {a}, menaçant de geler ou d'affamer les colonies hivernantes. Il faut garder les aérations libres tout en bloquant le givre et en laissant assez de miel jusqu'au printemps.",
+        "opts": [
+          {
+            "t": "Envelopper chaque tronc d'un épais chaume de paille et rétrécir l'entrée contre les mulots",
+            "stat": "cra",
+            "ok": "Une douce chaleur tint bon malgré le blizzard, assurant de vigoureux premiers vols dès le début du printemps.",
+            "ko": "Bourrer la paille trop serré devant l'entrée enferma l'humidité et fit pousser des plaques de moisissure."
+          },
+          {
+            "t": "Soupeser chaque ruche pour jauger les réserves et glisser des galettes de sirop de grain dans les plus légères",
+            "stat": "int",
+            "ok": "Compléter avec précision les rations trop maigres sauva chaque colonie de la famine hivernale.",
+            "ko": "Le sirop trop liquide coula sur les rayons et colla les ailes de plusieurs ouvrières."
+          },
+          {
+            "t": "Aligner les ruches au pied d'un mur de pierre exposé au sud, à l'abri des rafales du val",
+            "stat": "tac",
+            "ok": "Profitant du mur ensoleillé, la consommation hivernale diminua et le couvain printanier s'accéléra.",
+            "ko": "Déplacer les ruches brusquement par un midi doux égara les butineuses, qui gelèrent à l'ancien emplacement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an06",
+      "m": "scene",
+      "title": "Assèchement du sol d'étable : {a}",
+      "ladder": [
+        "une cabane précaire au chemin boueux",
+        "une ferme près du pont de fascines au gué",
+        "l'étable commune du village des Zelkovas",
+        "un élevage de bœufs et chevaux de la plaine de Naju",
+        "un hameau pastoral hors des remparts de Sangju",
+        "le relais provincial des chevaux de poste de Jeonju",
+        "le piquet des chevaux de guerre du camp de Chungcheong",
+        "les écuries de cavalerie du Commandement",
+        "les grandes étables du Bureau royal du bétail",
+        "la grande écurie des Écuries royales extérieures"
+      ],
+      "scene": {
+        "setup": "Une pluie de mousson persistante s'infiltre sous l'avant-toit dans {a}, changeant le sol en bourbier fétide. Sans intervention rapide contre l'humidité, les sabots ramolliront et la peste suivra.",
+        "opts": [
+          {
+            "t": "Pelleter le fumier trempé et creuser une profonde rigole de drainage hors de l'enclos",
+            "stat": "str",
+            "ok": "L'eau stagnante s'écoula d'un trait par le nouveau fossé, révélant une terre ferme et sèche dans les stalles.",
+            "ko": "Une pente mal calculée renvoya les eaux boueuses à flots dans l'étable lors d'une averse."
+          },
+          {
+            "t": "Épandre uniformément cendre de foyer sèche et chaux vive pour chasser humidité et puanteur",
+            "stat": "int",
+            "ok": "Humidité et larves disparurent d'un coup, prévenant le piétin et offrant un repos serein aux bêtes.",
+            "ko": "La chaux vive amassée en tas brûla les soles sensibles jusqu'à ce qu'on recouvre en hâte de paille fraîche."
+          },
+          {
+            "t": "Mobiliser les valets las pour rouler les nattes de roseau, aérer et épandre des balles de riz sèches",
+            "stat": "cha",
+            "ok": "Des valets bien coordonnés ont changé la litière à temps, passant la saison des pluies sans aucune bête malade.",
+            "ko": "Les nattes laissées roulées sous une bourrasque nocturne ont de nouveau trempé les stalles extérieures."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an07",
+      "m": "scene",
+      "title": "Isolement de peste bovine suspecte : {a}",
+      "ladder": [
+        "un hameau sur brûlis par-delà le col",
+        "le village du puits au carrefour",
+        "un village-relais de colporteurs",
+        "le parc à bestiaux du bac de Yeoju",
+        "le foirail du grand marché de Pyeongtaek",
+        "un village pastoral du Hwanghae",
+        "les enclos de quarantaine frontaliers d'Uiju",
+        "les pâturages d'État du Gyeonggi oriental",
+        "le poste de quarantaine externe des Cinq Districts",
+        "le bureau central de quarantaine des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Lieu touché : {a}. On y a repéré un bœuf bavant aux yeux injectés de sang qui refuse de manger. Si cette terrible épizootie s'étend, les fermes voisines s'effondreront sans isolement immédiat du cheptel sain.",
+        "opts": [
+          {
+            "t": "Déplacer aussitôt la bête malade dans une hutte isolée sous le vent et séparer auges et rigoles d'eau",
+            "stat": "tac",
+            "ok": "L'isolement fulgurant a stoppé net le mal, épargnant jusqu'à la dernière bête du troupeau.",
+            "ko": "Monter la hutte d'isolement en amont a déclenché une course folle pour barrer le ruisseau en aval."
+          },
+          {
+            "t": "Fumiger les enclos dedans et dehors à l'acore et à l'armoise selon les traités vétérinaires royaux",
+            "stat": "int",
+            "ok": "La fumée âcre des herbes a purgé chaque recoin, tandis que la fièvre du bœuf isolé retombait.",
+            "ko": "Un mélange hâtif d'herbes a empli l'étable d'une suie suffocante qui a fait tousser même le bétail sain."
+          },
+          {
+            "t": "Apaiser les propriétaires tentés de cacher leurs bêtes en expliquant la contagion et les chances de survie",
+            "stat": "spe",
+            "ok": "Les éleveurs ont cessé tout convoi et gardé les portes, sauvant tout le canton de la ruine.",
+            "ko": "Un paysan affolé a emmené son bœuf vers le village voisin à la nuit tombée, imposant une poursuite épuisante."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an08",
+      "m": "scene",
+      "title": "Réguler la chaleur de la magnanerie : {a}",
+      "ladder": [
+        "une chaumière en terre près des mûriers",
+        "la chambre de tissage d'une voisine",
+        "une ferme séricicole du bourg de Cheongju",
+        "la magnanerie commune sur la berge à Yeongcheon",
+        "l'atelier d'apprentissage séricicole de Miryang",
+        "la maison séricicole préfectorale d'Andong",
+        "le centre séricicole provincial du Gyeongsang",
+        "la Magnanerie d'État Est de Hanyang",
+        "la Magnanerie du Tribut Royal Ouest",
+        "le Pavillon séricicole de la Reine à Changdeokgung"
+      ],
+      "scene": {
+        "setup": "Dans {a}, les feuilles de mûrier trempées de rosée et l'air nocturne glacial ont fait se blottir les jeunes vers à soie loin de leur pitance. Sans dompter vite froid et humidité, la flacherie ravagera les claies.",
+        "opts": [
+          {
+            "t": "Placer aux quatre coins des braseros de charbon blanc sans fumée selon les manuels de sériciculture",
+            "stat": "int",
+            "ok": "Une chaleur douce et égale a empli la pièce, ravivant le crissement vif des vers dévorant les feuilles.",
+            "ko": "Du charbon mal cuit a dégagé des fumées âcres, obligeant à ouvrir les volets d'urgence pour aérer."
+          },
+          {
+            "t": "Essuyer la rosée de chaque feuille avec un linge de coton propre avant de la hacher sur les claies",
+            "stat": "cra",
+            "ok": "Nourris de feuilles tendres et sèches, les vers ont mué à taille égale sans trace de maladie.",
+            "ko": "Un essuyage trop lent a laissé flétrir les feuilles des étages hauts, imposant une nouvelle cueillette."
+          },
+          {
+            "t": "Relayer par quarts les magnaniers épuisés et poster des guetteurs dédiés aux braseros",
+            "stat": "cha",
+            "ok": "Des veilleurs aux yeux vifs ont gardé les braises constantes malgré le froid mordant de l'aube.",
+            "ko": "Une relève ratée a laissé un brasero s'éteindre avant l'aube, freinant les claies de ce mur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an09",
+      "m": "scene",
+      "title": "Pose des bruyères à cocons : {a}",
+      "ladder": [
+        "une cabane de coteau près des mûriers",
+        "une chambre sur cour de la ruelle en pierre",
+        "une maisonnée de tisserands de soie à Namwon",
+        "une guilde séricicole hors les murs de Jinju",
+        "le village soyeux de Hamchang à Sangju",
+        "le relais du tribut soyeux du Jeolla",
+        "le dépôt d'État de soie grège à Pyongyang",
+        "la filature royale du Bureau des Atours",
+        "le Pavillon des rites séricicoles royaux",
+        "l'Institut de soie des habits rituels royaux"
+      ],
+      "scene": {
+        "setup": "Dans {a}, les vers mûrs passés leur dernière mue luisent, translucides, levant la tête pour filer. Sans claies de branchages posées à temps, ils s'emmêleront par deux en cocons doubles inutilisables.",
+        "opts": [
+          {
+            "t": "Tresser des cadres aérés de rameaux de pin secs et de paille d'orge bien espacés",
+            "stat": "cra",
+            "ok": "Des cocons simples blancs et rebondis ont garni chaque niche, promettant une soie de premier choix.",
+            "ko": "Des brindilles trop serrées ont fait s'emmêler les fils voisins, donnant trop de cocons doubles."
+          },
+          {
+            "t": "Marquer tôt les cocons fermes à taille fine pour garder les papillons reproducteurs du printemps",
+            "stat": "int",
+            "ok": "Mâles et femelles de belle lignée ont éclos en nombre égal, assurant la graine de la prochaine saison.",
+            "ko": "Trier à la seule forme a fait éclore mâles et femelles en décalage pour l'accouplement."
+          },
+          {
+            "t": "Baisser les volets de papier pour obtenir une ombre égale et éviter que les vers s'attroupent au soleil",
+            "stat": "tac",
+            "ok": "Dans cette pénombre calme, les vers se sont répartis sur les cadres et ont filé des cocons immaculés.",
+            "ko": "Un rai de jour par une fente a attiré les vers dans un coin, faisant ployer lourdement ces rameaux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an10",
+      "m": "scene",
+      "title": "Sevrage des porcelets : {a}",
+      "ladder": [
+        "une hutte semi-enterrée sur le coteau",
+        "la maisonnette en bas du moulin à eau",
+        "une porcherie de ruelle au marché de Gokseong",
+        "l'étable à porcs du bourg aux bambous à Damyang",
+        "un élevage de verrats dans la plaine de Haenam",
+        "l'enclos des porcs noirs intra-muros de Jeju",
+        "la porcherie du domaine de garnison à Suwon",
+        "le dépôt de porc rituel des Cuisines Royales",
+        "la ferme royale des porcs noirs sacrificiels",
+        "le sanctuaire porcin des offrandes du Grand Rite"
+      ],
+      "scene": {
+        "setup": "Dans {a}, les porcelets tout juste sevrés réclament leur mère en dépérissant de diarrhée. Une pâtée crue ruinerait leurs boyaux fragiles : il leur faut vite une bouillie tiède digeste et une litière sèche.",
+        "opts": [
+          {
+            "t": "Mijoter farine d'orge grillée et marc de soja en bouillie tiède servie en petites rations fréquentes",
+            "stat": "int",
+            "ok": "La diarrhée a cessé net et les porcelets se sont remplumés, élevant toute la portée sans aucune perte.",
+            "ko": "Verser trop de bouillie d'un coup a laissé les restes refroidir et aigrir, prolongeant les coliques."
+          },
+          {
+            "t": "Décaper la terre humide et étaler balles de riz sèches et feuilles mortes contre le froid du sol",
+            "stat": "str",
+            "ok": "Blottie dans l'épaisse litière de balles, la portée a dormi au chaud et vite repris vigueur.",
+            "ko": "Mêler des feuilles à peine sèches a rendu le sol moite avant l'aube, obligeant à tout refaire."
+          },
+          {
+            "t": "Acheter à bas prix de la drêche tiède d'auberge pour ouvrir l'appétit et réduire le coût du grain",
+            "stat": "biz",
+            "ok": "Le doux parfum a provoqué une ruée à l'auge tout en divisant par deux la dépense en grain.",
+            "ko": "Oublier de rincer les lies trop fortes a fait tituber les porcelets étourdis dans l'enclos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an11",
+      "m": "scene",
+      "title": "Soin des toisons de moutons : {a}",
+      "ladder": [
+        "une ferme herbagère à flanc de colline",
+        "la cabane des bergers au col de Bakseok",
+        "le domaine pastoral des prés de Cheorwon",
+        "une bergerie montagnarde de laine à Hoeyang",
+        "un élevage ovin sous contrat de marchands à Gaeseong",
+        "la station ovine du nord en province de Hamgyeong",
+        "la bergerie reproductrice frontalière de Gyeongwon",
+        "le pâturage de laine à feutre du Bureau des Atours",
+        "la bergerie de cour du Cheptel Royal",
+        "le domaine lainier royal des Écuries de la Couronne"
+      ],
+      "scene": {
+        "setup": "Dans {a}, lampourdes et boue sèche feutrent le dos du troupeau tandis que les acariens pullulent. Avant la tonte du printemps, il faut démêler la laine et chasser les parasites avec soin.",
+        "opts": [
+          {
+            "t": "Ôter les glouterons au large peigne de bambou et aux ciseaux émoussés, puis huiler les écorchures",
+            "stat": "cra",
+            "ok": "Une toison douce comme un nuage est apparue d'un tenant, gagnant les éloges des experts lainiers.",
+            "ko": "Un peignage brusque a forcé à couper des touffes entières, laissant des plaques tondues çà et là."
+          },
+          {
+            "t": "Laver les acariens en décoction de sophora et de stemona pour calmer le frottement aux clôtures",
+            "stat": "int",
+            "ok": "Les démangeaisons calmées, les brebis ont cessé de se frotter et retrouvé une toison lustrée.",
+            "ko": "Des rafales froides ont saisi les toisons mouillées, obligeant à rentrer les brebis près du feu."
+          },
+          {
+            "t": "Détourner la pâture des ravins à bardanes vers des coteaux d'herbe rase et tendre",
+            "stat": "tac",
+            "ok": "L'herbe saine des coteaux a gardé la laine propre, allégeant l'entretien et le pas du troupeau.",
+            "ko": "Un parcours trop loin de l'eau a forcé à ramener à la hâte le troupeau assoiffé à midi."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an12",
+      "m": "scene",
+      "title": "Parage équilibré des sabots : {a}",
+      "ladder": [
+        "la cour de la forge près du pont de pierre",
+        "un relais de coursiers sur la route du Samnam",
+        "la cour d'attache du relais de Mungyeong Saejae",
+        "le relais de poste du bac de Dalcheon à Chungju",
+        "les écuries de relais de Daedongmun à Pyongyang",
+        "le parc de cavalerie de la Garde Royale",
+        "le manège des destriers de Défense de la Capitale",
+        "le dépôt central des courriers de la Guerre",
+        "l'enclos externe des montures du Roi",
+        "l'Intendance des chevaux d'escorte de l'Équipage royal"
+      ],
+      "scene": {
+        "setup": "Dans {a}, après de rudes galops sur gravier, les montures boitent sur des sabots usés de travers. Sans parage précis d'aplomb, les tendons forceront jusqu'à se déchirer.",
+        "opts": [
+          {
+            "t": "Parer la corne d'aplomb au boutoir et curer net les graviers logés dans les lacunes de la fourchette",
+            "stat": "cra",
+            "ok": "Des battues franches et régulières ont résonné dans la cour dès que la boiterie s'est effacée.",
+            "ko": "Parer la corne un cheveu trop court a laissé des soles sensibles à reposer sur sable doux."
+          },
+          {
+            "t": "Lire l'appui sur les traces dans le sable et forger des fers à épaisseur ajustée d'avant en arrière",
+            "stat": "int",
+            "ok": "La tension sur les tendons a disparu, rendant aux chevaux une foulée souple pour les longues marches.",
+            "ko": "Un angle de clou mal jugé a obligé à déferrer et forger un fer de rechange."
+          },
+          {
+            "t": "Caler fermement contre les cuisses le membre du cheval rétif pour achever le parage sans incident",
+            "stat": "str",
+            "ok": "Une posture ferme et calme a apaisé le cheval fougueux, permettant de ferrer sans encombre.",
+            "ko": "Une ruade brusque a jeté le maréchal à terre, exigeant deux paires de bras en renfort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an13",
+      "m": "scene",
+      "title": "Arrachage des plantes toxiques : {a}",
+      "ladder": [
+        "un vieux tertre à l'entrée du village",
+        "la roselière au-delà du ruisseau",
+        "les prés vallonnés du littoral de Seosan",
+        "un terrain de pâture broussailleux à Taean",
+        "les pâtures au pied du mont Cheomchalsan à Jindo",
+        "les herbages d'État de Dundeok à Geoje",
+        "le pré d'État de l'île de Gyodong à Ganghwa",
+        "les pâturages équestres du mont Hallasan à Jeju",
+        "le pâturage de Hwayangjeong, à l'est de Hanyang",
+        "la réserve herbagère centrale des Dix Haras d'État"
+      ],
+      "scene": {
+        "setup": "Tandis que l'herbe printanière pousse sur {a}, renoncules et arisémas vénéneux se mêlent au gazon. Avant d'ouvrir les enclos, il faut arracher ces racines toxiques et semer un bon fourrage.",
+        "opts": [
+          {
+            "t": "Comparer les jeunes feuilles aux herbiers et planter un piquet rouge près de chaque zone toxique",
+            "stat": "int",
+            "ok": "Repérer même les pousses toxiques cachées a évité tout empoisonnement printanier au pâturage.",
+            "ko": "Confondre des plantes de montagne saines au feuillage similaire a gâché un tas de bon fourrage."
+          },
+          {
+            "t": "Déterrer profondément les rhizomes toxiques à la houe, les brûler et semer trèfle et herbe douce",
+            "stat": "str",
+            "ok": "Un tendre fourrage a poussé dru là où les racines nocives ont disparu, formant un tapis verdoyant.",
+            "ko": "Couper les tiges en laissant les tubercules enfouis a obligé à arracher de nouvelles pousses après la pluie."
+          },
+          {
+            "t": "Diviser le pré en trois parcelles et instaurer un pâturage tournant dès les zones nettoyées",
+            "stat": "tac",
+            "ok": "Laisser le gazon brouté repousser a assuré une herbe abondante jusqu'aux gelées d'automne.",
+            "ko": "Des piquets trop espacés ont laissé le bétail affamé franchir la clôture vers une zone non désherbée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an14",
+      "m": "scene",
+      "title": "Vêlage difficile : {a}",
+      "ladder": [
+        "une étable en terre au bout de la ruelle",
+        "l'étable arrière de la maison du puits au saule",
+        "un élevage de bœufs de labour de la plaine de Yesan",
+        "l'enclos de reproducteurs du marché de Hongseong",
+        "un élevage bovin du val aux jujubiers de Boeun",
+        "la station d'élevage bovin d'élite des monts de Hoengseong",
+        "le dépôt d'État de taureaux reproducteurs d'Anseong",
+        "le centre provincial d'élevage de bœufs du Gyeonggi",
+        "le haras de bétail rituel du Bureau royal de l'élevage",
+        "l'élevage des bœufs rituels du Champ sacré royal"
+      ],
+      "scene": {
+        "setup": "Dans {a}, une vache en travail prolongé s'épuise, les antérieurs de son veau étant mal engagés. Des mains calmes et expertes doivent replacer le petit pour sauver la mère et le veau.",
+        "opts": [
+          {
+            "t": "Laver les mains à l'eau salée tiède et à l'huile de sésame, déplier doucement la patte avant et guider la sortie",
+            "stat": "cra",
+            "ok": "Une fois la patte dégagée, un veau vigoureux a glissé dehors en poussant un puissant beuglement.",
+            "ko": "Les boulets glissants ont maintes fois échappé, exigeant sueur et patience pour corriger la position."
+          },
+          {
+            "t": "Surveiller souffle et contractions tout en donnant une décoction tiède d'angélique et d'agripaume",
+            "stat": "int",
+            "ok": "Ses forces revenues ont permis à la vache épuisée de pousser seule et de délivrer proprement.",
+            "ko": "Un feu trop lent a retardé la décoction jusqu'à ce que la vache soit presque à bout de forces."
+          },
+          {
+            "t": "Écarter les curieux affolés tirant sur les cordes et préparer eau chaude et bottes de paille propre",
+            "stat": "cha",
+            "ok": "Apaiser le vacarme a coordonné l'aide et permis à la mère, rassurée, de vêler paisiblement.",
+            "ko": "Ne pas faire taire les badauds criards a effrayé la vache et rendu son maintien bien plus ardu."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an15",
+      "m": "scene",
+      "title": "Rétablir un destrier épuisé : {a}",
+      "ladder": [
+        "un abri de relais pour coursiers au col",
+        "le relais de coursiers de Cheongseokgyo",
+        "le parc de repos des chevaux de poste de Cheonan",
+        "le parc des montures express provincial de Wonju",
+        "les écuries d'ambassade de la route d'Uiju",
+        "les stalles des chevaux d'escorte du palais de Suwon",
+        "la base de cavalerie des Cinq Commandements",
+        "le dépôt de coursiers rapides des Messagers royaux",
+        "l'infirmerie des montures royales des Écuries internes",
+        "le pavillon de soin des destriers du souverain"
+      ],
+      "scene": {
+        "setup": "Un destrier lancé au grand galop de loin entre dans {a}, fumant et haletant. Lui donner de l'eau froide ou le laisser immobile avant que sa sueur ne refroidisse ruinerait ses poumons et ses jambes.",
+        "opts": [
+          {
+            "t": "Desserrer la sangle, couvrir son dos d'une natte de paille et le faire marcher lentement dans la cour",
+            "stat": "tac",
+            "ok": "Une allure posée a régularisé son souffle, évitant toute raideur aux jambes dès l'étape du lendemain.",
+            "ko": "Marcher à l'ombre venteuse a refroidi sa sueur trop vite, obligeant à le rentrer d'urgence à l'abri."
+          },
+          {
+            "t": "Servir un gruau tiède de son d'orge légèrement salé au lieu d'eau froide pour réhydrater sans risque",
+            "stat": "int",
+            "ok": "Soif et faim se sont apaisées sans nulle colique, rendant au cheval un regard vif et alerte.",
+            "ko": "Servir le gruau encore brûlant a fait piaffer d'impatience le cheval assoiffé devant l'auge."
+          },
+          {
+            "t": "Essuyer la sueur du dos à la brosse de paille sèche et poser des cataplasmes d'argile jaune fraîche sur les canons",
+            "stat": "cra",
+            "ok": "Chaleur et enflure ont quitté les tendons, offrant un rétablissement admiré des vieux vétérinaires.",
+            "ko": "L'argile trop liquide glissait le long des pattes jusqu'à ce qu'on la maintienne avec des bandes de coton."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an16",
+      "m": "scene",
+      "title": "Nids de ponte pour palmipèdes : {a}",
+      "ladder": [
+        "une cabane près du carré de persil d'eau",
+        "une ferme au hameau des saules près de l'étang",
+        "un élevage de canards de l'estuaire du Mangyeong",
+        "la cour d'élevage de palmipèdes du port de Ganggyeong",
+        "la ferme avicole des marais d'Upo à Changnyeong",
+        "l'enclos lacustre de palmipèdes du tribut à Goyang",
+        "la station de canards anti-criquets de Namyang",
+        "le dépôt de canards du tribut des Cuisines royales",
+        "le sanctuaire avicole d'étang du Trésor royal",
+        "l'étang aux oiseaux d'ornement du Jardin du palais"
+      ],
+      "scene": {
+        "setup": "Les canards et oies élevés dans {a} pondent au hasard dans les broussailles de la rive, perdant leurs œufs dans la boue ou face aux belettes. Des pondoirs douillets et une routine s'imposent pour éviter ce gâchis.",
+        "opts": [
+          {
+            "t": "Tresser des nids cloisonnés en roseaux et balles de riz au sec, puis y placer des galets blancs comme leurres",
+            "stat": "cra",
+            "ok": "Les pondeuses ont vite adopté les nids aux galets, doublant la récolte quotidienne d'œufs propres et intacts.",
+            "ko": "Des cloisons trop basses ont laissé les oiseaux voisins enjamber les nids et fêler plusieurs œufs."
+          },
+          {
+            "t": "Garder l'enclos fermé après la ponte matinale afin que la volaille ne gagne l'eau qu'après avoir pondu",
+            "stat": "tac",
+            "ok": "Une fois la ponte matinale à l'abri devenue habitude, nul n'eut plus à fouiller les herbes boueuses.",
+            "ko": "Les oiseaux pressés ont d'abord jacassé devant la porte, obligeant à ajuster peu à peu l'heure d'ouverture."
+          },
+          {
+            "t": "Convenir avec les rizières voisines que les canards mangent escargots et insectes, réduisant le grain et stimulant la ponte",
+            "stat": "biz",
+            "ok": "Les gros escargots ont donné chaque matin des œufs à coquille dure tout en épargnant du désherbage aux paysans.",
+            "ko": "Lâcher les canards trop tôt dans le jeune riz a piétiné les pousses tendres et attiré les reproches du fermier."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an17",
+      "m": "scene",
+      "title": "Entretenir sel et abreuvoirs : {a}",
+      "ladder": [
+        "une cabane de berger isolée à mi-pente",
+        "l'abreuvoir commun du chemin d'argile rouge",
+        "le relais pour chevaux et bœufs du col de Yeongdong",
+        "le pâturage commun des hauteurs de Jangheung",
+        "la ferme de gros bétail de l'intérieur à Hapcheon",
+        "l'aire d'attache du bétail du bac de Mokgye à Chungju",
+        "le dépôt de fourrage des chevaux de guerre de Hamheung",
+        "la station d'abreuvement de cavalerie du Jinmuyeong à Ganghwa",
+        "l'abreuvoir central des Écuries royales à Salgoji",
+        "la halle centrale d'affouragement équin d'État"
+      ],
+      "scene": {
+        "setup": "Sous la chaleur étouffante dans {a}, chevaux et bœufs ont le poil terne, perdent l'appétit et lèchent murs de terre et poteaux. La sueur les prive de sel et les auges croupissent sous la mousse.",
+        "opts": [
+          {
+            "t": "Pétrir du sel marin grillé avec de l'argile rouge en briques dures pendues sous l'avant-toit à lécher",
+            "stat": "int",
+            "ok": "Refaire le plein de sel à leur rythme a guéri net cette étrange manie de ronger les murs.",
+            "ko": "Suspendre les briques à un poteau exposé a laissé une averse les dissoudre, obligeant à les abriter."
+          },
+          {
+            "t": "Récurer les auges de pierre moussues au gros sable et amener l'eau de source fraîche par des goulottes de bambou",
+            "stat": "str",
+            "ok": "Une eau claire et fraîche coulant sans cesse a fait boire le troupeau à pleins traits et ravivé son entrain.",
+            "ko": "Des joints de bambou lâches fuyaient à mi-parcours jusqu'à ce que résine de pin et chanvre les scellent."
+          },
+          {
+            "t": "Acheter en gros du gros sel déclassé des marais salants côtiers pour garnir le cellier à moindre coût",
+            "stat": "biz",
+            "ok": "Ce sel brut impropre à la table convenait parfaitement au bétail et a sabré les frais de ration.",
+            "ko": "Entasser les sacs à même la terre a laissé suinter la saumure, exigeant des planches sous la pile."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an18",
+      "m": "scene",
+      "title": "Prévenir les plaies de bât des ânes : {a}",
+      "ladder": [
+        "l'arrière-cour d'une auberge de colporteurs",
+        "une halte routière de caravane de sel",
+        "l'abri de caravane du sentier de montagne de Bongpyeong",
+        "le relais de transport de grain du port d'Andong",
+        "le dépôt de déchargement des marchands de Songdo à Gaeseong",
+        "le parc des convois marchands du Waegwan de Dongnae",
+        "le relais du riz fiscal du Bureau des tributs",
+        "le dépôt des mulets de poudre de l'Arsenal royal",
+        "les écuries de bagages d'ambassade du Bureau des interprètes",
+        "le parc de transport d'État du ministère des Impôts"
+      ],
+      "scene": {
+        "setup": "Dans {a}, de lourdes charges ont écorché l'échine des ânes et mulets de bât, laissant des plaies suintantes sous les bâts de bois. Sans onguent rapide ni coussins ajustés, les transports s'arrêteront.",
+        "opts": [
+          {
+            "t": "Matelasser duvet de massette et coton en coussins sur mesure évidés le long de l'échine",
+            "stat": "cra",
+            "ok": "Supprimer toute pression sur les dos écorchés a permis une cicatrisation nette même sur les cols escarpés.",
+            "ko": "Des sangles de poitrail trop lâches ont laissé glisser les coussins en descente jusqu'à ce qu'on resserre le harnais."
+          },
+          {
+            "t": "Rincer les plaies à la saumure propre et appliquer un onguent d'écorce de phellodendron à l'huile de périlla",
+            "stat": "int",
+            "ok": "Le suintement s'est vite tari sans attirer les mouches, refermant rapidement les plaies purulentes.",
+            "ko": "L'onguent étalé trop finement partait dans le vent poussiéreux, exigeant de bander d'une toile de coton."
+          },
+          {
+            "t": "Équilibrer au poids les paniers gauche et droit et limiter la charge selon la carrure",
+            "stat": "tac",
+            "ok": "Des charges équilibrées ont accéléré l'allure sur le sentier et mis fin aux effondrements.",
+            "ko": "Un porteur avide a glissé un ballot en trop d'un côté, faisant pencher le bât avant d'être pris sur le fait."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an19",
+      "m": "scene",
+      "title": "Sécher et meuler le foin d'hiver : {a}",
+      "ladder": [
+        "une hutte montagnarde au bord des miscanthus",
+        "un pré de fauche sur banc de sable fluvial",
+        "une ferme de récolte de fourrage de la plaine de Paju",
+        "un grenier à fourrage au pied des monts de Pocheon",
+        "le fenil commun du relais de poste d'Icheon",
+        "la grange à fourrage de cavalerie de Yangju",
+        "le grenier à foin nord du camp militaire du Pyeongan",
+        "le dépôt hivernal de fourrage de la Garde royale",
+        "le magasin à foin des montures du roi aux Écuries royales",
+        "le dépôt équin central de fourrage quatre saisons"
+      ],
+      "scene": {
+        "setup": "Le fourrage d'hiver fauché dans {a} risque de chauffer et de moisir s'il est empilé alors que le cœur des tiges reste humide. Le foin gâté cause de graves coliques : il faut établir des séchoirs aérés et des règles de fanage.",
+        "opts": [
+          {
+            "t": "Surélever une plateforme en rondins hors du sol humide et meuler le foin autour d'une cheminée de bambou creux",
+            "stat": "cra",
+            "ok": "La brise a atteint le cœur même de la meule, préservant jusqu'au printemps le doux parfum d'herbe verte.",
+            "ko": "Un chapeau de chaume mal attaché a laissé la pluie d'automne mouiller le sommet, obligeant à retirer la couche externe."
+          },
+          {
+            "t": "Saisir l'état mi-sec où les tiges sèchent sans briser les feuilles et saupoudrer un peu de sel entre chaque couche",
+            "stat": "int",
+            "ok": "La moisissure fut évitée et un parfum savoureux imprégna le fourrage, si bien que les bêtes mangèrent chaque tige sans rien laisser.",
+            "ko": "Un séchage excessif sous le soleil brûlant de midi réduisit les feuilles nourrissantes en poussière et diminua la récolte."
+          },
+          {
+            "t": "Mobiliser tous les bras avant l'orage pour retourner les andains et arrimer solidement les bâches de roseau",
+            "stat": "cha",
+            "ok": "En rentrant la dernière gerbe juste avant l'averse, toute la récolte fut mise à l'abri bien au sec.",
+            "ko": "Dans la hâte, quelques gerbes humides du bas furent rentrées, obligeant à tout étaler au soleil le lendemain matin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an20",
+      "m": "scene",
+      "title": "Soins au colostrum des veaux à {a}",
+      "ladder": [
+        "une petite étable derrière la porte de branchages",
+        "la stalle de l'appentis du jujubier",
+        "une ferme d'élevage des collines de Cheongyang",
+        "la ferme bovine des rives du Geumgang à Gongju",
+        "une station de bovins locaux du comté de Sunchang",
+        "l'exploitation bovine d'élite du Sobaeksan à Yeongju",
+        "la station d'État bovine du Gyeongsang oriental",
+        "l'étable d'élevage du domaine du Bureau du Tribut",
+        "la nurserie des nouveau-nés du Bureau royal du Bétail",
+        "la nurserie de la lignée des bœufs de labour royaux"
+      ],
+      "scene": {
+        "setup": "Tout juste né à {a}, un veau tremble sur ses pattes chancelantes, incapable de se lever pour téter le premier lait de sa mère. Sans ce riche colostrum initial, le nouveau-né ne survivra pas aux maladies fatales.",
+        "opts": [
+          {
+            "t": "Sécher le pelage en le frottant avec de la paille propre et verser doucement le colostrum trait à la main à travers du coton",
+            "stat": "cra",
+            "ok": "Le premier lait tiède ranima vite ses forces et le veau se dressa bientôt fermement sur ses quatre pattes pour chercher sa mère.",
+            "ko": "En versant trop vite, le veau s'étouffa et toussa, obligeant à lui tapoter doucement le dos."
+          },
+          {
+            "t": "Tamponner le nombril d'une décoction d'acore contre l'infection et servir à la mère un bouillon chaud d'algues et de soja",
+            "stat": "int",
+            "ok": "Aucune enflure n'apparut au nombril et le pis de la mère se gonfla de lait, les tirant tous deux d'affaire.",
+            "ko": "Le bouillon d'algues trop salé fit boire force eau claire à la vache jusqu'à ce qu'une marmite plus douce soit préparée."
+          },
+          {
+            "t": "Soutenir le poitrail et le ventre à deux bras pour stabiliser le veau tremblant jusqu'à ce qu'il tète seul",
+            "stat": "str",
+            "ok": "Soutenir patiemment son poids porta ses fruits : le veau apprit aussitôt à téter avec vigueur.",
+            "ko": "La jeune mère craintive s'écarta d'abord, puis des caresses apaisantes sur l'encolure la calmèrent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an21",
+      "m": "scene",
+      "title": "Sélection de porcs reproducteurs d'élite à {a}",
+      "ladder": [
+        "la porcherie arrière de la maison du plaqueminier",
+        "une porcherie du bas hameau sous le col des Nuages",
+        "une ferme de porcs indigènes des monts de Muju",
+        "la métairie d'élevage porcin des plateaux de Jangsu",
+        "la réserve de reproducteurs du marché de Gimcheon",
+        "la station porcine hors les murs de Jeonju",
+        "la cour porcine d'État du magistrat de Ganghwa",
+        "la réserve porcine de tribut des Cuisines royales",
+        "la station de sélection porcine du Bureau royal du Bétail",
+        "l'institut du cheptel local des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Plusieurs portées grandissant à {a} doivent être triées entre porcs de boucherie et futurs reproducteurs. Le nombre de tétines et la douceur maternelle lors de l'allaitement doivent être examinés de près pour accroître les rendements annuels.",
+        "opts": [
+          {
+            "t": "Comparer taille des portées, survie, écartement des tétines et longueur du dos dans les registres pour ne garder que les meilleurs couples",
+            "stat": "int",
+            "ok": "En conservant des lignées éprouvées, les portées suivantes donnèrent chacune plus de dix porcelets vigoureux.",
+            "ko": "La boue usa les cordons d'oreille, obligeant à vérifier laborieusement chaque sujet d'après les marques de la truie."
+          },
+          {
+            "t": "Séparer les lignées douces et attentives dans des stalles cloisonnées pour éviter les saillies précoces",
+            "stat": "tac",
+            "ok": "En attendant que les charpentes soient bien formées, les truies n'écrasèrent plus leurs nouveau-nés.",
+            "ko": "Un loquet mal fermé laissa un jeune verrat sauter la cloison à la nuit tombée, imposant des réparations d'urgence."
+          },
+          {
+            "t": "Convaincre les gardiens pressés de vendre les plus gros porcs qu'épargner l'élite doublera les gains l'an prochain",
+            "stat": "spe",
+            "ok": "Préférant le profit durable au gain immédiat, les éleveurs choyèrent avec fierté les reproducteurs choisis.",
+            "ko": "Un gardien à court d'argent mena tôt un verrat de prix au marché, obligeant à courir le racheter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an22",
+      "m": "scene",
+      "title": "Nourrir aux herbes les chèvres noires à {a}",
+      "ladder": [
+        "une maisonnette en pierre au pied du rocher",
+        "une ferme de colline sur la source minérale",
+        "une chèvrerie près du marché aux herbes de Geumsan",
+        "la pâture d'herbes médicinales de Bakdaljae à Jecheon",
+        "la ferme caprine médicinale de Deoksangol à Sancheong",
+        "l'élevage derrière le marché aux herbes de Daegu",
+        "la ferme provinciale d'élevage tonique du Chungcheong",
+        "la station de chèvres médicinales du Dispensaire public",
+        "la pâture caprine de tribut de la Clinique royale",
+        "la réserve caprine spéciale de l'Apothicairerie royale"
+      ],
+      "scene": {
+        "setup": "Enfermées dans des enclos plats et exigus à {a}, les chèvres noires ont les sabots trop longs, boudent leur pâtée et perdent du poids. Il faut stimuler leur instinct de grimpeuses tout en mêlant des tiges médicinales au fourrage.",
+        "opts": [
+          {
+            "t": "Étendre la clôture en lespédèze sur la pente rocheuse et installer des rondins entaillés pour grimper",
+            "stat": "cra",
+            "ok": "En bondissant sur les rochers et les rondins, leurs sabots s'usèrent d'eux-mêmes et leur appétit devint vorace.",
+            "ko": "Un rondin posé trop près de la clôture permit à un bouc agile de sauter par-dessus, lançant une poursuite sur la pente."
+          },
+          {
+            "t": "Mélanger des tiges d'astragale séchées et des rameaux de mûrier d'herboristerie pour doper la vigueur et réduire l'odeur forte",
+            "stat": "int",
+            "ok": "Les pelages noir de jais devinrent luisants et leurs vertus toniques firent leur renommée alentour.",
+            "ko": "Trop de racines amères firent bouder le troupeau jusqu'à ce que de douces feuilles de mûrier équilibrent le tout."
+          },
+          {
+            "t": "Troquer du fumier de chèvre bien décomposé avec les herboristes voisins contre des retailles et restes de feuilles",
+            "stat": "biz",
+            "ok": "Des charretées de restes d'herbes de choix arrivèrent sans dépenser un sou, profitant aux deux parties.",
+            "ko": "Des tas de feuilles humides de mousson moisirent vite, envoyant la moitié du chargement au compost."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an23",
+      "m": "scene",
+      "title": "Soulager le bétail ballonné à {a}",
+      "ladder": [
+        "une cour à bœufs près de la diguette de rizière",
+        "une prairie brumeuse en bord de rivière à l'aube",
+        "la ferme d'élevage du bac d'Anseongcheon",
+        "la cour aux bœufs et chevaux de la plaine d'Eumseong",
+        "l'aire de repos des chevaux de poste de Jincheon",
+        "l'étable des bœufs de garnison du bailliage de Gwangju",
+        "la cour de fourrage de la cavalerie du camp du Jeolla",
+        "l'aire d'attache des bœufs du ministère des Finances",
+        "l'infirmerie du pré oriental des Écuries royales",
+        "l'infirmerie des montures royales des Écuries intérieures"
+      ],
+      "scene": {
+        "setup": "Après avoir englouti de jeunes feuilles de soja couvertes de rosée à {a}, une bête halète, le flanc gauche tendu comme un tambour. Si les gaz piégés ne sont pas évacués vite, elle risque de suffoquer.",
+        "opts": [
+          {
+            "t": "Placer un bâton de saule lisse en travers de la gueule pour stimuler la langue tout en frottant fort le flanc avec de la paille",
+            "stat": "cra",
+            "ok": "De gros rots s'échappèrent coup sur coup, dégonflant le flanc tendu hors de tout danger.",
+            "ko": "Un rameau trop fin cassa entre les molaires, obligeant à attacher vite une grosse branche verte."
+          },
+          {
+            "t": "Faire avaler de l'huile de sésame tiède, du jus d'ail et du vinaigre selon les traités pour dissiper l'écume interne",
+            "stat": "int",
+            "ok": "L'écume gazeuse retomba dans un grondement d'entrailles et un souffle calme et régulier revint vite.",
+            "ko": "Le vinaigre piquant fit secouer la tête et cracher la bête jusqu'à ce qu'un tube de bambou guide la dose."
+          },
+          {
+            "t": "Placer les pattes avant en haut d'une pente pour soulager les poumons et barrer aussitôt le sentier du champ de soja",
+            "stat": "tac",
+            "ok": "Alléger la pression sur la poitrine évita l'asphyxie et préserva le reste du troupeau du ballonnement.",
+            "ko": "La boue glissante fit déraper les sabots en arrière jusqu'à ce que des cales en bois et de la paille sèche les bloquent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an24",
+      "m": "scene",
+      "title": "Bain d'herbes contre la gale printanière à {a}",
+      "ladder": [
+        "l'ombre des saules au bord du ruisseau",
+        "la cour arrière du puits de source",
+        "une ferme de la vallée thermale d'Asan",
+        "l'étable de bœufs et chevaux d'Onjeong-ri à Dongnae",
+        "la cour d'élevage des eaux chaudes de Suanbo",
+        "la station équestre provinciale de Haeju",
+        "l'aire de lavage des pâtures de Jingang à Ganghwa",
+        "la station sanitaire des chevaux de la Défense capitale",
+        "la halle de purification des bêtes rituelles du Bureau du Bétail",
+        "l'enceinte de pansage sacré des Écuries royales"
+      ],
+      "scene": {
+        "setup": "Parmi les bêtes qui muent à {a}, la teigne et la gale se propagent vite et tous les poteaux sont écorchés à force de frottements. Des bains médicinaux au soleil et un récurage des stalles doivent briser la contagion.",
+        "opts": [
+          {
+            "t": "Faire infuser soufre en poudre, acore et racine de sophora au chaudron jusqu'à une dose douce pour la peau",
+            "stat": "int",
+            "ok": "Un seul bain aux herbes élimina acariens et teigne, laissant repousser un poil soyeux et régulier.",
+            "ko": "Un bain un peu trop chargé en soufre rougit les peaux, exigeant un rinçage supplémentaire à l'eau tiède."
+          },
+          {
+            "t": "Maintenir fermement les bêtes agitées une par une et brosser à rebrousse-poil pour imbiber sous chaque croûte",
+            "stat": "str",
+            "ok": "En bravant les éclaboussures pour frotter plus de vingt bêtes, les démangeaisons furent éradiquées.",
+            "ko": "Un violent ébrouement renversa le baquet de lavage, renvoyant les aides courir remplir au chaudron."
+          },
+          {
+            "t": "Verser une lessive bouillante de cendre de bois sur les poteaux frottés et les fentes d'auges pour détruire les œufs cachés",
+            "stat": "cra",
+            "ok": "Purger chaque recoin des œufs cachés empêcha toute rechute jusqu'au printemps suivant.",
+            "ko": "De l'eau de cendre restée dans une auge obligea à tout récurer à l'eau claire avant le repas du soir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an25",
+      "m": "scene",
+      "title": "Enseigner les secrets d'élevage à {a}",
+      "ladder": [
+        "l'ombre de l'arbre du pavillon du village",
+        "la lueur de la lampe d'un salon de quartier",
+        "la causerie d'élevage du marché de Yecheon",
+        "la salle d'étude de la guilde des bouviers de Naju",
+        "l'école d'élevage du Bureau agricole de Suwon",
+        "l'institut provincial des intendants de pâture du Jeolla",
+        "la halle d'étude équestre des Trois Comtés de Jeju",
+        "la salle de cours des élèves du Bureau du Bétail",
+        "l'académie nationale des intendants des Écuries royales",
+        "la salle du Recueil d'élevage des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Les éleveurs se sont réunis à {a}, mais nourrir et accoupler au jugé entraîne chaque hiver de lourdes pertes. Il faut enseigner en mots simples la sagesse des traités vétérinaires et la tenue des registres.",
+        "opts": [
+          {
+            "t": "Mettre rations saisonnières et signes de maladie en rimes populaires faciles à retenir pour tous",
+            "stat": "spe",
+            "ok": "Même les jeunes pâtres illettrés fredonnaient les couplets et repéraient sans faute les premiers symptômes.",
+            "ko": "Glisser des termes savants trop arides fit somnoler l'auditoire jusqu'à ce qu'un langage clair le réveille."
+          },
+          {
+            "t": "Distribuer des fiches de registre illustrées avec cases pour les saillies, naissances et mélanges de fourrage",
+            "stat": "int",
+            "ok": "Une fois la tenue des registres ancrée, consanguinité et accidents de vêlage chutèrent de plus de moitié.",
+            "ko": "Des fiches découpées en colonnes trop minutieuses firent sauter des cases aux éleveurs pressés à l'étable."
+          },
+          {
+            "t": "Écouter d'abord avec respect les récits des anciens bouviers avant de montrer comment les nouvelles méthodes sauvent plus de bêtes",
+            "stat": "cha",
+            "ok": "Touchés par ce respect, les anciens à barbe blanche louèrent les nouvelles méthodes et entraînèrent les jeunes.",
+            "ko": "Critiquer d'emblée les vieilles coutumes figea les visages jusqu'à ce que thé et douceurs détendent la salle."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\ai game\web\_tools_1123\gem\gem_watch.py", line 18, in <module>
+    for f in sorted(glob.glob(os.path.join(DL, "*.png")), key=os.path.getmtime):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen genericpath>", line 92, in getmtime
+FileNotFoundError: [WinError 2] 지정된 파일을 찾을 수 없습니다: 'C:\\Users\\Administrator\\Downloads\\title_06.png'

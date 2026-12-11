@@ -1,0 +1,1018 @@
+{
+  "job": "swordsman",
+  "name": "Espadachín taoísta",
+  "chapters": [
+    "Acólito de ermita serrana",
+    "Aprendiz de espada de madera",
+    "Iniciado en paso místico",
+    "Errante de aliento arcano",
+    "Adepto galante de mercado",
+    "Espada corta-nieblas",
+    "Portador de siete estrellas",
+    "Justiciero espectral",
+    "Inmortal de ocho provincias",
+    "Sabio celeste sin par"
+  ],
+  "templates": [
+    {
+      "id": "sm01",
+      "m": "scene",
+      "title": "Infundir aliento de siete estrellas en hoja: {a}",
+      "ladder": [
+        "espada roma de madera de abedul",
+        "daga vieja de hierro dulce",
+        "hoja templada de defensa personal",
+        "espada larga de bronce azulado",
+        "espada ceñida de acero cien veces batido",
+        "hoja noble de doble filo con plata",
+        "espada conjuradora de hierro meteórico",
+        "hoja boreal grabada en hilo de oro",
+        "espada sagrada con escamas de dragón",
+        "espada suprema del gran equilibrio"
+      ],
+      "scene": {
+        "setup": "Hoja — {a}: Bajo el cielo estrellado reposa cruzada ante tus rodillas, lista para recibir fuerza interna. El menor quiebro en la respiración disipará en el aire toda la energía reunida en el metal.",
+        "opts": [
+          {
+            "t": "Mojar la yema en cinabrio y trazar signos rectos siguiendo la veta misma de la hoja",
+            "stat": "cra",
+            "ok": "Los trazos rojos cobraron suave fulgor y un timbre cristalino recorrió el acero, envolviendo tu muñeca en vigor fresco.",
+            "ko": "Un leve temblor cortó el trazo a media hoja; hubo que limpiar el cinabrio y serenarse de nuevo."
+          },
+          {
+            "t": "Medir el rumbo de la Osa Mayor y el giro de opuestos para condensar la energía con calma",
+            "stat": "int",
+            "ok": "Luz estelar y aliento profundo se fundieron en un solo cauce concentrando brillo nítido en la punta.",
+            "ko": "Un mínimo desvío de rumbo dejó la energía flotando sin calar y exigió meditar para asentarla."
+          },
+          {
+            "t": "Entonar desde el bajo vientre un mantra cristalino que despierte de golpe el espíritu del acero",
+            "stat": "spe",
+            "ok": "Respondiendo a la voz limpia, la hoja vibró con canto ligero y despidió un halo azulado.",
+            "ko": "Forzar la garganta quebró la cadencia del verso y el reflujo de energía dejó áspera la voz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm02",
+      "m": "scene",
+      "title": "Encerrar el paso con niebla mística: {a}",
+      "ladder": [
+        "ladronzuelos del puerto serrano",
+        "rufianes de posada apartada",
+        "saqueadores de carros del vado",
+        "bandoleros nocturnos de falda montañesa",
+        "espadachines que amenazan el camino real",
+        "mesnadas que acechan el granero",
+        "piratas que asaltan naves mercantes",
+        "jinetes saqueadores de aldea fronteriza",
+        "tropa selecta que ronda la almenara",
+        "vanguardia enemiga frente al paso mayor"
+      ],
+      "scene": {
+        "setup": "Amenaza — {a}: Avanzan armas en mano dispuestos a dañar a inocentes. Para rechazarlos sin derramar sangre debes levantar espesa bruma mediante formación arcana y hacerlos girar en círculos.",
+        "opts": [
+          {
+            "t": "Calcular vientos de ocho rumbos y relieve del suelo para permutar puertas de salida y cierre",
+            "stat": "int",
+            "ok": "Una niebla cerrada colmó el valle al instante y los agresores dieron vueltas al mismo árbol hasta retirarse exhaustos.",
+            "ko": "Leer tarde un cambio de viento aclaró un flanco y tuviste que parchar el hueco con talismanes extra."
+          },
+          {
+            "t": "Trazar marcas en tierra con la punta y fingir ruidos por toda la bruma para sembrar confusión",
+            "stat": "tac",
+            "ok": "Al sonar silbidos de espada desde los cuatro vientos a la vez, chocaron entre sí y huyeron despavoridos.",
+            "ko": "Repetir demasiados ruidos falsos casi delata tu sitio y te obligó a agacharte conteniendo el aliento."
+          },
+          {
+            "t": "Hacer retumbar tras la niebla una reprimenda solemne como si pisaran tierra encantada",
+            "stat": "spe",
+            "ok": "El eco imponente venido de todas partes les heló el ánimo, guardaron armas y escaparon sin mirar atrás.",
+            "ko": "La brisa dispersó tu voz restándole peso, y solo cejaron cuando cortaste ramas a distancia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm03",
+      "m": "scene",
+      "title": "Desarmar con grullas de papel y aura: {a}",
+      "ladder": [
+        "matones callejeros armados con garrotes",
+        "capataz abusivo blandiendo una hoz",
+        "usurero agitando mayal de hierro",
+        "guardias privados apuntando lanzas",
+        "tahúres feriales con dagas dobles",
+        "alguaciles bravucones con sables al cinto",
+        "cabecillas montañeses con mazas férreas",
+        "escoltas tensando arcos pesados",
+        "coraceros selectos en fila de picas",
+        "capitán rebelde cubierto de hierro"
+      ],
+      "scene": {
+        "setup": "Oponentes — {a}: Te cierran el paso con ánimo violento exhibiendo aceros desnudos. Si impulsas grullas de papel cargadas de energía y aura cortante podrás aflojar sus manos sin causarles herida.",
+        "opts": [
+          {
+            "t": "Cargar aura fina en las alas plegadas de cada grulla para golpear apenas el pulso de sus muñecas",
+            "stat": "cra",
+            "ok": "Blancas grullas volaron como mariposas tocando sus muñecas y todas las armas cayeron juntas al suelo.",
+            "ko": "La energía desigual rasgó el papel a medio vuelo y tuviste que golpear sus manos con la vaina."
+          },
+          {
+            "t": "Atar sus miradas a las grullas suspendidas en el aire para entrar y barrer armas con la vaina",
+            "stat": "tac",
+            "ok": "Mientras miraban embobados el vuelo sobre sus cabezas, tu vaina cruzó como rayo desarmándolos.",
+            "ko": "Uno más avispado saltó hacia atrás impidiendo limpiarlos de golpe y forzó breve persecución."
+          },
+          {
+            "t": "Sonreír sereno y levantar con un ademán un remolino de grullas que quiebre sus ganas de pelear",
+            "stat": "cha",
+            "ok": "Sobrecogidos por tu porte de inmortal, soltaron las armas por sí solos y pidieron clemencia en tierra.",
+            "ko": "Confiarte en exceso permitió que una acometida brusca rozara tu túnica antes de abrir distancia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm04",
+      "m": "scene",
+      "title": "Cruzar cumbres con paso acorta-leguas: {a}",
+      "ladder": [
+        "vereda pedregosa del monte trasero",
+        "cuesta empinada cubierta de lianas",
+        "collado rocoso barrido por cierzo",
+        "puerto abrupto de nueve revueltas",
+        "cornisa vertiginosa envuelta en nubes",
+        "risco cortado bajo lluvia y viento",
+        "sierra férrea sobre hondo barranco",
+        "cumbre altísima que esquivan las águilas",
+        "cordillera escarpada de baluarte natural",
+        "espina dorsal montañosa de ocho provincias"
+      ],
+      "scene": {
+        "setup": "Ruta — {a}: Con un mensaje urgente guardado al pecho, debes salvar la sierra de un solo tirón. Como el paso ordinario no llegaría a tiempo, toca concentrar energía en las puntas desplegando marcha prodigiosa.",
+        "opts": [
+          {
+            "t": "Elevar al máximo piernas y aliento interno para impulsarse sobre peñas y ramas en línea recta",
+            "stat": "str",
+            "ok": "Saltando como vendaval sobre breñas ásperas entregaste el pliego a salvo antes de caer el sol.",
+            "ko": "Exigir de golpe a las piernas endureció los gemelos y obligó a bajar el ritmo para tomar aire."
+          },
+          {
+            "t": "Leer las vetas del monte y las corrientes de viento para reducir los pasos a la mitad",
+            "stat": "int",
+            "ok": "Deslizándote con el viento de cresta a favor cruzaste el puerto entero sin apenas fatiga.",
+            "ko": "La cresta elegida como atajo estaba cortada por un tajo y dar el rodeo costó sudor."
+          },
+          {
+            "t": "Atar con esmero talismanes de ligereza a los tobillos marcando el compás con la punta de la vaina",
+            "stat": "cra",
+            "ok": "El cuerpo pesó como pluma y llegaste a destino rozando apenas el suelo en cada apoyo.",
+            "ko": "El rocío despegó la punta de un talismán rompiendo la cadencia de salto en plena cuesta."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm05",
+      "m": "scene",
+      "title": "Agitar cerco enemigo con danza ilusoria: {a}",
+      "ladder": [
+        "patio trasero cerrado por cuatro muros",
+        "casa aislada de tapial cercada",
+        "posada ribereña rodeada de antorchas",
+        "callejuela mercantil con salidas tomadas",
+        "refugio serrano bajo triple cordón",
+        "patio exterior de juzgado tras portón férreo",
+        "puesto fluvial bloqueado por tropa",
+        "plaza frente a muralla bajo flechas tensas",
+        "patio central de posta tomado por jinetes",
+        "cuartel de ronda capitalino en triple fila"
+      ],
+      "scene": {
+        "setup": "Cerco — {a}: Gente inocente acorralada sin salida corre grave peligro. Si alzas dobles ilusorios entre humo de talismanes y trenzas una danza deslumbrante de espada, confundirás de golpe a los centinelas.",
+        "opts": [
+          {
+            "t": "Desplegar vistosos dobles al este para arrastrar miradas y sacar a la gente por el flanco oeste",
+            "stat": "tac",
+            "ok": "Mientras los guardias corrían tras sombras vanas pusiste a salvo hasta la última persona.",
+            "ko": "Solo la mitad siguió el señuelo y hubo que cruzar aceros con los restantes para abrir salida."
+          },
+          {
+            "t": "Superponer destellos de hoja y chispas de talismán hasta volver indistinguible lo real de lo falso",
+            "stat": "cra",
+            "ok": "Siete figuras espejadas trazaron idéntica estocada y los sitiadores cejaron pasmados.",
+            "ko": "Una racha ladeó el humo dejando entrever tu sombra real y escapaste raspando."
+          },
+          {
+            "t": "Recitar con calma un verso clásico bailando con la hoja para aplastar el ánimo de los guardias",
+            "stat": "cha",
+            "ok": "Intimidados por tu aplomo sobrenatural, no osaron atacar y saliste guiando al grupo con calma.",
+            "ko": "Esquivar una pedrada en pleno recital cortó el verso y saliste del paso soltando más humo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm06",
+      "m": "scene",
+      "title": "Pulir vuelo de espada bajo las estrellas: {a}",
+      "ladder": [
+        "laja llana tras la ermita serrana",
+        "pinar de colina mecido por la brisa",
+        "orilla de arroyo bañada de luna",
+        "claro cubierto de rocío en bambusal",
+        "mirador despejado a media montaña",
+        "poza honda salpicada por cascada",
+        "filo de acantilado entre peñas raras",
+        "cumbre alta impregnada de aire puro",
+        "altar estelar sobre mar de nubes",
+        "ribera celeste en la cima del gran monte"
+      ],
+      "scene": {
+        "setup": "Paraje — {a}: En la quietud nocturna suspendes la espada en el aire para gobernarla solo con el aliento. Rumbo estelar y centro interno deben coincidir sin fallo para que el acero corte firme el vacío.",
+        "opts": [
+          {
+            "t": "Trazar en mente el giro de las constelaciones manteniendo limpia la órbita de la energía",
+            "stat": "int",
+            "ok": "Bañada en luz estelar, la hoja flotante trazó círculos suaves como meteoro siguiendo tus dedos.",
+            "ko": "Un pensamiento fugaz torció la ruta y la espada cayó clavándose derecha en tierra."
+          },
+          {
+            "t": "Mover con finura el sello de dos dedos dominando hasta el menor temblor de la punta en el aire",
+            "stat": "cra",
+            "ok": "Ganaste un control tan fino que partes en dos al vuelo una hoja seca que cae.",
+            "ko": "Concentrarte solo en los dedos agitó el aliento bajo y el acero empezó a cabecear."
+          },
+          {
+            "t": "Sostener eje firme de piernas y empuje interno constante para elevar un aura densa y estable",
+            "stat": "str",
+            "ok": "Respaldada por potencia honda, la hoja no tembló ni un cabello pese al recio viento nocturno.",
+            "ko": "Aguantar a pura tensión endureció los hombros e impidió enlazar giros suaves."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm07",
+      "m": "scene",
+      "title": "Desenmascarar farsa de falsos prodigios: {a}",
+      "ladder": [
+        "casa abandonada con fama de espectros",
+        "entrada de camposanto con luces azules",
+        "viejo molino hidráulico de llantos nocturnos",
+        "altar del collado que embauca viajeros",
+        "antigua mina cerrada donde ven sombras",
+        "barco varado con rumores de ánimas",
+        "santuario comarcal envuelto en hablillas",
+        "templo montañés tachado de embrujado",
+        "jardín trasero de palacio con siluetas raras",
+        "pabellón de tumba real que inquieta al pueblo"
+      ],
+      "scene": {
+        "setup": "Misterio — {a}: Extraños portentos repetidos tienen atemorizada a la gente, que ya no osa acercarse. Disipar el humo engañoso con talismán puro y cortar con aura los hilos ocultos sacará a la luz a los impostores.",
+        "opts": [
+          {
+            "t": "Rastrear restos de polvo fosforescente y cuerdas finas para destapar todo el mecanismo",
+            "stat": "int",
+            "ok": "Demostraste que el supuesto fuego fatuo eran mechas de aceite y espejos, atrapando en fila a la banda.",
+            "ko": "Seguir solo sombras altas te hizo ver tarde el hilo a ras de suelo y el cabecilla huyó atrás."
+          },
+          {
+            "t": "Lanzar talismán disipador contra el humo y cortar de un tajo de aura cuerdas y tramoyas en penumbra",
+            "stat": "str",
+            "ok": "Un solo golpe de aura partió máscaras y poleas dejando el engaño al descubierto ante todos.",
+            "ko": "Excederte en fuerza rompió también enseres vecinos y complicó reunir intactas las pruebas."
+          },
+          {
+            "t": "Repetir el truco en vivo ante los vecinos reunidos para apagar de raíz los rumores sombríos",
+            "stat": "spe",
+            "ok": "Tu explicación clara devolvió la risa a los asustados vecinos, que volvieron a transitar tranquilos.",
+            "ko": "Alargarte en palabras dejó incrédulos a varios hasta que trajiste atado al culpable."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm08",
+      "m": "scene",
+      "title": "Sustraer sin rastro riquezas mal habidas: {a}",
+      "ladder": [
+        "cofre oculto en altillo de usurero",
+        "sótano bajo establo de capataz cruel",
+        "arca férrea en trastienda de mercader turbio",
+        "alacena secreta de escribano codicioso",
+        "bodega subterránea de cacique explotador",
+        "cámara interior de magistrado que roba grano",
+        "celda pétrea en quinta de gobernador venal",
+        "caja negra de comandante que sisa tributos",
+        "aposento oculto de magnate vendedor de cargos",
+        "bóveda blindada de clan que vacía el erario"
+      ],
+      "scene": {
+        "setup": "Objetivo — {a}: Tras múltiples candados se esconde fortuna amasada exprimiendo el sudor del pueblo. Borrando tu presencia con talismán de sombra y cortando sin ruido el pasador con hilo de aura, la devolverás a los pobres.",
+        "opts": [
+          {
+            "t": "Deslizar un hilo fino de aura por la cerradura para seccionar limpio el pasador interior",
+            "stat": "cra",
+            "ok": "El candado cedió sin un chasquido; vaciaste el botín injusto dejando encima solo una piña.",
+            "ko": "La barra resultó más gruesa, exigió segundo envío de aura y un leve tintineo obligó a ocultarse."
+          },
+          {
+            "t": "Separar rápido libros turbios de bienes legítimos para llevarse solo lo arrebatado con abuso",
+            "stat": "biz",
+            "ok": "Cotejaste asientos y pagarés rescatando al céntimo lo extorsionado para restituirlo a sus dueños.",
+            "ko": "Revisar cifras a oscuras y con prisa dejó atrás un fardo sin recoger."
+          },
+          {
+            "t": "Flotar fuera luces fatuas de señuelo para alejar guardias mientras sacas los fardos sin prisa",
+            "stat": "tac",
+            "ok": "Mientras los vigilantes corrían tras destellos azules al fondo, saltaste la tapia como brisa.",
+            "ko": "El señuelo se apagó pronto y casi topas con la ronda, escapando a giros por el tejado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm09",
+      "m": "scene",
+      "title": "Alumbrar emboscada con talismán ígneo: {a}",
+      "ladder": [
+        "curva de dique tupida de carrizos",
+        "camino nocturno de carrizo al vado",
+        "callejón musgoso de ruinas de templo",
+        "garganta angosta cubierta de sombra negra",
+        "paso alto enredado de pinos viejos",
+        "pasarela colgada bajo sombra de peñas",
+        "acceso en ruinas a vieja almenara",
+        "cañón boscoso fronterizo de asaltos",
+        "foso exterior infiltrado por batidores",
+        "ruta real donde acechan dagas ocultas"
+      ],
+      "scene": {
+        "setup": "Senda — {a}: En noche cerrada se respira intención asesina y dar un paso en falso equivale a caer en trampa. Trazar en el aire un signo de fuego con la punta encenderá fulgor vivo que delate lazos y emboscados.",
+        "opts": [
+          {
+            "t": "Concentrar energía en la punta y trazar de un rasgo el signo ígneo lanzando luz brillante arriba",
+            "stat": "cra",
+            "ok": "Un resplandor como pleno día reveló de golpe a los hombres agazapados y las cuerdas a ras del suelo.",
+            "ko": "La humedad de la bruma apagó un poco la chispa y apenas alumbró el lazo más cercano."
+          },
+          {
+            "t": "Detectar primero dónde callaron los insectos para lanzar el destello directo al nido oculto",
+            "stat": "int",
+            "ok": "La luz estalló justo donde cesó el canto de grillos y los emboscados salieron gritando deslumbrados.",
+            "ko": "El murmullo del viento confundió tu oído, alumbraste otra peña y el enemigo logró cubrirse."
+          },
+          {
+            "t": "Prender el destello ígneo a la vez que descargas una ráfaga cortante para quebrar su moral",
+            "stat": "tac",
+            "ok": "Cegados por el fogonazo y barridos por el viento de espada, se dispersaron sin llegar a pelear.",
+            "ko": "Saltar adelante antes de abrirse la luz casi engancha tu faldón en una red baja."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm10",
+      "m": "scene",
+      "title": "Cortar ligaduras con agujas de pino y aura: {a}",
+      "ladder": [
+        "joven leñador atado sin culpa",
+        "labriego apresado por cobrador de deudas",
+        "herborista amarrado a poste de guarida",
+        "buhonero encerrado y atado en muelle",
+        "vendedor ambulante retenido por rufianes",
+        "letrados locales presos en celda privada",
+        "barqueros maniatados en bodega pirata",
+        "cautivos atados en fila a estacas",
+        "correos reales retenidos por sediciosos",
+        "familia leal apresada por mesnada corrupta"
+      ],
+      "scene": {
+        "setup": "Cautivos — {a}: Atados con sogas gruesas bajo mirada vigilante, no pueden mover ni un dedo. Si infundes aura afilada en hojas verdes de pino y las lanzas, cortarás limpias las cuerdas desde lejos.",
+        "opts": [
+          {
+            "t": "Cargar energía pareja en cada aguja de pino entre los dedos rozando solo el centro de cada nudo",
+            "stat": "cra",
+            "ok": "Las agujas verdes volaron sin ruido seccionando las sogas de cáñamo sin rasgar siquiera la ropa.",
+            "ko": "La brisa desvió una hoja y tuviste que disparar enseguida una segunda aguja."
+          },
+          {
+            "t": "Aprovechar el relevo de miradas de la guardia lanzando a la vez agujas de aura y humo espeso",
+            "stat": "tac",
+            "ok": "Al subir la cortina de humo cayeron las ataduras y sacaste a todos antes de que dieran alarma.",
+            "ko": "El humo abrió un instante antes, alborotó a los guardias y tocó salir abriendo paso a carrera."
+          },
+          {
+            "t": "Salir de frente sin esconderse, partir todas las sogas de un tajo de aura y espantar a gritos al retén",
+            "stat": "str",
+            "ok": "Un destello tajante troceó las cuerdas y los centinelas, helados por tu brío, cedieron el camino.",
+            "ko": "Asustados, tocaron la campana de alarma y hubo que cubrir la retirada frenando refuerzos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm11",
+      "m": "scene",
+      "title": "Cruzar aguas bravas con paso sobre olas: {a}",
+      "ladder": [
+        "arroyo aldeano con pasaderas sumergidas",
+        "vado serrano lleno de remolinos",
+        "afluente turbio crecido por lluvias",
+        "embarcadero ventoso con barcas amarradas",
+        "rápido espumoso de garganta rocosa",
+        "orilla ancha del gran río entre bruma",
+        "río fronterizo norteño con témpanos",
+        "canal costero batido contra acantilados",
+        "estrecho marino cerrado por marea brava",
+        "paso austral azotado por temporal"
+      ],
+      "scene": {
+        "setup": "Aguas — {a}: Sin barca ni puente alguno a mano, debes salvar de inmediato la corriente que cierra el camino. Arrojando al agua vaina y caña de bambú como apoyos fugaces mientras aligeras el cuerpo, cruzarás rasante como golondrina.",
+        "opts": [
+          {
+            "t": "Pisar apenas con la punta el extremo de la vaina flotante vaciando el pecho para deslizarse",
+            "stat": "cra",
+            "ok": "Ligero como hoja de sauce, bajaste en la orilla opuesta sin salpicar siquiera una gota.",
+            "ko": "Tensar el pie a mitad de cruce mojó el borde del escarpín, aunque recogiste la vaina y llegaste."
+          },
+          {
+            "t": "Leer el rumbo de la corriente y ramas flotantes calculando uno tras otro los puntos de apoyo",
+            "stat": "int",
+            "ok": "Usar el rebote de leños y ondas ahorró energía interna y permitió cruzar con soltura.",
+            "ko": "Un contrarremolino imprevisto te obligó a girar en el aire entero para no perder eje."
+          },
+          {
+            "t": "Concentrar potente empuje interno en pocos trancos largos pateando la superficie hasta el otro lado",
+            "stat": "str",
+            "ok": "Dejando solo círculos limpios en el agua te elevaste como grulla hasta pisar la ribera opuesta.",
+            "ko": "Faltó un palmo al último salto y subiste a la orilla levantando gran salpicadura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm12",
+      "m": "scene",
+      "title": "Frenar persecución con cerco de ocho puertas: {a}",
+      "ladder": [
+        "senda angosta de falda entre bambúes",
+        "lecho seco sembrado de pedregales",
+        "collado extramuros tupido de pinos",
+        "boca de valle entre peñascos raros",
+        "bosque añoso cruzado de bifurcaciones",
+        "desfiladero estrecho entre dos riscos",
+        "paso de puerta pétrea en valle brumoso",
+        "camino derruido de viejo fuerte serrano",
+        "ruta de puerto tras columna de refugiados",
+        "entrada de cañón seguida por caballería"
+      ],
+      "scene": {
+        "setup": "Paso — {a}: Mientras los débiles se ponen a salvo, debes tender formación de ocho puertas para trabar a los perseguidores. Clavando vaina y estacas con talismanes según los rumbos, quien entre perderá el norte sin remedio.",
+        "opts": [
+          {
+            "t": "Engranar sombras del terreno y ocho rumbos cardinales para cerrar un laberinto natural perfecto",
+            "stat": "int",
+            "ok": "Quienes entraron giraron en redondo a dos pasos de la salida mientras los fugitivos ganaban ventaja.",
+            "ko": "Un cálculo apresurado dejó floja una esquina, aunque añadiste talismanes a tiempo para sellarla."
+          },
+          {
+            "t": "Sembrar dentro huellas falsas y cortes de espada que conduzcan hacia callejones cerrados",
+            "stat": "tac",
+            "ok": "Engañados por marcas creíbles, se metieron en breñas ásperas hasta caer rendidos de fatiga.",
+            "ko": "Un rastreador veterano receló de las huellas y tuviste que levantar polvo con aura para cegarlo."
+          },
+          {
+            "t": "Tejer hilos tensos de energía entre estacas para desatar remolinos de viento en cuanto los rocen",
+            "stat": "cra",
+            "ok": "Cada roce levantó torbellinos de tierra que impidieron a cualquiera avanzar un solo paso.",
+            "ko": "Un nudo flojo restó brío al primer viento, pero la segunda barrera cumplió su cometido."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm13",
+      "m": "scene",
+      "title": "Quebrar altar embaucador con tajo rompe-redes: {a}",
+      "ladder": [
+        "mesa de talismanes falsos de callejón",
+        "falso altar montañés que exige grano",
+        "carpa de humo que emboba incautos",
+        "sala de trucos que engaña campesinos",
+        "santuario furtivo de falsas profecías",
+        "pabellón ilusorio para vaciar haciendas",
+        "retiro sectario que embaucó al magistrado",
+        "ruedo de incienso tóxico que nubla el juicio",
+        "capilla oscura amparada por magnate",
+        "círculo embaucador que agita la capital"
+      ],
+      "scene": {
+        "setup": "Trampa — {a}: Si dejas intacto el montaje del charlatán, incontables familias perderán sustento y cordura. Hay que localizar la pieza clave que sirve de ojo al engaño y partirla de un tajo certero.",
+        "opts": [
+          {
+            "t": "Descifrar el juego de espejos e incienso narcótico para dar directo con el núcleo oculto",
+            "stat": "int",
+            "ok": "Hallaste tras los adornos el pebetero e imanes ocultos y los hiciste añicos con la punta.",
+            "ko": "Tantos señuelos superpuestos nublaron tu vista un instante y costó sudor hallar el centro."
+          },
+          {
+            "t": "Colmar la hoja de energía limpia y rasgar de frente el velo turbio con un tajo implacable",
+            "stat": "str",
+            "ok": "Un destello helado partió en dos la humareda y el embaucador cayó sentado de puro espanto.",
+            "ko": "Un soporte férreo rebotó la hoja entumeciendo tu muñeca, pero el segundo tajo lo partió."
+          },
+          {
+            "t": "Denunciar punto por punto cada truco ante la gente reunida para que huya avergonzado",
+            "stat": "spe",
+            "ok": "Tu reprimenda lúcida despertó a los engañados, que rodearon al farsante para darle su merecido.",
+            "ko": "Respondió con sofismas tercos hasta que un toque de aura vació de sus mangas las herramientas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm14",
+      "m": "scene",
+      "title": "Clavar aviso justiciero con paso invisible: {a}",
+      "ladder": [
+        "cuarto del matón que cobra piso ferial",
+        "alcoba del arrocero que falsea balanzas",
+        "salón del rico que duplicó las rentas",
+        "despacho del juez que vendió sentencias",
+        "estancia del capataz que maltrata peones",
+        "alcoba escoltada del magistrado rapaz",
+        "pilar del pabellón de magnate tras doble muro",
+        "tienda militar guardada por lanceros privados",
+        "sala mayor de ministro rodeada de rondas",
+        "marco del estudio blindado del gran canciller"
+      ],
+      "scene": {
+        "setup": "Recinto — {a}: Te deslizas sin ruido entre guardia cerrada para dejar clavada una advertencia contra sus abusos. Ocultando el aliento en las sombras y fijando el pliego en madera visible, se le helará la sangre.",
+        "opts": [
+          {
+            "t": "Medir el intervalo de pasos de la ronda deslizándote de sombra en sombra sin rumor",
+            "stat": "tac",
+            "ok": "Clavaste el aviso a dos palmos del centinela sin que notara nada y saliste como brisa nocturna.",
+            "ko": "Casi pisas una rama seca del patio y tuviste que colgarte bajo el alero conteniendo el aire."
+          },
+          {
+            "t": "Lanzar sin un susurro una hoja certera que fije pliego y talismán justo sobre su cabecera",
+            "stat": "cra",
+            "ok": "Ni la llama de la vela tembló al clavarse; a la mañana siguiente palideció y enmendó su abuso.",
+            "ko": "La veta dura dejó corta la punta y tuviste que acercarte a hundirla con tu propia mano."
+          },
+          {
+            "t": "Redactar sus culpas con prosa severa y elevada que sacuda a la vez conciencia y pavor",
+            "stat": "spe",
+            "ok": "El escrito impecable corrió de boca en boca y, sin atreverse a represalias, devolvió lo robado.",
+            "ko": "El giro culto resultó algo denso de captar al principio, pero igual acabó encogiéndose de miedo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm15",
+      "m": "scene",
+      "title": "Partir las llamas con torbellino de espada: {a}",
+      "ladder": [
+        "pajar incendiado a la entrada del pueblo",
+        "cobertizo de leña humeante del callejón",
+        "hilera de puestos de telas envuelta en fuego",
+        "secadero ribereño salpicado de chispas",
+        "horno carbonero avivado por vendaval",
+        "archivo comarcal alcanzado por las llamas",
+        "cuadras ardientes de la posta caminera",
+        "patio del gran templo cercado por fuego",
+        "taller de armería próximo al polvorín",
+        "almacén exterior de palacio en pleno incendio"
+      ],
+      "scene": {
+        "setup": "Incendio — {a}: El calor furioso cierra todas las salidas dejando atrapados a quienes no lograron huir. Debes lanzar talismanes de viento y descargar un remolino de espada que abra en dos la cortina de fuego.",
+        "opts": [
+          {
+            "t": "Volcar toda tu energía en la hoja levantando un ciclón frontal que parta las llamas de cuajo",
+            "stat": "str",
+            "ok": "La ráfaga abrió el fuego como aguas partidas en dos y todos los atrapados salieron ilesos.",
+            "ko": "El vaho ardiente ahogó tu pecho haciendo temblar el giro, pero apretaste dientes y sostuviste el paso."
+          },
+          {
+            "t": "Leer corrientes y ruta de escape encadenando talismanes de viento para enlazar un corredor limpio",
+            "stat": "tac",
+            "ok": "El viento arcano empujó el hollín espeso al cielo y nadie sufrió siquiera una quemadura.",
+            "ko": "Un revés brusco de aire obligó a derribar de un tajo un tapial lateral para abrir desvío."
+          },
+          {
+            "t": "Guiar con voz serena y potente a la gente aterrada para que salga en orden sin atropellarse",
+            "stat": "cha",
+            "ok": "Tu grito firme serenó los ánimos; cubiertos con paños húmedos cruzaron a salvo la brecha abierta.",
+            "ko": "El gentío asustado se agolpó de golpe y cubrir la retaguardia chamuscó el borde de tu manga."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm16",
+      "m": "scene",
+      "title": "Despistar perseguidores con peleles de paja: {a}",
+      "ladder": [
+        "captores privados armados con garrotes",
+        "rastreadores de fugitivos con perros delante",
+        "matones atraídos por la recompensa",
+        "espías nocturnos sueltos por oficial venal",
+        "escoltas de cacique tras pasos justicieros",
+        "tropa provincial buscando con antorchas",
+        "patrulla cerrando cerco con orden de captura",
+        "partida armada bloqueando sendas serranas",
+        "escuadra secreta mezclada con sicarios",
+        "vanguardia de alguaciles cerrando ocho rutas"
+      ],
+      "scene": {
+        "setup": "Persecución — {a}: Debes arrastrar a pista falsa a quienes os pisan los talones para dar escape a tus compañeros. Animando muñecos de paja con talismán para que corran como personas y amagando de costado con aura, morderán el anzuelo.",
+        "opts": [
+          {
+            "t": "Trenzar varios muñecos precisos que imiten hasta ruido de pisadas corriendo al collado opuesto",
+            "stat": "cra",
+            "ok": "Engañados por el trote idéntico de los peleles, corrieron al cerro equivocado y tu grupo escapó.",
+            "ko": "Humedecido un talismán, un pelele cojeó y tuviste que espantar con aura al guardia receloso."
+          },
+          {
+            "t": "Soltar señuelos en cada cruce amenazando con aura los pies de los rezagados para partir su fila",
+            "stat": "tac",
+            "ok": "Sin saber cuál rastro seguir, se dividieron en tres grupos dando vueltas en vano hasta clarear.",
+            "ko": "Su cordón venía tan cerrado que debiste dejarte ver de lejos antes de esfumarte entre humo."
+          },
+          {
+            "t": "Reír a carcajadas sobre una peña agitando la túnica para atraerlos y esfumarse con paso ligero",
+            "stat": "cha",
+            "ok": "Mientras miraban pasmados la cumbre de la roca, desapareciste sin dejar huella alguna.",
+            "ko": "En plena risa voló un lazo que debiste cortar de un tajo, obligándote a correr un trecho extra."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm17",
+      "m": "scene",
+      "title": "Escarmentar abusones con fieras de tinta viva: {a}",
+      "ladder": [
+        "ebrio pendenciero que destroza taberna",
+        "rufianes que vuelcan puestos ambulantes",
+        "capataces portuarios que sisan jornales",
+        "forajidos que cobran peaje en la garganta",
+        "caciques que arrebatan escrituras de tierras",
+        "escribanos rapaces con excusa de tributos",
+        "siervos bravucones de casa poderosa",
+        "oficiales altivos que requisan caballos",
+        "guardias privados que avasallan la capital",
+        "escoltas soberbios de cortejo diplomático"
+      ],
+      "scene": {
+        "setup": "Abusones — {a}: Toca dar una lección inolvidable a quienes pisotean sin pudor a gente indefensa. Si infundes energía a bestias pintadas en rollo para que salten vivas acompañadas de destellos de espada, huirán despavoridos.",
+        "opts": [
+          {
+            "t": "Pintar con brío tigre y halcón a tinta sobre el rollo e invocarlos al aire con fuerza interna",
+            "stat": "cra",
+            "ok": "Al saltar rugiendo el tigre de tinta entre destellos de acero, a los bravucones se les doblaron las piernas.",
+            "ko": "La tinta fresca corrió un poco el trazo, pero el aura cortante bastó para helarles el espinazo."
+          },
+          {
+            "t": "Mientras la ilusión los deja mudos, afear sus faltas con sátira afilada que los ponga en ridículo",
+            "stat": "spe",
+            "ok": "Estalló la risa del público y, rojos de vergüenza, escaparon jurando no volver a abusar.",
+            "ko": "Heridos en su orgullo cargaron a ciegas y hubo que palmearles las muñecas con el lomo de la hoja."
+          },
+          {
+            "t": "Coordinarse con la fiera ilusoria partiendo limpio un objeto pétreo cercano para lucir poderío",
+            "stat": "str",
+            "ok": "Ver partir sin roce el borde de un mortero de piedra los dejó lívidos y postrados en tierra.",
+            "ko": "El grito salió tan recio que asustó también a vecinos y dejaste unas monedas por el susto."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm18",
+      "m": "scene",
+      "title": "Despejar camino cerrado con tajo de trueno: {a}",
+      "ladder": [
+        "peñasco redondo caído sobre el collado",
+        "árbol añoso derribado cruzando la senda",
+        "estrato rocoso hundido por alud serrano",
+        "mole caída que encerró mineros dentro",
+        "atascamiento de troncos en esclusa crecida",
+        "pared de granito desplomada en el muelle",
+        "gran derrumbe de rocas en ruta de carga",
+        "barricada pesada de madera dura extramuros",
+        "peña azulada caída en subida a almenara",
+        "roca colosal que tapona garganta de abasto"
+      ],
+      "scene": {
+        "setup": "Bloqueo — {a}: Sin modo de apartar semejante mole, las caravanas aguardan detenidas. Envolviendo la hoja en talismán de trueno para descargar siguiendo la veta, partirás en dos hasta el bloque más duro.",
+        "opts": [
+          {
+            "t": "Concentrar estallido de trueno y energía entera en la punta descargando un tajo frontal pleno",
+            "stat": "str",
+            "ok": "Retumbó un trueno en cielo claro, la mole se abrió limpia en dos y la vía quedó expedita.",
+            "ko": "El rebote sacudió fuerte el antebrazo, pero un segundo tajo terminó de abrir la brecha."
+          },
+          {
+            "t": "Hallar antes la fisura más débil de la veta para partirla como cuña gastando mínima energía",
+            "stat": "int",
+            "ok": "El aura de trueno entró por una grieta fina y hendió el centro sin saltar una sola esquirla.",
+            "ko": "La grieta visible era superficial y hubo que buscar otra veta lateral para completar el corte."
+          },
+          {
+            "t": "Pegar varios talismanes a tramos exactos y detonarlos al unísono mediante aura encadenada",
+            "stat": "cra",
+            "ok": "Chispas azules estallaron en hilera troceando el bloque en pedazos fáciles de retirar a mano.",
+            "ko": "El último sello prendió tarde y remataste a pulso la esquina restante con la hoja."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm19",
+      "m": "scene",
+      "title": "Barrer miasmas con danza de brisa limpia: {a}",
+      "ladder": [
+        "ciénaga estancada tras la aldea",
+        "cañada termal de vapores sulfurosos",
+        "vieja galería húmeda cubierta de moho",
+        "hondonada sureña cargada de vaho denso",
+        "cuenca montañesa tupida de hierbas tóxicas",
+        "pozo de campamento rondado por peste",
+        "boca de mina vieja con vaho oscuro",
+        "marisma costera cubierta de niebla acre",
+        "patio de fuerte lleno de sahumerio turbio",
+        "jardín real impregnado de humo soporífero"
+      ],
+      "scene": {
+        "setup": "Zona — {a}: Un aire viciado y espeso se acumula en el fondo mareando a todo el que se acerca. Destapando tu calabaza de viento puro y agitando amplios giros de espada mezclarás las corrientes hasta limpiar el valle.",
+        "opts": [
+          {
+            "t": "Cerrar firme el aliento y encadenar amplios giros pesados para empujar el vaho turbio al cielo",
+            "stat": "str",
+            "ok": "El vendaval de espada barrió la bruma amarillenta y dejó entrar aire fresco con aroma a pino.",
+            "ko": "Agitar el acero conteniendo el aire oprimió el pecho y exigió apartarse a tomar una píldora."
+          },
+          {
+            "t": "Medir cotas y canal de brisa soltando sellos purificadores justo en la garganta del viento",
+            "stat": "int",
+            "ok": "Con mínima energía provocaste corriente cruzada natural que lavó hasta el último rincón.",
+            "ko": "La hondura del valle frenó la salida inferior y debiste sumar dos ráfagas más de espada."
+          },
+          {
+            "t": "Grabar signos finos en la boca de la calabaza para esparcir rocío purificador en neblina pareja",
+            "stat": "cra",
+            "ok": "Una brisa limpia como rocío matinal posó en rededor devolviendo buen color a los mareados.",
+            "ko": "Destapar con prisa volcó el chorro a un solo lado y tocó recorrer a pie el resto del terreno."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm20",
+      "m": "scene",
+      "title": "Descubrir intruso con reflejo lunar de hoja: {a}",
+      "ladder": [
+        "alero de granero comunal lleno de sacos",
+        "tejado de biblioteca de escuela comarcal",
+        "tapia principal de posada con arcas de plata",
+        "pabellón anexo de posta de cartas secretas",
+        "galería de armería con tratados militares",
+        "torreón de almacén de víveres del fuerte",
+        "patio trasero de legación con pliegos reales",
+        "tienda mayor fronteriza con mapas secretos",
+        "pabellón serrano que guarda anales reales",
+        "muro pétreo de alcoba real del sello"
+      ],
+      "scene": {
+        "setup": "Vigilancia — {a}: Llega aviso de pisadas furtivas en la sombra nocturna y cunde la alerta. Reflejando la luz de luna sobre tu hoja pulida cargada de energía, ninguna silueta agazapada tendrá dónde esconderse.",
+        "opts": [
+          {
+            "t": "Alzar el acero claro como espejo de agua barriendo sin dejar hueco cada rincón en penumbra",
+            "stat": "cra",
+            "ok": "El destello plateado bañó las vigas y descubrió de lleno a un infiltrado de máscara negra.",
+            "ko": "Una nube tapó la luna a medio barrido y tuviste que guiarte por el roce del viento en tela."
+          },
+          {
+            "t": "Abrir adrede un hueco falso al otro lado y cerrarle la huida con reflejo lunar y red de sellos",
+            "stat": "tac",
+            "ok": "Creyendo libre el paso salió de su escondite y quedó atrapado sin remedio entre luz y cuerdas.",
+            "ko": "Receloso, no salía del hueco hasta que hiciste vibrar las tejas con aura obligándolo a saltar."
+          },
+          {
+            "t": "Deducir con calma su ruta por leves indicios para iluminar de golpe el único escondite posible",
+            "stat": "int",
+            "ok": "Siguiendo el rocío barrido apuntaste el haz directo al espía oculto, atrapándolo en seco.",
+            "ko": "Sus huellas se cruzaron con las de un gato en el primer punto, pero lo hallaste en la sombra vecina."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm21",
+      "m": "scene",
+      "title": "Tender cuerda salvavidas con espada volante: {a}",
+      "ladder": [
+        "repisa musgosa y resbaladiza del monte",
+        "hoyo profundo hundido en cañada serrana",
+        "extremo roto de puente colgante del valle",
+        "islote rocoso cercado por aguas bravas",
+        "saliente estrecho a mitad de precipicio",
+        "pared de cantera con cuerdas cortadas",
+        "arista nevada aislada por un alud",
+        "peñón costero batido por oleaje alto",
+        "orilla opuesta de foso con puente quemado",
+        "terraza de roca sobre abismo insondable"
+      ],
+      "scene": {
+        "setup": "Rescate — {a}: Personas aisladas sin vía de salida aguardan auxilio en equilibrio precario. Atando cuerda recia de seda y sello fijador al pomo para clavar la hoja a distancia, tenderás al instante una línea de vida.",
+        "opts": [
+          {
+            "t": "Apuntar con lanzamiento arcano a una grieta firme de roca viva para clavar hondo la hoja",
+            "stat": "cra",
+            "ok": "El acero entró sin desvío en roca sólida, prendió el sello fijador y quedó tensa la cuerda.",
+            "ko": "El primer tiro dio en piedra blanda; recogiste cuerda y volviste a clavarla en veta firme."
+          },
+          {
+            "t": "Sostener a pulso con energía interna y brazos firmes el peso de todos mientras cruzan la cuerda",
+            "stat": "str",
+            "ok": "Tus brazos inconmovibles trajeron a salvo hasta ancianos y niños sin que faltara nadie.",
+            "ko": "Al subir al último ardían las palmas raspadas, pero no aflojaste un ápice la cuerda."
+          },
+          {
+            "t": "Instruir con voz cálida y segura sobre cómo aferrar la soga a quienes tiemblan sin dar paso",
+            "stat": "cha",
+            "ok": "Cobraron ánimo con tu aliento sereno, acompasaron manos y regresaron todos sanos y salvos.",
+            "ko": "Uno quedó petrificado mirando abajo y cruzaste tú mismo sobre la cuerda para traerlo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm22",
+      "m": "scene",
+      "title": "Resguardar campamento con cerco de cinco dagas: {a}",
+      "ladder": [
+        "fogata de viajeros sorprendidos por el ocaso",
+        "vivaque de buhoneros con fardos abiertos",
+        "choza forestal donde duermen herboristas",
+        "patio de templo en ruinas bajo aguacero",
+        "loma de carpas de familias damnificadas",
+        "alto nocturno de carretas de grano fiscal",
+        "refugio serrano de aldeanos desplazados",
+        "campamento fronterizo de enviados secretos",
+        "tiendas de cura de heridos junto al cuartel",
+        "perímetro montañés de parada del cortejo real"
+      ],
+      "scene": {
+        "setup": "Campamento — {a}: Caída la oscuridad, urge levantar defensa contra fieras y merodeadores nocturnos. Clavando cinco dagas con sellos según los cinco elementos, cualquier intruso que pise el borde hará sonar alarma limpia.",
+        "opts": [
+          {
+            "t": "Medir distancia y hondura exactas de las cinco dagas en ciclo armónico para enlazar la barrera",
+            "stat": "int",
+            "ok": "Un velo sutil quedó cerrado sin brechas y las sombras que rondaron se alejaron solas.",
+            "ko": "El suelo desigual desajustó los polos de agua y fuego, exigiendo reajustarlos a medianoche."
+          },
+          {
+            "t": "Colgar en cada daga cascabel de bronce y sello sensible para que cante el acero al menor roce",
+            "stat": "cra",
+            "ok": "Un ladrón furtivo al alba huyó espantado por el timbre cristalino sin tocar un solo fardo.",
+            "ko": "Una hoja arrastrada por la brisa hizo sonar en falso un cascabel y despertó a varios."
+          },
+          {
+            "t": "Rondar antes las sendas exteriores tendiendo doble línea de sellos trampa para cortar accesos",
+            "stat": "tac",
+            "ok": "Gracias al doble cordón nadie oyó un solo ruido dentro y descansaron con sueño reparador.",
+            "ko": "Dar vuelta tan amplia empapó tu ropa de rocío y terminaste velando junto a la lumbre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm23",
+      "m": "scene",
+      "title": "Cortar solo el cinturón con hoja de bambú: {a}",
+      "ladder": [
+        "matón ebrio que presume puños en feria",
+        "fanfarrón local que alborota el ruedo",
+        "espadachín pendenciero con espada de madera",
+        "retador errante que rompe letreros de escuelas",
+        "jefe de mesnada que hostiga mercaderes",
+        "hidalgo arrogante que altera el examen marcial",
+        "instructor venal que tuerce fallos por soborno",
+        "oficial fronterizo que intimida aldeanos",
+        "jefe de escolta que se proclama invencible",
+        "agregado extranjero que desdeña artes locales"
+      ],
+      "scene": {
+        "setup": "Fanfarrón — {a}: Haciendo alarde de fuerza ante el gentío, busca pelea con arrogancia insoportable. Si sin desenvainar siquiera lanzas una hoja de bambú cargada de aura que corte limpio su cinturón, bajarás sus humos sin sangre.",
+        "opts": [
+          {
+            "t": "Disparar con el dedo una hoja verde de bambú que parta el nudo de tela sin rozar la piel",
+            "stat": "cra",
+            "ok": "Un silbido partió su faja y, viéndolo sujetarse los calzones, estallaron risas y aplausos.",
+            "ko": "Giró el torso de golpe y cortaste antes su bocamanga, precisando segunda hoja para el cinto."
+          },
+          {
+            "t": "Abanicarse con sonrisa serena y soltar una broma aguda que desarme primero su compostura",
+            "stat": "cha",
+            "ok": "Encendido por tu aplomo e ingenio, lanzó golpes al vacío hasta rendirse de rodillas él solo.",
+            "ko": "La burla lo enfureció más, cargó a ciegas y debiste apartarte para que cayera de bruces."
+          },
+          {
+            "t": "Guiar su embestida con paso circular suave haciendo que tropiece con su propio impulso",
+            "stat": "tac",
+            "ok": "Sus golpes cortaron aire vacío y acabó rodando desairado por el patio con la faja suelta.",
+            "ko": "Dar poco giro solo lo hizo tambalear y añadiste un toque suave de vaina para sentarlo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm24",
+      "m": "scene",
+      "title": "Amansar sin herir con sello calmante y vaina: {a}",
+      "ladder": [
+        "buey de carga suelto en pleno mercado",
+        "jauría brava escapada del cercado",
+        "jabalina furiosa rozada por una flecha",
+        "corcel de posta desbocado por un trueno",
+        "manada hambrienta bajada hasta la aldea",
+        "oso negro rugiendo tras rozar un cepo",
+        "leopardo de risco que acorrala herboristas",
+        "lince montañés que ronda los terneros",
+        "gran oso pardo cerrando senda serrana",
+        "gran tigre señor del monte que aterra la villa"
+      ],
+      "scene": {
+        "setup": "Fiera — {a}: Alterada de pronto, embiste furiosa mientras la gente huye despavorida. Lanzar un sello aromático calmante frente a sus ojos y pulsar suave con la vaina su punto vital del cuello la sosegará sin sangrarla.",
+        "opts": [
+          {
+            "t": "Prender delante aroma sedante del talismán y tocar exacto con la vaina el punto de su cerviz",
+            "stat": "cra",
+            "ok": "El perfume herbal y la energía suave acompasaron su resuello hasta que dio media vuelta mansa.",
+            "ko": "Sus sacudidas desviaron el primer toque y hubo que sumar más sellos para calmarla poco a poco."
+          },
+          {
+            "t": "Recibir de frente su embestida con pantalla de energía impidiendo que alcance a los vecinos",
+            "stat": "str",
+            "ok": "Frenada en seco contra tu vaina firme sin ganar un palmo, cedió a tu temple y retrocedió.",
+            "ko": "El choque te desplazó dos pasos atrás, pero mantuviste línea y nadie resultó herido."
+          },
+          {
+            "t": "Enviar en ondas de energía un cántico grave y sereno que aplaque su espanto y fiereza",
+            "stat": "spe",
+            "ok": "La vibración honda como campana de templo aflojó su guardia y se internó quieta en el bosque.",
+            "ko": "Los gritos del gentío rompieron la onda y primero debiste alejarlos para lograr calmarla."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm25",
+      "m": "scene",
+      "title": "Levantar el ánimo del pueblo con vuelo de espadas: {a}",
+      "ladder": [
+        "plaza del pozo serrano abatida por sequía",
+        "muelle pesquero encogido por cobro de tributos",
+        "centro de mercado sombrío en año escaso",
+        "explanada del vado llena de peones exhaustos",
+        "cruce frente al juzgado callado ante abusos",
+        "calle bajo el fuerte inquieta por rumores",
+        "patio de reparto de gachas fuera de gobernación",
+        "plaza del portón cargada de quejas judiciales",
+        "avenida del campanario cortada por magnates",
+        "gran avenida ministerial colmada de pueblo"
+      ],
+      "scene": {
+        "setup": "Plaza — {a}: Agobiada por las penas, la gente camina con hombros caídos donde ya no se oyen risas. Elevarse al aire como pisando nubes en danza prodigiosa de espadas y sellos multicolores devolverá aliento y esperanza.",
+        "opts": [
+          {
+            "t": "Alzarse ondeando la túnica entre danza aérea de hojas y lluvia de flores de papel de cinco colores",
+            "stat": "cha",
+            "ok": "El cielo bordado de aceros y flores desató vítores atronadores que devolvieron vida a las calles.",
+            "ko": "Una racha ladeó las flores de papel, pero tu risa franca y pirueta aérea arrancaron aplausos."
+          },
+          {
+            "t": "Engranar sin fallo ruta de sellos y espadas flotantes para trazar en el cielo signos de buen augurio",
+            "stat": "cra",
+            "ok": "Ante las letras luminosas de paz dibujadas en lo alto, chicos y grandes pidieron deseos sonriendo.",
+            "ko": "Un sello se consumió pronto en el trazo final y completaste la letra con estela pura de acero."
+          },
+          {
+            "t": "Cerrar la exhibición con palabras vibrantes que consuelen al pueblo y reprendan toda injusticia",
+            "stat": "spe",
+            "ok": "Tu voz valiente desató nudos guardados en el pecho y brotaron aplausos con ojos húmedos.",
+            "ko": "Guardias cercanos se acercaron recelosos, así que cerraste breve el saludo y te esfumaste en alto."
+          }
+        ]
+      }
+    }
+  ]
+}

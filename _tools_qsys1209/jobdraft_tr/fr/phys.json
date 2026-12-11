@@ -1,0 +1,1018 @@
+{
+  "job": "phys",
+  "name": "Physicien",
+  "chapters": [
+    "Gardien d'ombre du cadran solaire",
+    "Gardien du flotteur de clepsydre",
+    "Jaugeur des poids et mesures",
+    "Accordeur acoustique de diapasons",
+    "Observateur météo du district",
+    "Cadet de l'Observatoire royal",
+    "Officier clepsydre du Heumgyeonggak",
+    "Docteur du ton musical royal",
+    "Officier du calendrier du Ganuidae",
+    "Grand maître des principes naturels"
+  ],
+  "templates": [
+    {
+      "id": "ph01",
+      "m": "scene",
+      "title": "Calibrer l'angle d'ombre sur {a}",
+      "ladder": [
+        "une planche à gnomon d'école de village",
+        "un cadran solaire plat en pierre au marché",
+        "un petit cadran solaire devant le pavillon Myeongnyundang",
+        "un cadran en pierre au carrefour d'un relais postal",
+        "un cadran en bronze à fil à plomb de cour provinciale",
+        "un cadran portatif au poste d'une forteresse de montagne",
+        "un cadran hémisphérique public au carrefour de Jongnu",
+        "le cadran hémisphérique étalon près du pont Hyejeong",
+        "le grand gnomon de solstice de l'Observatoire royal",
+        "le cadran royal soleil-étoiles du pavillon Heumgyeonggak"
+      ],
+      "scene": {
+        "setup": "Sur {a}, l'ombre projetée par la pointe du gnomon manque le vrai midi solaire et sème la confusion dans l'heure quotidienne. Soit le socle de pierre s'est tassé de biais, soit l'inclinaison polaire de l'aiguille s'est faussée.",
+        "opts": [
+          {
+            "t": "Relier les pointes d'ombre du matin et du soir sur un cercle concentrique pour retracer la vraie ligne méridienne",
+            "stat": "int",
+            "ok": "Le nord vrai et l'inclinaison du gnomon s'alignent sans l'ombre d'une erreur, accordant parfaitement lignes saisonnières et repères horaires.",
+            "ko": "Des nuages passagers masquent le soleil sur un bord du cercle, faussant le tracé du méridien."
+          },
+          {
+            "t": "Remplir d'eau la rainure du socle pour trouver le niveau, puis caler la base avec des coins de pierre et du plomb fondu",
+            "stat": "cra",
+            "ok": "L'eau reste plane comme un miroir, guidant nettement la pointe d'ombre le long de chaque arc saisonnier.",
+            "ko": "En refroidissant, le plomb coulé soulève un bord et décale les lectures du soir d'une demi-graduation."
+          },
+          {
+            "t": "Viser l'Étoile polaire et la Grande Ourse la nuit pour fixer le nord vrai avant de vérifier l'échelle de jour",
+            "stat": "tac",
+            "ok": "Les relèvements stellaires nocturnes et les ombres solaires diurnes s'accordent si bien que nul ne doute plus de l'heure.",
+            "ko": "Un épais brouillard d'aube monte avant la fin de la visée polaire et le jour se lève trop tôt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph02",
+      "m": "scene",
+      "title": "Réguler le débit d'eau dans {a}",
+      "ladder": [
+        "une petite jarre compte-gouttes de lecture d'académie",
+        "un vase à eau simple de temple pour les chants de l'aube",
+        "un pot à gouttes portatif de calcul des marées au port",
+        "un vase de garde en bronze sur les remparts de forteresse",
+        "un bassin récepteur à deux étages de tour du tambour",
+        "une clepsydre à trois réservoirs pour les portes de la capitale",
+        "un vase d'étalonnage de précision de la salle de garde astronomique",
+        "la clepsydre auxiliaire de veille nocturne de Changgyeonggung",
+        "la clepsydre automatique principale du Borugak à Gyeongbokgung",
+        "l'horloge céleste hydraulique royale du Heumgyeonggak"
+      ],
+      "scene": {
+        "setup": "Dans {a}, la pression faiblit quand le réservoir baisse, ralentissant la montée de la tige graduée tard la nuit. Il faut garder constant le niveau du bassin tampon tout en corrigeant le dépôt minéral et la viscosité hivernale dans le bec.",
+        "opts": [
+          {
+            "t": "Calculer la hauteur du déversoir sur un bac auxiliaire afin que la pression supérieure reste invariable",
+            "stat": "int",
+            "ok": "La pression reste parfaitement stable à chaque veille, hissant la tige graduée à l'unisson du midi solaire.",
+            "ko": "Un trop-plein trop étroit fait grimper la pression dès qu'on verse vite, propulsant la tige en avance."
+          },
+          {
+            "t": "Passer un fil de soie dans le fin bec de jade pour ôter le dépôt et tiédir le support avec un brasero",
+            "stat": "cra",
+            "ok": "Même par nuit glaciale, la viscosité de l'eau reste uniforme et le tambour de l'aube sonne à l'heure exacte.",
+            "ko": "Un brin de soie s'accroche dans l'étroit conduit, amincissant la goutte et retardant le carillon."
+          },
+          {
+            "t": "Former les veilleurs de nuit à des horaires stricts de remplissage et au contrôle de la tige",
+            "stat": "cha",
+            "ok": "Chaque équipe maintient le niveau d'eau sans le moindre écart, gardant les signaux horaires impeccables.",
+            "ko": "Un veilleur somnolent verse un seau entier d'un coup, faisant tanguer le flotteur et libérer la bille trop tôt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph03",
+      "m": "scene",
+      "title": "Mesurer la déclinaison magnétique sur {a}",
+      "ladder": [
+        "une aiguille flottante d'herboriste pour bois brumeux",
+        "une boussole géomantique de poche de bûcheron",
+        "un plateau-boussole de géomancien aux huit trigrammes",
+        "un compas de navire céréalier côtier contre les récifs",
+        "une boussole plate de cartographe des routes de poste",
+        "une boussole de marche portative d'éclaireur frontalier",
+        "un compas de navire de guerre panokseon pour manœuvres nocturnes",
+        "un compas océanique à double anneau de navire d'ambassade",
+        "une boussole d'arpentage à trente-six points de l'Observatoire royal",
+        "le grand compas azimutal royal de bornage des frontières"
+      ],
+      "scene": {
+        "setup": "Sur {a}, le nord magnétique dérive légèrement du nord vrai polaire, faussant les relèvements lointains. Il faut restaurer l'aimantation de l'aiguille et graver la déclinaison locale directement sur le cadran.",
+        "opts": [
+          {
+            "t": "Mesurer l'angle exact entre l'Étoile polaire et l'aiguille, puis décaler le zéro du cadran de cette déclinaison",
+            "stat": "int",
+            "ok": "La déviation magnétique bien corrigée, les voyageurs repèrent les points éloignés même dans un épais brouillard.",
+            "ko": "Des outils de fer oubliés à proximité attirent l'aiguille, vous faisant graver un faux décalage."
+          },
+          {
+            "t": "Frotter l'aiguille d'acier en un seul sens sur de la magnétite naturelle et la suspendre sur fil de soie ou sur l'eau",
+            "stat": "cra",
+            "ok": "Le frottement disparaît et l'aimantation bondit, ramenant aussitôt l'aiguille sur l'axe nord-sud après tout choc.",
+            "ko": "Frotter la magnétite en va-et-vient annule la charge, laissant l'aiguille dériver faiblement."
+          },
+          {
+            "t": "Monter la cuvette dans deux anneaux concentriques à pivots perpendiculaires pour résister aux vagues",
+            "stat": "tac",
+            "ok": "Même sur une forte houle, la cuvette du compas reste de niveau et garde le navire sur sa route.",
+            "ko": "Des pivots grippés se bloquent quand le pont gîte, inclinant la cuvette jusqu'à ce que l'aiguille frotte le fond."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph04",
+      "m": "scene",
+      "title": "Régler lentilles et miroirs concaves pour {a}",
+      "ladder": [
+        "les lunettes de lecture en cristal d'un vieux maître d'école",
+        "un miroir ardent en bronze de tour à fanal",
+        "une loupe d'inspection en cristal de Nampo d'orfèvre",
+        "un capot de lanterne convergent pour veilleurs de nuit",
+        "une longue-vue monoculaire de guet en forteresse",
+        "un miroir réflecteur de phare d'un port naval",
+        "un projecteur solaire à sténopé de l'Observatoire royal",
+        "une chambre noire à projection du Bureau de peinture",
+        "un miroir solaire sacré en bronze pour les rites de Jongmyo",
+        "un télescope royal longue portée d'observation au palais"
+      ],
+      "scene": {
+        "setup": "Sur {a}, une courbure irrégulière disperse la lumière au lieu de la concentrer en un point net, brouillant l'image. Il faut calculer la courbure focale et polir la surface afin que les rayons réfractés ou réfléchis convergent proprement.",
+        "opts": [
+          {
+            "t": "Mesurer où les rayons solaires parallèles forment le point le plus vif et en déduire le rayon de courbure",
+            "stat": "int",
+            "ok": "Le foyer se cale si nettement que l'amadou d'armoise fume aussitôt et que l'écriture fine devient limpide.",
+            "ko": "Négliger l'aberration sphérique des bords laisse le centre vif tandis que des franges irisées brouillent le pourtour."
+          },
+          {
+            "t": "Meuler la face courbe en cercles concentriques avec de la poudre de grenat fine et du daim pour effacer les micro-ondulations",
+            "stat": "cra",
+            "ok": "Polie comme une eau calme, la surface rassemble les rayons jadis épars en un seul faisceau pur.",
+            "ko": "Une pression inégale de la main déplace le centre optique, dédoublant chaque forme observée."
+          },
+          {
+            "t": "Négocier avec des maîtres lapidaires pour obtenir un cœur de cristal de roche pur, sans bulles ni veines internes",
+            "stat": "biz",
+            "ok": "Un cristal blanc sans défaut double la transmission lumineuse, rendant l'optique finie deux fois plus claire.",
+            "ko": "Un bloc de cristal bon marché cache une fissure interne et se fend le long de la veine au polissage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph05",
+      "m": "scene",
+      "title": "Accorder fréquence et hauteur sur {a}",
+      "ladder": [
+        "une petite cloche d'appel en laiton pour écoliers",
+        "une paire de grelots clairs de colporteur au marché",
+        "un tuyau-diapason en bambou d'école confucéenne",
+        "un gong de temple en bronze pour la cadence des sutras",
+        "l'espacement des frettes d'un geomungo provincial",
+        "une pierre sonore en équerre d'atelier de lutherie",
+        "le tuyau-diapason étalon Hwangjong du Bureau de musique",
+        "un carillon de douze cloches en bronze pour Jongmyo",
+        "un jeu royal de lithophones en jade de Namyang",
+        "l'étalon acoustique royal unifiant poids et musique"
+      ],
+      "scene": {
+        "setup": "À l'écoute, {a} sonne un peu plus haut que le ton de base Hwangjong, créant un battement qui gâche l'harmonie d'ensemble. Il faut rogner la longueur du tube ou l'épaisseur du métal et de la pierre jusqu'à égaler les vibrations.",
+        "opts": [
+          {
+            "t": "Calculer les rapports exacts de longueur et d'épaisseur par la méthode des tiers et le volume de grains de millet",
+            "stat": "int",
+            "ok": "Frappés ensemble, les deux sons perdent tout battement vacillant et résonnent dans une pure harmonie.",
+            "ko": "Négliger la chaleur de l'air fait monter la hauteur du tuyau dès qu'on l'entre dans une salle chauffée."
+          },
+          {
+            "t": "Polir la surface aussi fin que du papier à la poudre de pierre à aiguiser plutôt qu'au ciseau pour baisser le ton peu à peu",
+            "stat": "cra",
+            "ok": "S'arrêter juste sur la note visée sans trop entamer préserve une résonance profonde et durable.",
+            "ko": "Un coup de ciseau impatient enlève trop de matière et fait chuter la hauteur sans retour."
+          },
+          {
+            "t": "Associer l'oreille des vieux musiciens de cour aux perles de résonance sur fil de soie pour vérifier à vue et à l'ouïe",
+            "stat": "cha",
+            "ok": "Voir la perle frémir uniquement sur sa vraie note convainc même les musiciens de cour les plus exigeants.",
+            "ko": "Le vacarme de la rue filtre dans la cour d'essai, masquant un léger heurt dans les harmoniques aiguës."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph06",
+      "m": "scene",
+      "title": "Étalonner cylindres et jauges de pluie sur {a}",
+      "ladder": [
+        "une jarre pluviométrique en terre cuite de ferme",
+        "un seau à pluie en bois de canton pour les retenues",
+        "un petit pluviomètre en fer dans la cour du magistrat",
+        "un cylindre d'alerte crue au bord du ruisseau d'un relais",
+        "un pluviomètre étalon en cuivre pour l'impôt des récoltes",
+        "un lourd pluviomètre sur pierre de camp naval",
+        "un pluviomètre provincial étalon en bronze pour la cour",
+        "une jauge de crue reliée au pont Supyogyo pour Hanseong",
+        "le grand pluviomètre Geumyeong de l'Observatoire royal",
+        "le pluviomètre royal d'inspection devant le palais du Prince héritier"
+      ],
+      "scene": {
+        "setup": "Avec {a}, un bord et un alésage de diamètres inégaux ou des éclaboussures depuis les pierres du socle faussent les relevés entre districts. Le conduit doit suivre la géométrie d'un vrai cylindre et chaque règle Jucheok concorder.",
+        "opts": [
+          {
+            "t": "Prouver mathématiquement que l'aire du bord doit égaler la section interne pour garder la vraie hauteur quelle que soit la largeur",
+            "stat": "int",
+            "ok": "Des récipients de largeurs diverses mesurent exactement les mêmes chi et pun sous une averse, fondant une norme nationale.",
+            "ko": "Laisser un fond légèrement conique tel quel gonfle les relevés de hauteur lors de fines bruines."
+          },
+          {
+            "t": "Surélever le socle de pierre hors de portée des éclaboussures et graver des repères laqués sur des règles de bambou séché",
+            "stat": "cra",
+            "ok": "Les éclaboussures boueuses n'atteignent pas le bord même sous l'orage, et la règle laquée ne gonfle pas au contact de l'eau.",
+            "ko": "Une couche de laque trop mince laisse l'humidité gonfler le bois lors du relevé, étirant les graduations."
+          },
+          {
+            "t": "Déplacer le socle au centre dégagé de la cour, loin des gouttières et des branches agitées par le vent",
+            "stat": "tac",
+            "ok": "Peu importe d'où soufflent les rafales, seule la pluie tombée du ciel s'accumule sans erreur.",
+            "ko": "Placé trop près d'un haut mur, l'appareil est abrité des grains et ne recueille que la moitié de la pluie."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph07",
+      "m": "scene",
+      "title": "Calculer la flottabilité et la ligne de charge pour {a}",
+      "ladder": [
+        "un petit bachot transportant des ballots de marché",
+        "une barque à fond plat chargée de fagots de bois",
+        "une barge d'estran transportant des sacs de sel marin",
+        "un robuste chaland de Mapo chargé de pierres de taille",
+        "un navire côtier à fond plat transportant le grain fiscal de la mer de l'Ouest",
+        "un navire hauturier de tribut de Tamna bravant la houle",
+        "un navire de guerre panokseon armé de canons et de vivres",
+        "un navire blindé à pavois franchissant les rapides de Ganghwa",
+        "une barge spéciale transportant des planches d'imprimerie et des cloches",
+        "la flottille royale de pontons soutenant le pont fluvial du roi"
+      ],
+      "scene": {
+        "setup": "Sur {a}, il faut peser l'eau déplacée face au tirant d'eau de la coque pour peindre une ligne de charge sûre. Les navires chargés à plein en eau douce ou entrant en estuaire depuis la mer salée s'enfoncent différemment et risquent de s'échouer.",
+        "opts": [
+          {
+            "t": "Calculer l'écart de densité entre eau fluviale et eau de mer ainsi que le volume immergé pour tracer une double ligne de charge",
+            "stat": "int",
+            "ok": "En passant de la mer salée à l'embouchure, le navire frumentaire franchit chaque banc de sable et accoste sans encombre.",
+            "ko": "Faute d'avoir prévu l'enfoncement accru en eau douce, la coque trop chargée racle un haut-fond de l'estuaire."
+          },
+          {
+            "t": "Tailler une maquette en bois à l'échelle exacte et la lester de poids en laiton dans un baquet pour tester sa stabilité",
+            "stat": "cra",
+            "ok": "Les essais livrent un plan d'arrimage précis plaçant les lourdes charges au fond, contre la quille, pour éviter le chavirage.",
+            "ko": "Le bois brut de la maquette s'imbibe d'eau et fausse l'estimation du déplacement sous la flottabilité réelle."
+          },
+          {
+            "t": "Simuler en public le naufrage d'une maquette devant armateurs et barreurs cupides pour imposer le respect des lignes de charge",
+            "stat": "cha",
+            "ok": "En voyant la maquette surchargée chavirer d'un coup, chaque batelier accepte de respecter le repère peint.",
+            "ko": "Les simples mises en garde n'empêchent pas les équipages d'embarquer en secret du fret de nuit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph08",
+      "m": "scene",
+      "title": "Concevoir leviers et palans composés pour {a}",
+      "ladder": [
+        "une bascule à contrepoids pour remonter les seaux d'un puits profond",
+        "un bâti à levier en bois pour soulever de lourdes meules",
+        "une poulie de quai à brin simple pour décharger des sacs de sel",
+        "un dispositif à pince de fer pour dégager des blocs de granit",
+        "un treuil à étages pour suspendre une grande cloche de temple",
+        "un palan à deux réas hissant un canon de bronze sur un parapet",
+        "un cabestan halant une coque échouée hors de la vase",
+        "un palan multipoulies relevant de lourdes ancres de pont flottant",
+        "un palan à quatre réas posant d'énormes pierres de socle du palais",
+        "la grue de précision hissant à niveau une pierre d'autel de tombe royale"
+      ],
+      "scene": {
+        "setup": "Installer {a} doit permettre à une petite équipe de hisser un poids immense sans ballant. Mal calculer le rapport de levier ou le nombre de poulies mobiles concentre la tension sur un seul brin, rompant les cordes ou brisant les mâts.",
+        "opts": [
+          {
+            "t": "Calculer les rapports de levier et le nombre de brins porteurs des poulies mobiles pour garder une tension sûre",
+            "stat": "int",
+            "ok": "Une poignée d'hommes tournant le cabestan soulève une masse rocheuse aussi aisément qu'une plume.",
+            "ko": "Oublier que le mouflage multiplie la longueur de corde à haler fait déborder le tambour à mi-course."
+          },
+          {
+            "t": "Monter des coussinets de bouleau graissés au saindoux sur les axes et poser un cliquet antiretour",
+            "stat": "cra",
+            "ok": "Les réas tournent sans bruit et le cliquet de fer bloque net dès qu'on lâche les barres.",
+            "ko": "Des gorges de poulie rugueuses écorchent le chanvre, effilochant la corde et la chauffant dangereusement."
+          },
+          {
+            "t": "Unifier les chants de halage et les signaux de drapeau pour hisser les deux palans bien d'aplomb",
+            "stat": "tac",
+            "ok": "Les deux côtés montent parfaitement de niveau et déposent la pierre sur son lit sans la moindre rayure.",
+            "ko": "L'équipe de gauche tire trop tôt, déportant le centre de gravité et faisant trembler la chèvre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph09",
+      "m": "scene",
+      "title": "Installer un siphon atmosphérique pour {a}",
+      "ladder": [
+        "un siphon de brasserie soutirant le vin de riz clair sans troubler la lie",
+        "un tube de teinturerie transvasant l'indigo chaud sans basculer les cuves",
+        "un tuyau de bambou passant par-dessus une digue pour irriguer les rizières basses",
+        "un conduit de drainage minier évacuant l'eau d'un puisard par-dessus une bosse",
+        "un siphon de vidange en bambou vidant une citerne rocheuse de forteresse",
+        "un siphon de cale évacuant l'eau de mer par-dessus le plat-bord d'un navire",
+        "un drain étanche extrayant l'eau de fonte d'une glacière sans l'ouvrir",
+        "un tube de cuivre courbé transvasant la sauce soja claire des jarres d'État",
+        "un conduit caché franchissant un tertre pour réguler les étangs du palais",
+        "un conduit sans pompe alimentant en circuit fermé la cascade du Heumgyeonggak"
+      ],
+      "scene": {
+        "setup": "Mettre en place {a} exige d'amorcer un tube courbé en bambou ou en cuivre plein de liquide pour que la différence de niveau et la pression de l'air fassent franchir la crête. La moindre fuite d'air ou un sommet trop haut coupe net le siphon.",
+        "opts": [
+          {
+            "t": "Calculer le plafond d'aspiration atmosphérique et la chute de sortie pour garder la crête assez basse",
+            "stat": "int",
+            "ok": "Dès qu'on ôte le bouchon de sortie, le liquide franchit la crête tout seul en un flot régulier.",
+            "ko": "Placer la sortie plus haut que la surface d'entrée fait refluer l'eau d'amorçage dans la cuve."
+          },
+          {
+            "t": "Aléser les nœuds de bambou et bander chaque joint de cuir collé enduit de colophane et de cire d'abeille",
+            "stat": "cra",
+            "ok": "Pas une bulle d'air ne s'infiltre, si bien que le siphon coule sans faiblir jusqu'à la dernière goutte.",
+            "ko": "Une fuite infime au raccord aspire de l'air au sommet et coupe net la colonne de liquide."
+          },
+          {
+            "t": "Coordonner les équipes aux deux bouts du gros tuyau pour boucher puis déboucher au signal",
+            "stat": "spe",
+            "ok": "La parfaite synchronisation évite toute fuite d'amorçage et lance aussitôt un vigoureux courant.",
+            "ko": "L'équipe du bas ôte son bouchon trop tôt, vidant l'eau d'amorçage et n'aspirant que du vent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph10",
+      "m": "scene",
+      "title": "Étalonner fléaux et poids modèles sur {a}",
+      "ladder": [
+        "des mesures à grain et romaines d'une boutique de riz",
+        "une petite balance d'apothicaire pesant au don et au pun près",
+        "une balance romaine en bambou pesant le fil de coton chez un drapier",
+        "un trébuchet d'essai vérifiant la pureté des lingots d'argent",
+        "des poids certifiés des inspecteurs du Bureau des marchés",
+        "de lourds contrepoids en fonte d'un grenier fiscal",
+        "des balances de contrôle de l'Hôtel des monnaies pour les pièces Sangpyeong",
+        "des balances de précision dosant la poudre à l'Arsenal",
+        "des coffrets provinciaux de règles en laiton et poids légaux des Finances",
+        "les étalons royaux de poids et mesures conservés devant le trône"
+      ],
+      "scene": {
+        "setup": "Sur {a}, les encoches usées et les poids altérés sèment sans cesse la discorde dans les échanges et dosages. À l'aide du volume d'eau ou de millet du tuyau Hwangjong, il faut contrôler avec rigueur cordons de pivot et moments des bras.",
+        "opts": [
+          {
+            "t": "Inverser marchandise et poids entre les deux plateaux par double pesée pour annuler l'erreur de bras",
+            "stat": "int",
+            "ok": "La moindre asymétrie du fléau ressort, fixant des poids de référence exacts sans un pun d'erreur.",
+            "ko": "Négliger la raideur du cordon et la poussée de l'air laisse de menus écarts sur les repères en pun."
+          },
+          {
+            "t": "Limer les poids de laiton à la masse exacte puis frapper de profonds poinçons officiels sur leurs flancs contre toute fraude",
+            "stat": "cra",
+            "ok": "Des poids étalons infalsifiables coupent court sur-le-champ aux querelles dans l'entrepôt.",
+            "ko": "Un coup de poinçon trop violent ébrèche un coin de laiton, obligeant à tout recalibrer."
+          },
+          {
+            "t": "Mener une vérification publique avec un vase d'eau étalon devant les marchands méfiants pour gagner leur confiance",
+            "stat": "cha",
+            "ok": "Devant une preuve aussi claire, marchands et habitants adoptent de bon gré les nouvelles balances.",
+            "ko": "Les protestations bruyantes des marchands font tourner la démonstration au tumulte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph11",
+      "m": "scene",
+      "title": "Tester l'isochronisme du pendule avec {a}",
+      "ladder": [
+        "un plomb suspendu à un fil de soie rythmant l'étude d'une académie",
+        "un court pendule à perle mesurant le pouls des patients",
+        "un pendule réglable cadençant le tempo des musiciens de cour",
+        "un cadre à pendule en laiton mesurant l'intervalle des vagues au port",
+        "un pendule de signal cadençant les salves d'artillerie sur les remparts",
+        "un pendule à long fil estimant la profondeur d'un puits de mine",
+        "un pendule rapide chronométrant la traversée des météores à l'observatoire",
+        "un pendule témoin calibrant le débit de la clepsydre du Borugak",
+        "un pendule de précision chronométrant les passages d'étoiles au Ganuidae",
+        "le balancier maître à échappement de l'horloge mécanique du Heumgyeonggak"
+      ],
+      "scene": {
+        "setup": "Utiliser {a} permet de compter des battements brefs et réguliers sans clepsydre, mais l'air et l'allongement du fil font dériver la période. Il faut montrer que seule la longueur du fil, et non la masse du poids, règle chaque oscillation.",
+        "opts": [
+          {
+            "t": "Garder une faible amplitude et régler la longueur utile jusqu'au centre de masse selon le rapport des carrés",
+            "stat": "int",
+            "ok": "Les petits arcs révèlent un vrai isochronisme, gardant un battement identique sur cent oscillations.",
+            "ko": "Partir d'un arc trop ample fait accélérer la cadence à mesure que l'oscillation faiblit."
+          },
+          {
+            "t": "Remplacer le fil élastique par du laiton fin et un plomb plat en pierre de go qui fend l'air net",
+            "stat": "cra",
+            "ok": "La traînée réduite permet à une légère impulsion d'entretenir des battements réguliers.",
+            "ko": "Un nœud d'attache décentré tord chaque oscillation en une ellipse vacillante."
+          },
+          {
+            "t": "Protéger le bâti dans un caisson coupe-vent en verre clair ou papier huilé pour les mesures dehors",
+            "stat": "tac",
+            "ok": "La brise nocturne sur la terrasse ne trouble plus le poids, comptant au plus juste entre deux passages d'étoiles.",
+            "ko": "Un courant d'air glissé par un joint pousse le plomb contre la paroi et fausse tout le compte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph12",
+      "m": "scene",
+      "title": "Aligner les axes polaires sur {a}",
+      "ladder": [
+        "une sphère armillaire en bois d'une école de comté",
+        "un planisphère portatif en bronze pour l'étude des saisons",
+        "un quadrant stellaire compact de capitaine",
+        "un anneau de visée moyen à quatre axes d'un bureau provincial",
+        "une monture armillaire d'exercice à trois anneaux pour les cadets",
+        "un disque stellaire de précision pour les relèvements d'autel taoïste",
+        "la monture équatoriale compacte jour-nuit du Changgyeonggung",
+        "le grand instrument de coordonnées célestes de la terrasse du Gyeongbokgung",
+        "le globe céleste rotatif hydraulique du Heumgyeonggak",
+        "la sphère armillaire écliptique royale vérifiant les calendriers de la cour"
+      ],
+      "scene": {
+        "setup": "Quand {a} pivote, l'axe central de ses anneaux imbriqués manque la vraie hauteur polaire de Hanyang, faisant dériver les astres hors de l'alidade. Niveau d'horizon, méridien et inclinaison équatoriale doivent viser le pôle céleste.",
+        "opts": [
+          {
+            "t": "Moyenner les passages supérieur et inférieur des étoiles circumpolaires en corrigeant la réfraction atmosphérique",
+            "stat": "int",
+            "ok": "L'axe coïncide si bien avec le pôle céleste qu'en ne tournant que l'ascension droite, l'astre reste centré.",
+            "ko": "Oublier que la Polaire tourne un peu à l'écart du vrai pôle fait tracer à l'axe un petit cercle décalé."
+          },
+          {
+            "t": "Renforcer les paliers par des noyaux d'acier contre l'affaissement et regraver les degrés à intervalle égal",
+            "stat": "cra",
+            "ok": "Les lourds anneaux de bronze glissent sous un doigt, pointant les degrés célestes au plus juste.",
+            "ko": "Des paliers mal graissés grippent en suivi fin et font sauter l'anneau au-delà de l'astre visé."
+          },
+          {
+            "t": "Hisser les lourds anneaux de bronze en haut de la tour de pierre avec cordes et madriers sans les cabosser",
+            "stat": "str",
+            "ok": "Chaque lourd anneau de bronze monte sans se fausser et s'emboîte net dans sa mortaise de pierre.",
+            "ko": "La fatigue à mi-hissage heurte un rebord contre la balustrade de pierre, obligeant à rectifier la rondeur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph13",
+      "m": "scene",
+      "title": "Tracer trajectoires paraboliques et angles de tir pour {a}",
+      "ladder": [
+        "des cibles lointaines à l'arc de bambou sur un terrain de lettrés",
+        "des salves de mousquet en montée sur un champ de tir",
+        "des tirs plongeants de flèches courtes depuis un rempart de montagne",
+        "des tirs de flèches fines depuis le pont roulant d'un panokseon",
+        "des tirs de boulets de fer de canon Hyeonja sur une porte frontalière",
+        "des barrages multiples de fusées Singijeon depuis une redoute à fanal",
+        "les essais de portée des grands traits du canon Cheonja au Bureau d'artillerie",
+        "des bombes-tonnerre tirées par-dessus les crêtes pour défendre une forteresse",
+        "des boulets Hongipo à longue portée bloquant un détroit naval",
+        "les tables de tir standard de l'artillerie royale à l'Armurerie"
+      ],
+      "scene": {
+        "setup": "Améliorer la précision pour {a} exige des tables de tir reliant l'angle d'élévation à la portée et au point d'impact. Même avec une charge ou une tension identique, tirer en hauteur ou face au vent déplace nettement la chute.",
+        "opts": [
+          {
+            "t": "Dresser des tables mesurées montrant la portée maximale vers quarante-cinq degrés et les corrections de dénivelé",
+            "stat": "int",
+            "ok": "Les abaques angle-distance placent la toute première salve droit au cœur de la cible.",
+            "ko": "Supposer une trajectoire linéaire néglige la traînée finale, faisant tomber les tirs trop court dans la terre."
+          },
+          {
+            "t": "Fabriquer un quadrant en bronze à fil à plomb posé sur le canon pour lire l'angle instantanément",
+            "stat": "cra",
+            "ok": "Même dans le noir total, les artilleurs tâtent les encoches sous le fil à plomb pour régler l'angle exact.",
+            "ko": "Le recul du tir desserre les goupilles du quadrant, faussant le réglage dès le deuxième coup."
+          },
+          {
+            "t": "Classer le vent latéral selon l'angle des fanions et exercer les servants aux corrections de visée instantanées",
+            "stat": "tac",
+            "ok": "Même sous les fortes rafales côtières, les corrections de vent font mouche et la précision s'envole.",
+            "ko": "Des tourbillons de gorge s'inversent en plein vol, déportant les projectiles sur le versant voisin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph14",
+      "m": "scene",
+      "title": "Améliorer l'isolation et le drainage thermique dans {a}",
+      "ladder": [
+        "une petite fosse à glace au toit de chaume pour le punch d'été d'un noble",
+        "une cave à glace de poissonnier paillée de balle près du marché",
+        "une glacière en pierre au versant nord pour les rites d'été du comté",
+        "une petite chambre froide de la clinique royale gardant les herbes fébrifuges",
+        "un profond caveau à glace d'un relais de poste pour les émissaires étrangers",
+        "un entrepôt froid côtier ventilé conservant les rations de poisson navales",
+        "une glacière en pierre drainée servant les sorbets des banquets à Yebinsi",
+        "la grande Glacière de l'Est stockant la glace du fleuve à Dumopo",
+        "la grande Glacière de l'Ouest fournissant les officiers de la cour",
+        "la chambre à glace royale pure réservée aux offrandes de Jongmyo"
+      ],
+      "scene": {
+        "setup": "Les blocs de glace fluviale empilés dans {a} fondent bien trop vite avant le cœur de l'été. Il faut repenser les évents d'air chaud, la pente de drainage au sol isolant l'eau de fonte des blocs et les couches isolantes de balle d'air immobile.",
+        "opts": [
+          {
+            "t": "Percer des évents en voûte pour l'air chaud montant et incliner le sol vers une rigole centrale loin de la glace",
+            "stat": "int",
+            "ok": "L'air chaud s'échappe en haut tandis que le froid stagne en bas, gardant les arêtes de glace nettes en pleine canicule.",
+            "ko": "Des capuchons trop petits sur les évents laissent les averses d'été s'infiltrer et effondrer le rang supérieur."
+          },
+          {
+            "t": "Tasser balle de riz et paille sèches autour de chaque bloc pour piéger des couches d'air immobile",
+            "stat": "cra",
+            "ok": "L'air immobile bloque la chaleur du sol, empêchant les blocs de souder et réduisant les pertes de plus de moitié.",
+            "ko": "La paille humide à peine séchée conduit la chaleur dedans, pourrit le bourrage et accélère la fonte."
+          },
+          {
+            "t": "Extraire uniquement la glace pure du milieu du fleuve à l'aube et limiter strictement l'ouverture des portes",
+            "stat": "tac",
+            "ok": "Les blocs denses et limpides et le contrôle des portes laissent d'amples réserves jusqu'au début de l'automne.",
+            "ko": "Laisser la porte calée ouverte à midi laisse entrer des bouffées chaudes qui gâchent les meilleurs blocs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph15",
+      "m": "scene",
+      "title": "Maîtriser la résonance acoustique et les échos pour {a}",
+      "ladder": [
+        "un abat-son en bois derrière l'estrade d'un maître d'académie",
+        "un paravent acoustique derrière la natte d'une troupe de marché",
+        "une fosse de résonance sous un pavillon de cloche de temple",
+        "des caisses sonores sous le plancher portant les chants rituels d'un sanctuaire",
+        "des cloisons isolantes gardant claires les audiences d'un magistrat",
+        "des jarres d'écoute enterrées détectant les sapeurs ennemis aux remparts",
+        "les caissons de plafond réglant la réverbération intérieure à Jangagwon",
+        "les dalles brutes de cour diffusant la musique rituelle à Jongmyo",
+        "les galeries du cloître projetant les édits royaux dans la cour de Geunjeongjeon",
+        "les panneaux acoustiques focalisant la voix dans la salle de conférence royale"
+      ],
+      "scene": {
+        "setup": "Avec {a}, les réverbérations superposées brouillent la parole en grondement ou le son se disperse avant l'auditoire. Il faut accorder ensemble réflexion sur parois dures et résonance en jarres creuses.",
+        "opts": [
+          {
+            "t": "Mesurer angles de réflexion et retards, tendre des nattes de roseau au fond et orienter plafond et sol",
+            "stat": "int",
+            "ok": "Les échos confus disparaissent et même une voix calme porte clair et fort jusqu'au portail arrière.",
+            "ko": "Un mur concave concentre les ondes sur un seul siège, faisant tinter les oreilles à cet endroit précis."
+          },
+          {
+            "t": "Enterrer des jarres vides à cols variés sous le sol ou les murs pour amplifier les graves et absorber le brouhaha",
+            "stat": "cra",
+            "ok": "Les notes graves des cloches et cordes roulent doucement dans le sol et font vibrer chaque poitrine.",
+            "ko": "L'eau souterraine remplit les jarres enfouies, réduisant l'air à un bruit sourd."
+          },
+          {
+            "t": "Enfouir des jarres à peau tendue au pied du rempart et poster des guetteurs pour localiser le creusement",
+            "stat": "tac",
+            "ok": "De faibles secousses de pioche nocturnes trahissent l'axe du tunnel et déjouent la percée.",
+            "ko": "Les pas des patrouilles alliées font vibrer la même membrane, déclenchant une fausse alerte à minuit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph16",
+      "m": "scene",
+      "title": "Équilibrer la conduction de l'ondol et le tirage dans {a}",
+      "ladder": [
+        "la petite pièce en terre à conduit unique d'une hutte forestière",
+        "un dortoir d'école villageoise au plancher inégalement chauffé",
+        "une aile d'auberge routière envahie par les refoulements de fumée",
+        "une salle de méditation de temple aux carneaux d'hiver en éventail",
+        "un salon de réception à double conduit près du porche d'un manoir",
+        "une salle de séchage d'archives provinciales chauffant le papier sans le roussir",
+        "une caserne de garnison nordique dotée de doubles fosses à cendres",
+        "les dortoirs est et ouest des lettrés à Sungkyunkwan",
+        "la chambre de la reine aux conduits sans fumée à Changdeokgung Daejojeon",
+        "les appartements royaux à chaleur uniforme du roi à Gangnyeongjeon"
+      ],
+      "scene": {
+        "setup": "Dans {a}, allumer le foyer refoule une fumée âcre par la bouche ou calcine l'entrée en laissant le fond glacé. Il faut ajuster la poussée des gaz chauds, le tirage de cheminée et l'épaisseur des dalles.",
+        "opts": [
+          {
+            "t": "Poser des dalles épaisses près du foyer et plus fines sur les carneaux montants vers le mur opposé",
+            "stat": "int",
+            "ok": "Un simple fagot chauffe uniformément les quatre coins et garde une douce tiédeur jusqu'à l'aube.",
+            "ko": "Une pente trop raide précipite les flammes au bout, laissant le bas du sol frisquet."
+          },
+          {
+            "t": "Monter la cheminée au-dessus du faîtage contre les rabats d'air et creuser une fosse terminale pour piéger l'air froid",
+            "stat": "cra",
+            "ok": "Même sous la pluie battante, le foyer aspire vivement la flamme sans laisser fuir un filet de fumée.",
+            "ko": "En séchant, l'argile fissure entre les dalles et laisse filtrer la fumée âcre sous le papier huilé."
+          },
+          {
+            "t": "Brûler d'abord une poignée de paille sèche au pied de la cheminée pour chasser le bouchon d'air froid",
+            "stat": "tac",
+            "ok": "Même une pièce froide et déserte prend aussitôt son tirage ascendant sans refouler, s'allumant net.",
+            "ko": "Bourrer des bûches humides contre une cheminée froide enfume toute la cour."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph17",
+      "m": "scene",
+      "title": "Calculer les heures d'éclipse solaire et lunaire pour {a}",
+      "ladder": [
+        "un tableau d'éclipse de pleine lune rassurant les anciens du village",
+        "une planche de tracé d'éclipse lunaire partielle pour les lettrés locaux",
+        "une table de marées de syzygie pour les pilotes du port",
+        "un registre provincial d'alerte au premier contact d'éclipse solaire",
+        "une fiche de vérification d'éclipses passées pour novices de l'observatoire",
+        "une table d'écart méridien de Hanyang vérifiant les almanachs de Pékin",
+        "une prévision d'ampleur et d'azimut de sortie pour le ministère des Rites",
+        "une table d'éclipse croisée interne-externe du Chiljeongsan",
+        "un rapport urgent au Secrétariat royal fixant la totalité",
+        "l'almanach royal d'éclipses sans erreur pour le rite de secours du roi"
+      ],
+      "scene": {
+        "setup": "Préparer {a} exige de calculer les nœuds écliptiques exacts avec la latitude et la longitude de Hanyang pour l'heure et l'ampleur. Manquer d'un seul cran trouble les rites de la cour et attire le blâme sur tous les astronomes.",
+        "opts": [
+          {
+            "t": "Recouper aux bâtonnets les écarts de vitesse lunaire périgée-apogée et le décalage méridien de Hanyang",
+            "stat": "int",
+            "ok": "À l'instant et à l'azimut prédits, le bord du soleil s'assombrit, stupéfiant les ministres de la cour.",
+            "ko": "Inverser le signe de l'écart Pékin-Hanyang décale le premier contact hors de l'heure prévue."
+          },
+          {
+            "t": "Installer un bassin d'encre noire et un viseur en cristal fumé pour mesurer les doigts sans éblouir",
+            "stat": "cra",
+            "ok": "Sans fatiguer un œil, les observateurs relèvent sur l'encre l'ampleur et la sortie au cran près.",
+            "ko": "Une brise ride le bassin d'encre au premier contact, brouillant l'entaille initiale sur le bord."
+          },
+          {
+            "t": "Poster des observateurs sur les quatre sommets ceinturant la capitale pour capter l'éclipse entre les nuages",
+            "stat": "tac",
+            "ok": "Les nuages voilent la cour, mais le poste de Namsan saisit le premier contact par une éclaircie et sauve le relevé.",
+            "ko": "Des fanions de signal confondus entre collines empêchent de fusionner les relevés horaires."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph18",
+      "m": "scene",
+      "title": "Régler les rapports de réduction des engrenages sur {a}",
+      "ladder": [
+        "un bâton à roue unique mesurant la largeur des sillons",
+        "un compteur de roue à bras mesurant la voirie du comté",
+        "un chariot d'itinéraire espaçant les bornes de relais",
+        "un chariot à cloche des cinq ri bornant les frontières provinciales",
+        "un chariot tout-terrain arpentant les pistes de patrouille frontalières",
+        "un chariot compact à engrenages mesurant remparts et tranchées",
+        "un odomètre cadastral de précision aidant les relevés du ministère des Impôts",
+        "un chariot à frappe autonome des dix ri consignant les ambassades",
+        "un chariot arpenteur envoyé au nord mesurer les arcs de latitude",
+        "le char royal à gong mesurant les visites aux tombes royales"
+      ],
+      "scene": {
+        "setup": "Sur {a}, la rotation des roues doit passer par des trains d'engrenages pour que des automates frappent tambour et gong tous les un et dix ri. Le moindre écart entre circonférence et dents s'amplifie sur longue route.",
+        "opts": [
+          {
+            "t": "Mesurer la vraie circonférence en jucheok et factoriser les dents des trois pignons pour égaler un ri",
+            "stat": "int",
+            "ok": "Juste devant la borne des dix ri, l'automate frappe son gong sous les acclamations des arpenteurs.",
+            "ko": "Oublier l'épaisseur du bandage en fer dans le rayon fait sonner le gong des dizaines de pas trop tôt."
+          },
+          {
+            "t": "Tailler des dents arrondies en bouleau contre le blocage et poser un cliquet antirecul en côte",
+            "stat": "cra",
+            "ok": "Même sur les ornières caillouteuses, aucune dent ne saute ni ne casse, engrenant ferme lieue après lieue.",
+            "ko": "Un jeu trop lâche fait sauter deux crans aux descentes cahoteuses et fausse le compte."
+          },
+          {
+            "t": "Fixer une allure de traction régulière pour limiter patinage dans la boue et rebonds sur gravier",
+            "stat": "tac",
+            "ok": "Corriger le glissement sur les cols escarpés affine nettement l'échelle des cartes.",
+            "ko": "Traverser la boue détrempée encrasse la jante et modifie le tour de roue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph19",
+      "m": "scene",
+      "title": "Mesurer la direction et la force du vent sur {a}",
+      "ladder": [
+        "une girouette de roseau et plume guidant les départs du bac",
+        "une manche à vent en soie près d'une cible de tir à l'arc",
+        "un mât à vent d'alerte incendie avec clochettes en bronze sur la crête",
+        "une haute flamme de chanvre jaugeant l'évaporation des marais salants",
+        "une girouette navale à huit vents réglant les ordres d'appareillage",
+        "une girouette en bronze de rempart prévenant les attaques incendiaires",
+        "une perche en bambou mesurant la dérive de fumée près d'un fanal",
+        "le poste multi-azimut vent et rafales à l'Observatoire royal",
+        "le pilier de granit sculpté de nuages à flamme de Changgyeonggung",
+        "l'anémomètre de la cour royale renseignant le palais intérieur"
+      ],
+      "scene": {
+        "setup": "Sur {a}, une fine banderole ou girouette doit indiquer duquel des vingt-quatre rumbs vient le vent et à quel degré de force. Un pivot raide manque les brises légères, et la toile mouillée s'affaisse et fausse la lecture.",
+        "opts": [
+          {
+            "t": "Définir huit degrés de force objectifs selon l'angle d'envol et la pression pour uniformiser les relevés",
+            "stat": "int",
+            "ok": "Les mentions floues de brise ou tempête cèdent la place à une échelle uniforme à huit degrés dans chaque registre.",
+            "ko": "Mêler pointes de rafales et moyenne régulière fait bondir sauvagement les degrés relevés."
+          },
+          {
+            "t": "Loger des billes de jade lisses dans l'anneau pivotant et enduire légèrement la toile d'huile de périlla contre le poids de la pluie",
+            "stat": "cra",
+            "ok": "Un simple souffle oriente la girouette sans à-coup, et la pluie n'alourdit jamais la flamme qui indique la force du vent.",
+            "ko": "Enduire la toile d'un excès d'huile imperméabilisante la raidit au point qu'une brise légère ne la fait plus frémir."
+          },
+          {
+            "t": "Placer le socle de pierre sur une butte dégagée, plus haute que toits et arbres voisins, pour éviter les remous.",
+            "stat": "tac",
+            "ok": "À l'abri des tourbillons de la cour, la flamme suit fidèlement le vrai courant d'air en altitude.",
+            "ko": "Posté juste derrière un haut avant-toit, le mât trompe les guetteurs qui notent les rabattants comme vents de face."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph20",
+      "m": "scene",
+      "title": "Mesurer les portées par triangles rectangles pour {a}",
+      "ladder": [
+        "la largeur d'un bac sur une rivière en crue infranchissable",
+        "la hauteur de cime d'un pin géant du Geumgang avant abattage",
+        "la distance directe vers une tour de bandits outre-gorge",
+        "l'altitude relative d'un pic choisi pour bâtir des remparts",
+        "la distance en mer jusqu'à un îlot par-delà les vasières",
+        "la hauteur du faîte d'une pagode en bois à cinq étages",
+        "la portée d'artillerie vers un fort ennemi outre-fleuve",
+        "la ligne de visée reliant Namsan et Bugaksan sur Hanyang",
+        "un réseau triangulé de sommets pour la carte des huit provinces",
+        "la grille de coordonnées précise du plan royal de la capitale"
+      ],
+      "scene": {
+        "setup": "Le relief empêche de tendre un cordeau pour mesurer {a}, exigeant les rapports du triangle rectangle et les ombres de deux jalons. Une ligne de base oblique ou un écart d'un demi-pun devient des centaines de pas au loin.",
+        "opts": [
+          {
+            "t": "Tracer une base à angle droit sur terrain plat et calculer la distance par triangles semblables visés aux deux bouts.",
+            "stat": "int",
+            "ok": "Calculée sans traverser l'eau, la portée coïncide au pas près avec le cordeau tiré ensuite en barque.",
+            "ko": "Une base trop courte forme des angles si aigus que le moindre écart de lecture engendre une énorme erreur de portée."
+          },
+          {
+            "t": "Fabriquer une alidade de visée à fil à plomb et niveau à eau pour verrouiller nettement les cibles lointaines.",
+            "stat": "cra",
+            "ok": "Œilleton et réticule fendent nettement le faîte lointain, donnant trois mesures identiques d'affilée.",
+            "ko": "Un pied du trépied s'enfonce dans la terre meuble avant la seconde visée, faussant le plan horizontal."
+          },
+          {
+            "t": "Viser depuis au moins trois stations pour contourner les crêtes et moyenner l'erreur résiduelle.",
+            "stat": "tac",
+            "ok": "Les triangles fermés depuis trois relèvements convergent en un point, déjouant chaque relief.",
+            "ko": "Un aide confond un pic jumeau de la crête voisine avec le repère, déformant tout le maillage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph21",
+      "m": "scene",
+      "title": "Étanchéifier soufflets et pompes sur {a}",
+      "ladder": [
+        "un soufflet de forge à double chambre soufflant aux deux temps",
+        "une seringue à eau en bambou montant l'eau vers un haut jardin",
+        "une lance à eau portative en laiton protégeant les toits de chaume",
+        "un soufflet de fonderie à double effet gardant la chauffe à blanc",
+        "un conduit d'aération poussant l'air au fond d'une galerie minière",
+        "une pompe de cale manuelle vidant la coque des infiltrations en mer",
+        "une pompe à incendie bicylindre protégeant une poudrière",
+        "un sommier à pression constante testant les vents de cour",
+        "une pompe en bronze haute pression placée à Jongmyo et aux archives",
+        "la grande pompe royale en bronze de la brigade du feu du palais"
+      ],
+      "scene": {
+        "setup": "Dans {a}, chaque course de piston ouvre un clapet d'aspiration tout en refermant l'opposé pour propulser un jet continu d'air ou d'eau. Fuites au cylindre ou clapets paresseux gâchent l'effort et hachent le flux.",
+        "opts": [
+          {
+            "t": "Diriger les coups alternés des deux cylindres vers un dôme d'air central pour lisser les pulsations.",
+            "stat": "int",
+            "ok": "Même à l'inversion des pistons, une colonne d'eau continue jaillit jusqu'aux hauts avant-toits.",
+            "ko": "Un dôme d'air trop petit laisse chuter la pression à chaque inversion, rendant le jet saccadé et faible."
+          },
+          {
+            "t": "Polir l'alésage des cylindres et poser des joints en cuir huilé avec clapets en vessie de poisson.",
+            "stat": "cra",
+            "ok": "Pas une goutte ni un souffle ne reflue, maximisant à la fois l'aspiration et la force de refoulement.",
+            "ko": "Des garnitures de cuir trop serrées coincent contre la paroi, bloquant le levier."
+          },
+          {
+            "t": "Aligner de solides servants face à face sur les longs balanciers pour pomper en cadence alternée.",
+            "stat": "str",
+            "ok": "Un va-et-vient vigoureux et régulier projette un jet plein droit sur la cible du toit.",
+            "ko": "Désaccordées, les équipes se heurtent à contretemps, faussant l'axe de pivot et perdant la pression."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph22",
+      "m": "scene",
+      "title": "Démontrer réfraction et spectres lumineux par {a}",
+      "ladder": [
+        "les schémas de profondeur apparente des poissons d'un ruisseau",
+        "l'essai d'une pièce qui remonte dans une tasse remplie d'eau",
+        "les cinq bandes d'arc-en-ciel d'un prisme hexagonal en jade blanc",
+        "les mesures solaires des arcs-en-ciel dans l'embrun d'une cascade",
+        "la correction des franges colorées sur verres de cristal épais",
+        "l'étude des halos solaires et lunaires par cristaux à l'observatoire",
+        "les preuves de mirages par densité d'air sur plaines brûlantes",
+        "les tables de réfraction atmosphérique corrigeant les astres bas",
+        "les tests d'angle distinguant gemmes et verre au Naesusa",
+        "les planches royales sur rayons droits, réflexion et réfraction"
+      ],
+      "scene": {
+        "setup": "Explorer {a} exige de prouver comment la lumière dévie dans l'eau ou le cristal et comment le soleil blanc se scinde en couleurs. Des angles mesurables et spectres reproductibles doivent remplacer la peur des présages.",
+        "opts": [
+          {
+            "t": "Laisser passer un mince rayon de soleil dans une pièce sombre et mesurer angles d'entrée et de réfraction sur un disque gradué.",
+            "stat": "int",
+            "ok": "Des rapports constants sous tout angle prouvent une loi naturelle stricte et dissipent les rumeurs de présages.",
+            "ko": "Un trou trop large dans le volet étale le faisceau flou et brouille la limite de réfraction."
+          },
+          {
+            "t": "Polir un prisme parfait en cristal blanc pour diviser la lumière en sept teintes, puis les réunir par un second prisme.",
+            "stat": "cra",
+            "ok": "Recomposer une lumière blanche pure sous tous les yeux prouve que la couleur vient du soleil, non de la pierre.",
+            "ko": "Des arêtes ondulées dispersent le rayon et fondent les bandes colorées en une traînée laiteuse."
+          },
+          {
+            "t": "Vaporiser une fine brume au soleil près des cristaux pour apaiser les fonctionnaires effrayés par halos et arcs-en-ciel.",
+            "stat": "cha",
+            "ok": "Voir éclore un même arc-en-ciel à portée de main convainc les notables et calme l'émoi de la cour.",
+            "ko": "Accumuler les termes mathématiques obscurs ennuie l'auditoire et le laisse se méprendre sur le propos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph23",
+      "m": "scene",
+      "title": "Maîtriser friction, lubrification et rouleaux pour {a}",
+      "ladder": [
+        "le graissage des essieux en bois grinçants d'un pilon",
+        "la réfection des boîtes à graisse de lourds chars à bœufs",
+        "le halage de barques sur sable grâce aux rouleaux de bouleau",
+        "la descente de gros blocs de glace vers les glacières",
+        "le freinage à cales des affûts sur pentes de forteresse",
+        "le transfert d'une stèle géante sur rondins de bois dur",
+        "la pose de paliers anti-usure sous les ponts flottants",
+        "l'équilibrage des goulottes à billes de la clepsydre",
+        "le glissement sur glace des faîtières du palais",
+        "le transport intact de statues funéraires sur rouleaux alliés"
+      ],
+      "scene": {
+        "setup": "Pendant {a}, le frottement épuise les équipes et carbonise les essieux, ou les charges dévalent la pente sans frein. Le glissement doit céder au roulement, combiné à une graisse adaptée et des sabots d'arrêt.",
+        "opts": [
+          {
+            "t": "Mesurer la traction au peson selon les appuis pour fixer un diamètre de rouleaux uniforme et la pente sûre.",
+            "stat": "int",
+            "ok": "Les haleurs sont réduits au tiers tandis que la pente reste bien en deçà du seuil de dérapage.",
+            "ko": "Mêler des rouleaux d'épaisseur inégale reporte tout le poids du bloc sur un seul rondin qui éclate."
+          },
+          {
+            "t": "Chemiser les portées d'essieu de bagues en bronze graissées au suif, cire d'abeille et graphite.",
+            "stat": "cra",
+            "ok": "Même sous forte charge continue, les essieux restent froids, sans fumée, glissant comme sur la glace.",
+            "ko": "Une huile végétale fluide fuit sous la charge, laissant le bois nu s'user et prendre du jeu."
+          },
+          {
+            "t": "Coordonner les équipes qui ramènent les rouleaux libres à l'avant avec les serre-freins en pente.",
+            "stat": "spe",
+            "ok": "Les rouleaux passent de l'arrière à l'avant sans un seul arrêt, menant le convoi à bon port.",
+            "ko": "Un porteur à l'avant tarde d'un temps, plantant le nez du traîneau dans la terre et bloquant tout."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph24",
+      "m": "scene",
+      "title": "Graduer l'hygromètre à cheveu et pomme de pin : {a}",
+      "ladder": [
+        "des pommes de pin témoins d'humidité en grenier à sel",
+        "une jauge en bambou protégeant la colle des arcs en corne",
+        "un tendeur en chanvre protégeant les livres de la moisissure",
+        "une aiguille à cheveu mesurant le séchage du papier hanji",
+        "une lame hygroscopique réglant l'aération des bois gravés",
+        "une balance charbon-sel alertant d'humidité en poudrière",
+        "une jauge capillaire accordant les cordes de soie au Jangagwon",
+        "un indicateur précis fixant l'aération des annales royales",
+        "un cadran hygrométrique aidant la météo à l'observatoire",
+        "le grand hygromètre veillant sur sceaux et toiles du Naesusa"
+      ],
+      "scene": {
+        "setup": "Fabriquer {a} traduit l'humidité invisible en degrés de cadran ou inclinaison de fléau. Le cheveu dégraissé qui s'allonge à l'air humide, ou le charbon et le sel gemme qui s'alourdissent, doivent devenir des échelles exactes.",
+        "opts": [
+          {
+            "t": "Fixer saturation de pluie et sécheresse près du brasero comme bornes extrêmes, puis diviser en graduations égales.",
+            "stat": "int",
+            "ok": "La montée d'humidité s'affiche sur l'aiguille avant l'averse, permettant de protéger poudre et ouvrages à temps.",
+            "ko": "Confondre la dilatation thermique du cadre métallique avec l'humidité fait dériver les relevés de midi."
+          },
+          {
+            "t": "Laver un long cheveu à la lessive de cendre pour le dégraisser, puis l'enrouler sur un axe léger en bambou pour amplifier l'allongement.",
+            "stat": "cra",
+            "ok": "Un simple souffle fait osciller vivement l'aiguille sensible avant qu'elle ne revienne juste sur son repère.",
+            "ko": "Un reste de sébum repousse l'humidité sur le brin, laissant l'aiguille molle par temps lourd."
+          },
+          {
+            "t": "Former les garde-magasins à ouvrir ou clore les évents et apporter des braseros dès que l'aiguille passe les seuils.",
+            "stat": "cha",
+            "ok": "Les gardes règlent l'aération selon le cadran, gardant arcs en corne et poudre bien secs sous la mousson.",
+            "ko": "Un garde confus ouvre grand les volets sous l'averse, inondant l'entrepôt d'air humide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph25",
+      "m": "scene",
+      "title": "Compiler protocoles de physique et métrologie dans {a}",
+      "ladder": [
+        "un manuel local sur cadrans solaires et pluviomètres",
+        "un guide de marché certifiant balances et boisseaux",
+        "un routier côtier des marées et déclinaisons de boussole",
+        "un guide illustré de tir et treuils de forteresse",
+        "une chronique provinciale annuelle des vents et pluies",
+        "un recueil musical sur tuyaux Hwangjong et carillons",
+        "les plans du Borugak sur flotteurs et leviers de clepsydre",
+        "les registres du Ganuidae sur visées d'astres et éclipses",
+        "un traité du Heumgyeonggak sur horloges à eau et odomètres",
+        "le Recueil royal de métrologie et d'astronomie des huit provinces"
+      ],
+      "scene": {
+        "setup": "Rédiger {a} rassemble mesures éparses, cotes et lois physiques en plans et formules pour que la postérité rebâtisse chaque instrument intact. Plus jamais un incendie ou la mort d'un maître ne brisera ce savoir.",
+        "opts": [
+          {
+            "t": "Unifier chaque cote en unités invariables Hwangjong Jucheok et démontrer principes et formules d'erreur pas à pas.",
+            "stat": "int",
+            "ok": "D'après vos seules formules et cotes, les artisans provinciaux reproduisent les instruments de précision sans erreur.",
+            "ko": "Recopier telles quelles des longueurs d'étalons locaux fait entrer les dimensions des pièces en conflit."
+          },
+          {
+            "t": "Dessiner élévations de face et vues éclatées des engrenages, leviers et clapets cachés avec l'ordre exact d'assemblage.",
+            "stat": "cra",
+            "ok": "Les mécanismes internes de la clepsydre et du char odomètre deviennent limpides, offrant un manuel sans égal.",
+            "ko": "Les vues extérieures soignées omettent les paliers internes, rendant l'assemblage impossible d'après les planches."
+          },
+          {
+            "t": "Réunir astronomes, musiciens de cour et maîtres forgerons pour unifier termes et règles de certification.",
+            "stat": "cha",
+            "ok": "Noms et unités disparates des bureaux fusionnent en une norme unique, unifiant la mesure dans tout le royaume.",
+            "ko": "Faute de trancher les querelles de prestige, deux normes concurrentes restent imprimées côte à côte pour le même appareil."
+          }
+        ]
+      }
+    }
+  ]
+}

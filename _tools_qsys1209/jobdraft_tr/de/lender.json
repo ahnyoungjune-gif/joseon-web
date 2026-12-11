@@ -1,0 +1,1018 @@
+{
+  "job": "lender",
+  "name": "Finanzier",
+  "chapters": [
+    "Laufbursche im Pfandhaus",
+    "Kontobuch-Schreiber",
+    "Kleinverleiher auf dem Markt",
+    "Wechselmakler am Hafen",
+    "Pfandhausmeister des Bezirks",
+    "Meister der Viersäulen-Buchführung",
+    "Kapitalgeber der Sechs Gilden",
+    "Hauptfinanzier des Songdo-Hauses",
+    "Wechselmagnat der Hauptstadt",
+    "Großfinanzier der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "ln01",
+      "m": "scene",
+      "title": "Produktionskapital für {a} vorschießen",
+      "ladder": [
+        "die Hinterhofschmiede",
+        "die Töpferei im Viertel",
+        "die städtische Messingwerkstatt",
+        "die Bootswerft am Fähranleger",
+        "die Papiermühle des Bezirks",
+        "eine Holzwerkstatt in Namwon",
+        "eine Fächerwerkstatt in Jeonju",
+        "eine Eisengießerei in Anseong",
+        "eine Porzellanbrennerei in Gwangju",
+        "eine Perlmuttwerkstatt der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "Überhäuft mit Aufträgen, doch knapp an Bargeld für Rohstoffe, bittet {a} um einen Vorschuss an Betriebskapital. Solange Handwerkskunst und Abnehmer stimmen, sind Rückzahlung und satter Gewinn sicher.",
+        "opts": [
+          {
+            "t": "Öfen und Werkzeug genau prüfen und erst die Musterqualität kontrollieren, bevor Geld fließt",
+            "stat": "cra",
+            "ok": "Bei makelloser Verarbeitung floss das Geld beruhigt; rascher Absatz vor Fristablauf brachte üppigen Gewinn ein.",
+            "ko": "Wer nur auf den ersten Schein leiht, übersieht Ausschuss: Lieferverzug erschwerte die Rückzahlung erheblich."
+          },
+          {
+            "t": "Vorliegende Bestellscheine mit früheren Kreditrückzahlungen abgleichen",
+            "stat": "int",
+            "ok": "Sichere Absatzwege ermöglichten rasche Finanzierung, und der dankbare Meister sicherte das Vorrecht auf die nächste Großfertigung zu.",
+            "ko": "Aufgeblähte Scheinaufträge blieben unentdeckt, die fertige Ware lag fest und musste als Sachzahlung angenommen werden."
+          },
+          {
+            "t": "Die Werkstatt direkt mit Rohstofflieferanten verknüpfen, Kosten senken und die Gewinnanteile aushandeln",
+            "stat": "biz",
+            "ok": "Geringere Einkaufskosten stärkten Handwerker wie Geldgeber und besiegelten einen beiderseits begrüßten Vertrag.",
+            "ko": "Zu harte Gewinnforderungen trieben den Meister zu einem Rivalen und kosteten ein erstklassiges Geschäft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln02",
+      "m": "scene",
+      "title": "Wahren Pfandwert für {a} schätzen",
+      "ladder": [
+        "ein Paar silberne Haarnadeln",
+        "einen roten Korallenanhänger",
+        "einen Jadeit-Fingerring",
+        "ein Bernstein-Hutband",
+        "ein Ziermesser aus weißer Jade",
+        "einen massiven Gold-Haarstecker",
+        "einen Seladon-Weinkrug",
+        "einen tragbaren Goryeo-Schrein",
+        "einen antiken Pflaumenblüten-Paravent",
+        "eine vergoldete Hofbankett-Krone"
+      ],
+      "scene": {
+        "setup": "In Geldnot tritt ein Kunde über die Schwelle des Pfandhauses und wickelt {a} aus einem feinen Tuch. Ein echtes Stück bietet beste Sicherheit, doch eine geschickte Fälschung bringt herben Verlust.",
+        "opts": [
+          {
+            "t": "Maserung und Meißelspuren genau mit Lupe und Prüfstein untersuchen",
+            "stat": "cra",
+            "ok": "Die echte Alters-Patina genau zu erkennen ermöglichte einen fairen Pfandwert, dem der Kunde sofort zustimmte.",
+            "ko": "Ein geschickt verlöteter Haarriss blieb unbemerkt, sodass viel zu viel über Marktwert ausgezahlt wurde."
+          },
+          {
+            "t": "Ruhig nach Herkunft und Familiengeschichte des Stücks fragen und auf Stimmigkeit prüfen",
+            "stat": "spe",
+            "ok": "Die stimmige Familienherkunft schloss Diebesgut aus und gewann einen neuen Stammkunden auf Vertrauensbasis.",
+            "ko": "Zu scharfes Ausfragen verletzte den Stolz des Besuchers, sodass er mitsamt seinem Bündel davonging."
+          },
+          {
+            "t": "Aktuelle Antiquitätenpreise der Hauptstadt abwägen, um eine sichere Beleihungsgrenze zu ziehen",
+            "stat": "biz",
+            "ok": "Mit Preisschwankungen im Blick schloss die vorsichtige Obergrenze jedes Verlustrisiko sauber aus.",
+            "ko": "Eine zu knausrige Schätzung brachte dem Haus auf dem Markt rasch den Ruf der Geizigkeit ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln03",
+      "m": "scene",
+      "title": "Siegel und Pinselstrich für {a} prüfen",
+      "ladder": [
+        "einen kleinen Hausierer-Schuldschein",
+        "einen Schein der Wanderhändlergilde",
+        "einen Ortsgasthaus-Wechsel",
+        "einen Ganggyeong-Fischmarktwechsel",
+        "einen Wonsan-Trockenfischschein",
+        "einen Daegu-Kräutermarktwechsel",
+        "einen Gaeseong-Songbang-Wechsel",
+        "einen Pyeongyang-Kreditschein",
+        "einen Uiju-Grenzhandel-Wechsel",
+        "einen großen Dongnae-Waegwan-Wechsel"
+      ],
+      "scene": {
+        "setup": "Staubbedeckt von der Reise legt ein auswärtiger Händler {a} vor und will das Papier in bares Geld einlösen. Bei einer so hohen Summe verlangen jeder Pinselhaken der Unterschrift und der Zinnoberton des Siegels schärfste Prüfung.",
+        "opts": [
+          {
+            "t": "Jede Pinselwendung Strich für Strich mit dem Siegelregister aus der Schatzkammer abgleichen",
+            "stat": "int",
+            "ok": "Selbst der geheime Erkennungsstrich stimmte exakt; die rasche Silberauszahlung beeindruckte den Reisenden.",
+            "ko": "Ein täuschend echter Schwung hätte das Auge fast genarrt; erst mühsame Nachprüfung entlarvte die Fälschung."
+          },
+          {
+            "t": "Das Maulbeerpapier gegen die Lampe halten, um Siegelöl-Verlauf und Faserstruktur zu prüfen",
+            "stat": "cra",
+            "ok": "Papierherkunft und Zinnoberöl entsprachen exakt der Norm des Ausstellers, sodass der Wechsel glatt lief.",
+            "ko": "Der Blick allein auf die Papierfasern übersah eine nachträglich geänderte Ziffer im Nennbetrag."
+          },
+          {
+            "t": "Das Gespräch beiläufig auf Neuigkeiten vom Ausstellungshaus lenken, um den Überbringer zu testen",
+            "stat": "tac",
+            "ok": "Selbst die geheime Losung des Hausherrn kam ohne Zögern zurück und bewies echte Papiere.",
+            "ko": "Zu plumpes Aushorchen beleidigte einen ehrlichen Kaufmann und löste empörten Protest aus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln04",
+      "m": "scene",
+      "title": "Viersäulen-Konten für {a} abschließen",
+      "ladder": [
+        "das Kleingeld-Journal vom Monatsersten",
+        "das kleine Markttag-Kassenbuch",
+        "das Pfand-Hauptbuch zum Monatsende",
+        "das Frühlings-Hafenjournal",
+        "das Dano-Markt-Ausgabenbuch",
+        "das Herbstmarkt-Sachregister",
+        "das Gasthaus-Jahressammelbuch",
+        "das Abschlussbuch der Acht Provinzen",
+        "das Sechs-Gilden-Gesamthauptbuch",
+        "das große Hauptbuch der Zentrale"
+      ],
+      "scene": {
+        "setup": "Unter der Öllampe klappern Rechenstäbchen und Abakus, um {a} abzuschließen. Weichen die vier Spalten von Einnahmen und Ausgaben auch nur um eine Messingmünze ab, bleiben die Bücher über Mitternacht hinaus offen.",
+        "opts": [
+          {
+            "t": "Soll- und Habenposten rückwärts verfolgen, um jeden fehlenden Beleg aufzuspüren",
+            "stat": "int",
+            "ok": "Auf einem tintenverschmierten Eckbeleg fand sich eine Abweichung von drei Pun, sodass jede Spalte spiegelgenau stimmte.",
+            "ko": "Müde Augen zählten dieselbe Zeile doppelt und zwangen zu einem erschöpften Neuanfang ab Seite eins."
+          },
+          {
+            "t": "Abakusperlen flink verschieben und die Summen direkt mit den echten Münzschnüren abgleichen",
+            "stat": "cra",
+            "ok": "Mit dem Klicken der letzten Perle stimmte das Bargeld in der Holztruhe auf die Münze mit den Pinselzahlen überein.",
+            "ko": "Ein ungeduldiger Finger verrutschte an einer Perle, sodass die Geldtruhe dreimal geleert und gezählt werden musste."
+          },
+          {
+            "t": "Spalten nach fester Gegenprüfungsregel unter den Schreibern aufteilen, damit frische Augen jedes Blatt prüfen",
+            "stat": "tac",
+            "ok": "Der Tausch der Bücher unter frischen Augen deckte sofort eine vergessene Kreditrückzahlung auf.",
+            "ko": "Schlampige Übergaben mischten lose Blätter über die Pulte hinweg und brachten die Seitenfolge durcheinander."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln05",
+      "m": "scene",
+      "title": "Rückzahlungsfrist gnädig verlängern: {a}",
+      "ladder": [
+        "der sandalenflechtende Sohn einer Witwe",
+        "ein von Dürre getroffener Pächter",
+        "ein bettlägeriger Tofumacher im Viertel",
+        "ein von Hochwasser getroffener Flussfährmann",
+        "ein vom Frost ruinierter Kräutersammler",
+        "ein durch Feuer ruinierter Tischler",
+        "ein von Hagel getroffener Obstbauer",
+        "eine vom Erdrutsch getroffene Töpferfamilie",
+        "ein sturmgeplagter Salinen-Großhändler",
+        "ein von Missernte bedrängter Reishändler aus Yeongnam"
+      ],
+      "scene": {
+        "setup": "Am Fälligkeitstag verbeugt sich {a} tief auf der Schwelle und bittet wegen eines jähen Unglücks um Nachsicht. Überall im Ort für Fleiß bekannt, verdient diese Lage ein kluges Urteil, das eher einen Weg zur Erholung öffnet als hart zu drängen.",
+        "opts": [
+          {
+            "t": "Frist bis zur nächsten Ernte verschieben und aufgelaufene Zinsen kürzen",
+            "stat": "cha",
+            "ok": "Gerührt von der Milde zahlte die erholte Kundschaft alles samt neuen Empfehlungen zurück, und im Ort lobte man unsere Großmut.",
+            "ko": "Ein Aufschub ohne Prüfung der Rücklagen ließ zu wenig Startkapital für einen Neuanfang übrig."
+          },
+          {
+            "t": "Verbleibende Arbeitskraft und Waren an Partnerkarawanen vermitteln, um Geldfluss zu sichern",
+            "stat": "biz",
+            "ok": "Sobald wieder stetige Arbeit floss, tilgten verlässliche Monatsraten die gesamte Schuld.",
+            "ko": "Abweichende Marktpreise beim vermittelten Abnehmer brachten trotz guter Absicht kaum Entlastung."
+          },
+          {
+            "t": "Mit Bürgen einen tragbaren Ratenschein aufsetzen, um aller Ansehen zu wahren",
+            "stat": "spe",
+            "ok": "Den Stolz zu schonen und klare Zahlungstermine zu setzen nahm beiden Seiten die Sorge.",
+            "ko": "Zu vage Formulierungen zwangen dazu, an jedem Ratentermin wieder neue Ausflüchte anzuhören."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln06",
+      "m": "scene",
+      "title": "Metallreinheit für {a} zur Tilgung prüfen",
+      "ladder": [
+        "mehrere beschnittene Silbermünzen",
+        "zerbrochene Silberbruchstücke",
+        "einen kleinen hufförmigen Silberbarren",
+        "einen auswärtigen Ein-Nyang-Silberbarren",
+        "im Hafen umlaufendes Handelssilber",
+        "einen Nordgrenz-Silbergussbarren",
+        "einen Peking-Sycee-Silberbarren",
+        "eine Kiste Waegwan-Feinsilber",
+        "einen großen Grenzhandel-Silberbarren",
+        "einen Tribut-Reinsilberbarren"
+      ],
+      "scene": {
+        "setup": "Bei einer großen Abrechnung legt der Käufer {a} mit leicht mattem Glanz vor. Rutschen mit Kupfer oder Blei gestreckte Kerne unbemerkt durch, drohen auf der Stelle schwere Verluste.",
+        "opts": [
+          {
+            "t": "Einen Strich über den schwarzen Prüfstein ziehen und das Gewicht mit der Balkenwaage messen",
+            "stat": "int",
+            "ok": "Das Entlarven eines versilberten Kupferkerns erzwang sofortige Entschuldigung und Tausch gegen reines Silber.",
+            "ko": "Ein falscher Blick auf die feine Waagenskala weckte Zweifel an echtem Silber und trübte die Stimmung."
+          },
+          {
+            "t": "Eine verdeckte Ecke sacht mit Meißel und Hammer ankerben, um das innere Kristallkorn zu prüfen",
+            "stat": "cra",
+            "ok": "Klares, reines Korn im Kern bestätigte die Güte und ließ nach genauem Gewicht sauber abrechnen.",
+            "ko": "Ein zu harter Schlag hinterließ eine hässliche Kerbe im Feinsilber und hätte fast Ersatz gekostet."
+          },
+          {
+            "t": "Den Garantiestempel eines bürgenden Finanziers verlangen, damit der Überbringer zweifelhafte Stücke selbst zurückzieht",
+            "stat": "tac",
+            "ok": "Von der ruhigen Bestimmtheit eingeschüchtert, steckte der Händler den verdächtigen Klumpen still ein und holte reines Silber hervor.",
+            "ko": "Da der Überbringer selbst nichts von der Fälschung wusste, kochten die Gemüter hoch und verzögerten den Abschluss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln07",
+      "m": "scene",
+      "title": "Schuldenstreit bei {a} schlichten",
+      "ladder": [
+        "einem Garküchen-Kontor am Markt",
+        "einem Tuchhändler-Gasthof im Ort",
+        "einem Salz-Kontor an der Fähre",
+        "einem Korn-Großhandel im Süden",
+        "einem Salzfisch-Kontor in Ganggyeong",
+        "einem Tabak-Handelshof in Chungju",
+        "einem Seehandelshaus in Jemulpo",
+        "einer Ginseng-Maklerei in Songdo",
+        "einem großen Fischkontor in Hanyang",
+        "einem Kontor aller acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Ausbleibende Zahlungen eines Großkunden treiben besorgte Geldgeber lautstark vor {a}. Wird das Lager heute geplündert, erhält kein Gläubiger auch nur die Hälfte und ein gesundes Haus muss schließen.",
+        "opts": [
+          {
+            "t": "Alle Geldgeber drinnen versammeln und Lagerbestände sowie offene Schuldscheine offenlegen",
+            "stat": "spe",
+            "ok": "Der Nachweis ausreichender Rücklagen stoppte panische Pfändungen und sicherte eine geordnete, gestaffelte Rückzahlung des vollen Kapitals.",
+            "ko": "Hitziges Geschrei zweier ungeduldiger Gläubiger sprengte das Gespräch und erzwang einen Notverkauf zu Spottpreisen."
+          },
+          {
+            "t": "Gebundene Ware zuerst gemeinsam an konzessionierte Läden liefern, um bares Geld zum fairen Preis zu lösen",
+            "stat": "biz",
+            "ok": "Der Verkauf liegender Ballen zum vollen Marktwert löste die Geldnot rasch und brachte Bewunderung von Inhaber wie Geldgebern.",
+            "ko": "Das vorschnelle Abstoßen großer Mengen drückte den Marktpreis und schmälerte den Gesamterlös."
+          },
+          {
+            "t": "Einen fairen Tilgungsplan nach Anteilen aufsetzen und gemeinsam besiegeln lassen",
+            "stat": "int",
+            "ok": "Die saubere Rechnung benachteiligte niemanden, sicherte jede Unterschrift und stellte den normalen Handel wieder her.",
+            "ko": "Kleinere Geldgeber ans Ende zu setzen weckte heftigen Widerstand und zog die Einigung in die Länge."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln08",
+      "m": "scene",
+      "title": "Frachtkapital für die Reise von {a} zusagen",
+      "ladder": [
+        "einem Flussdorf-Fährhändler",
+        "einem Seetang-Ernteboot vor der Küste",
+        "einem Umberfisch-Segler im Westmeer",
+        "einem Herings-Frachter im Südmeer",
+        "einem Mandarinen-Handelsschiff aus Jeju",
+        "einer privaten Kornflotte aus Yeongnam",
+        "einem Baumwoll-Konvoi der Westprovinz",
+        "einer Pollack-Flotte der Nordhäfen",
+        "einem Amtshandels-Geschwader aus Dongnae",
+        "einer großen Karawane der Peking-Gesandtschaft"
+      ],
+      "scene": {
+        "setup": "Passend zu günstigem Wind und Gezeiten bittet die Seite von {a} um hohes Kapital für die Ausfuhrfracht. Eine sichere Rückkehr verspricht reiche Dividenden, doch Sturmböen und weite Landwege müssen einkalkuliert werden.",
+        "opts": [
+          {
+            "t": "Fahrtenbuch des Kapitäns und Abdichtung des Laderaums persönlich prüfen, bevor man bürgt",
+            "stat": "tac",
+            "ok": "Erfahrene Seeleute und dichte Planken zu prüfen zahlte sich aus, als volle Laderäume üppige Gewinne brachten.",
+            "ko": "Eine übersehene undichte Naht im Laderaum feuchtete untere Ballen an und halbierte den erhofften Gewinn."
+          },
+          {
+            "t": "Einsatz auf mehrere Schiffe und verschiedene Regionalwaren streuen statt alles auf eine Karte zu setzen",
+            "stat": "int",
+            "ok": "Selbst als ein Grundgut im Preis fiel, sorgten boomende Spezialitäten für stabile Gesamtgewinne.",
+            "ko": "Zu winzige Bestellmengen kosteten den Mengenrabatt und schmälerten den Endgewinn."
+          },
+          {
+            "t": "Vorab Wechselabrechnung mit den Zielmaklern klären, um schwere Münztransporte auf dem Rückweg zu meiden",
+            "stat": "biz",
+            "ok": "Saubere Abrechnung auf dem Papier ohne Silbertruhen durch Räubergebiet brachte stattliche Gewinne ohne Verlust.",
+            "ko": "Verpasste Botenzeiten beim Hafenmakler froren die Gelder bis zur Abrechnungsbestätigung kurzzeitig ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln09",
+      "m": "scene",
+      "title": "{a} sicher in Paulownia-Schränken verwahren",
+      "ladder": [
+        "eine komplette Gelehrten-Buchreihe",
+        "ein nach Tusche duftendes Bilderalbum",
+        "eine aufgezogene Seiden-Hängerolle",
+        "ein altes Sippen-Stammbuch",
+        "ein achtteiliges Landschaftsbild",
+        "ein Briefalbum eines Meisterkalligrafen",
+        "eine jadegrüne Seladon-Einlegevase",
+        "eine Goldtusche-Sutra-Schriftrolle",
+        "einen großen Wandschirm des Hofporträtisten",
+        "eine königlich verliehene Kalligrafie-Rolle"
+      ],
+      "scene": {
+        "setup": "Als wertvolles Pfand anvertraut, gilt es, {a} tief in der inneren Schatzkammer zu hüten. Ruinieren Monsunfeuchte oder Silberfischchen auch nur einen Fingerbreit, hilft bei der Auslösung keine Ausrede.",
+        "opts": [
+          {
+            "t": "Maulbeerpapier mit Mottenschutz-Kräutern einlegen und die Truhe hoch auf ein luftiges Lattenregal stellen",
+            "stat": "cra",
+            "ok": "Makellose Pflege hielt das Stück so frisch, dass der Eigentümer bei der Auslösung schwor, es sähe besser aus als zuvor.",
+            "ko": "Zu nah gelegte Trockenkräuter färbten einen Papierrand leicht an und erzwangen einen Nachlass auf die Lagergebühr."
+          },
+          {
+            "t": "Alte Knicke und Siegelpositionen unter Zeugen-Unterschrift genau bei Annahme protokollieren",
+            "stat": "int",
+            "ok": "Eindeutige Annahmevermerke verhinderten jeden Streit bei der Auslösung und schlossen das Darlehen reibungslos ab.",
+            "ko": "Eine nicht vermerkte alte Eselsohr-Falte löste bei der Rückgabe einen unangenehmen Streit aus."
+          },
+          {
+            "t": "Kohlenbecken und frische Holzkohletöpfe bei Regenzeit und Frost persönlich im Tresor wechseln",
+            "stat": "str",
+            "ok": "Fleißiges Kohlenwechseln bannte jede Feuchtigkeit und hielt alle Rollen ohne ein Stäubchen Schimmel makellos.",
+            "ko": "Das alleinige Heben einer schweren Truhe zerrte den Rücken und machte Gänge in die Kassenstube zur Qual."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln10",
+      "m": "scene",
+      "title": "{a} im Tresor münzgenau prüfen",
+      "ladder": [
+        "strohumwickeltes Kleingeld",
+        "fünf Hunderter-Schnüre aus Messingmünzen",
+        "zehn Bündel Sangpyeong-Tongbo-Münzen",
+        "eine vom Jahrmarkt gefüllte Münztruhe",
+        "ein Paar voller Hafen-Münzschnüre",
+        "Messingmünzen der Bezirks-Steuerkasse",
+        "Münzkisten der Konzessionsläden",
+        "eisenbeschlagene Münztruhen aus Songdo",
+        "haushohe Münzberge einer Hauptstadt-Wechselstube",
+        "eingezogene Hauptkontor-Reserven aus acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Sobald der große Markt abklingt, stapeln Gehilfen {a} hoch im Hof zur Schnur-für-Schnur-Zählung auf. In Hunderter-Schnüren fehlt oft eine Münze oder es verbergen sich schartige Stücke, weshalb höchste Konzentration zählt.",
+        "opts": [
+          {
+            "t": "Ganze Schnüre zuerst auf einer Balkenwaage prüfen, sodass nur zu leichte aufgeknüpft werden",
+            "stat": "int",
+            "ok": "Sieben zu knappe Schnüre ohne Aufknoten des Rests aufzuspüren beendete die Prüfung vor Sonnenuntergang.",
+            "ko": "Dass regennasse Strohschnüre mehr wogen, wurde vergessen, wodurch zwei zu knappe Schnüre durchrutschten."
+          },
+          {
+            "t": "Mit geübten Fingern jede Schnur abtasten, um schartige Ränder von intakten Münzen zu erfühlen",
+            "stat": "cra",
+            "ok": "Abgebrochene Ränder fielen beim ersten Streifen sofort auf, sodass jede Schnur fest neu geknüpft wurde.",
+            "ko": "Eine morsche Strohschnur riss mitten bei der Prüfung und verstreute rollende Münzen unter die Verandadielen."
+          },
+          {
+            "t": "Schwere Münztruhen zügig von Hand wuchten und nach Nennwert ordentlich im Tresor stapeln",
+            "stat": "str",
+            "ok": "Alle Truhen ohne Stocken tief im Steintresor zu stapeln machte das Abschließen rundum befriedigend.",
+            "ko": "Zwei schwere Kisten auf einmal zu packen ließ den Stiefel an der Stufe stolpern und Messingmünzen über den Hof regnen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln11",
+      "m": "scene",
+      "title": "Wechselsalden mit {a} verrechnen",
+      "ladder": [
+        "dem benachbarten Markt-Pfandhaus",
+        "der Wechselstube in der Festung Suwon",
+        "einem Geum-Fluss-Kontor in Gongju",
+        "einem Großhändler vor dem Amt Jeonju",
+        "der Songbang-Filiale Yeongsanpo in Naju",
+        "einem Nakdong-Kontor in Sangju",
+        "einem Gasthof beim Provinzamt Wonju",
+        "einem Großhändler vor Hamheungs Burg",
+        "dem Stammhaus-Rechenamt in Gaeseong",
+        "dem Haupt-Wechselhaus Hanyang-Jongno"
+      ],
+      "scene": {
+        "setup": "Statt schwere Münzkarren über Bergpässe zu fahren, werden die Bücher direkt mit {a} abgeglichen, um nur die Differenz zu begleichen. Da die Wechsel wie Fäden verflochten sind, muss die Rechnung messerscharf stimmen.",
+        "opts": [
+          {
+            "t": "Belege streng nach Ausstellungs- und Fälligkeitsdatum ordnen, um passende Gegenposten sauber zu paaren",
+            "stat": "int",
+            "ok": "Riesige Summen hoben sich sauber auf dem Papier auf, nur ein kleiner Rest floss in Silber und sparte hohe Fuhrkosten.",
+            "ko": "Ein untergeschobener abgelaufener Schein brachte die Summe durcheinander und erzwang eine komplette Neuzählung."
+          },
+          {
+            "t": "Mit dem Partnermeister faire Gebührensätze aushandeln, um einen langfristigen Pakt zu besiegeln",
+            "stat": "spe",
+            "ok": "Beiderseits vernünftige Gebührenregeln öffneten einen reibungslosen, dauerhaften Wechselweg zwischen beiden Orten.",
+            "ko": "Stures Feilschen um einen einzigen Pfennig Provision verdarb das Gespräch und erzwang den echten Münztransport."
+          },
+          {
+            "t": "Den verbleibenden Restbetrag sofort in gefragte regionale Spezialitäten tauschen für doppelten Gewinn",
+            "stat": "biz",
+            "ok": "Zur Verrechnung übernommene Spezialitäten erzielten in der Hauptstadt Spitzenpreise weit über den Wechselgebühren.",
+            "ko": "Statt Silber angenommene Spezialitäten fielen im Marktpreis und warfen weniger ab als bares Geld."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln12",
+      "m": "scene",
+      "title": "Substanz von Prahlerei scheiden, wenn {a} Kapital sucht",
+      "ladder": [
+        "ein umherziehender Arzneihändler",
+        "ein Kiepen-Hausierer auf Ersttour",
+        "ein unerfahrener Tuchmakler",
+        "ein fremder Eisenwaren-Großhändler",
+        "ein neuer Papierwarenladen-Inhaber",
+        "ein vielgerühmter Bergbau-Schürfer",
+        "ein eilig aufgestellter Küstenreeder",
+        "ein prahlerischer Ginseng-Makler",
+        "ein prächtig gekleideter Übersee-Spekulant",
+        "ein Werber für eine große Gemeinschafts-Karawane"
+      ],
+      "scene": {
+        "setup": "Mit einem glänzenden Geschäftsplan verspricht {a} fette Gewinne gegen Startkapital. Kühler Scharfsinn muss nun echten Geschäftskern von hohlen Luftschlössern trennen.",
+        "opts": [
+          {
+            "t": "Geplante Einkaufspreise, Frachtkosten und Abgaben Punkt für Punkt abklopfen, um Rechenfehler aufzudecken",
+            "stat": "int",
+            "ok": "Erlogene Frachtzahlen sofort zu entlarven wies den wackligen Antrag höflich ab und rettete das Kapital.",
+            "ko": "Stures Starren auf reine Zahlen übersah einen echten Geheimabsatz, der einen Rivalen reich machte."
+          },
+          {
+            "t": "Das Teegespräch geduldig ausdehnen und auf verräterische Ungeduld sowie Verschwendungssucht achten",
+            "stat": "tac",
+            "ok": "Protzerei über leeren Taschen rechtzeitig zu durchschauen bewahrte vor einem faulen Darlehen.",
+            "ko": "Vom glatten Wirtshaus-Gerede eingewickelt, ging ein kleiner Spekulationsbetrag unwiederbringlich verloren."
+          },
+          {
+            "t": "Vertrauliche Erkundigungen bei vertrauten Gildenältesten über die bisherige Zahlungsmoral einholen",
+            "stat": "cha",
+            "ok": "Hinweise erfahrener Kontakte deckten frühere Vertragsbrüche vorab auf und verhinderten herbe Verluste.",
+            "ko": "Antworten kamen erst, nachdem eine Anzahlung bereits geflossen war, was die Rückholung mühsam machte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln13",
+      "m": "scene",
+      "title": "{a} nach Fristablauf fair verwerten und Überschuss erstatten",
+      "ladder": [
+        "einen schweren gusseisernen Kessel",
+        "zwei Ballen feine Seide",
+        "ein Tafelgeschirr aus Messing",
+        "ein Perlmutt-Spiegelkästchen",
+        "eine geflochtene Blumen-Binsenmatte",
+        "eine lange Tabakpfeife mit Silbereinlage",
+        "eine Schreibtruhe mit Landschaftsschnitzerei",
+        "eine bestickte Doppelkranich-Gewandtruhe",
+        "ein zweistöckiger Schwarzlackschrank",
+        "ein Banketttisch mit Schildpattzier"
+      ],
+      "scene": {
+        "setup": "Trotz mehrfacher Mahnungen nach Fristablauf lagert noch immer {a} uneingelöst im Pfandhaus. Wenn das verfallene Pfand nach Hausregel zum vollen Wert verkauft wird, lässt sich ein möglicher Überschuss anständig an den Vorbesitzer zurückgeben.",
+        "opts": [
+          {
+            "t": "Das Stück sorgfältig reinigen und unter kennerischen Stammkunden des Lizenzmarktes versteigern",
+            "stat": "biz",
+            "ok": "Der Erlös über Marktwert deckte Kapital samt Zinsen und bescherte dem gerührten Vorbesitzer ein stattliches Restgeld.",
+            "ko": "Saisonware zur falschen Zeit anzubieten deckte kaum das Grundkapital, ohne eine einzige Münze übrig zu lassen."
+          },
+          {
+            "t": "Den Vorbesitzer vor dem Verkauf noch einmal aufsuchen, nach seiner Lage fragen und zur Zeugenschaft einladen",
+            "stat": "cha",
+            "ok": "Von der offenen Fairness bewegt, lobte der dankbare Vorbesitzer unser ehrliches Pfandhaus im ganzen Viertel.",
+            "ko": "Der Vorbesitzer hing so an dem Stück, dass er um Aufschub flehte und den wartenden Käufer verärgerte."
+          },
+          {
+            "t": "Staub und Anlauf behutsam wegpolieren, um dem Stück auf dem Ausstellungsständer seinen natürlichen Glanz zurückzugeben",
+            "stat": "cra",
+            "ok": "Wie neu glänzend, fiel es einem vorbeikommenden Edelmann sofort auf, der einen großzügigen Preis zahlte.",
+            "ko": "Zu kräftiges Reiben dünnte den Lack an einer Ecke aus und erzwang einen kleinen Preisnachlass."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln14",
+      "m": "scene",
+      "title": "Geldwechsel am geschäftigen Markttag für {a}",
+      "ladder": [
+        "Frühmarkt-Gemüsehändler",
+        "Tuchhändler vom Fünftagemarkt",
+        "Viehhändler vom Rindermarkt",
+        "Heilkräuter-Makler der Kräutermesse",
+        "Trockenfisch-Zwischenhändler vom Hafen",
+        "Besatzungen der Steuerkorn-Kähne",
+        "Prüfungsgelehrte aus den acht Provinzen",
+        "Wanderhändler des Dano-Festes",
+        "Lizenzmarkt-Großhändler der Hauptstadt",
+        "Handelskarawanen der Grenzmärkte"
+      ],
+      "scene": {
+        "setup": "Begierig darauf, am großen Jahrmarkt Messingmünzen und Wechsel zu tauschen, stehen {a} bis über den ganzen Pfandhaushof Schlange. Langsame Hände lösen wütende Rufe über verpasste Geschäfte aus, während unachtsame Eile zu teuren Zählfehlern führt.",
+        "opts": [
+          {
+            "t": "Kleingeldwechsel und hohe Wechselscheine auf zwei getrennte Schalter aufteilen, um die Schlangen zu entwirren",
+            "stat": "tac",
+            "ok": "Der reibungslose Ablauf erledigte im größten Trubel jeden einzelnen Geldwechsel ohne einen einzigen Streit.",
+            "ko": "Das späte Umhängen der Schalterschilder löste unter den wartenden Händlern Zank ums Vordrängeln aus."
+          },
+          {
+            "t": "Vorgewogene Münzbündel und Silberwaagen geschmeidig mit beiden Händen bedienen",
+            "stat": "cra",
+            "ok": "Im Nu abgezählte Beträge auszuzahlen ließ selbst erfahrene Händler über so viel Fingerfertigkeit staunen.",
+            "ko": "Ein mitten im Ansturm zu Boden gefallenes Messinggewicht legte die Schlange lahm, bis es wiedergefunden war."
+          },
+          {
+            "t": "Kühlen Gerstentee entlang der Schlange ausschenken und die Wartenummern mit heiterer Gelassenheit aufrufen",
+            "stat": "cha",
+            "ok": "Besorgte Mienen wichen geduldiger Ordnung und ließen die Wechselgebühren kräftig steigen.",
+            "ko": "Vom freundlichen Grüßen abgelenkt, hätte man beinahe ein zusätzliches Münzbündel als Wechselgeld herausgegeben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln15",
+      "m": "scene",
+      "title": "Kreditwürdigkeit bei Bürgschaft prüfen: {a}",
+      "ladder": [
+        "der Getreidehändler aus der Nebengasse",
+        "der Stallmeister am Packpferdmarkt",
+        "der Mühlenbesitzer aus dem Unterdorf",
+        "ein Ziegelhaus-Grundherr aus dem Ort",
+        "der Schenken-Großhändler am Fähranleger",
+        "ein pensionierter Amtsschreiber der Sechs Büros",
+        "ein Leiter einer Provinz-Konfuziusschule",
+        "ein Braumeister aus dem Nachbarbezirk",
+        "ein erfahrener Ältester der Marktgilde",
+        "ein Hausverwalter eines mächtigen Hauptstadtklans"
+      ],
+      "scene": {
+        "setup": "Auf der Suche nach einem hohen Kredit steht {a} als Mitbürge auf dem Schuldschein eines Kaufmanns. Ein klangvoller Titel verbirgt oft genug leere Taschen oder leichtsinnige Mehrfachbürgschaften, sodass blindes Vertrauen verhängnisvoll wäre.",
+        "opts": [
+          {
+            "t": "Sich unauffällig bei Marktlieferanten umhören, wie pünktlich der Bürge offene Rechnungen begleicht",
+            "stat": "tac",
+            "ok": "Die bestätigte Zuverlässigkeit und echte Vermögenswerte erlaubten eine sichere Auszahlung des Kredits.",
+            "ko": "Die heimlichen Erkundigungen sickerten durch und brachten eine empörte Standpauke über gekränkte Ehre ein."
+          },
+          {
+            "t": "Den Bürgen persönlich treffen, Haftungsgrenzen laut vorlesen und eine eigenhändige Pinselunterschrift einholen",
+            "stat": "spe",
+            "ok": "Die klare Einsicht in die Haftung unter echtem Handsiegel sicherte einen unanfechtbaren Schuldschein.",
+            "ko": "Als klar wurde, dass echtes Geld statt bloßer Gefälligkeit auf dem Spiel stand, trat der Bürge sofort zurück."
+          },
+          {
+            "t": "Verpfändete Haus- und Feldurkunden sorgfältig mit den Bezirks-Steuerregistern abgleichen",
+            "stat": "int",
+            "ok": "Das rechtzeitige Aufdecken einer früheren Belastung ermöglichte es, noch rechtzeitig zusätzliche Sachpfänder zu sichern.",
+            "ko": "Dem Deckblatt allein zu trauen übersah gemeinsamen Brüderbesitz, was spätere Ansprüche erschwerte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln16",
+      "m": "scene",
+      "title": "Startkapital für den Neuanfang: {a}",
+      "ladder": [
+        "ein im Wolkenbruch durchnässter Salzhändler",
+        "ein Tonwarenhändler mit gebrochener Karrenachse",
+        "ein Getreidehändler nach kenternder Flussfähre",
+        "ein von Bergsturz getroffener Packpferdführer",
+        "ein von einer Flutwelle erfasster Trockenfischhändler",
+        "ein Pelzhändler nach Karrensturz auf Glatteis",
+        "ein vom Taifun gebeutelter Bootseigner aus Jeju",
+        "ein Baumwollhändler mit überflutetem Lagerhaus",
+        "ein von Sturmböen getroffener Westmeer-Getreidekonvoi",
+        "eine von rauer See getroffene Ostmeer-Handelsflottille"
+      ],
+      "scene": {
+        "setup": "Durch plötzliches Naturunglück um hart erarbeitete Fracht gebracht, steht {a} mit leeren Händen vor der Tür und bittet um eine letzte Chance. Da bewährte Ehrlichkeit und kaufmännischer Spürsinn Pech überdauern, gewinnt echte Tatkraft einen Verbündeten fürs Leben.",
+        "opts": [
+          {
+            "t": "Verbliebene Käuferkontakte gemeinsam prüfen und zuerst schnelldrehende Grundwaren finanzieren",
+            "stat": "biz",
+            "ok": "Die treffsichere Warenauswahl machte frühere Verluste rasch wett und brachte satten Gewinn.",
+            "ko": "Das Kapital in trägen Luxusgütern zu binden ließ den Händler lange um neuen Schwung ringen."
+          },
+          {
+            "t": "Dem niedergeschlagenen Händler aufmunternd auf die Schulter klopfen und eine zinsfreie Schonfrist gewähren",
+            "stat": "cha",
+            "ok": "Vom treuen Vertrauen gerührt, brachte der unermüdliche Händler die feinsten Provinzwaren zuerst an unseren Tresen.",
+            "ko": "Andere Schuldner hörten davon und drängten sich heran, um dieselben zinsfreien Bedingungen zu fordern."
+          },
+          {
+            "t": "Gefahren der gescheiterten Route auswerten und eine sichere Umwegklausel in den Vertrag aufnehmen",
+            "stat": "int",
+            "ok": "Sicher an der Gefahr vorbeigelenkt, landete der Händler eine Rekordfahrt und beglich alte wie neue Schulden zugleich.",
+            "ko": "Auf einem viel zu weiten Umweg zu bestehen trieb die Fuhrkosten hoch und schmälerte den ersten Gewinn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln17",
+      "m": "scene",
+      "title": "{a} auf Doppelverpfändung prüfen",
+      "ladder": [
+        "eine Urkunde für ein einzelnes Gemüsebeet",
+        "eine Kaufurkunde für eine Strohhütte",
+        "eine Landurkunde für zwei Tal-Reisfelder",
+        "eine Ladenurkunde an bester Marktecke",
+        "Besitzpapiere für einen Kastanienhang",
+        "Urkunden für zehn bewässerte Reisfelder",
+        "eine Hausurkunde für ein Ziegel-Herrenhaus",
+        "Grundrechte an einem großen Hafenlager",
+        "Landtitel für einen südlichen Obstgarten",
+        "eine Lizenzladen-Urkunde an einer Hauptstadtallee"
+      ],
+      "scene": {
+        "setup": "Für ein kräftiges Darlehen wickelt ein Besucher {a} als Grundpfand aus. Gerissene Schuldner behalten mitunter ältere Vorurkunden zurück, um dasselbe Grundstück doppelt zu verpfänden, weshalb lückenlose Prüfung nötig ist.",
+        "opts": [
+          {
+            "t": "Die lückenlose Kette früherer Übertragungsurkunden samt amtlichen Magistratssiegeln prüfen",
+            "stat": "int",
+            "ok": "Nach einem fehlenden Zwischenblatt zu fragen deckte ein Vorpfandrecht anderswo auf und wandte Schaden ab.",
+            "ko": "Durch Verlesen alter Kursivschrift fiel zu spät auf, dass die Grenzen eigentlich das Nachbargrundstück meinten."
+          },
+          {
+            "t": "Selbst zum Grundstück gehen, um die wahre Eigentümerschaft bei Nachbarn und Pächtern zu bestätigen",
+            "stat": "str",
+            "ok": "Grenzpfähle und echte Eigentümer zu Fuß zu prüfen sicherte ein zweifelsfreies, felsenfestes Pfand.",
+            "ko": "Der Marsch durch regenweiche Schlammwege brachte nur einen Schnupfen ein, doch der Dorfvorsteher war unauffindbar."
+          },
+          {
+            "t": "Das gemeinsame Pfandregister der örtlichen Pfandleihergilde einsehen",
+            "stat": "tac",
+            "ok": "Gründliche Gildenunterlagen bestätigten im Handumdrehen ein sauberes, unbelastetes Grundstück.",
+            "ko": "Geschwätz in der Gilde verriet die Anfrage, sodass ein Rivale unseren Zins unterbot und den Kunden abwarb."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln18",
+      "m": "scene",
+      "title": "Gewinnanteile fair verteilen: {a}",
+      "ladder": [
+        "eine Gassen-Hilfskasse",
+        "eine kleine Markt-Gemeinschaftskasse",
+        "eine gemeinsame Fährboot-Kasse",
+        "ein städtisches Heilkräuter-Konsortium",
+        "eine Bezirks-Getreidekasse",
+        "ein Hafen-Fischerflotten-Bündnis",
+        "eine Yeongnam-Papiermacherkasse",
+        "eine Songbang-Ginseng-Einlage",
+        "ein Sechs-Gilden-Seidenkonto",
+        "eine Karawanenkasse der acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Zum Jahresabschluss von Ernte und Handel versammeln sich die Teilhaber für {a} am Abrechnungstisch. Da Einzahlungsdaten und Anteile je Geldgeber abweichen, kann selbst ein Hauch von Parteilichkeit das Vertrauen sprengen.",
+        "opts": [
+          {
+            "t": "Die genaue Formel nach Anteil und Laufzeit auf ein großes Blatt pinseln und allen offen vorlegen",
+            "stat": "int",
+            "ok": "Glasklare Rechnerei erntete reihum Nicken und ließ die Geldgeber ihre Einlagen fürs nächste Jahr sofort erhöhen.",
+            "ko": "Ohne vorab geklärte Rundungsregeln brach ein zäher Streit um einzelne Messingpfennige aus."
+          },
+          {
+            "t": "Reichlich Teegebäck auftischen und beim Auszahlen der Anteile den Beitrag jedes Geldgebers herzlich würdigen",
+            "stat": "cha",
+            "ok": "Die herzliche Runde stimmte einhellig einer gemeinsamen Rücklage zu und stärkte das Bündnis.",
+            "ko": "Von der guten Stimmung mitgerissen, wurden Betriebskosten zu knapp abgezogen und unser Honorar fiel mager aus."
+          },
+          {
+            "t": "Vorschlagen, einen Teil der Erträge frühzeitig in den Vorkauf bester Frühjahrswaren zu stecken",
+            "stat": "spe",
+            "ok": "Überzeugender Weitblick bewegte die Teilhaber dazu, ihre Anteile erneut zu einer noch stärkeren Handelskasse zu bündeln.",
+            "ko": "Kleinanleger, die zum Jahresende Bares sehen wollten, warfen kühle Blicke, sodass der Vorschlag fallen gelassen wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln19",
+      "m": "scene",
+      "title": "Vorratskapital vorab freigeben für {a}",
+      "ladder": [
+        "sonnengetrocknetes Meersalz für Kimjang",
+        "Eichenholzkohle für den Winter",
+        "Neujahrs-Trockenfisch für Rituale",
+        "gusseiserne Pflugscharen fürs Frühjahr",
+        "Dano-Kalmusbündel und Faltfächer",
+        "Ölpapier-Regenhüllen für den Monsun",
+        "Chuseok-Neureis und frisches Obst",
+        "Winter-Baumwollwatte und Tuch aus dem Nordwesten",
+        "Prüfungs-Maulbeerpapier der Hauptstadt",
+        "edle Tributseide für die Festtage"
+      ],
+      "scene": {
+        "setup": "Vor dem Jahreszeitenwechsel bitten Stammhändler um Einkaufskapital, um frühzeitig {a} einzulagern. Kluge Förderung muss die Saisonversorgung sichern, ohne Wucherhortung zulasten einfacher Leute zu finanzieren.",
+        "opts": [
+          {
+            "t": "Ernteerträge und Straßenlage prüfen und Gelder streng nach gesundem Bedarf vorstrecken",
+            "stat": "int",
+            "ok": "Ausgewogene Bestände erreichten die Stände genau zur Saison ohne Überfluss oder Mangel, was Händler wie Käufer lobten.",
+            "ko": "Falsch eingeschätztes Wetter verschob die Spitzennachfrage und trieb die Lagerkosten in die Höhe."
+          },
+          {
+            "t": "Zinsgünstige Förderung gegen die Zusage anbieten, an den Marktständen keine Wucherpreise zu verlangen",
+            "stat": "cha",
+            "ok": "Stabile Marktpreise brachten uns tiefen Respekt bei Bürgern und Beamten ein, sodass die besten Kaufleute zu uns strömten.",
+            "ko": "Ein gieriger Händler brach sein Preisversprechen, sodass wir am Schalter alle Hände voll zu tun hatten, unberechtigte Vorwürfe auszuräumen."
+          },
+          {
+            "t": "Vorschüsse auf Händler verschiedener Anbaugebiete aufteilen, damit ein blockierter Pass nie den Nachschub stoppt",
+            "stat": "biz",
+            "ok": "Selbst als dichter Schnee eine Passstraße verschüttete, traf die Ware aus anderen Gebieten pünktlich ein und sicherte ordentliche Gewinne.",
+            "ko": "Die Abstimmung verstreuter Gebiete trieb die Botenkosten in die Höhe und schmälerte den Reingewinn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln20",
+      "m": "scene",
+      "title": "Brand- und Diebstahlschutz rund um {a} verstärken",
+      "ladder": [
+        "die hintere hölzerne Münztruhe",
+        "die Lehmkammer der Gassenpfandleihe",
+        "den Wandtresor der Marktwechselstube",
+        "die Wechselkammer des Hafens",
+        "das Steingewölbe der Bezirkspfandleihe",
+        "das Songbang-Tiefkellergewölbe",
+        "die hintere Eisenkammer der Sechs Gilden",
+        "das Urkundenarchiv eines Großfinanziers",
+        "das doppelte Gewölbe des Hauptstadt-Stammhauses",
+        "das zentrale Großgewölbe der acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Trockene Winde und unruhige Nächte verlangen höchste Wachsamkeit rund um {a}, wo kostbare Pfänder und Urkunden lagern. Ein einziger Funken oder ein lockerer Riegel könnte das Vertrauen von Generationen zu Asche machen.",
+        "opts": [
+          {
+            "t": "Zweitbücher zur Verwahrung in einer anderen Filiale abschreiben und Löschbottiche randvoll füllen",
+            "stat": "tac",
+            "ok": "Als nebenan ein kleines Feuer ausbrach, bewahrten volle Löschkrüge und Zweitbücher das Haus vor jedem Schaden.",
+            "ko": "Vor lauter Abschreiben der Zweitbücher wurde ein wackeliger Außenriegel erst beunruhigend spät repariert."
+          },
+          {
+            "t": "Schwere Eisenschlösser und doppelte Querbalken selbst anbringen und Nachtwachen einteilen",
+            "stat": "str",
+            "ok": "Strenge Nachtwachen hielten Eindringlinge fern und beruhigten Kunden, die Familienerbstücke hinterlegten.",
+            "ko": "Nach eigenen Nachtrunden mit kaum Schlaf fielen uns tagsüber am Kassenschalter fast die Augen zu."
+          },
+          {
+            "t": "Schlüssellöcher und Mauerfugen gründlich prüfen, um Feuchtigkeits- und Brandsperren zu verstärken",
+            "stat": "cra",
+            "ok": "Lückenloser Kalkputz und Eisenplatten machten den Raum bald als sichersten Tresor der Hauptstadt berühmt.",
+            "ko": "Weil die Truhen vor dem Trocknen des Kalkmörtels eingeräumt wurden, staute sich Feuchtigkeit und erforderte erneutes Lüften."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln21",
+      "m": "scene",
+      "title": "Naturalzahlung mit fairem Marktwert für {a} anrechnen",
+      "ladder": [
+        "zwei Scheffel frische Sesamsamen",
+        "drei Ballen Andong-Hanftuch",
+        "einen Krug Jirisan-Wildhonig",
+        "eine Kiste Boseong-Grüntee",
+        "ein volles Bündel Geumsan-Trockenginseng",
+        "ein Päckchen feinen Hansan-Ramie",
+        "eine Kiste Wando-Trockenabalone",
+        "Schnüre mit Yeonggwang-Beopseongpo-Trockenfisch",
+        "Ganggye-Wildginseng und Hirschgeweih",
+        "einen Ballen nördlicher Zobelpelze"
+      ],
+      "scene": {
+        "setup": "Ohne bares Kupfergeld, doch entschlossen die Frist zu wahren, bringt ein Schuldner eigenhändig {a} auf seiner Rückentrage herbei. Eine gerechte Prüfung zum ehrlichen Marktpreis schützt beide Seiten vor Verlust.",
+        "opts": [
+          {
+            "t": "Farbe und Trockenheit genau prüfen, um den exakten Marktwert nach Güteklasse anzurechnen",
+            "stat": "cra",
+            "ok": "Die genaue Schätzung brachte Dank ein, und der Weiterverkauf an Gildenläden übertraf bare Zinsen.",
+            "ko": "Da leicht feuchte Stücke im Bündel übersehen wurden, zahlten wir Spitzenpreise mit kleinem Verlust."
+          },
+          {
+            "t": "Einen Stammhändler der Gilde rufen, der genau diese Ware sucht, und sofort vor Ort verkaufen",
+            "stat": "biz",
+            "ok": "Der direkte Verkauf in Bargeld tilgte sofort die volle Schuld und ließ dem Schuldner noch Wechselgeld.",
+            "ko": "Der gerufene Käufer feilschte hartnäckig, sodass geduldiges Vermitteln beide Seiten beruhigen musste."
+          },
+          {
+            "t": "Ihm zuerst die schwere Last abnehmen und seine Ehrlichkeit loben, den Termin einzuhalten",
+            "stat": "cha",
+            "ok": "Gerührt von so viel Achtung kam er nach der nächsten reichen Herbsternte mit den besten Waren seines Dorfes zurück.",
+            "ko": "Zu großzügige Bewertung verleitete Nachbarn dazu, lieber sperrige Ernte statt Münzen anzuschleppen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln22",
+      "m": "scene",
+      "title": "Rechenkunst und Ehrlichkeit testen, bevor wir {a} einstellen",
+      "ladder": [
+        "einen Laufburschen",
+        "einen Abakus-Lehrling im Vorraum",
+        "einen Speichergehilfen",
+        "einen Markt-Inkassogehilfen",
+        "einen Schmuckschätzer-Gehilfen",
+        "einen Hafen-Wechselschreiber",
+        "einen Filial-Kassengehilfen",
+        "einen entsandten Songbang-Buchhalter",
+        "einen leitenden Stammhaus-Verwalter",
+        "einen Chefprüfer der acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Wachsender Handel erfordert es, {a} einzustellen, dem man Münztruhen und Kontobücher anvertrauen kann. Blitzschnelles Zählen nützt nichts, wenn lange Finger oder eine lose Zunge das Haus erschüttern.",
+        "opts": [
+          {
+            "t": "Bewerber mit still beigefügtem Extrageld auf einen kleinen Wechselgang schicken, um Ehrlichkeit zu testen",
+            "stat": "tac",
+            "ok": "Jeden überschüssigen Kupferpfennig sofort zu melden bewies einen aufrichtigen Charakter für unser Haus.",
+            "ko": "Als die Bewerber die Prüfung durchschauten, erstarrten sie vor Nervosität und zeigten kein echtes Arbeitsverhalten."
+          },
+          {
+            "t": "Knifflige Zinseszins- und Wechselkursaufgaben stellen, um Genauigkeit und Ruhe zu prüfen",
+            "stat": "int",
+            "ok": "Ein scharfsinniges Talent, das selbst knifflige Bruchreste mühelos löste, entlastete die Rechenstube spürbar.",
+            "ko": "Nur nach Rechentempo einzustellen bescherte uns einen schroffen Gehilfen, der erst Höflichkeit lernen musste."
+          },
+          {
+            "t": "Offen über Diskretion im Pfandhaus und Kaufmannsmoral sprechen, um den Charakter zu prüfen",
+            "stat": "spe",
+            "ok": "Die Wahl eines verschwiegenen, besonnenen Bewerbers stärkte das Vertrauen adliger Stammkunden.",
+            "ko": "Von gewandten Antworten geblendet stellten wir einen Schönredner ein, dessen Rechenfehler ständig korrigiert werden mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln23",
+      "m": "scene",
+      "title": "Aus Marktmünzbündeln {a} als illegale Ware aussortieren",
+      "ladder": [
+        "raurandige Privatprägungen",
+        "dünne bleilegierte Münzen",
+        "schlechte Münzen mit schiefem Loch",
+        "Falschmünzen mit verwaschener Schrift",
+        "papierdünne fehlerhafte Kupfermünzen",
+        "dumpf klingende entwertete Münzen",
+        "abgefeilte beschnittene Messingmünzen",
+        "in Tonformen gegossene Falschmünzen",
+        "minderwertige auswärtige Schmuggelmünzen",
+        "massenhaft umlaufende Leichtmünzen"
+      ],
+      "scene": {
+        "setup": "Es heißt, {a} aus geheimen Gießereien seien unter die eingesammelten Münzstapel der Marktstände geraten. Kommt auch nur ein schlechtes Stück über unseren Tresen, ist unser Ruf ruiniert, also muss streng gesiebt werden.",
+        "opts": [
+          {
+            "t": "Messingmünzen über eine Steinplatte rollen, um hellen Klang sofort von dumpfem Ton zu trennen",
+            "stat": "cra",
+            "ok": "Geübte Ohren sortierten jedes schlechte Stück mühelos aus und hielten unsere Münzschnüre makellos.",
+            "ko": "Lauter Marktlärm übertönte feine Klänge, sodass abgenutzte echte Münzen mühsam nachgesehen werden mussten."
+          },
+          {
+            "t": "Eingangszeiten und Belege zurückverfolgen, um den Herkunftsweg genau zu ermitteln",
+            "stat": "int",
+            "ok": "Dank genauer Rückverfolgung tauschte der beschämte Makler jedes Falschstück gegen gute Münzen ein.",
+            "ko": "Da mehrere Einnahmen bereits in einer Truhe lagen, war die Spur verwischt und wir mussten den Verlust abschreiben."
+          },
+          {
+            "t": "Benachbarte Gildenläden und Wechselstuben sofort über Erkennungsmerkmale warnen, um den Umlauf zu stoppen",
+            "stat": "cha",
+            "ok": "Andere Händler vor Verlust zu schützen brachte uns auf dem ganzen Markt hohes Ansehen als verlässlichster Geldgeber.",
+            "ko": "Übertriebene Gerüchte machten die Runde, bis nervöse Händler selbst guten alten Münzen misstrauten und den Handel bremsten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln24",
+      "m": "scene",
+      "title": "Hilfsgelder für {a} spenden, um Ansehen zu gewinnen",
+      "ladder": [
+        "die Sanierung des Dorfsteinbrunnens",
+        "Trittsteine über den Dorfbach",
+        "Lehrfibeln für die Dorfschule",
+        "Hilfsgrütze für gestrandete Reisende",
+        "den Neubau des eingestürzten Fähranlegers",
+        "den Bau eines Hochwasserdeichs am Fluss",
+        "Armen-Kornspeicher gegen Frühlingshunger",
+        "Hilfsreis für Flutopfer im Nordwesten",
+        "Heilkräuter für die staatliche Armenapotheke",
+        "Nothilfespeicher gegen Hunger in acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Nach einem ertragreichen Jahr mit vollen Truhen rufen die Dorfältesten zu tatkräftiger Hilfe für {a} auf. Den Ruf des Geizhalses abzulegen und den Nachbarn beizustehen, erfüllt die wahre Pflicht eines großen Geldgebers.",
+        "opts": [
+          {
+            "t": "Nötige Baustoffe und Münzen still und ohne Aufsehen direkt an die Bauleiter übergeben",
+            "stat": "cha",
+            "ok": "Die Kunde stiller Großzügigkeit sprach sich herum und lockte Adlige wie Bürger mit besten Geschäften an.",
+            "ko": "Da unser Name ungenannt blieb, schmückte sich ein dreister Opportunist mit den Federn unserer Spende."
+          },
+          {
+            "t": "Zur Spende ein sauberes doppeltes Kassenbuch beisteuern, damit kein Pfennig verloren geht",
+            "stat": "int",
+            "ok": "Ohne jede Verschwendung kam das Werk ans Ziel, was uns Lob des Beamten für Rechenkunst und Tugend einbrachte.",
+            "ko": "Allzu strenge Prüfung jedes winzigen Belegs machte die arbeitenden Bezirksschreiber nervös."
+          },
+          {
+            "t": "Andere Geldgeber der Gilde überzeugen, gemeinsam Spenden zu bündeln und die Ehre zu teilen",
+            "stat": "spe",
+            "ok": "Kollegen legten gern zusammen, übertrafen das Spendenziel und hoben das Ansehen der ganzen Gilde.",
+            "ko": "Knausrige Kollegen zu überreden verzögerte die Sammlung, sodass wir erste Ausgaben selbst vorstrecken mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ln25",
+      "m": "scene",
+      "title": "Hitzigen Zinsstreit um {a} schlichten",
+      "ladder": [
+        "unter Nachbarn verliehene Gerste",
+        "kurzfristige Markttagsdarlehen von Händlern",
+        "Fangvorschüsse für Hafenfischer",
+        "Teilhaber-Abrechnungen in der Stadt",
+        "überfällige Wechselgebühren unter Herbergswirten",
+        "Zinseszinsregeln einer Bezirkskreditgilde",
+        "überfällige Großhandelsschulden der Zunftläden",
+        "Wechselkursdifferenzen der Songbang-Filialen",
+        "Vertragsstrafen bei vorzeitigem Karawanenausstieg",
+        "einen großen Kreditfall über Provinzgrenzen hinweg"
+      ],
+      "scene": {
+        "setup": "Lautstark über widersprüchliche Vertragsklauseln streitend, tragen zwei Parteien den Fall rund um {a} vor und bitten um ein unparteiisches Urteil. Königliches Recht und alter Handelsbrauch müssen abgewogen werden, damit niemand Unrecht erleidet.",
+        "opts": [
+          {
+            "t": "Gesetzliche Zinsobergrenzen und alte Kontobuch-Präzedenzfälle anführen, um überzogene Forderungen fair zu stutzen",
+            "stat": "int",
+            "ok": "Klare, fundierte Gründe überzeugten beide Seiten ohne Groll, sodass sie gemeinsam auf den Frieden tranken.",
+            "ko": "Bloße trockene Paragrafen übergingen das gewohnte Entgegenkommen unter Kaufleuten und ließen eine Seite verstimmt zurück."
+          },
+          {
+            "t": "Einen gesichtswahrenden Kompromiss samt neuem Handelskontakt vorschlagen, um Zugeständnisse auszugleichen",
+            "stat": "spe",
+            "ok": "Statt um Kleingeld zu zanken, fanden Fast-Feinde durch neue Geschäfte als Partner zusammen.",
+            "ko": "Beide Egos übermäßig zu schonen ließ das Gespräch ohne Ergebnis enden und erforderte weitere Schlichtungsrunden."
+          },
+          {
+            "t": "Verblasste Tuschspuren und Siegelabdrücke auf dem alten Vertrag genau prüfen, um wahre Daten zu klären",
+            "stat": "cra",
+            "ok": "Als das ursprüngliche Datum unter der überschriebenen Tusche bewiesen war, gab der Polterer still nach.",
+            "ko": "Ausgefranstes Papier machte die Datumsziffer unleserlich und erzwang eine mühsame Suche nach lebenden Zeugen."
+          }
+        ]
+      }
+    }
+  ]
+}

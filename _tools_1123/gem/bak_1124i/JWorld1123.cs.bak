@@ -1,0 +1,89 @@
+// 1123 사용자: 세계 도시 1,000곳+ (그 시대에 맞게) · 도시 카드(정복하면) · 명소 카드 ~1,000장 · 카드 18개 언어
+// 표: Resources/jmain/world1123.txt (새 세계 도시 861곳: id|위도|경도|인구|항구|지역|세운해|주인연표도시|물산도시)
+//     Resources/jmain/lm1123.txt (새 명소 982곳: id|위도|경도|세운해) · card1123_order.txt (지도 조각 묶음 순서)
+//     Resources/jmain/i18n1123_<언어>.txt (#ui·#cat·#catKo·#grade, W|도시|이름, L|명소|이름|설명, A|업적|이름|조건)
+// 자료: 위키데이터(CC0). 웹 world1123.js·lm1123.js·i18n1123/<언어>.js 와 같은 것 (_tools_1123/world1123/build_world.py 가 만든다).
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+namespace JMain.View
+{
+    public static class W1123
+    {
+        const string I18N_RES = "jmain/i18n1123_", WORLD_RES = "jmain/world1123", LM_RES = "jmain/lm1123", ORDER_RES = "jmain/card1123_order";
+        public class NewCity { public string id, rg, oSrc, gSrc; public double lat, lon; public int pop, f; public bool port; }
+        public class NewLm { public string id; public double lat, lon; public int y; }
+        static string lang;
+        static readonly Dictionary<string, string> wc = new Dictionary<string, string>();
+        static readonly Dictionary<string, (string n, string d)> lm = new Dictionary<string, (string, string)>();
+        static readonly Dictionary<string, (string n, string c)> ach = new Dictionary<string, (string, string)>();
+        public static string[] UI = new string[0], Cat = new string[0], CatKo = new string[0], Grade = new string[0];
+        static List<NewCity> cities; static List<NewLm> lms; static List<string> cityOrder, lmOrder;
+
+        static void Ensure()
+        {
+            string l = JLoc.Lang ?? "ko"; if (l == lang) return; lang = l;
+            wc.Clear(); lm.Clear(); ach.Clear();
+            var ta = Resources.Load<TextAsset>(I18N_RES + l) ?? Resources.Load<TextAsset>(I18N_RES + "en"); if (ta == null) return;
+            foreach (var raw in ta.text.Split('\n'))
+            {
+                var s = raw.TrimEnd('\r'); if (s.Length < 2) continue;
+                if (s.StartsWith("#")) { var p = s.Split('|'); var rest = new string[p.Length - 1]; Array.Copy(p, 1, rest, 0, rest.Length);
+                    if (p[0] == "#ui") UI = rest; else if (p[0] == "#cat") Cat = rest; else if (p[0] == "#catKo") CatKo = rest; else if (p[0] == "#grade") Grade = rest; continue; }
+                var q = s.Split(new[] { '|' }, 4);
+                if (q[0] == "W" && q.Length >= 3) wc[q[1]] = q[2];
+                else if (q[0] == "L" && q.Length >= 3) lm[q[1]] = (q[2], q.Length > 3 ? q[3] : "");
+                else if (q[0] == "A" && q.Length >= 4) ach[q[1]] = (q[2], q[3]);
+            }
+        }
+        public static string CityName(string id) { Ensure(); return wc.TryGetValue(id, out var n) ? n : null; }
+        public static (string n, string d)? Lm(string id) { Ensure(); return lm.TryGetValue(id, out var v) ? v : ((string, string)?)null; }
+        public static (string n, string c)? Ach(string id) { Ensure(); return ach.TryGetValue(id, out var v) ? v : ((string, string)?)null; }
+        public static string Ui(int i, string ko) { Ensure(); return i < UI.Length && !string.IsNullOrEmpty(UI[i]) ? UI[i] : ko; }
+        public static string CatName(string ko) { Ensure(); int k = Array.IndexOf(CatKo, ko); return k >= 0 && k < Cat.Length ? Cat[k] : ko; }
+        public static string GradeName(int i, string ko) { Ensure(); return i < Grade.Length ? Grade[i] : ko; }
+
+        static double D(string s) => double.Parse(s, System.Globalization.CultureInfo.InvariantCulture);
+        public static List<NewCity> Cities
+        {
+            get
+            {
+                if (cities != null) return cities; cities = new List<NewCity>(); var ta = Resources.Load<TextAsset>(WORLD_RES); if (ta == null) return cities;
+                foreach (var raw in ta.text.Split('\n'))
+                {
+                    var s = raw.TrimEnd('\r'); if (s.Length == 0 || s[0] == '#') continue; var p = s.Split('|'); if (p.Length < 9) continue;
+                    cities.Add(new NewCity { id = p[0], lat = D(p[1]), lon = D(p[2]), pop = int.Parse(p[3]), port = p[4] == "1", rg = p[5], f = int.Parse(p[6]), oSrc = p[7], gSrc = p[8] });
+                }
+                return cities;
+            }
+        }
+        public static List<NewLm> Landmarks
+        {
+            get
+            {
+                if (lms != null) return lms; lms = new List<NewLm>(); var ta = Resources.Load<TextAsset>(LM_RES); if (ta == null) return lms;
+                foreach (var raw in ta.text.Split('\n'))
+                {
+                    var s = raw.TrimEnd('\r'); if (s.Length == 0 || s[0] == '#') continue; var p = s.Split('|'); if (p.Length < 4) continue;
+                    lms.Add(new NewLm { id = p[0], lat = D(p[1]), lon = D(p[2]), y = int.Parse(p[3]) });
+                }
+                return lms;
+            }
+        }
+        static void LoadOrder()
+        {
+            if (cityOrder != null) return; cityOrder = new List<string>(); lmOrder = new List<string>(); var ta = Resources.Load<TextAsset>(ORDER_RES); if (ta == null) return;
+            foreach (var raw in ta.text.Split('\n'))
+            {
+                var s = raw.TrimEnd('\r');
+                if (s.StartsWith("#city|")) cityOrder.AddRange(s.Substring(6).Split('|'));
+                else if (s.StartsWith("#lm|")) lmOrder.AddRange(s.Substring(4).Split('|'));
+            }
+        }
+        /// <summary>지도 조각 묶음(jmain/citycard, 24장씩 6×4)에서 이 도시의 칸 번호, 없으면 -1</summary>
+        public static int CityIdx(string id) { LoadOrder(); return cityOrder.IndexOf(id); }
+        /// <summary>지도 조각 묶음(jmain/lmmap, 24장씩 6×4)에서 이 명소의 칸 번호, 없으면 -1</summary>
+        public static int LmIdx(string id) { LoadOrder(); return lmOrder.IndexOf(id); }
+    }
+}

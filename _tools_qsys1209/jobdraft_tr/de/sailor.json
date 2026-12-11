@@ -1,0 +1,676 @@
+{
+  "job": "sailor",
+  "name": "Seemann",
+  "chapters": [
+    "Deckshelfer an der Fährstelle",
+    "Lehr-Ruderer an den Stromschnellen",
+    "Netzfischer auf dem Küstenboot",
+    "Frachtschiffer im Hafendienst",
+    "Deckmatrose auf hoher See",
+    "Eliteruderer der Steuergetreideflotte",
+    "Erfahrener Kriegsschiff-Ruderer",
+    "Meistersegler der offenen Meere",
+    "Vorhut-Schiffer des Gesandtschaftsschiffs",
+    "Legendärer Seemann der acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "sa01",
+      "m": "scene",
+      "title": "Rudertakt gegen die Strömung halten: {a}",
+      "ladder": [
+        "Vom Frühlingsregen angeschwollene Bachfähre",
+        "Reißende Flussbiegung mit rascher Strömung",
+        "Flache Stromschnelle über rollendem Kies",
+        "Steigende Flut an der breiten Flussmündung",
+        "Wirbelnde Durchfahrt zwischen Felseninseln",
+        "Weiß schäumende Felsmeerenge",
+        "Sturmgepeitschte Wattpriele im Westmeer",
+        "Tobende Gezeitenströmung von Uldolmok",
+        "Haushohe Brecher auf offener See",
+        "Sturmgewässer vor der Insel Heuksan"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten in der Durchfahrt treibt das Schiff sofort quer ab, wenn der Atemrhythmus mit den Nachbarruderern bricht. Wer blindlings nur aus den Armen zieht, verkeilt und zerbricht unweigerlich die Ruderblätter.",
+        "opts": [
+          {
+            "t": "Kraft aus Hüfte und Schultern in jeden Ruf legen, das Blatt tief eintauchen und wuchtig durchziehen",
+            "stat": "str",
+            "ok": "Schwere Ruderschläge teilten das Wasser sauber und trieben den Rumpf schnurgerade voran.",
+            "ko": "Vor Übereifer verkrampften die Schultern, sodass Blasen an den Händen platzten und der Atem stockte."
+          },
+          {
+            "t": "Den Rücken des Vordermanns und den Gesang lesen, um Zug und Rückschwung messerscharf anzugleichen",
+            "stat": "tac",
+            "ok": "Dutzende Ruder stießen gleichzeitig wie ein einziger Körper ins Wasser und durchbrachen den Schwall.",
+            "ko": "Ein halber Takt Verzögerung ließ meinen Ruderstiel klappernd gegen das Blatt dahinter stoßen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa02",
+      "m": "voyage",
+      "title": "Mit kräftigem Ruderschlag übersetzen: {a}",
+      "ladder": [
+        "Nebelverhangene Mündung eines Seitenarms",
+        "Dreifache Flussgabelung voller Wanderhändler",
+        "Belebter Unterlauf voll eiliger Marktleute",
+        "Breite Wattbucht der Muschelsammler",
+        "Schilfbewachsener Deltahafen",
+        "Innenbucht des Westmeers voll Salzschiffe",
+        "Inselpfade durch das südliche Inselmeer",
+        "Strömungsreiche Meerenge Gapgot vor Ganghwa",
+        "Seeweg zwischen den großen Südinseln",
+        "Windgepeitschte Hochsee hinüber nach Jeju"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "sa03",
+      "m": "scene",
+      "title": "Vom Sturmstoß getroffenes Segel einholen und reffen: {a}",
+      "ladder": [
+        "Einlagiges Baumwollsegel eines kleinen Kahns",
+        "Verwittertes Hanfsegel eines Flussboots",
+        "Bambusgespreiztes Luggersegel des Küstenfischers",
+        "Derbes Leinensegel eines Hafenfrachtkahns",
+        "Geöltes Breitsegel einer Salzbarke",
+        "Doppeltes Starksegel eines Hochseehändlers",
+        "Prall geblähtes Focksegel des Getreideschiffs",
+        "Hohes Hauptsegel eines schnellen Flottenboots",
+        "Schweres Gefechtssegel des großen Kriegsschiffs",
+        "Wolkenhohes Prunkhauptsegel des Gesandtschaftsschiffs"
+      ],
+      "scene": {
+        "setup": "{a} — Eine jähe Sturmbö peitscht Regen übers Deck und lässt das pralle Segeltuch wild schlagen, als wollte es zerreißen. Jedes Zögern gefährdet den Mast, daher müssen die Spieren sofort herabgelassen und verzurrt werden.",
+        "opts": [
+          {
+            "t": "Ohne Rücksicht auf brennende Handflächen das dicke Fall beidhändig packen und mit einem Ruck niederholen",
+            "stat": "str",
+            "ok": "Die flatternde Bahn faltete sich auf einen Schlag zusammen, und die krängende Bordwand lag wieder waagerecht.",
+            "ko": "Ein heftiger Rückschlag riss das Tau durch meine Fäuste, bis Kameraden herbeieilten und mitzogen."
+          },
+          {
+            "t": "Die Blockknoten der Reihe nach lösen, damit die Bambusspieren ruckfrei am Mast herabgleiten",
+            "stat": "cra",
+            "ok": "Ohne jede Verwicklung senkte sich das Tuch, wofür selbst altgediente Schiffer anerkennend nickten.",
+            "ko": "Ein vom Regen aufgequollener Knoten klemmte in der Blockrille und kostete mühsame Fingerarbeit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa04",
+      "m": "voyage",
+      "title": "Zum Küstenfischfang auslaufen: {a}",
+      "ladder": [
+        "Ausgehöhlter Einbaum aus einem Baumstamm",
+        "Flacher Schilfkahn für seichte Ufer",
+        "Zweimann-Treibboot der nahen Küste",
+        "Einmastiges Fangboot für Umberfische",
+        "Mittleres Fangschiff voll Garnelenfässer",
+        "Ostmeer-Segler auf der Spur von Heringsschwärmen",
+        "Südmeer-Leinenboot für den Haarschwanzfang",
+        "Hochseefangschiff auf den Spuren der Wale",
+        "Großer Segeltrawler mit weitem Schleppnetz",
+        "Spitzenfangschiff aller acht Küstenprovinzen"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "sa05",
+      "m": "scene",
+      "title": "Zerrissene Maschen am Fangnetz flicken: {a}",
+      "ladder": [
+        "Handnetz für Kleinfische im Uferschlick",
+        "Wurfnetz für Karauschen am Flussufer",
+        "Küstensacknetz für Sardellenschwärme",
+        "Hanf-Treibnetz für Gelbe Umberfische",
+        "Feinmaschiges Kiemennetz für Haarschwänze",
+        "Strandzugnetz für dichte Heringszüge",
+        "Vom Hai gestreiftes schweres Hochseenetz",
+        "Von Felsbrassen zerschrammtes Grundnetz",
+        "Von einem Wal gesprengtes Großfangnetz",
+        "Übergroßes Schleppnetz des königlichen Tributfangs"
+      ],
+      "scene": {
+        "setup": "{a} — An scharfen Unterwasserfelsen zerfetzt, liegt das Netz haushoch auf dem Sandstrand ausgebreitet. Bis zur nächsten Flut müssen alle klaffenden Löcher sorgfältig vernäht sein, sonst entwischt der gesamte Fang.",
+        "opts": [
+          {
+            "t": "Die Bambusnetznadel flink führen und jede Masche exakt im ursprünglichen Abstand neu verknoten",
+            "stat": "cra",
+            "ok": "Unsichtbar geflickte Knoten gaben dem Geflecht volle Spannkraft zurück, fest wie am ersten Tag.",
+            "ko": "Der Maschenabstand verschob sich um ein Feld, sodass sich das Netz wellte und am Rand neu geknüpft werden musste."
+          },
+          {
+            "t": "Zuerst die stark belasteten Randleinen verstärken, damit unter Zug kein neuer Riss aufspringt",
+            "stat": "int",
+            "ok": "Mit gefestigten Hauptleinen hielt das Netz beim nächsten Fang selbst einem schweren Schwarm stand.",
+            "ko": "Über der gründlichen Randarbeit blieben in der Mitte ein paar kleine Löcher bei Flutbeginn noch offen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa06",
+      "m": "voyage",
+      "title": "Nach dem Anlegen Deck schrubben und Leinen aufschießen: {a}",
+      "ladder": [
+        "Salzfischkai des Flusshafens Ganggyeong",
+        "Schlickliegeplatz der Bucht von Julpo",
+        "Trockenfischpier von Beopseongpo",
+        "Ankerbucht Maryang in Gangjin",
+        "Hafenreede vor Dolsan in Yeosu",
+        "Flottenanleger der Drei Provinzen in Tongyeong",
+        "Windgeschützte Bucht Yeongil bei Pohang",
+        "Nördlicher Fischereihafen der Wonsan-Bucht",
+        "Großer Überseekai von Jemulpo bei Incheon",
+        "Steuergetreide-Löschplatz Seogang vor Hanyang"
+      ],
+      "n": [1, 2, 2, 3, 4, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "sa07",
+      "m": "scene",
+      "title": "Eingedrungenes Seewasser schöpfen und Fugen verpichen: {a}",
+      "ladder": [
+        "Bilge eines betagten Fährkahns",
+        "Von Kies zerkratzter Laderaum eines Flussboots",
+        "Salzdurchtränkter Boden eines Fischerboots",
+        "Mittelschiff eines schwer beladenen Frachtkahns",
+        "Unterraum einer vom Starkregen gezeichneten Salzbarke",
+        "Von Dünung verzogene Bodenplanken eines Handelsschiffs",
+        "Tiefer Kielraum eines vollen Steuergetreideschiffs",
+        "Unterrumpf eines heimgekehrten Hochseefahrers",
+        "Unterdeck eines vom Rammstoß getroffenen Kriegsschiffs",
+        "Doppelbeplankter Schiffsboden nach einem Taifun"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten auf Fahrt sickert kaltes Wasser durch die Plankenfugen, bis es knöcheltief im Bauch schwappt. Das Wasser muss ausgeschöpft und der klaffende Spalt mit Hanfwerg und siedendem Kiefernharz abgedichtet werden.",
+        "opts": [
+          {
+            "t": "Holzeimer ohne Unterlass füllen und das angesammelte Wasser blitzschnell über Bord schütten",
+            "stat": "str",
+            "ok": "Im Nu lagen die Bodenplanken wieder frei und bewahrten die kostbare Ladung vor Nässe.",
+            "ko": "Ein plötzliches Schlingern mitten im Bücken kippte einen vollen Eimer direkt zurück in den Kielraum."
+          },
+          {
+            "t": "Gedrehtes Hanfwerg keilfest in die feine Fuge treiben und heißes Kiefernharz gleichmäßig darüberstreichen",
+            "stat": "cra",
+            "ok": "Das erkaltete Harz härtete steinfest aus und ließ selbst in rauer See keinen Tropfen mehr durch.",
+            "ko": "Auf dem nassen Holz perlte das Harz erst ab, sodass beim Nachstopfen heiße Tropfen die Finger versengten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa08",
+      "m": "voyage",
+      "title": "Schwere Fracht laden und Nachtwache am Ruder durchstehen: {a}",
+      "ladder": [
+        "Hundert Säcke Eichenholzkohle aus den Bergen",
+        "Aufgerollte Blumenbinsenmatten aus Ganghwa",
+        "Ballen getrockneter Sardellen aus dem Südmeer",
+        "Bambuskörbe voll duftender Teeblätter aus Boseong",
+        "Gebündelte Hanftuchballen aus Andong",
+        "Schwere Roheisenbarren aus den Hütten von Gimhae",
+        "Holzkisten mit Naju-Birnen und Trockenkakis",
+        "Steuerreis aus Chungcheong für die Hauptstadt",
+        "Baumwollballen aus Yeongnam für das Handelskontor",
+        "Zehntausend Sack Tributreis aus den Speichern von Honam"
+      ],
+      "n": [1, 1, 2, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "sa09",
+      "m": "scene",
+      "title": "Tief im Schlick festsitzenden Anker einwinden: {a}",
+      "ladder": [
+        "Mit Kudzuranken gebundener Flusssteinanker",
+        "Hakenanker aus knorrigem Eichenast",
+        "Steinbeschwerter Anker aus hartem Eichenholz",
+        "Zweiflügeliger Eisenanker eines Küstenfischers",
+        "Gusseiserner Einarmanker am Bug des Frachtkahns",
+        "Schwerer Doppelanker eines Handelsschiffs",
+        "Großer Strom-Eisenanker des Getreideschiffs",
+        "Vierarmiger Greifanker für offene Gewässer",
+        "Übergroßer Formationsanker eines Kriegsschiffs",
+        "Tausend-Pfund-Gussanker eines Gesandtschaftsschiffs"
+      ],
+      "scene": {
+        "setup": "{a} — Der Aufbruchsgong ist erklungen, doch das tief im Grundschlamm vergrabene Eisen hält die Trosse zum Zerreißen straff. Blindes Zerren sprengt das Tau, kostet wertvolles Gerät und lässt die Tide verstreichen.",
+        "opts": [
+          {
+            "t": "Mit vollem Körpergewicht gegen die Spillstangen stemmen und gemeinsam Zoll um Zoll nach Kommando drehen",
+            "stat": "str",
+            "ok": "Mit dumpfem Schmatzen gab der Schlick nach, und das schwere Eisen hing sicher unter dem Bug.",
+            "ko": "Auf glitschigen Planken rutschte ein Fuß weg, sodass die Winde eine halbe Drehung zurückschnellte."
+          },
+          {
+            "t": "Den Bug leicht vorschieben, bis das Ankertau senkrecht steht, und genau im Moment des Ausbrechens hieven",
+            "stat": "tac",
+            "ok": "Unter senkrechtem Hebelzug löste sich der Anker spielend leicht und entlockte der Mannschaft Jubel.",
+            "ko": "Das Schiff schob sich etwas zu weit vor, sodass rasch rückwärts gerudert werden musste, um das Tau freizuhalten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa10",
+      "m": "voyage",
+      "title": "Schoten dichtholen und gegen steifen Gegenwind kreuzen: {a}",
+      "ladder": [
+        "Kiefernumwehtes Kap der Halbinsel Byeonsan",
+        "Gefährliche Meerenge Anheungnyang vor Taean",
+        "Strudelrinnen vor der Küste von Jindo",
+        "Felsige Seepforte zwischen Wando und Cheongsan",
+        "Sturmumtoste Landspitze von Haenam",
+        "Offene Seeeinfahrt vor der Insel Narodo",
+        "Riffgesäumte Südküste vor Geojedo",
+        "Offenes Ostmeer auf der Route nach Ulleung",
+        "Schaumgekrönte See rund um die Chuja-Inseln",
+        "Raues Fahrwasser über die Straße nach Tsushima"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "id": "sa11",
+      "m": "scene",
+      "title": "Verrutschende Decksfracht bei schwerer Dünung verzurren: {a}",
+      "ladder": [
+        "Verschnürte Tonkrüge eines Krugkrämers",
+        "Mit Bambusgeflecht umhüllte Salzsäcke",
+        "Ölpapierkisten voll kostbarer Seidenballen",
+        "Holzgatter mit kräftigen Ponys aus Jeju",
+        "Strohgepolsterte Truhen voll Seladonschalen",
+        "Messingbarren für die Lieferkammer des Amtes",
+        "Prall gefüllte Säcke mit frischem Steuerreis aus Jeolla",
+        "Ausgehöhlte Holztonnen mit Schießpulver fürs Heer",
+        "Holzkisten voll Ginseng für den Außenhandel",
+        "Große Holztruhen mit weißem Hofporzellan"
+      ],
+      "scene": {
+        "setup": "{a} — Steigende Dünung wirft das Schiff scharf von Bord zu Bord, bis sich die Knoten lockern und die Fracht ins Rutschen gerät. Kippt das Gewicht auf eine Seite, droht Kentern, also müssen sofort dicke Taue nachgespannt werden.",
+        "opts": [
+          {
+            "t": "Unlösbare Seemannsknoten mehrlagig um Mastfuß und Bodenringe schlingen und jede Lücke straff zuziehen",
+            "stat": "cra",
+            "ok": "Wie ein Netz mit dem Deck verwachsen trotzte die Ladung fortan selbst den steilsten Brechern.",
+            "ko": "Klamme Finger ließen den Endknoten etwas locker, sodass eilig Holzkeile daruntergetrieben werden mussten."
+          },
+          {
+            "t": "Die rutschende Last mit der Schulter abfangen und das Haupttau mit aller Macht festzurren",
+            "stat": "str",
+            "ok": "Mit einem Kraftakt schob ich die schwere Kiste zurück an ihren Platz und verriegelte die Leine trommelstraff.",
+            "ko": "Ein jähes Gegenschlingern stieß die Kiste hart gegen meine Schulter und hinterließ einen blauen Fleck."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa12",
+      "m": "voyage",
+      "title": "Auf nächtlichem Ausguck wachsam Posten stehen: {a}",
+      "ladder": [
+        "Heck eines kleinen Kahns unter der Mondsichel",
+        "Nebelfeuchte Bordwand einer Flussfähre",
+        "Taunasser Ausguckbalken eines Fischerboots",
+        "Sternenheller Bug einer Salzbarke",
+        "Masttritt eines Frachtschiffs im dichten Seenebel",
+        "Hohe Reling eines schaukelnden Fahrgastschiffs",
+        "Oberdeck eines schwer bewachten Getreideschiffs",
+        "Piratenausguck am Bug eines Handelsschiffs",
+        "Nachtposten neben den Geschützen eines Kriegsschiffs",
+        "Höchster Mastkorb des großen Gesandtschaftsschiffs"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "sa13",
+      "m": "scene",
+      "title": "Vom Bugausguck Hindernisse im Fahrwasser melden: {a}",
+      "ladder": [
+        "Unter trübem Wasser verborgene Sandbank",
+        "Im Strom treibender mächtiger Baumstamm",
+        "Bei Ebbe freigelegte scharfe Austernbank",
+        "Aus dem Nebel aufragende Küstenklippe",
+        "Hinter weißer Gischt lauerndes Messerriff",
+        "Unbeleuchtetes treibendes Schiffswrack bei Dunkelheit",
+        "Mit Seetang überwucherte flache Felsstufe",
+        "Abgetriebenes Pfahlfeld alter Fischwehre",
+        "Reißende Strudel über versunkenen Felsblöcken",
+        "Verborgene Felsnadeln im nebligen Inselmeer"
+      ],
+      "scene": {
+        "setup": "{a} — Hoch oben am Mastausguck taucht auf dunkler Fahrt dicht voraus plötzlich Gefahr im Wasser auf. Richtung und Abstand müssen dem Steuermann augenblicklich gemeldet werden, um einen Rumpfbruch abzuwenden.",
+        "opts": [
+          {
+            "t": "Mit donnernder Stimme gegen den Sturm brüllen und per Handzeichen unmissverständlich die Wende weisen",
+            "stat": "spe",
+            "ok": "Auf den schallenden Ruf legte der Steuermann sofort das Ruder hart um und glitt haarscharf vorbei.",
+            "ko": "Steifer Gegenwind verwehte den ersten Schrei, sodass erst der zweite Ruf das Ruder herumriss."
+          },
+          {
+            "t": "Die brechenden Wellenlinien genau lesen und zugleich die sichere tiefe Nebenrinne mit ansagen",
+            "stat": "tac",
+            "ok": "Dank präziser Ansage der tiefen Rinne passierte das Schiff die Stelle glatt ohne Fahrtverlust.",
+            "ko": "Das Prüfen der Nebenrinne kostete einen halben Schlag, sodass Gischt das Schiff kräftig durchschüttelte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa14",
+      "m": "voyage",
+      "title": "Schwere Fangnetze aus reichen Fischgründen einholen: {a}",
+      "ladder": [
+        "Frühlingswarme Wattpriele vor Ganghwa",
+        "Goldene Umberfischgründe im Chilsan-Meer",
+        "Schwimmkrabben-Rinnen vor der Küste von Gunsan",
+        "Rochen-Fanggründe nahe der Insel Heuksando",
+        "Wanderwege der Königsmakrelen vor Wando",
+        "Silberne Sardellenbänke vor der Südküste",
+        "Heringszüge im Küstenstrom vor Ulsan",
+        "Tiefe Schneekrabbengräben vor Yeongdeok",
+        "Kaltwassergründe voll Seelachs vor Jumunjin",
+        "Reiche Kabeljaugründe vor der Küste von Hamgyeong"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "id": "sa15",
+      "m": "scene",
+      "title": "Auf kalter Nachtfahrt ein Seemannslied anstimmen: {a}",
+      "ladder": [
+        "Kurzer Rudergesang an der Flussfähre",
+        "Wehmütige Bootsweise im kühlen Flusswind",
+        "Kräftiger Zugruf beim Einholen der Netze",
+        "Schallendes Spilllied beim Hieven des Ankers",
+        "Heimwehlied unter dem hellen Vollmond",
+        "Flottes Ruderlied gegen bleierne Müdigkeit",
+        "Gleichtakt-Chorgesang der Getreideschiff-Ruderer",
+        "Drachenkönig-Gesang gegen die Angst auf hoher See",
+        "Fröhliches Volle-Netze-Lied unter bunten Wimpeln",
+        "Feierlicher Auslaufgesang einer großen Flotte"
+      ],
+      "scene": {
+        "setup": "{a} — Schneidende Nachtkälte und endlose Plackerei drücken die Schultern der Mannschaft nieder und lassen die Lider zufallen. Jetzt muss die erste Strophe kräftig über das Deck klingen, um frisches Feuer in erstarrte Glieder zu wecken.",
+        "opts": [
+          {
+            "t": "Aus tiefer Brust den Vorsang kraftvoll anstimmen und die Kameraden geschlossen in den Kehrreim ziehen",
+            "stat": "cha",
+            "ok": "Donnernder Chor füllte das Deck und gab jedem Ruderschlag sofort neue Wärme und Schwung.",
+            "ko": "Zu viel kalte Seeluft ließ den ersten hohen Ton leicht brechen und zwang zu einem verlegenen Räuspern."
+          },
+          {
+            "t": "Spontan witzige Zeilen über die Heimatorte der Kameraden einflechten und lautes Gelächter wecken",
+            "stat": "spe",
+            "ok": "Herzhaftes Lachen brach überall an Deck los und trug das Schiff munter durch die dunklen Wogen.",
+            "ko": "Über den Späßen zog das Tempo unbemerkt an und brachte die Ruderbänke rasch außer Atem."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa16",
+      "m": "voyage",
+      "title": "Seepocken und Tang vom Schiffsboden kratzen: {a}",
+      "ladder": [
+        "Umgedrehter kleiner Kahn am Bachufer",
+        "Auf die Sandbank gezogenes Fährboot",
+        "Bei Ebbe trockenliegendes Küstenfischerboot",
+        "Auf den Hafenkies geschleppter Frachtkahn",
+        "Neben dem Salzspeicher gekielholter Segler",
+        "Westmeer-Passagierschiff nach weiter Fahrt",
+        "Flachbodenkahn auf dem Reparaturplatz des Speichers",
+        "Schnelles Flottenboot auf Balken der Marinewerft",
+        "Vom Wachdienst heimgekehrtes Kriegsschiff",
+        "Großes Pavillonschiff nach weiter Gesandtschaftsfahrt"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "sa17",
+      "m": "scene",
+      "title": "Ächzendes Schiffsgerät einfetten und verstärken: {a}",
+      "ladder": [
+        "Abgenutzter Dollenpflock des Fährboots",
+        "Schwergängiger Ruderpinnen-Schaft am Flusskahn",
+        "Salzverkrustete Fallrolle eines Fischerboots",
+        "Wackelnde Eichenruderauflage des Frachtkahns",
+        "Angerissener Mastfußkeil eines Handelsschiffs",
+        "Rostige Ankerwindenachse einer Salzbarke",
+        "Schwere Heckrudernabe des Steuergetreideschiffs",
+        "Windgegerbtes Rahgelenk eines Hochseeseglers",
+        "Dickes Ruderpforten-Futterholz am Kriegsschiff",
+        "Mächtiger Hauptmast-Stützrahmen des Gesandtschaftsschiffs"
+      ],
+      "scene": {
+        "setup": "{a} — Starker Verschleiß lässt bei jedem Rollen des Rumpfs bedrohliches Knirschen ertönen. Unbehandelt droht auf offener See der Bruch, daher müssen Schweineschmalz, Ersatzleinen und Hartholzdübel sofort Abhilfe schaffen.",
+        "opts": [
+          {
+            "t": "Ausgeschliffene Rillen mit dem Beitel glätten, reichlich Schmalz einreiben und Eichendübel fest einschlagen",
+            "stat": "cra",
+            "ok": "Das raue Mahlen verstummte völlig, und das Bauteil lief wieder geschmeidig und satt unter Last.",
+            "ko": "Zu reichlich aufgetragenes Fett machte auch den Griff glitschig und musste mit trockenem Hanf abgewischt werden."
+          },
+          {
+            "t": "Den schiefen Druckwinkel aufspüren und ein Stützholz unterlegen, um künftigen Abrieb gleichmäßig zu verteilen",
+            "stat": "int",
+            "ok": "Die sauber verteilte Last hielt später selbst schwerem Seegang ohne jedes Zittern stand.",
+            "ko": "Das Stützholz geriet etwas zu dick und kostete doppelte Hobelarbeit, bis es bündig saß."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa18",
+      "m": "voyage",
+      "title": "Schwere Traglasten über den Laufsteg an Bord schaffen: {a}",
+      "ladder": [
+        "Schmale Kiefernbohle an der Flussfähre",
+        "Glitschiger Bambussteg am Uferdamm",
+        "Lang verlegte Bretterbrücke über weichem Schlick",
+        "Fischig glatte Steinstufen unterhalb des Marktes",
+        "Dicke Eichenrampe vor dem Lagerhaus der Herberge",
+        "Breite Verladebrücke auf dem Hof des Kornspeichers",
+        "Rundholzsteg für Heeresproviant im Flottenstützpunkt",
+        "Steinerne Kaitritte eines großen Hafens in Yeongnam",
+        "Steile Bordleiter eines Hochseehändlers in Jemulpo",
+        "Schwimmende Pontonbrücke der Flotte bei Mapo"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 5, 6, 7, 9]
+    },
+    {
+      "id": "sa19",
+      "m": "scene",
+      "title": "Frischen Fang an Deck ausnehmen und in Krügen einsalzen: {a}",
+      "ladder": [
+        "Silbrig glänzender Sardellenschwarm",
+        "Reicher Fang fetter Herbstheringe",
+        "Fleischige Gelbe Umberfische aus dem Westmeer",
+        "Unterarmgroße Makrelen aus dem Ostmeer",
+        "Rogenschwerer Winterkabeljau",
+        "Fette Königsmakrelen des Frühlingsfangs",
+        "Rochen aus tiefen Meeresrinnen",
+        "Kräftige Gelbschwanzmakrelen aus rascher Strömung",
+        "Große Adlerfische für erlesenen Salzrogen",
+        "Übergroße Gold-Umberfische für den Hoftribut"
+      ],
+      "scene": {
+        "setup": "{a} — Nach dem vollen Netz bleibt keine Pause, denn der frische Fang muss versorgt sein, ehe der Hafen in Sicht kommt. Flinke Messerführung und genaues Salzen auf schwankendem Deck entscheiden über den Marktpreis.",
+        "opts": [
+          {
+            "t": "Schuppen und Innereien im Handumdrehen entfernen und Lage für Lage gleichmäßig mit grobem Meersalz schichten",
+            "stat": "cra",
+            "ok": "Festes Fleisch und frischer Glanz ließen die Hafenhändler am Kai sofort um die Wette bieten.",
+            "ko": "In der Hast auf rollendem Deck gerieten einige Bauchschnitte zu tief und minderten das Aussehen."
+          },
+          {
+            "t": "Schwere Tonkrüge rastlos schleppen, dicht befüllen und mittschiffs unverrückbar verkeilen",
+            "stat": "str",
+            "ok": "Der ganze Fangberg verschwand ordentlich in gestapelten Krügen und machte das Arbeitsdeck wieder frei.",
+            "ko": "Einen randvollen Krug allein anzuheben zog scharf ins Kreuz, sodass fortan zu zweit getragen wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa20",
+      "m": "voyage",
+      "title": "In der Ruderreihe bis zum Ziel durchhalten: {a}",
+      "ladder": [
+        "Gegenstromstrecke am Oberlauf des Han-Flusses",
+        "Flussbiegung der Nakdong-Mündung nach verpasster Flut",
+        "Windstille glatte See mitten im Westmeer",
+        "Nebelverhangene schmale Rinne der Bucht von Gyeonggi",
+        "Eilroute vor Gunsan unter strenger Abgabefrist",
+        "Übungsgewässer der vereinten Südmeerflotte",
+        "Kurierfahrt mit dringender Küstenbotschaft",
+        "Hochseeroute zur Rettung abgetriebener Fischer",
+        "Rammangriff eines Kriegsschiffs auf Seeräuberjagd",
+        "Verzweifelte Heimfahrt in den Hafen vor dem Sturm"
+      ],
+      "n": [1, 2, 3, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "sa21",
+      "m": "scene",
+      "title": "Über Bord treibendes Gut mit der Wurfleine bergen: {a}",
+      "ladder": [
+        "Von einer Welle fortgerissenes Ersatzruder",
+        "Vom Deck gerolltes Trinkwasserfass",
+        "Vom Wind verwehtes Bündel Netzschwimmer",
+        "Ausgerutschter junger Schiffsjunge",
+        "Von der Dünung über Bord gespülter Nachbarfischer",
+        "An gerissener Leine treibende Salzkiste",
+        "Schiffbrüchiger auf einem gekenterten Kahn",
+        "Vom Getreideschiff gefallene amtliche Siegeltafel",
+        "In einer gebrochenen Spiere verhedderter Ruderkamerad",
+        "Wertvolle Arzneitruhe eines zerschellten Handelsschiffs"
+      ],
+      "scene": {
+        "setup": "{a} — Im dichten Gischtnebel treibt der Umriss mit jeder Woge weiter von der Bordwand fort. Wer zögert, verliert ihn für immer aus den Augen, also muss sofort eine aufgeschossene Leine oder Hakenstange sitzen.",
+        "opts": [
+          {
+            "t": "Wellentakt und Abstand genau abschätzen und die Schlinge mit einem einzigen Wurf sauber über das Ziel legen",
+            "stat": "tac",
+            "ok": "Die Schlinge schnitt durch die Luft, griff sofort fest und wurde unter Jubel sicher eingeholt.",
+            "ko": "Gischt täuschte über die Distanz, sodass der erste Wurf zu kurz fiel und hastig neu aufgeschossen werden musste."
+          },
+          {
+            "t": "Das Leinenende fest um die Hüfte binden, an der Reling gegenhalten und den Sog mit reiner Kraft brechen",
+            "stat": "str",
+            "ok": "Rohe Armkraft bezwang den reißenden Strudel und zog die Last im Nu sicher über die Bordwand.",
+            "ko": "Eine plötzliche Querwelle riss mich fast von den Beinen, sodass nur ein Griff an die Stütze Halt gab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa22",
+      "m": "voyage",
+      "title": "Frische Anker- und Segeltaue drehen und schlagen: {a}",
+      "ladder": [
+        "Zähe Riedgrasbündel vom Flussufer",
+        "Geschälte Faserrinde wilder Berg-Kudzuranken",
+        "In der Herbstsonne getrocknete Hanffaserstränge",
+        "In Salzwasser ausgekochte feste Ramieschnur",
+        "Dicht geflochtene Kernstreifen aus Spaltbambus",
+        "Mit Perillaöl getränktes dreisträngiges Starkhanftau",
+        "Mit Rosshaar durchsetzte elastische Fallleinen",
+        "Mit Heringsöl geschmierte doppelt geschlagene Festmacher",
+        "Armdicke Ankertrosse für ein Kriegsschiff",
+        "Hundert-Klafter-Haupttau für den Großmast der Flotte"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "sa23",
+      "m": "scene",
+      "title": "Vom anlegenden Bug die Festmacherleine überwerfen: {a}",
+      "ladder": [
+        "Dicker Weidenstumpf an der Flussfähre",
+        "Eingeschlagener Holzpfahl am Küstendorf",
+        "Steingesetzter Haltepfeiler eines kleinen Hafens",
+        "Eichenpoller an der belebten Marktfähre",
+        "Steinpfosten mit Eisenring an der Hafenmole",
+        "Eigener Anlegepfahl vor einer großen Handelsherberge",
+        "Granitpoller vor dem staatlichen Getreidespeicher",
+        "Großer Eisenpflock unter der Festungsmauer der Flotte",
+        "Schwerer Steinpoller am Handelskai von Busanpo",
+        "Steinpfeiler der Hofanlegestelle Mapo in Hanyang"
+      ],
+      "scene": {
+        "setup": "{a} — Je näher das Ufer rückt, desto stärker drückt die Welle den Rumpf gegen die Kaimauer. Vom Bug aus muss die Wurfschlinge auf Anhieb über den Kopf des Pfeilers fallen, um die Fahrt rechtzeitig abzubremsen.",
+        "opts": [
+          {
+            "t": "Aus geübtem Handgelenk die rund gelegte Schlinge schnellen lassen und exakt mittig über den Pfosten legen",
+            "stat": "cra",
+            "ok": "Bilderbuchmäßig zog sich das Auge fest und brachte den schweren Rumpf butterweich zum Stehen.",
+            "ko": "Seitenwind trug die Schlinge leicht ab, sodass erst der zweite Wurf den Pfosten packte."
+          },
+          {
+            "t": "Vor dem Aufprall ins flache Uferwasser springen und die Leine mit vollem Körpereinsatz dreimal herumwerfen",
+            "stat": "str",
+            "ok": "Mit festem Stand und drei raschen Schlägen stoppte die Bordwand haarscharf vor den Steinen.",
+            "ko": "Auf nassem Fels glitt mein Fuß weg, sodass ich erst mit durchnässtem Saum den Knoten sichern konnte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa24",
+      "m": "voyage",
+      "title": "Als Geleitsmatrose eine weite Seeroute vollenden: {a}",
+      "ladder": [
+        "Königliches Bücherschiff nach Ganghwado",
+        "Erstes Frühlings-Steuergetreideschiff aus Chungcheong",
+        "Transportschiff für Tributpferde von den Weiden Jejus",
+        "Patrouillenschiff des Inselinspektors nach Ulleungdo",
+        "Versorgungsschiff der Gesandtschaft in Pyeongan",
+        "Hilfsgetreideschiff für die Nordküste von Hamgyeong",
+        "Amtliches Begleitschiff für Verbannte nach Heuksando",
+        "Dolmetscher-Abordnungsschiff hinüber nach Tsushima",
+        "Hochseeschiff zur Heimführung Schiffbrüchiger nach Ryukyu",
+        "Hauptschiff der großen Staatsgesandtschaftsflotte"
+      ],
+      "n": [1, 2, 3, 4, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "sa25",
+      "m": "scene",
+      "title": "Feuchten Schiffsproviant aus dem Laderaum lüften und sichern: {a}",
+      "ladder": [
+        "Säcke voll geröstetem Gerstenmehl",
+        "Tonkrüge mit gesalzenen Trockenrettichstreifen",
+        "Gebündelter Trockenseetang und Braunalgen",
+        "Beutel mit geröstetem Krustenreis als Notration",
+        "Säcke voll Sojabohnen für weite Seefahrten",
+        "Steinguttöpfe voll kräftiger Bohnenpaste",
+        "Bündel aus Trockendorsch und Salzfisch",
+        "Gereifte Kimchi-Krüge gegen Beschwerden auf See",
+        "Naturreissäcke für die Ruderer der Getreideflotte",
+        "Kisten voll Räucherdörrfleisch des Gesandtschaftsschiffs"
+      ],
+      "scene": {
+        "setup": "{a} — Seenebel und Bilgenfeuchte kriechen in die Vorratskammer, während dreiste Schiffsratten nach Lücken suchen. Bei klarem Himmel muss der Proviant an Deck gesonnt und dicht verschlossen werden, damit niemand hungert.",
+        "opts": [
+          {
+            "t": "Einen sonnigen, gischtfreien Platz neben dem Mast wählen und die Vorräte im Wechsel bis ins Mark trocknen",
+            "stat": "int",
+            "ok": "Raschelnd trocken gewann der Proviant seinen würzigen Duft zurück und hielt alle auf der Überfahrt satt.",
+            "ko": "Spritzer einer jähen Woge benetzten den Außenrand und zwangen zum eiligen Einräumen unter Deck."
+          },
+          {
+            "t": "Jede Öffnung mit dichtem Bambusdeckel und harzgetränktem Tuch verschließen, damit kein Rattenzahn durchdringt",
+            "stat": "cra",
+            "ok": "Keine einzige Ratte kam heran, und bis zum Zielhafen ging kein Korn des Vorrats verloren.",
+            "ko": "Die Deckel saßen so stramm verschnürt, dass das Öffnen vor jeder Mahlzeit Schweißperlen kostete."
+          }
+        ]
+      }
+    }
+  ]
+}

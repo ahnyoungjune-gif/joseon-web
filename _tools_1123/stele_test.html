@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><base href="/"><title>stele test</title></head>
+<body style="background:#556;margin:0;height:100vh">
+<script>
+// 비석 창 시험: 가짜 G 를 만들고 명소 카드를 하나 새로 생기게 한다. ?lang=en 등
+window.LANG1123 = new URLSearchParams(location.search).get('lang') || 'ko';
+window.M23_LM = [['gbg', '경복궁|Gyeongbokgung']];
+window.G = { y: 1712, m: 4, p: { name: window.LANG1123 === 'ko' ? '송개똥' : 'Song Gaettong', m23lm: {} } };
+</script>
+<script src="stele1124.js"></script>
+<script>setTimeout(() => { G.p.m23lm.gbg = { y: 1712, m: 4 }; }, 1500);</script>
+</body></html>

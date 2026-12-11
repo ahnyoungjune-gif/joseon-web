@@ -1,0 +1,774 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 22488)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 48004)
+VBCSCompiler prewarm took 179.88 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Channel LicenseClient-Administrator doesn't exist
+Built from '6000.6/respin/6000.6.8f1-b6138bef9630' branch; Version is '6000.6.8f1 (237b6593792b) revision 2325349'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Professional' Language: 'ko' Physical Memory: 48248 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-25T16:05:48Z
+[Licensing::Module] Successfully launched the LicensingClient (PId: 43996)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.8f1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\game project\JoseonArenaUnity
+-logFile
+C:\ai game\web\_tools_1123\compile_life2.log
+Successfully changed project path to: C:\game project\JoseonArenaUnity
+C:/game project/JoseonArenaUnity
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [36904]  Target information:
+
+Player connection [36904]  * "[IP] 192.168.219.101 [Port] 55504 [Flags] 2 [Guid] 2138698224 [EditorId] 2138698224 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-K29HPON) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [36904]  * "[IP] 172.18.96.1 [Port] 55504 [Flags] 2 [Guid] 2138698224 [EditorId] 2138698224 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-K29HPON) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [36904] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [36904] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Administrator" at "2026-11-25T16:05:49.4050237Z"
+[Package Manager] Connected to IPC stream "Upm-34180" after 0.4 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 43996, path: "C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              eca941394dcb4f87b26bb65fef6a1293
+  Correlation Id:          6e9617f2cd7a0183ba1622a8fb1aac1b
+  External correlation Id: 4204549316559559773
+  Machine Id:              KAlC7DIHzvchKHcFsn69HPIsUrU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Administrator" (connect: 0.57s, validation: 0.15s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Administrator-notifications" at "2026-11-25T16:05:49.6340564Z"
+[Licensing::Module] Connected to LicensingClient (PId: 43996, launch time: 0.01, total connection time: 0.79s)
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-6CA9-2EPD-AERD-76X5-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-01T17:04:51Z
+[Licensing::Module] License group:
+  Id: 14569834898788-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-6CA9-2EPD-AERD-76X5-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-01T17:04:51Z
+[Licensing::Module] License group:
+  Id: 14569834898788-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Module] Licensing Background thread has ended after 0.86s
+[Licensing::Module] Licensing is initialized (took 0.21s).
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-6CA9-2EPD-AERD-76X5-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-01T17:04:51Z
+[Licensing::Module] License group:
+  Id: 14569834898788-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Library Redirect Path: Library/
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/game project/JoseonArenaUnityUnity Data Store running and initialised
+Refreshing native plugins compatible for Editor in 9.88 ms, found 2 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.8f1 (237b6593792b)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/game project/JoseonArenaUnity/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4090 (ID=0x2684)
+    Vendor:          NVIDIA
+    VRAM:            22608 MB
+    App VRAM Budget: 21840 MB
+    Driver:          32.0.16.2140
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56180
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-6CA9-2EPD-AERD-76X5-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-01T17:05:50Z
+[Licensing::Module] License group:
+  Id: 14569834898788-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-6CA9-2EPD-AERD-76X5-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-01T17:05:50Z
+[Licensing::Module] License group:
+  Id: 14569834898788-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.8f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
+Registered in 0.010216 seconds.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.711 seconds
+Domain Reload Profiling: 1413ms
+	BeginReloadAssembly (164ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (92ms)
+	LoadAllAssembliesAndSetupDomain (420ms)
+		LoadAssemblies (152ms)
+		TypeCache.Refresh (282ms)
+			TypeCache.ScanAssembly (264ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (712ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (56ms)
+			BeforeProcessingInitializeOnLoad (100ms)
+			ProcessInitializeOnLoadAttributes (121ms)
+			ProcessInitializeOnLoadMethodAttributes (227ms)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-6CA9-2EPD-AERD-76X5-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: 2027-01-01T17:05:50Z
+[Licensing::Module] License group:
+  Id: 14569834898788-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 77 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.cloud.gltfast@6.21.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.cloud.gltfast@15da4aaf9675)
+    com.unity.collab-proxy@2.13.6 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.1.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.28 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.ide.visualstudio@b5edea5f33f4)
+    com.unity.inputsystem@1.20.1 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.inputsystem@2436e68c60c4)
+    com.unity.pipeline@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.pipeline@178b93997022)
+    com.unity.splines@2.9.1 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.splines@edbe9aefec91)
+    com.unity.searcher@4.9.5 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.settings-manager@2.1.1 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.profiling.core@1.0.3 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.cinemachine@6.6.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.cinemachine@ea71a007529e)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.render-pipelines.universal@66a8e36658da)
+    com.unity.shadergraph@17.6.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.shadergraph@807b608040c3)
+    com.unity.ugui@2.6.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.ugui@fd16ebf174c6)
+    com.unity.modules.accessibility@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.amd@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.amd)
+    com.unity.modules.androidjni@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.nvidia@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.nvidia)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.xr)
+    com.unity.mathematics@1.4.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.burst@2.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.6.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.collections@4920e8897b5a)
+    com.unity.modules.subsystems@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.render-pipelines.core@74b1c5924895)
+    com.unity.graph-authoring@1.0.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.test-framework@1.8.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.test-framework@ee3fe9477490)
+    com.unity.test-framework.performance@6.6.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.test-framework.performance@e8b39e3ef3d9)
+    com.unity.ext.nunit@2.1.0 (location: C:\game project\JoseonArenaUnity\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+  Embedded packages:
+    com.jbooth.microsplat.core@file:C:\game project\JoseonArenaUnity\Packages\com.jbooth.microsplat.core (location: C:\game project\JoseonArenaUnity\Packages\com.jbooth.microsplat.core)
+    com.jbooth.microverse@file:C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse (location: C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse)
+    com.jbooth.microverse.ambiance@file:C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.ambiance (location: C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.ambiance)
+    com.jbooth.microverse.demo@file:C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.demo (location: C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.demo)
+    com.jbooth.microverse.objects@file:C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.objects (location: C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.objects)
+    com.jbooth.microverse.splines@file:C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.splines (location: C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.splines)
+    com.jbooth.microverse.vegetation@file:C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.vegetation (location: C:\game project\JoseonArenaUnity\Packages\com.jbooth.microverse.vegetation)
+    com.tnd.common@file:C:\game project\JoseonArenaUnity\Packages\com.tnd.common (location: C:\game project\JoseonArenaUnity\Packages\com.tnd.common)
+    com.tnd.framegen.fsr4@file:C:\game project\JoseonArenaUnity\Packages\com.tnd.framegen.fsr4 (location: C:\game project\JoseonArenaUnity\Packages\com.tnd.framegen.fsr4)
+    com.tnd.framegeneration@file:C:\game project\JoseonArenaUnity\Packages\com.tnd.framegeneration (location: C:\game project\JoseonArenaUnity\Packages\com.tnd.framegeneration)
+    xyz.staggart-creations.splinemesher-standard@file:C:\game project\JoseonArenaUnity\Packages\xyz.staggart-creations.splinemesher-standard (location: C:\game project\JoseonArenaUnity\Packages\xyz.staggart-creations.splinemesher-standard)
+    xyz.staggart-creations.stylized-grass@file:C:\game project\JoseonArenaUnity\Packages\xyz.staggart-creations.stylized-grass (location: C:\game project\JoseonArenaUnity\Packages\xyz.staggart-creations.stylized-grass)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.8f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/game project/JoseonArenaUnity
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 10s
+[ 949/1243  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[BUSY       6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[1235/1243  6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(147,62): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(21,37): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(22,37): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\ProjectorSpawn\ProjectorSpawnerSystem.cs(53,38): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\Trail\TrailProjectorSpawnerSystem.cs(61,20): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\MallangPort\Scripts\JLocUI.cs(47,159): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\JLocUI.cs(47,95): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\JLocUI.cs(51,111): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\JLocUI.cs(51,54): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\JLocUI.cs(53,104): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\JLocUI.cs(53,43): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\JLocUI.cs(80,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\JLocUI.cs(80,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\Trail\TrailProjectorSpawnerSystem.cs(168,69): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\BattleTest3D\BT3D.cs(126,57): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\BattleTest3D\BT3D.cs(126,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\ProjectorSpawn\ProjectorSpawnerSystem.cs(155,13): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\ProjectorSpawn\ProjectorSpawnerSystem.cs(155,76): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(21,102): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(22,101): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifierUtility.cs(42,13): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifierUtility.cs(42,67): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifierUtility.cs(73,13): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifierUtility.cs(73,67): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(80,13): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(80,62): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(104,17): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+
+Assets\MallangPort\Scripts\JoseonMain\View\JBldVid.cs(168,24): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(26,58): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(26,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(45,159): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(45,133): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\UIBuild.cs(153,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\MallangPort\Scripts\SkinRender.cs(364,832): warning CS0162: Unreachable code detected
+
+Assets\MallangPort\Scripts\PortTest.cs(27,199): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(27,147): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(44,59): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(44,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(56,67): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(56,39): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(83,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(83,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(128,59): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(128,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\GlbLoader.cs(25,33): warning CS0618: 'GltfImportBase.LoadGltfBinary(byte[], Uri, ImportSettings, CancellationToken)' is obsolete: 'Use the generic Load instead.'
+
+Assets\MallangPort\Scripts\GameManager.cs(37,36): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\MallangPort\Scripts\GameManager.cs(62,75): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\GameManager.cs(62,50): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\Extras2.cs(293,451): warning CS0162: Unreachable code detected
+
+Assets\MallangPort\Scripts\PortTest.cs(463,131): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(463,103): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(493,130): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(493,104): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(521,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(521,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(531,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(531,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(557,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(557,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(576,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(576,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(589,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(589,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(609,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(609,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(774,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(774,36): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(790,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(790,54): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(855,55): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(855,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(861,58): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(861,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\PortTest.cs(923,100): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\MallangPort\Scripts\PortTest.cs(923,74): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\MallangPort\Scripts\JoseonMain\View\JSub.cs(96,46): warning CS0414: The field 'JSub.hexSeason' is assigned but its value is never used
+
+Assets\MallangPort\Scripts\JoseonMain\View\JSub.cs(27,107): warning CS0414: The field 'JSub.msgBack' is assigned but its value is never used
+
+Assets\MallangPort\Scripts\CityMap.cs(120,151): warning UAC1009: Field 'wall' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\MallangPort\Scripts\CityMap.cs(120,157): warning UAC1009: Field 'gates' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\MallangPort\Scripts\CityMap.cs(120,164): warning UAC1009: Field 'towers' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\MallangPort\Scripts\CityMap.cs(120,172): warning UAC1009: Field 'gov' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\MallangPort\Scripts\CityMap.cs(120,177): warning UAC1009: Field 'house' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\MallangPort\Scripts\CityMap.cs(120,184): warning UAC1009: Field 'trees' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(18,27): warning UAC1001: Field 'cc' type 'JMain.Eng.CrewRecord' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+
+Assets\MallangPort\Scripts\JoseonMain\View\JMapView.cs(14,49): warning UAC1001: Field 'G' type 'JMain.Game.JShell' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+[1236/1243  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\BattleTest3D\Editor\BT3DBuild.cs(12,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\MallangPort\Editor\PortSetup.cs(76,97): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+
+Assets\BattleTest3D\Editor\BT3DPlain.cs(270,23): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+[1237/1243  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 149 defines and 405 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[1238/1243  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1239/1243  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[1240/1243  3s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 151 defines and 385 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[1241/1243  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1242/1243  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (10.22 seconds), 9 items updated, 1243 evaluated
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(147,62): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(21,37): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(22,37): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\ProjectorSpawn\ProjectorSpawnerSystem.cs(53,38): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\Trail\TrailProjectorSpawnerSystem.cs(61,20): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\MallangPort\Scripts\JLocUI.cs(47,159): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\JLocUI.cs(47,95): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\JLocUI.cs(51,111): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\JLocUI.cs(51,54): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\JLocUI.cs(53,104): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\JLocUI.cs(53,43): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\JLocUI.cs(80,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\JLocUI.cs(80,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\Trail\TrailProjectorSpawnerSystem.cs(168,69): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\BattleTest3D\BT3D.cs(126,57): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\BattleTest3D\BT3D.cs(126,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\ProjectorSpawn\ProjectorSpawnerSystem.cs(155,13): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\ProjectorSpawn\ProjectorSpawnerSystem.cs(155,76): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(21,102): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(22,101): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifierUtility.cs(42,13): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifierUtility.cs(42,67): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifierUtility.cs(73,13): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifierUtility.cs(73,67): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(80,13): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(80,62): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\RVFX\BloodEffectsPack\0_BuiltIn\Script\BloodModifier\BloodModifier.cs(104,17): warning CS0618: 'Projector' is obsolete: 'Projector component is deprecated now that the Built-In Render Pipeline is deprecated. To use an alternative, refer to the documentation in the component help icon. #from(6000.5)'
+Assets\MallangPort\Scripts\JoseonMain\View\JBldVid.cs(168,24): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(26,58): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(26,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(45,159): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(45,133): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\UIBuild.cs(153,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\MallangPort\Scripts\SkinRender.cs(364,832): warning CS0162: Unreachable code detected
+Assets\MallangPort\Scripts\PortTest.cs(27,199): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(27,147): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(44,59): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(44,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(56,67): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(56,39): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(83,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(83,28): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(128,59): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(128,31): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\GlbLoader.cs(25,33): warning CS0618: 'GltfImportBase.LoadGltfBinary(byte[], Uri, ImportSettings, CancellationToken)' is obsolete: 'Use the generic Load instead.'
+Assets\MallangPort\Scripts\GameManager.cs(37,36): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\MallangPort\Scripts\GameManager.cs(62,75): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\GameManager.cs(62,50): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\Extras2.cs(293,451): warning CS0162: Unreachable code detected
+Assets\MallangPort\Scripts\PortTest.cs(463,131): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(463,103): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(493,130): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(493,104): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(521,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(521,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(531,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(531,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(557,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(557,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(576,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(576,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(589,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(589,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(609,53): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(609,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(774,62): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(774,36): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(790,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(790,54): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(855,55): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(855,27): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(861,58): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(861,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\PortTest.cs(923,100): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\MallangPort\Scripts\PortTest.cs(923,74): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\MallangPort\Scripts\JoseonMain\View\JSub.cs(96,46): warning CS0414: The field 'JSub.hexSeason' is assigned but its value is never used
+Assets\MallangPort\Scripts\JoseonMain\View\JSub.cs(27,107): warning CS0414: The field 'JSub.msgBack' is assigned but its value is never used
+Assets\MallangPort\Scripts\CityMap.cs(120,151): warning UAC1009: Field 'wall' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\MallangPort\Scripts\CityMap.cs(120,157): warning UAC1009: Field 'gates' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\MallangPort\Scripts\CityMap.cs(120,164): warning UAC1009: Field 'towers' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\MallangPort\Scripts\CityMap.cs(120,172): warning UAC1009: Field 'gov' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\MallangPort\Scripts\CityMap.cs(120,177): warning UAC1009: Field 'house' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\MallangPort\Scripts\CityMap.cs(120,184): warning UAC1009: Field 'trees' uses an unsupported type 'float[][]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\MallangPort\Scripts\JoseonMain\View\JStart.cs(18,27): warning UAC1001: Field 'cc' type 'JMain.Eng.CrewRecord' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+Assets\MallangPort\Scripts\JoseonMain\View\JMapView.cs(14,49): warning UAC1001: Field 'G' type 'JMain.Game.JShell' is skipped by serialization (missing the [Serializable] attribute). Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.6/Documentation/Manual/script-serialization-analyzer.html#uac1001)
+Assets\BattleTest3D\Editor\BT3DBuild.cs(12,17): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\MallangPort\Editor\PortSetup.cs(76,97): warning CS0618: 'AssetDatabase.ImportPackage(string, bool)' is obsolete: 'Use UnityEditor.AssetPackage.Package.Import(string packagePath, bool interactive) instead.'
+Assets\BattleTest3D\Editor\BT3DPlain.cs(270,23): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+AssetDatabase: script compilation time: 11.180862s
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 13.86 ms, found 5 plugins.
+Native extension for iOS target not found
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Start HTTP server: port:7800
+Refreshing native plugins compatible for Editor in 2.58 ms, found 5 plugins.
+Pipeline: Descriptor written to C:\game project\JoseonArenaUnity\Library\Pipeline\.unity-pipeline-port
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.377 seconds
+Domain Reload Profiling: 5528ms
+	BeginReloadAssembly (528ms)
+		DisableScriptedObjects (69ms)
+		CreateAndSetChildDomain (235ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (112ms)
+	LoadAllAssembliesAndSetupDomain (1478ms)
+		LoadAssemblies (933ms)
+		TypeCache.Refresh (339ms)
+			TypeCache.ScanAssembly (318ms)
+		AnalyzeDomain (84ms)
+			BuildScriptInfoCaches (77ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (3378ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (5ms)
+			InitializePlatformSupportModulesInManaged (20ms)
+			BeforeProcessingInitializeOnLoad (110ms)
+			ProcessInitializeOnLoadAttributes (670ms)
+			ProcessInitializeOnLoadMethodAttributes (866ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (5ms)
+		AwakeInstancesAfterBackupRestoration (28ms)
+Starting new worker id: 0 with log in C:/game project/JoseonArenaUnity/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: 96ef1562be025f744a1bed1c3ca5320a - Path: Assets/MallangPort/Resources/sp_vid/pallasscat.mp4' with importer (VideoClipImporter)
+Unexpected timestamp values detected. This can occur in H.264 videos not encoded with the baseline profile. Timestamps will be skewed to correct the playback for C:\game project\JoseonArenaUnity\Assets\MallangPort\Resources\sp_vid\pallasscat.mp4
+Imported 'GUID: 96ef1562be025f744a1bed1c3ca5320a' -> (Import Result ID: 'abaeb95636e86114ea1cb201dab2a723') in 1.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1971a82c40a0b349d07bc66b2c9e272f DependenciesID=a47875a3e97573993fbdda3aed3a66c2 StaticDependenciesID=df1a3189c3da50644bd3a520aaa07999 
+Importing 'GUID: 587420ac0823a6949b3fac89223c5a79 - Path: Assets/MallangPort/Resources/town_vid/gwana_5.mp4' with importer (VideoClipImporter)
+Unexpected timestamp values detected. This can occur in H.264 videos not encoded with the baseline profile. Timestamps will be skewed to correct the playback for C:\game project\JoseonArenaUnity\Assets\MallangPort\Resources\town_vid\gwana_5.mp4
+Imported 'GUID: 587420ac0823a6949b3fac89223c5a79' -> (Import Result ID: '1645ea4e70b164e42e78c43191d07c58') in 0.128 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3974feff55a392dc1d418eaebd688505 DependenciesID=d6409f4d81c31fa1457c2c30f5c90c85 StaticDependenciesID=1e5a64132ba7174dcde68a81826f91a6 
+Importing 'GUID: ca9afe943f81fb64b8443d87ef4f775d - Path: Assets/MallangPort/Resources/sp_vid/whooperswan.mp4' with importer (VideoClipImporter)
+Unexpected timestamp values detected. This can occur in H.264 videos not encoded with the baseline profile. Timestamps will be skewed to correct the playback for C:\game project\JoseonArenaUnity\Assets\MallangPort\Resources\sp_vid\whooperswan.mp4
+Imported 'GUID: ca9afe943f81fb64b8443d87ef4f775d' -> (Import Result ID: 'd79325cb7d79e5abd01dc059d4658bf0') in 0.153 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0fae77a4193b44865948d304d2a93132 DependenciesID=7ec2cd198c1cad81d9748220a9695356 StaticDependenciesID=20124a3815be2ac6a8107072942b7a73 
+Importing 'GUID: 3fa404fb1a3934a4ab6f54030fd9aad5 - Path: Assets/MallangPort/Resources/sp_vid/eurasiancollareddo.mp4' with importer (VideoClipImporter)
+Unexpected timestamp values detected. This can occur in H.264 videos not encoded with the baseline profile. Timestamps will be skewed to correct the playback for C:\game project\JoseonArenaUnity\Assets\MallangPort\Resources\sp_vid\eurasiancollareddo.mp4
+Imported 'GUID: 3fa404fb1a3934a4ab6f54030fd9aad5' -> (Import Result ID: 'ba5f93097b83d92f69449c1fc4808701') in 0.150 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e438a028208366e48d45c45129f826cc DependenciesID=48eedad00c5cbe590fe2ab8753292285 StaticDependenciesID=2fd406396a17951669b2e9155ace0061 
+Importing 'GUID: 4f0940c26f121984a8e68c26fc409d4a - Path: Assets/MallangPort/Resources/sp_vid/carrioncrow.mp4' with importer (VideoClipImporter)
+Unexpected timestamp values detected. This can occur in H.264 videos not encoded with the baseline profile. Timestamps will be skewed to correct the playback for C:\game project\JoseonArenaUnity\Assets\MallangPort\Resources\sp_vid\carrioncrow.mp4
+Imported 'GUID: 4f0940c26f121984a8e68c26fc409d4a' -> (Import Result ID: '1b5d042ff098e75a6fed63e1ef280eba') in 0.186 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a625e5e0dd517f2aac1b3dabacec9ae7 DependenciesID=a859e3c99fa84525dfe37f2c7f345521 StaticDependenciesID=250ed9fc00faa8973b5facbf9cee2832 
+Refreshing native plugins compatible for Editor in 2.49 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=bfd2aeb6a0270944f8127d30196c4107): Total: 23.366 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=5 (actual=5, local cache=0, cache server=0)
+		Asset DB Process Time: managed=37 ms, native=7715 ms
+		Asset DB Callback time: managed=1802 ms, native=80 ms
+		Scripting: domain reloads=1, domain reload time=2449 ms, compile time=11183 ms, other=97 ms
+		Project Asset Count: scripts=1995, non-scripts=58687
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 39.104ms
+	ApplyChangesToAssetFolders: 2.978ms
+	Scan: 422.986ms
+	Collect global state as custom dependencies: 42.652ms
+	OnSourceAssetsModified: 0.543ms
+	CategorizeScriptCompilationAssets: 71.959ms
+	ProcessAssetsWithTransientArtifactChanges: 115.669ms
+	CategorizeAssets: 1240.198ms
+	CompileScripts: 11183.092ms
+	ImportOutOfDateAssets: 5206.822ms (3413.322ms without children)
+		ImportManagerImport: 1740.481ms (12.820ms without children)
+			UpdateCategorizedAssets: 0.123ms
+		ReloadNativeAssets: 0.650ms
+		UnloadImportedAssets: 3.655ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 21.226ms
+		ImportSchedulerStart: 27.465ms
+	PostProcessAllAssets: 1822.057ms
+		PostProcessCallbackCreateDeferredMaterials 2.769ms
+		XRBuildSystem.XRAssetImported 1.129ms
+		ShaderAssetModifiedCallback 0.215ms
+		RaytracingShaderImportPostprocess 0.060ms
+		MonoPostProcessAllAssets: 1800.355ms
+			TextureArrayPreProcessor.OnPostprocessAllAssets 1546.737ms
+			AssetPostprocessor.OnPostprocessAllAssets 122.033ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 66.153ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 16.952ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.175ms
+			SyncVS.PostprocessSyncProject 4.222ms
+			AssetChangedListener.OnPostprocessAllAssets 1.895ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.714ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.549ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.509ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.303ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.067ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.601ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.585ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.492ms
+			ShaderPackagerPostProcessor.OnPostprocessAllAssets 0.447ms
+			CinemachineSettings.OnPostprocessAllAssets 0.438ms
+			AssetEvents.OnPostprocessAllAssets 0.392ms
+			PostProcessor.OnPostprocessAllAssets 0.381ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.370ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.367ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.324ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.312ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.290ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.256ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.253ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.235ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.185ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.177ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.171ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.141ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.132ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.125ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.118ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.118ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.115ms
+			ImportOrUpdateAsset.OnPostprocessAllAssets 0.114ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.089ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.051ms
+	PostAssetChangesProfiler: 29.596ms
+	UnloadStreamsBegin: 1.676ms
+	PersistCurrentRevisions: 2.971ms
+	GenerateScriptTypeHashes: 9.346ms
+	GenerateScriptTypeSerializationHashes: 13.434ms
+	Untracked: 3167.351ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Scanning for USB devices : 39.676ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-JoseonArena
+Worker ready: AssetImportWorkerHW0 0
+Unloading 174 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6339 unused Assets / (23.2 MB). Loaded Objects now: 7196.
+Memory consumption went from 0.67 GB to 0.65 GB.
+Total: 22.694500 ms (FindLiveObjects: 0.480500 ms CreateObjectMapping: 0.367000 ms MarkObjects: 7.313600 ms  DeleteObjects: 14.392400 ms)
+
+Batchmode quit successfully invoked - shutting down!
+Pipeline Server stopped
+Killing ADB server in 2.1412933 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-Administrator-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-Administrator channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+Exiting batchmode successfully now!
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

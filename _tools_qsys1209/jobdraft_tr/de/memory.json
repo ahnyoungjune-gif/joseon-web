@@ -1,0 +1,1018 @@
+{
+  "job": "memory",
+  "name": "Meister des Gedächtnisses",
+  "chapters": [
+    "Rezitationswunderkind der Dorfschule",
+    "Zahlenmerker vom Marktplatz",
+    "Gedächtnisschreiber der Amtsstube",
+    "Hauptbuchretter der Sechs Gilden",
+    "Gesichterprüfer des Wachamts",
+    "Gesprächsprotokollant des Dolmetscheramts",
+    "Klassikerrezitator der Reichsakademie",
+    "Präzedenzgelehrter des Justizamts",
+    "Entwurfsbewahrer des Annalenamts",
+    "Höchstes Gedächtnis vor dem Thron"
+  ],
+  "templates": [
+    {
+      "id": "me01",
+      "m": "scene",
+      "title": "Verbranntes Verzeichnis aus dem Kopf erneuern: {a}",
+      "ladder": [
+        "Reisbündel-Abrechnungsheft der Unterdorfgemeinschaft",
+        "Krediturkunde des Reisladens am Marktplatz",
+        "Drei-Dörfer-Haushaltsliste der Kreisamtsstube",
+        "Ackerflächenregister im Archiv der Bezirksverwaltung",
+        "Notkorn-Darlehensbuch der Präfekturfürsorge",
+        "Militärtuch-Hauptbuch der Provinzverwaltung Chungcheong",
+        "Haushaltsgesamtverzeichnis der Fünf Bezirke von Hanseong",
+        "Steuerreis-Hauptregister des Tributamts für Samnam",
+        "Landesweites Grundsteuer-Hauptbuch des Steueramts",
+        "Königliches Stammbaum-Hauptexemplar auf Ganghwa"
+      ],
+      "scene": {
+        "setup": "{a} — Ein nächtlicher Brand verwandelte das gesamte Werk in Asche und ließ Beamte wie Bürger fassungslos zurück. Jede früher mit den Augen erfasste Zeile, jeder Name und jede Zahl muss fehlerfrei neu diktiert werden.",
+        "opts": [
+          {
+            "t": "Wie in einem geistigen Bücherregal Blatt für Blatt umblättern und Zeilen samt Spalten der Reihe nach diktieren",
+            "stat": "int",
+            "ok": "Dichte Namenslisten und Zahlen kehrten ohne einen einzigen Fehler zurück und deckten sich exakt mit Zweitbelegen.",
+            "ko": "Eine ausgelassene Mittelzeile verschob alle folgenden Zahlen um ein Feld und erzwang einen Neubeginn."
+          },
+          {
+            "t": "Abschnitte auf vier gleichzeitig mitschreibende Kopisten verteilen, um die Niederschrift zügig abzuschließen",
+            "stat": "tac",
+            "ok": "Kluge Arbeitsteilung brachte die gewaltige Menge rechtzeitig als sauber gebundenes neues Buch zusammen.",
+            "ko": "Überforderte Schreiber verloren beim Diktattempo den Faden und brachten die Blattnummern durcheinander."
+          },
+          {
+            "t": "Aufgebrachte Bürger beruhigen und ihre einzelnen Quittungszettel zum Gegenprüfen einsammeln",
+            "stat": "cha",
+            "ok": "Als Ruhe einkehrte, stimmten selbst private Quittungen genau überein, sodass niemand Widerspruch erhob.",
+            "ko": "Lautes Geschrei störte die Konzentration und ließ die letzten zehn Zeilen im Gedächtnis verblassen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me02",
+      "m": "scene",
+      "title": "Wurmzerfressene Textlücken füllen: {a}",
+      "ladder": [
+        "Abgegriffene Tausend-Zeichen-Fibel der Dorfschule",
+        "Mäusebenagte Elementarlehre in der Kreisschule",
+        "Überlieferte Klassikerausgabe einer Gelehrtenfamilie",
+        "Brüchige Zhu-Xi-Gesamtausgabe im Akademiearchiv",
+        "Regendurchfeuchtetes Avatamsaka-Sutra im Bergkloster",
+        "Beschädigter Ritenbuch-Kommentar der Reichsakademie",
+        "Seltene neokonfuzianische Schriftensammlung im Hongmungwan",
+        "Einzig erhaltenes Geschichtswerk der Drei Reiche im Druckamt",
+        "Beschädigter Annalenband früherer Herrscher im Chunchugwan",
+        "Einzigartiger geheimer Klassikerkodex der Hofbibliothek"
+      ],
+      "scene": {
+        "setup": "{a} — Insektenfraß und Feuchtigkeit haben ausgerechnet in Kernpassagen klaffende Löcher hinterlassen. Aus der Erinnerung an eine früher gelesene Gesamtausgabe müssen Wortlaut und Zeichenzahl exakt ergänzt werden.",
+        "opts": [
+          {
+            "t": "Anhand erhaltener Nachbarzeichen, Versrhythmen und Kommentarzitate die verlorenen Originalzeichen rekonstruieren",
+            "stat": "int",
+            "ok": "Selbst das Satzmaß von siebzehn Zeichen pro Spalte passte haargenau und entlockte alten Gelehrten Bewunderung.",
+            "ko": "Ein sinnverwandtes Füllwort schlich sich falsch ein und verschob die genaue Zeichenzahl der Zeile."
+          },
+          {
+            "t": "Ausbesserungspapier gleicher Faser unterlegen und die Zeichen exakt im Stil des alten Holzdrucks eintragen",
+            "stat": "cra",
+            "ok": "Die ergänzten Stellen fügten sich unsichtbar ein und gaben dem ehrwürdigen Werk seine makellose Würde zurück.",
+            "ko": "Verlaufende Tusche auf dünnem Flickpapier verwischte die Striche und machte eine neue Unterlegung nötig."
+          },
+          {
+            "t": "Vor streitenden Scholaren Fundstellen und abweichende Lesarten alter Drucke klar vortragen, um den Zwist zu schlichten",
+            "stat": "spe",
+            "ok": "Mühelos rezitierte Belegstellen brachten selbst hartnäckige Kritiker zum zustimmenden Nicken.",
+            "ko": "Hitzige Zwischenrufe unterbrachen den Redefluss und ließen kurz zwei Bandnummern durcheinandergeraten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me03",
+      "m": "scene",
+      "title": "Verdächtige anhand von Merkmalen herausfiltern: {a}",
+      "ladder": [
+        "Einkehrende Wanderer in der Suppenküche am Markttor",
+        "Hausierergruppe auf der letzten Abendfähre",
+        "Morgenmarktbesucher am Südtor der Kreisstadtmauer",
+        "Auswärtige Kaufleute in den Ladenstraßen von Songdo",
+        "Hinausströmende Menge am Sungnyemun vor Torschluss",
+        "Fremde Nachtwanderer im Bezirk des Linken Wachamts",
+        "Gesandtschaftstross an der Amnok-Furt bei Uiju",
+        "Dolmetscher und Kaufleute am Hafentor von Dongnae",
+        "Tausende Schaulustige entlang des königlichen Grabzugs",
+        "Sämtliche Beamte beim Wachwechsel am Palasttor Geumhomun"
+      ],
+      "scene": {
+        "setup": "{a} — Eilboten melden, dass ein Dieb mit kostbarem Amtsgut die Kleidung gewechselt hat und in der Menge untergetaucht ist. Augenform, Gangart und Narben Hunderter flüchtig Gesehener müssen den Täter entlarven.",
+        "opts": [
+          {
+            "t": "Kleidung außer Acht lassen und unveränderliche Ohrläppchenformen sowie einen leicht hinkenden Schritt abrufen",
+            "stat": "int",
+            "ok": "Trotz getauschtem Hut und Mantel verriet eine feine Narbe an der linken Braue den Täter sofort.",
+            "ko": "Der Blick hing nur an ähnlichen blauen Mänteln, während der umgezogene Dieb unbemerkt vorbeischlüpfte."
+          },
+          {
+            "t": "Dem Amtszeichner genaue Gesichtsproportionen diktieren, um ein lebensechtes Fahndungsbild anzufertigen",
+            "stat": "cra",
+            "ok": "Das spiegelgleiche Porträt brachte unmittelbar nach dem Aushang treffsichere Hinweise aus einer Schenke.",
+            "ko": "Unstimmige Angaben zu Mund und Kinn führten zur peinlichen Festnahme eines harmlosen Doppelgängers."
+          },
+          {
+            "t": "Wächter in drei gestaffelten Riegeln aufstellen und zuerst alle schmalen Schleichwege abriegeln lassen",
+            "stat": "tac",
+            "ok": "Vom Fluchtweg abgeschnitten, lief der nervös umherblickende Täter direkt in die vordere Kontrollreihe.",
+            "ko": "Einseitig geballte Posten ließen eine Hintergasse offen, sodass der Dieb über eine Mauer entkam."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me04",
+      "m": "scene",
+      "title": "Doppelte Buchführung aufdecken: {a}",
+      "ladder": [
+        "Hölzerne Zechkerbhölzer der Dorfschenke",
+        "Trockenfisch-Handelsbuch des Hafenmaklers",
+        "Hanf- und Baumwollbuch des Tuchladens in der Stadt",
+        "Vorschussregister der Salzfischgilde von Ganggyeong",
+        "Acht-Provinzen-Zweigbücher der Ginsenghändler aus Songdo",
+        "Hoflieferungs-Hauptbuch der Baumwollgilde am Jongno",
+        "Silberwechselbuch vom Grenzmarkt bei Uiju",
+        "Seezoll- und Schiffssteuerbuch des Ausgleichsamts",
+        "Verstecktes Nebenbuch eines Tributamtslieferanten",
+        "Landesweites Steuerkorn-Abrechnungsbuch des Steueramts"
+      ],
+      "scene": {
+        "setup": "{a} — Auf den ersten Blick gehen die Summen sauber auf, doch unterschlagener Reis und abgezweigtes Silber hinterlassen Spuren. Über mehrere Bände verstreute Einzelpreise und Zinsen müssen im Kopf abgeglichen werden.",
+        "opts": [
+          {
+            "t": "Hunderte Einnahme- und Ausgabezeilen ganz ohne Rechenbrett kreuzweise im Kopf summieren, um Lücken zu finden",
+            "stat": "int",
+            "ok": "Dreihundert geschickt unter Frachtkosten versteckte Silberunzen flogen auf und ließen den Saal erstarren.",
+            "ko": "Ein verwechselter Umrechnungskurs zwischen Kupfermünzen und Silber brachte die Differenzrechnung zu Fall."
+          },
+          {
+            "t": "Damalige Marktpreise und Frachtsätze exakt benennen, um maßlos aufgeblähte Einzelposten Punkt für Punkt zu zerpflücken",
+            "stat": "biz",
+            "ok": "Als der damalige Reispreis fehlerfrei genannt wurde, gab der Schreiber klein bei und rückte das Geheimbuch heraus.",
+            "ko": "Dreiste Ausreden über angebliche Misserntepreise zwangen zur mühsamen Suche nach weiteren Sachbeweisen."
+          },
+          {
+            "t": "Vor Beamten und Gildenältesten unterschlagene Daten sowie Mengen stockungsfrei vortragen und ein Geständnis erzwingen",
+            "stat": "spe",
+            "ok": "Die unbeirrbare mündliche Anklage zwang den untreuen Schreiber auf die Knie und zur Herausgabe der Lagerschlüssel.",
+            "ko": "Zittrige Stimme und verworrene Reihenfolge gaben dem Beschuldigten Raum, lautstark über Verleumdung zu wettern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me05",
+      "m": "scene",
+      "title": "Verhandlung wortgetreu rekonstruieren: {a}",
+      "ladder": [
+        "Streitgespräch zweier Dörfer um Feldwasserrechte",
+        "Geheime Unterredung benachbarter Landräte im Gästehaus",
+        "Schlichtungsrunde eines großen Grabstättenstreits im Amt",
+        "Handelsvertragsgespräch im Hafenhaus von Dongnae",
+        "Verhandlung zur Grenzmarkteröffnung am Tor von Uiju",
+        "Zeremonialabsprache der Gesandtschaft im Taepyeonggwan",
+        "Vertrauliches Rückführungsgespräch im Dolmetscheramt",
+        "Geheimer Grenzkriegsrat der Minister im Verteidigungsrat",
+        "Wortlautverhandlung eines Staatsschreibens mit Gesandten",
+        "Streng geheime Königsaudienz mit ausländischen Boten"
+      ],
+      "scene": {
+        "setup": "{a} — Da Pinsel und Papier in dieser strengen Runde verboten waren, musste jedes gesprochene Wort allein im Gedächtnis haften. Unmittelbar nach Sitzungsende gilt es, den gesamten Wortlaut lückenlos niederzuschreiben.",
+        "opts": [
+          {
+            "t": "Rednerfolge, Tonfall und Zahlenbedingungen geistigen Räumen zuordnen und der Reihe nach zu Papier bringen",
+            "stat": "int",
+            "ok": "Selbst beiläufige Vorbehalte und feine Nuancen kehrten vollständig wieder und versetzten die Minister in Staunen.",
+            "ko": "Zwei ähnliche Gegenreden vermischten sich, sodass unklar blieb, wer zuerst das Zugeständnis gemacht hatte."
+          },
+          {
+            "t": "Gleich nach dem Treffen vor den Ministern Stimmkraft und Tonfall der Gegenseite lebendig mündlich wiedergeben",
+            "stat": "spe",
+            "ok": "Der anschauliche Vortrag holte den Verhandlungssaal direkt vor Augen und ermöglichte sofortige Gegenpläne.",
+            "ko": "Überhastetes Hervorsprudeln verhedderte die Sätze und zwang die Minister zu lästigen Rückfragen."
+          },
+          {
+            "t": "Besucher sofort fernhalten und sich in einen stillen Nebenbau zurückziehen, um die Reinschrift ohne Ablenkung zu fertigen",
+            "stat": "tac",
+            "ok": "Bevor fremdes Geplauder störte, entstand mit klarem Geist ein lückenloses Geheimprotokoll.",
+            "ko": "Aufdringliche Gespräche auf dem Flur verzögerten den Rückzug und ließen feine Grußworte verblassen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me06",
+      "m": "scene",
+      "title": "Zugfolge einer Partie komplett nachlegen: {a}",
+      "ladder": [
+        "Wett-Brettspiel der Alten im Dorfpavillon",
+        "Herausforderungskampf berühmter Meister im Marktspielhaus",
+        "Stille Brettpartie zwischen Landrat und Wandergelehrtem",
+        "Turnier geladener Samnam-Meister beim Provinzbankett",
+        "Ehrenwettkampf der Hauptstadtmeister am Glockenturm",
+        "Einladungsturnier des Landesmeisters im Prinzenpalais",
+        "Länderkampf der Brettmeister im Gesandtschaftsquartier",
+        "Kompilationspartie der Gelehrten in der Hofbibliothek",
+        "Acht-Provinzen-Endspiel im hinteren Palastgarten",
+        "Königliche Sammlung zehn legendärer Meisterpartien"
+      ],
+      "scene": {
+        "setup": "{a} — Gleich nach dem packenden Ende fegte ein unachtsamer Ärmel das Brett leer, während das Aufzeichnungsblatt noch unbeschrieben lag. Von der Eröffnung bis zum Endspiel müssen Hunderte Steine Zug für Zug zurückkehren.",
+        "opts": [
+          {
+            "t": "Den großen Fluss der Kämpfe an allen vier Ecken und im Zentrum verfolgen und vom ersten Zug an flüssig setzen",
+            "stat": "int",
+            "ok": "Selbst verwickelte Schlag- und Rückschlagfolgen kehrten ohne einen einzigen Fehlzug vollkommen aufs Brett zurück.",
+            "ko": "Vertauschte Drohzüge im Mittelspiel ließen beide Spieler zweifelnd die Köpfe neigen."
+          },
+          {
+            "t": "Zuschauenden Spielfreunden die glänzendsten Wendepunkte erläutern und die Rekonstruktion spannend moderieren",
+            "stat": "cha",
+            "ok": "Mitreißende Deutung entlockte selbst dem Verlierer ein Lächeln samt seinen geheimen Zuggedanken.",
+            "ko": "Schonungsloses Aufzeigen eines bitteren Fehlzugs kränkte den Unterlegenen, sodass er verärgert aufstand."
+          },
+          {
+            "t": "Die wiederhergestellte Zugfolge mit schwarzen und weißen Ziffern exakt in ein Neunzehner-Gitterheft einzeichnen",
+            "stat": "cra",
+            "ok": "Ein klar lesbares, sauberes Partieheft entstand und diente Nachwuchsspielern als kostbares Lehrbuch.",
+            "ko": "Dicht gedrängte Ziffern in engen Feldern ließen feuchte Tusche auf doppelt bespielten Punkten verlaufen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me07",
+      "m": "scene",
+      "title": "Verstreute Stammbaumblätter zusammenfügen: {a}",
+      "ladder": [
+        "Drei-Generationen-Hauschronik einer kleinen Bergsippe",
+        "Geteilte Sippenblätter zweier Nachbardörfer",
+        "Ahnenentwurf eines ländlichen Adelsgeschlechts",
+        "Kriegszerrissene Zweigregister einer Samnam-Familie",
+        "Gemeinsame Stammhandschrift einer Großsippe aus Andong",
+        "Fünfzehn-Generationen-Gesamtrolle eines Giho-Geschlechts",
+        "Stammregister einer vom Ritenamt geehrten Treuesippe",
+        "Nachkommenverzeichnis verdienter Reichsgründer",
+        "Sippen- und Verschwägerungsrolle des Verwandtenamts",
+        "Revidiertes Hauptexemplar der königlichen Ahnenchronik"
+      ],
+      "scene": {
+        "setup": "{a} — Durch Krieg und Umzüge verstreute Urkundenreste liegen endlich beisammen, doch Generationssilben und Lebensdaten sind völlig durcheinander. Tausende Namen, Ämter und Ehen müssen im Kopf als klarer Stammbaum zusammenwachsen.",
+        "opts": [
+          {
+            "t": "Fünf-Elemente-Regeln der Generationsnamen mit Schwiegersohneinträgen alter Grabinschriften abgleichen",
+            "stat": "int",
+            "ok": "Der gemeinsame Stammvater zweier lange zerstrittener Zweige trat klar hervor und löste den alten Sippenzwist.",
+            "ko": "Zwei gleichnamige Vorfahren wurden irrig zu einer Person verschmolzen und verschoben eine ganze Generation."
+          },
+          {
+            "t": "Über Rangfragen streitenden Zweigältesten alte Gedenkverse der Ahnen vortragen und Eintracht stiften",
+            "stat": "cha",
+            "ok": "Berührt von den brüderlichen Worten der Vorfahren glätteten die Ältesten ihre Gewänder und siegelten gemeinsam.",
+            "ko": "Das unbedachte Vortragen einer Stelle über alte Verfehlungen eines Zweigs verwandelte den Saal in Tumult."
+          },
+          {
+            "t": "Dutzende verzweigte Nachkommenlinien schnurgerade als gestufte Tafel auf eine breite Papierrolle zeichnen",
+            "stat": "cra",
+            "ok": "Tausende Namen ordneten sich übersichtlich entlang senkrechter Linien zur fertigen Druckvorlage.",
+            "ko": "Zu schmal bemessene Spalten eines kinderreichen Zweigs ließen Schriftzüge unschön ineinanderlaufen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me08",
+      "m": "scene",
+      "title": "Weggabelungen aus der Kopfkarte finden: {a}",
+      "ladder": [
+        "Nachtfeuchter Buschwaldpfad am Hinterberg",
+        "Schilfverwachsener Sumpfdurchgang im Flussdelta",
+        "Verzweigtes Stollennetz einer verlassenen Räubergrube",
+        "Tiefverschneiter schroffer Bergpfad im Taebaek",
+        "Geheimer Ausfallpfad vor den Mauern von Namhansanseong",
+        "Nebelverhangene Riffwasserstraße im Inselmeer Dadohae",
+        "Nächtlicher Militärkammweg zwischen Bukhansanseongs Toren",
+        "Verwachsener alter Signalfeuerpfad im Grenzwald Gwanbuks",
+        "Streng geheimer Gebirgsfluchtweg für den Königstross",
+        "Gesamtplan der Palasttore und unterirdischen Wasserkanäle"
+      ],
+      "scene": {
+        "setup": "{a} — In stockdunkler Nacht und dichtem Nebel sitzt die Gruppe mitten im Gelände fest. Einmal gesehene Felsformen und gezählte Schritte bis zu jeder Biegung müssen alle sicher ins Freie führen.",
+        "opts": [
+          {
+            "t": "Abbiegewinkel, Anzahl der Steinstufen und Richtung des Wasserrauschens mit dem gespeicherten Geländebild abgleichen",
+            "stat": "int",
+            "ok": "Der schmale Pfad knapp entlang der Steilwand fand sich fehlerfrei und brachte sämtliche Begleiter wohlbehalten hinaus.",
+            "ko": "Die zweite Talbiegung wurde mit der dritten verwechselt und endete vor einer senkrechten Felswand."
+          },
+          {
+            "t": "Alle Begleiter mit einem langen Seil um die Hüfte verbinden und vorn ruhig Schritt für Schritt abzählen",
+            "stat": "tac",
+            "ok": "Ohne einen einzigen Nachzügler durchquerte die geschlossene Reihe die Gefahrenzone auf kürzestem Weg.",
+            "ko": "Übereiltes Vorpreschen riss die Kolonne entzwei und kostete erschöpfendes Rufen durch den Nebel."
+          },
+          {
+            "t": "Verängstigten Begleitern das Gepäck abnehmen und am steilen Hang kräftig vorangehend die Spur bahnen",
+            "stat": "str",
+            "ok": "Verlässliche Kraft an der Spitze gab den Erschöpften neuen Mut bis über die rettende Passhöhe.",
+            "ko": "Zwei schwere Lasten am steilen Anstieg raubten den Atem und bremsten das Vorankommen spürbar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me09",
+      "m": "scene",
+      "title": "Alte Rechtsfälle auswendig plädieren: {a}",
+      "ladder": [
+        "Dorfstreit um Wasserrechte am Ackerrandgraben",
+        "Marktprozess um einen gefälschten Schuldschein",
+        "Falsche Rinderdiebstahlklage vor dem Kreisgericht",
+        "Erbschaftsstreit um das geraubte Gut einer Witwe",
+        "Alter Grabstättengrenzstreit vor der Präfektur",
+        "Berufungsklage Unfreier auf der Rundreise des Gouverneurs",
+        "Doppelverpfändungsprozess eines Hauses in Hanseong",
+        "Verwickelter Erbfolgestreit vor dem Standesamt",
+        "Wiederaufnahmeverfahren eines Mordfalls im Justizamt",
+        "Großes Staatsverhör nach direktem Gong-Appell vor dem Thron"
+      ],
+      "scene": {
+        "setup": "{a} — Durch mächtige Gönner gestützt verdreht die Gegenseite das Gesetzbuch, um einfache Leute in die Enge zu treiben. Tief im Archiv ruhende Urteile und Ausführungsartikel müssen sofort auswendig vorgetragen werden.",
+        "opts": [
+          {
+            "t": "Gesetzestext sowie Jahr, Band und Wortlaut königlicher Erlasse Silbe für Silbe rezitieren und die Verdrehung brechen",
+            "stat": "int",
+            "ok": "Als das herbeigeholte Originalbuch Wort für Wort übereinstimmte, schlug der Richter aufs Pult und sprach Recht.",
+            "ko": "Ein veralteter Paragraph vor der Gesetzesänderung bot dem gegnerischen Schreiber eine peinliche Angriffsfläche."
+          },
+          {
+            "t": "Mit kräftiger, klar gegliederter Rede Sachverhalt und berühmte Urteile früherer Landräte überzeugend darlegen",
+            "stat": "spe",
+            "ok": "Das schlüssige Plädoyer beeindruckte Schreiber wie Zuhörer im Amtshof und wendete das Blatt vollkommen.",
+            "ko": "Schwierige juristische Fachbegriffe verwirrten Kläger wie Zeugen und ließen den Schwung verpuffen."
+          },
+          {
+            "t": "Dem eingeschüchterten, stotternden Kläger ruhig Mut zusprechen, damit seine Kernaussage klar herauskommt",
+            "stat": "cha",
+            "ok": "Gefasst schilderte der Bürger den Hergang so präzise, dass Aussage und Gesetzesartikel nahtlos ineinandergriffen.",
+            "ko": "Drängende Fragen ließen den verängstigten Kläger vollends erstarren und wirr drauflosreden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me10",
+      "m": "scene",
+      "title": "Historische Präzedenzfälle sofort zitieren: {a}",
+      "ladder": [
+        "Monatserste Lehrrunde in der Halle der Kreisschule",
+        "Mündlicher Prüfungsplatz beim Dichterwettstreit",
+        "Frühjahrs- und Herbstdisputation der Akademiegelehrten",
+        "Gelehrtengespräch unter Leitung des Provinzgouverneurs",
+        "Aufsatzkritik des Großmeisters der Reichsakademie",
+        "Geschichtsvorlesung in der Kronprinzen-Lehrhalle",
+        "Nächtliche Klassikerlesung der Hongmungwan-Gelehrten",
+        "Staatsratssitzung zur Prüfung historischer Vorbilder",
+        "Mittagsvorlesung vor König und drei Großräten",
+        "Thronsaal-Staatsprüfung zu dringenden Reichsfragen"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten in der Beratung fällt plötzlich die Frage, ob frühere Dynastien oder Vorväter auf dem Thron dieselbe Krise kannten. Ohne Bücher aufzuschlagen, müssen Jahr, Erlass und Ausgang direkt aus dem Gedächtnis kommen.",
+        "opts": [
+          {
+            "t": "Regierungsjahr, Monat, Wortlaut des Erlasses sowie Nutzen und Schaden wie eine lebendige Chronik darlegen",
+            "stat": "int",
+            "ok": "Kalenderzeichen, Datum und Namen der Ratgeber saßen fehlerfrei und dienten der Versammlung als Leitbild.",
+            "ko": "Zwei ähnliche Hilfserlasse verschiedener Herrscher gerieten durcheinander und brachten einen Tadel vom Altminister."
+          },
+          {
+            "t": "Trockene Chroniken im Licht heutiger Nöte würdevoll und klangvoll zu einem klaren Lösungsvorschlag entfalten",
+            "stat": "spe",
+            "ok": "Der treffsichere Rat aus dem Spiegel der Geschichte bewog den Vorsitzenden zur sofortigen Anordnung.",
+            "ko": "Endloses Rezitieren alter Originalzitate ließ bei der Nachfrage nach heutigen Maßnahmen die Antwort stocken."
+          },
+          {
+            "t": "Scharfen Einwänden rivalisierender Gelehrter mit ruhiger Höflichkeit begegnen und ihr Gesicht wahrend überzeugen",
+            "stat": "cha",
+            "ok": "Bescheidenes Auftreten gepaart mit lückenlosem Wissen gewann selbst strenge Gegner für den gemeinsamen Weg.",
+            "ko": "Überhebliches Prahlen mit Belesenheit verärgerte die Runde und ließ das Gespräch fruchtlos kreisen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me11",
+      "m": "scene",
+      "title": "Flüchtig erblicktes Schriftstück wiedergeben: {a}",
+      "ladder": [
+        "Verdächtiger Zettel auf dem Tisch der Marktschenke",
+        "Verschlüsselter Brief unter rauflustigen Hausierern",
+        "Bestechungsschreiben eines Gutsherrn an den Amtsschreiber",
+        "Versteckter Zinsvertrag eines illegalen Wucherers",
+        "Verbrannte Verbotswarenliste auf einem Schmugglerboot",
+        "Entwurfsbogen betrügerischer Leihschreiber am Prüfungsplatz",
+        "Feindbericht, den ein Grenzscheinspion verschlucken wollte",
+        "Zerrissener Schmiergeldbrief eines korrupten Beamten",
+        "Ins Kohlebecken geworfener Aufruf von Verschwörern",
+        "Geheimes Diplomatenpapier im Gewand eines Grenzgesandten"
+      ],
+      "scene": {
+        "setup": "{a} — Beim Zugriff warf der Täter das Papier sofort ins Kohlebecken, doch ein einziger Blick zuvor erfasste das offene Blatt. Zeilenbau, Kursivschwünge und Handzeichen müssen als Beweis originalgetreu wiedererstehen.",
+        "opts": [
+          {
+            "t": "Das Nachbild von Zeilenabstand und Pinselknicken der Laufschrift Zeichen für Zeichen aus dem Gedächtnis bergen",
+            "stat": "int",
+            "ok": "Datum, Mitwisserliste und Geheimkürzel des verbrannten Briefs erstanden unversehrt als entscheidender Beweis.",
+            "ko": "In wilder Schnellschrift am Ende wurden zwei Personennamen mit ähnlich geformten Zeichen verwechselt."
+          },
+          {
+            "t": "Neben dem Text auch abgenutzte Siegelkanten und den feinen Ausstrich des Handzeichens täuschend echt nachzeichnen",
+            "stat": "cra",
+            "ok": "Das nachgezeichnete Handzeichen glich der Handschrift des Verdächtigen aufs Haar und brach sein Leugnen sofort.",
+            "ko": "Eine steife Pinselspitze verfehlte den lockeren Schwung und bot beim Schriftvergleich Anlass zu Zweifeln."
+          },
+          {
+            "t": "Vor dem siegessicheren Täter leise den ersten Satz und das letzte Geheimwort sprechen, um seinen Widerstand zu brechen",
+            "stat": "tac",
+            "ok": "Als totgeglaubte Geheimworte wortgetreu erklangen, erbleichte der Täter und verriet sämtliche Komplizen.",
+            "ko": "Ein unsicher geratener Mittelteil verriet den Bluff und ließ den Verdächtigen erst recht verstummen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me12",
+      "m": "scene",
+      "title": "Lagerein- und -ausgänge im Kopf abgleichen: {a}",
+      "ladder": [
+        "Zwanzig Sack Rohreis im Gemeindespeicher",
+        "Hundert Ballen Salz im Schuppen des Fährmaklers",
+        "Dreihundert Sack Hilfsreis im städtischen Amtsspeicher",
+        "Reissäcke beim Löschen der Steuerkähne am Ufer von Mapo",
+        "Hunderte sortierte Ginsengballen im Lagerhaus von Songdo",
+        "Tausend Rollen Tributleinen und Baumwolle im Nebenlager",
+        "Tausende Sack Heeresgetreide im Militärproviantamt",
+        "Gesamtbestand an Besoldungsreis im Gwangheungchang",
+        "Versiegelte Tributseiden- und Kräuterkisten im Jeyonggam",
+        "Gesamtbestand der Schatzkammern von Steueramt und Hofkasse"
+      ],
+      "scene": {
+        "setup": "{a} — Vor nahendem Platzregen schleppen Träger pausenlos Säcke herein und hinaus, sodass kein Schreiber mit dem Pinsel nachkommt. Allein mit den Augen müssen Herkunftsbrände und Stückzahlen gezählt werden, um Schwund zu fassen.",
+        "opts": [
+          {
+            "t": "Brandzeichen der Kreise im Kopf in getrennte Fächer ordnen und Zugänge wie Abgänge sofort gegenrechnen",
+            "stat": "int",
+            "ok": "Kaum endete das Entladen, flogen drei in eine Seitengasse abgezweigte Säcke mit Chungju-Stempel auf.",
+            "ko": "Als sich zwei Trägerreihen kreuzten, wurden ähnliche Brandzeichen doppelt gezählt und verschoben die Summe."
+          },
+          {
+            "t": "Träger im Gänsemarsch durch das Tor leiten und auf Zuruf auch ohne Zählhölzer strenge Ordnung halten",
+            "stat": "tac",
+            "ok": "Aus dem wirren Hofgedränge wurde eine saubere Einzelreihe, die das Einlagern ohne jede Verwechslung abschloss.",
+            "ko": "Gedränge am engen Durchgang ließ Traggestelle aneinanderstoßen und einen Kornsack aufplatzen."
+          },
+          {
+            "t": "Einem listigen Makler Herkunftsgewichte und Stempelfolge auswendig vorhalten, um ehrlich abzurechnen",
+            "stat": "biz",
+            "ok": "Ohne Blick ins Buch saßen Sackzahl und Stufenlohn exakt, sodass der Makler anstandslos korrekt zahlte.",
+            "ko": "Ablenkung beim Feilschen um den Frachtsatz übersah einen leeren Sack, der hinten untergemischt wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me13",
+      "m": "scene",
+      "title": "Verwitterte Steleninschrift wiederherstellen: {a}",
+      "ladder": [
+        "Wettergegerbter Kindespietätsstein am Dorfeingang",
+        "Moosbedeckter Hochwasser-Warnstein an der alten Fähre",
+        "Abgeriebene Wiederaufbaustele vor dem Bergkloster",
+        "Regenausgewaschener Festungsbaustein am Stadttor",
+        "Rissige Gedenkstele eines Gelehrten im Akademiehof",
+        "Geschossversehrtes Märtyrerdenkmal auf altem Schlachtkamm",
+        "Windgeschliffene Goryeo-Steintafel in den Ruinen Gaeseongs",
+        "Bemooster alter Grenzstein im hohen Norden",
+        "Verwitterter Wegweiserstein an einem alten Königsgrab",
+        "Gründungsverdienststele in der Halle des Ahnentempels"
+      ],
+      "scene": {
+        "setup": "{a} — Wind und Wetter haben die Vorderseite so stark abgeschliffen, dass selbst auf Abreibungen fast die Hälfte der Zeichen leer bleibt. Einst gelesene Inschriftensammlungen und feine Restkerben müssen den Text enträtseln.",
+        "opts": [
+          {
+            "t": "Mit den Fingerspitzen flache Kerben ertasten und Parallelverse sowie Reimwörter alter Entwürfe dagegenhalten",
+            "stat": "int",
+            "ok": "Achtundvierzig unlesbare Zeichen über Verdienste und Äranamen traten zweifelsfrei und glasklar hervor.",
+            "ko": "Ein natürlicher Frostriss im Stein wurde als Pinselstrich gedeutet und verfälschte ein Zeichen des Äranamens."
+          },
+          {
+            "t": "Schräges Fackellicht für feine Schatten nutzen und mit heller Tusche eine schonende Originalabreibung nehmen",
+            "stat": "cra",
+            "ok": "Frontal unsichtbare Rillen traten im Schattenriss scharf hervor und bestätigten jedes erinnerte Wort.",
+            "ko": "Zu grobes Abbürsten des Mooses ließ die letzten brüchigen Steinkanten vollends wegbröckeln."
+          },
+          {
+            "t": "Vor Schreibern und Scholaren Herkunft sowie Sinn der geretteten Inschrift klangvoll vortragen, um Schutz zu erwirken",
+            "stat": "spe",
+            "ok": "Der bewegende Vortrag brachte die Bürger sofort dazu, Geld für einen schützenden Holzpavillon zu sammeln.",
+            "ko": "Langatmige Ausführungen zur Textkritik ließen die Zuhörer gähnen und nach und nach davongehen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me14",
+      "m": "scene",
+      "title": "Stegreifgedichte eines Dichtertreffens festhalten: {a}",
+      "ladder": [
+        "Frühlingstreffen der Dorfschüler im Pavillon",
+        "Dano-Flussuferfest der Gelehrten des Kreises",
+        "Mondscheinkreis fahrender Dichter im Bergkloster",
+        "Dichterwettstreit berühmter Samnam-Literaten im Provinzamt",
+        "Blütenschau-Dichterbund am Pirundae in Hanyang",
+        "Hundert-Scholaren-Kettengedicht an der Akademiebrücke",
+        "Bootsausflug der Lesehallengelehrten auf dem Hangang",
+        "Versaustausch mit gelehrten Gesandten im Taepyeonggwan",
+        "Großes Antwortgedicht-Treffen in der Hofbibliothek",
+        "Hundert-Strophen-Hofbankett am Pavillon Gyeonghoeru"
+      ],
+      "scene": {
+        "setup": "{a} — In ausgelassener Stimmung tauschten Dutzende Literaten Vers um Vers rein mündlich ohne Pinsel und Papier. Nun soll jedes einzelne Gedicht samt Verfasserfolge und Reimzeichen fehlerfrei auf eine Rolle.",
+        "opts": [
+          {
+            "t": "Sitzrichtung und Reihenfolge der kreisenden Weinbecher als Gedächtnisanker nutzen und alle Verse lückenlos notieren",
+            "stat": "int",
+            "ok": "Nahezu hundert strenge Vier- und Achtzeiler standen Silbe für Silbe auf der Rolle und ernteten Jubel.",
+            "ko": "Bei der zweiten Becherrunde wurden Parallelverse zweier Dichter mit gleichem Reimwort vertauscht."
+          },
+          {
+            "t": "Eigenen Tonfall und Rhythmus jedes Dichters lebendig nachklingen lassen und alle Werke klangvoll rezitieren",
+            "stat": "cha",
+            "ok": "Begeistert vom glanzvollen Vortrag ihrer eigenen Verse überhäuften die Literaten das Ausnahmetalent mit Gaben.",
+            "ko": "Weinselige Verschnörkelung der Melodie zog den Tadel eines würdigen Altgelehrten wegen mangelnden Ernstes nach sich."
+          },
+          {
+            "t": "Künstlernamen und Gedichte auf edlem Briefpapier in schwungvoller Laufschrift sofort als Schmuckalbum gestalten",
+            "stat": "cra",
+            "ok": "Gedächtniskraft und Meisterkalligraphie verschmolzen noch am selben Abend zu einem legendären Erinnerungsband.",
+            "ko": "Hastige Pinselführung auf dem letzten Bogen ließ einen Tuschetropfen fallen und verdarb kostbares Seidenpapier."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me15",
+      "m": "scene",
+      "title": "Siegel und feine Makel aus der Erinnerung erkennen: {a}",
+      "ladder": [
+        "Verlorener Pflaumenblüten-Reibstein des Dorflehrers",
+        "Vertauschte Seladonschale im Antiquitätenladen am Markt",
+        "Gestohlene Landschaftsrolle aus einem Gelehrtenzimmer",
+        "Umstrittenes altes Tuschebambusbild in Insadong",
+        "Verschwundene Ahnenurkunde eines ehrwürdigen Stammhauses",
+        "Perlmutt-Sutrenkasten aus Goryeo bei einem Songdo-Kaufmann",
+        "Verdächtiges altes Bilderalbum im Depot des Malereiamts",
+        "Umstrittenes Traumreise-Gemälde in einer Ministerbibliothek",
+        "Wiedererlangtes altes Jadesiegel im Gewölbe des Ritenamts",
+        "Kostbare Königskalligraphie im Geheimarchiv der Hofbibliothek"
+      ],
+      "scene": {
+        "setup": "{a} — Neben dem wiederbeschafften Stück liegen zwei täuschend echte Nachbildungen, sodass selbst der Besitzer ratlos ist. Früher eingeprägte Seidenfasern und winzige Siegelkerben müssen das Original zweifelsfrei bestimmen.",
+        "opts": [
+          {
+            "t": "Winzige Ausbrüche am Siegelrand und alte Faserflecken mit dem klaren Erinnerungsbild abgleichen",
+            "stat": "int",
+            "ok": "Ein vom Fälscher übersehener Haarriss links am Siegel verriet das echte Kleinod augenblicklich.",
+            "ko": "Ein frischer Transportkratzer wurde fast mit einer alten Schramme verwechselt und wies auf die Kopie."
+          },
+          {
+            "t": "Vor Zeugen die feinen Unterschiede der drei Stücke Punkt für Punkt benennen und den Vertauscher entmutigen",
+            "stat": "spe",
+            "ok": "Als Pinselfolge und Herkunft des Trägerpapiers flüssig erklangen, senkte der ertappte Täter stumm den Kopf.",
+            "ko": "Zu viel trockenes Fachvokabular langweilte die Umstehenden und ließ Zweifel am Urteil offen."
+          },
+          {
+            "t": "Erhaltungszustand und Handelsgeschichte exakt beziffern, damit kein Hehler das Stück unter Wert abdrückt",
+            "stat": "biz",
+            "ok": "Lückenlose Angaben zu Wert und Vorbesitz bewahrten den Eigentümer vor einem spottbilligen Notverkauf.",
+            "ko": "Grob geschätzte Sammlerpreise gaben dem redegewandten Hehler Raum, die Entschädigungssumme zu verwässern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me16",
+      "m": "scene",
+      "title": "Rücken-an-Rücken-Klassikerprüfung bestehen: {a}",
+      "ladder": [
+        "Vier-Zeichen-Fibelprüfung vor dem Dorfschullehrer",
+        "Großschrift-Rezitation der Gespräche in der Kreisschule",
+        "Mündliche Menzius-Kommentarprüfung der Provinzvorrunde",
+        "Monatsprüfung über Maß und Mitte an der Reichsakademie",
+        "Zweite Lizentiatenprüfung zu den Feinkommentaren der Vier Bücher",
+        "Vollrezitation des Lieder- und Urkundenbuchs beim Staatsexamen",
+        "Sechsundvierzig-Hexagramme-Prüfung zum Buch der Wandlungen",
+        "Schwierige Zuo-Chronik-Auslegung vor dem Ritenamt",
+        "Zufallslos-Prüfung der Fünf Klassiker am Chundangdae",
+        "Letzte große Klassikerprüfung direkt vor dem Königsthron"
+      ],
+      "scene": {
+        "setup": "{a} — Mit dem Rücken zu den strengen Prüfern sitzend fiel aus dem Bambusköcher das Los für die schwierigste Textstelle überhaupt. Haupttext, zweispaltige Feinkommentare und Kernsinn müssen in einem Atemzug fehlerfrei fließen.",
+        "opts": [
+          {
+            "t": "Die Buchseite im Geist vom ersten Zeichen rechts oben aufschlagen und Text samt Kleinnoten lückenlos aufsagen",
+            "stat": "int",
+            "ok": "Haupttext und feinste Kommentare flossen wie Wasser und brachten von allen Prüfern die Höchstnote ein.",
+            "ko": "Der Haupttext saß tadellos, doch zwei vertauschte Kommentarzeilen unten kosteten eine Notenstufe."
+          },
+          {
+            "t": "Mit klarer, tragender Stimme sauber nach Sinnabschnitten gliedern und die philosophische Bedeutung erläutern",
+            "stat": "spe",
+            "ok": "Deutliche Aussprache und messerscharfe Deutung ließen selbst den strengen Großmeister begeistert loben.",
+            "ko": "Nervöse Atemnot ließ die Stimme brechen, sodass das Ende verschluckt wurde und wiederholt werden musste."
+          },
+          {
+            "t": "Im kalten Hof Kraft in der Körpermitte sammeln und mit kerzengerader Haltung bis zuletzt durchhalten",
+            "stat": "str",
+            "ok": "Unerschütterliche Ausdauer wahrte aufrechte Haltung und klaren Geist bis zur allerletzten Losfrage.",
+            "ko": "Hunger und kältesteife Knie lösten am Schluss Schwindel aus und rissen den Rezitationsfluss ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me17",
+      "m": "scene",
+      "title": "Widersprüche in Zeugenaussagen entlarven: {a}",
+      "ladder": [
+        "Ausreden dreier Nachbarn beim Hühnerdiebstahl im Dorf",
+        "Abweichende Worte vierer Zeugen beim Markttaschendiebstahl",
+        "Schuldzuweisungen der Fährleute nach einem Frachtschaden",
+        "Wachprotokolle der Nachtwächter nach einem Amtseinbruch",
+        "Alibiaussagen der Waldbrandverdächtigen im Bezirksamt",
+        "Abgesprochene Verhöre einer Falschmünzerbande im Wachamt",
+        "Falsche Mannschaftsberichte eines gesunkenen Steuerkahns",
+        "Hunderte Verhörblätter zehn Beschuldigter im Justizamt",
+        "Widersprüchliche Zeugenprotokolle einer Zensoratsanklage",
+        "Raffinierte Falschaussagen schwerer Häftlinge im Staatsgericht"
+      ],
+      "scene": {
+        "setup": "{a} — Auf den ersten Blick greifen die vorher abgesprochenen Aussagen der Verdächtigen glatt ineinander. Hält man jedoch Tausende über mehrere Verhöre verteilte Worte im Kopf nebeneinander, klaffen feine Risse.",
+        "opts": [
+          {
+            "t": "Frühe Angaben zu Mondschein und Glockenschlag mit späteren Nebenbemerkungen über Schritte kreuzweise abgleichen",
+            "stat": "int",
+            "ok": "Der Hinweis auf stockdunklen Neumond zerschlug das abgesprochene Mondlicht-Alibi mit einem Schlag.",
+            "ko": "Verbissenes Nachhaken bei harmlosen Versprechern übersah den wahren Bruch im Kerngeschehen."
+          },
+          {
+            "t": "Die Verhörfolge plötzlich umstellen und Worte des Komplizen aus dem Nebenraum wortgetreu zitieren",
+            "stat": "tac",
+            "ok": "Im Glauben, der Partner habe längst ausgepackt, verriet der Anführer hastig das Diebesgutversteck.",
+            "ko": "Ein durchschauter Bluff entlockte dem abgebrühten Häftling nur ein Spottlächeln und eisernes Schweigen."
+          },
+          {
+            "t": "Ohne einen Blick in die Verhörakte frühere Sätze des Gefangenen wortwörtlich und gebieterisch wiederholen",
+            "stat": "spe",
+            "ok": "Als selbst eigene Redensarten exakt zurückschallten, erschrak der Häftling tief und gestand die Wahrheit.",
+            "ko": "Zu hitziger Tonfall brachte die Reihenfolge der Fragen durcheinander und nahm dem Verhör die Schärfe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me18",
+      "m": "scene",
+      "title": "Fehlende Mitte zerrissener Baupläne ergänzen: {a}",
+      "ladder": [
+        "Entwässerungsskizze für die Reparatur des Dorfwehrs",
+        "Ziegeldach-Sparrenplan des örtlichen Kornspeichers",
+        "Ausbauplan für Brustwehr und Bastion der Stadtmauer",
+        "Schiffsanordnungsplan der Pontonbrücke über den Hangang",
+        "Verteidigungsplan für Pulverturm und Warte der Bergfeste",
+        "Holztragwerksplan zur Sanierung der großen Gästehalle",
+        "Kran- und Mauerwerkszeichnungen der Festung Hwaseong",
+        "Bauholz-Maßtafeln für Schildkrötenschiffe der Flotte",
+        "Pfeiler- und Konsolen-Originalplan der Palastbauleitung",
+        "Streng geheime Festungsgesamtkarte des Verteidigungsrats"
+      ],
+      "scene": {
+        "setup": "{a} — Nässe und Rattenfraß haben genau das Mittelstück herausgerissen, sodass die Handwerker ratlos stillstehen. Früher gesehene Maßverhältnisse und Ortsnamen müssen das fehlende Herzstück lückenlos wiederherstellen.",
+        "opts": [
+          {
+            "t": "Erhaltene Randgitter und Säulenabstände zurückrechnen, um das erinnerte Mitteltragwerk exakt einzupassen",
+            "stat": "int",
+            "ok": "Unterbrochene Linien und Maßzahlen trafen rundum passgenau auf den Rand und begeisterten die Baumeister.",
+            "ko": "Ein um ein Feld zu eng geschätzter Maßstab verschob den Mittelgang und erzwang neues Zeichnen."
+          },
+          {
+            "t": "Strichstärke der Tusche sowie rote Vermerke auf Flickpapier exakt in der Handschrift des Hofzeichners ausführen",
+            "stat": "cra",
+            "ok": "Die alte Risskante verschwand spurlos in einem makellos erneuerten Gesamtplan.",
+            "ko": "Ein abrutschendes Lineal zog schwarze Tusche quer über dicht gesetzte Maßziffern."
+          },
+          {
+            "t": "Das räumliche Gerüst im Kopf aufrichten und den Zimmerleuten die Fügefolge von Holz und Stein klar anweisen",
+            "stat": "tac",
+            "ok": "Klare Bauabläufe ersparten jedes Suchen und führten das Bauwerk pünktlich wie felsenfest zum Abschluss.",
+            "ko": "Zwei vertauschte Arbeitsschritte ließen die Steinmetze schwere Blöcke unnötig zweimal wuchten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me19",
+      "m": "scene",
+      "title": "Verkleidete an Tonfall und Sprachmelodie erkennen: {a}",
+      "ladder": [
+        "Verkleideter Hütchenspieler-Betrüger auf dem Marktplatz",
+        "Entflohener Knecht unter tiefem Bambushut in der Fährschenke",
+        "Dieb aus dem Nachbarkreis auf dem belebten Nachtmarkt",
+        "Schmuggler inmitten einer ziehenden Hausiererkolonne",
+        "Fein gekleideter Gesuchter im Gedränge der Hauptstadt",
+        "Stimmverstellter Unbekannter in einer Überwachungsgasse",
+        "Als Kaufmann getarnter Späher auf dem Markt von Dongnae",
+        "Fremder Spion in Postläufertracht an der Grenze bei Uiju",
+        "Anführer von Prüfungsbetrügern vor dem Examensplatz",
+        "Urheber von Schmähschriften unter Bittstellern vor dem Palast"
+      ],
+      "scene": {
+        "setup": "{a} — Mit falschem Bart und völlig neuer Tracht tarnt sich der Gesuchte geschickt im dichten Menschengedränge. Eine einst flüchtig gehörte Endsilbenhebung und Atemgewohnheit muss seine wahre Identität verraten.",
+        "opts": [
+          {
+            "t": "Die Augen schließen, Straßenlärm ausblenden und heisere Konsonanten sowie Satzendungen mit der Erinnerung abgleichen",
+            "stat": "int",
+            "ok": "Ein einziger unbedachter Ausruf verriet trotz verstellter Mundart zweifelsfrei die alte Stimme.",
+            "ko": "Ein erkälteter, heiserer Hausierer wurde fälschlich verdächtigt und sorgte für unnötigen Aufruhr."
+          },
+          {
+            "t": "Harmlos über Heimat oder Warenpreise plaudern, damit in unbewachtem Moment die echte Sprechweise durchbricht",
+            "stat": "cha",
+            "ok": "Ein freundlicher Scherz löste die Vorsicht, und die typische Heimatendung gab den Wächtern das Signal.",
+            "ko": "Ein wachsamer Blick warnte das Gegenüber, das fortan stumm blieb und nur noch mit Gesten antwortete."
+          },
+          {
+            "t": "Beide Enden einer windabgewandten Gasse vorab abriegeln und die Person mit kurzem Losungswort prüfen",
+            "stat": "tac",
+            "ok": "Beim Fluchtversuch lief der Enttarnte direkt in die gesicherte Sackgasse und wurde lautlos gefesselt.",
+            "ko": "Zu frühes Anrufen vor geschlossenem Ring ließ den Verdächtigen im dichten Gedränge verschwinden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me20",
+      "m": "scene",
+      "title": "Verlorene Melodie in Quadratnotation retten: {a}",
+      "ladder": [
+        "Verblassender Kehrvers eines ländlichen Pflanzlieds",
+        "Altes Heimatlied einer betagten Unterhalterin des Kreises",
+        "Nur mündlich tradierter feierlicher Gesang eines Bergklosters",
+        "Geheimes Solostück eines greisen Zithermeisters",
+        "Abgerissene Schwerttanzmusik der örtlichen Tanzschule",
+        "Fehlender Zeremonialgesang am Konfuziusschrein",
+        "Beim Brand des Musikamts verlorene Ensemblenoten",
+        "Nach Kriegswirren verschollene große Hofmusiksuite",
+        "Fehlende Feinstimmen der Ahnentempel-Ritualmusik",
+        "Ursprüngliche Hofbankettpartitur aus der Ära König Sejongs"
+      ],
+      "scene": {
+        "setup": "{a} — Nach dem Tod des letzten Meisters ohne ein einziges Notenblatt droht die Weise für immer zu verstummen. Ein einziges Mal gehörte Tonhöhen und Trommelschläge müssen exakt ins klassische Raster übertragen werden.",
+        "opts": [
+          {
+            "t": "Zwölftonhöhen und Schlagunterteilungen im Geist nachklingen lassen und Kästchen für Kästchen genau notieren",
+            "stat": "int",
+            "ok": "Selbst Atempausen und feine Verzierungen kehrten aufs Papier zurück und rührten alte Hofmusiker zu Tränen.",
+            "ko": "Beim Taktwechsel in der Mitte geriet ein Rasterfeld um einen halben Schlag zu lang für die Trommel."
+          },
+          {
+            "t": "Den Musikern Melodie und Rhythmus mit Lautsilben vorsingen und gemeinsam die Griffstellen abstimmen",
+            "stat": "spe",
+            "ok": "Lebendiger Lautgesang ließ Zither- und Flötenspieler den alten Zauber sofort im Zusammenspiel treffen.",
+            "ko": "Ein Stimmknick im hohen Register verleitete den Flötisten dazu, einen Ton zu tief zu greifen."
+          },
+          {
+            "t": "Rote Taktpunkte und schwarze Tonzeichen sauber auf Maulbeerpapier setzen, um ein dauerhaftes Notenheft zu binden",
+            "stat": "cra",
+            "ok": "Das formvollendete Notenbuch kam ins Archiv des Musikamts und wurde zum Standardwerk für Schüler.",
+            "ko": "Schiefe Rasterlinien ließen untere Tonzeichen und seitliche Taktmarken schwer lesbar verschmelzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me21",
+      "m": "scene",
+      "title": "Vereinbarte Geheimzeichen aus dem Kopf deuten: {a}",
+      "ladder": [
+        "Geheime Marktzeichen der Hausierervorsteher",
+        "Farbflaggen-Handzeichen der Schiffer im Hafen",
+        "Klapperrhythmus-Parolen der Nachtwache auf der Bergfeste",
+        "Eilsiegelmarken der Kurierpferde an der Poststation",
+        "Nächtliche Laternensignaltafel des Südmeer-Flottenlagers",
+        "Monatlich wechselndes Parolenbuch der Hauptstadtwache",
+        "Sonderrauch- und Fackeltafel der Nordwest-Signalfeuer",
+        "Schlachtflaggen- und Trommelbuch des Flottenkommandos",
+        "Streng geheimes Buchstaben-Chiffrierheft des Kriegsamts",
+        "Notfall-Kontrollbuch der königlichen Palastleibwache"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten in der Nacht treffen Eilsignale und Geheimboten ein, während das Schlüsselbuch verschlossen oder vom Regen unlesbar ist. Hunderte regelmäßig wechselnde Zeichenregeln müssen sofort aus dem Kopf abgerufen werden.",
+        "opts": [
+          {
+            "t": "Die nach Tageskalender und Jahreszeit verschobene Chiffrierregel im Kopf berechnen und sofort entschlüsseln",
+            "stat": "int",
+            "ok": "Rasches Entziffern leitete die dringende Grenzwarnung verzögerungsfrei weiter und verhütete schweres Unheil.",
+            "ko": "Ein Schaltmonatstag wurde nach gewöhnlicher Jahreszählung berechnet und ergab zunächst wirre Zeichen."
+          },
+          {
+            "t": "Vor dem Öffnen des Stadttors sofort eine doppelte Gegenfrage stellen, um feindliche Scheinboten abzufangen",
+            "stat": "tac",
+            "ok": "Ein Eindringling mit veralteter Vormonatsparole flog direkt vor dem Tor auf und scheiterte mit dem Überfall.",
+            "ko": "Übermäßig strenges Nachfragen ließ einen eigenen Eilboten draußen warten und brachte Tadel vom Hauptmann."
+          },
+          {
+            "t": "Verwirrte Torposten die heutige Antwortparole und Handlungsfolge kurz und deutlich nachsprechen lassen",
+            "stat": "spe",
+            "ok": "Einstimmig eingeprägte Losungen sicherten auf den Wällen lückenlose Wachsamkeit ohne jede Verwirrung.",
+            "ko": "Ähnlich klingende Parolen wurden zu hastig vorgesprochen, sodass Posten die falsche Signalflagge hissten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me22",
+      "m": "scene",
+      "title": "Tributlieferungen ohne Liste abnehmen: {a}",
+      "ladder": [
+        "Zwanzig Bündel Trockenkräuter der Marktapotheke",
+        "Dano-Faltfächer und Bambusmatten der Kreisamtshalle",
+        "Getrocknete Seeohren und Seegurken vom Hafenmarkt",
+        "Dörrkaki und Kastanienhonig zum Jahresende im Provinzamt",
+        "Hundert heimische Heilkräuterarten für die Volksapotheke",
+        "Tägliche Fisch- und Obstlieferungen für die Hofküche",
+        "Bunte Seiden- und Ramierollen für das Hofgewandamt",
+        "Dreihundert versiegelte Edelkräuter für die Hofapotheke",
+        "Landesweite Regionalgaben für große Riten des Ritenamts",
+        "Neujahrs-Gesamttribute aller Provinzgouverneure für den Thron"
+      ],
+      "scene": {
+        "setup": "{a} — Hunderte Ballen türmen sich im Prüfhof, als eine heftige Böe den Begleitschein in eine Schlammpfütze weht. Einmal überflogene Posten, Güteklassen und Gewichte je Kreis müssen nun frei aus dem Kopf aufgerufen werden.",
+        "opts": [
+          {
+            "t": "Kreis für Kreis alle Pflichtwaren samt Gütestufe und genauem Gewicht aufsagen und mit den Ballen abgleichen",
+            "stat": "int",
+            "ok": "Unter mehr als dreihundert Posten flogen zwei vertauschte Kisten sowie ein unterzähliges Bündel sofort auf.",
+            "ko": "Vertauschte Stückzahlen zweier Nachbarkreise machten ein komplettes Neuankleben der Siegelstreifen nötig."
+          },
+          {
+            "t": "Einem listigen Lieferanten Vorjahresgüte und Marktpreis vorhalten und sofortigen Austausch schwacher Ware befehlen",
+            "stat": "biz",
+            "ok": "Als Gewicht und Glanz der Vorlieferung exakt genannt wurden, holte der Händler wortlos beste Ware hervor.",
+            "ko": "Strenges Beharren auf Normalgrößen trotz schwacher Ernte sorgte im Hof für bitteren Unmut."
+          },
+          {
+            "t": "Weit gereisten Kreisschreibern und Trägern erst freundlich für die Mühe danken und die Prüfreihe ruhig ordnen",
+            "stat": "cha",
+            "ok": "Herzliche Worte lösten die Spannung, sodass Schreiber Transportschäden ehrlich meldeten und willig halfen.",
+            "ko": "Herrisches Anfahren provozierte Widerstand der Schreiber und zog zähes Gezänk mitten im Hof nach sich."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me23",
+      "m": "scene",
+      "title": "Durcheinandergeratene Druckstöcke neu ordnen: {a}",
+      "ladder": [
+        "Verstreute Einzelzeichen-Holztäfelchen im Schulschuppen",
+        "Zwanzig lose Holzplatten zur Kindespietät in der Kreisschule",
+        "Umgestürzter Herz-Sutra-Plattenstapel in der Klosterdruckerei",
+        "Hunderte aufgeschwemmte Druckstöcke im Akademiearchiv",
+        "Umgestoßener Holzletternkasten zum Landbau im Provinzamt",
+        "Durcheinandergeratene Fünf-Klassiker-Platten der Akademie",
+        "Verstreute Gabinja-Kupferlettern in der Hofgießerei",
+        "Bandverzeichnis-Druckplatten in der Halle von Haeinsa",
+        "Zehntausende Metalllettern für den Annalendruck im Chunchugwan",
+        "Jeongyuja-Hauptletternbestand der Königlichen Hofbibliothek"
+      ],
+      "scene": {
+        "setup": "{a} — Ein eingestürztes Regal ließ Tausende Teile über den Boden prasseln und warf Bandzahlen wie Zeichenfolge durcheinander. Da Nachschlagen die Druckfrist sprengt, müssen Wörterbuch und Blattnummern im Kopf sitzen.",
+        "opts": [
+          {
+            "t": "Radikalstriche, Reimordnung und Seitenanfänge als geistige Tabelle abrufen und jedes Stück beim Aufheben sortieren",
+            "stat": "int",
+            "ok": "Tausende Lettern und Platten fanden ohne einen einzigen Fehlgriff ihren Stammplatz und verblüfften die Setzer.",
+            "ko": "Zwei fast gleiche Zeichen landeten im falschen Radikalfach und hinterließen zwei Druckfehler am Probebogen."
+          },
+          {
+            "t": "Spiegelverkehrt geschnitzte Zeichen blitzschnell lesen und auf der Wachsplatte kerzengerade zum Drucksatz fügen",
+            "stat": "cra",
+            "ok": "Flüssiges Lesen der Spiegelschrift schuf eine gestochen scharfe Druckform ohne jeden Tuschefleck.",
+            "ko": "Eine kopfüber eingesetzte Spiegelletter zwang dazu, den gesamten Rahmen wieder zu lösen."
+          },
+          {
+            "t": "Schwere Stapel aus Eichen- und Birkenholz kräftig hochwuchten und zügig bis auf die obersten Regale räumen",
+            "stat": "str",
+            "ok": "Unermüdliche Armkraft hob Hunderte schwere Holzplatten mühelos empor und räumte das Lager rasch frei.",
+            "ko": "Ein zu hoch aufgetürmter Plattenstapel ließ die Arme erlahmen und wäre fast auf den Steinboden gekracht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me24",
+      "m": "scene",
+      "title": "Veränderte Raumordnung aus der Erinnerung aufspüren: {a}",
+      "ladder": [
+        "Truhendeckel im leerstehenden Nebenzimmer des Nachbarn",
+        "Verlassenes Hinterzimmer einer Kaufmannsherberge am Markt",
+        "Unaufgeräumtes Studierzimmer nach Versetzung des Landrats",
+        "Dachkammer im Gartenhaus eines bestohlenen Kaufmanns",
+        "Geheimfach unter dem Altar einer abgebrannten Tempelhalle",
+        "Schubladenkasten unter den Dielen einer alten Poststation",
+        "Durchsuchte Bibliothek im Herrenhaus eines Machthabers",
+        "Schlafkammer eines fremden Geheimboten im Grenzgästehaus",
+        "Versiegelter Wandschrank im Ahnenschrein eines Verdiensthauses",
+        "Frisch geräumtes Königsschlafgemach nach Verlegung des Hofs"
+      ],
+      "scene": {
+        "setup": "{a} — Nach fremdem Besuch wurde alles täuschend sauber hergerichtet, sodass auf den ersten Blick nichts verändert scheint. Doch früher eingeprägte Wandschirmwinkel, Buchreihen und Schreibzeugplätze verraten jede Berührung.",
+        "opts": [
+          {
+            "t": "Erinnertes Raumbild über den jetzigen Anblick legen, um ein verkehrtes Buch und einen verschobenen Pinselbecher zu fassen",
+            "stat": "int",
+            "ok": "Zwei vertauschte Bände im dritten Fach wiesen direkt auf ein doppeltes Wandfach voller Geheimschriften.",
+            "ko": "Eine nur beim Abstauben verschobene Vase lenkte ab, während der geheime Dielenspalt unentdeckt blieb."
+          },
+          {
+            "t": "Nichts unbedacht zertreten und von der Türschwelle aus die Schrittlinie des Eindringlings rückwärts nachzeichnen",
+            "stat": "tac",
+            "ok": "Eine feine Aschespur an der Tischkante blieb unversehrt und lieferte einen unwiderlegbaren Sachbeweis.",
+            "ko": "Hastiges Eintreten mitten ins Zimmer trat eine blasse Erdspur am Boden unter den eigenen Sohlen glatt."
+          },
+          {
+            "t": "Dem verängstigten Stubenwächter sanft nur den verschobenen Leuchter nennen, damit er freiwillig auspackt",
+            "stat": "cha",
+            "ok": "Beeindruckt von scharfem Blick und gütigem Ton beschrieb der Diener ehrlich das Gesicht des Nachtbesuchers.",
+            "ko": "Scharfe Vorwürfe als vermeintlicher Komplize trieben den Diener in Tränen und brachen die Spur ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me25",
+      "m": "scene",
+      "title": "Landeszahlen der Acht Provinzen sofort nennen: {a}",
+      "ladder": [
+        "Haushalts- und Brunnenzahlen dreier Nachbargemeinden",
+        "Markttage und Wegstrecken zwölf örtlicher Märkte",
+        "Ackersteuerflächen und Stauseemengen aller Bezirksdörfer",
+        "Postpferdebestand und Läufersoll der Präfekturstationen",
+        "Gesamte Hilfskornvorräte der vierzig Kreise Chungcheongs",
+        "Wasserwegmeilen der einundsiebzig Speicherkreise Yeongnams",
+        "Mauermaße und Heeresvorräte der Grenzfesten in Gwanseo",
+        "Gesamtstärke von Flotte und Landheer im Verteidigungsrat",
+        "Grundsteueraufkommen dreihundertdreißig Kreise im Steueramt",
+        "Landesgesamtstatistik zu Haushalten, Steuerland und Wehrbauten"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten in einer dringenden Krisensitzung bleibt keine Zeit zum Öffnen des Archivs, während Schlag auf Schlag Zahlen verlangt werden. Werte aus Dutzenden Statistikbänden müssen fehlerfrei aus dem Kopf kommen.",
+        "opts": [
+          {
+            "t": "Aus dem schachbrettartig geordneten Gedächtnisregal nach Provinz und Kreis jede Zahl bis zur Einerstelle nennen",
+            "stat": "int",
+            "ok": "Als das Hauptbuch später hereingetragen wurde, stimmte jede Endziffer exakt überein und verblüffte den Saal.",
+            "ko": "Zehnerstellen aus Vorjahr und Vorvorjahr gerieten kurz durcheinander und sorgten für eine kleine Abweichung."
+          },
+          {
+            "t": "Über bloße Zahlen hinaus Zu- und Abnahmen gegenüber Nachbarkreisen mit klarer, kräftiger Stimme ergänzen",
+            "stat": "spe",
+            "ok": "Anschauliche Entwicklungslinien hinter den nackten Zahlen führten die Beratung rasch zum Beschluss.",
+            "ko": "Viel zu schnelles Herunterrattern der Ziffern ließ mitschreibende Beamte stolpern und mehrfach nachfragen."
+          },
+          {
+            "t": "Überschüsse und Engpässe der Kreise sofort im Kopf verrechnen, um den frachtgünstigsten Ausgleich vorzuschlagen",
+            "stat": "biz",
+            "ok": "Direkter Korntausch zweier Nachbarkreise ersetzte weite Transporte und sparte gewaltige Frachtkosten.",
+            "ko": "Reiner Buchabgleich übersah einen steilen Gebirgspass und erntete Klagen über mühsamen Transport vor Ort."
+          }
+        ]
+      }
+    }
+  ]
+}

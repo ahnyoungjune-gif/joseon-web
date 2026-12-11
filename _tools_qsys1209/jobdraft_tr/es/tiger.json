@@ -1,0 +1,808 @@
+{
+  "job": "tiger",
+  "name": "Cazador de tigres",
+  "chapters": [
+    "Ojeador novato de montaña",
+    "Aprendiz arcabucero de mecha",
+    "Rastreador de huellas de cresta",
+    "Centinela de empalizada serrana",
+    "Guardia antitigres de camino de posta",
+    "Tirador serrano de guarnición",
+    "Tirador jefe de expedición en cumbres",
+    "Subyugador provincial de grandes tigres",
+    "Capitán de vanguardia cazatigres real",
+    "Comandante por mandato real de Ocho Provincias"
+  ],
+  "templates": [
+    {
+      "id": "ti01",
+      "m": "scene",
+      "title": "Impermeabilizar y revisar {a}",
+      "ladder": [
+        "un mosquete ligero heredado y gastado",
+        "una carabina corta de práctica",
+        "un arcabuz de mecha de hierro forjado",
+        "un mosquete largo serrano con mira limada",
+        "un fusil de caza con culata de zelkova",
+        "un arcabuz lacado resistente a la lluvia",
+        "un fusil milpasos de élite del Arsenal Real",
+        "un mosquete antitigre con plata incrustada",
+        "un fusil a medida de comandante del Cuartel Real",
+        "un arcabuz maestro inscrito otorgado por el Rey"
+      ],
+      "scene": {
+        "setup": "Antes de entrar en un barranco brumoso, cada parte de {a} requiere revisión minuciosa. Si la humedad cala en la cazoleta, un fallo en el instante crítico pone la vida en juego.",
+        "opts": [
+          {
+            "t": "Envuelve la cazoleta en papel aceitado con cera de abeja y seca bien la mecha antes de atarla",
+            "stat": "cra",
+            "ok": "Incluso bajo llovizna brumosa la brasa sigue viva, lista para disparar al instante en cualquier momento.",
+            "ko": "Envolver el papel aceitado muy grueso endurece la tapa de la cazoleta y obliga a reajustarlo."
+          },
+          {
+            "t": "Lee las corrientes del valle y la humedad del aire para afinar la mezcla de pólvora de cebado",
+            "stat": "int",
+            "ok": "Una carga de cebado ideal prende al instante sin dudar ni en el aire húmedo de montaña.",
+            "ko": "Escatimar granos de cebado da una chispa débil y obliga a rellenar la cazoleta con cuidado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti02",
+      "m": "hunt",
+      "title": "Rastrear fieras al acecho por {a}",
+      "ladder": [
+        "la ladera de castaños de la aldea baja",
+        "la loma de hierba plateada de enfrente",
+        "la cresta de pinos tras la carbonera",
+        "un paso empinado de recolectores de hierbas",
+        "un desfiladero rocoso sobre las ruinas del templo",
+        "una cresta escarpada que cruzan buhoneros",
+        "un cañón brumoso bajo la torre de almenara",
+        "acantilados como biombos en el linde del condado",
+        "una meseta nevada en la sierra de Baekdu",
+        "cumbres prohibidas tras las tumbas reales"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti03",
+      "m": "scene",
+      "title": "Calcular el tamaño de una fiera al examinar {a}",
+      "ladder": [
+        "huellas someras impresas en el barro",
+        "pisadas estampadas en hojas con escarcha",
+        "zarpazos marcados en corteza de pino",
+        "rastros de paso en un banco de arena del arroyo",
+        "un pesado rastro entre lespedezas quebradas",
+        "marcas de salto raspadas sobre piedra musgosa",
+        "surcos de cinco dedos nítidos en nieve nocturna",
+        "tajos territoriales altos en un tronco milenario",
+        "enormes huellas que agrietan el hielo del río",
+        "un pedregal de ladera removido por el señor del monte"
+      ],
+      "scene": {
+        "setup": "Hincar una rodilla al borde del bosque pone los ojos a la altura de {a}. Leer la hondura y la separación del paso revela el peso y el rumbo de la presa como líneas en la palma.",
+        "opts": [
+          {
+            "t": "Compara la hondura y el equilibrio lateral para deducir con calma el peso y el estado de las patas",
+            "stat": "int",
+            "ok": "Detectar que un felino veterano protege la pata trasera izquierda fija el ritmo de caza y la emboscada.",
+            "ko": "Una piedra oculta bajo hojas secas altera la lectura de hondura y hace subestimar su tamaño real."
+          },
+          {
+            "t": "Capta el olor residual en la brisa y las briznas dobladas para ubicar hacia dónde se esconde",
+            "stat": "tac",
+            "ok": "Detectar rastros aún tibios rumbo a los riscos del norte da una ventaja decisiva.",
+            "ko": "Ráfagas remolineantes del barranco enredan la hierba en todo sentido y dificultan leer el rumbo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti04",
+      "m": "hunt",
+      "title": "Repeler ataques de tigre cerca de {a}",
+      "ladder": [
+        "una choza solitaria de adobe al pie del monte",
+        "una granja ribereña con portón de maleza",
+        "una cabaña de roza en un patatal",
+        "un establo de posta en lo alto del puerto",
+        "una posada de carretas al borde del mercado",
+        "un patio trasero de cocina de templo serrano",
+        "una cerca de corral en un rancho estatal",
+        "un patio de guardia nocturna en una posta",
+        "la entrada al granero de una fortaleza serrana",
+        "un muro exterior de cocina de palacio real"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "ti05",
+      "m": "scene",
+      "title": "Dirigir una línea de ojeadores junto a {a}",
+      "ladder": [
+        "cinco jóvenes aldeanos con gongs de bronce",
+        "un grupo de labradores de roza con antorchas",
+        "hombres robustos de posada con mazas de gong",
+        "una cuadrilla de leñadores con matracas",
+        "una milicia local armada con picas afiladas",
+        "aldeanos serranos curtidos en batidas conjuntas",
+        "un destacamento de guardias de la magistratura",
+        "infantes de guarnición que marchan al tambor",
+        "rastreadores de élite curtidos del sur",
+        "una disciplinada columna mixta de guardia real"
+      ],
+      "scene": {
+        "setup": "Al desplegar a {a} por ambos flancos de la cresta, todos aguardan la señal inicial. Si el miedo abre un solo hueco, una fiera furiosa cargará directo por ahí.",
+        "opts": [
+          {
+            "t": "Calma los nervios con una orden rotunda para mantener firme el espacio a ambos lados",
+            "stat": "cha",
+            "ok": "Las miradas vacilantes se afilan en toda la fila y el cerco se cierra sin un solo hueco.",
+            "ko": "Un rugido grave desde la maleza hace dudar a dos flanqueadores y obliga a correr para cerrar la brecha."
+          },
+          {
+            "t": "Escalona señales de ruido y antorchas entre zonas altas y bajas para encauzar su huida por un desfiladero",
+            "stat": "tac",
+            "ok": "Empujada por el resplandor y el bronce, la fiera entra directa al paso rocoso donde esperan los tiradores.",
+            "ko": "Los ecos del barranco activan antes el gong lejano y la presa escapa por una senda lateral."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti06",
+      "m": "hunt",
+      "title": "Tender una emboscada de caza por {a}",
+      "ladder": [
+        "un vado de piedras en un riachuelo",
+        "un sendero estrecho cubierto de enredaderas",
+        "una grieta ventosa entre rocas gemelas",
+        "un manantial donde abreva la caza salvaje",
+        "una loma de zelkovas sobre campos de alforfón",
+        "una cuesta de grava hacia el embarcadero",
+        "una curva de Daegwallyeong de correos a caballo",
+        "una senda lateral junto al paso de Joryeong",
+        "el desfiladero norte de vigía en Cheollyeong",
+        "las afueras del postigo oculto de Bukhansanseong"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti07",
+      "m": "scene",
+      "title": "Revisar {a} y clavar estacas de aviso con cuerda sagrada",
+      "ladder": [
+        "un cerco de lazo de lespedeza al pie de la senda",
+        "una trampa baja de troncos junto a una senda",
+        "una pesada trampa de piedra tras el establo",
+        "un foso cubierto de hojas fuera del camino",
+        "un cepo de cuerda única en la boca del barranco",
+        "una barricada de espinos apoyada bajo un risco",
+        "una jaula de doble celosía en un desvío del paso",
+        "un corral de troncos pesados junto a la almenara",
+        "una viga con púas de hierro fuera del fuerte",
+        "un cercado triple de captura en la linde prohibida"
+      ],
+      "scene": {
+        "setup": "Tras la lluvia y el viento, los puntales y cables en torno a {a} exigen un ajuste minucioso. Deben alzarse cerca estacas llamativas para que nadie que busque hierbas dé un paso en falso.",
+        "opts": [
+          {
+            "t": "Aprieta las cuñas flojas y tensa los nudos para que nada resbale ni salte por error",
+            "stat": "cra",
+            "ok": "La pesada viga superior encaja firme, lista para caer solo sobre una presa enorme.",
+            "ko": "La cuerda empapada cede y deja las palmas irritadas tras desatar y ceñir nudos dos veces."
+          },
+          {
+            "t": "Anuncia las zonas de riesgo en las salas comunales y puertas del mercado para despejar el paso",
+            "stat": "spe",
+            "ok": "Ancianos y niños memorizan qué cañadas evitar, aliviando el temor a accidentes imprevistos.",
+            "ko": "Un recolector descuidado se acerca igual y hace falta un silbato agudo para hacerlo volver."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti08",
+      "m": "hunt",
+      "title": "Patrullar sendas nocturnas por {a}",
+      "ladder": [
+        "la entrada a la loma trasera bajo luna creciente",
+        "callejuelas de muros de piedra sin luz en la aldea baja",
+        "el linde escarchado de un huerto de azufaifos",
+        "el bosque brumoso del río tras el embarcadero",
+        "un claro de olmos donde acampan salineros",
+        "el camino trasero de la posada del magistrado",
+        "una cresta costera sobre el puerto de barcazas",
+        "un tramo de posta recorrido por jinetes locales",
+        "un bosque exterior más allá del fuerte fronterizo",
+        "una cresta exterior que resguarda el campamento real"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "ti09",
+      "m": "scene",
+      "title": "Practicar señales de silbato de caña con {a}",
+      "ladder": [
+        "un cachorro amarillo de orejas erguidas",
+        "un ágil sabueso serrano atigrado",
+        "una perra rastreadora negra de fino olfato",
+        "un sabueso líder macho de ladrido grave",
+        "un Pungsan blanco corredor en la nieve",
+        "una pareja de hermanos sabuesos sincronizados",
+        "un veterano líder de jauría jabalinera",
+        "una jauría intrépida que no retrocede ante fieras",
+        "un grupo selecto de cinco perros de cumbres nevadas del norte",
+        "la mejor jauría del reino elegida para la caza real"
+      ],
+      "scene": {
+        "setup": "Sujetando la correa de {a}, el adiestramiento busca frenar y rodear la presa al son de un silbato de hueso. Atacar a ciegas trae heridas seguras, así que ladrar en círculo medido para inmovilizar sus patas es clave para sobrevivir.",
+        "opts": [
+          {
+            "t": "Acariciarles el cuello y darles tiras de venado seco hasta que obedezcan con una sola mirada",
+            "stat": "cha",
+            "ok": "A una seña de mano, todo el grupo se agacha y se dispersa como flechas en plena sintonía.",
+            "ko": "El olor a carne seca les roba toda atención y vuelve la práctica un festín de colas inquietas."
+          },
+          {
+            "t": "Repetir toques cortos y largos de silbato hasta que flanqueen y retrocedan por puro reflejo",
+            "stat": "tac",
+            "ok": "Incluso ocultos tras la maleza densa, bastó el silbato para cerrar cada vía de escape.",
+            "ko": "Una ráfaga apagó un toque corto y exigió un grito seco para frenar a un perro que se lanzó de más."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti10",
+      "m": "hunt",
+      "title": "Registrar guaridas de fieras en {a}",
+      "ladder": [
+        "un hueco en tierra cubierto de zarzas",
+        "las raíces alzadas de un árbol caído",
+        "una cueva rocosa baja llena de murciélagos",
+        "una grieta musgosa entre peñascos",
+        "una guarida en medialuna colgada de lianas",
+        "una caverna oscura tras una cascada",
+        "una galería derrumbada en una mina vacía",
+        "una gruta caliza de estalactitas entre nubes",
+        "una fisura helada en altas cumbres nevadas",
+        "la legendaria guarida del tigre rey en la gran cima"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "id": "ti11",
+      "m": "scene",
+      "title": "Ofrecer rito al espíritu de la montaña ante {a}",
+      "ladder": [
+        "el altar de piedras a la entrada de la aldea",
+        "un pequeño altar bajo un árbol antiguo de tres ramas",
+        "una roca de plegarias junto a un manantial claro",
+        "un árbol sagrado del paso con telas de cinco colores",
+        "una ermita iluminada con velas al pie del acantilado",
+        "un altar celeste en la alta cumbre entre nubes",
+        "un santuario oculto venerado por generaciones de cazadores",
+        "un célebre altar montañés venerado por el magistrado",
+        "el santuario superior de una de las Cinco Cumbres Sagradas",
+        "el altar estatal de montes y ríos por la paz"
+      ],
+      "scene": {
+        "setup": "Antes de adentrarse en las cumbres, el agua fría del manantial purifica cuerpo y mente mientras agua pura y pastel de arroz al vapor reposan sobre {a}. Jurar evitar la matanza cruel y aliviar solo el temor del pueblo une a todos los cazadores.",
+        "opts": [
+          {
+            "t": "Entonar la invocación en voz baja y reverente para frenar charlas vanas y fijar la ley del monte",
+            "stat": "spe",
+            "ok": "Hasta los jóvenes inquietos inclinan la cabeza jurando guardar la estricta disciplina.",
+            "ko": "Los labios entumecidos tropiezan con una frase clásica por el frío y rompen el recogimiento."
+          },
+          {
+            "t": "Observar el humo del incienso y las nubes para prever el clima en la cresta elegida",
+            "stat": "int",
+            "ok": "Detectar señales de chubasco del noroeste lleva a elegir de antemano una cresta de desvío.",
+            "ko": "El humo se arremolina sin patrón fijo y obliga a doblar los vigías en las cañadas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti12",
+      "m": "hunt",
+      "title": "Cerrar el cerco en la nieve por {a}",
+      "ladder": [
+        "surcos de cebada cubiertos de aguanieve",
+        "una loma de robles bajo la primera nieve",
+        "la orilla de un arroyo con hielo fino",
+        "un bosque de abedules hundido en nieve",
+        "un paso de pinos azotado por la ventisca",
+        "un sendero en el risco lleno de carámbanos",
+        "una cuenca alta cubierta de nieve",
+        "una cresta nevada de Taebaek de viento cortante",
+        "un mar boscoso helado en la meseta de Kaema",
+        "los bosques de nieves eternas del monte Baekdu"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti13",
+      "m": "scene",
+      "title": "Reforzar cercas contra tigres en {a}",
+      "ladder": [
+        "un patio aislado con techo de paja al pie del monte",
+        "una choza de cabrero en la ladera",
+        "un establo comunal con diez bueyes atados",
+        "una aldea serrana de veinte hogares de roza",
+        "una aldea de posta donde descansan mulas de buhoneros",
+        "una posada en lo alto del paso para cargadores de sal",
+        "un pastizal estatal de cría para monturas de guerra",
+        "una gran estación de posta para relevo de correos",
+        "una aldea granero extramuros bajo una fortaleza",
+        "un poblado de guardianes de la tumba real"
+      ],
+      "scene": {
+        "setup": "Recorrer el perímetro con los desvelados vecinos de {a} revela tramos débiles ante los rugidos nocturnos. Reparar esquinas frágiles y tender cordeles con cascabeles de bronce alerta a la guardia a tiempo para repeler ataques.",
+        "opts": [
+          {
+            "t": "Tejer espinos de naranjo silvestre sobre los muros y tender cuerdas con cascabeles de bronce",
+            "stat": "cra",
+            "ok": "Firme ante las ráfagas pero nítido al menor roce, queda listo un fiable cordel de alarma.",
+            "ko": "Tesar demasiado la cuerda hace sonar los cascabeles con la brisa hasta que se afloja bien."
+          },
+          {
+            "t": "Repartir con justicia leña y turnos entre hogares para cubrir los puestos de vigía",
+            "stat": "biz",
+            "ok": "Una lista sin quejas y leña apilada mantienen vivas las antorchas en torno a la cerca.",
+            "ko": "Las disputas por el turno de primera hora exigen paciente mediación para resolverse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti14",
+      "m": "hunt",
+      "title": "Ahuyentar fieras amenazantes de {a}",
+      "ladder": [
+        "un robledal con armazones de leñadores",
+        "una ladera donde las aldeanas recogen hierbas",
+        "el patio trasero de un horno de cerámica",
+        "un pinar rojo donde crecen setas",
+        "un refugio de corteza de buscadores de ginseng",
+        "un campamento maderero río arriba",
+        "una ferrería de fundición en la montaña",
+        "un secadero estatal de hierbas medicinales",
+        "un puesto forestal que custodia pinos reales",
+        "un recinto sagrado que protege un santuario real"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti15",
+      "m": "scene",
+      "title": "Práctica de tiro firme sobre {a}",
+      "ladder": [
+        "una loma cubierta de rocío tras el campo",
+        "un banco de grava fluvial batido por el viento",
+        "una pendiente empinada de arena granítica",
+        "una gran roca del valle cubierta de musgo",
+        "una cresta afilada barrida por vendavales",
+        "un puente oscilante de un solo tronco",
+        "una cornisa sombría vidriada de hielo fino",
+        "un claro a media ladera azotado por chubascos",
+        "la punta de un risco envuelto en nubes",
+        "un precipicio batido por ventiscas sobre el abismo"
+      ],
+      "scene": {
+        "setup": "Cuando la vida depende de un solo disparo de arcabuz, el suelo irregular no debe desviar el cañón. Plantando ambos pies con firmeza sobre {a}, se contiene el aliento apuntando a una piña lejana.",
+        "opts": [
+          {
+            "t": "Asentar el peso en caderas y muslos para mantener firmeza total frente al feroz retroceso",
+            "stat": "str",
+            "ok": "Ni tras el estruendo cede el cuerpo un ápice y atraviesa el centro exacto de la piña.",
+            "ko": "Un leve desliz desvía el retroceso a un hombro y la bala roza una rama junto al blanco."
+          },
+          {
+            "t": "Alinear alza y blanco a media exhalación y apretar el gatillo con suavidad",
+            "stat": "cra",
+            "ok": "Aliento y disparo se funden en un gesto y logran un impacto certero pese al viento.",
+            "ko": "Contener demasiado el aire nubla la vista al límite y deja escapar el instante ideal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti16",
+      "m": "hunt",
+      "title": "Abatir fieras dañinas como {a}",
+      "ladder": [
+        "un gato montés joven que ronda gallineros",
+        "un cuón hambriento que acecha corrales",
+        "un leopardo moteado que espanta cabras atadas",
+        "un tigre joven astuto que burla a los perros",
+        "un tigre tuerto de montaña que evita trampas",
+        "un tigre de gruesas rayas que corta caminos de carretas",
+        "un gran tigre veterano que burló a varios tiradores",
+        "un tigre gigante dorado que vaga por tres comarcas",
+        "un tigre espiritual de cejas blancas llamado Señor de Cumbres",
+        "el legendario tigre rey buscado en las ocho provincias"
+      ],
+      "n": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "ti17",
+      "m": "scene",
+      "title": "Resolver un tenso cara a cara en {a}",
+      "ladder": [
+        "un recodo estrecho en un bambusal con niebla",
+        "un barbecho crecido más alto que un hombre",
+        "la orilla opuesta de un rápido rugiente",
+        "sombras de abetos sin luz de luna",
+        "una cornisa estrecha al doblar una peña",
+        "un horno de carbón vacío que resguarda del aguacero",
+        "la cima nocturna de un paso con la antorcha apagada",
+        "una cañada nevada marcada por un alud",
+        "un sendero humeante al borde de un incendio",
+        "un bosque primigenio sin viento en silencio absoluto"
+      ],
+      "scene": {
+        "setup": "Antes de que la brasa toque la mecha lenta, unos fríos ojos dorados se clavan de frente en {a}. Dar la espalda provoca un salto inmediato, así que toca ocultar hasta el latido bajo un temple férreo.",
+        "opts": [
+          {
+            "t": "Clavar los pies en tierra, apuntar la lanza corta y quebrar su ánimo con mirada firme",
+            "stat": "str",
+            "ok": "Receloso del acero y la firmeza, el gran felino ruge bajo antes de retirarse al bosque.",
+            "ko": "Las pantorrillas se tensan y el sudor frío corre por la espalda, pero resistir evita la embestida."
+          },
+          {
+            "t": "Sostener la mirada mientras se retrocede a sotavento para ganar margen y avivar la brasa",
+            "stat": "tac",
+            "ok": "Cubrirse la espalda con una roca mientras se aviva la brasa convence a la fiera de esfumarse.",
+            "ko": "Una rama seca cruje bajo el talón y tensa a la bestia en un instante que hiela la sangre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti18",
+      "m": "hunt",
+      "title": "Batida conjunta por {a}",
+      "ladder": [
+        "colinas limítrofes entre dos aldeas",
+        "un paso de santuario donde convergen tres sendas",
+        "una vieja llanura de pastos cubierta de maleza",
+        "una confluencia que une cinco barrancos",
+        "una cresta del sur donde se reúnen tiradores locales",
+        "un bosque denso a caballo entre dos comarcas",
+        "una cuenca volcánica reforzada por tropas de guarnición",
+        "una sierra interior movilizada por cazadores provinciales",
+        "picos abruptos de Gyeonggi adonde entró la élite de los Cinco Mandos",
+        "cotos reales dirigidos por el Cuerpo Cazatigres del Campo Real"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "ti19",
+      "m": "scene",
+      "title": "Ajustar recompensas y cuotas por {a}",
+      "ladder": [
+        "un pequeño vale de socorro redactado por un escribano rural",
+        "tres piezas de algodón dispuestas por el escribano penal",
+        "cinco sacos de arroz del granero entregados por el guardián",
+        "una recompensa fronteriza disputada entre dos condados",
+        "un registro de pieles de tigre revisado por un oficial de campo",
+        "una bolsa de gratitud reunida por la hidalguía local",
+        "un acta de mérito superior asentada en la oficina provincial",
+        "veinte fardos de tela y plata enviados desde el cuartel general",
+        "un estipendio por caza de tigres pagado por el Ministerio Fiscal",
+        "un edicto real de ascenso y plata otorgados en la corte"
+      ],
+      "scene": {
+        "setup": "De vuelta de una dura expedición, toca cuadrar cuentas limpiamente por {a}. Las tretas de escribanos no deben mermar el mérito ganado, y cada camarada aterido merece su parte justa sin rencores.",
+        "opts": [
+          {
+            "t": "Citar artículo por artículo los tramos de recompensa del Código Estatal para impedir recortes indebidos",
+            "stat": "biz",
+            "ok": "Al ver tal dominio de las tasas legales, el escribano entrega sin rechistar la medida exacta de grano y tela.",
+            "ko": "Una pega por un sello emborronado obliga a dar otro viaje para conseguir un nuevo volante de testigo."
+          },
+          {
+            "t": "Añadir primero parte de la propia cuota a los exploradores y batidores que cubrieron los pasos más letales",
+            "stat": "cha",
+            "ok": "Conmovidos, los camaradas alzan sus cuencos y juran seguirte hasta cualquier cumbre en la próxima salida.",
+            "ko": "Ser tan espléndido deja en la propia bolsa lo justo para pólvora nueva, arrancando una mueca irónica."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti20",
+      "m": "hunt",
+      "title": "Explorar rutas de escolta ante {a}",
+      "ladder": [
+        "una fila de cargadores aldeanos rumbo al mercado",
+        "un cortejo con palanquín nupcial cruzando la sierra",
+        "un convoy de carretas de bueyes con grano fiscal",
+        "un grupo de letrados rumbo a Hanyang para los exámenes",
+        "una partida tributaria que porta fina tela de ramio",
+        "la comitiva de llegada de un nuevo magistrado",
+        "una caravana de carros con tela militar hacia la frontera",
+        "la columna de inspección de un gobernador provincial",
+        "un séquito de recepción para enviados extranjeros",
+        "una vanguardia real rumbo al palacio de Onyang"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti21",
+      "m": "scene",
+      "title": "Guiar a salvo montaña abajo a {a}",
+      "ladder": [
+        "un joven aldeano aferrado en lo alto de un pino",
+        "una madre e hija agazapadas en un saliente con raíces de campanilla",
+        "un anciano carbonero oculto en las vigas de una choza",
+        "un joven buscador de ginseng atrapado en una grieta",
+        "dos hermanos buhoneros subidos a un árbol sobre sus fardos",
+        "monjes novicios perdidos tiritando fuera del sendero",
+        "leñadores con el tobillo torcido atrincherados en una cueva",
+        "jinetes de posta dispersos entre la niebla de la cresta",
+        "agrimensores del condado atrapados por la nieve en la ladera",
+        "asistentes de un enviado varados al rodear un derrumbe"
+      ],
+      "scene": {
+        "setup": "Paralizada por el eco de los rugidos, gente varada como {a} no logra salir de su escondite. Como aún se siente a la fiera entre la maleza, toca ahuyentar el peligro primero y calmar los ánimos para bajar.",
+        "opts": [
+          {
+            "t": "Disparar una salva al cielo y dejar correr el humo de azufre viento abajo para que el merodeador se retire solo",
+            "stat": "tac",
+            "ok": "El estruendo y el humo acre hacen huir a la bestia tras una loma lejana, despejando el camino de vuelta.",
+            "ko": "Sobresaltados por el disparo, los atrapados gritan y cuesta frenéticas señas lograr que guarden silencio."
+          },
+          {
+            "t": "Hablar con voz firme y serena y repartir agua tibia de jengibre para desentumecer las piernas",
+            "stat": "spe",
+            "ok": "Vuelve el color a los rostros pálidos mientras todos se apoyan en bastones y bajan en fila ordenada.",
+            "ko": "Un viajero sin fuerzas por el pánico se desploma y toca turnarse para cargarlo a cuestas senda abajo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti22",
+      "m": "hunt",
+      "title": "Explorar las murallas exteriores de {a}",
+      "ladder": [
+        "los muros de tierra en ruinas de un viejo fuerte",
+        "un pequeño reducto de piedras apiladas",
+        "una fortaleza de piedra tras la sede del condado",
+        "la ciudadela de Doksan sobre el recodo del río",
+        "Sangdangsanseong, guardián del cruce sur",
+        "Geumjeongsanseong en lo alto de riscos escarpados",
+        "la alta Joryeongsanseong en el paso abrupto",
+        "Namhansanseong, escudo del acceso sur de la capital",
+        "Munsusanseong, defensa del estrecho de Ganghwa",
+        "la gran ciudadela de retaguardia que protege la corte real"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti23",
+      "m": "scene",
+      "title": "Preparar y refinar a mano {a}",
+      "ladder": [
+        "veinte pequeñas balas de plomo para prácticas de tiro",
+        "un puñado de postas gruesas para maleza cercana",
+        "balas selladas con cera de abeja para marchas bajo lluvia",
+        "balas de plomo esféricas que cortan el viento",
+        "balas con aleación de estaño para perforar piel gruesa",
+        "pólvora negra pesada con precisión para tiros largos",
+        "pólvora fina de cebado muy pura para invierno crudo",
+        "un cofre de cien cargas para campañas conjuntas",
+        "balas pesadas con núcleo de hierro para grandes tigres",
+        "munición real suprema para la revista de caza del rey"
+      ],
+      "scene": {
+        "setup": "Avivar las brasas en el brasero concentra toda la atención en preparar {a}. Hasta una mínima burbuja atrapada en el metal fundido desvía el vuelo y malogra un disparo fugaz.",
+        "opts": [
+          {
+            "t": "Mantener el molde de hierro a calor uniforme para fundir esferas lisas y sin rebabas",
+            "stat": "cra",
+            "ok": "Salen hileras de balas lisas como cuentas y con peso idéntico, como medidas en balanza.",
+            "ko": "Verter el primer cazo antes de templar bien el molde deja marcas ásperas y toca refundirlo todo."
+          },
+          {
+            "t": "Tamizar carbón de roble, salitre y azufre por seda fina para clavar la proporción de combustión",
+            "stat": "int",
+            "ok": "Poco humo y gran empuje se unen en una pólvora limpia que mantiene el tiro tenso a larga distancia.",
+            "ko": "Contener un estornudo a medio tamizado deja el rostro encendido, aunque logra salvar el polvo fino."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ti24",
+      "m": "hunt",
+      "title": "Cumplir el encargo de batida por {a}",
+      "ladder": [
+        "la súplica urgente de un alcalde contra una fiera nocturna",
+        "un aviso de caballeriza sobre un felino robacaballos",
+        "la petición del gremio herbal de despejar sendas de recolección",
+        "el ruego de un abad serrano para asegurar rutas de peregrinos",
+        "una orden de auxilio público fijada por el magistrado",
+        "el parte de un intendente para reabrir vías de posta",
+        "una orden de batida de guarnición del gobernador",
+        "el decreto de batida regional del comandante provincial",
+        "la orden de pacificación de ocho provincias del Consejo",
+        "un edicto real especial promulgado por el rey"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "ti25",
+      "m": "scene",
+      "title": "Transmitir saberes de sierra y rastros a {a}",
+      "ladder": [
+        "un muchacho serrano despeinado con su primer fusil",
+        "un novato inexperto llegado de la aldea vecina",
+        "dos jóvenes correos de posta algo apocados",
+        "un aprendiz avispado de la casa de cazadores",
+        "un tirador errante recién llegado de tierras lejanas",
+        "una escuadra de tiradores enviada por el condado",
+        "un oficial de pelotón que aprende a escalar riscos",
+        "reclutas de élite elegidos en las provincias del sur",
+        "aprobados militares rumbo a la prueba de Cazatigres Reales",
+        "futuros candidatos a capitán para batidas de ocho provincias"
+      ],
+      "scene": {
+        "setup": "Vigilar sierras abruptas jamás puede recaer en un solo cazador, así que cobra forma un mapa en arena ante {a}. Enseñar los collados de viento cambiante y el respeto por el orden serrano forja auténticos rastreadores.",
+        "opts": [
+          {
+            "t": "Entrelazar rutas de manantiales y pasos de tigre en relatos vivos de campo que se graban en la memoria",
+            "stat": "spe",
+            "ok": "Asintiendo, los aprendices pronto señalan por sí solos los pasos de viento traicionero y las rocas de emboscada.",
+            "ko": "Dejarse llevar por viejas hazañas retrasa hasta el final la vital lección sobre rutas de escape."
+          },
+          {
+            "t": "Condensar croquis de crestas y desfiladeros junto a señas manuales en un breve manual de bolsillo",
+            "stat": "int",
+            "ok": "Un manual de rutas cristalino garantiza que nadie pierda el rumbo ni siquiera en cumbres desconocidas.",
+            "ko": "Trazar demasiados barrancos menores superpone la tinta y obliga a pasar a limpio las crestas principales."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "job": "boxer",
+  "name": "Pugiliste",
+  "chapters": [
+    "Novice du poing de cour",
+    "Apprenti au poteau de paille",
+    "Lutteur de taekkyeon du marché",
+    "Prétendant de subak cantonal",
+    "Précepteur de poing d'académie",
+    "Expert en subak de la Capitale",
+    "Chef d'escouade de poing de garnison",
+    "Instructeur de poing de la Garde royale",
+    "Maître de subak du Bureau martial",
+    "Grand maître des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "bx01",
+      "m": "scene",
+      "title": "Maîtriser le pas en triangle sur {a}",
+      "ladder": [
+        "un carré d'argile rouge derrière la maison",
+        "un banc de gravier fin près du ruisseau",
+        "un coteau pentu jonché d'aiguilles de pin",
+        "la cour dallée de la salle du bourg",
+        "le plancher d'une auberge du bac",
+        "les dalles devant le beffroi du temple",
+        "la place d'armes de l'Institut martial",
+        "le chemin de ronde pavé de la forteresse",
+        "la cour d'exercice de la Garde royale",
+        "le parquet du grand hall de la Garde"
+      ],
+      "scene": {
+        "setup": "Sur {a}, tracer trois repères au sol fixe le pas en triangle sous les pieds. Des genoux souples font glisser le poids avec aisance pour résister à tout assaut soudain.",
+        "opts": [
+          {
+            "t": "Fléchir les genoux et sentir le sol sous toute la plante en gardant un rythme régulier",
+            "stat": "tac",
+            "ok": "Le pas en triangle coule comme l'eau, prêt à fuser ou esquiver dans toute direction.",
+            "ko": "Des foulées inégales font vaciller le buste à chaque changement de direction."
+          },
+          {
+            "t": "Gainer mollets et cuisses pour enchaîner cent allers-retours à vive allure",
+            "stat": "str",
+            "ok": "Un ancrage solide s'installe dans les jambes, gardant la posture stable même sur pivot sec.",
+            "ko": "Une crampe soudaine au mollet force à stopper, masser le muscle et reprendre son souffle."
+          },
+          {
+            "t": "Réciter en silence les vers du maître sur le pas tout en réglant l'angle des orteils",
+            "stat": "int",
+            "ok": "Saisir l'angle de pivot du talon permet au corps entier de virer léger en espace étroit.",
+            "ko": "Trop réfléchir emmêle les pieds jusqu'à manquer de trébucher sur son propre cou-de-pied."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx02",
+      "m": "scene",
+      "title": "Durcir les phalanges contre {a}",
+      "ladder": [
+        "un sac de chanvre bourré de balle de riz",
+        "un tonneau de bois gainé de paille d'orge",
+        "un poteau de chêne cerclé de corde de chanvre",
+        "un sac de coton tassé de sable de rivière",
+        "un sac de cuir empli de fin gravier",
+        "un pilier de bouleau tressé de ficelle",
+        "un double sac garni de sable ferreux",
+        "un tronc de zelkova gainé de cuir cru",
+        "un poteau de garnison en chêne blanc",
+        "un poteau secret de pin rouge à sept plis"
+      ],
+      "scene": {
+        "setup": "Debout devant {a} dans un coin de la cour, on aligne poignet et phalanges au cordeau. Relâcher les épaules pour claquer des coups secs par simple rotation de taille préserve les os.",
+        "opts": [
+          {
+            "t": "Concentrer l'élan des hanches et du dos en un point pour asséner de lourds directs",
+            "stat": "str",
+            "ok": "Dans un bruit sourd, l'onde perce jusqu'au cœur et trempe les phalanges comme de la fonte.",
+            "ko": "Frapper à la seule force du bras renvoie le choc dans un poignet endolori."
+          },
+          {
+            "t": "Ajuster l'axe du poignet pour que seuls l'index et le majeur frappent à plat",
+            "stat": "cra",
+            "ok": "Les coups portent au millimètre, enchaînant des impacts nets sans écorcher la peau.",
+            "ko": "Effleurer d'abord avec l'annulaire érafle le dos de la main à vif."
+          },
+          {
+            "t": "Accorder un cri bref d'expiration à l'instant exact où le poing touche",
+            "stat": "tac",
+            "ok": "Souffle et poing ne font plus qu'un, libérant d'infatigables séries rapides.",
+            "ko": "Le souffle manque trop tôt, vidant le poing de son claquement en fin de série."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx03",
+      "m": "scene",
+      "title": "Dévier la charge lancée par {a}",
+      "ladder": [
+        "un novice impatient des ruelles",
+        "un cadet têtu de la salle d'armes",
+        "un fort portefaix du relais marchand",
+        "un grand disciple d'une autre ville",
+        "un robuste passeur de l'embarcadère",
+        "un chef d'escouade fougueux du camp",
+        "un solide officier de la Maréchaussée",
+        "un pugiliste aguerri de la frontière nord",
+        "un guerrier d'avant-garde du Camp royal",
+        "un officier étranger escortant une ambassade"
+      ],
+      "scene": {
+        "setup": "Sur l'axe central, {a} fonce avec fougue et décoche un lourd direct. Plutôt que heurter force contre force, paume et avant-bras doivent dévier la trajectoire pour ouvrir une faille.",
+        "opts": [
+          {
+            "t": "Glisser d'un demi-pas de côté en effleurant le poignet du revers pour guider l'élan au large",
+            "stat": "tac",
+            "ok": "Emporté par son propre élan, l'assaillant fend le vide et expose grand son dos.",
+            "ko": "Esquiver un demi-temps trop tard laisse l'épaule frôler et ébranler l'équilibre."
+          },
+          {
+            "t": "Envelopper le coude externe paume ouverte et détourner la force par rotation des hanches",
+            "stat": "cra",
+            "ok": "Tel un saule cédant au vent, le coup glisse sans dommage sous les exclamations de la cour.",
+            "ko": "Raidir les doigts transforme la parade en choc sec qui laisse l'avant-bras tout endolori."
+          },
+          {
+            "t": "Lire tôt épaule et pointe de pied pour s'infiltrer sous la garde avant l'allonge du poing",
+            "stat": "int",
+            "ok": "Prendre l'espace intérieur avant que la force ne monte saisit l'assaillant qui recule.",
+            "ko": "Mordre à une feinte d'épaule détourne le regard d'un coup latéral qui fait reculer d'un pas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx04",
+      "m": "scene",
+      "title": "Joute amicale de taekkyeon à {a}",
+      "ladder": [
+        "une veillée de pleine lune au village",
+        "l'entrée du marché cantonal",
+        "une fête printanière au bord du Nam",
+        "la cour de Dano hors de Songdo",
+        "la lice d'automne du siège de Jeonju",
+        "la ronde de nuit du carrefour Beffroi",
+        "la fête de pleine lune d'Aeogae",
+        "une joute de Samjinnal à Mokmyeok",
+        "un tournoi provincial hors Porte Est",
+        "la lice royale devant le Souverain"
+      ],
+      "scene": {
+        "setup": "Les badauds forment un cercle serré à {a} tandis qu'un pas en triangle espiègle lance le duel. Une stricte courtoisie évite les blessures, tandis que balayages nets et poussées paume ouverte doivent désigner le vainqueur.",
+        "opts": [
+          {
+            "t": "Déployer de larges moulinets de bras pour attirer le regard vers le haut avant de faucher l'intérieur de la cheville",
+            "stat": "tac",
+            "ok": "Dupé par ces feintes joviales, l'adversaire perd pied en plein saut et retombe proprement assis.",
+            "ko": "Ouvrir le geste trop largement trahit l'intention et laisse l'adversaire bondir hors de portée."
+          },
+          {
+            "t": "Rehausser l'ardeur et la noblesse du cercle par un salut courtois et des gestes fluides",
+            "stat": "cha",
+            "ok": "Manières nettes et technique aérienne soulèvent bravos et éloges tout autour du cercle.",
+            "ko": "Parader laisse le revers à découvert pour une traction vive, s'achevant sur un salut penaud."
+          },
+          {
+            "t": "Observer calmement ses tics et transferts de poids puis pousser net le torse dès qu'un pied lève",
+            "stat": "int",
+            "ok": "Une légère poussée paume ouverte fait chanceler l'adversaire de trois pas pour une victoire nette.",
+            "ko": "Observer sans agir attire les huées du public, forçant une ruée précipitée vers l'intérieur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx05",
+      "m": "scene",
+      "title": "Panser ses phalanges endolories avec {a}",
+      "ladder": [
+        "un linge de coton tiède et salé",
+        "une bande de chanvre à l'armoise cuite",
+        "des feuilles broyées de houttuynia",
+        "un cataplasme tiède de lie de riz",
+        "une serviette chaude au cnidium",
+        "une compresse de carthame et d'angélique",
+        "un emplâtre d'achyranthe à la résine",
+        "une compresse d'herbes du Dispensaire",
+        "un onguent rebouteux du médecin royal",
+        "une poudre d'Infirmerie pour tendons"
+      ],
+      "scene": {
+        "setup": "Les frappes répétées laissent chaleur et raideur dans les articulations et le dos des mains. Appliquer {a} à juste chaleur dissipe les stases et apaise les tendons tendus.",
+        "opts": [
+          {
+            "t": "Presser du pouce les points vitaux de chaque phalange avant de bander pour que la chaleur pénètre",
+            "stat": "cra",
+            "ok": "La douleur nouée se dissipe nettement, laissant les doigts s'ouvrir et se fermer avec aisance.",
+            "ko": "Serrer le bandage à l'excès engourdit le bout des doigts jusqu'à devoir le desserrer."
+          },
+          {
+            "t": "Se rappeler les traités médicaux et superposer un linge sec avant que la chaleur ne retombe",
+            "stat": "int",
+            "ok": "Une douce chaleur pénètre jusqu'à l'os et fait visiblement dégonfler la main.",
+            "ko": "Mal juger la chaleur pose le cataplasme trop brûlant, rougissant la peau avant de le retirer."
+          },
+          {
+            "t": "Négocier avec un herboriste habituel un stock de choix assez large pour les condisciples",
+            "stat": "biz",
+            "ok": "Obtenir de généreux fagots à juste prix épargne les entorses à toute la salle d'armes.",
+            "ko": "Courir après les rabais livre des herbes éventées à l'odeur forte mais sans effet apaisant."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx06",
+      "m": "scene",
+      "title": "Maîtriser un malfrat armé dans {a}",
+      "ladder": [
+        "l'arrière-salle d'une taverne miteuse",
+        "une soierie derrière les étals du marché",
+        "le grenier d'une auberge du port",
+        "un couloir à treillis d'un prêteur sur gages",
+        "une alcôve d'apothicaire rue des Remèdes",
+        "la cabine d'un bateau de plaisance fluvial",
+        "l'arrière-salle d'un libraire des Six Ministères",
+        "le cabinet des comptes d'une maison marchande",
+        "une allée étroite des archives du comté",
+        "un couloir des dortoirs d'envoyés à Taepyeonggwan"
+      ],
+      "scene": {
+        "setup": "Acculé dans {a} où l'on pose à peine le pied, un voyou brandit une lame courte devant les témoins. Les murs bloquant les grands gestes, un pas court et un tranchant sec au poignet doivent conclure aussitôt.",
+        "opts": [
+          {
+            "t": "Se couvrir des piliers et meubles pour coller au corps et frapper du tranchant le poignet armé",
+            "stat": "tac",
+            "ok": "L'acier tinte sur le sol avant qu'une clé de bras vive ne plaque le bandit au tapis.",
+            "ko": "Heurter le coin d'une table du coude fait dévier le coup et déchire le bas de la manche."
+          },
+          {
+            "t": "Lâcher un coup d'un pouce explosif droit au plexus solaire pour lui couper le souffle",
+            "stat": "str",
+            "ok": "Porté sans élan, le coup sec effondre le fauteur de troubles sur le sol.",
+            "ko": "Coller d'un rien trop près amortit l'impact, exigeant deux poussées vives pour achever."
+          },
+          {
+            "t": "Fixer le regard du voyou d'un ordre grave pour laisser fuir d'abord les témoins effrayés",
+            "stat": "spe",
+            "ok": "Surpris, le fauteur de troubles hésite, laissant les badauds s'écarter sans mal et ouvrant une faille nette.",
+            "ko": "Effrayé par le cri, le voyou s'agite dans tous les sens et brise quelques marchandises voisines."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx07",
+      "m": "scene",
+      "title": "Tester la force explosive interne devant {a}",
+      "ladder": [
+        "un châssis de bois tendu de papier",
+        "une mèche de lampe à huile abritée",
+        "un rideau de chanvre sous l'avant-toit",
+        "une pile de trois feuilles de papier hanji",
+        "un bol en terre rempli d'eau claire",
+        "une clochette de cuivre au fil de soie",
+        "un store de bambou à cinq épaisseurs",
+        "un écran de fenêtre en papier huilé",
+        "une cible en double cuir de la salle d'armes",
+        "un paravent blanc d'épreuve de grand maître"
+      ],
+      "scene": {
+        "setup": "Stopper le poing à un empan devant {a} concentre le souffle au creux du bas-ventre. Faire bouger la cible par le seul vent du poing et une onde sèche, sans l'effleurer, prouve la vraie force explosive.",
+        "opts": [
+          {
+            "t": "Aligner la poussée du pied jusqu'aux phalanges via la taille et l'épaule pour la libérer d'un coup",
+            "stat": "cra",
+            "ok": "L'air claque sèchement et la cible tremble juste au centre, arrachant un hochement approbateur au maître.",
+            "ko": "Une raideur bloque l'épaule et disperse le souffle du coup, laissant la cible parfaitement immobile."
+          },
+          {
+            "t": "Emplir le bas-ventre d'une inspiration calme puis décocher le coup comme l'éclair en expirant",
+            "stat": "int",
+            "ok": "Souffle et puissance s'accordent sans faille, prouvant une force indéniable sans même effleurer.",
+            "ko": "Retenir son souffle trop longtemps rougit les joues et rend l'impulsion raide et saccadée."
+          },
+          {
+            "t": "Ancrer le bas du corps tel un roc et tendre chaque fibre pour projeter un vent violent",
+            "stat": "str",
+            "ok": "Une bourrasque nette jaillit droit devant et fait vibrer visiblement la cible.",
+            "ko": "Trop d'ardeur pousse les phalanges un peu trop loin et touche directement la surface."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx08",
+      "m": "scene",
+      "title": "Enseigner les bases d'autodéfense à {a}",
+      "ladder": [
+        "de timides jeunes ébouriffés du quartier",
+        "de jeunes écoliers du village sur le retour",
+        "un apprenti herboriste en course nocturne",
+        "un jeune frère et sa sœur suivant des colporteurs",
+        "un garçon d'écurie de relais aux auges",
+        "des commis livreurs du marché au poisson sec",
+        "des enfants de la capitale livrant des romans",
+        "un jeune page servant une maison noble",
+        "une classe de garçons nouvellement inscrits",
+        "de jeunes parents royaux de l'école du clan"
+      ],
+      "scene": {
+        "setup": "Rassembler {a} permet d'enseigner l'autodéfense pour les chemins peu sûrs et les ruelles sombres. Leurs corps étant encore frêles, se dégager d'une prise pour appeler à l'aide prime sur les coups.",
+        "opts": [
+          {
+            "t": "S'agenouiller à hauteur d'yeux avec bienveillance pour montrer comment se dégager vers le pouce",
+            "stat": "cha",
+            "ok": "Les visages tendus s'éclairent vite tandis que chaque duo répète avec soin la torsion du poignet.",
+            "ko": "Une ambiance trop douce change l'exercice en chahut, exigeant bien des efforts pour ramener l'ordre."
+          },
+          {
+            "t": "Associer des cadences rythmées faciles à retenir à trois esquives avec parade et pas en arrière",
+            "stat": "spe",
+            "ok": "Scander à voix haute en bougeant habitue mains et pieds à réagir d'instinct face au danger.",
+            "ko": "Des formules trop longues font bredouiller les lèvres et désaccordent mains et pieds."
+          },
+          {
+            "t": "Ajuster un par un la garde du coude selon la petite taille et la portée de chaque élève",
+            "stat": "cra",
+            "ok": "Même les plus frêles adoptent une garde compacte et solide protégeant nettement les points vitaux.",
+            "ko": "Corriger les postures une à une laisse l'ennui gagner le rang du fond."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx09",
+      "m": "scene",
+      "title": "Rectifier la posture décalée dans {a}",
+      "ladder": [
+        "l'allonge avant du Cheval-Sondeur",
+        "la parade oblique du Coude-Déviant",
+        "l'appui sur un pied de la Jambe-Leurre",
+        "le contre intérieur du Coude-Fluide",
+        "la double garde des Sept-Étoiles",
+        "la rotation du buste du Dragon-Inversé",
+        "l'affût rasant du Tigre-Tapi",
+        "la percée en faille de la Frappe-Basse",
+        "la clé en retour du Coude-Enroulé",
+        "la garde frontale des Quatre-Centres"
+      ],
+      "scene": {
+        "setup": "En pratiquant {a} d'après le manuel classique, la hauteur des doigts et l'angle du pied arrière dévient subtilement. Comparer gravures et gloses restitue son sens originel au combat.",
+        "opts": [
+          {
+            "t": "Décrypter chaque mot de la formule du manuel pour voir comment attaque et garde s'engrènent",
+            "stat": "int",
+            "ok": "Une fois saisi le sens caché sous la forme, les enchaînements se lient avec la promptitude de l'éclair.",
+            "ko": "S'obstiner sur les seules gloses écrites rend les mouvements raides et hésitants."
+          },
+          {
+            "t": "Face à une jarre d'eau immobile comme un miroir, polir épaules et flexions des centaines de fois",
+            "stat": "cra",
+            "ok": "Un alignement exemplaire s'ancre dans les muscles, sans laisser aucune ouverture sous nul angle.",
+            "ko": "Polir la seule apparence vide le poing de son impact lourd et sec."
+          },
+          {
+            "t": "Tester les échanges à deux pour ajuster portée et angle aux exigences du combat réel",
+            "stat": "tac",
+            "ok": "Sous la pression réelle, un pas d'abord gauche devient un appui redoutable de contre-attaque.",
+            "ko": "L'assaut s'échauffe tant que l'étude du traité cède la place au combat libre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx10",
+      "m": "scene",
+      "title": "Faire chuter {a} en fauchant son pied d'appui",
+      "ladder": [
+        "un bagarreur vif-argent du quartier",
+        "un acrobate agile du champ de foire",
+        "un combattant errant venu de loin",
+        "un champion invaincu du subak cantonal",
+        "un virtuose des déplacements sur sable",
+        "un jeune prodige du taekkyeon de la capitale",
+        "un éclaireur leste du Commandement militaire",
+        "un tirailleur agile de la Garde royale",
+        "un instructeur martial invité de Hwaseong",
+        "le dernier rival du tournoi des huit provinces"
+      ],
+      "scene": {
+        "setup": "En affrontant {a} au jeu de jambes vif, frapper trop vite ne fend que le vide. Guetter l'instant où tout le poids pèse sur une jambe permet de crocheter la cheville pour lui couper net son appui.",
+        "opts": [
+          {
+            "t": "Feinter en haut pour fixer le regard, puis crocheter du cou-de-pied la cheville avant",
+            "stat": "tac",
+            "ok": "En parant vers le haut, l'adversaire perd son appui net et s'étale dans le sable.",
+            "ko": "La feinte haute trop timide ne trompe personne, et les orteils n'effleurent qu'un saut en arrière."
+          },
+          {
+            "t": "Affiner le toucher des orteils pour dévier le talon rival juste avant qu'il ne touche terre",
+            "stat": "cra",
+            "ok": "Sans effort apparent, l'appui dérobé fait s'effondrer l'adversaire sur un genou.",
+            "ko": "Un pas un peu trop tôt entrechoque les tibias, arrachant une grimace aux deux lutteurs."
+          },
+          {
+            "t": "Compter la cadence des foulées et placer le pied en embuscade sur le trajet du troisième pas",
+            "stat": "int",
+            "ok": "Pris au piège tendu sous son propre pas, l'adversaire sursaute et perd l'équilibre.",
+            "ko": "Une ruée à contretemps brouille le rythme et repousse les appuis en arrière."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx11",
+      "m": "scene",
+      "title": "Éviter {a} les yeux bandés",
+      "ladder": [
+        "cinq pommes de pin lancées",
+        "une balle de paille tressée",
+        "des sachets remplis de haricots",
+        "des pointes de bambou matelassées",
+        "des boules de coton lancées de partout",
+        "des estocs de sabre en bois décalés",
+        "de lourds nœuds de corde en chanvre",
+        "deux maillets rembourrés des deux côtés",
+        "des volées rapides de baguettes en rotin",
+        "de longs coups de bâton hors champ"
+      ],
+      "scene": {
+        "setup": "Les yeux bandés d'étoffe noire, l'immobilité guette {a} surgissant soudain de toutes parts. Seuls le sifflement de l'air fendu et le glissement des pas doivent guider chaque esquive du buste et du cou.",
+        "opts": [
+          {
+            "t": "Taire tout souffle et esquiver de la tête au seul frôlement de l'air sur l'oreille et la joue",
+            "stat": "int",
+            "ok": "Comme si un œil invisible s'ouvrait, les projectiles sifflants frôlent l'oreille l'un après l'autre sans toucher.",
+            "ko": "Les nerfs à vif sursautent au bruit d'une feuille sèche et déclenchent une esquive inutile."
+          },
+          {
+            "t": "Garder taille et genoux souples pour pivoter avec un demi-temps d'avance, quel que soit l'angle",
+            "stat": "tac",
+            "ok": "Seul l'ourlet de la manche frémit tandis que la rafale fend le vide sans nuire.",
+            "ko": "La première esquive réussit, mais se redresser expose aussitôt au second coup."
+          },
+          {
+            "t": "Lire les moindres vibrations du sol sous les pieds nus pour devancer l'élan adverse",
+            "stat": "cra",
+            "ok": "Repérer la direction avant le lancer décale déjà les appuis dans un angle mort.",
+            "ko": "Plusieurs pas en cercle brouillent les secousses du sol et font esquiver du mauvais côté."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx12",
+      "m": "scene",
+      "title": "Libérer d'une torsion le poignet saisi par {a}",
+      "ladder": [
+        "un compagnon d'armes joueur",
+        "un ivrogne d'auberge agrippant la manche",
+        "un aide-forgeron aux bras épais",
+        "un voyou querelleur du marché",
+        "une brute du port serrant à deux mains",
+        "un garde judiciaire à la poigne de corde",
+        "un expert en clés d'une école rivale",
+        "un soldat ganté de cuir de la garnison",
+        "deux colosses bloquant chaque poignet",
+        "un vieux grand maître expert en prises"
+      ],
+      "scene": {
+        "setup": "Pris comme dans des tenailles de fer par {a}, tirer droit en arrière ne sert à rien. Pivoter depuis le coude vers la jointure faible entre le pouce et les doigts ouvre grand l'étau.",
+        "opts": [
+          {
+            "t": "Écarter les doigts tendus pour guider la force et relever le coude en levier vers l'ouverture du pouce",
+            "stat": "cra",
+            "ok": "Même la plus rude tenaille s'ouvre sans heurt, laissant le poignet filer tel un poisson vif.",
+            "ko": "Un angle raté pousse contre les quatre doigts serrés et empêche de se dégager net."
+          },
+          {
+            "t": "Feindre de reculer avant d'avancer d'un demi-pas pour inverser la clé dès que l'épaule monte",
+            "stat": "tac",
+            "ok": "En résistant au retrait, l'agresseur bascule et se retrouve pris dans une contre-clé impuissante.",
+            "ko": "Entrer trop lentement laisse l'autre main venir saisir le col."
+          },
+          {
+            "t": "Détendre la prise d'un sourire calme et d'un bon mot avant de libérer le poignet en un éclair",
+            "stat": "cha",
+            "ok": "Une fraction d'hésitation relâche assez la prise pour s'échapper avec un sourire serein.",
+            "ko": "Insensible à la raillerie, l'étreinte redouble de force et marque le poignet de traces rouges."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx13",
+      "m": "scene",
+      "title": "Compiler schémas et stances dans {a}",
+      "ladder": [
+        "un feuillet d'initiation aux postures",
+        "un livret de pas sur trois temps",
+        "une ébauche d'introduction aux trois gardes",
+        "un carnet de douze coups enchaînés",
+        "un manuel secret de déviation des prises",
+        "un rouleau interne de souffle et d'élan",
+        "un recueil illustré de désarmement et saisie",
+        "un recueil des trente-six passes de Subak",
+        "un manuel de pugilat réglementaire de garnison",
+        "un grand recueil royal de boxe orthodoxe"
+      ],
+      "scene": {
+        "setup": "Afin que les arts à mains nues durement acquis ne tombent pas dans l'oubli, vous entreprenez de rédiger {a}. L'ordre des gestes, l'orientation des pas et le rythme du souffle doivent apparaître clairement pour que les disciples les saisissent d'un coup d'œil.",
+        "opts": [
+          {
+            "t": "Distinguer les pas gauches et droits par des traits pleins et pointillés tout en traçant la course des poings à l'encre fine",
+            "stat": "cra",
+            "ok": "Des planches vives et précises permettent aux lecteurs d'enchaîner les pas vers des techniques fluides.",
+            "ko": "Les traits d'encre qui se chevauchent dans les pivots serrés brouillent les marques des pieds gauche et droit."
+          },
+          {
+            "t": "Alléger le style classique rigide en chants populaires rythmés à quatre temps faciles à réciter",
+            "stat": "int",
+            "ok": "Même les novices sachant à peine lire scandent les vers à voix haute et assimilent les bases sans effort.",
+            "ko": "Imposer un compte strict de syllabes supprime de précieux rappels sur la tension musculaire."
+          },
+          {
+            "t": "Trouver du papier de mûrier robuste et des graveurs sur bois habiles pour imprimer des exemplaires reliés durables",
+            "stat": "biz",
+            "ok": "Une gestion économe produit des éditions solides, capables de résister aux consultations répétées dans les salles.",
+            "ko": "Rogner sur l'épaisseur du papier laisse l'encre noire baver au verso, obligeant à tout récrire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx14",
+      "m": "scene",
+      "title": "Repousser des fauteurs de troubles tout en préservant {a}",
+      "ladder": [
+        "une jarre d'eau puisée à ras bord",
+        "un flacon de porcelaine plein de décoction",
+        "un bloc de tofu tendre posé sur un plateau",
+        "une coupelle de lampe remplie d'huile à ras bord",
+        "un bol en porcelaine blanche tout juste cuit",
+        "un coffret pour rouleau calligraphié fraîchement monté",
+        "un brûle-encens rituel en céladon",
+        "une aiguière en cristal destinée à un banquet",
+        "un album de calligraphie royale pour le Gyujanggak",
+        "un coffret en jade blanc rempli de ginseng royal"
+      ],
+      "scene": {
+        "setup": "En portant prudemment {a} d'une main dans la ruelle, vous tombez nez à nez avec des voyous prêts à frapper. Pas un seul heurt ne doit secouer votre précieux chargement tandis que vos membres libres repoussent seuls les assaillants.",
+        "opts": [
+          {
+            "t": "Caler la main porteuse à niveau contre la hanche et dévier les coups uniquement du coude et de l'épaule opposés",
+            "stat": "cra",
+            "ok": "Sans rien renverser ni ébranler, vous écartez net trois assauts successifs.",
+            "ko": "Le choc de la parade traverse vos épaules et fait dangereusement trembler le fardeau."
+          },
+          {
+            "t": "Contourner les angles morts d'un pas glissé bien horizontal tout en contenant les genoux de coups de pied secs",
+            "stat": "tac",
+            "ok": "En glissant de niveau comme sur une rivière gelée, vous tenez chaque bagarreur à bonne distance.",
+            "ko": "Un recul précipité accroche un caillou du talon, vous forçant à serrer l'objet contre votre torse."
+          },
+          {
+            "t": "Avertir sèchement de la grande valeur de l'objet et des suites encourues pour figer les mains téméraires",
+            "stat": "spe",
+            "ok": "Votre aplomb glacial et cet avertissement clair font hésiter les brutes, qui cèdent le passage.",
+            "ko": "Parler de face laisse un complice tenter une prise par derrière, exigeant une esquive brusque du buste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx15",
+      "m": "scene",
+      "title": "Exercer les poings à l'aube dans le froid mordant : {a}",
+      "ladder": [
+        "un puits de cour bordé de glace fine",
+        "un sentier de bambous blanchi de givre",
+        "un banc de sable glacé par la brise fluviale",
+        "un pavillon montagnard poudré de flocons",
+        "un chemin de rempart garni de glaçons",
+        "un bassin de cascade gelé au cœur des monts",
+        "une terrasse de fanal sur une crête battue des vents",
+        "un poste de la frontière nord sous le blizzard",
+        "une nappe de rivière gelée en plein cœur d'hiver",
+        "une terrasse d'autel céleste sur un pic enneigé"
+      ],
+      "scene": {
+        "setup": "L'haleine blanche gèle aussitôt avec pour cadre {a}, alors que vous serrez votre veste dès le premier chant du coq. Poings raidis et jointures glacées doivent se réchauffer peu à peu de l'intérieur pour que le gel n'émousse jamais votre vitesse de frappe.",
+        "opts": [
+          {
+            "t": "Éveiller d'abord la chaleur interne par un souffle lent et de souples cercles des bras avant d'accélérer les formes",
+            "stat": "int",
+            "ok": "La chaleur qui monte du bas-ventre gagne chaque bout des doigts jusqu'à faire perler une sueur chaude dans le dos.",
+            "ko": "Lancer un coup de pied haut avant le dégel des jointures tire douloureusement sur l'ischio-jambier."
+          },
+          {
+            "t": "Ignorer l'air glacial et enchaîner sans relâche cent passes liées pour briser le froid de front",
+            "stat": "str",
+            "ok": "Cris farouches et poings sifflants font monter une vapeur blanche de vos épaules brûlantes comme un brasero.",
+            "ko": "Avaler le vent glacé trop vite brûle la poitrine de froid et déclenche des quintes de toux."
+          },
+          {
+            "t": "Agripper le givre lisse et la glace fine des orteils recourbés pour affûter un équilibre d'une précision extrême",
+            "stat": "tac",
+            "ok": "Affiner vos appuis sur un sol traître rend désormais votre assise stable même sur une surface verglacée.",
+            "ko": "Un pivot glisse sous le talon, vous forçant à étendre les bras pour rattraper votre équilibre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx16",
+      "m": "scene",
+      "title": "Se faufiler sans rien effleurer à travers {a}",
+      "ladder": [
+        "une ruelle encombrée de cordes à linge",
+        "une forêt de mâts de tentes de marché",
+        "un bosquet mouvant de bambous géants",
+        "une cour de poteaux en bois garnis de clochettes",
+        "une allée d'entrepôt étroite chargée de ballots",
+        "un labyrinthe de ficelles enduites d'encre noire",
+        "une charpente oscillante munie de pendules",
+        "une palissade de camp hérissée de hampes de piques",
+        "un cadre pivotant à mannequin muni de fausses lames",
+        "un réseau de pieux fleur de prunier à neuf coudes"
+      ],
+      "scene": {
+        "setup": "Posté devant {a} aux passages larges d'une seule épaule, pas même un ourlet ne doit frôler d'obstacle avant d'atteindre l'autre bout. Effacer les épaules et vriller les hanches décident de la survie d'un pugiliste.",
+        "opts": [
+          {
+            "t": "Effacer les épaules de biais et glisser tel un poisson nageant à travers chaque passage étroit",
+            "stat": "tac",
+            "ok": "Atteindre l'autre bout en un éclair sans faire tinter une seule clochette laisse les témoins sans voix.",
+            "ko": "Un poignet de manche s'accroche légèrement au dernier coude, trahissant un léger balancement."
+          },
+          {
+            "t": "Repérer d'avance la disposition et les brèches mobiles sur cinq pas avant même de s'élancer",
+            "stat": "int",
+            "ok": "Éviter les impasses étroites pour choisir les voies les plus larges permet de sortir d'un trait.",
+            "ko": "Un changement de rythme des pendules brouille votre trajet à mi-parcours et vous fige maladroitement."
+          },
+          {
+            "t": "Bondir et atterrir uniquement sur la pointe des pieds pour étouffer tout bruit et toute vibration",
+            "stat": "cra",
+            "ok": "Des bonds légers comme une plume franchissent tout le dédale d'obstacles sans laisser de trace.",
+            "ko": "Une tension à la cheville à l'atterrissage fait fléchir un genou contre un poteau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx17",
+      "m": "scene",
+      "title": "Maîtriser discrètement {a} par points de pression",
+      "ladder": [
+        "un bagarreur de village ivre",
+        "un joueur qui fait un scandale dans une taverne",
+        "un plaignant indigné qui hurle ses griefs",
+        "un jeune étranger cherchant querelle un jour de fête",
+        "un parent surexcité devant la prison du comté",
+        "un désœuvré éméché s'invitant à un banquet",
+        "un candidat militaire querelleur hors du champ d'examen",
+        "un roturier frappant le gong devant un cortège",
+        "une recrue surexcitée en plein exercice",
+        "un rejeton d'alliance royale se chamaillant à la cour"
+      ],
+      "scene": {
+        "setup": "Les esprits s'échauffent face à {a}, dont les bras s'agitent à l'aveugle au risque de semer le chaos. Briser un os ou faire couler le sang attirerait de graves ennuis : une pression précise du pouce sur les points du poignet et de l'épaule doit couper la force des bras sans blesser.",
+        "opts": [
+          {
+            "t": "Presser nettement du bout des doigts le point du pouls interne au poignet et celui d'engourdissement sous l'aisselle pour couper la force du bras",
+            "stat": "cra",
+            "ok": "Les bras deviennent aussitôt fourmillants et mous, et l'agitateur stupéfait s'assoit sans bruit sur un banc.",
+            "ko": "Les vêtements matelassés dévient légèrement vos doigts, vous obligeant à reprendre la saisie et l'immobilisation."
+          },
+          {
+            "t": "Se glisser dans la garde pour replier doucement les deux bras dans le dos tout en parlant d'une voix calme",
+            "stat": "cha",
+            "ok": "Sentant l'absence de toute hostilité, l'individu calme son souffle et cesse de lui-même le tapage.",
+            "ko": "Les mots apaisants passent pour des reproches, vous forçant à maintenir une prise en sueur face aux soubresauts."
+          },
+          {
+            "t": "Écarter fermement les badauds et mener l'emporté à l'écart pour ménager son orgueil en public",
+            "stat": "spe",
+            "ok": "Une fois la foule dispersée, l'honneur sauf apaise la colère et ouvre la voie à une explication franche.",
+            "ko": "De nouveaux badauds s'amassent en murmurant, attisant encore davantage un orgueil obstiné."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx18",
+      "m": "scene",
+      "title": "Enchaîner des coups rapides des deux poings contre {a}",
+      "ladder": [
+        "deux balles de paille suspendues sous l'avant-toit",
+        "des sacs de sable en toile à hauteurs décalées",
+        "trois calebasses séchées enfilées sur une corde",
+        "une bande de soie cramoisie flottant au vent",
+        "des cibles en cuir sur un cadre à quatre montants",
+        "des tampons de coton au bout de tiges de bambou souples",
+        "une palette rotative en bois à quatre pales",
+        "un cadre-cible garni de clochettes en bronze",
+        "les paumes ouvertes d'un mannequin en bois à six bras",
+        "une roue rotative en rotin à huit angles"
+      ],
+      "scene": {
+        "setup": "Affronter {a} en plein rebond met à l'épreuve vos enchaînements, où main gauche et main droite doivent s'égaler en vitesse et en poids. Ne privilégier aucun côté achève une grêle de poings sans faille.",
+        "opts": [
+          {
+            "t": "Tirer parti du recul du poing droit pour projeter le gauche sur un rythme ininterrompu",
+            "stat": "tac",
+            "ok": "Vos deux poings frappent comme quatre sans répit, ne laissant à la cible aucun moyen de dévier.",
+            "ko": "Un rebond vient heurter à contretemps votre poing tendu, brisant le rythme à mi-parcours."
+          },
+          {
+            "t": "Affiner volontairement la course du poing gauche et la tenue du poignet pour gommer tout retard du côté faible",
+            "stat": "cra",
+            "ok": "Le son des impacts résonne à l'identique à gauche et à droite, preuve d'une force égale des deux poings.",
+            "ko": "À force de vous concentrer sur la main gauche, votre garde droite baisse et découvre le torse."
+          },
+          {
+            "t": "Maintenir une cadence foudroyante sans faiblir même lorsque épaules et dorsaux brûlent",
+            "stat": "str",
+            "ok": "Dépasser l'essoufflement libère des rafales fulgurantes portées par le pur réflexe.",
+            "ko": "La lourdeur des bras alourdit vos coups vers la fin, faisant baisser la hauteur des poings."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx19",
+      "m": "scene",
+      "title": "Jouter sans arme avec {a} en visite",
+      "ladder": [
+        "un as du Taekkyeon d'une ville voisine",
+        "un expert itinérant en Subak du Yeongnam",
+        "un moine guerrier descendu d'un temple alpin",
+        "un pugiliste aguerri de la frontière du Pyeongan",
+        "un guerrier venu par mer de l'île de Tamna",
+        "un instructeur de garde de caravane de Songdo",
+        "un vieil ermite pugiliste des cimes du Gangwon",
+        "un maître d'armes d'une mission vers le Liaodong",
+        "un maître à mains nues de la suite d'un envoyé des Ryukyu",
+        "un célèbre maître de Taekkyeon du Sud"
+      ],
+      "scene": {
+        "setup": "Attiré de loin par votre renom, {a} arrive et échange un salut courtois au centre de la cour avant de prendre sa garde. Il faut vite déchiffrer les cadences insolites et les ruses d'une lignée lointaine pour démontrer la maîtrise de votre école orthodoxe.",
+        "opts": [
+          {
+            "t": "Céder un demi-pas sur les trois premières passes pour sonder ses réflexes et son rythme de souffle",
+            "stat": "int",
+            "ok": "Percer à jour ses rafales à contretemps ouvre un contre net qui fait basculer le combat.",
+            "ko": "Votre prudence vous fait acculer par des enchaînements inédits avant de parvenir à vous dégager."
+          },
+          {
+            "t": "Opposer à ses feintes peu orthodoxes des pas triangulaires classiques et des directs nets",
+            "stat": "tac",
+            "ok": "Des bases inébranlables maîtrisent net les feintes tape-à-l'œil, gagnant une poignée de mains admirative.",
+            "ko": "Un tranchant de main courbé inhabituel passe la garde une fois, laissant une trace poussiéreuse sur le col."
+          },
+          {
+            "t": "Servir thé et douceurs ensuite pour échanger franchement les secrets d'école et lier une amitié durable",
+            "stat": "cha",
+            "ok": "De profonds échanges martiaux livrent de rares conseils d'autres écoles et un allié fidèle du monde martial.",
+            "ko": "Négliger sa fierté blessée après la défaite rend les saluts d'adieu un peu raides et gênés."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx20",
+      "m": "scene",
+      "title": "Endurcir ses doigts en plongeant le tranchant dans {a}",
+      "ladder": [
+        "un baquet en bois plein de cosses de sarrasin",
+        "une jarre de grès pleine d'orge brute",
+        "un large pot de haricots mungo grillés",
+        "une bassine de terre pleine de gros sable",
+        "une cuve mêlant haricots rouges et galets",
+        "un chaudron de fonte plein de gros sel tiède",
+        "un tonneau de chêne plein de galets de rivière",
+        "un pot de sable noir mêlé de billes de fer",
+        "un baquet de sable ferreux chaud aux herbes",
+        "une grande cuve aux cinq grains et sable ferreux"
+      ],
+      "scene": {
+        "setup": "En position du cavalier devant {a}, quatre doigts alignés plongent à la verticale comme une lame. Bout des doigts et tranchant de la paume doivent durcir tel un épieu de bambou pour percer les jointures d'armure.",
+        "opts": [
+          {
+            "t": "Aligner les quatre doigts à niveau et plonger droit pour que les ongles ne plient pas",
+            "stat": "cra",
+            "ok": "Les doigts fendent net comme une pointe de flèche jusqu'au pli du poignet.",
+            "ko": "Le majeur un peu courbé plie à l'impact et lance une vive brûlure sous l'ongle."
+          },
+          {
+            "t": "Endurer la brûlure de la paume pour enchaîner cinq cents plongées à gauche et à droite",
+            "stat": "str",
+            "ok": "Surmonter la chaleur abrasive forme une corne lisse et dure sur le tranchant des deux mains.",
+            "ko": "À force d'enfoncer trop vite, la peau entre les doigts s'écorche et impose du repos."
+          },
+          {
+            "t": "Expirer sec à chaque plongée et serrer une poignée au retrait pour forger aussi la poigne",
+            "stat": "int",
+            "ok": "Main-lance perçante et poigne d'acier se renforcent ensemble pour un double progrès.",
+            "ko": "Diviser l'attention sur deux gestes fatigue le poignet et casse net la cadence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx21",
+      "m": "scene",
+      "title": "Exécuter la boxe orthodoxe à {a}",
+      "ladder": [
+        "une séance printanière d'école rurale",
+        "une assemblée d'académie de district",
+        "une démonstration pour un nouveau magistrat",
+        "une parade d'inspection du commandant provincial",
+        "une revue navale sur le pont de la flotte",
+        "une cour qualificative du Hall d'entraînement",
+        "une manœuvre de garnison à Namhansanseong",
+        "l'enceinte d'examen militaire de Mohwagwan",
+        "une épreuve de la Garde royale à Chundangdae",
+        "une revue martiale présidée par le Roi"
+      ],
+      "scene": {
+        "setup": "Convoqué pour {a} sous d'innombrables regards, vous avancez au centre pour enchaîner les vingt-quatre postures à mains nues. Un esprit inébranlable et une vraie puissance de combat doivent briller dans chaque garde.",
+        "opts": [
+          {
+            "t": "Déployer des postures nettes avec des cris tonitruants qui coupent le souffle à la foule",
+            "stat": "cha",
+            "ok": "Enchaîner d'un seul souffle jusqu'au salut final vaut des éloges tonnants depuis l'estrade.",
+            "ko": "Le trac fige le visage, salué pour la technique mais jugé un peu court en aisance de maître."
+          },
+          {
+            "t": "Figer son centre sans bouger dès l'atterrissage d'un coup retourné pour prouver une maîtrise absolue",
+            "stat": "cra",
+            "ok": "Bondir haut et se poser sans lever un grain de poussière laisse les juges stupéfaits.",
+            "ko": "Un talon glisse d'un demi-pouce après un saut retourné, traçant une raie dans le sable."
+          },
+          {
+            "t": "Commenter brièvement à voix haute quelle arme chaque posture pare et brise",
+            "stat": "spe",
+            "ok": "Même les officiers sceptiques saisissent l'utilité au combat et réclament des leçons.",
+            "ko": "De longs discours alourdissent le rythme jusqu'à ce que l'estrade fasse signe d'abréger."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx22",
+      "m": "scene",
+      "title": "Détendre les épaules et le poing pour {a}",
+      "ladder": [
+        "un benjamin aux gestes trop amples",
+        "un novice vite essoufflé",
+        "un jeune bagarreur tout en force brute",
+        "un rival fébrile après des défaites",
+        "une recrue venue de la lance",
+        "un aîné près de monter en grade",
+        "un adepte de Subak raidi par d'anciens coups",
+        "un chef d'escouade envoyé en stage",
+        "un garde royal prêt au service actif",
+        "un premier disciple tendu avant un gala"
+      ],
+      "scene": {
+        "setup": "À force de vouloir bien faire, {a} garde nuque et haut du dos crispés et frappe avec raideur. Relâcher cette tension permet aux poings de claquer comme un fouet et de combattre sans faiblir.",
+        "opts": [
+          {
+            "t": "Tapoter épaules et coudes du bout des doigts pour lui faire sentir chaque nœud de tension",
+            "stat": "int",
+            "ok": "Saisir comment relâcher l'effort change aussitôt ses coups en claquements fendant l'air.",
+            "ko": "Comprendre en tête tout en restant noué rend ses mouvements encore plus gauches."
+          },
+          {
+            "t": "Se tenir paume contre paume en poussant et cédant doucement pour assouplir tout le buste",
+            "stat": "cra",
+            "ok": "Quelques échanges de paumes fluides rendent ses épaules souples comme des branches de saule.",
+            "ko": "L'orgueil transforme l'exercice doux en duel de poussée, obligeant à tout reprendre."
+          },
+          {
+            "t": "Apaiser son trac en racontant vos propres bévues de débutant pour alléger la pression",
+            "stat": "cha",
+            "ok": "Un sourire détend ses traits, approfondit son souffle et ravive la vitesse naturelle de ses poings.",
+            "ko": "Les récits s'étirent jusqu'au soir tombant, laissant peu de temps pour la pratique à deux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx23",
+      "m": "scene",
+      "title": "Se glisser contre un adversaire maniant {a}",
+      "ladder": [
+        "un long bâton de marche en frêne",
+        "un gros maillet à gâteaux de riz",
+        "une perche d'exercice en peuplier de six pieds",
+        "une lance de bambou garnie de paille",
+        "un gourdin hexagonal de veilleur",
+        "une massue cerclée de fer de bandit",
+        "un trident de bois d'exercice militaire",
+        "une lance de cavalerie à pointe de cuir",
+        "un long sabre de bois du comptoir",
+        "une lourde perche de neuf pieds de gala"
+      ],
+      "scene": {
+        "setup": "Avec bien plus d'allonge, {a} fend l'air pour barrer toute approche. Hésiter à mi-distance mène à la défaite : il faut bondir dans l'angle mort juste après un large revers.",
+        "opts": [
+          {
+            "t": "Se baisser dès que la pointe siffle et glisser de trois pas vifs droit à l'intérieur",
+            "stat": "tac",
+            "ok": "Venir nez à nez rend l'arme longue inutile et un coup de coude sec retourne le combat.",
+            "ko": "Entrer un demi-temps trop tôt fait effleurer vos côtes par le manche au retour."
+          },
+          {
+            "t": "Dévier le fût en biais de l'avant-bras tout en empoignant le milieu de la main avant",
+            "stat": "str",
+            "ok": "Tirer brusquement le manche coincé déséquilibre l'adversaire et le soumet vite.",
+            "ko": "Saisir à nu un manche en rotation brûle la paume et repousse le bras tout engourdi."
+          },
+          {
+            "t": "Lire main arrière et appuis pour anticiper estoc ou balayage et passer sur le flanc mort",
+            "stat": "int",
+            "ok": "Anticiper la trajectoire le fait frapper dans le vide et ouvre le flanc sans effort.",
+            "ko": "Confondre un large balayage avec un estoc oblige à une roulade arrière précipitée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx24",
+      "m": "scene",
+      "title": "Repousser une embuscade à mains nues en longeant {a}",
+      "ladder": [
+        "un mur sombre d'arrière-ruelle",
+        "une roselière embrumée près du bac",
+        "un marché aux étoffes désert sous la pluie",
+        "un sentier de col balayé par le vent",
+        "un pont de pierre sans lune sous les remparts",
+        "un bois désert derrière un relais",
+        "une ruelle enfumée aux toits de tuiles",
+        "une ruelle derrière la Tour de la Cloche",
+        "une poterne secrète franchie avec un pli",
+        "un chemin de muraille protégeant un décret"
+      ],
+      "scene": {
+        "setup": "Dans la pénombre en longeant {a}, des pas pressés et une silhouette noire surgissent droit dans votre dos. Sans espace pour vous retourner, les réflexes de contre arrière doivent jaillir aussitôt.",
+        "opts": [
+          {
+            "t": "Plonger bas sans tourner la tête, enchaînant coup de talon arrière et coup de coude",
+            "stat": "tac",
+            "ok": "Frappé net au ventre et au torse, l'agresseur s'écroule au sol dans un râle.",
+            "ko": "Le noir fausse la distance d'un demi-empan, n'effleurant que le manteau avant votre volte-face."
+          },
+          {
+            "t": "Saisir la main tendant vers l'épaule et projeter l'agresseur par-dessus vous pour briser son élan",
+            "stat": "str",
+            "ok": "Plaqué au sol à bout de souffle, la chute du meneur met les autres ombres en fuite.",
+            "ko": "L'assaillant retire sa main trop tôt, vous laissant serrer le vide avant de reprendre garde."
+          },
+          {
+            "t": "Adosser fermement le dos au mur le temps d'habituer les yeux et de compter souffles et ennemis",
+            "stat": "int",
+            "ok": "Repérer la tenaille attire les agresseurs dans un goulet étroit pour les abattre un par un.",
+            "ko": "Trop de prudence laisse aux rôdeurs le temps de jeter de la cendre et de fuir sans être vus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bx25",
+      "m": "scene",
+      "title": "Inspecter et soigner {a} avant un grand duel",
+      "ladder": [
+        "des bandes de coton brut pour les poings",
+        "des sandales de kudzu serrant les talons",
+        "des jambières de chanvre usées par la sueur",
+        "des manchettes de coton doublé aux poignets",
+        "des souliers de paille tressés au chanvre",
+        "une large ceinture tressée indigo",
+        "des bandages de chanvre durcis à la résine",
+        "des chausses en peau de daim aux chevilles",
+        "un gilet martial bleu sans manches de gala",
+        "une écharpe blanche de maître pour les rites"
+      ],
+      "scene": {
+        "setup": "À la veille d'un combat décisif, la lueur de la lampe révèle chaque couture et chaque nœud sur {a}. Un seul fil lâche ou lien distendu peut faire trébucher à l'instant critique.",
+        "opts": [
+          {
+            "t": "Recoudre serré les bords effilochés et ajuster les liens sans couper le sang",
+            "stat": "cra",
+            "ok": "Un ajustement parfait dès l'aube assure une agilité maximale sur l'arène.",
+            "ko": "Des nœuds trop serrés tirent sur la peau à chaque geste et obligent à tout refaire."
+          },
+          {
+            "t": "Parcourir tôt les étals de tissus et chaussures pour prévoir des rechanges à bon prix",
+            "stat": "biz",
+            "ok": "Avoir de solides rechanges à prix juste apaise totalement le trac d'avant-combat.",
+            "ko": "Sortir à la fermeture des échoppes ne laisse plus les étoffes voulues en rayon."
+          },
+          {
+            "t": "Essuyer et plier chaque pièce avec soin en révisant l'enchaînement du lendemain au calme",
+            "stat": "int",
+            "ok": "Les doutes s'effacent tandis que le duel se dessine clairement dans un calme inébranlable.",
+            "ko": "Ruminer trop de scénarios tard dans la nuit rend le sommeil léger et agité."
+          }
+        ]
+      }
+    }
+  ]
+}

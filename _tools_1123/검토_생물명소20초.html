@@ -1,0 +1,38 @@
+<!doctype html><meta charset="utf-8"><title>생물·명소 20초 검수</title><style>
+body{background:#1b1612;color:#eee;font:14px "Malgun Gothic";margin:0}header{position:sticky;top:0;background:#2a211a;padding:10px 16px;z-index:9;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:14px;padding:14px}.c{background:#2a211a;border-radius:8px;padding:10px}
+.c.ok{outline:3px solid #4a8}.c.fix{outline:3px solid #d64}.h{display:flex;justify-content:space-between}video{width:100%;margin-top:6px;background:#000}
+textarea{width:100%;height:40px;background:#1b1612;color:#eee;border:1px solid #554}button{background:#443;color:#eee;border:0;padding:5px 12px;margin:6px 6px 6px 0;border-radius:4px;cursor:pointer}#copy{background:#a63}
+.note{color:#fa6;font-size:13px}</style>
+<header><b>생물·명소 20초 영상 검수 — 10편 (12/02 새로 만든 것)</b><span id="st"></span><button id="copy">메모 전부 복사</button>
+<span class="note">구상나무·제주왕벚나무는 사람 손이 들어와 빼 둠(다시 만들 예정) · 검수용 사본: 게임처럼 울음소리 → 2초 뒤 6번 해설을 영상에 입혀 둠</span></header><div id="g"><div class="c" id="spvid20_graywhale"><div class="h"><b>1. 생물 graywhale</b><span>23.3초</span></div>
+<video src="검토용/graywhale.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_ogolgye"><div class="h"><b>2. 생물 ogolgye</b><span>23.3초</span></div>
+<video src="검토용/ogolgye.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_leopardcat"><div class="h"><b>3. 생물 leopardcat</b><span>23.3초</span></div>
+<video src="검토용/leopardcat.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_wolf"><div class="h"><b>4. 생물 wolf</b><span>23.3초</span></div>
+<video src="검토용/wolf.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_fox"><div class="h"><b>5. 생물 fox</b><span>23.3초</span></div>
+<video src="검토용/fox.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_geumgang"><div class="h"><b>6. 생물 geumgang</b><span>23.3초</span></div>
+<video src="검토용/geumgang.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_amurleopard"><div class="h"><b>7. 생물 amurleopard</b><span>23.3초</span></div>
+<video src="검토용/amurleopard.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_brownbear"><div class="h"><b>8. 생물 brownbear</b><span>23.3초</span></div>
+<video src="검토용/brownbear.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_reindeer"><div class="h"><b>9. 생물 reindeer</b><span>23.3초</span></div>
+<video src="검토용/reindeer.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_lynx"><div class="h"><b>10. 생물 lynx</b><span>23.3초</span></div>
+<video src="검토용/lynx.mp4" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div></div>
+<script>
+const KEY='review_sp20_1202';let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+function paint(){let ok=0,fx=0;document.querySelectorAll('.c').forEach(c=>{const s=S[c.id]||{};c.classList.toggle('ok',s.v==='ok');c.classList.toggle('fix',s.v==='fix');if(s.v==='ok')ok++;if(s.v==='fix')fx++;const t=c.querySelector('textarea');if(document.activeElement!==t)t.value=s.m||''});
+ document.getElementById('st').textContent=`통과 ${ok} · 고침 ${fx} · 남음 ${document.querySelectorAll('.c').length-ok-fx}`}
+document.querySelectorAll('.c').forEach(c=>{c.querySelectorAll('button').forEach(b=>b.onclick=()=>{S[c.id]={...(S[c.id]||{}),v:b.dataset.v};save();paint()});
+ c.querySelector('textarea').oninput=e=>{S[c.id]={...(S[c.id]||{}),m:e.target.value};if(e.target.value&&!S[c.id].v)S[c.id].v='fix';save();paint()};
+ c.querySelector('video').onplay=e=>{e.target.muted=false;e.target.volume=1}});
+document.getElementById('copy').onclick=()=>{const t=Object.entries(S).filter(([k,s])=>s.v||s.m).map(([k,s])=>`[${k}] ${s.v==='ok'?'통과':'고침'} ${s.m||''}`).join('\n')||'(없음)';
+ navigator.clipboard.writeText(t).then(()=>alert('복사했어요. 채팅에 붙여 넣어 주세요.'),()=>prompt('복사해서 붙여 넣어 주세요',t))};paint();</script>

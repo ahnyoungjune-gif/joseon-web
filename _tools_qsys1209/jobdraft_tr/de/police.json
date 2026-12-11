@@ -1,0 +1,808 @@
+{
+  "job": "police",
+  "name": "Konstabler",
+  "chapters": [
+    "Dorf-Nachtwachenläufer",
+    "Gassenpatrouillen-Lehrling",
+    "Jungbüttel im Bezirksamt",
+    "Marktfrieden-Wachmann",
+    "Torwachen-Elitekonstabler",
+    "Altgedienter Garnisons-Sergeant",
+    "Provinztrupp-Hauptmann",
+    "Leutnant im Hauptstadtamt",
+    "Oberinspektor der Hauptstadt",
+    "Großmarschall der Wache"
+  ],
+  "templates": [
+    {
+      "id": "po01",
+      "m": "scene",
+      "title": "Nachtpatrouille nach Sperrstunde um {a}",
+      "ladder": [
+        "die Lehmmauergassen des Unterdorfs",
+        "die Hintergassen am Stadtbrunnen",
+        "den Vorhof einer Fährschänke",
+        "die leeren Stände eines Fünftagemarkts",
+        "die Außenmauer einer Bezirksschule",
+        "eine belebte Hafenkaizeile",
+        "die Hauptstraße vor einem Provinztor",
+        "die Händlerstraße Unjongga in Hanyang",
+        "die Ministervillen-Gassen in Bukchon",
+        "die Allee der Sechs Ministerien vor dem Palast"
+      ],
+      "scene": {
+        "setup": "Sobald die Sperrstundenglocke die Straßen leert, zieht die Wache mit Sechskantknüppel und Papierlaterne um {a}. Lauernde Schleicher müssen von eiligen Bürgern auf späten Botengängen geschieden werden.",
+        "opts": [
+          {
+            "t": "Laternenlicht abblenden und den Holzklapper-Takt verlangsamen, um Schritte im Dunkeln zuerst zu hören",
+            "stat": "tac",
+            "ok": "Im Mauerschatten beim Aufhebeln eines Schlosses ertappt, landete ein Nachtschleicher fest verschnürt im roten Fesselseil.",
+            "ko": "Raschelnde Bambusblätter klangen wie schleichende Stiefel und führten zu einem erfolglosen Sprint bis in die Sackgasse."
+          },
+          {
+            "t": "Mit klaren Wachrufen und gleichmäßigen Klapper-Schlägen Unruhestifter weit von den Straßen verscheuchen",
+            "stat": "cha",
+            "ok": "Straffe Disziplin hielt jede Gasse ruhig und geleitete einen Dorfbewohner auf Medizinbesorgung sicher heim.",
+            "ko": "Hallende Echos trugen weit voraus, sodass ein flinker Kleindieb rechtzeitig über die Rückmauer entkam."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po02",
+      "m": "pact",
+      "title": "Beutelschneider auf Geldbeuteljagd bei {a} fassen",
+      "ladder": [
+        "einer ausgebreiteten Krämermatte am Wegesrand",
+        "einer dampfenden Suppenstand-Marktgasse",
+        "einem Messhof eines Reishändlers",
+        "einem Feilsch-Tresen eines Seidenhändlers",
+        "einem Handelsplatz auf dem Viehmarkt",
+        "den Zuschauermengen am Dano-Ringkampfplatz",
+        "einem Anleger für Steuergetreide-Kähne",
+        "einer Kreuzung eines südlichen Handelszentrums",
+        "den Hausierergassen an der Glockenturmstraße",
+        "dem großen Zentralmarkt voller Kaufleute"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "po03",
+      "m": "scene",
+      "title": "Spuren illegaler Münzprägung nahe {a} verfolgen",
+      "ladder": [
+        "einer verlassenen Köhlerhütte am Hang",
+        "einem schilfversteckten Flussunterstand",
+        "den Geröllhaufen einer stillgelegten Mine",
+        "einer nachtnebligen Bergsenke",
+        "einer einsamen Bergkammschmiede",
+        "einer abgelegenen Küstensalzhütte",
+        "einer schroffen Banditenruine im Norden",
+        "einem Geheimgang hinter einem Hafen",
+        "einer Villa in einem Vorstadt-Bambushain",
+        "einem Geheimkeller unter einem Adelsgarten"
+      ],
+      "scene": {
+        "setup": "Nahe {a} tauchen immer wieder untergewichtige falsche Messingmünzen mit rauem Rand auf. Blasebalgrauch und Kupferspäne müssen direkt zur geheimen Gießerei führen, bevor die Gussformen verlegt werden.",
+        "opts": [
+          {
+            "t": "Vom Bach angespülten Formsand und Kohlenasche abgleichen, um die versteckten Formen zu orten",
+            "stat": "int",
+            "ok": "Abschreckspuren führten direkt zum Schmelzofen, wo Formen und frische Münzschnüre unversehrt beschlagnahmt wurden.",
+            "ko": "Irrtümlich verfolgte Feilspäne einer Messingreparatur ließen den Falschmünzern Zeit zum Verlegen ihrer Gussrahmen."
+          },
+          {
+            "t": "Nachtträgern mit Holzkohle und Blei aus der Ferne folgen und dann das Versteck stürmen",
+            "stat": "tac",
+            "ok": "Als die Tür auf ein Losungswort aufging, schnappten die Häscher beim Zugriff den Anführer samt Bande auf einen Streich.",
+            "ko": "Ein knackender Zweig löste die Warnpfeife des Spähers aus und hinterließ nur erkaltete Kohlenbecken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po04",
+      "m": "pact",
+      "title": "Bei {a} nachforschen und Diebesgut bergen",
+      "ladder": [
+        "einem Wanderhändler mit Trödelkorb",
+        "einem Altkleiderstand am Stadtrand",
+        "einem schäbigen Hinterhof-Pfandhaus",
+        "einem Fährmann mit nächtlichen Kähnen",
+        "einem Messingmakler an der Marktecke",
+        "einer überfüllten Reiseherberge",
+        "einem Kuriositätenladen für Seltenheiten",
+        "einer privaten Grenzhändler-Unterkunft",
+        "einer Geheimkammer des Hehlerchefs",
+        "einem Schwarzmarktboss der acht Provinzen"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "po05",
+      "m": "scene",
+      "title": "Spurensuche, um {a} sicher heimzubringen",
+      "ladder": [
+        "ein kleines Kind aus der Nachbargasse",
+        "eine kräutersammelnde Großmutter",
+        "einen Ladenburschen auf Botengang",
+        "ein am Markttag verirrtes Dorfkind",
+        "einen vergesslichen weißhaarigen Ältesten",
+        "einen ohne letzte Fähre gestrandeten Gast",
+        "einen auf der Prüfungsreise verirrten Studenten",
+        "eine eingeschneite Bergmutter samt Kind",
+        "ein im Gedränge getrenntes Pilgerpaar",
+        "beim Festzug verstreute Verwandte"
+      ],
+      "scene": {
+        "setup": "Bei Einbruch der Dämmerung wächst die Sorge um {a}, und ein Hilferuf hat das Wachtamt erreicht. Kleidungs- und Sprachhinweise von Zeugen an jeder Weggabelung müssen eine unversehrte Heimkehr sichern.",
+        "opts": [
+          {
+            "t": "Schankwirten und Malzbonbon-Verkäufern die Kleidung beschreiben und ein schnelles Gerüchtenetz knüpfen",
+            "stat": "spe",
+            "ok": "Der Tipp einer Reiskuchen-Oma führte unter ein Pavillondach und brachte die zitternde Person sicher heim.",
+            "ko": "Verwechslungssichtungen aus allen Ecken kosteten wunde Füße, um Wahrheit von Gerüchten zu trennen."
+          },
+          {
+            "t": "Schritttempo und windgeschütztes Gelände abschätzen, um Wegschreine und Wassermühlen zuerst abzusuchen",
+            "stat": "int",
+            "ok": "Zusammengerollt im Stroh der Wassermühle entdeckt, kam der Vermisste bei warmer Reissuppe vor dem Heimweg zu Kräften.",
+            "ko": "Das Prüfen bloßer Fußwege übersah eine Fahrt auf einem Ochsenkarren, die längst das Nachbardorf erreicht hatte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po06",
+      "m": "pact",
+      "title": "{a} überwachen und Gesuchte abfangen",
+      "ladder": [
+        "hölzerne Schutzpfähle am Bergdorfeingang",
+        "einen Flussfähr-Anleger",
+        "ein schmales südliches Stadtmauertor",
+        "den Tränkhof einer Poststation",
+        "eine Kanalschleuse für Steuergetreidekähne",
+        "einen Hauptpass zur Garnison",
+        "einen Kontrollposten an der Südstraßen-Gabelung",
+        "einen Grenzwachposten am Flussufer",
+        "die Einlassreihen vor dem Sungnyemun-Tor",
+        "die vereinten Posten an den vier Haupttoren"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "po07",
+      "m": "scene",
+      "title": "Bodenspuren von {a} untersuchen",
+      "ladder": [
+        "einem Kleindieb ohne zweite Strohsandale",
+        "einem Reisspeicher-Einbrecher im Frühregen",
+        "einem Schmuggler mit Einradkarre",
+        "einem Nachtdieb mit verkehrten Holzclogs",
+        "Kräuterschmugglern mit drei Maultieren",
+        "einem Täter mit eisenbereiftem Ochsenkarren",
+        "umherziehenden Banditen mit Lockspuren",
+        "einem Kurier mit schnellen Wechselponys",
+        "einem Infiltrationstrupp mit Zweispänner",
+        "einem Syndikatskonvoi mit seltenen Büchern"
+      ],
+      "scene": {
+        "setup": "Im Schlamm am Tatort zeichnen sich klare Spuren der hastigen Flucht von {a} ab. Wer Abdrucktiefe und Schlammspritzer genau deutet, erkennt sowohl den Fluchtweg als auch das Gewicht der Ladung.",
+        "opts": [
+          {
+            "t": "Absatztiefe und Schlammspritzer vermessen, um das Versteck der schweren Beute zu bestimmen",
+            "stat": "int",
+            "ok": "Ein scharfer Haken zu einer verlassenen Hütte enttarnte das Versteck und brachte jedes gestohlene Bündel unversehrt zurück.",
+            "ko": "Karrenspuren von Holzfällern kreuzten den Schlamm am Bach und verwischten die Fährte vollständig."
+          },
+          {
+            "t": "Ölpapier und Bambuslineal vor dem Starkregen über die Rillen drücken, um die Spurweite festzuhalten",
+            "stat": "cra",
+            "ok": "Der Abgleich des genauen Abdrucks am Nachbarposten überführte den schlammverkrusteten Kutscher auf den ersten Blick.",
+            "ko": "Ein plötzlicher Regenguss mitten beim Abnehmen wusch die feinen Kerben am äußeren Rand weg."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po08",
+      "m": "pact",
+      "title": "Gefangenenüberführung von {a} lückenlos eskortieren",
+      "ladder": [
+        "einem Dorfschläger auf dem Weg ins Bezirksamt",
+        "einem Betrüger für den Nachbarbezirk",
+        "einem untreuen Kornspeicher-Verwalter",
+        "einem Glücksspielboss auf dem Bergpass",
+        "einem Schmugglerkönig fürs Provinzgefängnis",
+        "einer Piratenbande auf einem Flusskahn",
+        "einem Banditen-Vize durch eine steile Schlucht",
+        "einem Meisterfälscher aus den Südprovinzen",
+        "einem Geheimnisverräter für das Königstribunal",
+        "einem an der Grenze gefassten Schmuggelkartellchef"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "po09",
+      "m": "scene",
+      "title": "Panische Mengen bei {a} beruhigen und evakuieren",
+      "ladder": [
+        "einer strohversengten Nachbarschaftsmühle",
+        "einer windigen Strohdachgasse",
+        "einer Nachtmarkt-Essenszeile mit gestürzten Lampen",
+        "einem überhitzten Ölkessel-Pfannkuchenstand",
+        "einem funkensprühenden Flussholzplatz",
+        "einer Holzbrücke nach einem Laternensturz",
+        "einem Kienfackelbrand am Hügellager",
+        "einen Karrenunfall auf der belebten Glockenstraße",
+        "einen funkenbedrohten Festhof eines Adelshauses",
+        "einen überfüllten Fähranleger am Han-Fluss"
+      ],
+      "scene": {
+        "setup": "Plötzlicher Rauch und Aufruhr rund um {a} drohen Bürger niederzutrampeln, die zum selben engen Ausgang drängen. Verängstigte Stimmen zu beruhigen und Wassereimer-Ketten von Fluchtwegen zu trennen, duldet keinen Aufschub.",
+        "opts": [
+          {
+            "t": "Auf eine hohe Kiste klettern und mit einer Laterne winken, um Fluchtweg und Löschkette sauber zu trennen",
+            "stat": "cha",
+            "ok": "Ruhige, laute Befehle stellten sofort Ordnung her, und der Brand wurde ohne einen Verletzten gelöscht.",
+            "ko": "Beißender Rauch machte die Stimme heiser, sodass Nachzügler in der hinteren Gasse den Ruf zu spät hörten."
+          },
+          {
+            "t": "Blockierende Handkarren und Holzkisten mit bloßen Händen beiseitewuchten, um die Gassenmündung zu öffnen",
+            "stat": "str",
+            "ok": "Der freie Engpass ließ Ältere rasch entkommen, während die Wasserkrug-Ketten ungehindert durchkamen.",
+            "ko": "Das Zerren an den schweren Kisten kostete Zeit, sodass am Stand gegenüber ein Sonnendach einstürzte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po10",
+      "m": "pact",
+      "title": "Gefälschte Ausweismarken von {a} aufdecken",
+      "ladder": [
+        "einem Tagedieb mit angeblichem Amtsauftrag",
+        "einem Schmarotzer als falschem Postboten",
+        "einem Landstreicher mit umgeschnitztem Holzpass",
+        "einem Makler mit angeblicher Amtsschreiber-Sippe",
+        "einem Schwindler mit fremdem Gildenführerschild",
+        "Betrügern in der Tracht königlicher Prüfergehilfen",
+        "einem Schreiber mit selbst geschnitzten Amtssiegeln",
+        "einem Täter mit ausgeschabten Hornausweisen",
+        "einem Meisterbetrüger mit falschen Provinzpässen",
+        "einem landesweiten Ring mit gefälschten Ministerbriefen"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "po11",
+      "m": "scene",
+      "title": "Geheime Spielhöhlen in {a} umstellen und ausheben",
+      "ladder": [
+        "einer dunklen Scheunenecke bei Öllampenschein",
+        "einem Wirtshaus-Hinterzimmer voller Müßiggänger",
+        "einer Mitternachtsrunde unter einem leeren Schreinboden",
+        "einem Schifferversteck tief im Bootsschuppen",
+        "einer falschen Würfelrunde im Bambuspavillon",
+        "einem Markt-Hinterzimmer gewiefter Falschspieler",
+        "einem Nebengebäude-Keller mit Kredithaien",
+        "einer getarnten Spielrunde auf einem Ausflugsboot",
+        "einem Geheimzimmer für Großspieler in Namchon",
+        "einer großen Spielhalle für Einsätze aus acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Die Spieler in {a} treiben Familien in den Ruin und haben Späher am Tor postiert. Wer zuerst die Hinterausgänge abriegelt, sichert Einsatzgeld und gezinkte Spielkarten direkt vor Ort.",
+        "opts": [
+          {
+            "t": "Wachleute zuerst an Mauerlücken und Hintertüren postieren und dann auf einen Pfiff stürmen",
+            "stat": "tac",
+            "ok": "Selbst Falschspieler, die aus Fenstern sprangen, landeten direkt in Netzen samt gezinkten Karten und Einsatz.",
+            "ko": "Der Sturm aufs Haupttor kam einen Moment zu früh, sodass der Anführer über die hinteren Dachziegel entkam."
+          },
+          {
+            "t": "Dem Türsteher im Zocker-Jargon zurufen, damit er den inneren Riegel freiwillig zurückschiebt",
+            "stat": "spe",
+            "ok": "Den überlisteten Wächter an der Schwelle zu überwältigen führte den Überfall lautlos bis zum Spieltisch.",
+            "ko": "Ein verpasstes neues Losungswort ließ den Späher laut alarmierend auf einen Gong schlagen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po12",
+      "m": "pact",
+      "title": "Fesselseil-Technik üben: {a}",
+      "ladder": [
+        "eine Strohpuppe im Hof",
+        "ein Knoten-Übungsgestell aus Holzpfählen",
+        "Paar-Sparring mit neuen Streifenwächtern",
+        "Abwehr- und Zugriffsdrills gegen Knüppel",
+        "Zweier-Zangengriffe in engen Gassen",
+        "Nachtabwehr gegen Hinterhalte bei Fackellicht",
+        "Beinfeger-Tests gegen sprintende Flüchtige",
+        "gemeinsame Verfolgungsdrills mit Feldwebeln",
+        "Elite-Kampfprüfungen des Hauptstadtamts",
+        "eine Ordnungs-Vorführung vor dem Königshof"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "po13",
+      "m": "scene",
+      "title": "Widersprüchliche Aussagen bei {a} klären",
+      "ladder": [
+        "Nachbarhäusern im Streit um die Mauergrenze",
+        "Hausierern nach einem Handkarren-Zusammenstoß",
+        "Dorfbewohnern im Zank um die Brunnen-Reihenfolge",
+        "einem Reisladen wegen strittiger Getreidemaße",
+        "einer Färberei wegen Flecken auf fremder Seide",
+        "einer Zimmerertruppe wegen verzählten Lohns",
+        "einem Bootseigner und Wirt wegen Frachtschäden",
+        "zwei Sippen mit Holzanspruch an einem Waldhang",
+        "lizenzierten Händlern wegen eines Wechsels",
+        "einer großen Karawane wegen verlorener Tributware"
+      ],
+      "scene": {
+        "setup": "Beide Seiten bei {a} schreien sich ihren Ärger laut ins Gesicht, während Schaulustige ganz eigene Geschichten erzählen. Nur ein kühler Abgleich von Spuren und Zeitlücken bringt den wahren Hergang ans Licht.",
+        "opts": [
+          {
+            "t": "Beide Kläger trennen und Kratzspuren am Tatort einzeln mit den Bucheinträgen abgleichen",
+            "stat": "int",
+            "ok": "Eine zeitliche Verdrehung in der Lüge aufzudecken führte sofort zu Geständnis und vollem Ersatz.",
+            "ko": "Kleine Fehler auf beiden Seiten führten dazu, den Schaden genau zur Hälfte aufzuteilen."
+          },
+          {
+            "t": "Jeder Seite eine Schale Tee zur Beruhigung reichen und den Ablauf rückwärts durchgehen",
+            "stat": "spe",
+            "ok": "Ruhiges Nachfragen klärte ein schlichtes Missverständnis, und beide schüttelten sich sofort die Hand.",
+            "ko": "Endlose Klagen verdeckten die wichtigen Fakten, sodass die Kernfrage mühsam freigelegt werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po14",
+      "m": "pact",
+      "title": "Unterschlagung von Staatsvorräten: Diebe bei {a} fassen",
+      "ladder": [
+        "einem Feuerholzschuppen des Dorfkornspeichers",
+        "einer Futterscheune eines Poststations-Stalls",
+        "einem Holzkohlelager am Kreis-Signalfeuerturm",
+        "einem verbotenen Königskiefern-Waldpfad",
+        "einem Dachziegel-Stapelplatz der Garnison",
+        "einem Flussanleger für Armee-Reisspeicher",
+        "einem Eisenwarenlager der Provinzwerkstatt",
+        "einem Rotkiefern-Holzschlag der Marinewerft",
+        "einem Nebenspeicher des Tributreis-Amts",
+        "einem versiegelten Zutatendepot des Zeughauses"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "po15",
+      "m": "scene",
+      "title": "Steckbriefe zeichnen und aushängen: Jagd auf {a}",
+      "ladder": [
+        "einen nächtlichen Hühnerstall-Dieb",
+        "einen Hausierer mit offenen Zechschulden",
+        "einen Fuhrmann samt gestohlenem Ochsenkarren",
+        "einen Kassenwart, der mit Spargeld verschwand",
+        "einen Einbrecher am aufgebrochenen Amtsspeicher",
+        "einen Dieb einer Kiste mit wildem Ginseng",
+        "einen Schreiber, der Steuerbücher zerriss und floh",
+        "Räuber, die Goldblatt von einer Tempelstatue rissen",
+        "einen Bandenführer mit gefälschten Amtssiegeln",
+        "einen unbekannten Flüchtigen auf acht Poststraßen"
+      ],
+      "scene": {
+        "setup": "Um {a} nach der Flucht über Nachbarkreise hinweg aufzuspüren, braucht es klare Steckbriefe mit unverwechselbaren Merkmalen auf einen Blick. Augenform und Eigenheiten des Gangs sauber zu Papier zu bringen, hält jede Wegkreuzung wachsam.",
+        "opts": [
+          {
+            "t": "Zeugenaussagen mit feinem Pinselstrich bis zur Ohrläppchenform und Schulterneigung vereinen",
+            "stat": "cra",
+            "ok": "Ein Fährmann erkannte das verblüffend echte Bild sofort und meldete den verkleideten Fahrgast am Kai.",
+            "ko": "Ein tief gezogener Bambushut verdeckte unterwegs das Gesicht, was weitere Befragungen am Kai erforderte."
+          },
+          {
+            "t": "Abschriften zuerst an Postreiter und Krämervorsteher mit klaren Belohnungsregeln verteilen",
+            "stat": "biz",
+            "ok": "Steckbriefe hingen rasch auf allen Süd-Märkten aus, bis der umzingelte Gesuchte sich selbst stellte.",
+            "ko": "Prämienjäger überfluteten den Tisch mit vagen Sichtungen und sorgten für zähe Nachprüfungen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po16",
+      "m": "pact",
+      "title": "Mit Damo-Ermittlerinnen verdeckt nachforschen bei {a}",
+      "ladder": [
+        "einem geschwätzigen Waschplatz am Bach",
+        "einer Nähstube im Viertel",
+        "einem reichen Innenhof voller Kurzwarenhändler",
+        "einer lebhaften Weinstube am Abend",
+        "einem Dorfschrein-Hof während eines Schamanenrituals",
+        "einem Innengarten-Pavillon für Geheimbriefe",
+        "einem Seidenladen mit Schmuggelgerüchten",
+        "einer Teerunde im Nebenhaus eines hohen Beamten",
+        "einem Privatsalon einer vornehmen Matrone",
+        "einem geheimen Briefnetz adliger Damen in der Hauptstadt"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "po17",
+      "m": "scene",
+      "title": "Beim Zertrümmern von Ladenware {a} bändigen",
+      "ladder": [
+        "einen Ortsraufbold mit fliegenden Reisweinschalen",
+        "Straßenschläger mit dreisten Zechkredit-Forderungen",
+        "zornige Träger nach verspieltem Reisegeld",
+        "raue Schiffer im Zank um Fährgebühren",
+        "einen schlechten Ringkampf-Verlierer vor Marktständen",
+        "hochmütige Gutsknechte mit lauten Drohungen",
+        "müßige Stutzer mit knallenden Reitpeitschen",
+        "Hafenschläger im Streit mit Ortsfremden",
+        "Adelssöhne bei lautem Bruch der Sperrstunde",
+        "eine Schlägerbande mit blockierter Marktstraße"
+      ],
+      "scene": {
+        "setup": "Vom Alkohol erhitzt gab es wüsten Aufruhr durch {a}, wobei Tische umstürzten und Wirte samt Gästen bedroht wurden. Wilde Handgelenke rasch ohne Verletzung Unbeteiligter zu fixieren, muss Ordnung herstellen und Bruchschäden begleichen.",
+        "opts": [
+          {
+            "t": "Schwingende Unterarme leicht mit dem Knüppel parieren und die Gelenke flach auf den Boden drücken",
+            "stat": "str",
+            "ok": "Den Anführer sauber und ohne Kratzer zu fesseln brachte den Rest der Bande sofort auf die Knie.",
+            "ko": "Die Schlägerei wurde zwar bezwungen, doch wildes Treten ließ noch einen Weinkrug in der Ecke brechen."
+          },
+          {
+            "t": "Die Polizeimarke hochhalten und das Gewicht von Staatsgesetz und Familienehre laut verkünden",
+            "stat": "cha",
+            "ok": "Vom schallenden Tadel ernüchtert, zahlten die Unruhestifter jede Münze für zerschlagene Schalen sofort.",
+            "ko": "Strenge Worte räumten die Schankstube, auch wenn gemurmelte Beschwerden zur Tür hinauszogen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po18",
+      "m": "pact",
+      "title": "Schmuggelboote mit Bannware abfangen: {a}",
+      "ladder": [
+        "ein kleines Fischerboot im Watt bei Ebbe",
+        "ein schilfversteckter Kahn an der Flussmündung",
+        "ein Salzboot beim Anlegen mit gelöschten Laternen",
+        "ein nächtliches Umladeschiff hinter einer Felseninsel",
+        "eine Küstendschunke voller versteckter Ginsengbündel",
+        "ein unlizenziertes Schiff mit Schwefel und Kupfer",
+        "ein fremdes Handelsschiff im dichten Seenebel",
+        "eine große Flottille mit geschmuggeltem Blauweiß-Porzellan",
+        "ein nächtliches Schmugglerschiff an einer Grenzflussmündung",
+        "ein berüchtigtes Schmugglerschiff der See-Schwarzmärkte"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "po19",
+      "m": "scene",
+      "title": "Manipulierte Maße und Gewichte prüfen: {a}",
+      "ladder": [
+        "ein kleiner Gassenstand für grobes Korn",
+        "ein Salzhändler mit zu kleinem Schöpfmaß",
+        "ein Baumwollladen mit gekürztem Messstab",
+        "ein Marktreishändler mit doppeltem Kastenboden",
+        "ein Rindermetzger mit manipulierter Waage",
+        "ein Heilkräuterladen mit falschen Gewichtsstücken",
+        "ein Gutsverwalter mit getürktem Pachtkorn-Zuber",
+        "ein Geldwechsler mit ausgetauschten Silbergewichten",
+        "ein Kornspeicherschreiber mit gezinktem Steuermaß",
+        "eine preistreibende Monopolgilde der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "Berichten zufolge betrügt {a} fleißige Bürger mit erhöhten Kornkästen und bleigefüllten Gewichten. Ein öffentlicher Abgleich mit gestempelten Amtsmaßen wird den Betrug zweifelsfrei belegen.",
+        "opts": [
+          {
+            "t": "Amtlich gestempelte Messinglineale und Eichgewichte vor der Menge offen zum Prüftest auslegen",
+            "stat": "int",
+            "ok": "Doppelte Böden und versteckte Bleistücke flogen vor aller Augen auf; die Menge jubelte bei der Beschlagnahme.",
+            "ko": "Die Prüfung war durchgesickert; auf dem Tresen standen nur noch geeichte Waagen, sodass bloß eine Verwarnung blieb."
+          },
+          {
+            "t": "Zuerst in Zivil Waren kaufen, um knapp gewogene Stücke als Beweis zu sichern, dann die Marke zeigen",
+            "stat": "biz",
+            "ok": "Auf frischer Tat ertappt und ohne Ausrede erstattete der Betrüger den Geprellten jeden abgezwackten Anteil.",
+            "ko": "Misstrauisch wegen des fremden Käufers wog der Händler exakt ab; die Festnahme musste bis zum nächsten Markttag warten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po20",
+      "m": "pact",
+      "title": "Bergpfade zum Schutz Reisender patrouillieren: {a}",
+      "ladder": [
+        "ein kiefernbeschatteter Hügelpfad",
+        "ein steiniger Pass der Marktleute",
+        "ein von Tierrufen erfüllter Kastaniengrat",
+        "ein steiler Kamm der Hausierergruppen",
+        "der Chupung-Hang der Prüfungsgelehrten",
+        "eine tiefe Schlucht für Silberminen-Karren",
+        "ein großer Südpass mit Räubergerüchten",
+        "eine nördliche Klippen-Kurierstraße",
+        "der Daegwan-Bergpfad für Königstribute",
+        "ein schroffer Grenzpass für Gesandtschaften"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "po21",
+      "m": "scene",
+      "title": "Beschlagnahmte Codebücher knacken und Komplizen entlarven: {a}",
+      "ladder": [
+        "ein Übergabezettel örtlicher Kleindiebe",
+        "ein Kerbregister von Marktgeld-Erpressern",
+        "eine Holztafel nächtlicher Pferdediebe",
+        "ein Kassenbuch einer Schwarzbrennerzelle",
+        "ein Zeichenrätsel-Brief von Kräuterschmugglern",
+        "eine Schriftrolle falscher Markenmakler",
+        "eine Flaggenkarte von Hafenpiraten",
+        "ein Chiffrebuch eines südlichen Hehlerrings",
+        "ein Verratszettel korrupter Amtshelfer",
+        "ein Geheimbefehl eines landesweiten Bandenchefs"
+      ],
+      "scene": {
+        "setup": "Bei der Verstecksuche entdeckt, zeigte {a} statt Daten und Waren nur seltsame Spitznamen und Zahlencodes. Wer das Muster entschlüsselt, entlarvt die Hintermänner und ihren nächsten Treffpunkt.",
+        "opts": [
+          {
+            "t": "Sechzigerzyklus-Marktkalender mit Fähr-Gezeitentafeln abgleichen, um wiederkehrende Zeichen zu knacken",
+            "stat": "int",
+            "ok": "Durch das Entschlüsseln von Hafen und Treffzeit gingen der wartende Drahtzieher und seine Kuriere zugleich ins Netz.",
+            "ko": "Die Frachtmengen wurden klar, doch doppelt verschlüsselte Ortscodes gaben nur die Hälfte der Treffpunkte preis."
+          },
+          {
+            "t": "Vor einem gefassten Kurier beiläufig ein entschlüsseltes Losungswort fallen lassen, als hätten Obere gestanden",
+            "stat": "spe",
+            "ok": "Überzeugt, der Boss habe zuerst geredet, verriet der verunsicherte Kurier sämtliche Verstecke.",
+            "ko": "Trotziges Schweigen zwang dazu, die Zeichen bis tief in die Nacht bei flackerndem Licht selbst abzugleichen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po22",
+      "m": "pact",
+      "title": "Fallakten und Beweislisten verfassen: {a}",
+      "ladder": [
+        "ein Zank um ein verschwundenes Nachbarhuhn",
+        "eine Wirtshausschlägerei samt Bruchschaden",
+        "ein auf frischer Tat gefasster Marktdieb",
+        "sichergestelltes Diebesgut im Pfandhaus",
+        "am Fähranleger abgefangene Bannkräuter",
+        "veruntreutes Hilfskorn im Bezirksspeicher",
+        "Razzia einer Falschmünzerei in der Provinz",
+        "ein zerschlagener Drei-Provinzen-Hehlerring",
+        "Anklage gegen Hauptstadt-Wechselfälscher",
+        "ein landesweiter Sicherheitsbericht für den König"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "po23",
+      "m": "scene",
+      "title": "Unschuld beweisen und den wahren Täter fassen: {a}",
+      "ladder": [
+        "eine des Haarnadeldiebstahls bezichtigte Näherin",
+        "ein Knecht unter Verdacht fehlender Reissäcke",
+        "ein für einen Beutelschneider gehaltener Streuner",
+        "ein Laufbursche mit Schuld an verlorenen Ginsengwurzeln",
+        "ein eines Speicherbrands beschuldigter Nachtwächter",
+        "ein fleißiger Weber mit Schuld an verdorbener Seide",
+        "ein Kahnkapitän unter Verdacht versenkten Steuerkorns",
+        "ein vor dem Verweis stehender Akademieschüler",
+        "ein junger Schreiber unter Kassenbuch-Verdacht",
+        "ein durch Verleumdung eingesperrter Amtmann"
+      ],
+      "scene": {
+        "setup": "Nur nach dem äußeren Schein verurteilt, beteuerte {a} in Haft unter Tränen die Unschuld. Ohne vorschnelles Urteil müssen Alibis und kleinste Unstimmigkeiten am Tatort den wahren Täter entlarven.",
+        "opts": [
+          {
+            "t": "Kratzspuren am Schloss und Türwege nachstellen, um logisch eine Innentat zu beweisen",
+            "stat": "int",
+            "ok": "Ein klarer Widerspruch befreite den Unschuldigen sofort und entlockte dem wahren Drahtzieher das Geständnis.",
+            "ko": "Eindeutige Beweise gaben dem Gefangenen die Freiheit zurück, doch der echte Täter war bereits über die Bezirksgrenze entkommen."
+          },
+          {
+            "t": "Dem lautesten Ankläger nach Einbruch der Dunkelheit heimlich folgen, um die Hehlerei auf frischer Tat zu fassen",
+            "stat": "tac",
+            "ok": "Als der Ankläger beim Weiterverkauf des Diebesguts ertappt wurde, löste sich jeder falsche Verdacht sofort in Luft auf.",
+            "ko": "Misstrauisch geworden hielt sich der Täter drinnen verborgen, was die Wache zermürbend in die Länge zog."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po24",
+      "m": "pact",
+      "title": "Menschenmenge ordnen und Wegwache halten: {a}",
+      "ladder": [
+        "ein Dorffestplatz beim Vollmondfeuer",
+        "ein Bezirks-Ringkampfplatz zum Dano-Fest",
+        "die Hauptstraße beim Einzug des Amtmanns",
+        "das Tor der Konfuziusschule zum Jahresritual",
+        "Festungstore zum Empfang des Provinzgouverneurs",
+        "die Glockenstraße voller Laternen zum Buddhafest",
+        "die Taepyeonggwan-Halle beim Gesandtenempfang",
+        "Händlerstraßen bei der Parade des Prüfungsbesten",
+        "Flussufer entlang der königlichen Schiffsbrücke",
+        "der Donhwamun-Platz bei der Rückkehr der Sänfte"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "po25",
+      "m": "scene",
+      "title": "Wachsignale und Festnahmetaktiken lehren: {a}",
+      "ladder": [
+        "junge Dorfbewohner im Fünf-Häuser-Wachdienst",
+        "Laufburschen-Lehrlinge mit neuen Bambushüten",
+        "Ladenangestellte bei der nächtlichen Feuerwache",
+        "Fährleute für nächtliche Flussüberquerungen",
+        "Stadtmauer-Torwachen beim Schichtwechsel",
+        "Truppführer der Hausierergilde auf Lagerwache",
+        "junge Büttel aus benachbarten Garnisonen",
+        "frisch ernannte Wachtmeister der Provinzfahndung",
+        "Leutnants gemeinsamer Hauptstadt-Streifzüge",
+        "Ordnungsbeamte aus allen acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Für sichere Orte braucht es neben regulären Bütteln wache Augen und eingespielte Kräfte an vorderster Front: {a}. Klare Klappersignale und Gassen-Sperrübungen stärken jede Ortswache.",
+        "opts": [
+          {
+            "t": "Packende Geschichten echter Nachtfestnahmen erzählen und dazu Pfeif- sowie Klappersignale vorführen",
+            "stat": "spe",
+            "ok": "Fesselnde Beispiele ließen alle aufhorchen, sodass die Nachtstreife noch am selben Abend wie am Schnürchen lief.",
+            "ko": "Die spannenden Fangberichte stahlen die Schau, sodass knifflige Fesselknoten noch einmal geübt werden mussten."
+          },
+          {
+            "t": "Illustrierte Feldhefte zu verdächtigem Verhalten und Gassen-Zangenmanövern zusammenstellen",
+            "stat": "cra",
+            "ok": "Dank der handlichen Leitfäden stieg die Wachsamkeit in jedem Viertel augenblicklich.",
+            "ko": "Gründliche Notizen machten das Heft dick, sodass leseschwache Rekruten mündliche Erklärungen erhielten."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4329 @@
+[
+ {
+  "id": "soap",
+  "name": "비누",
+  "desc": "잿물과 기름으로 비누를 만든다. 위생·질병 해결.",
+  "tier": 1,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "salt",
+  "name": "정제염",
+  "desc": "깨끗한 소금을 대량 생산.",
+  "tier": 1,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "potato",
+  "name": "구황작물 재배",
+  "desc": "감자·고구마로 기근을 막는다.",
+  "tier": 1,
+  "fields": [
+   "agri",
+   "bio"
+  ]
+ },
+ {
+  "id": "compost",
+  "name": "퇴비·윤작",
+  "desc": "땅심을 살려 수확을 늘린다.",
+  "tier": 1,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "well",
+  "name": "우물·하수 정비",
+  "desc": "깨끗한 물길과 하수로.",
+  "tier": 1,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "firstaid",
+  "name": "외과·봉합술",
+  "desc": "다친 이를 살린다. 전투 손실 감소.",
+  "tier": 1,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "breed",
+  "name": "개량 소",
+  "desc": "튼튼한 한우 씨소. 땅의 소 목장에서 「개량종 들이기」로 고기가 1.6배가 된다.",
+  "tier": 1,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "jewel",
+  "name": "정밀 세공",
+  "desc": "정교한 장신구.",
+  "tier": 1,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "abacus",
+  "name": "복식부기",
+  "desc": "장부를 꿰뚫는다. 세금포탈 적발, 교역 이익 +10%.",
+  "tier": 1,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "distill",
+  "name": "소독용 주정",
+  "desc": "증류한 알코올로 소독.",
+  "tier": 1,
+  "fields": [
+   "chem",
+   "med"
+  ]
+ },
+ {
+  "id": "glass",
+  "name": "유리·렌즈",
+  "desc": "안경과 망원경.",
+  "tier": 3,
+  "fields": [
+   "chem",
+   "craft"
+  ]
+ },
+ {
+  "id": "match",
+  "name": "성냥",
+  "desc": "불을 쉽게 붙인다.",
+  "tier": 3,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "penicillin",
+  "name": "페니실린",
+  "desc": "푸른곰팡이에서 항생제를 얻는다.",
+  "tier": 3,
+  "fields": [
+   "bio",
+   "med"
+  ]
+ },
+ {
+  "id": "fertilizer",
+  "name": "화학비료",
+  "desc": "수확이 배로 는다.",
+  "tier": 3,
+  "fields": [
+   "chem",
+   "agri"
+  ]
+ },
+ {
+  "id": "printing",
+  "name": "활판인쇄 개량",
+  "desc": "책이 싸진다. 교육 증가.",
+  "tier": 3,
+  "fields": [
+   "eng",
+   "craft"
+  ]
+ },
+ {
+  "id": "furnace",
+  "name": "고로 제철",
+  "desc": "강철 대량 생산.",
+  "tier": 3,
+  "fields": [
+   "eng",
+   "phys"
+  ]
+ },
+ {
+  "id": "clock",
+  "name": "기계식 시계",
+  "desc": "정확한 시간.",
+  "tier": 3,
+  "fields": [
+   "craft",
+   "phys"
+  ]
+ },
+ {
+  "id": "gunpowder",
+  "name": "화약 개량",
+  "desc": "질산칼륨 정제로 강한 화약. · 화약 공장을 세울 수 있다",
+  "tier": 3,
+  "fields": [
+   "chem",
+   "mil"
+  ]
+ },
+ {
+  "id": "road",
+  "name": "신작로·마찻길",
+  "desc": "넓히고 곧게 편 근대식 신작로. 마차와 자동차가 다닌다 (지도에 닦은 길: 이동 ×0.68)",
+  "tier": 3,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "vaccine",
+  "name": "백신·검역",
+  "desc": "역병 확산 차단.",
+  "tier": 3,
+  "fields": [
+   "bio",
+   "med"
+  ]
+ },
+ {
+  "id": "steam",
+  "name": "증기기관",
+  "desc": "기계의 힘. 상업 증가.",
+  "tier": 4,
+  "fields": [
+   "phys",
+   "eng"
+  ]
+ },
+ {
+  "id": "rifle",
+  "name": "강선 소총",
+  "desc": "군사력이 크게 오른다. · 군수 공장을 세울 수 있다",
+  "tier": 4,
+  "fields": [
+   "eng",
+   "mil"
+  ]
+ },
+ {
+  "id": "steamship",
+  "name": "증기선",
+  "desc": "바닷길 빠름, 해외 원정 가능.",
+  "tier": 4,
+  "fields": [
+   "eng",
+   "sea"
+  ]
+ },
+ {
+  "id": "railroad",
+  "name": "증기 철도",
+  "desc": "증기 기관차가 달리는 철길. 지도에서 고을 사이에 철길을 놓을 수 있다 (철길 구간 이동 ×0.35)",
+  "tier": 4,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "telegraph",
+  "name": "전신",
+  "desc": "소식이 하루 만에. 통치 효율 증가.",
+  "tier": 4,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "electric",
+  "name": "전기",
+  "desc": "밤을 밝힌다.",
+  "tier": 5,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "mg",
+  "name": "기관총",
+  "desc": "압도적 화력.",
+  "tier": 5,
+  "fields": [
+   "eng",
+   "mil"
+  ]
+ },
+ {
+  "id": "ironclad",
+  "name": "철갑함",
+  "desc": "바다의 패자.",
+  "tier": 5,
+  "fields": [
+   "eng",
+   "sea"
+  ]
+ },
+ {
+  "id": "industry",
+  "name": "산업혁명",
+  "desc": "모든 세입 2배.",
+  "tier": 5,
+  "fields": [
+   "eng",
+   "biz"
+  ]
+ },
+ {
+  "id": "cart",
+  "name": "수레 제작",
+  "desc": "튼튼한 짐수레를 만든다. 수레 한 대마다 짐을 1000개 더 실을 수 있다.",
+  "tier": 1,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "crossbow",
+  "name": "연노",
+  "desc": "화살을 연달아 쏘는 쇠뇌. 만든 연노로 무장하면 전투에서 강하다.",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "agri_1_0",
+  "name": "윤작법",
+  "desc": "조선 전기 · 농업",
+  "tier": 1,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_1_1",
+  "name": "퇴비 제조",
+  "desc": "조선 전기 · 농업",
+  "tier": 1,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_2_0",
+  "name": "수리 관개",
+  "desc": "조선 중기 · 농업",
+  "tier": 2,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_2_1",
+  "name": "종자 선별",
+  "desc": "조선 중기 · 농업",
+  "tier": 2,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_2_2",
+  "name": "구황작물 보급",
+  "desc": "조선 중기 · 농업",
+  "tier": 2,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_3_0",
+  "name": "저수지 축조",
+  "desc": "조선 후기 · 농업",
+  "tier": 3,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_3_1",
+  "name": "이모작",
+  "desc": "조선 후기 · 농업",
+  "tier": 3,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_3_2",
+  "name": "황무지 개간",
+  "desc": "조선 후기 · 농업",
+  "tier": 3,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_4_0",
+  "name": "상품작물",
+  "desc": "개항기 · 농업",
+  "tier": 4,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_4_1",
+  "name": "계단식 논",
+  "desc": "개항기 · 농업",
+  "tier": 4,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_4_2",
+  "name": "농서 편찬",
+  "desc": "개항기 · 농업",
+  "tier": 4,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_5_0",
+  "name": "화학비료 시비",
+  "desc": "근대 · 농업",
+  "tier": 5,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_5_1",
+  "name": "개량 쟁기",
+  "desc": "근대 · 농업",
+  "tier": 5,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_5_2",
+  "name": "병충해 방제",
+  "desc": "근대 · 농업",
+  "tier": 5,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_6_0",
+  "name": "농업 기계",
+  "desc": "산업화 · 농업",
+  "tier": 6,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_6_1",
+  "name": "품종 개량",
+  "desc": "산업화 · 농업",
+  "tier": 6,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_6_2",
+  "name": "대규모 간척",
+  "desc": "산업화 · 농업",
+  "tier": 6,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_7_0",
+  "name": "트랙터 보급",
+  "desc": "현대 · 농업",
+  "tier": 7,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_7_1",
+  "name": "합성 질소 비료",
+  "desc": "현대 · 농업",
+  "tier": 7,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_7_2",
+  "name": "녹색혁명",
+  "desc": "현대 · 농업",
+  "tier": 7,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_8_0",
+  "name": "유전 육종",
+  "desc": "미래 · 농업",
+  "tier": 8,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_8_1",
+  "name": "정밀 농업",
+  "desc": "미래 · 농업",
+  "tier": 8,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_8_2",
+  "name": "수경 재배",
+  "desc": "미래 · 농업",
+  "tier": 8,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "animal_1_0",
+  "name": "소 사육",
+  "desc": "조선 전기 · 축산",
+  "tier": 1,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_1_1",
+  "name": "양계",
+  "desc": "조선 전기 · 축산",
+  "tier": 1,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_2_0",
+  "name": "말 목장",
+  "desc": "조선 중기 · 축산",
+  "tier": 2,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_2_1",
+  "name": "가축 질병 관리",
+  "desc": "조선 중기 · 축산",
+  "tier": 2,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_2_2",
+  "name": "사료 개량",
+  "desc": "조선 중기 · 축산",
+  "tier": 2,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_3_1",
+  "name": "낙농",
+  "desc": "조선 후기 · 축산",
+  "tier": 3,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_3_2",
+  "name": "군마 육성",
+  "desc": "조선 후기 · 축산",
+  "tier": 3,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_4_0",
+  "name": "우량 종축",
+  "desc": "개항기 · 축산",
+  "tier": 4,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_4_1",
+  "name": "축사 위생",
+  "desc": "개항기 · 축산",
+  "tier": 4,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_4_2",
+  "name": "가죽 가공",
+  "desc": "개항기 · 축산",
+  "tier": 4,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_5_0",
+  "name": "인공 수정",
+  "desc": "근대 · 축산",
+  "tier": 5,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_5_1",
+  "name": "가축 백신",
+  "desc": "근대 · 축산",
+  "tier": 5,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_5_2",
+  "name": "냉장 육류",
+  "desc": "근대 · 축산",
+  "tier": 5,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_6_0",
+  "name": "사료 공장",
+  "desc": "산업화 · 축산",
+  "tier": 6,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_6_1",
+  "name": "대량 양계",
+  "desc": "산업화 · 축산",
+  "tier": 6,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_6_2",
+  "name": "수의학",
+  "desc": "산업화 · 축산",
+  "tier": 6,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_7_0",
+  "name": "축산 기계화",
+  "desc": "현대 · 축산",
+  "tier": 7,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_7_1",
+  "name": "유제품 가공",
+  "desc": "현대 · 축산",
+  "tier": 7,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_7_2",
+  "name": "가축 유전학",
+  "desc": "현대 · 축산",
+  "tier": 7,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_8_0",
+  "name": "배아 이식",
+  "desc": "미래 · 축산",
+  "tier": 8,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_8_1",
+  "name": "친환경 축산",
+  "desc": "미래 · 축산",
+  "tier": 8,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "animal_8_2",
+  "name": "사료 효율학",
+  "desc": "미래 · 축산",
+  "tier": 8,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "food_1_0",
+  "name": "국밥 장국",
+  "desc": "조선 전기 · 먹거리",
+  "tier": 1,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_1_1",
+  "name": "떡방아",
+  "desc": "조선 전기 · 먹거리",
+  "tier": 1,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_2_1",
+  "name": "막걸리 양조",
+  "desc": "조선 중기 · 먹거리",
+  "tier": 2,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_2_2",
+  "name": "두부 제조",
+  "desc": "조선 중기 · 먹거리",
+  "tier": 2,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_3_0",
+  "name": "고추 재배",
+  "desc": "조선 후기 · 먹거리",
+  "tier": 3,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_3_1",
+  "name": "냉면",
+  "desc": "조선 후기 · 먹거리",
+  "tier": 3,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_3_2",
+  "name": "약과",
+  "desc": "조선 후기 · 먹거리",
+  "tier": 3,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_4_0",
+  "name": "제빵",
+  "desc": "개항기 · 먹거리 · 빵집을 지을 수 있다",
+  "tier": 4,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_4_1",
+  "name": "커피 볶기",
+  "desc": "개항기 · 먹거리 · 커피전문점을 지을 수 있다",
+  "tier": 4,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_4_2",
+  "name": "통조림",
+  "desc": "개항기 · 먹거리",
+  "tier": 4,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_5_0",
+  "name": "라면 제조",
+  "desc": "근대 · 먹거리",
+  "tier": 5,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_5_1",
+  "name": "분식 조리법",
+  "desc": "근대 · 먹거리",
+  "tier": 5,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_5_2",
+  "name": "아이스크림",
+  "desc": "근대 · 먹거리",
+  "tier": 5,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_6_0",
+  "name": "식품 공장",
+  "desc": "산업화 · 먹거리",
+  "tier": 6,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_6_1",
+  "name": "냉장 유통",
+  "desc": "산업화 · 먹거리",
+  "tier": 6,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_6_2",
+  "name": "제과 공장",
+  "desc": "산업화 · 먹거리",
+  "tier": 6,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_7_0",
+  "name": "프랜차이즈",
+  "desc": "현대 · 먹거리",
+  "tier": 7,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_7_1",
+  "name": "배달 체계",
+  "desc": "현대 · 먹거리",
+  "tier": 7,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_7_2",
+  "name": "편의 식품",
+  "desc": "현대 · 먹거리",
+  "tier": 7,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_8_0",
+  "name": "배양육",
+  "desc": "미래 · 먹거리",
+  "tier": 8,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_8_1",
+  "name": "음식 인쇄",
+  "desc": "미래 · 먹거리",
+  "tier": 8,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "food_8_2",
+  "name": "식량 자급 도시",
+  "desc": "미래 · 먹거리",
+  "tier": 8,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "chem_1_0",
+  "name": "잿물 정제",
+  "desc": "조선 전기 · 화학",
+  "tier": 1,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_2_0",
+  "name": "초석 제조",
+  "desc": "조선 중기 · 화학",
+  "tier": 2,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_2_1",
+  "name": "도료",
+  "desc": "조선 중기 · 화학",
+  "tier": 2,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_2_2",
+  "name": "유리 용해",
+  "desc": "조선 중기 · 화학",
+  "tier": 2,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_3_0",
+  "name": "금속 정련",
+  "desc": "조선 후기 · 화학 · 금속 공장을 세울 수 있다",
+  "tier": 3,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_3_1",
+  "name": "산 제조",
+  "desc": "조선 후기 · 화학",
+  "tier": 3,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_3_2",
+  "name": "화약 배합",
+  "desc": "조선 후기 · 화학",
+  "tier": 3,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_4_0",
+  "name": "소다 공업",
+  "desc": "개항기 · 화학",
+  "tier": 4,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_4_1",
+  "name": "표백",
+  "desc": "개항기 · 화학",
+  "tier": 4,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_4_2",
+  "name": "비누 대량생산",
+  "desc": "개항기 · 화학",
+  "tier": 4,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_5_0",
+  "name": "석탄 화학",
+  "desc": "근대 · 화학",
+  "tier": 5,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_5_1",
+  "name": "합성 염료",
+  "desc": "근대 · 화학 · 다음에 「나일론 섬유」로 이어진다",
+  "tier": 5,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_5_2",
+  "name": "화학 분석",
+  "desc": "근대 · 화학",
+  "tier": 5,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_6_0",
+  "name": "폭약 공업",
+  "desc": "산업화 · 화학",
+  "tier": 6,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_6_1",
+  "name": "셀룰로이드",
+  "desc": "산업화 · 화학",
+  "tier": 6,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_6_2",
+  "name": "시멘트",
+  "desc": "산업화 · 화학",
+  "tier": 6,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_7_0",
+  "name": "석유 정제",
+  "desc": "현대 · 화학",
+  "tier": 7,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_7_1",
+  "name": "합성 고무",
+  "desc": "현대 · 화학",
+  "tier": 7,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_7_2",
+  "name": "플라스틱",
+  "desc": "현대 · 화학",
+  "tier": 7,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_8_0",
+  "name": "고분자 화학",
+  "desc": "미래 · 화학",
+  "tier": 8,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_8_1",
+  "name": "반도체 소재",
+  "desc": "미래 · 화학",
+  "tier": 8,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "chem_8_2",
+  "name": "촉매 공정",
+  "desc": "미래 · 화학",
+  "tier": 8,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "eng_1_0",
+  "name": "목조 건축",
+  "desc": "조선 전기 · 공학",
+  "tier": 1,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_1_1",
+  "name": "도르래",
+  "desc": "조선 전기 · 공학",
+  "tier": 1,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_2_0",
+  "name": "석축 성곽",
+  "desc": "조선 중기 · 공학",
+  "tier": 2,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_2_1",
+  "name": "교량 가설",
+  "desc": "조선 중기 · 공학",
+  "tier": 2,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_3_0",
+  "name": "운하 굴착",
+  "desc": "조선 후기 · 공학",
+  "tier": 3,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_3_1",
+  "name": "제방 축조",
+  "desc": "조선 후기 · 공학",
+  "tier": 3,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_3_2",
+  "name": "광산 개발",
+  "desc": "조선 후기 · 공학",
+  "tier": 3,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_4_0",
+  "name": "증기 펌프",
+  "desc": "개항기 · 공학",
+  "tier": 4,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_4_1",
+  "name": "공작 기계",
+  "desc": "개항기 · 공학",
+  "tier": 4,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_4_2",
+  "name": "표준 부품",
+  "desc": "개항기 · 공학",
+  "tier": 4,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_5_0",
+  "name": "철도 부설",
+  "desc": "근대 · 공학",
+  "tier": 5,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_5_1",
+  "name": "철교",
+  "desc": "근대 · 공학",
+  "tier": 5,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_5_2",
+  "name": "터널 굴착",
+  "desc": "근대 · 공학",
+  "tier": 5,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_6_0",
+  "name": "내연기관",
+  "desc": "산업화 · 공학",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_6_1",
+  "name": "전력망",
+  "desc": "산업화 · 공학",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_6_2",
+  "name": "철근 콘크리트",
+  "desc": "산업화 · 공학",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_7_0",
+  "name": "자동차 대량생산",
+  "desc": "현대 · 공학",
+  "tier": 7,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_7_1",
+  "name": "항공기",
+  "desc": "현대 · 공학",
+  "tier": 7,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_7_2",
+  "name": "고속도로",
+  "desc": "현대 · 공학 · 지도에 고속도로를 닦을 수 있다 (이동 ×0.4)",
+  "tier": 7,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_8_0",
+  "name": "컴퓨터",
+  "desc": "미래 · 공학",
+  "tier": 8,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_8_1",
+  "name": "로봇 공학",
+  "desc": "미래 · 공학",
+  "tier": 8,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "eng_8_2",
+  "name": "고속철도",
+  "desc": "미래 · 공학 · 지도에 고속철도를 놓을 수 있다 (이동 ×0.12)",
+  "tier": 8,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "craft_1_0",
+  "name": "금속 상감",
+  "desc": "조선 전기 · 세공",
+  "tier": 1,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_1_1",
+  "name": "나전칠기",
+  "desc": "조선 전기 · 세공",
+  "tier": 1,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_1_2",
+  "name": "옥 세공",
+  "desc": "조선 전기 · 세공",
+  "tier": 1,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_2_0",
+  "name": "가마 개량",
+  "desc": "조선 중기 · 세공",
+  "tier": 2,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_2_1",
+  "name": "청자 재현",
+  "desc": "조선 중기 · 세공",
+  "tier": 2,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_3_0",
+  "name": "정밀 주조",
+  "desc": "조선 후기 · 세공",
+  "tier": 3,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_3_1",
+  "name": "렌즈 연마",
+  "desc": "조선 후기 · 세공",
+  "tier": 3,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_4_0",
+  "name": "태엽 장치",
+  "desc": "개항기 · 세공",
+  "tier": 4,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_4_1",
+  "name": "정밀 측정",
+  "desc": "개항기 · 세공",
+  "tier": 4,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_4_2",
+  "name": "기계 조각",
+  "desc": "개항기 · 세공",
+  "tier": 4,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_5_0",
+  "name": "유리 공예",
+  "desc": "근대 · 세공",
+  "tier": 5,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_5_1",
+  "name": "은도금",
+  "desc": "근대 · 세공",
+  "tier": 5,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_5_2",
+  "name": "표준 나사",
+  "desc": "근대 · 세공",
+  "tier": 5,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_6_0",
+  "name": "정밀 기어",
+  "desc": "산업화 · 세공",
+  "tier": 6,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_6_1",
+  "name": "광학 렌즈",
+  "desc": "산업화 · 세공",
+  "tier": 6,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_6_2",
+  "name": "사진기",
+  "desc": "산업화 · 세공",
+  "tier": 6,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_7_0",
+  "name": "전자 부품",
+  "desc": "현대 · 세공",
+  "tier": 7,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_7_1",
+  "name": "정밀 금형",
+  "desc": "현대 · 세공",
+  "tier": 7,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_7_2",
+  "name": "미세 가공",
+  "desc": "현대 · 세공",
+  "tier": 7,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_8_0",
+  "name": "나노 가공",
+  "desc": "미래 · 세공",
+  "tier": 8,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_8_1",
+  "name": "정밀 반도체",
+  "desc": "미래 · 세공",
+  "tier": 8,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "craft_8_2",
+  "name": "입체 인쇄",
+  "desc": "미래 · 세공",
+  "tier": 8,
+  "fields": [
+   "craft"
+  ]
+ },
+ {
+  "id": "mil_1_0",
+  "name": "궁술 훈련",
+  "desc": "조선 전기 · 군사",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_1_1",
+  "name": "진법",
+  "desc": "조선 전기 · 군사",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_1_2",
+  "name": "봉수",
+  "desc": "조선 전기 · 군사",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_2_0",
+  "name": "화차",
+  "desc": "조선 중기 · 군사",
+  "tier": 2,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_2_2",
+  "name": "성곽 방어",
+  "desc": "조선 중기 · 군사",
+  "tier": 2,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_3_0",
+  "name": "조총 도입",
+  "desc": "조선 후기 · 군사 · 만든 조총으로 무장할 수 있다.",
+  "tier": 3,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_3_1",
+  "name": "훈련도감",
+  "desc": "조선 후기 · 군사",
+  "tier": 3,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_3_2",
+  "name": "포수 양성",
+  "desc": "조선 후기 · 군사",
+  "tier": 3,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_4_0",
+  "name": "불랑기포",
+  "desc": "개항기 · 군사",
+  "tier": 4,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_4_2",
+  "name": "별기군",
+  "desc": "개항기 · 군사",
+  "tier": 4,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_5_0",
+  "name": "강선포",
+  "desc": "근대 · 군사",
+  "tier": 5,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_5_1",
+  "name": "근대 군제",
+  "desc": "근대 · 군사",
+  "tier": 5,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_5_2",
+  "name": "참모 본부",
+  "desc": "근대 · 군사",
+  "tier": 5,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_6_0",
+  "name": "기관포",
+  "desc": "산업화 · 군사",
+  "tier": 6,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_6_1",
+  "name": "철조망",
+  "desc": "산업화 · 군사",
+  "tier": 6,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_6_2",
+  "name": "참호전",
+  "desc": "산업화 · 군사",
+  "tier": 6,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_7_0",
+  "name": "전차",
+  "desc": "현대 · 군사",
+  "tier": 7,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_7_1",
+  "name": "군용 항공",
+  "desc": "현대 · 군사",
+  "tier": 7,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_7_2",
+  "name": "무선 지휘",
+  "desc": "현대 · 군사",
+  "tier": 7,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_8_0",
+  "name": "미사일",
+  "desc": "미래 · 군사 · 고을에 「미사일 기지」를 지을 수 있다 (가까이 오는 적을 미리 쓰러뜨린다)",
+  "tier": 8,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_8_1",
+  "name": "레이더",
+  "desc": "미래 · 군사",
+  "tier": 8,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_8_2",
+  "name": "정밀 유도",
+  "desc": "미래 · 군사",
+  "tier": 8,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "sea_1_1",
+  "name": "조운",
+  "desc": "조선 전기 · 항해",
+  "tier": 1,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_1_2",
+  "name": "연안 항해",
+  "desc": "조선 전기 · 항해",
+  "tier": 1,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_2_1",
+  "name": "나침반 항해",
+  "desc": "조선 중기 · 항해",
+  "tier": 2,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_2_2",
+  "name": "해도 제작",
+  "desc": "조선 중기 · 항해",
+  "tier": 2,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_3_0",
+  "name": "대형 범선",
+  "desc": "조선 후기 · 항해",
+  "tier": 3,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_3_1",
+  "name": "원양 항해",
+  "desc": "조선 후기 · 항해",
+  "tier": 3,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_3_2",
+  "name": "조선소",
+  "desc": "조선 후기 · 항해",
+  "tier": 3,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_4_0",
+  "name": "천측 항법",
+  "desc": "개항기 · 항해",
+  "tier": 4,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_4_1",
+  "name": "해군 제도",
+  "desc": "개항기 · 항해",
+  "tier": 4,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_4_2",
+  "name": "항만 축조",
+  "desc": "개항기 · 항해",
+  "tier": 4,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_5_0",
+  "name": "기선",
+  "desc": "근대 · 항해",
+  "tier": 5,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_5_1",
+  "name": "철선",
+  "desc": "근대 · 항해",
+  "tier": 5,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_5_2",
+  "name": "해저 측량",
+  "desc": "근대 · 항해",
+  "tier": 5,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_6_0",
+  "name": "어뢰",
+  "desc": "산업화 · 항해",
+  "tier": 6,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_6_1",
+  "name": "잠수함",
+  "desc": "산업화 · 항해 · 조선소에서 잠수함을 짓는다",
+  "tier": 6,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_6_2",
+  "name": "무선 함대",
+  "desc": "산업화 · 항해",
+  "tier": 6,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_7_0",
+  "name": "항공모함",
+  "desc": "현대 · 항해 · 조선소에서 항공모함을 짓는다",
+  "tier": 7,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_7_1",
+  "name": "수중 음파 탐지",
+  "desc": "현대 · 항해",
+  "tier": 7,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_7_2",
+  "name": "대형 유조선",
+  "desc": "현대 · 항해",
+  "tier": 7,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_8_0",
+  "name": "컨테이너선",
+  "desc": "미래 · 항해",
+  "tier": 8,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_8_1",
+  "name": "위성 항법",
+  "desc": "미래 · 항해",
+  "tier": 8,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "sea_8_2",
+  "name": "해양 플랜트",
+  "desc": "미래 · 항해",
+  "tier": 8,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "biz_1_0",
+  "name": "장시 발달",
+  "desc": "조선 전기 · 상업",
+  "tier": 1,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_1_2",
+  "name": "객주와 여각",
+  "desc": "조선 전기 · 상업",
+  "tier": 1,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_2_0",
+  "name": "어음",
+  "desc": "조선 중기 · 상업",
+  "tier": 2,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_2_2",
+  "name": "공인 제도",
+  "desc": "조선 중기 · 상업",
+  "tier": 2,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_3_0",
+  "name": "도고 상업",
+  "desc": "조선 후기 · 상업",
+  "tier": 3,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_3_1",
+  "name": "해상 교역",
+  "desc": "조선 후기 · 상업",
+  "tier": 3,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_3_2",
+  "name": "상단 연합",
+  "desc": "조선 후기 · 상업",
+  "tier": 3,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_4_0",
+  "name": "은행 설립",
+  "desc": "개항기 · 상업",
+  "tier": 4,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_4_1",
+  "name": "주식회사",
+  "desc": "개항기 · 상업",
+  "tier": 4,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_4_2",
+  "name": "보험",
+  "desc": "개항기 · 상업",
+  "tier": 4,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_5_0",
+  "name": "상품 거래소",
+  "desc": "근대 · 상업",
+  "tier": 5,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_5_1",
+  "name": "국제 무역",
+  "desc": "근대 · 상업",
+  "tier": 5,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_5_2",
+  "name": "관세 제도",
+  "desc": "근대 · 상업",
+  "tier": 5,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_6_0",
+  "name": "중앙은행",
+  "desc": "산업화 · 상업",
+  "tier": 6,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_6_1",
+  "name": "백화점",
+  "desc": "산업화 · 상업",
+  "tier": 6,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_6_2",
+  "name": "광고",
+  "desc": "산업화 · 상업",
+  "tier": 6,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_7_0",
+  "name": "대량 유통",
+  "desc": "현대 · 상업",
+  "tier": 7,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_7_1",
+  "name": "신용 제도",
+  "desc": "현대 · 상업",
+  "tier": 7,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_7_2",
+  "name": "다국적 기업",
+  "desc": "현대 · 상업",
+  "tier": 7,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_8_0",
+  "name": "전자 상거래",
+  "desc": "미래 · 상업",
+  "tier": 8,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_8_1",
+  "name": "금융 공학",
+  "desc": "미래 · 상업",
+  "tier": 8,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "biz_8_2",
+  "name": "세계 시장",
+  "desc": "미래 · 상업",
+  "tier": 8,
+  "fields": [
+   "biz"
+  ]
+ },
+ {
+  "id": "adm_1_1",
+  "name": "향약",
+  "desc": "조선 전기 · 행정 · 경찰서: 경찰부대 +25%, 치안이 매달 더 오른다",
+  "tier": 1,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_1_2",
+  "name": "경국대전",
+  "desc": "조선 전기 · 행정 · 경찰서: 경찰부대 +25%, 치안·민심이 매달 더 오른다",
+  "tier": 1,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_2_1",
+  "name": "균역법",
+  "desc": "조선 중기 · 행정",
+  "tier": 2,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_2_2",
+  "name": "양전 사업",
+  "desc": "조선 중기 · 행정",
+  "tier": 2,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_3_0",
+  "name": "탕평책",
+  "desc": "조선 후기 · 행정",
+  "tier": 3,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_3_1",
+  "name": "암행어사",
+  "desc": "조선 후기 · 행정",
+  "tier": 3,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_3_2",
+  "name": "호적 정비",
+  "desc": "조선 후기 · 행정",
+  "tier": 3,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_4_0",
+  "name": "근대 관제",
+  "desc": "개항기 · 행정",
+  "tier": 4,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_4_1",
+  "name": "우정국",
+  "desc": "개항기 · 행정",
+  "tier": 4,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_4_2",
+  "name": "통계국",
+  "desc": "개항기 · 행정",
+  "tier": 4,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_5_0",
+  "name": "지방 자치",
+  "desc": "근대 · 행정",
+  "tier": 5,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_5_1",
+  "name": "근대 법전",
+  "desc": "근대 · 행정",
+  "tier": 5,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_5_2",
+  "name": "경찰 제도",
+  "desc": "근대 · 행정",
+  "tier": 5,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_6_0",
+  "name": "의회 제도",
+  "desc": "산업화 · 행정",
+  "tier": 6,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_6_1",
+  "name": "공무원 시험",
+  "desc": "산업화 · 행정",
+  "tier": 6,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_6_2",
+  "name": "사회 보장",
+  "desc": "산업화 · 행정",
+  "tier": 6,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_7_0",
+  "name": "계획 경제",
+  "desc": "현대 · 행정",
+  "tier": 7,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_7_1",
+  "name": "행정 전산",
+  "desc": "현대 · 행정",
+  "tier": 7,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_7_2",
+  "name": "국제 기구",
+  "desc": "현대 · 행정",
+  "tier": 7,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_8_0",
+  "name": "전자 정부",
+  "desc": "미래 · 행정",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_8_1",
+  "name": "복지 국가",
+  "desc": "미래 · 행정",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_8_2",
+  "name": "세계 연방 구상",
+  "desc": "미래 · 행정",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "edu_1_1",
+  "name": "서당 교육",
+  "desc": "조선 전기 · 교육",
+  "tier": 1,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_1_2",
+  "name": "성균관",
+  "desc": "조선 전기 · 교육",
+  "tier": 1,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_2_1",
+  "name": "규장각",
+  "desc": "조선 중기 · 교육",
+  "tier": 2,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_2_2",
+  "name": "향교 확충",
+  "desc": "조선 중기 · 교육",
+  "tier": 2,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_3_0",
+  "name": "실학",
+  "desc": "조선 후기 · 교육",
+  "tier": 3,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_3_1",
+  "name": "백과사전 편찬",
+  "desc": "조선 후기 · 교육",
+  "tier": 3,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_3_2",
+  "name": "지도 제작",
+  "desc": "조선 후기 · 교육",
+  "tier": 3,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_4_0",
+  "name": "신식 학당",
+  "desc": "개항기 · 교육",
+  "tier": 4,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_4_1",
+  "name": "여성 교육",
+  "desc": "개항기 · 교육",
+  "tier": 4,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_4_2",
+  "name": "교과서",
+  "desc": "개항기 · 교육",
+  "tier": 4,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_5_0",
+  "name": "의무 교육",
+  "desc": "근대 · 교육",
+  "tier": 5,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_5_1",
+  "name": "사범 학교",
+  "desc": "근대 · 교육",
+  "tier": 5,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_5_2",
+  "name": "대학 설립",
+  "desc": "근대 · 교육",
+  "tier": 5,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_6_0",
+  "name": "연구소",
+  "desc": "산업화 · 교육",
+  "tier": 6,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_6_1",
+  "name": "학술원",
+  "desc": "산업화 · 교육",
+  "tier": 6,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_6_2",
+  "name": "기술 학교",
+  "desc": "산업화 · 교육",
+  "tier": 6,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_7_0",
+  "name": "과학 기술원",
+  "desc": "현대 · 교육",
+  "tier": 7,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_7_1",
+  "name": "평생 교육",
+  "desc": "현대 · 교육",
+  "tier": 7,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_7_2",
+  "name": "유학생 파견",
+  "desc": "현대 · 교육",
+  "tier": 7,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_8_0",
+  "name": "인공지능 연구",
+  "desc": "미래 · 교육",
+  "tier": 8,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_8_1",
+  "name": "원격 교육",
+  "desc": "미래 · 교육",
+  "tier": 8,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "edu_8_2",
+  "name": "세계 학술망",
+  "desc": "미래 · 교육",
+  "tier": 8,
+  "fields": [
+   "edu"
+  ]
+ },
+ {
+  "id": "cul_1_2",
+  "name": "풍속화",
+  "desc": "조선 전기 · 문화",
+  "tier": 1,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_2_0",
+  "name": "시조 문학",
+  "desc": "조선 중기 · 문화",
+  "tier": 2,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_2_1",
+  "name": "한글 소설",
+  "desc": "조선 중기 · 문화",
+  "tier": 2,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_2_2",
+  "name": "서예",
+  "desc": "조선 중기 · 문화",
+  "tier": 2,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_3_0",
+  "name": "궁중 음악",
+  "desc": "조선 후기 · 문화 · 공연 기술: 연구하면 명성 +5, 공연장 정기 공연 때마다 명성 +1 더",
+  "tier": 3,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_3_1",
+  "name": "연등회",
+  "desc": "조선 후기 · 문화 · 공연 기술: 연구하면 명성 +5, 공연장 정기 공연 때마다 명성 +1 더",
+  "tier": 3,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_3_2",
+  "name": "출판 문화",
+  "desc": "조선 후기 · 문화",
+  "tier": 3,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_4_0",
+  "name": "신문 발행",
+  "desc": "개항기 · 문화",
+  "tier": 4,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_4_1",
+  "name": "신극",
+  "desc": "개항기 · 문화 · 공연 기술: 연구하면 명성 +5, 공연장 정기 공연 때마다 명성 +1 더",
+  "tier": 4,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_4_2",
+  "name": "사진술",
+  "desc": "개항기 · 문화",
+  "tier": 4,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_5_0",
+  "name": "근대 문학",
+  "desc": "근대 · 문화",
+  "tier": 5,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_5_1",
+  "name": "영화",
+  "desc": "근대 · 문화 · 공연 기술: 연구하면 명성 +5, 공연장 정기 공연 때마다 명성 +1 더",
+  "tier": 5,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_5_2",
+  "name": "라디오 방송",
+  "desc": "근대 · 문화",
+  "tier": 5,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_6_0",
+  "name": "대중 음악",
+  "desc": "산업화 · 문화 · 공연 기술: 연구하면 명성 +5, 공연장 정기 공연 때마다 명성 +1 더",
+  "tier": 6,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_6_1",
+  "name": "텔레비전",
+  "desc": "산업화 · 문화",
+  "tier": 6,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_6_2",
+  "name": "체육 진흥",
+  "desc": "산업화 · 문화",
+  "tier": 6,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_7_0",
+  "name": "세계 박람회",
+  "desc": "현대 · 문화",
+  "tier": 7,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_7_1",
+  "name": "관광 산업",
+  "desc": "현대 · 문화",
+  "tier": 7,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_7_2",
+  "name": "문화 외교",
+  "desc": "현대 · 문화",
+  "tier": 7,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_8_0",
+  "name": "한류",
+  "desc": "미래 · 문화 · 공연 기술: 연구하면 명성 +5, 공연장 정기 공연 때마다 명성 +1 더",
+  "tier": 8,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_8_1",
+  "name": "인터넷 문화",
+  "desc": "미래 · 문화",
+  "tier": 8,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_8_2",
+  "name": "세계 문화 수도",
+  "desc": "미래 · 문화",
+  "tier": 8,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "med_1_1",
+  "name": "약초학",
+  "desc": "조선 전기 · 의학",
+  "tier": 1,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_1_2",
+  "name": "상처 봉합",
+  "desc": "조선 전기 · 의학",
+  "tier": 1,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_2_0",
+  "name": "산파술",
+  "desc": "조선 중기 · 의학",
+  "tier": 2,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_2_1",
+  "name": "검역",
+  "desc": "조선 중기 · 의학",
+  "tier": 2,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_2_2",
+  "name": "한약 표준화",
+  "desc": "조선 중기 · 의학",
+  "tier": 2,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_3_0",
+  "name": "해부학",
+  "desc": "조선 후기 · 의학",
+  "tier": 3,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_3_1",
+  "name": "소독법",
+  "desc": "조선 후기 · 의학",
+  "tier": 3,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_3_2",
+  "name": "의서 편찬",
+  "desc": "조선 후기 · 의학",
+  "tier": 3,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_4_0",
+  "name": "위생학",
+  "desc": "개항기 · 의학",
+  "tier": 4,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_4_1",
+  "name": "마취법",
+  "desc": "개항기 · 의학",
+  "tier": 4,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_4_2",
+  "name": "병원 제도",
+  "desc": "개항기 · 의학",
+  "tier": 4,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_5_0",
+  "name": "세균학",
+  "desc": "근대 · 의학",
+  "tier": 5,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_5_1",
+  "name": "공중 보건",
+  "desc": "근대 · 의학",
+  "tier": 5,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_5_2",
+  "name": "X선 진단",
+  "desc": "근대 · 의학",
+  "tier": 5,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_6_0",
+  "name": "항생제 대량생산",
+  "desc": "산업화 · 의학",
+  "tier": 6,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_6_1",
+  "name": "수혈",
+  "desc": "산업화 · 의학",
+  "tier": 6,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_6_2",
+  "name": "정신의학",
+  "desc": "산업화 · 의학",
+  "tier": 6,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_7_0",
+  "name": "예방 접종 체계",
+  "desc": "현대 · 의학",
+  "tier": 7,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_7_1",
+  "name": "정밀 외과",
+  "desc": "현대 · 의학",
+  "tier": 7,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_7_2",
+  "name": "전염병 퇴치",
+  "desc": "현대 · 의학",
+  "tier": 7,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_8_0",
+  "name": "유전자 치료",
+  "desc": "미래 · 의학",
+  "tier": 8,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_8_1",
+  "name": "장기 이식",
+  "desc": "미래 · 의학",
+  "tier": 8,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "med_8_2",
+  "name": "국민 건강보험",
+  "desc": "미래 · 의학",
+  "tier": 8,
+  "fields": [
+   "med"
+  ]
+ },
+ {
+  "id": "bio_1_0",
+  "name": "박물학",
+  "desc": "조선 전기 · 생물",
+  "tier": 1,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_1_2",
+  "name": "곤충 관찰",
+  "desc": "조선 전기 · 생물",
+  "tier": 1,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_2_1",
+  "name": "미생물 발견",
+  "desc": "조선 중기 · 생물",
+  "tier": 2,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_2_2",
+  "name": "발효학",
+  "desc": "조선 중기 · 생물",
+  "tier": 2,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_3_0",
+  "name": "세포설",
+  "desc": "조선 후기 · 생물",
+  "tier": 3,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_3_1",
+  "name": "해양 생물학",
+  "desc": "조선 후기 · 생물",
+  "tier": 3,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_3_2",
+  "name": "생태 조사",
+  "desc": "조선 후기 · 생물",
+  "tier": 3,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_4_0",
+  "name": "유전 법칙",
+  "desc": "개항기 · 생물",
+  "tier": 4,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_4_1",
+  "name": "진화론",
+  "desc": "개항기 · 생물",
+  "tier": 4,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_4_2",
+  "name": "생리학",
+  "desc": "개항기 · 생물",
+  "tier": 4,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_5_0",
+  "name": "효소학",
+  "desc": "근대 · 생물",
+  "tier": 5,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_5_1",
+  "name": "면역학",
+  "desc": "근대 · 생물",
+  "tier": 5,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_5_2",
+  "name": "영양학",
+  "desc": "근대 · 생물",
+  "tier": 5,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_6_0",
+  "name": "생화학",
+  "desc": "산업화 · 생물",
+  "tier": 6,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_6_1",
+  "name": "바이러스학",
+  "desc": "산업화 · 생물",
+  "tier": 6,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_6_2",
+  "name": "유전학",
+  "desc": "산업화 · 생물",
+  "tier": 6,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_7_0",
+  "name": "DNA 구조",
+  "desc": "현대 · 생물",
+  "tier": 7,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_7_1",
+  "name": "분자 생물학",
+  "desc": "현대 · 생물",
+  "tier": 7,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_7_2",
+  "name": "생명 공학",
+  "desc": "현대 · 생물",
+  "tier": 7,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_8_0",
+  "name": "유전체 해독",
+  "desc": "미래 · 생물",
+  "tier": 8,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_8_1",
+  "name": "합성 생물학",
+  "desc": "미래 · 생물",
+  "tier": 8,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "bio_8_2",
+  "name": "줄기세포",
+  "desc": "미래 · 생물",
+  "tier": 8,
+  "fields": [
+   "bio"
+  ]
+ },
+ {
+  "id": "phys_1_1",
+  "name": "역법",
+  "desc": "조선 전기 · 물리 · 해와 달의 움직임을 셈해 시계를 만든다",
+  "tier": 1,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_2_1",
+  "name": "지렛대 원리",
+  "desc": "조선 중기 · 물리",
+  "tier": 2,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_2_2",
+  "name": "광학",
+  "desc": "조선 중기 · 물리",
+  "tier": 2,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_3_0",
+  "name": "진자 운동",
+  "desc": "조선 후기 · 물리",
+  "tier": 3,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_3_1",
+  "name": "역학 법칙",
+  "desc": "조선 후기 · 물리",
+  "tier": 3,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_3_2",
+  "name": "기압계",
+  "desc": "조선 후기 · 물리",
+  "tier": 3,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_4_0",
+  "name": "열역학",
+  "desc": "개항기 · 물리",
+  "tier": 4,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_4_1",
+  "name": "전기 실험",
+  "desc": "개항기 · 물리",
+  "tier": 4,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_4_2",
+  "name": "자기학",
+  "desc": "개항기 · 물리",
+  "tier": 4,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_5_0",
+  "name": "전자기 유도",
+  "desc": "근대 · 물리",
+  "tier": 5,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_5_1",
+  "name": "발전기",
+  "desc": "근대 · 물리",
+  "tier": 5,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_5_2",
+  "name": "전신 원리",
+  "desc": "근대 · 물리",
+  "tier": 5,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_6_0",
+  "name": "전파",
+  "desc": "산업화 · 물리",
+  "tier": 6,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_6_1",
+  "name": "방사능",
+  "desc": "산업화 · 물리",
+  "tier": 6,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_6_2",
+  "name": "상대성 이론",
+  "desc": "산업화 · 물리",
+  "tier": 6,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_7_0",
+  "name": "양자 역학",
+  "desc": "현대 · 물리",
+  "tier": 7,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_7_1",
+  "name": "핵물리",
+  "desc": "현대 · 물리",
+  "tier": 7,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_7_2",
+  "name": "트랜지스터",
+  "desc": "현대 · 물리",
+  "tier": 7,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_8_0",
+  "name": "레이저",
+  "desc": "미래 · 물리",
+  "tier": 8,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_8_1",
+  "name": "위성 통신",
+  "desc": "미래 · 물리",
+  "tier": 8,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "phys_8_2",
+  "name": "핵융합 연구",
+  "desc": "미래 · 물리",
+  "tier": 8,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "animal_1_3",
+  "name": "양돈",
+  "desc": "조선 전기 · 축산 · 돼지를 길러 고기와 거름을 얻는다",
+  "tier": 1,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "snack",
+  "name": "분식집",
+  "desc": "떡볶이·김밥·순대를 파는 미래의 분식집. 고을에 세우면 매일 돈이 들어오고 굶주림(기아)이 줄어든다.",
+  "tier": 1,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "conv",
+  "name": "24시간 편의점",
+  "desc": "밤낮없이 여는 가게. 고을에 세우면 매일 돈이 들어오고 민심이 오른다.",
+  "tier": 1,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "saltmake",
+  "name": "소금 제조",
+  "desc": "바닷물을 염전에 가두어 햇볕에 말린 천일염을 만든다. 장터에 내다 팔면 꾸준히 팔린다.",
+  "tier": 1,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "sugar",
+  "name": "설탕 제조",
+  "desc": "사탕수수·사탕무즙을 졸여 설탕을 만든다. 귀한 단맛이라 비싸게 팔린다.",
+  "tier": 2,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "seasoning",
+  "name": "조미료 제조",
+  "desc": "다시마·멸치·콩을 우려 졸인 맛가루. 음식 맛을 살려 잘 팔린다.",
+  "tier": 3,
+  "fields": [
+   "food"
+  ]
+ },
+ {
+  "id": "colorwear",
+  "name": "색깔옷 짓기",
+  "desc": "천연 염료로 물들인 색동옷·쪽빛 저고리를 짓는다. 비싸게 팔리고, 몸에 지니면 매력이 오른다.",
+  "tier": 1,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "nylon",
+  "name": "나일론 섬유",
+  "desc": "합성 염료와 함께 나온 질긴 합성 섬유로 옷을 짓는다. 가볍고 질겨 잘 팔린다. · 옷공장을 세울 수 있다",
+  "tier": 5,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "cotton",
+  "name": "목화 재배",
+  "desc": "목화를 길러 솜과 무명(면포)을 얻는다. 온실에서 면포를 기를 수 있다.",
+  "tier": 1,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "tobacco",
+  "name": "담배 재배",
+  "desc": "담배를 들여와 기른다. 비싸게 팔리는 기호품. 온실에서 담배를 기를 수 있다.",
+  "tier": 3,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "teafarm",
+  "name": "차 재배",
+  "desc": "차나무를 길러 찻잎을 딴다. 온실에서 차를 기를 수 있다.",
+  "tier": 3,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "herbfarm",
+  "name": "약초 재배",
+  "desc": "산에서 캐던 약초를 밭에서 기른다. 온실에서 약재를 기를 수 있다.",
+  "tier": 3,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "ginsengfarm",
+  "name": "인삼 재배",
+  "desc": "산삼 씨앗을 밭에 심어 인삼을 기른다. 온실에서 인삼을 기를 수 있다.",
+  "tier": 4,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "orchard",
+  "name": "과수원",
+  "desc": "사과·배·감나무를 심어 과일을 거둔다. 온실에서 과일을 기를 수 있다.",
+  "tier": 4,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "greenhouse",
+  "name": "유리 온실",
+  "desc": "유리로 지은 온실. 날씨와 땅을 가리지 않고 연구한 어떤 작물이든 기른다 (최대 100개).",
+  "tier": 5,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "bicycle",
+  "name": "자전거",
+  "desc": "발로 굴리는 두 바퀴 탈것. 지니고 다니면 길이 빨라진다.",
+  "tier": 1,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "steamcart",
+  "name": "증기 수레",
+  "desc": "증기기관으로 굴러가는 짐수레. 짐을 많이 싣고 빨리 간다.",
+  "tier": 4,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "motorbike",
+  "name": "오토바이",
+  "desc": "내연기관 두 바퀴 탈것. 아주 빠르다. · 오토바이 공장을 세울 수 있다",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "car",
+  "name": "자동차 제조",
+  "desc": "내연기관 자동차. 사람 넷을 태우고 빠르게 달린다. · 자동차 공장을 세울 수 있다",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "truck",
+  "name": "트럭",
+  "desc": "내연기관 화물차. 짐과 병사를 잔뜩 싣는다. · 트럭 공장을 세울 수 있다",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "ebike",
+  "name": "전기 자전거",
+  "desc": "전기로 달리는 자전거.",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "ecar",
+  "name": "전기차",
+  "desc": "전기로 달리는 자동차. 가장 빠르다.",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "etruck",
+  "name": "전기 트럭",
+  "desc": "전기로 달리는 화물차.",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "breed_pig",
+  "name": "개량 돼지",
+  "desc": "살이 잘 붙는 씨돼지. 양돈장에서 「개량종 들이기」로 고기 1.6배.",
+  "tier": 1,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "breed_hen",
+  "name": "개량 닭",
+  "desc": "알을 많이 낳는 닭. 양계장에서 「개량종 들이기」로 달걀·고기 1.6배.",
+  "tier": 1,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "breed_silk",
+  "name": "개량 누에",
+  "desc": "실을 많이 뽑는 누에. 양잠장에서 「개량종 들이기」로 비단 1.6배.",
+  "tier": 1,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "breed_horse",
+  "name": "개량 말",
+  "desc": "크고 날랜 군마. 말 목장·목장에서 「개량종 들이기」로 말 1.6배.",
+  "tier": 2,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "breed_bee",
+  "name": "개량 벌",
+  "desc": "꿀을 많이 모으는 벌. 양봉장에서 「개량종 들이기」로 꿀 1.6배.",
+  "tier": 3,
+  "fields": [
+   "animal"
+  ]
+ },
+ {
+  "id": "septic",
+  "name": "정화조",
+  "desc": "고을마다 똥을 모으는 정화조를 묻는다. 위생이 오르고, 모인 분뇨는 청소부대가 주기적으로 퍼내 초석(화약 원료)을 굳힌다. 안 퍼내면 넘쳐서 위생이 떨어진다.",
+  "tier": 2,
+  "fields": [
+   "chem"
+  ]
+ },
+ {
+  "id": "ballis1",
+  "name": "탄도학 Ⅰ",
+  "desc": "활을 쏘는 각도와 바람을 익힌다. 전투에서 주인공과 부대의 활·총 사거리 +, 쏘는 속도 +, 위력 +",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "ballis2",
+  "name": "탄도학 Ⅱ",
+  "desc": "화살 무게와 깃을 맞춰 멀리 쏜다. 전투에서 주인공과 부대의 활·총 사거리 +, 쏘는 속도 +, 위력 +· 주인공이 활을 들면 한 번에 2발씩 쏜다",
+  "tier": 2,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "ballis3",
+  "name": "탄도학 Ⅲ",
+  "desc": "총알이 날아가는 길을 계산한다. 전투에서 주인공과 부대의 활·총 사거리 +, 쏘는 속도 +, 위력 +· 주인공이 활을 들면 한 번에 2발씩 쏜다",
+  "tier": 3,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "ballis4",
+  "name": "탄도학 Ⅳ",
+  "desc": "강선으로 총알을 돌려 곧게 쏜다. 전투에서 주인공과 부대의 활·총 사거리 +, 쏘는 속도 +, 위력 +· 주인공이 활을 들면 한 번에 3발씩 쏜다",
+  "tier": 4,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "ballis5",
+  "name": "탄도학 Ⅴ",
+  "desc": "탄도표를 만들어 먼 적도 맞힌다. 전투에서 주인공과 부대의 활·총 사거리 +, 쏘는 속도 +, 위력 +· 주인공이 활을 들면 한 번에 3발씩 쏜다",
+  "tier": 5,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "spg",
+  "name": "자주포",
+  "desc": "산업화 · 군사 — 궤도 위에 대포를 얹어 스스로 달리며 쏜다",
+  "tier": 6,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "rd_dirt",
+  "name": "흙길 다지기",
+  "desc": "흙을 다지고 물길을 내 비가 와도 덜 질척이는 길. 지도에서 고을 사이 길을 닦을 수 있다 (이동 시간 ×0.9)",
+  "tier": 1,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "rd_gravel",
+  "name": "자갈길",
+  "desc": "자갈을 깔아 다진 길. 수레가 빠지지 않는다 (이동 ×0.8)",
+  "tier": 2,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "rd_asphalt",
+  "name": "아스팔트 포장",
+  "desc": "석유 찌꺼기(아스팔트)로 덮은 매끈한 길 (이동 ×0.55)",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "rd_signal",
+  "name": "신호등",
+  "desc": "빨강·노랑·초록 불로 수레와 사람을 나눠 보낸다. 포장길 닿은 고을에 신호등이 서고 사고가 줄어든다 (치안 +, 포장길 이동 조금 더 빠름)",
+  "tier": 7,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "rl_elec",
+  "name": "전기 철도(전철)",
+  "desc": "전깃줄에서 힘을 받아 달리는 전동차 (철길 이동 ×0.25)",
+  "tier": 6,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "marines",
+  "name": "해병대 창설",
+  "desc": "배에서 뭍으로 뛰어드는 상륙 부대를 만든다. 상륙 장비로 해병대를 무장한다 (바닷가 전투에 강함)",
+  "tier": 5,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "airforce",
+  "name": "공군 창설",
+  "desc": "공군을 따로 세운다. 비행장을 지을 수 있고, 공군 비행대의 전투력이 1.3배가 된다 (전투기는 「군용 항공」 기술로 만든다)",
+  "tier": 7,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "drone",
+  "name": "군용 드론",
+  "desc": "사람 없이 나는 작은 비행기. 드론대가 주인공 곁을 날며 적을 정밀 타격한다",
+  "tier": 8,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "nv_convoy",
+  "name": "선단 운용",
+  "desc": "상선 여러 척을 군함이 지켜 함께 움직인다. 상단 직속배가 해적을 덜 만나고, 바닷길 짐 손실이 준다",
+  "tier": 4,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "nv_cruiser",
+  "name": "순양함",
+  "desc": "먼바다를 오래 돌아다니며 싸우는 큰 강철 군함 (조선소에서 순양함을 짓는다)",
+  "tier": 5,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "nv_patrol",
+  "name": "초계함",
+  "desc": "바닷가를 지키는 작고 빠른 군함. 맡은 해역 순찰에 강하다 (조선소에서 초계함)",
+  "tier": 6,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "nv_escort",
+  "name": "호위함",
+  "desc": "상선과 큰 군함을 지키는 군함. 선단 호위와 잠수함 사냥을 맡는다 (조선소에서 호위함)",
+  "tier": 6,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "nv_destroyer",
+  "name": "구축함",
+  "desc": "어뢰정을 쫓아내던 빠른 군함에서 자란 함대의 주력 (조선소에서 구축함)",
+  "tier": 6,
+  "fields": [
+   "sea"
+  ]
+ },
+ {
+  "id": "cm_wire",
+  "name": "유선 통신(전화)",
+  "desc": "전깃줄로 목소리를 보낸다. 정보부대의 보고가 빨라지고 넓어진다 (정보력 ×1.3)",
+  "tier": 5,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "cm_radio",
+  "name": "무선 통신",
+  "desc": "전파로 멀리까지 소식을 주고받는다. 정보부대가 먼 바다·외국 소식도 잡는다 (정보력 ×1.6) · 함대 순찰이 더 정확해진다",
+  "tier": 6,
+  "fields": [
+   "phys"
+  ]
+ },
+ {
+  "id": "arch_1_0",
+  "name": "온돌 구들",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 1,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_1_1",
+  "name": "초가 이엉",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 1,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_1_2",
+  "name": "기와 굽기",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 1,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_2_0",
+  "name": "한옥 목구조",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 2,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_2_1",
+  "name": "회벽 미장",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 2,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_2_2",
+  "name": "뒷간 개량",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 2,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_3_0",
+  "name": "벽돌 굽기",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 3,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_3_1",
+  "name": "이층 누각",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 3,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_3_2",
+  "name": "하수 도랑",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 3,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_4_0",
+  "name": "양옥 건축",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 4,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_4_1",
+  "name": "유리 창호",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 4,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_4_2",
+  "name": "실내 화장실",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 4,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_5_0",
+  "name": "연탄",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 5,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_5_1",
+  "name": "상수도",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 5,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_5_2",
+  "name": "수세식 변기",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 5,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_6_0",
+  "name": "아파트",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 6,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_6_1",
+  "name": "보일러 난방",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 6,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_6_2",
+  "name": "엘리베이터",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 6,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_7_0",
+  "name": "고층 빌딩",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 7,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_7_1",
+  "name": "냉난방 설비",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 7,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_7_2",
+  "name": "단열 주택",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 7,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_8_0",
+  "name": "스마트 홈",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_8_1",
+  "name": "친환경 건축",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_8_2",
+  "name": "모듈러 주택",
+  "desc": "생활 · 건축 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "eng_7_3",
+  "name": "지하철",
+  "desc": "현대 · 공학 (새로 추가)",
+  "tier": 7,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "adm_7_3",
+  "name": "무상급식",
+  "desc": "사회 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "adm_8_3",
+  "name": "무상거주",
+  "desc": "사회 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "biz_7_3",
+  "name": "무상생활비",
+  "desc": "사회 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "edu_8_3",
+  "name": "철인정치",
+  "desc": "사회 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "biz_8_3",
+  "name": "로봇 노동",
+  "desc": "사회 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "soc_multi",
+  "name": "다문화 수용",
+  "desc": "사회 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "soc_nation",
+  "name": "민족 개념 주입",
+  "desc": "사회 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "adm"
+  ]
+ },
+ {
+  "id": "cul_6_3",
+  "name": "해외여행",
+  "desc": "현대 · 문화 (새로 추가)",
+  "tier": 6,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_7_3",
+  "name": "K-POP",
+  "desc": "현대 · 문화 (새로 추가)",
+  "tier": 7,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_8_3",
+  "name": "K-툰",
+  "desc": "미래 · 문화 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_kpr",
+  "name": "한국 홍보",
+  "desc": "미래 · 문화 — 음식·관광·문화 행사를 세계에 알린다 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_imp",
+  "name": "해외인재수입",
+  "desc": "현대 · 문화 — 한국말을 익힌 외국 인재 초청 (새로 추가)",
+  "tier": 7,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "arch_6_3",
+  "name": "주차장",
+  "desc": "현대 · 건축 (새로 추가)",
+  "tier": 6,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "arch_7_3",
+  "name": "공항",
+  "desc": "현대 · 건축 (새로 추가)",
+  "tier": 7,
+  "fields": [
+   "arch"
+  ]
+ },
+ {
+  "id": "eng_aitr",
+  "name": "AI 번역",
+  "desc": "미래 · 공학 — 컴퓨터 자동 번역 (새로 추가)",
+  "tier": 8,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "mil_ram",
+  "name": "충차",
+  "desc": "조선 · 군사 — 성문을 부수는 공성 수레 (새로 추가 · 사람 없이 기계와 도구 위주)",
+  "tier": 2,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_tower",
+  "name": "높은 탑 (저격 망루)",
+  "desc": "근대 · 군사 — 명사수를 위한 높은 망루 (새로 추가 · 사람 없이 기계와 도구 위주)",
+  "tier": 4,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_xfire",
+  "name": "교차사격",
+  "desc": "근대 · 군사 — 엇갈린 사격으로 길목을 막는 전술 (새로 추가 · 사람 없이 기계와 도구 위주)",
+  "tier": 5,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "agri_steam",
+  "name": "증기 농기구",
+  "desc": "근대 · 농업 — 증기 탈곡기와 쟁기 (새로 추가 · 사람 없이 기계와 도구 위주)",
+  "tier": 5,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "agri_ice",
+  "name": "내연 농기구",
+  "desc": "현대 · 농업 — 경운기·트랙터·콤바인 (새로 추가 · 사람 없이 기계와 도구 위주)",
+  "tier": 6,
+  "fields": [
+   "agri"
+  ]
+ },
+ {
+  "id": "mil_trench",
+  "name": "참호",
+  "desc": "근대 · 군사 — 땅을 길게 파서 몸을 숨기고 싸우는 도랑과 흙둑 (새로 추가 · 사람 없이 땅·흙둑·모래주머니·철조망 위주)",
+  "tier": 5,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_warcry",
+  "name": "장수 호령",
+  "desc": "조선 · 군사 — 장수의 우렁찬 호령으로 아군을 북돋고 적의 기를 꺾는다 (새로 추가 · 사람 얼굴 없이 북·징·깃발·진영 위주)",
+  "tier": 2,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "ski",
+  "name": "스키",
+  "desc": "조선 · 공학 — 눈 위 나무 스키와 스키 자국, 겨울 산길",
+  "tier": 2,
+  "fields": [
+   "eng"
+  ]
+ },
+ {
+  "id": "mil_horse",
+  "name": "기마술",
+  "desc": "조선 · 군사 — 말 위의 무사 (사람 얼굴 없이 말·안장·등자·고구려 벽화풍 사냥 장면)",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_hbow",
+  "name": "궁기병",
+  "desc": "조선 · 군사 — 말 달리며 활쏘기 (사람 얼굴 없이 말발굽·활·화살비·초원 원형 포위)",
+  "tier": 2,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_mounted",
+  "name": "마상무예",
+  "desc": "조선 · 군사 — 말 위의 창·월도·편곤 (무예도보통지 그림책 느낌, 얼굴 없음)",
+  "tier": 2,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_ski",
+  "name": "월남스키부대",
+  "desc": "현대 · 군사 — 겨울 스키 부대 (흰 위장복 실루엣·스키 자국·눈 덮인 숲)",
+  "tier": 6,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_bike",
+  "name": "자전거무예",
+  "desc": "근대 · 군사 — 자전거 정찰 (자전거 바퀴·좁은 마을길)",
+  "tier": 5,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_moto",
+  "name": "오토바이무예",
+  "desc": "현대 · 군사 — 오토바이·사이드카 기관총",
+  "tier": 6,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_gunfu",
+  "name": "건법 (쌍권총술)",
+  "desc": "근대 · 군사 — 쌍권총 (권총 두 자루·탄피·도는 실루엣)",
+  "tier": 5,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_car",
+  "name": "자동차무예",
+  "desc": "현대 · 군사 — 기관총 얹은 차량이 들판을 달림",
+  "tier": 6,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_tankart",
+  "name": "탱크무예",
+  "desc": "현대 · 군사 — 전차 포탑 회전·행진간 사격",
+  "tier": 7,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_sling",
+  "name": "돌팔매",
+  "desc": "조선 · 군사 — 끈과 돌 (사람 얼굴 없이 돌·가죽 끈·성벽 위 돌무더기)",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_shield",
+  "name": "방패술",
+  "desc": "조선 · 군사 — 나무 방패·문짝 방패 벽에 꽂히는 화살",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_javelin",
+  "name": "투창술",
+  "desc": "조선 · 군사 — 날아가는 짧은 창들",
+  "tier": 1,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_paper",
+  "name": "종이갑옷 (지갑)",
+  "desc": "조선 · 군사 — 겹겹이 붙인 한지 갑옷, 화살이 박혀도 뚫지 못함",
+  "tier": 3,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_rubber",
+  "name": "고무 군장",
+  "desc": "근대 · 군사 — 고무 방독면·우의·장화 (사람 얼굴 없이 장비만)",
+  "tier": 7,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_modern",
+  "name": "현대 군장",
+  "desc": "현대 · 군사 — 방탄모·방탄조끼·무전기 장비 진열",
+  "tier": 7,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_future",
+  "name": "미래 군복",
+  "desc": "미래 · 군사 — 외골격 전투복, 헬멧 화면 (얼굴 없이)",
+  "tier": 8,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "mil_robot",
+  "name": "로봇 군사",
+  "desc": "미래 · 군사 — 바퀴·다리 달린 전투 로봇, 원격 조종 화면",
+  "tier": 8,
+  "fields": [
+   "mil"
+  ]
+ },
+ {
+  "id": "cul_inf",
+  "name": "문화침투",
+  "desc": "우리 노래·드라마·만화·음식을 다른 나라에 퍼뜨린다. 물든 고을은 차지해도 반감이 적다.",
+  "tier": 8,
+  "fields": [
+   "cul"
+  ]
+ },
+ {
+  "id": "cul_nores",
+  "name": "반감제거",
+  "desc": "문화력이 높은 나라의 다스림을 거부하지 않는다. 반감이 사라지고 게릴라가 일어나지 않는다.",
+  "tier": 8,
+  "fields": [
+   "cul"
+  ]
+ }
+]

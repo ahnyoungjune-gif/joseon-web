@@ -1,0 +1,1018 @@
+{
+  "job": "thug",
+  "name": "Valentão de Rua",
+  "chapters": [
+    "Recadeiro dos Becos",
+    "Punho Novato da Feira",
+    "Guarda-Porta de Taberna",
+    "Batedor da Turma do Beco",
+    "Resolvedor das Ruas do Mercado",
+    "Chefe da Turma do Porto",
+    "Sentinela da Feira da Comarca",
+    "Líder dos Valentões da Capital",
+    "Protetor da Rua das Seis Guildas",
+    "Chefe Justiceiro das Oito Províncias"
+  ],
+  "templates": [
+    {
+      "id": "tg01",
+      "m": "scene",
+      "title": "Expulsão de bêbado arruaceiro: {a}",
+      "ladder": [
+        "tasca de vinho turvo da curva da serra",
+        "casa de macarrão à beira do riacho",
+        "barraca de sopa fora do portão",
+        "tasca de caldo de peixe do porto",
+        "casa de sopa de boi junto à posta",
+        "taberna de caldo atrás da magistratura",
+        "adega de vinho turvo de Baedari",
+        "taberna de balcão do cruzamento de Jongno",
+        "salão de vinho fino da avenida Namdaemun",
+        "taberna ribeirinha festiva de Mapo"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: um sujeito completamente embriagado vira a mesa de bebida e berra a plenos pulmões. Os fregueses recuam assustados e o dono quase chora temendo ver a louça quebrada, exigindo pôr o homem na rua depressa.",
+        "opts": [
+          {
+            "t": "Agarrar de um golpe o cinto e o cangote, erguê-lo no ar e depositá-lo no estrado fora da porta",
+            "stat": "str",
+            "ok": "Carregado para fora sem chance de espernear, o bêbado tomou a brisa fria e roncou manso sob aplausos da clientela.",
+            "ko": "O bêbado abraçou um pilar e tombou uma mesa de caldo antes de ser empurrado a custo porta afora."
+          },
+          {
+            "t": "Soltar uma risada franca, passar o braço pelo ombro dele e levá-lo para fora prometendo mesa melhor",
+            "stat": "cha",
+            "ok": "Amansado na hora, o bêbado saiu andando com as próprias pernas chamando todos de irmãos, sem trincar uma tigela.",
+            "ko": "Desconfiado de conversa fiada, o homem redobrou a gritaria e esticou o bate-boca na soleira."
+          },
+          {
+            "t": "Tocar de leve no tornozelo de apoio quando ele brandir o braço para fazê-lo sentar no chão sem força",
+            "stat": "tac",
+            "ok": "Caindo sentado pelo próprio embalo, perdeu toda a valentia e retirou-se amparado pelos companheiros.",
+            "ko": "O passo cambaleante imprevisível escapou da rasteira e derrubou duas garrafas de bebida no chão."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg02",
+      "m": "scene",
+      "title": "Repulsão de vadios forasteiros importunando: {a}",
+      "ladder": [
+        "velho trançador de sandálias de palha",
+        "rapaz desgrenhado do tabuleiro de puxa-puxa",
+        "mulher com cesto de queijo de soja à cabeça",
+        "funileiro ambulante de pequeno fole aberto",
+        "viúva com banca estendida de pano de algodão",
+        "vendedor ambulante de potes pousados no chão",
+        "mascate com esteira de peixe seco aberta",
+        "mercador que mede grãos no beco do arroz",
+        "vendedor de pincéis e tinta sob Gwangtonggyo",
+        "corretor de pescado do mercado de Chilpae"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: arruaceiros desconhecidos de fora deitaram-se bem em frente à banca exigindo taxa de ponto aos gritos. As mercadorias arrumadas com tanto suor correm risco de rolar na terra se ninguém intervier já.",
+        "opts": [
+          {
+            "t": "Torcer com firmeza o pulso do cabecilha até estalar e ordenar aos brados que sumam dali na hora",
+            "stat": "str",
+            "ok": "Pálidos diante da força férrea nas mãos, os vadios dispararam em fuga sem olhar para trás sob vivas dos feirantes.",
+            "ko": "O bando avançou todo de uma vez, rasgando a barra da roupa numa briga embolada na poeira."
+          },
+          {
+            "t": "Dizer em tom glacial a lei deste território e o nome da nossa turma para que recuem por conta própria",
+            "stat": "spe",
+            "ok": "Subjugados pela voz grave e pelo olhar cortante, os forasteiros pigarrearam sem jeito e baixaram a crista.",
+            "ko": "Como vinham de longe e desconheciam a fama local, foi preciso ensinar respeito com os punhos."
+          },
+          {
+            "t": "Chamar em voz alta os feirantes vizinhos para cercá-los por todos os lados e envergonhá-los em público",
+            "stat": "tac",
+            "ok": "Cercados pelos olhares duros de dezenas de comerciantes, os arruaceiros baixaram a cabeça e escapuliram.",
+            "ko": "Os feirantes intimidados hesitaram em chegar junto, deixando a parada dura de um contra três."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg03",
+      "m": "scene",
+      "title": "Cobrança de caloteiro teimoso que deve: {a}",
+      "ladder": [
+        "conta fiada de bebida da quitanda",
+        "serviço de afiar enxada na forja",
+        "pagamento de costura feita por encomenda",
+        "taxa de pilar grãos no moinho",
+        "frete de travessia de carga na balsa",
+        "conta de forragem e pouso na estrebaria",
+        "valor dos caibros fornecidos pela madeireira",
+        "dívida de seda cortada fiado na loja",
+        "conta de ginseng preparado na botica",
+        "frete de transporte em barco grande fretado"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: o vencimento já ficou longe para trás, mas o caloteiro finge descaradamente que nada deve. Angustiado, o pequeno dono do negócio veio implorar ajuda para reaver ao menos o valor principal.",
+        "opts": [
+          {
+            "t": "Postar-se de braços cruzados com os companheiros diante do portão para ferir o brio dele perante a vizinhança",
+            "stat": "cha",
+            "ok": "Corando sob os cochichos dos vizinhos, o caloteiro saiu apressado e entregou com as duas mãos a fieira de moedas.",
+            "ko": "O sujeito escapuliu sorrateiro pela porta dos fundos, deixando o grupo de mãos abanando no portão vazio."
+          },
+          {
+            "t": "Apresentar item por item o livro e os comprovantes, intimando-o a escolher entre pagar já ou responder na magistratura",
+            "stat": "biz",
+            "ok": "Sem saída diante da conta irrefutável, o devedor tirou debaixo da arca a bolsa escondida e quitou tudo.",
+            "ko": "Tentou empurrar quinquilharias velhas em vez de moeda viva, rendendo apenas metade após muita discussão."
+          },
+          {
+            "t": "Ergueur com uma só mão a mó de pedra do pátio e mudá-la de lugar em silêncio para exibir força pura",
+            "stat": "str",
+            "ok": "Gelado de espanto diante de tamanha força, o sujeito trêmulo pagou a dívida inteira com gratificação por cima.",
+            "ko": "Na exibição de força esbarrou na tampa de um pote de molho e quebrou-a, abrindo discussão sobre o estrago."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg04",
+      "m": "scene",
+      "title": "Desmonte de roda de trapaça que depena: {a}",
+      "ladder": [
+        "velho camponês vindo da venda de um boi",
+        "peão de lavoura com a paga anual nas mãos",
+        "rapaz da roça trazendo economias do casamento",
+        "lenhador com as moedas da lenha vendida",
+        "vendedor de sal de armação já vazia às costas",
+        "colhedor serrano que acabou de vender ginseng",
+        "jovem barqueiro recém-pago da barcaça fiscal",
+        "letrado provinciano recém-chegado para os exames",
+        "escrivão distrital encarregado de verba de tributo",
+        "preposto em serviço da guilda mercantil de Gaeseong"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: num canto recolhido da rua, falsos apostadores abriram esteira visando esvaziar o bolso da vítima. Hipnotizado pelas peças viciadas, o incauto está prestes a perder toda a bolsa suada se ninguém cortar o golpe.",
+        "opts": [
+          {
+            "t": "Apontar com precisão a peça repetida oculta na manga e desmascarar a trapaça diante dos curiosos",
+            "stat": "int",
+            "ok": "Quando duas peças idênticas caíram do punho do trapaceiro, a banca ruiu na hora e o dinheiro ficou salvo.",
+            "ko": "Ardilosa como enguia, a figura engoliu a peça num lampejo, sumindo com a prova e armando bate-boca."
+          },
+          {
+            "t": "Pisar com estrondo no centro da esteira para travar o jogo e agarrar dois comparsas pelo colarinho",
+            "stat": "str",
+            "ok": "Acovardados pela investida brutal, os vigaristas largaram todas as apostas no chão e dispararam em fuga.",
+            "ko": "Ao fugir para todos os lados, os comparsas espalharam moedas na poeira, dando enorme trabalho para catar tudo."
+          },
+          {
+            "t": "Entrar na roda fingindo ar ingênuo e agarrar em flagrante o pulso do banqueiro no ato da troca",
+            "stat": "tac",
+            "ok": "Pego com a mão na massa, o vigarista não pôde reagir e devolveu até o dinheiro arrancado de outras vítimas.",
+            "ko": "O olheiro atento gritou a senha de alerta antes, permitindo ao bando enrolar a esteira e sumir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg05",
+      "m": "scene",
+      "title": "Mediação de disputa territorial de trabalho: {a}",
+      "ladder": [
+        "pátio de cargas da balsa fora da aldeia",
+        "feira de lenha debaixo da ponte do córrego",
+        "depósito de carvão fora da muralha",
+        "parada de carroças de boi da encruzilhada",
+        "porto fluvial de descarga de jangadas de madeira",
+        "pátio de carroças da praça da feira distrital",
+        "atracadouro de barcaças ao lado do celeiro fiscal",
+        "cais salineiro do porto de Seogang",
+        "pátio madeireiro ribeirinho de Yongsan",
+        "ancoradouro de naus grandes em Jemulpo"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: os carregadores antigos do ponto e uma turma recém-chegada enfrentam-se de varas de carga em punho. Qualquer faísca desencadeará pancadaria grossa, despejando os fardos na água e na lama.",
+        "opts": [
+          {
+            "t": "Caminhar firme para o meio das duas fileiras e partir ao meio com as mãos nuas o bastão mais grosso",
+            "stat": "str",
+            "ok": "Fez-se silêncio imediato como banho de água fria, e os dois líderes baixaram as varas pedindo arbitragem.",
+            "ko": "Os dois lados exaltados avançaram juntos e acertaram um golpe no ombro antes de serem apartados."
+          },
+          {
+            "t": "Montar na hora uma escala justa dividindo barcos da manhã e barcos da tarde entre as duas turmas",
+            "stat": "biz",
+            "ok": "Diante da conta limpa onde ninguém saía perdendo, ambos os bandos assentiram e apertaram as mãos.",
+            "ko": "Cada lado quis ficar com o turno mais rendoso, arrastando a conversa em cálculos espinhosos."
+          },
+          {
+            "t": "Ir direto ao ponto avisando que, se estragarem a carga na briga, os mercadores cortarão serviço dos dois lados",
+            "stat": "spe",
+            "ok": "Percebendo que o sustento corria perigo, os dois grupos esfriaram a cabeça e voltaram aos seus postos.",
+            "ko": "Rapazes de sangue quente gritaram que o orgulho vinha antes da paga, deixando a garganta rouca até acalmá-los."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg06",
+      "m": "scene",
+      "title": "Desobstrução de caminho tomado por arruaceiros: {a}",
+      "ladder": [
+        "beco estreito do muro junto ao poço",
+        "viela estreita atrás da árvore sagrada",
+        "pinguela de tronco único sobre o riacho",
+        "trilha de encosta além do altar de pedras",
+        "atalho do bambuzal atrás da escola confuciana",
+        "caminho do dique dos salgueiros fora do Portão Sul",
+        "viela traseira dos casarões de Bukchon",
+        "cabeceira da ponte Supyogyo em Cheonggyecheon",
+        "caminho de ronda da muralha junto a Sungnyemun",
+        "estrada noturna de Wangsimni fora do Portão Leste"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: ao cair do crepúsculo, sujeitos mal-encarados plantaram-se no meio da passagem esbarrando o ombro nos transeuntes para puxar briga. Assustados, os moradores precisam dar voltas enormes e ficam presos no caminho.",
+        "opts": [
+          {
+            "t": "Chocar ombro com ombro de frente contra o líder, derrubá-lo no chão e escancarar a passagem",
+            "stat": "str",
+            "ok": "Vendo o chefe estatelado com um só tranco firme como rocha, os comparsas espalharam-se apavorados.",
+            "ko": "O adversário também tinha porte pesado, exigindo dura troca de socos até expulsar o grupo."
+          },
+          {
+            "t": "Soltar com naturalidade o falso aviso de que a patrulha policial está dobrando a esquina logo adiante",
+            "stat": "tac",
+            "ok": "Assustados só de ouvir falar nos guardas, os valentões alvoroçaram-se e sumiram sozinhos pelos becos.",
+            "ko": "Um comparsa esperto espiou a esquina e descobriu o blefe, obrigando a resolver no braço."
+          },
+          {
+            "t": "Repreendê-los em voz grave e firme perguntando que papelão é aquele no caminho dos mais velhos do bairro",
+            "stat": "cha",
+            "ok": "Oprimidos pela presença imponente e pelo brio veterano, os baderneiros abriram passagem em silêncio.",
+            "ko": "Esquentados pela bebida, não deram ouvidos às palavras até levarem um bom chacoalhão pelo colarinho."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg07",
+      "m": "scene",
+      "title": "Vigília noturna de proteção de armazém: {a}",
+      "ladder": [
+        "celeiro de grãos do quintal de casa rural",
+        "depósito de gergelim da prensa de óleo",
+        "abrigo de talhas de fermentação da cervejaria",
+        "galpão de ferro bruto estocado da ferraria",
+        "armazém de fardos da guilda de tecidos da feira",
+        "depósito de peixe seco do corretor do porto",
+        "armazém de ervas medicinais da feira de botica",
+        "depósito atacadista de sedas das Seis Guildas",
+        "armazém ribeirinho de sacas de sal em Mapo",
+        "cofre central da guilda de ginseng de Songdo"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: com os boatos recentes de gatunos rondando a área, o dono perdeu o sono e veio pedir guarda. Sob treva fechada onde as nuvens encobrem até o luar, é preciso apurar o ouvido para qualquer passo ao redor.",
+        "opts": [
+          {
+            "t": "Revezar os companheiros na sombra dos muros e acessos do telhado para não deixar passar nem uma formiga",
+            "stat": "tac",
+            "ok": "Na madrugada, o ladrão que escalava o muro cruzou o olhar com a tocaia e disparou em fuga desesperada.",
+            "ko": "Num cochilo de um vigia o gatuno chegou a tocar no ferrolho, mas foi enxotado por um triz."
+          },
+          {
+            "t": "Acender fogueira no centro do pátio e permanecer sentado firme apoiado num grosso porrete de carvalho",
+            "stat": "str",
+            "ok": "Só a silhueta possante ao fogo e o pigarro trovejante bastaram para afastar qualquer ladrão das redondezas.",
+            "ko": "Firme sob o sereno gelado da madrugada, amanheceu com o corpo inteiro duro e dolorido."
+          },
+          {
+            "t": "Esticar cordões cheios de guizos sonoros nas frestas dos cadeados e grades para acusar qualquer toque",
+            "stat": "cra",
+            "ok": "Mal mexeram na janela traseira, os guizos tilintaram claro e o ladrão foi agarrado fácil pelo cangote.",
+            "ko": "Gatos de rua esbarraram no fio três vezes seguidas na escuridão, causando corridas em falso."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg08",
+      "m": "scene",
+      "title": "Enquadramento disciplinar de subordinado faltoso: {a}",
+      "ladder": [
+        "caçula recadeiro que faltou à incumbência",
+        "novato da turma que pendurou sopa fiada",
+        "subalterno do beco que tratou feirantes sem respeito",
+        "batedor de frente que puxou briga embriagado",
+        "homem da turma que intimidou carregadores do porto",
+        "operacional da feira flagrado rondando banca de jogo",
+        "valentão destacado que foi puxar rixa no bairro vizinho",
+        "jovem subchefe atrasado em contas de taberna na capital",
+        "chefe de esquadra que relaxou na escolta da caravana",
+        "líder local que usou o nome da turma para exigir banquetes"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: chegaram queixas repetidas dos mais velhos do bairro contra o mau proceder cometido. Numa irmandade que preza a honra acima de tudo, importunar gente humilde exige corretivo exemplar.",
+        "opts": [
+          {
+            "t": "Fazê-lo ajoelhar diante de toda a turma e mandá-lo ir pessoalmente pedir perdão sincero ao vizinho lesado",
+            "stat": "cha",
+            "ok": "Envergonhado pela repreensão franca, o rapaz enxugou as lágrimas e até varreu limpo o pátio do vizinho.",
+            "ko": "Baixou a cabeça só da boca para fora resmungando pelas costas e precisou levar segunda bronca severa."
+          },
+          {
+            "t": "Impor como castigo a limpeza dos becos da feira e o transporte pesado de baldes d'água para pagar com suor",
+            "stat": "tac",
+            "ok": "Suando em bicas sob a canga pesada d'água, sentiu na pele o valor sagrado do ganha-pão do povo.",
+            "ko": "Tentou fazer corpo mole escondido e obrigou a vigiá-lo de perto até o último balde, dobrando o trabalho."
+          },
+          {
+            "t": "Empunhar a vara de disciplina e aplicar vergastadas firmes nas panturrilhas para gravar a lei rigorosa do grupo",
+            "stat": "str",
+            "ok": "O corretivo severo como geada endireitou de imediato a postura relaxada de toda a irmandade.",
+            "ko": "Apavorado, o sujeito correu em círculos pelo pátio, arranhando um pouco a compostura até ser agarrado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg09",
+      "m": "scene",
+      "title": "Captura de batedor de carteira que furtou: {a}",
+      "ladder": [
+        "saquinho de moedas da cintura da velhinha",
+        "bolsinha de seda com grampo de recém-casada",
+        "trouxinha de linho com dinheiro de remédio de camponesa",
+        "cinto de moedas suado de mascate ambulante",
+        "bolsa de placa de identidade na túnica de um letrado",
+        "algibeira de couro com a féria do carpinteiro",
+        "cinto de seda com a venda de ginseng selvagem",
+        "porta-documentos com letras comerciais de lojista",
+        "sacola de brocado com prata de um intérprete",
+        "estojo de sinete com notas lacradas de grande mercador"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: no meio do aperto da multidão, dedos ligeiros arrancam o volume e disparam como o vento. Enquanto a vítima desaba em pranto, é preciso traçar de cabeça o labirinto dos becos e cortar caminho pela frente.",
+        "opts": [
+          {
+            "t": "Saltar o muro do atalho conhecido como a palma da mão e barrar a passagem bem na cara do fugitivo",
+            "stat": "tac",
+            "ok": "Dando de frente na curva fechada, o ladrão levou tamanho susto que devolveu o furto com as duas mãos.",
+            "ko": "Tropeçou em potes empilhados no atalho, atrasou um passo e teve de correr até esgotar o fôlego."
+          },
+          {
+            "t": "Abrir caminho feito touro entre bancas e armações de carga em perseguição implacável até agarrar o cangote",
+            "stat": "str",
+            "ok": "Vencido pelo fôlego inesgotável na caçada, o gatuno perdeu as pernas e rolou sozinho na terra.",
+            "ko": "Travado pela multidão, só resvalou na barra da roupa e precisou soltar os companheiros para reaver o furto."
+          },
+          {
+            "t": "Soltar assobio agudo de sinal aos companheiros espalhados pela feira para fechar o cerco como rede",
+            "stat": "cha",
+            "ok": "Saltando de cada esquina, os irmãos trancaram todas as saídas e prenderam o ladrão como rato na talha.",
+            "ko": "O barulho da feira abafou o assobio num flanco, por onde o sujeito escapuliu dando canseira extra."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg10",
+      "m": "scene",
+      "title": "Resistência na soleira contra despejo injusto: {a}",
+      "ladder": [
+        "mãe viúva inquilina de casebre humilde",
+        "estudante pobre alojado num quarto de palha",
+        "velho ferreiro que aluga pequeno galpão de fole",
+        "avó que fermenta pasta de soja num barracão",
+        "casal vendedor de bolos de arroz na esquina",
+        "taberneira de caldeirão de sopa no canto da feira",
+        "escrivão aposentado com banca de petições diante da sede",
+        "quarto de costura ao lado do lavadouro de Cheonggyecheon",
+        "velho livreiro de aluguel nos fundos de Jongno",
+        "dispensário gratuito mantido por médicos pobres em Namchon"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: um senhorio ganancioso trouxe capangas truculentos para jogar na rua os pertences humildes do morador. Como o prazo combinado ainda vigora de pleno direito, é hora de barrar o abuso nem que seja com o próprio peito.",
+        "opts": [
+          {
+            "t": "Plantar-se firme como montanha entre os batentes da porta avisando que ninguém encosta um dedo ali",
+            "stat": "str",
+            "ok": "Intimidados pelo porte largo e olhar feroz, os capangas contratados largaram as ferramentas e recuaram.",
+            "ko": "Os brutamontes empurraram juntos pelos dois lados fazendo a porta ranger, custando suor para segurar."
+          },
+          {
+            "t": "Apresentar o recibo do aluguel pago junto aos vizinhos como testemunhas e cobrar a multa por quebra do trato",
+            "stat": "int",
+            "ok": "Diante da razão cristalina e da repreensão dos anciãos da rua, o senhorio corou e respeitou o prazo.",
+            "ko": "O proprietário tapou os ouvidos teimando aos gritos e arrastou a contenda numa discussão interminável."
+          },
+          {
+            "t": "Chamar à parte o líder dos capangas contratados e apelar à honra das ruas para não arrancar lágrimas de pobres",
+            "stat": "cha",
+            "ok": "Ouvindo a verdade, o chefe rival atirou a diária aos pés do senhorio e retirou seu bando dali.",
+            "ko": "Como vinham de fora pensando só em dinheiro, não ouviram razão e tiveram de ser repelidos à força."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg11",
+      "m": "scene",
+      "title": "Escolta noturna de carroça carregada com: {a}",
+      "ladder": [
+        "sacas de arroz novo levadas para o dia de feira",
+        "peças de algodão para acolchoados de casamento",
+        "blocos frescos de fermento destinados à cervejaria",
+        "volumes de baixela de latão para loja de utensílios",
+        "fardos de peixe seco enviados ao corretor do porto",
+        "rolos de papel tradicional saídos da oficina da vila",
+        "caixas de chifre tenro de cervo rumo à feira de ervas",
+        "arcas de porcelana branca destinadas às lojas da capital",
+        "feixes de esteiras floridas de Ganghwa para repartição",
+        "baús de vasos de prata transferidos à sede da guilda"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: correm notícias de salteadores e vadios rondando a serra à noite, levando o dono da carga a pedir escolta. Como perder um só volume abala o sustento de muitas famílias, é preciso vigiar cada sombra até o destino.",
+        "opts": [
+          {
+            "t": "Atirar pedras primeiro nos matagais fechados de tocaia para quebrar o ímpeto de ladrões escondidos",
+            "stat": "tac",
+            "ok": "Os comparsas ocultos atrás das rochas acharam que tinham sido vistos e fugiram sem sequer dar as caras.",
+            "ko": "Vasculhou apenas o mato da frente e foi surpreendido por bandidos vindos de trás, tendo de se defender às pressas."
+          },
+          {
+            "t": "Ergueur alto a tocha acesa caminhando na vanguarda com brado possante para desencorajar qualquer ataque",
+            "stat": "str",
+            "ok": "O passo firme de gigante e o brio cortante fizeram os vultos na mata recuarem, garantindo chegada tranquila.",
+            "ko": "A roda atolou fundo na lama; entre vigiar sombras e empurrar a carroça, terminou o trajeto exausto."
+          },
+          {
+            "t": "Travar amizade prévia com a turma da taberna do alto da serra para receber guia nos trechos perigosos",
+            "stat": "cha",
+            "ok": "Com valentões locais alumiando a frente e a retaguarda, a travessia noturna correu mansa como passeio.",
+            "ko": "Pagou bebida farta demais à turma do alto do passo e viu a paga da escolta cair pela metade."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg12",
+      "m": "scene",
+      "title": "Reconciliação de vizinhos em disputa por ponto: {a}",
+      "ladder": [
+        "lavadouro comunitário na entrada da aldeia",
+        "estrado sombreado de descanso junto ao marco de madeira",
+        "comporta que reparte água do riacho entre várzeas",
+        "esquina movimentada à entrada da feira quinquenal",
+        "ponto de proa de chamada de passageiros no porto",
+        "fonte de água mineral servida por cuia",
+        "setor matinal de verduras diante do portão da muralha",
+        "área de tendas de mascates na praça da Torre do Sino",
+        "rampa de atracação de barcos pesqueiros em Mapo",
+        "pátio de descarga diante do depósito de gelo do rio Han"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: vizinhos exaltaram a voz quase às vias de se agarrarem pelo colarinho disputando o uso do lugar. Em vez de impor força bruta, cumpre preservar o brio de ambos traçando turnos e limites claros sem rancor futuro.",
+        "opts": [
+          {
+            "t": "Pôr um pote cheio de vinho de arroz no meio, ouvir os dois lados até o fim e traçar a divisa meio a meio",
+            "stat": "cha",
+            "ok": "Abrandados por uma tigela fresca de bebida, os dois sorriram sem jeito e acataram de bom grado a linha marcada.",
+            "ko": "Com as tigelas girando, desenterraram mágoas antigas e custou muito suor para conter nova discussão."
+          },
+          {
+            "t": "Entalhar plaquetas justas revezando o lugar da frente entre dias ímpares e dias pares",
+            "stat": "int",
+            "ok": "A saída engenhosa onde ninguém saía no prejuízo arrancou elogios até dos anciãos que assistiam.",
+            "ko": "Voltaram a implicar na conta dos dias de grande feira, exigindo acrescentar regras miúdas de compensação."
+          },
+          {
+            "t": "Remover com as próprias mãos pedras e mato ao redor para alargar o espaço de modo que caibam os dois com folga",
+            "stat": "str",
+            "ok": "Vendo o suor derramado de mangas arregaçadas para ampliar o chão, ambos ficaram sem graça e dividiram tudo em paz.",
+            "ko": "Uma rocha enterrada mais fundo que o previsto esfolou as palmas das mãos e deixou as costas moídas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg13",
+      "m": "scene",
+      "title": "Anulação de contrato abusivo de usura contra: {a}",
+      "ladder": [
+        "casa de lenhador que pediu dinheiro para remédio da mãe",
+        "meeiro que tomou emprestada uma medida de cevada na seca",
+        "tecelã que empenhou o tear de madeira para cobrir despesa",
+        "velho pescador com as redes retidas em garantia",
+        "carroceiro cujos dois bois foram dados em penhor",
+        "oleiro pobre que guarda a última brasa do forno",
+        "barqueiro endividado após a cheia destruir seu barco",
+        "pequeno lojista de Namdaemun que empenhou os móveis",
+        "artesão de latão que perdeu a tenda num incêndio",
+        "armador portuário arruinado por carga perdida na tormenta"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: um agiota cruel cobra juros inchados várias vezes acima do principal para tomar até as ferramentas de sustento da família. É preciso desmontar a escritura viciada em truques de números e cortar essa extorsão.",
+        "opts": [
+          {
+            "t": "Apontar o teto legal de juros do reino e os algarismos retocados a tinta, ameaçando levar a fraude à corte",
+            "stat": "int",
+            "ok": "Flagrado na adulteração a nanquim, o agiota empalideceu, aceitou só o valor legal e rasgou o papel na hora.",
+            "ko": "O usurário astuto exibiu espaço em branco já carimbado, obrigando a buscar mais testemunhas."
+          },
+          {
+            "t": "Bater firme na mesa o valor principal cotizado pela irmandade e ordenar a devolução imediata da garantia",
+            "stat": "biz",
+            "ok": "Pressionado pelo dinheiro vivo à vista e pelo porte gélido, o agiota devolveu a escritura sem murmurar.",
+            "ko": "O sujeito implicou até com taxas miúdas, obrigando a raspar o fundo dos bolsos para fechar a conta."
+          },
+          {
+            "t": "Denunciar em voz alta diante da loja a usura desumana praticada ali para afastar toda a freguesia",
+            "stat": "spe",
+            "ok": "Apavorado com a ruína da reputação na praça, o usurário correu para fora abanando as mãos e cancelou os juros.",
+            "ko": "Travou bate-boca ruidoso com os guardas da porta até ficar rouco antes de arrancar concessão."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg14",
+      "m": "scene",
+      "title": "Retirada discreta de baderneiros que estragam: {a}",
+      "ladder": [
+        "banquete de setenta primaveras do ancião vizinho",
+        "cerimônia nupcial no pátio da aldeia",
+        "beira de riacho de lavar cabelos no dia de Dano",
+        "terreiro da fogueira ritual da primeira lua cheia",
+        "roda de funâmbulos da trupe itinerante na feira",
+        "festa de música para dar boas-vindas ao novo magistrado",
+        "trajeto do cortejo festivo de aprovado nos exames",
+        "encontro poético sob folhas de outono em Namsangol",
+        "procissão tradicional sobre a ponte Gwangtonggyo",
+        "arena de dança de máscaras na festa da capital"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: penetras malcriados meteram-se no meio da festa alegre, devorando os pratos e puxando encrenca. Sem estragar o clima festivo, é preciso apanhá-los discretamente e pô-los para fora sem alarde.",
+        "opts": [
+          {
+            "t": "Chegar junto no compasso exato em que a música sobe, enganchar os braços pelos dois lados e tirá-los de canto",
+            "stat": "tac",
+            "ok": "Sem que nenhum convidado notasse, levou os arruaceiros ao beco vizinho e deu-lhes boa lição antes de mandá-los embora.",
+            "ko": "Um deles berrou resistindo, sendo preciso cobrir o grito com batidas fortes de gongo ao arrastá-lo."
+          },
+          {
+            "t": "Sussurrar com malícia que há mesa farta de bebida grátis nos fundos para atraí-los para fora do pátio",
+            "stat": "cha",
+            "ok": "Tentados pela bebida de graça, os penetras saíram rindo atrás do convite e deixaram a festa em paz.",
+            "ko": "Lá fora exigiram de verdade a bebida prometida, custando algumas tigelas de vinho para despachá-los."
+          },
+          {
+            "t": "Apertar firme o ponto sensível do ombro e o pulso para calar qualquer grito e conduzi-los andando para fora",
+            "stat": "str",
+            "ok": "Dominados pelo aperto férreo que travava os joelhos, os baderneiros saíram mansos de cabeça baixa.",
+            "ko": "Exagerou um triz na pressão e arrancou um gemido agudo que fez os convidados ao lado virarem o rosto."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg15",
+      "m": "scene",
+      "title": "Expulsão de vendedor charlatão que oferece: {a}",
+      "ladder": [
+        "garrafas de óleo de perila batizadas com água",
+        "cevada velha misturada com grãos de areia",
+        "pílulas milagrosas amassadas só com farinha de cevada",
+        "tigelas moles de latão falso lustradas com cal",
+        "raízes comuns coladas com barbas fingindo ginseng selvagem",
+        "peças de algodão podre endurecidas só à base de goma",
+        "relhas de arado mal fundidas cheias de trincas ocultas",
+        "caixinhas de almíscar falso só com água perfumada na borda",
+        "pó de barro tingido vendido como cinábrio fino",
+        "barras de chumbo revestidas por fora com folha de prata"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: um trapaceiro de lábia afiada juntou moradores ingênuos e pede preço exorbitante jurando vender artigo raro. Antes que vizinhos humildes abram a bolsa, é preciso provar a fraude e enxotá-lo da feira.",
+        "opts": [
+          {
+            "t": "Avançar diante da roda testando cheiro e textura ao vivo para expor cada sinal da falsificação",
+            "stat": "int",
+            "ok": "Revelada a farsa à luz do sol, o povo indignado bradou junto e o charlatão fugiu sem nem fechar o fardo.",
+            "ko": "O vigarista trocou rápido pela amostra verdadeira escondida, exigindo revistar duas vezes para provar o golpe."
+          },
+          {
+            "t": "Desafiar em voz trovejante o próprio vendedor a engolir ou bater firme sua mercadoria para fazê-lo tremer",
+            "stat": "spe",
+            "ok": "Sem coragem de testar a própria fraude e suando frio, o sujeito devolveu as moedas e deu no pé.",
+            "ko": "Descarado, desfiou sofismas teimosos e obrigou a elevar a voz num embate demorado na praça."
+          },
+          {
+            "t": "Agarrar pelo cangote o comparsa infiltrado como comprador entusiasmado até fazê-lo confessar a armação",
+            "stat": "tac",
+            "ok": "Assim que o falso freguês entregou o jogo, a roda desmoronou na hora sem ninguém perder uma moeda.",
+            "ko": "Quase agarrou um curioso inocente por engano, tendo de conferir os sinais de olhar por um fio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg16",
+      "m": "scene",
+      "title": "Acompanhamento seguro na rua escura para: {a}",
+      "ladder": [
+        "menino vizinho voltando com pacotes de ervas da botica",
+        "moça costureira voltando tarde do serviço",
+        "velha vendedora de ervas após encerrar a sobra da feira",
+        "pequeno aprendiz saindo tarde da lição na escolinha",
+        "parteira apressada a caminho de um parto difícil",
+        "funcionário local levando nos braços papéis de impostos",
+        "mulher regressando após levar comida a parente preso",
+        "jovem escriturário que fechou à noite o livro da loja",
+        "costureira do palácio saindo do plantão da Clínica Real",
+        "administrador de guilda trazendo letras altas sob a veste"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: vultos suspeitos rondam a rua deserta e escura, gelando os passos de quem precisa voltar sozinho. É hora de escoltar em silêncio até a soleira de casa, vigiando frente e costas contra qualquer maldade.",
+        "opts": [
+          {
+            "t": "Caminhar alguns passos à frente de lanterna erguida contando casos leves para espantar o medo",
+            "stat": "cha",
+            "ok": "A prosa calorosa desfez a tensão e levou a pessoa entre risos em total segurança até cruzar o portão.",
+            "ko": "A cara fechada de rua assustou de início quem era escoltado, custando gestos mansos até explicar a boa intenção."
+          },
+          {
+            "t": "Estacar firme voltado para os passos suspeitos atrás, lançando olhar cortante e um pigarro retumbante",
+            "stat": "str",
+            "ok": "Basta ver os ombros largos na penumbra para o gatuno à espreita sumir depressa pela viela lateral.",
+            "ko": "Cães vadios saíram latindo do beco, atrasando a caminhada enquanto o bastão os enxotava."
+          },
+          {
+            "t": "Guiar por rota iluminada priorizando avenidas largas onde circula a ronda policial noturna",
+            "stat": "tac",
+            "ok": "Contornando todos os becos cegos, chegou sem sustos e viu a família sair descalça para agradecer.",
+            "ko": "O desvio mais comprido cansou as pernas de quem vinha junto, exigindo carregar também a trouxa no trecho final."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg17",
+      "m": "scene",
+      "title": "Acordo de limites entre chefes diante de bebida: {a}",
+      "ladder": [
+        "entrada da rua do poço da aldeia de baixo",
+        "beco leste da feira quinquenal fora da muralha",
+        "vila de tabernas além da ponte de Namcheon",
+        "praça da feira diante dos cochos da posta",
+        "rua das bancas de peixe do porto de Sampo",
+        "rua traseira da pousada oficial fora do Portão Norte",
+        "feira de hortaliças além da ladeira de Aeogae",
+        "rua de tecidos do grande mercado de Baeogae",
+        "becos a leste das Seis Guildas em Unjongga",
+        "faixa mercantil fluvial dos oito portos de Gyeonggang"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: ferve a queda de braço com o bando rival, pois ambos reclamam a guarda daquela praça. Para não ferir os mais novos à toa, os dois líderes sentam-se frente a frente com tigelas de bebida para riscar a divisa limpa.",
+        "opts": [
+          {
+            "t": "Esvaziar de um trago uma tigela cheia de aguardente forte pregando lealdade larga e sustento partilhado",
+            "stat": "cha",
+            "ok": "Admirado com a grandeza de espírito, o chefe rival pediu brinde de irmandade e cedeu a linha divisória.",
+            "ko": "A conversa virou disputa de resistência nos copos e deixou dor de cabeça lancinante ao amanhecer."
+          },
+          {
+            "t": "Calcular no detalhe as cotas de guarda da feira e descarga de fardos para apresentar partilha onde todos comam",
+            "stat": "biz",
+            "ok": "Vendo vantagem concreta na proposta, o líder adversário bateu o ábaco e selou o acordo sem ressalvas.",
+            "ko": "As contas empataram duro em torno de uma esquina rendosa, esvaziando os pratos numa longa queda de braço."
+          },
+          {
+            "t": "Tocar sutilmente nas brechas do bando rival e nos movimentos da magistratura para mostrar quem perde mais na briga",
+            "stat": "tac",
+            "ok": "Atingido no ponto exato, o chefe oposto pigarreou e estendeu primeiro a mão para evitar tumulto.",
+            "ko": "O rival tomou o aviso sutil como ameaça aberta, azedando a mesa até novos brindes acalmarem os ânimos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg18",
+      "m": "scene",
+      "title": "Salvamento de bens de vizinhos em emergência: {a}",
+      "ladder": [
+        "casebre de palha destelhado por vendaval súbito",
+        "choça à beira do córrego inundada pelo dique rompido",
+        "galpão de lenha atingido por brasas do fogão",
+        "estábulo de caibros arriados sob nevasca pesada",
+        "loja de arroz em baixada invadida pela enxurrada",
+        "banca de porto cujo toldo desabou na ventania",
+        "armazém da pousada oficial fumegando após um raio",
+        "pátio madeireiro do rio Han com toras levadas na cheia",
+        "beco das lojas de óleo de Jongno tomado por labaredas",
+        "barcaça fiscal de Mapo à deriva com cabos partidos"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: o desastre repentino virou os arredores de pernas para o ar enquanto os moradores batem os pés sem saber o que fazer. É hora de comandar os irmãos calejados no braço para pôr a salvo os bens mais preciosos.",
+        "opts": [
+          {
+            "t": "Abraçar nos dois braços as arcas e talhas mais pesadas correndo na frente para abrir caminho",
+            "stat": "str",
+            "ok": "Vendo o chefe abrir passagem com força descomunal, companheiros e jovens do bairro uniram-se e salvaram tudo.",
+            "ko": "Quis carregar dois volumes de uma vez, escorregou no barro, ralou o joelho e ensopou a roupa."
+          },
+          {
+            "t": "Perfilar os companheiros em fila dupla passando os objetos de mão em mão em ritmo veloz para fora",
+            "stat": "tac",
+            "ok": "O local em pânico ganhou ordem impecável, retirando cada peça sem perder sequer uma tigela pequena.",
+            "ko": "Moradores afobados atravessaram no meio da corrente humana, embolando a fila antes de realinhar."
+          },
+          {
+            "t": "Acalmar a família apavorada levando idosos e crianças primeiro à colina segura antes de comandar o resgate",
+            "stat": "cha",
+            "ok": "O cuidado firme em salvar vidas primeiro comoveu a rua inteira, arrancando louvores até de anciãos severos.",
+            "ko": "O dono teimava em voltar para buscar uma trouxa querida, custando suor para segurá-lo a salvo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg19",
+      "m": "scene",
+      "title": "Busca de testemunha para inocentar injustiçado: {a}",
+      "ladder": [
+        "rapaz desgrenhado vizinho acusado de furto",
+        "ajudante de cozinha de taberna culpada por louça quebrada",
+        "cavalariço detido sob acusação de ferir um cavalo",
+        "irmão caçula apontado como causador de rixa",
+        "vendedor de arroz suspeito de adulterar a balança",
+        "vigia noturno preso por cadeado violado no armazém",
+        "velha pobre denunciada por fabricar bebida clandestina",
+        "moço de recados de loja acusado de falsificar letra",
+        "remador de barcaça fiscal preso por sumiço de grãos",
+        "mestre de cais caluniado como mentor de contrabando"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: o verdadeiro culpado anda solto, mas o inocente sem defesa está amarrado nas cordas dos guardas prestes a levar bastonadas. É preciso mobilizar todos os olhos e ouvidos dos becos para trazer quem viu a cena real.",
+        "opts": [
+          {
+            "t": "Acionar mendigos e taberneiras conhecidos para localizar todo passante que cruzou aquela esquina",
+            "stat": "cha",
+            "ok": "Lembrando favores antigos, um velho vendedor de doces apresentou-se na magistratura e descreveu o verdadeiro ladrão.",
+            "ko": "A testemunha temia pisar na sede oficial e só aceitou ir após repetidas promessas de proteção."
+          },
+          {
+            "t": "Rastrear em sentido inverso pistas no chão e rotas de receptadores para pegar o culpado real com o furto na mão",
+            "stat": "int",
+            "ok": "Flagrou o verdadeiro ladrão vendendo a peça e entregou-o aos guardas, soltando na hora as cordas do inocente.",
+            "ko": "O receptador fechou a boca fingindo demência, exigindo revirar os becos três vezes até achar prova."
+          },
+          {
+            "t": "Expor o caso com respeito a um oficial de ronda conhecido e pedir breve prazo antes do castigo",
+            "stat": "spe",
+            "ok": "Sensibilizado pelo apelo sincero, o oficial adiou o interrogatório e deu margem para apresentar a testemunha a tempo.",
+            "ko": "O sargento inflexível exigiu cumprimento estrito da regra, obrigando a correr pela vila até faltar ar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg20",
+      "m": "scene",
+      "title": "Derrota de brutamontes arrogante em desafio: {a}",
+      "ladder": [
+        "roda de aposta de erguer pedra sob a árvore grande",
+        "disputa de puxar cabo de âncora no porto fluvial",
+        "pátio de prova de carregar pilão do moinho",
+        "roda de aposta de carregar tora no pátio madeireiro",
+        "terreiro de segurar touro pelo cabresto na festa de Baekjung",
+        "roda de erguer bigorna de ferro diante da forja",
+        "disputa de empilhar sacas de arroz fora do portão",
+        "arena de arrastar pedra de âncora no cais fiscal",
+        "roda de queda de braço no areal do rio Han",
+        "arena de força dos grandes campeões no cruzamento de Jongno"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: um grandalhão vindo de fora apareceu zombando dos jovens locais e varrendo todo o dinheiro das apostas. Para não deixar o brio do bairro morrer, chegou a hora de arregaçar as mangas e dobrar-lhe a soberba.",
+        "opts": [
+          {
+            "t": "Concentrar o fôlego no ventre e medir força bruta de frente sem ceder um único dedo",
+            "stat": "str",
+            "ok": "Após embate tenso de saltar veias, o colosso dobrou o joelho e o brado da multidão sacudiu o céu.",
+            "ko": "Empurrado pela força descomunal do rival, fechou em empate suado com os antebraços latejando."
+          },
+          {
+            "t": "Ceder um fio no começo fingindo fraqueza e virar de golpe no instante em que o rival soltar o ar confiante",
+            "stat": "tac",
+            "ok": "Apanhado de guarda aberta, o gigante perdeu o prumo, caiu sentado e deixou os ganhos para a festa da rua.",
+            "ko": "Poupou força demais na largada, recuou além da conta e quase tombou antes de firmar o pé."
+          },
+          {
+            "t": "Puxar palmas ritmadas da plateia para trazer todo o ímpeto da arena para o nosso lado e pressioná-lo",
+            "stat": "cha",
+            "ok": "Abalado pelo coro trovejante da multidão, o forasteiro perdeu a firmeza e largou a disputa sem brilho.",
+            "ko": "De nervos frios, o sujeito nem piscou diante das vaias, obrigando a suar sangue até o último lance."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg21",
+      "m": "scene",
+      "title": "Batida no esconderijo de caloteiro foragido: {a}",
+      "ladder": [
+        "jogador Chilseong que fugiu na calada da noite",
+        "casamenteiro que quebrou a caixa de dotes e sumiu",
+        "corretor escondido com o dinheiro da venda do boi",
+        "capataz que embolsou a féria dos peões e escapou",
+        "tesoureiro de irmandade que desviou o fundo comum",
+        "marujo homiziado com o pagamento da carga",
+        "corretor de casas que vendeu escritura falsa e fugiu",
+        "escriturário que desfalcou o caixa da loja e sumiu",
+        "cambista oculto após trocar prata fina por chumbo",
+        "contratante que engoliu o adiantamento de arroz fiscal"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: descobriu-se junto a uma casa abandonada no sopé da serra o paradeiro de quem fugiu com as economias suadas dos vizinhos. Antes que escape de novo pelos fundos, cumpre cercar todas as saídas e recuperar a trouxa inteira.",
+        "opts": [
+          {
+            "t": "Posicionar primeiro os companheiros nas brechas e no muro traseiro antes de bater forte na porta da frente",
+            "stat": "tac",
+            "ok": "Mal saltou o muro dos fundos, o vigarista caiu direto nos braços da tocaia abraçado à bolsa intacta.",
+            "ko": "O sujeito esgueirou-se por uma fresta junto à chaminé, exigindo perseguição rolada encosta abaixo."
+          },
+          {
+            "t": "Arrombar com um tranco de ombro a porta de tábuas trancada e garantir primeiro a trouxa de dinheiro",
+            "stat": "str",
+            "ok": "Atordoado pela invasão relâmpago, o tratante nem mexeu as mãos e perdeu na hora o saco furtado.",
+            "ko": "No quarto escuro o patife jogou cinza do fogão nos olhos, forçando luta agarrada às cegas."
+          },
+          {
+            "t": "Vasculhar com método sob o soalho e nas cinzas frias observando para onde foge o olhar nervoso do sujeito",
+            "stat": "int",
+            "ok": "Escavou exatamente onde os olhos dele tremeram ao negar tudo e desenterrou no pote todo o capital.",
+            "ko": "Como escondera o furto dividido em dois buracos, foi preciso arrancar tábuas da casa inteira para achar o resto."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg22",
+      "m": "scene",
+      "title": "Distribuição de sopa quente aos famintos no frio: {a}",
+      "ladder": [
+        "meninos pedintes cobertos de esteira sob a ponte",
+        "carregadores da feira da alvorada sob vento cortante",
+        "idosos sozinhos encolhidos em quartos frios dos fundos",
+        "pequenos recadeiros correndo na geada brava",
+        "barqueiros esfregando mãos geladas no porto congelado",
+        "mascates de fora retidos na estrada pela nevasca",
+        "retirantes famintos recolhidos no abrigo da comarca",
+        "trabalhadores pobres na dragagem de Cheonggyecheon",
+        "famílias de enfermos fora da enfermaria pública no inverno",
+        "povo faminto dos postos de socorro nas vilas do sul"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: num dia de vento cortante como lâmina, essa gente encolhe o corpo gelado sem ter sequer uma brasa acesa. A irmandade resolveu esvaziar a bolsa ganha com honra, acender lenha sob o grande caldeirão e repartir comida fumegante.",
+        "opts": [
+          {
+            "t": "Percorrer açougues e lojas de arroz conhecidos conclamando com entusiasmo os comerciantes a somar mantimentos",
+            "stat": "cha",
+            "ok": "Tocadas pelo gesto, as lojas doaram ossos tutanosos e arroz novo de sobra para saciar a todos.",
+            "ko": "Muitas tendas andavam apertadas, obrigando a esvaziar também o próprio bolso para inteirar o arroz."
+          },
+          {
+            "t": "Trazer às costas com os irmãos feixes de lenha seca da serra, assentar os caldeirões e avivar o fogo",
+            "stat": "str",
+            "ok": "Uma tigela de caldo encorpado servida por mãos calejadas devolveu cor e sorrisos aos rostos gelados.",
+            "ko": "Lenha úmida misturada levantou fumaça ardida, arrancando lágrimas até a chama firmar."
+          },
+          {
+            "t": "Organizar fila começando por idosos e crianças para evitar empurrões e erguer anteparos de palha contra o vento",
+            "stat": "tac",
+            "ok": "Graças à distribuição abrigada e ordeira, ninguém ficou sem comer nem se queimou no caldo quente.",
+            "ko": "A pressa dos famintos empurrando na frente quebrou o cabo da concha, obrigando a servir com espátula."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg23",
+      "m": "scene",
+      "title": "Tocaia noturna para capturar bando de ladrões: {a}",
+      "ladder": [
+        "cerca de pomar isolado no sopé da serra",
+        "beco traseiro dos galinheiros atrás da aldeia",
+        "viela estreita sem saída atrás das lojas de arroz",
+        "entrada do varal de secagem de peixe no porto",
+        "esquina de muros telhados do bairro nobre da vila",
+        "pátio de secagem de raízes da feira de ervas",
+        "viela de casarões abastados além da colina de Seobinggo",
+        "rua traseira das ourivesarias de prata de Jongno",
+        "rua dos armazéns das grandes hospedarias de Namdaemun",
+        "bairro de depósitos de tributos junto à rua dos Ministérios"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: chegou aviso de que, mal a lua se esconde, um bando mascarado de negro aparece para arrombar cadeados na área. O plano é prender a respiração na sombra dos telhados e muros para apanhá-los todos em flagrante.",
+        "opts": [
+          {
+            "t": "Esperar o instante em que os ladrões ocupam as duas mãos enchendo os sacos para fechar frente e fundos de vez",
+            "stat": "tac",
+            "ok": "Preso sem saída, o bando inteiro foi amarrado em fila e entregue com gosto à patrulha da manhã.",
+            "ko": "Um vigia do bando notou antes a sombra no telhado; metade escapou e só o líder ficou preso."
+          },
+          {
+            "t": "Saltar do escuro direto sobre o cabecilha mais corpulento e imobilizar-lhe as costas no chão de um golpe",
+            "stat": "str",
+            "ok": "Vendo o chefe prensado sem soltar um gemido, os comparsas trêmulos caíram de joelhos estendendo os pulsos.",
+            "ko": "Torceu de leve o tornozelo na queda e precisou rolar na terra em luta áspera para dominá-lo."
+          },
+          {
+            "t": "Examinar pegadas e marcas de ferro nos batentes para montar guarda bem diante da casa mais visada",
+            "stat": "int",
+            "ok": "Deu de cara com os gatunos no exato trinco previsto e capturou toda a quadrilha sem esforço.",
+            "ko": "Os ladrões atacaram primeiro o casebre vizinho, forçando corrida tardia ao ouvir o barulho."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg24",
+      "m": "scene",
+      "title": "Lição de humildade para arrancar desculpas de: {a}",
+      "ladder": [
+        "jovem filho caçula mimado do dono das terras",
+        "sobrinho arruaceiro do vice-chefe local da comarca",
+        "funcionário subalterno folgado escudado na repartição",
+        "jovem fidalgo arrogante de casa ricaça",
+        "filho único malcriado do grande hospedeiro",
+        "agregado soberbo da casa de potentado regional",
+        "vadio que finge parentesco distante com família poderosa",
+        "filho bastardo encrenqueiro de fidalgo de Bukchon",
+        "gerente abusivo escorado no monopólio comercial",
+        "mordomo prepotente que negocia usando nome de ministro"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: escorado apenas no prestígio da família, o insolente humilhou um lojista indefeso que nem ousa apresentar queixa. Por maior que seja o padrinho, é hora de ensinar que na rua ninguém pisa em trabalhador honesto.",
+        "opts": [
+          {
+            "t": "Repreendê-lo em voz alta no meio da praça cheia perguntando se quer manchar a fama íntegra do patriarca da casa",
+            "stat": "spe",
+            "ok": "Apavorado com a ideia de o caso chegar aos ouvidos do chefe do clã, o fanfarrão curvou-se em desculpas ao lojista.",
+            "ko": "Vermelho de raiva, o sujeito esbravejou alto atraindo multidão antes de ceder num longo embate verbal."
+          },
+          {
+            "t": "Afastar sem esforço os braços dos criados de escolta e encará-lo olho no olho a sós com advertência gélida",
+            "stat": "str",
+            "ok": "Vendo os guarda-costas repelidos como palha, o valentão murchou na hora, pagou o dobro do estrago e pediu perdão.",
+            "ko": "Os criados agarraram-se desesperados às pernas da calça, desalinhando a roupa até serem soltos."
+          },
+          {
+            "t": "Mostrar discretamente um bilhete listando seus vexames passados e oferecer chance de reparar tudo sem alarde",
+            "stat": "int",
+            "ok": "Com o rabo preso e suando frio, o arrogante limpou a loja inteira e prometeu nunca mais aparecer ali.",
+            "ko": "Quis escapar com chicanas letradas e obrigou a trazer as testemunhas bem diante do nariz dele."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg25",
+      "m": "scene",
+      "title": "Preparação de sustento digno para aposentadoria: {a}",
+      "ladder": [
+        "veterano antigo dos becos que ficou manco",
+        "amigo da mesma idade que larga a rua para cuidar da mãe",
+        "irmão braço-direito que lava as mãos antes de casar",
+        "antigo campeão de força que feriu as costas",
+        "velho vigia do porto desgastado na guarda do cais",
+        "antigo subchefe que volta à terra natal para lavrar",
+        "irmão mais velho íntegro recém-saído da prisão",
+        "veterano de cabelos brancos que pacificou ruas da capital",
+        "ex-chefe de escolta mercantil ferido na estrada da serra",
+        "velho mestre respeitado pelos valentes das oito províncias"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: depois de guardar a lealdade nas vielas ásperas, chegou o momento de montar ao menos uma pequena tenda para que viva em paz. Irmãos de turma e comerciantes amigos juntam esforços para garantir um recomeço honrado.",
+        "opts": [
+          {
+            "t": "Bater perna escolhendo ponto movimentado de aluguel justo e equilibrar na ponta do lápis o capital inicial",
+            "stat": "biz",
+            "ok": "Graças à casa de macarrão aberta num ponto certeiro, a porta lotou desde a estreia, marejando os olhos de emoção.",
+            "ko": "O reparo da loja custou além do previsto, exigindo completar do próprio bolso e apertar o cinto."
+          },
+          {
+            "t": "Convidar feirantes agradecidos do bairro e velhos companheiros para uma festa simples e calorosa de inauguração",
+            "stat": "cha",
+            "ok": "Vizinhos fiéis trouxeram sacas de arroz e tabuleta entalhada abençoando o novo caminho sob grande comoção.",
+            "ko": "Apareceu tanta gente querida que a comida acabou cedo, forçando a fritar mais panquecas às pressas."
+          },
+          {
+            "t": "Pegar serrote e martelo junto aos irmãos para endireitar o beiral caído e deixar o balcão novo em folha",
+            "stat": "cra",
+            "ok": "A tenda acanhada virou oficina sólida e limpa, rendendo elogios dignos de carpinteiro veterano.",
+            "ko": "Mãos acostumadas ao soco apanharam da plaina e estragaram algumas tábuas antes de acertar o prumo."
+          }
+        ]
+      }
+    }
+  ]
+}

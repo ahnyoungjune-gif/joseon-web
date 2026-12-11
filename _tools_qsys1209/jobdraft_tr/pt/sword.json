@@ -1,0 +1,868 @@
+{
+  "job": "sword",
+  "name": "Espadachim",
+  "chapters": [
+    "Novato da Espada de Madeira Talhada",
+    "Aprendiz de Corte de Palha",
+    "Escolta de Estrada com Sabre",
+    "Jovem Lâmina Promissora da Arena",
+    "Justiceiro Leal das Estradas Noturnas",
+    "Mestre da Esgrima Bonguk",
+    "Espadachim Errante dos Rios do Sul",
+    "Instrutor de Espada da Magistratura",
+    "Grão-Mestre Venerado das Oito Províncias",
+    "Imortal da Espada Sem Par de Joseon"
+  ],
+  "templates": [
+    {
+      "id": "sw01",
+      "m": "scene",
+      "title": "Ajustar o Ângulo da Lâmina Contra {a}",
+      "ladder": [
+        "um único feixe de palha seca",
+        "um grosso feixe de palha encharcado",
+        "um único colmo de bambu gigante verde",
+        "um poste de palha tripla bem atado",
+        "um rolo de palha com bambu fresco por dentro",
+        "três colmos de bambu verde lado a lado",
+        "um nó de barbante balançando no ar",
+        "uma folha fina de salgueiro na água",
+        "cinco grossas varas de bambu enfileiradas",
+        "uma folha de papel de amoreira flutuando na brisa"
+      ],
+      "scene": {
+        "setup": "Posicionar {a} no centro do pátio acalma a respiração num instante. Golpear só com a força do braço torce o fio e deixa o corte irregular; por isso, o giro da cintura e o plano da lâmina devem seguir numa só linha.",
+        "opts": [
+          {
+            "t": "Manter o pulso firme e alinhar o bisel da lâmina para abrir um corte liso como espelho num só golpe",
+            "stat": "cra",
+            "ok": "Quase sem som, a base permanece imóvel de pé enquanto a metade superior desliza num corte limpo.",
+            "ko": "Um leve desvio no pulso ao final deixa uma fibra externa intacta, arrancando um suspiro discreto."
+          },
+          {
+            "t": "Baixar o centro do corpo como rocha e lançar todo o peso com explosão na ponta da lâmina",
+            "stat": "str",
+            "ok": "Com um brado firme, o alvo se parte em dois e transmite um impacto nítido e vibrante ao punho.",
+            "ko": "Tensão demais nos ombros trava a lâmina no meio do corte e derruba o suporte junto com o alvo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw02",
+      "m": "scene",
+      "title": "Afiar e Lubrificar {a} na Pedra de Amolar",
+      "ladder": [
+        "um sabre de treino de ferro fundido lascado",
+        "uma velha espada lateral com leve ferrugem",
+        "um sabre afiado de lâmina chata e um só gume",
+        "uma lâmina de aço dobrado com veios de nuvem",
+        "uma espada reta cerimonial bem equilibrada",
+        "uma lâmina de guarda pessoal com punho de prata",
+        "uma preciosa espada Sete Estrelas de brilho gélido",
+        "uma lâmina de aço refinado cem vezes por mestre",
+        "uma espada longa de herança legada por um general",
+        "uma lâmina real com incrustações de ouro dada pelo Rei"
+      ],
+      "scene": {
+        "setup": "Estender uma pedra azul fina e um pano de algodão limpo marca o início dos cuidados com {a}. Para um espadachim, qualquer traço de ferrugem ou umidade reflete uma mente inquieta, então o fio deve brilhar como água de outono sob uma fina camada de óleo.",
+        "opts": [
+          {
+            "t": "Deslizar da pedra grossa à de acabamento no mesmo ângulo até despertar um brilho frio",
+            "stat": "cra",
+            "ok": "O polimento límpido retorna tão puro que até uma sobrancelha refletida no aço fica nítida.",
+            "ko": "Um leve tremor de ângulo na pedra final deixa riscos sutis, obrigando a recomeçar o polimento."
+          },
+          {
+            "t": "Avaliar a têmpera do aço e a umidade da estação para dosar óleo de cravo contra ferrugem",
+            "stat": "int",
+            "ok": "Um brilho uniforme e sutil sela o aço sem deixar surgir ferrugem nem na umidade das monções.",
+            "ko": "Óleo em excesso ameaça encharcar a madeira da bainha, exigindo várias passadas de pano seco."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw03",
+      "m": "scene",
+      "title": "Apagar Chamas Só com o Vento da Lâmina Diante de {a}",
+      "ladder": [
+        "uma única vela de cera num quarto fechado",
+        "castiçais gêmeos lado a lado sobre a mesa",
+        "uma lamparina de barro de pavio grosso",
+        "um castiçal de bronze a três passos",
+        "quatro lanternas acesas nos pilares do salão",
+        "cinco velas vermelhas na balaustrada do pavilhão",
+        "sete pequenas lamparinas dispostas em círculo",
+        "uma lanterna de celadon com o pavio mal visível",
+        "nove lanternas de pedra sob os beirais",
+        "doze velas enfileiradas a dez passos"
+      ],
+      "scene": {
+        "setup": "Sem que o aço toque o pavio, o corte puro do ar deve apagar {a}. Qualquer leve oscilação no golpe apenas faz a chama dançar sem se extinguir.",
+        "opts": [
+          {
+            "t": "Comprimir o ar com velocidade explosiva para lançar um jato reto de vento à frente",
+            "stat": "str",
+            "ok": "Com um assobio cortante, a chama some no mesmo instante e um fio reto de fumaça sobe.",
+            "ko": "O ímpeto excessivo derruba suporte e chama juntos, espalhando cera quente pelo assoalho."
+          },
+          {
+            "t": "Conter o arco do saque e do embainhar sem um fio de erro para silenciar a luz",
+            "stat": "cra",
+            "ok": "A escuridão cai antes mesmo que se veja o saque, revelando uma precisão extraordinária.",
+            "ko": "Focar demais no retorno encurta o alcance por um triz, deixando a última brasa tremular viva."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw04",
+      "m": "scene",
+      "title": "Cruzar Espadas de Madeira em Duelo Contra {a}",
+      "ladder": [
+        "um aprendiz caçula de ombros tensos",
+        "um discípulo ágil da escola vizinha",
+        "um guerreiro escolta de voz trovejante do mercado",
+        "um errante de longe mestre em estocadas fora de ritmo",
+        "um oficial da guarnição de defesa impenetrável",
+        "um jovem espadachim que ataca alternando as duas mãos",
+        "um veterano instrutor aposentado que testa brechas",
+        "um campeão invicto de lâmina veloz dos duelos do sul",
+        "um mestre eremita versado na essência da espada",
+        "um grão-mestre reinante venerado nas oito províncias"
+      ],
+      "scene": {
+        "setup": "Empunhar os cabos de bétula no pátio começa com uma saudação cortês diante de {a}. Mesmo sem fio, a madeira dura quebra ossos ao menor descuido, exigindo trocas intensas com estrita cortesia.",
+        "opts": [
+          {
+            "t": "Esquivar meio passo diante do golpe amplo e tocar o pulso externo para quebrar o ímpeto",
+            "stat": "tac",
+            "ok": "Surpreendido, o oponente solta a espada de madeira e faz uma reverência admitindo a derrota.",
+            "ko": "Uma finta a meio caminho recolhe o golpe rival, deixando o corte no vazio antes de retomar distância."
+          },
+          {
+            "t": "Não ceder terreno na linha central e romper a guarda com golpes pesados em sequência",
+            "stat": "str",
+            "ok": "Após estalos secos da madeira, o oponente cambaleia três passos para trás e o duelo se decide.",
+            "ko": "Força contra força deixa as palmas formigando, encerrando num empate risonho com um brinde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw05",
+      "m": "scene",
+      "title": "Treinar a Esgrima Bonguk com {a}",
+      "ladder": [
+        "a postura básica Lâmina da Terra Diante do Inimigo",
+        "a postura rasteira Avanço para Abater o Inimigo",
+        "a postura ascendente Varredura Interna à Direita",
+        "a postura angular Golpe da Asa Esquerda",
+        "a postura giratória Retaguarda à Direita",
+        "a postura saltitante Macaco Branco Sai da Caverna",
+        "a postura de guarda Galo Dourado num Pé Só",
+        "a postura fulminante Tigre Feroz na Mata",
+        "a sequência encadeada Apontar para os Céus",
+        "o fluxo supremo que une todas as vinte e quatro posturas"
+      ],
+      "scene": {
+        "setup": "Com o manual marcial aberto, treinam-se mil vezes as transições envolvendo {a}. Imitar formas vistosas não serve em combate real se a posição dos pés e o olhar não seguirem o princípio.",
+        "opts": [
+          {
+            "t": "Refletir sobre cada verso do manual para entender o ângulo exato de cada recuo e defesa",
+            "stat": "int",
+            "ok": "Passos giratórios antes confusos revelam-se linhas circulares que desviam ataques de todos os lados.",
+            "ko": "Pensamentos demais embolam os passos no giro, pedindo uma pausa para fechar o livro e respirar."
+          },
+          {
+            "t": "Unir respiração e passos sem pausa, da postura calma às transições rápidas como relâmpago",
+            "stat": "cra",
+            "ok": "Os vinte e quatro movimentos fluem como um rio contínuo enquanto mangas e barras cortam a brisa.",
+            "ko": "Pousar um triz fora do centro após o salto faz recomeçar cada passo com paciência desde a primeira postura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw06",
+      "m": "scene",
+      "title": "Escoltar {a} com Segurança na Estrada Noturna",
+      "ladder": [
+        "um mercador de seda voltando para casa com o lucro",
+        "um médico e seu filho cruzando o passo à noite por ervas",
+        "uma comitiva nupcial levando baús de dote pela serra",
+        "um palanquim de letrado levando a mãe idosa para casa",
+        "um carro de bois levando grãos de socorro às aldeias",
+        "um mensageiro urgente de Hanyang com despachos selados",
+        "uma caravana mercante de Kaesong levando arcas de prata",
+        "um grupo discreto escoltando uma testemunha injustiçada",
+        "um inspetor secreto real em ronda pelas fronteiras",
+        "um destacamento de enviado especial com decreto sigiloso"
+      ],
+      "scene": {
+        "setup": "As nuvens engolem até o luar no passo da montanha enquanto você acompanha {a}. Ruídos de bandidos mexem nos arbustos, exigindo postura firme que contenha o ataque sem derramar sangue.",
+        "opts": [
+          {
+            "t": "Soltar a guarda da espada num estalo metálico e paralisar os bandidos com um brado severo",
+            "stat": "cha",
+            "ok": "Sombras à espreita sentem a presença de um mestre temível e somem em silêncio entre as árvores.",
+            "ko": "Os bandidos fogem ao grito, mas os viajantes assustados no palanquim precisam de água para se acalmar."
+          },
+          {
+            "t": "Proteger os viajantes atrás das rochas e arremessar pedras certeiras nos arbustos da emboscada",
+            "stat": "tac",
+            "ok": "Vendo cada esconderijo exposto, o bando foge em debandada e deixa o caminho livre.",
+            "ko": "Um faisão que alça voo do mato gera um alarme falso e mantém os nervos tensos até o cume."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw07",
+      "m": "scene",
+      "title": "Solicitar a Restauração de uma Velha Lâmina a {a}",
+      "ladder": [
+        "uma velha forja num beco atrás do mercado",
+        "uma ferraria à beira do riacho com brasa de pinho",
+        "um mestre de fole da serra que seleciona areia férrea",
+        "um armeiro do condado famoso pela têmpera de sabres",
+        "um mestre ferreiro procurado pelos guerreiros do sul",
+        "um ferreiro recluso guardião da forja em ondas",
+        "um ferreiro-chefe do quartel que forja sabres militares",
+        "uma forja familiar de terceira geração só de espadas raras",
+        "um armeiro-mor da Armaria Real da corte",
+        "um mestre lendário que trabalha só ferro meteórico sem par"
+      ],
+      "scene": {
+        "setup": "Cruzar o limiar de {a} com uma espada querida, lascada e torta em combate justo, embrulhada em pano, é um pedido solene. Só quando ferreiro e espadachim partilham o mesmo espírito o aço frio desperta outra vez.",
+        "opts": [
+          {
+            "t": "Obter pessoalmente carvão de carvalho e ferro refinado junto com paga generosa e cortesia",
+            "stat": "biz",
+            "ok": "Convencido, o mestre exigente acende a fornalha e forja um fio mais resistente que antes.",
+            "ko": "Incomodado com impurezas no ferro trazido, o ferreiro o recusa até receber metal mais puro."
+          },
+          {
+            "t": "Explicar em detalhe o ponto de equilíbrio e a empunhadura para ajustar a espada ao comprimento do braço",
+            "stat": "cra",
+            "ok": "As proporções da espiga e da guarda alinham-se perfeitamente, encaixando na palma leve como parte do próprio braço.",
+            "ko": "Fazer exigências demais fere o orgulho do ferreiro, adiando o acordo por três dias até os ânimos esfriarem."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw08",
+      "m": "scene",
+      "title": "Cativar os Presentes com Dança da Espada em {a}",
+      "ladder": [
+        "um pátio do festival Dano com colegas discípulos",
+        "um pavilhão de arquearia entre guerreiros locais",
+        "uma festa da colheita sob o ginkgo da aldeia",
+        "um banquete de sessenta anos de um velho general",
+        "uma recepção oficial ao novo magistrado",
+        "um pavilhão ribeirinho com poetas e bravos",
+        "um palanque militar sob revista do comandante",
+        "um grande salão de banquete do governador",
+        "um banquete de Estado em Mohwagwan a enviados",
+        "um banquete real diante do Rei em Gyeonghoeru"
+      ],
+      "scene": {
+        "setup": "Entrar no centro de {a} enquanto cordas de cítara e tambores crescem impõe silêncio imediato. Lâminas gêmeas traçando arcos prateados devem unir honra marcial e graça refinada para tirar o fôlego de todos.",
+        "opts": [
+          {
+            "t": "Harmonizar giros com saltos ferozes e amplos gestos das mangas para prender cada olhar no salão",
+            "stat": "cha",
+            "ok": "Ao soar o clique final na bainha, os assentos silenciosos irrompem em aplausos e vivas estrondosos.",
+            "ko": "Giros amplos e vigorosos abanam as chamas das lamparinas, rendendo um desfecho por um triz."
+          },
+          {
+            "t": "Manter postura impecável mesmo sob tambores acelerados sem roçar uma só dobra da veste",
+            "stat": "cra",
+            "ok": "Círculos prateados ofuscantes pairam no ar, levando até mestres veteranos a bater nos joelhos em espanto.",
+            "ko": "Os percussionistas aceleram meio tempo além do normal, deixando suor na testa na reverência final."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw09",
+      "m": "scene",
+      "title": "Ajustar {a} Sob Medida para Porte e Saque Ágeis",
+      "ladder": [
+        "uma bainha simples de pinho branco escavado",
+        "uma bainha de bétula oleada contra umidade",
+        "uma bainha de laca negra envolta em cânhamo",
+        "um gancho de latão que firma a cintura",
+        "um punho antiderrapante em pele de arraia",
+        "um colar de latão que abafa o som do saque",
+        "um cordão trançado de seda com borla na cintura",
+        "uma bainha cerimonial rubra com nuvens em madrepérola",
+        "um cinto de dupla amarração para sela e marcha",
+        "uma bainha cerimonial dourada de protocolo real"
+      ],
+      "scene": {
+        "setup": "Por mais afiado que seja o gume, uma montagem folgada emperra na hora crítica ou escapa em acidentes. Aparar e firmar as juntas em {a} faz o conjunto aderir como parte das próprias costelas.",
+        "opts": [
+          {
+            "t": "Raspar o veio interno da madeira com formão curvo para a lâmina deslizar livre e travar firme",
+            "stat": "cra",
+            "ok": "Um leve toque do polegar solta o aço sem ruído, mas sacudir de ponta-cabeça jamais o desloca.",
+            "ko": "Desbastar uma parede interna além da conta deixa folga leve, corrigida colando um calço fino de bambu."
+          },
+          {
+            "t": "Atar os cordões e ajustar o ângulo ao combate para corridas e rolamentos não balançarem o quadril",
+            "stat": "tac",
+            "ok": "Saltar muros e rolar baixo mantém a bainha colada à cintura para alcance imediato.",
+            "ko": "Apertar demais o cordão do cinto machuca as costelas ao agachar, exigindo um nó mais folgado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw10",
+      "m": "scene",
+      "title": "Ensinar Etiqueta da Espada e Mente Serena a {a}",
+      "ladder": [
+        "um garoto da vizinhança com sua primeira espada de pau",
+        "um jovem impetuoso aspirante ao exame militar",
+        "um herdeiro rico, orgulhoso e esquentado",
+        "um filho de lavrador querendo proteger vizinhos",
+        "um discípulo sênior sólido da escola de armas",
+        "um aluno visitante em busca de instrução",
+        "jovens guerreiros recém-aprovados nas provas",
+        "um destacamento de oficiais da guarda local",
+        "um sucessor direto escolhido para a linhagem",
+        "jovens mestres da nova geração das oito províncias"
+      ],
+      "scene": {
+        "setup": "A verdadeira bravura começa em manter o aço guardado antes de aprender a sacar. Encarar os olhos de {a} desperta uma mente que jamais expõe o gume por raiva mesquinha.",
+        "opts": [
+          {
+            "t": "Evocar histórias de bravos antigos para ensinar que a espada deve salvar vidas, não causar ruína",
+            "stat": "spe",
+            "ok": "Olhares impetuosos se acalmam e ficam claros, respondendo com juras de empunhar a espada só pelos fracos.",
+            "ko": "Um sermão longo deixa alguém se contorcendo de pernas dormentes no canto, rendendo castigo em postura do cavaleiro."
+          },
+          {
+            "t": "Inspirar sem palavras com meditação imóvel sentado e uma demonstração precisa de embainhar",
+            "stat": "cha",
+            "ok": "Tomados por dignidade calma e firme, os aprendizes contêm até a respiração e endireitam a postura.",
+            "ko": "A presença austera demais paralisa perguntas até o chá quente afrouxar a tensão da sala."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw11",
+      "m": "scene",
+      "title": "Aprimorar Olhar e Saque Partindo {a}",
+      "ladder": [
+        "uma larga folha de paulônia caindo devagar",
+        "uma folha rubra de bordo girando na brisa",
+        "três folhas de ginkgo planando na diagonal",
+        "cinco folhas de bambu num redemoinho de vento",
+        "uma gota pesada de chuva pingando do beiral",
+        "pétalas de ameixeira soprando de todos os lados",
+        "três feijões azuki vermelhos lançados ao alto",
+        "agulhas de pinheiro cortando de lado na rajada",
+        "plumas de junco dançando numa rajada súbita",
+        "uma sombra de andorinha passando num piscar"
+      ],
+      "scene": {
+        "setup": "Seguir com os olhos chega tarde; o fluxo do vento e o menor indício devem revelar o trajeto antes do movimento. Acompanhar o desvio de {a} conclui o saque e a volta à bainha num só fôlego.",
+        "opts": [
+          {
+            "t": "Ler a direção e a velocidade do vento cedo para antecipar o ponto exato de passagem",
+            "stat": "tac",
+            "ok": "Duas metades limpas pousam certinhas na terra, provando uma percepção de combate bem mais aguçada.",
+            "ko": "Um vento contrário repentino desvia o alvo por um dedo, raspando o gume e caindo inteiro aos pés."
+          },
+          {
+            "t": "Soltar toda a tensão dos ombros e concentrar força só ao empunhar para um saque e retorno relâmpago",
+            "stat": "cra",
+            "ok": "Um único clarão risca o ar e o aço já repousa travado dentro da bainha.",
+            "ko": "Obcecar-se só com a velocidade bate o dorso na boca da bainha, pedindo foco mais sereno."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw12",
+      "m": "scene",
+      "title": "Conter a Tirania de {a} com Lado e Dorso",
+      "ladder": [
+        "dois bêbados quebrando tigelas na taverna",
+        "arruaceiros extorquindo taxas de um ancião",
+        "valentões do porto achacando passageiros",
+        "capangas de agiota intimidando uma viúva",
+        "salteadores da serra roubando mascates",
+        "brigões errantes armados de porretes",
+        "uma gangue cruel de antros de jogo viciado",
+        "servos arrogantes de nobres aterrorizando a vila",
+        "uma vanguarda armada saqueando um armazém",
+        "bandidos procurados nos condados do sul"
+      ],
+      "scene": {
+        "setup": "Enquanto o povo recua assustado, barrar em silêncio o caminho de {a} atrai todos os olhares. A cavalaria busca restaurar a ordem, não tirar vidas, quebrando a coragem dos baderneiros sem jamais virar o gume.",
+        "opts": [
+          {
+            "t": "Golpear porretes e armas das mãos com a bainha posta, dormentando os pulsos para não tornarem a empunhar",
+            "stat": "str",
+            "ok": "Estalos secos espalham armas pelo chão enquanto os valentões caem de joelhos implorando clemência.",
+            "ko": "Força em excesso faz um porrete partido raspar num pote de água, rendendo desculpas e moedas à estalajadeira."
+          },
+          {
+            "t": "Cortar num clarão invisível apenas o laço do casaco do líder para minar todo o ânimo de luta",
+            "stat": "tac",
+            "ok": "Vendo a faixa da cintura cair antes de notar o saque, os valentões pálidos fogem sem olhar para trás.",
+            "ko": "Um capanga fanfarrão investe atrasado mesmo assim e leva uma rasteira rápida na poeira."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw13",
+      "m": "scene",
+      "title": "Treinar Equilíbrio num Pé Só Sobre {a}",
+      "ladder": [
+        "dez tijolos alinhados no meio do pátio",
+        "pedras redondas úmidas de orvalho no jardim",
+        "estacas de carvalho na altura dos joelhos",
+        "pedras musgosas sobre um riacho veloz",
+        "uma jangada oscilante no cais ventoso",
+        "postes em flor de ameixa na altura do ombro",
+        "uma laje gelada junto a um poço de inverno",
+        "rochas costeiras afiadas batidas pelas ondas",
+        "uma ponte estreita de tronco sobre corredeiras",
+        "um penhasco agudo açoitado por nuvens no pico"
+      ],
+      "scene": {
+        "setup": "Metade da esgrima nasce da firmeza dos dois pés. Avançar, girar e recuar sobre {a}, em apoio estreito e traiçoeiro, cria raízes nas pernas inabaláveis a qualquer golpe.",
+        "opts": [
+          {
+            "t": "Firmar coxas e dedos dos pés para concluir cem cortes limpos sem vacilar sob forte balanço",
+            "stat": "str",
+            "ok": "As panturrilhas endurecem como pilares de ferro, mantendo o tronco estável em todo ângulo.",
+            "ko": "Uma leve câimbra na panturrilha aperta no nonagésimo giro, exigindo pausa para massagear e respirar."
+          },
+          {
+            "t": "Relaxar a tensão das solas para acompanhar o balanço do chão, mudando ângulos leve como garoa",
+            "stat": "tac",
+            "ok": "Os dedos deslizam de apoio em apoio num passo esquivo que impede o rival de medir a distância.",
+            "ko": "Pisar leve demais escorrega numa borda molhada, exigindo abrir os braços para recuperar o equilíbrio."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw14",
+      "m": "scene",
+      "title": "Decifrar Manuais Antigos com Segredos de {a}",
+      "ladder": [
+        "um álbum gasto de gravuras sobre passos básicos",
+        "anotações de combate à margem de um velho oficial",
+        "um pergaminho de sabre longo da Guerra Imjin",
+        "um mapa xilogravado antigo de espada reta",
+        "um rolo secreto de célebre clã oriental de espadas",
+        "um registro em versos de sabre montado do norte",
+        "um clássico anotado da Espada do Almirante",
+        "um compêndio comparando três escolas de espada",
+        "um manuscrito rasgado da Espada da Mente",
+        "uma edição real guardada no fundo de Jangseogak"
+      ],
+      "scene": {
+        "setup": "Sob a luz da lamparina, as páginas de {a} viram com cautela uma a uma. Decifrar enigmas de fôlego e passos ocultos em frases concisas e xilogravuras amplia o horizonte da própria lâmina.",
+        "opts": [
+          {
+            "t": "Deduzir com lógica os arcos ausentes entre ilustrações saltadas para restaurar formas perdidas",
+            "stat": "int",
+            "ok": "Versos debatidos de contra-ataque a emboscadas revelam o sentido real, somando um golpe decisivo.",
+            "ko": "Ler errado dois caracteres roídos por traças troca os pés esquerdo e direito até a revisão notar a falha."
+          },
+          {
+            "t": "Ir ao pátio após cada verso para executar cem cortes de teste e validar pelo sentir do corpo",
+            "stat": "cra",
+            "ok": "Ângulos estranhos na mesa revelam fluxo devastador quando testados em giro real.",
+            "ko": "Treinar até tarde sob o orvalho noturno deixa o cotovelo rígido, pedindo compressa morna e úmida."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw15",
+      "m": "scene",
+      "title": "Avaliar Autenticidade e Grão do Aço em {a}",
+      "ladder": [
+        "um sabre enferrujado de um mercador da feira",
+        "uma espada de família empenhada às pressas",
+        "uma lâmina longa exótica vinda a uma estalagem",
+        "um sabre antigo desenterrado em ruína de forte",
+        "uma espada sem linhagem com selo de mestre famoso",
+        "uma lâmina das Sete Estrelas cobiçada por colecionadores",
+        "um sabre de batalha ofertado por uma casa de ministro meritório",
+        "lâminas gêmeas célebres cujo verdadeiro original precisa ser apontado",
+        "uma espada com incrustações em ouro e prata tida como dádiva real",
+        "uma antiga obra-prima sem par forjada em aço lendário"
+      ],
+      "scene": {
+        "setup": "Erguer {a} do envoltório de seda sob a luz do sol põe a honestidade do metal à prova. As ondas da forja e a ressonância límpida revelam se os adornos vistosos escondem ferro mole ou verdadeiro aço dobrado cem vezes.",
+        "opts": [
+          {
+            "t": "Conferir a caligrafia na espiga e os veios ondulados da forja com registros antigos de cutelaria",
+            "stat": "int",
+            "ok": "Revelar o autêntico veio em nuvem de cem dobras sob a ferrugem salvou uma relíquia oculta.",
+            "ko": "Um selo de armeiro falsificado com astúcia gerou dúvida, exigindo minucioso exame com lente de cristal."
+          },
+          {
+            "t": "Testar o equilíbrio na palma e percutir de leve o dorso da lâmina para detectar trincas internas pelo timbre",
+            "stat": "cra",
+            "ok": "Captar um leve som abafado após o tinido cristalino revelou com exatidão uma fissura interna invisível.",
+            "ko": "O barulho agitado do mercado abafou a ressonância sutil, forçando a ida a um quarto sossegado nos fundos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw16",
+      "m": "scene",
+      "title": "Aparar Vendado Apenas pela Presença Contra {a}",
+      "ladder": [
+        "cortes frontais lentos de cima para baixo em um pátio calmo",
+        "talhos laterais constantes alternados entre esquerda e direita",
+        "estocadas súbitas atravessando uma varanda arejada",
+        "golpes giratórios pelas costas disfarçados por folhas secas",
+        "ataques encadeados nos quatro lados junto a uma roda d'água",
+        "fintas nada ortodoxas rasgando o ruído forte de um aguaceiro",
+        "uma investida silenciosa em pinça pela frente e por trás de dois parceiros",
+        "um ataque por três lados no pátio de um templo ao som de sinos",
+        "um golpe de mestre sem respiração audível sob o rugido de uma cascata",
+        "golpes simultâneos de oito direções dentro de um quarto escuro"
+      ],
+      "scene": {
+        "setup": "De pé bem ao centro, com um pano preto firme sobre os olhos, prepara-se para aparar {a}. Manter a calma na névoa noturna ou na escuridão total exige ler a trajetória da lâmina apenas pelo ar roçando a pele.",
+        "opts": [
+          {
+            "t": "Aguçar os ouvidos aos passos sutis e ao vento partido para desviar cada arco sem um único erro",
+            "stat": "tac",
+            "ok": "Desviar cada espada de madeira com mais fluidez que de olhos abertos arrancou suspiros dos colegas.",
+            "ko": "Confundir um galho agitado pelo vento com uma estocada rendeu uma defesa no vazio e um sorriso sem graça."
+          },
+          {
+            "t": "Mapear o ritmo da respiração e os hábitos do oponente para prever o próximo ângulo de ataque",
+            "stat": "int",
+            "ok": "Posicionar a madeira no caminho antes mesmo de o pulso girar sufocou os ataques na origem.",
+            "ko": "Um oponente que prendeu o fôlego fora de tempo aplicou um toque leve na ponta do ombro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw17",
+      "m": "scene",
+      "title": "Instruir Formações de Escolta e Esgrima para {a}",
+      "ladder": [
+        "uma vigília de aldeia serrana formada contra ladrões noturnos",
+        "uma equipe de escolta de mascates rumo a uma longa jornada",
+        "vigias de armazém portuário contratados por uma estalagem mercante",
+        "um jovem mestre abrindo um salão marcial particular",
+        "guardas distritais encarregados da paz na cidade",
+        "marinheiros navais de panokseon escoltando barcaças de tributos",
+        "tropas de guarnição treinando a defesa de uma fortaleza serrana",
+        "uma guarda pessoal de sabres de um comandante provincial",
+        "uma recém-criada turma de espada reta do Comando de Treino",
+        "espadachins de elite da Guarda Real na vigília noturna do palácio"
+      ],
+      "scene": {
+        "setup": "Convidado como instrutor diante das fileiras desiguais de {a}, a sobrevivência prática vem em primeiro lugar. Cortar floreios vistosos em favor de trocas curtas e firmes constrói técnica real que salva vidas.",
+        "opts": [
+          {
+            "t": "Dispensar jargões obscuros e treinar três comandos claros de defesa e contra-ataque que todos seguem",
+            "stat": "spe",
+            "ok": "Gritos e lâminas antes dispersos alinharam-se como um só guerreiro em nítido uníssono.",
+            "ko": "Gritar com tanto empenho deixou a garganta rouca, passando a contagem de ritmo a um assistente."
+          },
+          {
+            "t": "Posicionar os recrutas costas com costas para firmar guardas cooperativas cobrindo pontos cegos",
+            "stat": "tac",
+            "ok": "Habilidades modestas uniram-se num anel defensivo cerrado que nem mestres ousam atacar de frente.",
+            "ko": "Dois parceiros desajeitados chocaram as espadas no giro, exigindo novos riscos de passo no chão."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw18",
+      "m": "scene",
+      "title": "Mediar um Impasse de Lâminas Prestes a Estourar Entre {a}",
+      "ladder": [
+        "aprendizes de salões rivais discutindo feio sobre um resultado",
+        "escolas marciais vizinhas brigando pelo lugar da tabuleta",
+        "linhagens irmãs acusando-se mutuamente de roubar discípulos",
+        "duas equipes de escolta segurando os punhos por um contrato",
+        "clãs de espada do norte e do sul disputando um pergaminho antigo",
+        "discípulos exaltados marchando por uma ofensa ao seu mestre",
+        "duas famílias aliadas tornadas inimigas mortais por boatos falsos",
+        "duas grandes escolas do sul prestes a duelar pela primazia",
+        "um confronto tenso agravado entre tropas e andarilhos",
+        "uma grande assembleia marcial dividindo as oito províncias"
+      ],
+      "scene": {
+        "setup": "Entrar desarmado direto em {a}, onde o aço meio desembainhado brilha dos dois lados, não deixa margem para erros. Cruzadas as lâminas, nascem rixas de sangue, então a verdade deve surgir preservando a honra de ambos.",
+        "opts": [
+          {
+            "t": "Expor ponto a ponto as falhas nas mentiras de um intrigante e invocar o código cavalheiresco para embainhar as armas",
+            "stat": "spe",
+            "ok": "Despertos para a verdade, ambos os líderes se curvaram envergonhados, saudaram-se e brindaram à paz.",
+            "ko": "Um jovem esquentado teimou até o fim, exigindo uma conversa firme à parte para se acalmar."
+          },
+          {
+            "t": "Fechar à força os guardas-mão das duas vanguardas ao mesmo tempo com porte avassalador, vetando atos impensados",
+            "stat": "cha",
+            "ok": "Aplacar a hostilidade aberta apenas com a ponta dos dedos silenciou o local em acatamento respeitoso.",
+            "ko": "Conter dois saques opostos de uma vez descosturou leve a manga, disfarçado sob serena compostura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw19",
+      "m": "scene",
+      "title": "Repetir Mil Saques e Embainhamentos em Meio a {a}",
+      "ladder": [
+        "um pátio dos fundos branco de geada ao amanhecer",
+        "um banco de areia fluvial açoitado por rajadas cortantes",
+        "uma clareira de bambus fustigada por aguaceiros pesados",
+        "névoa gelada sob a cachoeira de um templo serrano",
+        "águas velozes até a cintura no meio das corredeiras",
+        "uma vasta margem de outono ondulando com juncos altos",
+        "um pinhal de inverno coberto de neve até os joelhos",
+        "uma praia alva do Mar do Leste batida por ondas altas",
+        "um penhasco alpino vertiginoso acima das nuvens errantes",
+        "uma planície glacial varrida por ventanias nos picos nevados"
+      ],
+      "scene": {
+        "setup": "Com a ponta dos dedos dormente em meio a {a}, o saque e o retorno silenciosos seguem sem pausa. Só após novecentos e noventa e nove golpes, quando toda tensão supérflua se esvai, a lâmina move-se antes do pensamento.",
+        "opts": [
+          {
+            "t": "Vencer o cansaço ardente nos ombros e antebraços pela pura garra até o milésimo movimento",
+            "stat": "str",
+            "ok": "Encaixar o milésimo retorno deixou o corpo revigorado com resistência inquebrável.",
+            "ko": "Os dedos tremeram ao erguer a xícara de chá depois, pedindo as duas mãos e uma boa risada."
+          },
+          {
+            "t": "Imerso só no tato do dorso deslizando para a bainha, traçar um arco idêntico de olhos fechados",
+            "stat": "cra",
+            "ok": "Mil golpes empilharam-se como um único traço de pincel enquanto punho e palma se fundiam sem falhas.",
+            "ko": "Juntas frias rasparam a borda da bainha com uma ferroada antes de firmar o fôlego até o fim da conta."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw20",
+      "m": "scene",
+      "title": "Exibir Esgrima Ortodoxa em {a}",
+      "ladder": [
+        "um torneio de espadas de madeira do festival Dano da aldeia",
+        "um duelo amistoso das quatro estações entre escolas da vila",
+        "uma prova de seleção da guarda distrital do magistrado",
+        "uma mostra de outono reunindo jovens espadachins do sul",
+        "uma competição da guarnição pelo melhor soldado de sabre",
+        "um festival marcial provincial com presença do governador",
+        "uma prova preliminar de espada reta do Instituto de Hanyang",
+        "um grande torneio das oito províncias entre escolas célebres",
+        "finais militares estaduais presididas pelo Ministro da Guerra",
+        "uma disputa real pelo campeonato palaciano em Chundangdae"
+      ],
+      "scene": {
+        "setup": "Chamado ao centro de {a} sob o olhar atento de espectadores e juízes, a honra sobe ao palco. Em vez de buscar vitória com truques vis, o porte lapidado e a ortodoxia devem brilhar.",
+        "opts": [
+          {
+            "t": "Unir rigor clássico e gume de combate real em uma sequência sem erros que admira os juízes",
+            "stat": "cra",
+            "ok": "Passos dignos e postura final precisa arrancaram acenos unânimes e notas máximas da tribuna.",
+            "ko": "Apegar-se demais às linhas do manual cedeu o ritmo inicial a um trapaceiro antes da virada."
+          },
+          {
+            "t": "Aparar com calma a sequência marca do rival antes de decidir a luta em um único contragolpe limpo",
+            "stat": "tac",
+            "ok": "Deter a ponta de madeira a um dedo da garganta provocou suspiros e o tambor retumbante da vitória.",
+            "ko": "Esperar com cautela uma brecha segura prolongou o duelo até uma estocada meio tempo mais rápida vencer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw21",
+      "m": "scene",
+      "title": "Manter a Honra Cavalheiresca ao Recuperar {a}",
+      "ladder": [
+        "um grampo de prata roubado de dois irmãos órfãos",
+        "uma escritura de arrozal extorquida de um lavrador idoso",
+        "clássicos de família furtados de um mestre-escola rural",
+        "cinzéis de estimação forjados por um mestre entalhador",
+        "um baú de ervas de emergência saqueado de uma clínica",
+        "o sabre do finado marido de uma viúva de guerreiro",
+        "vasos rituais de altar sumidos de um templo serrano",
+        "arcas de seda tributária pilhadas por piratas fluviais",
+        "um cofre de decreto real tomado por um nobre de um descendente leal",
+        "um selo do celeiro distrital de socorro à fome"
+      ],
+      "scene": {
+        "setup": "Incapaz de ignorar o pranto dos vizinhos, rastrear {a} leva direto à entrada de um covil de bandidos. O aço brilha de verdade ao enxugar as lágrimas dos fracos, pedindo um resgate discreto e sem alarde.",
+        "opts": [
+          {
+            "t": "Infiltrar-se em silêncio na troca de guarda, amarrar as armas dos vigias e resgatar o pacote intacto",
+            "stat": "tac",
+            "ok": "Sem ninguém ferido, o embrulho recuperado repousou sereno na varanda do dono ao romper da aurora.",
+            "ko": "Gansos grasnando na saída causaram uma perseguição por três telhados de telha para despistar os guardas."
+          },
+          {
+            "t": "Entrar firme pelo portão principal, repreender os crimes e intimidar o chefe para devolver com as duas mãos",
+            "stat": "cha",
+            "ok": "Vergado pelo olhar gélido e pela fama, o líder entregou o pacote curvando-se em reverência.",
+            "ko": "A devolução ocorreu sem atritos, embora boatos no mercado tenham trazido multidões gratas difíceis de dispensar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw22",
+      "m": "scene",
+      "title": "Cinzelar o Propósito de {a} na Espiga da Espada",
+      "ladder": [
+        "dois caracteres Guardar-Mente lembrando o voto inicial",
+        "um lema Brisa-Clara alertando contra a ganância vil",
+        "um voto Escudo-do-Povo protegendo vizinhos frágeis",
+        "uma marca Geada-de-Outono de retidão inflexível",
+        "um verso Lâmina-Justa-Fere-o-Mal contra tentações",
+        "uma inscrição Água-Serena firme ante toda tormenta",
+        "um juramento Sem-Vergonha que não recua ante a injustiça",
+        "um credo Dever-Vital que preza a vida acima da morte",
+        "um preceito Espírito-Nobre íntegro sob o céu aberto",
+        "uma prece de quatro letras Proteger-Reino-Acalmar-Povo"
+      ],
+      "scene": {
+        "setup": "Gravar com clareza o espírito de {a} na espiga de uma lâmina companheira de toda a vida fixa o aço na memória. Cada traço aberto por cinzel e martelo torna-se um preceito vitalício entalhado no coração.",
+        "opts": [
+          {
+            "t": "Escolher traços dignos em escrita de selo de versos clássicos de lealdade alinhados ao próprio caminho",
+            "stat": "int",
+            "ok": "Caracteres refinados ganharam forma, despertando serena nobreza e novo vigor a cada olhar.",
+            "ko": "Escolher traços arcaicos complexos apertou a espiga estreita, exigindo três rascunhos até caber."
+          },
+          {
+            "t": "Controlar por igual a profundidade do cinzel e os golpes do martelo para abrir sulcos nítidos e eternos com fio de prata",
+            "stat": "cra",
+            "ok": "Sulcos firmes e uniformes, cortados no aço como pinceladas, brilham suavemente quando o fio de prata se encaixa rente.",
+            "ko": "A fibra densa do aço faz o cinzel deslizar uma vez, falha disfarçada com elegância ao gravar linhas simétricas nas bordas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw23",
+      "m": "scene",
+      "title": "Tomar Chá e Debater Teoria da Espada com {a}",
+      "ladder": [
+        "um velho erudito que estuda os traços da caligrafia",
+        "um pintor de bambu a nanquim dedicado apenas a caules e folhas",
+        "um monge zen idoso em meditação num templo serrano",
+        "um erudito eremita afinando as cordas de uma cítara",
+        "um general veterano de cabelos brancos retirado da fronteira norte",
+        "um velho amigo mestre que preserva a essência de outra escola",
+        "um oficial erudito que ajudou a compilar manuais marciais",
+        "um sábio rústico alheio às rixas do mundo marcial",
+        "um venerado ancião sênior, pilar dos círculos de espada do sul",
+        "um renomado ministro erudito célebre tanto pelas letras quanto pela espada"
+      ],
+      "scene": {
+        "setup": "Ajoelhar-se com postura diante de {a} num pavilhão perfumado a pinheiro deixa o aço de lado para um chá sereno. Ao compreender quietude e movimento nas pausas do pincel e nos enigmas zen, a arte da espada ganha profundidade além da mera técnica.",
+        "opts": [
+          {
+            "t": "Espelhar as pausas do pincel e os silêncios da música na respiração do combate para superar um impasse antigo na técnica",
+            "stat": "int",
+            "ok": "Abandonar a obsessão cega pela velocidade revela um movimento sereno e sem nenhuma brecha.",
+            "ko": "As metáforas profundas escapam à compreensão imediata, deixando muito em que refletir por todo o caminho de volta."
+          },
+          {
+            "t": "Partilhar dúvidas sinceras da senda cavalheiresca e dissipar a inquietação com uma conversa franca",
+            "stat": "spe",
+            "ok": "Uma palavra acolhedora de conselho desfaz a angústia no peito e restaura uma serenidade inabalável.",
+            "ko": "A conversa envolvente esvazia três bules de chá sem que se note, até o crepúsculo apressar as despedidas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw24",
+      "m": "scene",
+      "title": "Reparar Campo de Treino e Suportes Avariados em {a}",
+      "ladder": [
+        "um pátio de terra de dojô rural castigado pela chuva",
+        "uma academia de esgrima distrital de tábuas rangentes",
+        "uma sala particular de ensino cheia de punhos de madeira",
+        "um pátio traseiro de academia confuciana onde jovens treinam",
+        "um pátio de instrução da comarca que reúne guardas locais",
+        "um campo de treinos no alojamento de escolta armada",
+        "uma praça de armas do comando regional para treinar tropas",
+        "um grande salão de esgrima do sul para aulas conjuntas",
+        "um pavilhão do Instituto de Treino que forma oficiais",
+        "um quartel da Guarda Real que prepara exibições na corte"
+      ],
+      "scene": {
+        "setup": "Percorrer cada canto de {a} após uma forte tempestade revela o chão esburacado e suportes de madeira rachados. Deixar um só buraco ou apoio lascado põe os discípulos mais jovens em risco de se ferir, por isso o próprio campo de treino deve ficar em ordem.",
+        "opts": [
+          {
+            "t": "Lixar os suportes de madeira rachados com cavalinha até ficarem lisos e firmar bem os postes bambos e os apoios de pulso",
+            "stat": "cra",
+            "ok": "Nos suportes polidos e sem farpas, as espadas de madeira alinham-se com perfeição, endireitando também a disciplina do salão.",
+            "ko": "Ao arrancar um prego torto, uma tábua racha, exigindo uma nova prancha de pinho aplainada rente para o remendo."
+          },
+          {
+            "t": "Dividir os turnos com justiça e comprar madeira e palha com economia para concluir a reforma abaixo do orçamento",
+            "stat": "biz",
+            "ok": "As moedas poupadas garantem fardos fartos de palha nova para corte, deixando todos satisfeitos com a reforma econômica.",
+            "ko": "Pechinchar no depósito de madeira atrasa a volta e traz um aguaceiro passageiro, obrigando a varrer o pátio outra vez."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sw25",
+      "m": "scene",
+      "title": "Repelir com Calma o Ataque Noturno de {a}",
+      "ladder": [
+        "rondantes mascarados que atiram pedras por cima do muro do beco",
+        "invasores noturnos que descem sem ruído das telhas da hospedaria",
+        "dois vultos que enfiam adagas pelas portas de papel da taberna",
+        "valentões contratados à espreita nos juncos enevoados da balsa",
+        "capangas de preto soltos por um magnata local corrupto",
+        "espadachins noturnos ágeis cercando os aposentos externos do templo",
+        "guardas privados de elite à caça da carroça de uma testemunha",
+        "assassinos das sombras avançando pelas telhas molhadas de chuva",
+        "mestres de uma seita secreta enviados para enterrar provas de traição",
+        "um esquadrão secreto de caça invicto, famoso por rios e lagos"
+      ],
+      "scene": {
+        "setup": "Sentir uma malícia gélida no sono profundo da meia-noite faz a mão buscar o punho junto ao travesseiro diante de {a}. Acender uma lamparina em pânico só cria um alvo fácil; bastam o luar e o tinido do aço para capturar um culpado vivo e expor o mandante.",
+        "opts": [
+          {
+            "t": "Ler as silhuetas nas grades de papel e o ritmo dos passos para travar e imobilizar primeiro a lâmina do atacante da frente",
+            "stat": "tac",
+            "ok": "Amarrar o líder num instante abala o bando restante, que larga as armas e se rende às cordas.",
+            "ko": "Imobilizar o vanguarda funciona, embora os capangas lancem bombas de fumaça e fujam deixando apenas uma pista."
+          },
+          {
+            "t": "Irromper porta afora com uma defesa circular veloz que espalha as armas inimigas pelo pátio",
+            "stat": "str",
+            "ok": "Três choques cheios de faíscas fazem todas as lâminas voar, pondo os invasores de joelhos.",
+            "ko": "Trocas ferozes rechaçam o ataque com limpeza, mas portas e balaustradas lascadas exigirão um carpinteiro ao amanhecer."
+          }
+        ]
+      }
+    }
+  ]
+}

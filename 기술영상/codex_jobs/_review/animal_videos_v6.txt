@@ -1,0 +1,37 @@
+# v4.13 — 2단계 대상: 동물이 실제 장면에 나오는 모든 영상
+# 1단계 목록만 작성. 영상/썸네일/대본/음성은 변경하지 않았음.
+# 근거: manifest.json + manifest4.json 전체, recipes_v4.py 전 항목, models.py 및 models_v4.py의 실제 생성 함수.
+# 군사 말: model_v410_military의 mil_horse / mil_hbow / mil_mounted 분기에서 model_animal(horse) 호출 확인.
+# stable/feed/dairy 등 동물 없이 시설·사료·유제품만 나오는 영상은 제외.
+# breed_silk는 고치를 포함하며 누에 개선 모델을 함께 준비. bio_1_2의 일반 곤충은 개선 벌 모델로 관찰 장면 구성 가능.
+# 총 28개
+# id	기술명	동물	장면 근거
+
+animal_1_2	양잠	누에	models.py:animal_1_2
+animal_3_0	양봉	벌	models.py:animal_3_0
+breed	개량 소	소	1:cattle; 2:cattle
+animal_1_0	소 사육	소	1:cattle; 3:cattle
+animal_1_1	양계	닭	1:hen; 3:hen
+animal_2_0	말 목장	말	1:horse; 3:horse
+animal_2_1	가축 질병 관리	소	1:cattle
+animal_2_2	사료 개량	소	3:cattle
+animal_3_1	낙농	소	1:cattle
+animal_3_2	군마 육성	말	1:horse; 2:horse
+animal_4_0	우량 종축	소	1:cattle; 3:cattle
+animal_5_0	인공 수정	소	3:cattle
+animal_5_1	가축 백신	소	3:cattle
+animal_6_1	대량 양계	닭	1:hen
+animal_7_2	가축 유전학	소	3:cattle
+animal_8_0	배아 이식	소	3:cattle
+animal_8_2	사료 효율학	소	3:cattle
+bio_1_2	곤충 관찰	곤충	1:insect; 2:insect
+bio_3_1	해양 생물학	물고기	1:aquarium; 3:aquarium
+animal_1_3	양돈	검은 재래돼지	1:pig
+breed_pig	개량 돼지	검은 재래돼지	1:pig
+breed_hen	개량 닭	닭	1:hen
+breed_silk	개량 누에	누에·고치	1:silk
+breed_horse	개량 말	말	1:horse; 3:horse
+breed_bee	개량 벌	벌	1:hive; 2:hive
+mil_horse	기마술	말	1:saddle; 2:stirrups; 3:cavalry_tracks
+mil_hbow	궁기병	말	1:mounted_bow; 2:arrow_circle; 3:mounted_quiver
+mil_mounted	마상무예	말	1:mounted_spear; 2:mounted_manual; 3:mounted_flail

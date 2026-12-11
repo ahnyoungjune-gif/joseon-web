@@ -1,0 +1,1018 @@
+{
+  "job": "martial",
+  "name": "Artiste martial",
+  "chapters": [
+    "Apprenti de cour du hall d'armes",
+    "Novice au bâton de bois",
+    "Disciple de la salle d'armes",
+    "Assistant d'académie martiale",
+    "Élève du champ de tir cantonal",
+    "Lauréat du premier examen militaire",
+    "Officier instructeur de garnison",
+    "Maître des 24 arts de la capitale",
+    "Instructeur de la Garde royale",
+    "Grand maître des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "ma01",
+      "m": "scene",
+      "title": "Affiner {a} au bâton",
+      "ladder": [
+        "la coupe de taille en trois pas",
+        "la frappe haute vers l'avant en cinq pas",
+        "la garde déviée gauche-droite en sept pas",
+        "la percée en demi-retrait en neuf pas",
+        "la frappe tournante enchaînée en douze pas",
+        "la riposte aux quatre vents en quinze pas",
+        "la posture orthodoxe au bâton du Muyejebo",
+        "la charge de combat au long bâton du camp sud",
+        "la forme enchaînée révisée du Muyesinbo",
+        "la forme finale au bâton des vingt-quatre arts"
+      ],
+      "scene": {
+        "setup": "Il est temps de graver chaque geste de {a}, tenue pour la racine de toutes les armes, dans les muscles et les os sans la moindre faille. Chaque fente du lourd bâton de chêne dans l'air doit unir jeu de jambes et rotation du buste en un seul élan.",
+        "opts": [
+          {
+            "t": "Relâcher les épaules et répéter mille frappes par le seul pivot des hanches pour tremper muscles et os",
+            "stat": "str",
+            "ok": "Dans un claquement sec qui fend l'air, chaque avance et chaque arrêt s'ancrent avec la lourdeur d'un roc.",
+            "ko": "L'excès de force dans les bras prend le dessus, jusqu'à ce qu'une ampoule éclate et dérègle un peu l'appui."
+          },
+          {
+            "t": "Retracer en esprit les angles de pas et les transitions du manuel pour dessiner un arc sans faille",
+            "stat": "int",
+            "ok": "Dès que la raison de chaque esquive d'un demi-pas s'éclaire, tout temps mort entre les gestes disparaît net.",
+            "ko": "Calculer chaque angle en tête retarde les mains d'un demi-temps, ce qui vaut une remarque du maître."
+          },
+          {
+            "t": "Imaginer des ennemis surgissant de tous côtés et varier la cadence comme en plein combat",
+            "stat": "tac",
+            "ok": "Les condisciples retiennent leur souffle, fascinés par ces changements de rythme plus vrais que nature.",
+            "ko": "Trop concentré sur les feintes, le pied vacille légèrement lors de la garde finale de repli."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma02",
+      "m": "scene",
+      "title": "Affûter les estocs à la lance longue contre {a}",
+      "ladder": [
+        "un poteau de paille au coin de la cour",
+        "une boule de paille pendue à une corde de chanvre",
+        "un mannequin cuirassé en bambou tressé",
+        "un triple bouclier enduit de boue",
+        "une rangée de pantins espacés de trois pas",
+        "une cible pivotante en bois",
+        "une plaque d'armure lourde de la place d'armes",
+        "un bâti d'armes simulant un défilé étroit",
+        "un mannequin de paille monté à hauteur de cavalier",
+        "une cible percée d'un trou de pièce de la Garde royale"
+      ],
+      "scene": {
+        "setup": "La pointe d'une hampe de plus de dix pieds doit converger sans trembler pour percer {a} en plein cœur. La seule force des bras fait danser le fer : la poussée du pied arrière qui frappe le sol doit filer droit par les hanches et l'épaule.",
+        "opts": [
+          {
+            "t": "Abaisser les appuis et jaillir droit devant comme l'éclair d'une détente du pied arrière",
+            "stat": "str",
+            "ok": "Une force vive courbe la hampe et transperce nettement le centre exact.",
+            "ko": "Une poussée trop forte fait plonger le buste en avant et alourdit le rappel."
+          },
+          {
+            "t": "Guider légèrement de la main avant tout en dosant le levier de la main arrière pour piquer et ramener",
+            "stat": "cra",
+            "ok": "La longue hampe obéit au doigt et à l'œil, frappant sans cesse le même point sans broncher.",
+            "ko": "Serrer trop fort la main avant freine le glissement et émousse la vitesse du coup."
+          },
+          {
+            "t": "Travailler le rythme d'une feinte trompeuse pour ouvrir la garde avant d'enchaîner le vrai coup",
+            "stat": "tac",
+            "ok": "Une feinte fulgurante suivie d'un coup de foudre arrache un hochement approbateur à l'instructeur.",
+            "ko": "Une feinte trop ample laisse vibrer la pointe, qui rate le centre d'un pouce."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma03",
+      "m": "scene",
+      "title": "Maîtriser les contres au trident contre {a}",
+      "ladder": [
+        "un coup vertical de bâton de bois",
+        "une fente de lance de bambou visant le flanc",
+        "un balayage bas au bâton rasant les chevilles",
+        "une taille oblique plongeant vers l'épaule",
+        "une grêle incessante de doubles matraques",
+        "une lance courte jaillissant derrière un bouclier",
+        "un lourd fouet de fer fouettant largement",
+        "une tenaille de lances refermée des deux côtés",
+        "une lance de cavalerie piquant d'une butte",
+        "un assaut réel déchaîné par le chef instructeur"
+      ],
+      "scene": {
+        "setup": "Il est temps de coincer {a} entre les trois dents du trident et de repousser tout droit. Le moindre écart du poignet à la parade laisse l'arme adverse glisser au travers : ne quitte jamais la hampe des yeux.",
+        "opts": [
+          {
+            "t": "Tordre la pointe centrale et les branches latérales en biais pour verrouiller l'arme adverse",
+            "stat": "tac",
+            "ok": "Prise au piège dans la fourche à trois dents, l'arme ennemie reste figée juste avant une riposte nette.",
+            "ko": "Une torsion trop hâtive n'effleure que le bout des dents et fait reculer d'un demi-pas."
+          },
+          {
+            "t": "Encaisser le choc de tout le corps et pousser fort sur la hampe pour briser l'équilibre adverse",
+            "stat": "str",
+            "ok": "La parade de roc manque de désarmer l'adversaire qui trébuche en arrière, cédant toute l'initiative.",
+            "ko": "Affronter le choc de face engourdit les avant-bras et ralentit la parade suivante."
+          },
+          {
+            "t": "Lire d'avance l'appel d'épaule et de pied pour balayer le coup à son point le plus faible",
+            "stat": "int",
+            "ok": "Couper la ligne avant l'extension complète dévie l'attaque sans effort et sans danger.",
+            "ko": "Une feinte brève égare le regard, forçant une parade hâtive de la hampe qui donne des sueurs froides."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma04",
+      "m": "scene",
+      "title": "Travailler les rotations au vouge croissant avec {a}",
+      "ladder": [
+        "le jeu de jambes de base à changement de main",
+        "la posture de taille enroulée dans le dos",
+        "la posture rase fauchant les jambes au sol",
+        "la posture en tourbillon au-dessus de la tête",
+        "la posture de repli frappant du talon de hampe",
+        "la taille des quatre portes fendant chaque bord",
+        "la suite orthodoxe en dix-huit passes du grand vouge",
+        "le lourd coup brise-cheval visant les heaumes de fer",
+        "la forme de percée liée à la grande roue",
+        "le final magistral au vouge pour la revue royale"
+      ],
+      "scene": {
+        "setup": "Enchaîner {a} avec une lourde lame de fer montée sur une longue hampe exige de maîtriser la force centrifuge de tout le corps. Tenter d'arrêter le fer à la force des bras tord les poignets : chaque pas doit suivre naturellement l'élan de la lame.",
+        "opts": [
+          {
+            "t": "Ancrer le souffle dans le bas-ventre et prendre appui sur le sol pour tracer des arcs pesants et fluides",
+            "stat": "str",
+            "ok": "L'imposante lame en croissant tournoie en cyclone et se fige net à chaque arrêt final.",
+            "ko": "Le souffle s'essouffle vers la fin, laissant la pointe de la lourde lame piquer un peu vers le bas."
+          },
+          {
+            "t": "Lier les changements de prise glissés aux transferts de poids comme une eau courante",
+            "stat": "cra",
+            "ok": "La lourde arme file légère comme une plume dans le dos et sous le bras, sous les éloges du maître.",
+            "ko": "Reprendre la hampe glissante de sueur brouille le rythme et oblige à couper l'élan pour se replacer."
+          },
+          {
+            "t": "Convertir l'élan de chaque coupe en coups du talon et en parades dans un flux de combat réel",
+            "stat": "tac",
+            "ok": "La pointe arrière comble chaque brèche après les grands arcs, scellant une routine sans faille.",
+            "ko": "Trop veiller aux coups du talon rogne un peu l'ampleur hardie des grandes tailles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma05",
+      "m": "scene",
+      "title": "Avancer derrière un bouclier de rotin à travers {a}",
+      "ladder": [
+        "des flèches d'exercice émoussées tirées de face",
+        "de lourds rondins roulant au ras du sol",
+        "des doubles lances piquant tour à tour haut et bas",
+        "des sacs de sable pleuvant d'une pente",
+        "de longues lances ramifiées pressant le front",
+        "des carreaux de bois tirés sous trois angles",
+        "une forêt de piques tendues par la ligne avant",
+        "des coups plongeants de mannequins montés",
+        "une volée de traits lancés d'un chariot-fusée",
+        "un assaut combiné sur quatre flancs par les maîtres"
+      ],
+      "scene": {
+        "setup": "Abrité derrière un bouclier rond en rotin serré, il faut percer droit à travers {a}. Se blottir sans bouger cloue les pieds au sol : le sabre de ceinture doit jaillir dans l'ouverture dès qu'un coup glisse.",
+        "opts": [
+          {
+            "t": "Incliner le bouclier en biais pour dévier les chocs tout en roulant bas vers l'avant",
+            "stat": "tac",
+            "ok": "Les coups violents glissent sur le rotin tandis qu'un bond vif ferme aussitôt la distance.",
+            "ko": "Se baisser trop bas bouche la vue et fait accrocher le bord du bouclier sur un coup latéral."
+          },
+          {
+            "t": "Bloquer le bouclier tel un roc au bras gauche pour absorber le choc et riposter aussitôt au sabre",
+            "stat": "str",
+            "ok": "Une poussée inébranlable enfonce la ligne, illustrant l'école même de l'infanterie d'avant-garde.",
+            "ko": "Encaisser les chocs de plein fouet engourdit le bras gauche et freine la charge."
+          },
+          {
+            "t": "Compter la cadence des salves et les pauses de recharge pour bondir par à-coups précis",
+            "stat": "int",
+            "ok": "Trois pas nets à chaque brève accalmie comblent l'écart presque sans verser une goutte de sueur.",
+            "ko": "Un temps mal jugé force à stopper net derrière le bouclier levé pour essuyer le déluge."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma06",
+      "m": "scene",
+      "title": "Affiner le tir à l'arc à pied en visant {a}",
+      "ladder": [
+        "une large botte de paille à dix pas",
+        "une cible carrée en bois à vingt pas",
+        "un fanion de tissu rouge par-delà un ruisseau venteux",
+        "une corde à pomme de pin pendue à cinquante pas",
+        "une cible officielle du canton à quatre-vingts pas",
+        "une cible de paille à cent pas dans la brume de l'aube",
+        "une cible d'examen à motif d'ours à cent vingt pas",
+        "une cible lointaine à cent cinquante pas sur une colline battue des vents",
+        "un petit gong de bronze oscillant sous les créneaux",
+        "une mouche dorée à deux cents pas devant le roi"
+      ],
+      "scene": {
+        "setup": "En posant le souffle au fond du bas-ventre, la corde s'arme à pleine allonge pour percer {a} en plein centre. La moindre crispation de l'anneau de pouce dévie le trait : esprit et souffle doivent se fondre dans la cible.",
+        "opts": [
+          {
+            "t": "Estimer le vent et la chute de flèche avec soin pour fixer la contre-visée exacte",
+            "stat": "int",
+            "ok": "Libérée de la corde, la flèche fend la brise en un arc pur et claque en plein mille.",
+            "ko": "Un soudain vent contraire ignoré fait chuter le trait d'un demi-empan trop bas."
+          },
+          {
+            "t": "Équilibrer main d'arc et lâcher d'anneau pour que la flèche file sans le moindre frémissement",
+            "stat": "cra",
+            "ok": "Sur un lâcher net, cinq flèches se groupent presque dans un même trou sous les cris ébahis.",
+            "ko": "Un bout de doigt accroche l'anneau au lâcher, faisant vaciller l'empennage près du bord."
+          },
+          {
+            "t": "Tendre dorsaux et omoplates au maximum pour libérer toute la détente de l'arc lourd",
+            "stat": "str",
+            "ok": "La corde claque clair et net tandis que la flèche file droit et se fiche profondément dans la planche épaisse.",
+            "ko": "Un excès de tension crispe trop la poignée de l'arc et fait légèrement dévier la flèche vers la gauche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma07",
+      "m": "scene",
+      "title": "Maîtriser le tir à cheval visant {a}",
+      "ladder": [
+        "le premier poteau de paille en petit galop",
+        "une bannière rouge filant sur la gauche",
+        "un tambour de cuir rond sur la butte droite",
+        "trois bas piliers de terre plantés en ligne",
+        "une cible arrière s'éloignant derrière la selle",
+        "des planches alternées le long d'une piste boueuse",
+        "cinq cibles d'examen rouge et blanc à la suite",
+        "une plaque mobile entrevue parmi les pins",
+        "une petite plaque de monnaie en pente raide",
+        "les cinq cibles de la parade royale au grand galop"
+      ],
+      "scene": {
+        "setup": "Rênes lâchées, la selle serrée des seuls genoux et cuisses, le buste pivote vers {a}. Seule une décoche calée sur le martèlement des sabots perce la cible au galop.",
+        "opts": [
+          {
+            "t": "Saisir l'instant suspendu où les quatre sabots quittent le sol et décocher comme l'éclair",
+            "stat": "tac",
+            "ok": "La corde chante à chaque pause en l'air, hissant les fanions de touche tout le long du parcours.",
+            "ko": "Attendre la foulée fait dépasser la portée idéale, forçant une torsion pénible de la taille."
+          },
+          {
+            "t": "Enchaîner prise au carquois et encochage en un éclair pour tenir la cadence de tir",
+            "stat": "cra",
+            "ok": "Un encochage à l'aveugle prodigieux alimente la corde sans manquer la moindre cible.",
+            "ko": "En saisissant la flèche suivante trop vite, l'encoche glisse et une cible passe sans tir."
+          },
+          {
+            "t": "Garder le buste stable comme en plaine à pleine allonge par la force du tronc et des jambes",
+            "stat": "str",
+            "ok": "Même au galop furieux, le torse reste ferme comme un roc et les flèches frappent en plein centre.",
+            "ko": "Serrer trop fort les cuisses accélère la monture et précipite la dernière visée en fin de piste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma08",
+      "m": "scene",
+      "title": "Acquérir l'équilibre équestre avec {a}",
+      "ladder": [
+        "l'appui de base sur un pied sur cheval de bois",
+        "la station droite sur selle au pas",
+        "la monte dissimulée contre le flanc du cheval",
+        "les sauts de part et d'autre de la selle",
+        "un équilibre inversé sur les mains au petit galop",
+        "la posture allongée en travers derrière le troussequin",
+        "le ramassage au vol d'un objet à terre",
+        "le saut entre deux chevaux galopant côte à côte",
+        "le passage sous le ventre du cheval au grand galop",
+        "l'enchaînement des six arts d'acrobatie équestre"
+      ],
+      "scene": {
+        "setup": "Sans unir souffle et rythme à ceux d'un ardent coursier pendant {a}, la chute dans le sable est immédiate. Chassez la peur pour lire chaque onde d'échine des pieds et des hanches.",
+        "opts": [
+          {
+            "t": "Caresser l'encolure avant l'exercice et accorder l'allure pour bâtir une confiance mutuelle",
+            "stat": "cha",
+            "ok": "Comme lisant chaque pensée, la monture garde une foulée égale et mène la figure avec grâce.",
+            "ko": "Un bruit du manège voisin dresse les oreilles du cheval, forçant à agripper le pommeau."
+          },
+          {
+            "t": "Répartir appuis des mains et des pieds sur étrivières et crinière pour déplacer le poids sans vaciller",
+            "stat": "cra",
+            "ok": "Voltigeant telle une hirondelle dans la brise pour retomber souplement en selle, le tour soulève des bravos.",
+            "ko": "Un pan de tunique effleure l'étrier en dégageant le pied, causant un rétablissement haletant."
+          },
+          {
+            "t": "Tendre tout le corps comme un arc par pure force musculaire pour encaisser chaque secousse",
+            "stat": "str",
+            "ok": "Une taille et une poigne de fer maintiennent l'angle périlleux immobile jusqu'au bout.",
+            "ko": "Résister en force à chaque rebond essouffle vite et rend la réception au sol un peu lourde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma09",
+      "m": "scene",
+      "title": "Maîtriser la lance ramifiée contre {a}",
+      "ladder": [
+        "un bâton court d'exercice en fente droite",
+        "des sabres de bois vifs à deux mains",
+        "un assaillant rapproché sous bocle",
+        "un long sabre japonais perçant au corps",
+        "un duo en tenaille piquant des deux bords",
+        "une escouade à harpons tirant les écus",
+        "des sabreurs sous boucliers de rotin",
+        "des rangs de hast face au front mandarin",
+        "des assaillants nocturnes sur échelles",
+        "une ligne étroite façon pont de navire"
+      ],
+      "scene": {
+        "setup": "Balayer la lourde hampe hérissée de bambous touffus doit contrer {a}, entraver les armes et bloquer la vue. Pivoter des hanches plutôt que des poignets évite aux branches épineuses de s'accrocher.",
+        "opts": [
+          {
+            "t": "Lever les rameaux en filet pour barrer l'avancée avant d'enrouler vers l'intérieur et piéger l'arme",
+            "stat": "tac",
+            "ok": "Vue et arme prises ensemble dans le fouillis de bambou, l'adversaire recule impuissant.",
+            "ko": "Baisser trop les rameaux rase le sol et ralentit la rotation d'un temps."
+          },
+          {
+            "t": "Pousser la lourde hampe encombrante avec une vigueur inlassable sans laisser de répit à l'ennemi",
+            "stat": "str",
+            "ok": "Submergé comme par un fourré entier qui charge, le rang adverse trébuche et s'effondre.",
+            "ko": "La résistance au vent des grands moulinets finit par raidir et endolorir les épaules."
+          },
+          {
+            "t": "Calculer l'écart des neuf rangs de pointes ferrées et tordre à l'angle exact pour accrocher les poignets",
+            "stat": "int",
+            "ok": "Un jeu d'angles précis harponne et neutralise l'arme adverse sans forcer.",
+            "ko": "À trop calculer l'angle, un rival agile esquive d'un demi-pas hors des branches et se replace."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma10",
+      "m": "scene",
+      "title": "Cadencer les coups de fléau sur {a}",
+      "ladder": [
+        "une botte de paille pendue sous l'auvent",
+        "une traverse de chêne à hauteur de poitrine",
+        "une cible arrière derrière une barre d'arrêt",
+        "un mannequin casqué doublé de cuir",
+        "un pantin de bois tournant trois fois",
+        "une cible de riposte après parade de pique",
+        "un mannequin lourd vêtu de lames de fer",
+        "une cible de flanc frappée depuis la selle",
+        "une planche en hauteur sur un mur de pavois",
+        "un bâti de fer d'inspection de garnison"
+      ],
+      "scene": {
+        "setup": "Le court battant relié par anneaux de fer au bout du manche doit fouetter et s'abattre droit sur {a}. Frapper dans le vide le renvoie tout droit sur l'épaule, exigeant un coup de poignet chirurgical.",
+        "opts": [
+          {
+            "t": "Stopper net le retrait du long manche pour décupler le fouet centrifuge du court battant",
+            "stat": "cra",
+            "ok": "Basculant tel l'éclair par-dessus la garde, le battant frappe en plein centre et revient net.",
+            "ko": "Retenir le poignet un demi-temps trop tard laisse le rebond cingler l'avant-bras."
+          },
+          {
+            "t": "Entretenir une boucle continue en huit pour faire pleuvoir une rafale de coups liés",
+            "stat": "tac",
+            "ok": "Enchaîner chaque rebond dans l'arc suivant libère une pluie de coups imparable.",
+            "ko": "L'anneau se tord à la troisième boucle, obligeant à reculer pour démêler l'arme."
+          },
+          {
+            "t": "Engager tout le poids du corps à deux mains vers le bas pour enfoncer cible et armure",
+            "stat": "str",
+            "ok": "Un fracas de tonnerre ébranle le solide bâti, laissant les élèves bouche bée.",
+            "ko": "Le recul violent du coup plein fait reculer le pied d'appui d'un grand pas au rappel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma11",
+      "m": "scene",
+      "title": "Corriger les appuis instables chez {a}",
+      "ladder": [
+        "un benjamin ébahi inscrit la veille",
+        "un jeune élève crispé aux épaules raides",
+        "un jeune pressé aux pas qui s'emmêlent",
+        "un novice courbé sous le poids de l'arme",
+        "un archer dont le talon lève à l'allonge",
+        "un disciple moyen perdant l'axe au virage",
+        "un candidat inquiet de l'école cantonale",
+        "un jeune officier de bannière venu de province",
+        "un chef d'escouade de la Garde instruisant des recrues",
+        "un garde d'élite préparant la revue royale"
+      ],
+      "scene": {
+        "setup": "Sans bases solides, toute ruse reste un château de sable : il faut vérifier pieds et genoux chez {a}. Une démonstration bien ancrée et un conseil juste éveillent mieux la posture que cent discours.",
+        "opts": [
+          {
+            "t": "Montrer les tensions inutiles et expliquer comment le poids se répartit sur toute la plante",
+            "stat": "int",
+            "ok": "En saisissant aussitôt les règles d'équilibre, la posture basse de l'élève s'ancre nettement.",
+            "ko": "Trop de théorie fait cogiter l'élève, rendant chaque pas raide comme un pantin de bois."
+          },
+          {
+            "t": "Apaiser la hâte et tenir côte à côte une posture du cavalier basse pour donner du cœur",
+            "stat": "cha",
+            "ok": "Voir le maître suer à ses côtés donne la force de serrer les dents et d'acquérir des appuis sûrs.",
+            "ko": "Un éloge trop tôt relâche l'effort : les genoux se tendent de nouveau avant un second rappel."
+          },
+          {
+            "t": "Tracer des repères à la chaux sur la terre de la cour pour fixer foulées et angles de rotation",
+            "stat": "tac",
+            "ok": "Après des centaines de pas guidés à la chaux, les pieds tombent juste même les yeux clos.",
+            "ko": "À fixer les traits au sol, l'élève baisse le menton et il faut ensuite redresser son regard."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma12",
+      "m": "scene",
+      "title": "Revoir les épreuves martiales avant {a}",
+      "ladder": [
+        "l'épreuve locale du magistrat cantonal",
+        "la sélection du commandant provincial",
+        "le premier test au hall d'armes de Hanyang",
+        "l'essai triennal aux flèches de bois",
+        "le concours spécial de portée en fer",
+        "la seconde manche royale à la lance montée",
+        "l'examen du sanctuaire entre fléau et tir monté",
+        "le concours d'officiers du Camp d'entraînement",
+        "l'ultime revue du ministre de la Guerre",
+        "l'examen royal du palais à Chundangdae"
+      ],
+      "scene": {
+        "setup": "Tant d'efforts et de sueur se jouent pour {a} qu'armes et forme physique exigent un contrôle rigoureux. Enchaîner une ultime simulation dans l'ordre officiel empêche le trac de troubler le souffle.",
+        "opts": [
+          {
+            "t": "Revoir barème et pénalités de chaque épreuve pour bâtir un plan de points solide",
+            "stat": "int",
+            "ok": "Éviter les paris risqués au profit des repères classiques assure de bonnes notes partout.",
+            "ko": "S'inquiéter de menus retraits bride l'élan habituel dès le tout premier tir."
+          },
+          {
+            "t": "Doser son souffle avec soin et tenir jusqu'à l'ultime épreuve sans fléchir",
+            "stat": "str",
+            "ok": "Une forme inusable entre lourdes flèches de fer et épreuves montées attire tous les juges.",
+            "ko": "Tout donner dès les débuts laisse le souffle court pour les dernières manches."
+          },
+          {
+            "t": "Répéter les parades aux vents traversiers et aux montures rétives avant d'entrer en lice",
+            "stat": "tac",
+            "ok": "Bourrasques soudaines et cheval têtu ne causent aucun trouble, laissant briller tout le talent.",
+            "ko": "Un vacarme imprévu coupe brièvement le souffle avant qu'une grande inspiration ne calme tout."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma13",
+      "m": "scene",
+      "title": "Commenter les passages clés dans {a} pour l'oral",
+      "ladder": [
+        "les stances générales du bâton du Muyejebo",
+        "les chapitres de commandement du Wuzi",
+        "les articles de discipline du Sima Fa",
+        "le traité de déploiement du Wei Liaozi",
+        "le rouleau des vertus des Trois Stratégies",
+        "la section de cavalerie des Six Enseignements",
+        "les dialogues du duc Li Wei sur les feintes et l'orthodoxie",
+        "la doctrine des neuf variables de Sunzi sur l'adaptation au terrain",
+        "les lois militaires du Code d'État Gyeongguk Daejeon",
+        "le commentaire du Muyedobotongji sur les vingt-quatre arts"
+      ],
+      "scene": {
+        "setup": "L'habileté à l'arc et à la lance ne suffit pas à faire un vrai officier ; chaque précepte et principe tactique dans {a} doit être expliqué avec clarté. Pour répondre sans hésiter aux examinateurs, il faut relier les maximes anciennes aux vrais champs de bataille avec ses propres mots.",
+        "opts": [
+          {
+            "t": "Structurer avec logique les grands principes stratégiques et leur usage dans les reliefs du Joseon",
+            "stat": "int",
+            "ok": "Dépasser la récitation pour expliquer la défense des forteresses et le ravitaillement vaut l'éloge d'allier plume et épée.",
+            "ko": "S'enliser dans des querelles de gloses mineures rend difficile le résumé de la thèse principale."
+          },
+          {
+            "t": "Enchaîner questions et réponses d'une voix sonore et posée, digne d'un commandant",
+            "stat": "spe",
+            "ok": "Des réponses claires et assurées résonnent dans la salle, tirant un signe d'approbation aux juges sévères.",
+            "ko": "Hausser le ton pour masquer un oubli attire le reproche de manquer de sang-froid."
+          },
+          {
+            "t": "Confronter la théorie des traités à l'expérience réelle de l'instruction des troupes en formation",
+            "stat": "tac",
+            "ok": "Des exemples vifs tirés du camp mêlés aux textes classiques ravissent le jury, qui accorde la note maximale.",
+            "ko": "S'attarder sur les récits de campagne manque de faire oublier un verset classique exigé."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma14",
+      "m": "scene",
+      "title": "Visiter {a} pour jouter au bâton avec les moines guerriers",
+      "ladder": [
+        "la cour aux pins d'un petit ermitage sur la colline",
+        "l'esplanade de la pagode d'un vieux temple de vallée",
+        "un monastère-garnison au sein de Namhansanseong",
+        "l'aire d'exercice des moines de Jungheungsa au Bukhansan",
+        "la salle du bâton long de Beopjusa au mont Songni",
+        "l'enceinte des gardiens du Tripitaka à Haeinsa, mont Gaya",
+        "un temple de guet fortifié à Hwaeomsa sur le mont Jiri",
+        "l'ermitage des milices du Nord à Yujeomsa, Geumgangsan",
+        "l'abbaye martiale du maître Seosan à Daeheungsa",
+        "l'abbaye du commandant des huit provinces à Bohyeonsa"
+      ],
+      "scene": {
+        "setup": "Un duel amical au bâton a été accordé à {a}, où des techniques singulières protègent les cols depuis des générations. Plutôt que de chercher la victoire, partager pas et parades d'élite élargit l'art martial.",
+        "opts": [
+          {
+            "t": "Saluer d'une paume et d'un poing respectueux pour échanger des secrets techniques avec bienveillance",
+            "stat": "cha",
+            "ok": "Touché par tant de courtoisie, un vieux moine dévoile volontiers les pas de parade tournante du temple.",
+            "ko": "L'ardeur du duel l'emporte brièvement sur l'étiquette, valant un doux rappel au bâton de bambou du doyen."
+          },
+          {
+            "t": "Lire vite les angles en dénivelé des moines montagnards et les fondre dans les pas en terrain plat",
+            "stat": "tac",
+            "ok": "Dévier des frappes plongeantes lancées depuis les rochers offre un duel mémorable à armes égales.",
+            "ko": "Le jeu de jambes inédit des moines sur les marches force à défendre durant trois passes initiales."
+          },
+          {
+            "t": "Démontrer la rigueur des garnisons par des coups de bâton frontaux, francs et appuyés",
+            "stat": "str",
+            "ok": "Une force pure et sans artifice impressionne les moines, qui louent la valeur de l'armée royale.",
+            "ko": "Les parades souples des moines absorbent la force brute, laissant peu d'ouvertures franches."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma15",
+      "m": "scene",
+      "title": "Établir une escorte longue distance pour {a}",
+      "ladder": [
+        "une troupe de colporteurs d'herbes franchissant un col",
+        "un convoi de chars à bœufs gravissant des crêtes",
+        "un charroi intérieur transportant le grain fiscal",
+        "des lettrés confucéens du Sud en route vers l'examen",
+        "une caravane de ginseng rouge de Kaesong vers la frontière",
+        "une file de chariots de ferronnerie des forges du Gangwon",
+        "un détachement côtier portant le tribut royal de Jeju",
+        "un train de chevaux marchands d'Uiju chargé de coffres d'argent",
+        "un grand convoi du Yeongnam chargé des biens de Dongnae",
+        "l'ambassade royale du solstice d'hiver partant pour Pékin"
+      ],
+      "scene": {
+        "setup": "Des gorges étroites et des sentiers boisés s'annoncent, exigeant de placer lanciers et archers devant et derrière {a}. Signaux de cor et règles de relève doivent être prêts pour qu'aucune embuscade ne brise les rangs.",
+        "opts": [
+          {
+            "t": "Combiner éclaireurs en pointe et boucliers de rotin sur les flancs en une triple formation adaptable",
+            "stat": "tac",
+            "ok": "Les brigands embusqués au détour aperçoivent piques dressées et arcs tendus, puis s'esquivent sans combattre.",
+            "ko": "Des signaux trop complexes troublent les porteurs dans la colonne et ralentissent la cadence."
+          },
+          {
+            "t": "Calculer d'avance les distances entre tours à feu, relais et dépôts pour choisir des bivouacs sûrs",
+            "stat": "int",
+            "ok": "Éviter les marches nocturnes risquées et camper près des postes de garde ramène tout le monde sain et sauf.",
+            "ko": "Un ruisseau en crue impose un détour qui met à rude épreuve les rations et les flèches de réserve."
+          },
+          {
+            "t": "Fixer solde des gardes et clauses de secours avec le maître de convoi pour doper le moral de l'escorte",
+            "stat": "biz",
+            "ok": "Une solde généreuse et des termes justes maintiennent chaque garde alerte autour des feux de camp.",
+            "ko": "Sous-estimer le coût du fourrage et des torches oblige à puiser dans sa bourse au relais."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma16",
+      "m": "scene",
+      "title": "Forger souffle ventral et cris de guerre face à {a}",
+      "ladder": [
+        "une bambouseraie givrée derrière la colline",
+        "une grève embrumée à l'aube au bord du fleuve",
+        "un large plateau rocheux sur un col balayé par le vent",
+        "un ruisseau gelé au fond d'un ravin encaissé",
+        "un pavillon sur falaise fouetté par la neige des pins",
+        "l'écume grondante sous la cascade des Neuf-Dragons",
+        "une crête rocheuse glaciale tout en haut du mont Inwang",
+        "une cascade gelée hérissée de glaçons au mont Dobong",
+        "une gorge enneigée de la vallée des Mille-Bouddhas",
+        "un champ de neige battu par les rafales sous le cratère du Baekdu"
+      ],
+      "scene": {
+        "setup": "Un froid mordant et une nature indomptée emplissent {a}, exigeant calme intérieur et ténacité. Concentrer un souffle ardent au bas-ventre avant de pousser un cri tonitruant ranime aussitôt les membres engourdis.",
+        "opts": [
+          {
+            "t": "Ancrer chair et os tel un roc et briser le froid glacial de front par un cri de tonnerre",
+            "stat": "str",
+            "ok": "Un rugissement résonne dans la vallée tandis qu'une vapeur chaude monte du dos, franchissant un nouveau palier.",
+            "ko": "Expirer trop fort au début fait avaler l'air glacé et lutter pour retenir une quinte de toux."
+          },
+          {
+            "t": "Accorder posément inspiration et expiration au pouls en acceptant le gel comme part de la nature",
+            "stat": "int",
+            "ok": "L'esprit devient clair comme un miroir de bronze, et le froid s'efface sous une chaleur venue du centre.",
+            "ko": "Une seule pensée parasite fait claquer des dents et oblige à reprendre le contrôle du souffle à zéro."
+          },
+          {
+            "t": "Échanger des cris d'encouragement entre disciples pour qu'aucun élève ne flanche",
+            "stat": "cha",
+            "ok": "L'élan partagé porte tous les disciples au bout de l'épreuve et resserre les liens de l'école.",
+            "ko": "Veiller d'abord sur un jeune élève transi ne laisse le temps d'achever que la moitié de sa propre séance."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma17",
+      "m": "scene",
+      "title": "Compiler schémas et versets pour {a}",
+      "ladder": [
+        "une gravure murale des pas de base pour novices",
+        "les notes de lance d'un défunt maître sur papier usé",
+        "un livret provincial de défense au bouclier de rotin",
+        "un manuel de pavillon sur les bases de prise d'arc",
+        "une planche comparée des lances montées et en bambou",
+        "un guide illustré des pas au sabre long et épée courte",
+        "un rouleau d'enchaînements de vouge et fléau à cheval",
+        "une carte de déploiement en formation Canard Mandarin",
+        "l'édition des instructeurs royaux sur les vingt-quatre arts",
+        "le grand recueil d'une vie légué aux futurs disciples"
+      ],
+      "scene": {
+        "setup": "Les techniques transmises de bouche à oreille s'altèrent vite avec le temps ; repères de pieds et arcs d'arme dans {a} doivent donc être tracés d'une encre nette. Un seul caractère ou angle fautif égare les élèves, aussi chaque posture est-elle vérifiée soi-même.",
+        "opts": [
+          {
+            "t": "Croiser les anciennes éditions pour remplacer les formules floues par des consignes limpides",
+            "stat": "int",
+            "ok": "Des séquences longtemps confuses trouvent leur ordre définitif et font référence auprès des instructeurs.",
+            "ko": "Peser les nuances des termes classiques rend laborieuse la révision de chaque page."
+          },
+          {
+            "t": "Tracer au pinceau fin les appuis gauche et droit ainsi que les pointillés de rotation des armes",
+            "stat": "cra",
+            "ok": "Des schémas fidèles et précis permettent même aux débutants de prendre la bonne garde d'après la page.",
+            "ko": "Une seule tache d'encre fraîche gâche une planche entière, obligeant à repartir sur une feuille neuve."
+          },
+          {
+            "t": "Polir les consignes en refrains rythmés à quatre temps faciles à réciter en plein mouvement",
+            "stat": "spe",
+            "ok": "Des vers cadencés aident les élèves à retenir sans peine des enchaînements de vingt coups.",
+            "ko": "Tailler les vers pour la rime gomme certains angles précis, exigeant de brèves notes en marge."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma18",
+      "m": "scene",
+      "title": "Entretenir et équilibrer {a} après l'exercice",
+      "ladder": [
+        "un bâton d'entraînement en frêne échardé",
+        "une longue lance d'exercice au coin de hampe lâche",
+        "un arc en pin à la corde de chanvre effilochée",
+        "un trident à trois pointes qui branle à la douille",
+        "un bouclier de rotin usé sur tout son pourtour",
+        "un fléau d'infanterie aux courroies de cuir râpées",
+        "une vouge à croissant de parade au lourd tranchant émoussé",
+        "un arc en corne de buffle ramolli par l'humidité",
+        "une lance ramifiée en bambou aux pointes tordues",
+        "un coffre d'armes ancestrales sorti pour la revue royale"
+      ],
+      "scene": {
+        "setup": "Pour un guerrier, l'arme prolonge le corps ; il faut donc huiler et redresser {a} au moindre défaut. Le moindre déséquilibre coûte cher au combat et exige un contrôle minutieux du bout des doigts.",
+        "opts": [
+          {
+            "t": "Polir à la prêle, huiler et caler les coins avec le soin méticuleux d'un artisan",
+            "stat": "cra",
+            "ok": "La prise franche et l'équilibre parfait reviennent, faisant siffler chaque coup plus nettement.",
+            "ko": "Enfoncer un coin trop loin fendille le fil du bois, exigeant colle de poisson et ligature de chanvre."
+          },
+          {
+            "t": "Tenir compte du retrait du bois et de la corne selon le temps en réglant chaufferie et rangement",
+            "stat": "int",
+            "ok": "Une élasticité nette résiste aux saisons et double la longévité des armes de la salle.",
+            "ko": "Presser le séchage raidit un peu la surface, demandant deux couches d'huile de camélia en plus."
+          },
+          {
+            "t": "Conclure un accord durable avec un forgeron et un facteur d'arcs sûrs pour des pièces abordables",
+            "stat": "biz",
+            "ok": "D'amples réserves de colle fine et de ferrures remettent à neuf même l'équipement usé des cadets.",
+            "ko": "La hausse des prix de la colle de poisson et des hampes en chêne oblige à courir pour tenir le budget."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma19",
+      "m": "scene",
+      "title": "Travailler les figures montées avec {a}",
+      "ladder": [
+        "un simple bâton en bois à une main sur chevalet",
+        "un sabre court tranchant à gauche et à droite au pas",
+        "une lance légère de cavalerie pointant au petit galop",
+        "des épées jumelles croisées en arcs alternés à deux mains",
+        "un long fléau à anneaux tournoyant près de l'encolure",
+        "une lourde vouge fendant les cibles des deux flancs",
+        "un grand sabre à deux mains, rênes entre les dents",
+        "une longue lance d'avant-garde pointée pour la charge",
+        "un bâton de contre-attaque en volte de fausse retraite",
+        "l'enchaînement monté à trois armes des vingt-quatre arts"
+      ],
+      "scene": {
+        "setup": "En selle instable, l'arc tracé par {a} doit rester juste au pouce près pour épargner oreilles et encolure. Les jambes enserrent les flancs tandis que le buste pivote avec fluidité pour transmettre l'élan du galop à chaque coup.",
+        "opts": [
+          {
+            "t": "Graver les angles sûrs près de l'encolure dans le poignet jusqu'à frapper sans toucher même les yeux fermés",
+            "stat": "cra",
+            "ok": "Pas un crin de la crinière n'est effleuré tandis que les cibles tombent net des deux côtés.",
+            "ko": "Trop de prudence élargit l'arc vers l'extérieur et ralentit les transitions gauche-droite."
+          },
+          {
+            "t": "Projeter l'élan du galop jusqu'à la pointe à l'impact et profiter de l'inertie pour revenir en garde",
+            "stat": "tac",
+            "ok": "Déployer une force bien supérieure aux frappes à pied n'impose aucune tension au poignet.",
+            "ko": "Enfoncer le coup trop loin laisse l'élan tirer fort, manquant d'arracher la poignée des mains."
+          },
+          {
+            "t": "Ancrez le torse droit d'une taille de fer même quand l'acier lourd tire d'un côté",
+            "stat": "str",
+            "ok": "Manier l'acier lourd d'une main en restant droit comme un i suscite l'admiration autour de l'enclos.",
+            "ko": "Ramener son axe après une large coupe à droite fait grincer le cuir de l'étrier sous l'effort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma20",
+      "m": "scene",
+      "title": "Marquer au polo monté à travers {a}",
+      "ladder": [
+        "le terrain d'entraînement à pied derrière la salle",
+        "un petit terrain de sable à cible de bois proche",
+        "un pré bosselé au parcours équestre sinueux",
+        "un vaste enclos riverain balayé par le vent",
+        "le terrain amical de la salle d'armes locale",
+        "un terrain de cavalerie en trois contre trois",
+        "la piste officielle de l'Institut militaire",
+        "une place d'armes boueuse après l'averse",
+        "le pré du tournoi des Cinq Commandements",
+        "le terrain royal de polo de Chundangdae"
+      ],
+      "scene": {
+        "setup": "En cueillant la balle de bois rouge au creux du long maillet, il faut l'envoyer droit entre d'étroits poteaux à travers {a}. Poignet martial et maîtrise équestre sont jugés de concert, exigeant que l'œil et la main n'agissent qu'en un.",
+        "opts": [
+          {
+            "t": "Portez la balle au creux de la palette pour filer sans heurt avant de décocher un tir précis",
+            "stat": "cra",
+            "ok": "Comme collée au maillet, la balle file en ligne nette droit au centre du but.",
+            "ko": "Un caillou fait rebondir le maillet une fois, envoyant la balle rouler sur le côté."
+          },
+          {
+            "t": "Lisez tôt la ligne du rival, poussez la balle au large et coupez devant pour la reprendre",
+            "stat": "tac",
+            "ok": "Un jeu d'espace habile laisse les défenseurs fendre l'air tandis que retentit le tambour.",
+            "ko": "Une tape trop appuyée oblige à repêcher la balle d'extrême justesse sur la ligne."
+          },
+          {
+            "t": "Gardez une assiette inébranlable dans les chocs d'épaules et frappez un grand coup lointain",
+            "stat": "str",
+            "ok": "Filant telle une flèche, la balle rouge franchit la porte sous un tonnerre d'acclamations.",
+            "ko": "Un tir puissant heurte de plein fouet le poteau et rebondit sous les soupirs de la foule."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma21",
+      "m": "scene",
+      "title": "Exercer les formations combinées avec {a}",
+      "ladder": [
+        "une petite escouade de cinq novices",
+        "un duo défensif à bouclier et pique",
+        "un groupe de six mené par une lance ramifiée",
+        "une escouade de douze miliciens en formation canard",
+        "un rang alternant longues piques et tridents",
+        "une garnison de fortin alliée aux moines guerriers",
+        "un rang d'élite provincial de trente soldats",
+        "un carré d'assaut de cent fantassins d'élite",
+        "la garnison des remparts royaux de Hwaseong",
+        "l'avant-garde royale des Cinq Commandements"
+      ],
+      "scene": {
+        "setup": "Même avec une prouesse solitaire éclatante, survivre au combat exige que {a} avance et recule d'un seul corps. Des centaines de répétitions calent chaque pas sur les tambours et bannières afin que les lances jaillissent dès que s'ouvrent les boucliers.",
+        "opts": [
+          {
+            "t": "Gardez les signaux de gong, tambour et bannière simples pour pivoter sans délai dans le chaos",
+            "stat": "tac",
+            "ok": "À un coup de tambour, le mur de boucliers s'ouvre et les piques se hérissent comme des épines.",
+            "ko": "Une recrue à l'arrière confond les bannières, heurtant les hampes avant de réaligner les rangs."
+          },
+          {
+            "t": "Menez devant d'une voix tonnante pour souder la troupe lasse en une franche camaraderie",
+            "stat": "cha",
+            "ok": "Une confiance farouche soude chaque soldat dos à dos en un mur de fer insensible aux charges.",
+            "ko": "Le premier rang trop zélé avance d'un demi-pas, forçant une pause pour égaliser l'écart."
+          },
+          {
+            "t": "Calculez portée et angles morts avec soin pour fixer des pas couvrant chaque brèche",
+            "stat": "int",
+            "ok": "Lames courtes et longues hampes s'engrènent en un dispositif tactique sans faille.",
+            "ko": "Des pas uniformes gênent les gabarits variés jusqu'à ce qu'un réglage ajuste chaque rang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma22",
+      "m": "scene",
+      "title": "Parer la lance à la seule présence dans {a}",
+      "ladder": [
+        "une salle de bois sans bougies",
+        "une cour d'exercice les yeux bandés",
+        "un fourré de bambous sans clair de lune",
+        "un rapide nocturne grondant sur les rocs",
+        "une tour d'enceinte noyée dans le brouillard",
+        "un auvent de tuiles battu par l'averse",
+        "une cour militaire voilée d'épaisse fumée",
+        "une poterne sans torches dans le noir",
+        "une citadelle battue par les vents de nuit",
+        "une salle obscure cernée par quatre maîtres"
+      ],
+      "scene": {
+        "setup": "Se passer de la vue évite la panique nocturne, un simple bâton de bois en main dans {a}. Le moindre sifflement d'air et la vibration des pas doivent seuls révéler chaque estocade.",
+        "opts": [
+          {
+            "t": "Calmez votre souffle et aiguisez ouïe et peau pour sentir l'instant où l'air se fend",
+            "stat": "int",
+            "ok": "Balayer quatre attaques invisibles comme en plein jour laisse les maîtres médusés.",
+            "ko": "Confondre un bruit ambiant avec un pas fait frapper trop tôt dans le vide."
+          },
+          {
+            "t": "Esquivez d'un demi-pas vers le mouvement perçu en décrivant un cercle protecteur",
+            "stat": "tac",
+            "ok": "Des gardes circulaires fluides dévient les fentes tout en localisant le poignet adverse.",
+            "ko": "Un recul heurte l'angle d'un pilier, obligeant à rouler vite sur le côté."
+          },
+          {
+            "t": "Collez à la hampe adverse d'un réflexe éclair dès que le bois effleure le bois",
+            "stat": "cra",
+            "ok": "Le moindre frôlement verrouille la perche rivale et étouffe d'emblée sa rafale.",
+            "ko": "Trop focalisé sur le contact, un coup simultané au flanc opposé touche l'épaule."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma23",
+      "m": "scene",
+      "title": "Hisser {a} d'un trait pour tremper nerfs et os",
+      "ladder": [
+        "un roc rond de cinquante catties près du puits",
+        "un galet lisse de soixante-dix catties dans la cour",
+        "un bloc de granit de cent catties devant la salle",
+        "une pierre bleue moussue de cent vingt catties",
+        "un grès rainuré de cent cinquante catties au camp",
+        "une pierre d'épreuve de cent quatre-vingts catties",
+        "une grande pierre d'examen de deux cents catties",
+        "un trépied de fonte de deux cent trente catties",
+        "un monolithe royal de deux cent soixante catties",
+        "la pierre légendaire de trois cents catties"
+      ],
+      "scene": {
+        "setup": "Manier de longues armes en armure lourde exige assez de reins pour hisser {a} au-dessus du torse. Tirer des seuls bras force le bas du dos ; ancrez les pieds dans la terre et retenez votre souffle pour arracher la charge d'un coup.",
+        "opts": [
+          {
+            "t": "Concentrez un cri tonnant au bas-ventre et hissez au torse d'une poussée explosive des cuisses",
+            "stat": "str",
+            "ok": "La masse s'élève d'un bloc jusqu'aux épaules sous les acclamations des guerriers.",
+            "ko": "Passer les genoux réussit, mais le souffle qui fuit au point dur oblige à reposer avec soin."
+          },
+          {
+            "t": "Poudrez les paumes de résine, calez le dessous équilibré et profitez du rebond des genoux",
+            "stat": "tac",
+            "ok": "Une prise ferme et un rebond net domptent un poids semblant dépasser votre gabarit.",
+            "ko": "Un appui mal calé sur les genoux racle le pantalon et projette l'équilibre en avant."
+          },
+          {
+            "t": "Accordez souffle et angles articulaires pour tenir la charge levée sans forcer",
+            "stat": "int",
+            "ok": "Porter la pierre trois pas calmes devant établit un modèle aux épreuves d'officiers.",
+            "ko": "Trop calculer les angles coupe l'élan initial, demandant deux reprises pour décoller."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma24",
+      "m": "scene",
+      "title": "Présenter les vingt-quatre arts martiaux devant {a}",
+      "ladder": [
+        "des parents du quartier songeant à inscrire leurs fils",
+        "les lettrés confucéens et les anciens du village",
+        "un nouveau magistrat et les commis des six bureaux",
+        "des maîtres invités des salles voisines",
+        "un gouverneur en tournée et les chefs régionaux",
+        "les officiers navals réunis des Trois Provinces",
+        "le jury instructeur des Cinq Commandements",
+        "les hauts dignitaires de la Guerre et le général",
+        "des envoyés étrangers conviés à la capitale",
+        "le trône royal lors du cortège vers Hwaseong"
+      ],
+      "scene": {
+        "setup": "Dévoiler la dignité et la rigueur des arts du Joseon devant {a} attire tous les regards au centre de la cour. Du salut initial jusqu'au rangement final de l'arme, tenue nette et fougue doivent forcer l'admiration.",
+        "opts": [
+          {
+            "t": "Imposez-vous d'emblée par un port digne, une étiquette nette et un cri fendant le ciel",
+            "stat": "cha",
+            "ok": "Une grâce farouche fait même lever et applaudir les lettrés civils étrangers aux armes.",
+            "ko": "Tous ces regards figent le salut initial avant que les gestes ne s'assouplissent à mi-parcours."
+          },
+          {
+            "t": "Enchaînez bâton et vouge croissant au millimètre jusqu'aux postures finales immobiles",
+            "stat": "cra",
+            "ok": "Des poses dignes des gravures du manuel valent de vifs éloges des officiers aguerris.",
+            "ko": "Une manche accroche la garde au changement d'arme, exigeant un geste vif pour la dégager."
+          },
+          {
+            "t": "Faites trembler le sol du talon et déchirez l'air de coups lourds dignes d'un champ de bataille",
+            "stat": "str",
+            "ok": "La poussière tourbillonne sous votre fougue, valant félicitations officielles et présents.",
+            "ko": "Une force débordante fend la cible de paille en deux, imposant une pause pour déblayer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma25",
+      "m": "scene",
+      "title": "Établir des règles sûres d'assaut en armure matelassée dans {a}",
+      "ladder": [
+        "un terrain de terre où s'affrontent les jeunes",
+        "la salle de duel d'une nouvelle école privée",
+        "une aire d'armes animée près du stand de tir",
+        "une école de garnison marquée par les coups",
+        "un terrain d'épreuve pour gardes de caravane",
+        "une cour de forteresse pour lance et bâton",
+        "une arène d'examen blanc à l'Institut militaire",
+        "un camp de recrues de la Garde capitale",
+        "la salle des vingt-quatre arts de la Garde royale",
+        "une grande arène d'échange des huit provinces"
+      ],
+      "scene": {
+        "setup": "S'affronter sans protection au nom du réalisme blesse les recrues prometteuses ; les usages dans {a} exigent une réforme. D'épaisses armures de coton matelassé, des casques de cuir et l'interdiction des coups aux points vitaux permettent de s'aguerrir sans péril.",
+        "opts": [
+          {
+            "t": "Fabriquez des armes en bambou rembourrées de cuir et coton alliant impact et sûreté",
+            "stat": "cra",
+            "ok": "L'armure solide amortit les frappes à pleine force, libérant les gestes sans crainte.",
+            "ko": "Trop bourré de coton, le premier modèle gêne et demande d'affiner les jointures."
+          },
+          {
+            "t": "Codifiez zones valides, points gagnants et sanctions en articles clairs affichés",
+            "stat": "int",
+            "ok": "Des règles justes dissipent les querelles et relancent l'étude d'une technique pure.",
+            "ko": "Des désaccords sur les touches simultanées font ajouter deux juges de ligne."
+          },
+          {
+            "t": "Convainquez les combattants fougueux que respecter son partenaire fonde la vertu martiale",
+            "stat": "spe",
+            "ok": "Enseigner que la vraie force protège ses pairs ancre le salut avant et après chaque duel.",
+            "ko": "Des vétérans têtus râlent contre le casque étouffant, exigeant patience pour le boucler."
+          }
+        ]
+      }
+    }
+  ]
+}

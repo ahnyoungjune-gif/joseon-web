@@ -1,0 +1,886 @@
+{
+  "job": "wood",
+  "name": "Holzfäller",
+  "chapters": [
+    "Reisigsammler",
+    "Tragegestell-Anfänger",
+    "Holzfäller vom Hinterberg",
+    "Markt-Brennholzhändler",
+    "Köhler am Eichenmeiler",
+    "Axtmann im Holzschlag",
+    "Holzflößer auf dem Strom",
+    "Bauholzmeister des Oberzimmermanns",
+    "Forstaufseher des Kreisamtes",
+    "Oberster Holzmeister der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "w01",
+      "m": "scene",
+      "title": "Versperrten Weg räumen: {a}",
+      "ladder": [
+        "Kastanienbaum auf dem Bergpfad",
+        "Umgestürzte Paulownie am Dorfbrunnen",
+        "Alte Zelkove am Dorfeingang",
+        "Mächtige Kiefer auf dem Fährpass",
+        "Eiche auf der Markt-Karrengasse",
+        "Zwei Baumriesen auf dem Kurierweg",
+        "Tanne auf dem Festungs-Nachschubpfad",
+        "Sturmgefällte Altbäume der Kreisstraße",
+        "Erdrutschstämme auf der Statthalterroute",
+        "Uralter Baumriese auf dem Königsgrabweg"
+      ],
+      "scene": {
+        "setup": "Blockierte Straße — {a}: Nach heftigem Sturm liegt der gebrochene Stamm quer über dem Weg. Feststeckende Wanderer und Ochsenkarren blicken hoffnungsvoll auf deine Axt und Säge.",
+        "opts": [
+          {
+            "t": "Dicke Äste mit Axt und Schrotsäge zerteilen und den Stamm mit einem Ruck beiseiterollen",
+            "stat": "str",
+            "ok": "Mit kräftigem Ruf wuchtet ihr den schweren Stamm zur Seite, und der versperrte Weg liegt wieder frei.",
+            "ko": "Das frische Holz ist schwerer als gedacht; mit schmerzendem Kreuz schaffst du knapp einen schmalen Durchgang."
+          },
+          {
+            "t": "Den Schwerpunkt ausmachen und den Stamm geschickt mit Hebelstange und Seil versetzen",
+            "stat": "tac",
+            "ok": "Klug untergelegte Stützklötze und stetiger Zug lassen den Stamm weichen, den mehrere kräftige Männer kaum bewegten.",
+            "ko": "Das Widerlager rutscht weg, der Stamm dreht sich leer, und du musst die Seile von vorn neu anschlagen."
+          },
+          {
+            "t": "Feststeckenden Reisenden brauchbares Brennholz versprechen und helfende Hände zusammentrommeln",
+            "stat": "cha",
+            "ok": "Auf die Aussicht hin, je ein Bündel Feuerholz mitzunehmen, packen alle an und räumen den Weg im Nu frei.",
+            "ko": "Aus Scheu vor schmutzigen Gewändern verschränken die meisten die Arme, sodass du allein sägen musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w02",
+      "m": "scene",
+      "title": "Firstbalkenholz auswählen: {a}",
+      "ladder": [
+        "Pavillon am Dorfrand",
+        "Große Mühle im Unterdorf",
+        "Gästetrakt der Pass-Herberge",
+        "Haupthaus eines reichen Grundherrn",
+        "Lehrgebäude der Konfuzianerschule",
+        "Hörsaal einer traditionsreichen Akademie",
+        "Haupthalle des Kreisgästehauses",
+        "Haupthalle eines berühmten Bergklosters",
+        "Torturm eines Hauptstadttors",
+        "Thronhalle des Gyeongbokgung-Palastes"
+      ],
+      "scene": {
+        "setup": "Edelholz gesucht — {a}: Der leitende Zimmermeister kommt in den Holzschlag und verlangt dichtes, verzugsfreies Spitzenholz für Säulen und Hauptbalken. Ein außen glatter, innen hohler Stamm wäre ein schweres Unglück.",
+        "opts": [
+          {
+            "t": "Mit dem Axtrücken gegen den Stamm klopfen und am Klang sowie der Rindenmaserung das Innere prüfen",
+            "stat": "int",
+            "ok": "Du wählst eine kerzengerade Rotkiefer mit hellem, festem Klang; begeistert preist der Zimmermeister das dauerhafte Edelholz.",
+            "ko": "Dem bloßen Umfang vertrauend fällst du einen Stamm mit verwachsenem Kernast und musst einen neuen Riesen suchen."
+          },
+          {
+            "t": "Keile exakt nach dem Faserverlauf setzen und den Baum ohne jeden Kratzer sauber zu Boden legen",
+            "stat": "cra",
+            "ok": "Sanft legt sich der Stamm genau auf den Zielplatz, ohne dass die Rinde leidet, und die Zimmerleute loben deine Axtkunst.",
+            "ko": "Beim Fallen streift der Stamm einen Felsen und reißt am Fußende leicht ein, sodass ein Stück gekürzt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w03",
+      "m": "scene",
+      "title": "Kohlenmeiler hüten: {a}",
+      "ladder": [
+        "Kleiner Erdmeiler am Hinterhang",
+        "Abgelegener Meilerplatz in tiefer Schlucht",
+        "Gemeinschaftsplatz des Unterdorfes",
+        "Berghütte für den Fünftagemarkt",
+        "Meilerplatz der Marktschmieden",
+        "Abgabenmeiler für das Kreisamt",
+        "Meiler der Messingwerkstatt in Anseong",
+        "Kohlenplatz der Garnisons-Waffenschmiede",
+        "Berghütte der Hofporzellanöfen von Bunwon",
+        "Lieferstelle der Königlichen Hofkammer"
+      ],
+      "scene": {
+        "setup": "Brennender Meiler — {a}: Die Kammer ist dicht mit Korkeiche gefüllt und entzündet. Wer die Rauchfarbe verkennt und die Luftlöcher nicht rechtzeitig mit Lehm verschließt, erhält bloß Asche oder halbgares Holz.",
+        "opts": [
+          {
+            "t": "Den genauen Moment abpassen, in dem blauer Schlotrauch klar wird, und die Züge mit Lehm versiegeln",
+            "stat": "int",
+            "ok": "Heraus kommt erstklassige Eichenkohle mit metallischem Klang, die sofort zum Wunschpreis Absatz findet.",
+            "ko": "Etwas zu früh verschlossene Luftlöcher lassen einige Säcke halbverkohltes Holz in der Charge zurück."
+          },
+          {
+            "t": "Vor dem glühenden Feuerloch ohne Ablösung Brennholz und feuchten Lehm heranschaffen",
+            "stat": "str",
+            "ok": "Zäh trotzt du der Hitze, hältst jede Fuge dicht und rettest den gesamten Brand ohne Verlust.",
+            "ko": "Im Morgengrauen nickst du kurz ein; ein feiner Riss in der Decke verwandelt einen Eckstapel in weiße Asche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w04",
+      "m": "scene",
+      "title": "Waldbrand aufhalten: {a}",
+      "ladder": [
+        "Hügelzug hinter den Feldrainen",
+        "Silbergraskamm hinter dem Dorf",
+        "Eichenhang jenseits der Schlucht",
+        "Kiefernpass hinter der Akademie",
+        "Holzschlaghang hinter dem Bergsattel",
+        "Tannenwald rund um das alte Kloster",
+        "Gesperrter Kiefernforst des Kreises",
+        "Gipfel hinter dem Festungskornspeicher",
+        "Dichter Kiefernwald am Daegwallyeong-Pass",
+        "Schutzwald rings um das Königsgrab"
+      ],
+      "scene": {
+        "setup": "Fliegende Funken — {a}: Trockener Frühlingswind treibt Glut an den Hang, und dichter Rauch steigt auf. Wird die Feuerfront nicht gebrochen, ehe der Sturm auffrischt, brennt der ganze Bergrücken nieder.",
+        "opts": [
+          {
+            "t": "In Windrichtung vor der Front rasch Gestrüpp und Laub wegschlagen, um eine Brandschneise zu ziehen",
+            "stat": "tac",
+            "ok": "Der breite, kahle Streifen nimmt den Flammen den Sprungweg, sodass das Feuer kurz vor dem Hochwald erlischt.",
+            "ko": "Drehender Wind treibt Funken zweimal über deine Linie, sodass du unter hartem Rückzug neu ansetzen musst."
+          },
+          {
+            "t": "Mit nassen Zweigen und Hacken mitten durch den Rauch vorstoßen und die Feuerspitze ausschlagen",
+            "stat": "str",
+            "ok": "Rußgeschwärzt schlägst du die auflodernde Spitze nieder und rettest sowohl Hochwald als auch Unterdorf.",
+            "ko": "Beißender Qualm zwingt dich einen Schritt zurück, sodass ein Waldstück verbrennt, ehe die Glut erstickt ist."
+          },
+          {
+            "t": "Den Gong schlagen, Dorfbewohner herbeirufen und eine dichte Wassereimerkette bilden",
+            "stat": "cha",
+            "ok": "Jung und Alt reichen Wasserkrüge in straffer Reihe weiter und löschen selbst das letzte Glutnest sauber aus.",
+            "ko": "Erschrockene Bewohner laufen erst wirr durcheinander, stellen die Reihe aber knapp rechtzeitig gegen die Hauptflamme auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w05",
+      "m": "scene",
+      "title": "Holzfloß flussab steuern: {a}",
+      "ladder": [
+        "Ruhiger Bach vor dem Dorf",
+        "Flache Furt im Seitenarm",
+        "Flussbiegung an der Fähre",
+        "Reißende Stromschnelle der Bergschlucht",
+        "Soyang-Ufer bei Chuncheon",
+        "Zusammenfluss bei Auraji in Jeongseon",
+        "Felsschluchtstromschnellen bei Danyang",
+        "Grenzoberlauf des Yalu-Stromes",
+        "Unterlauf zur Fähre von Mapo",
+        "Hauptstrom des Han-Flusses zum Bauamt"
+      ],
+      "scene": {
+        "setup": "Schwimmendes Bauholz — {a}: Mit Pfeilwurzranken fest verschnürte Stämme gleiten aufs Wasser hinaus. Wer Felsen und scharfe Kehren falsch anfährt, verliert das auseinanderbrechende Floß samt kostbarem Holz.",
+        "opts": [
+          {
+            "t": "Die lange Stakstange kraftvoll einsetzen und das Floß an Wirbeln und Klippen vorbeidrücken",
+            "stat": "str",
+            "ok": "Mit angespannten Unterarmen hältst du gegen die schärfste Strömung und bringst jeden einzelnen Stamm unversehrt durch.",
+            "ko": "Die Strömung bricht deine Stange; das Floß streift einen Felsen, und einige Randstämme treiben davon."
+          },
+          {
+            "t": "Wasserfarbe und Tiefe lesen, um die Floßspitze sanft in die ruhigere Innenströmung zu lenken",
+            "stat": "tac",
+            "ok": "Dem natürlichen Sog folgend gleitest du geschmeidig um jede Kehre und erreichst den Hafen sicher vor allen anderen.",
+            "ko": "Auf einer flachen Sandbank sitzt das Floß fest, sodass du hüfttief ins Wasser steigen und anschieben musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w06",
+      "m": "scene",
+      "title": "Winterbrennholz liefern: {a}",
+      "ladder": [
+        "Hütte der alleinlebenden Greisin",
+        "Einsame Schenke auf dem Bergpass",
+        "Heizstuben der Dorfschule",
+        "Fünf Suppenschenken am Fünftagemarkt",
+        "Herren- und Innenhaus eines Adelshofes",
+        "Quartiere und Ställe der Poststation",
+        "Kasernen der Bergfestungswache",
+        "Haupthalle und Wohnbau des Provinzamtes",
+        "Gildenhaus der Hauptstadtkaufleute",
+        "Brennholzspeicher der Königlichen Hofkammer"
+      ],
+      "scene": {
+        "setup": "Früher Reif — {a}: Vor Einbruch der strengen Winterkälte geht eine große Bestellung über gut getrocknetes Eichenbrennholz ein. Nur kräftige Glut und geringer Rauch bringen den vollen Preis.",
+        "opts": [
+          {
+            "t": "Knorrige, harte Eichenscheite rastlos in gleiche Größe spalten und sauber zu Bündeln schnüren",
+            "stat": "str",
+            "ok": "Mit jedem Axthieb springen die Klötze glatt entzwei, sodass du zwei Fuhren mehr als vereinbart aufschichten kannst.",
+            "ko": "Zähes Astholz klemmt die Klinge immer wieder fest; mit lahmen Armen schaffst du bis zur Dämmerung knapp die Menge."
+          },
+          {
+            "t": "Anzündreisig und langsam glimmende Dickscheite als praktisches Kombi-Bündel schnüren, um besseren Preis zu erzielen",
+            "stat": "biz",
+            "ok": "Begeistert über das mühelose Anfeuern legt der Käufer ein Aufgeld drauf und bestellt gleich den nächsten Wintervorrat.",
+            "ko": "Dein allzu stolzer Preis treibt die halbe Bestellung zur Konkurrenz, sodass du nur den Rest auslieferst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w07",
+      "m": "scene",
+      "title": "Stumpfes Werkzeug schärfen: {a}",
+      "ladder": [
+        "Reisigjungen vom Hinterberg",
+        "Tagelöhnerrunde im Unterdorf",
+        "Knechte des Markt-Brennholzhändlers",
+        "Arbeiter am Eichenmeiler im Tal",
+        "Flößertrupp am Flussufer",
+        "Holzfällerrotte des Kreisforstes",
+        "Säger im Hafensägewerk",
+        "Schiffszimmerleute der Marinewerft",
+        "Handwerker der Kreisbauwerkstatt",
+        "Meisterzimmerleute des Palastbauamtes"
+      ],
+      "scene": {
+        "setup": "Schartige Klingen — {a}: Durch unablässiges Fällen harter Riesenstämme sind Äxte stumpf und Sägezähne verzogen, sodass nur noch feines Mehl rieselt. Ohne frischen Schliff steht die Holzarbeit still.",
+        "opts": [
+          {
+            "t": "Groben und feinen Wetzstein wechselnd führen, um Axtschneide und Sägeschränkung haargenau auszurichten",
+            "stat": "cra",
+            "ok": "Frostscharfe Schneiden dringen wie durch weichen Tofu ins dicke Eichenholz und verdoppeln das Arbeitstempo.",
+            "ko": "Etwas zu weit geschränkte Sägezähne verkanten bei jedem Zug im Holz und müssen nochmals gerichtet werden."
+          },
+          {
+            "t": "Einem vertrauten Schmied beste Eichenkohle liefern und frischen Stahl auf die abgenutzten Schneiden schweißen lassen",
+            "stat": "biz",
+            "ok": "Im Tausch gegen einen Sack Edelkohle erhältst du stahlverstärkte Klingen, die selbst an harten Astknoten nicht ausbrechen.",
+            "ko": "Volle Auftragsbücher beim Schmied verzögern die Rückgabe, sodass du dich vorerst mit notdürftigem Wetzen behelfen musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w08",
+      "m": "scene",
+      "title": "Stamm von der Felswand bergen: {a}",
+      "ladder": [
+        "Eisenbirke am steilen Hinterhang",
+        "Eschenstamm über der Talsohle",
+        "Dicke Rotkiefer auf halber Schluchthöhe",
+        "Tannenstamm hinter dem Bergkloster",
+        "Ulme neben dem Brandrodungsfeld",
+        "Mächtiger Stamm unter dem Passkamm",
+        "Zirbelkiefer oberhalb des Wasserfalls",
+        "Große Eiche unterhalb der Bergfestung",
+        "Diamantkiefer tief in der Seorak-Schlucht",
+        "Königliche Gelbkernkiefer vom Sperrgipfel"
+      ],
+      "scene": {
+        "setup": "Gefährliche Kipplage — {a}: Nach dem Fällen ist das Stammende abgerutscht und hängt bedrohlich auf einer schroffen Felskante. Ein falscher Griff kann Arbeiter verletzen oder das wertvolle Holz im Abgrund zerschmettern.",
+        "opts": [
+          {
+            "t": "Dickes Tauwerk wie einen Flaschenzug um einen oberen Felsen schlingen und den Stamm gebremst ablassen",
+            "stat": "tac",
+            "ok": "Die Seilreibung zähmt das enorme Gewicht perfekt, sodass der Stamm unversehrt auf dem flachen Ziehweg landet.",
+            "ko": "An einer scharfen Felskante scheuert das Seil durch; der Stamm poltert hinab und splittert am Ende auf."
+          },
+          {
+            "t": "Festen Stand fassen und das Fußende mit starker Hebelstange entschlossen in eine sichere Rinne wuchten",
+            "stat": "str",
+            "ok": "Ein wuchtiger Stoß lenkt den Stamm exakt in die Rinne; Mannschaft und Edelholz bleiben vollkommen heil.",
+            "ko": "Rutschiges Laub unter den Sohlen sorgt für eine Schrecksekunde, ehe herbeigerufene Kameraden den Stamm mit dir bergen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w09",
+      "m": "scene",
+      "title": "Holzdiebe vertreiben: {a}",
+      "ladder": [
+        "Geschützter Kiefernhain am Dorfrand",
+        "Ahnenwald der Sippe",
+        "Schutzwald hinter der Akademie",
+        "Baumschule des Kreisamtes",
+        "Windschutzkiefern an der Hafenküste",
+        "Kriegsschiff-Sperrwald der Flotte",
+        "Versiegelter Sperrforst des Provinzamtes",
+        "Schiffbauwald der Marine auf Anmyeondo",
+        "Gelbkiefern-Sperrbezirk in Gangwon",
+        "Geheiligter Bannwald am Königsgrab"
+      ],
+      "scene": {
+        "setup": "Heimlicher Einschlag — {a}: Im Schutz des Nachtnebels hat sich eine Bande eingeschlichen und setzt bereits Sägen an staatlich geschützte Riesenkiefem. Um das kostbare Holz zu retten, musst du sofort eingreifen.",
+        "opts": [
+          {
+            "t": "Den Axtstiel fest vor ihnen aufstützen, den Weg versperren und mit grimmiger Wucht zum Ablegen der Sägen zwingen",
+            "stat": "str",
+            "ok": "Eingeschüchtert von deiner wuchtigen Erscheinung lässt die Bande Sägen wie Stämme fallen und nimmt Reißaus.",
+            "ko": "Gegen die Überzahl setzt du dich im Handgemenge zwar durch, doch zwei große Kiefern liegen bereits gefällt am Boden."
+          },
+          {
+            "t": "Die schwere Strafe auf das Fällen von Bannkiefern ausrufen und donnern, Amtsbüttel hätten den Berg längst umstellt",
+            "stat": "spe",
+            "ok": "Der Ruf, dass Büttel den Talausgang abriegeln, versetzt die Diebe in Panik; ohne Beute stieben sie auseinander.",
+            "ko": "Der abgebrühte Anführer durchschaut deinen Bluff und weicht erst, als du weitere Waldhüter herbeirufst."
+          },
+          {
+            "t": "Am engen Talweg vorab querliegende Stämme auslegen, um der Bande den Fluchtweg abzuschneiden",
+            "stat": "tac",
+            "ok": "Im Engpass sitzen die Diebe samt Beute fest und werden geschlossen dem Kreisamt übergeben.",
+            "ko": "Über einen schmalen Wildwechsel entwischt die Bande ins Dunkel, während du zumindest das geschlagene Holz sicherst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w10",
+      "m": "scene",
+      "title": "Kahle Hänge aufforsten: {a}",
+      "ladder": [
+        "Abgerutschter Hügel hinter dem Haus",
+        "Abgeholzter Hinterberg des Dorfes",
+        "Erdrutschhang oberhalb des Baches",
+        "Ausgewaschener Rand der Dorfweide",
+        "Verkohlter Fuß eines alten Brandfeldes",
+        "Abgeernteter Holzschlagplatz",
+        "Windgepeitschte Küstendünen am Hafen",
+        "Kahle Kuppen vor der Stadtmauer",
+        "Hänge von Namsan und Bugaksan in Hanyang",
+        "Aufforstungsflächen der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Nackte rote Erde — {a}: Bei jedem Regenguss ergießt sich trübe Schlammflut vom kahlen Hang. Für kommende Zeiten müssen kräftige junge Kiefern und Eichen gepflanzt werden, damit ihre Wurzeln das Erdreich halten.",
+        "opts": [
+          {
+            "t": "Sonneneinfall und Bodentiefe prüfen, damit junge Kiefern und Eichen einander am Hang stützen",
+            "stat": "int",
+            "ok": "Klug nach Wasserabfluss und Windschutz gesetzt, übersteht jeder einzelne Setzling den Frühlingsregen und schlägt kräftig Wurzeln.",
+            "ko": "Einige ohne Dung in kargen Sandboden gesetzte Reihen welken und müssen nachgepflanzt werden."
+          },
+          {
+            "t": "Schwere Tragegestelle und Wassereimer unermüdlich bergauf schleppen, um die gesamte Hangfläche zu bepflanzen",
+            "stat": "str",
+            "ok": "Schweißüberströmt verwandelst du den öden Erdhang von unten bis oben in einen frisch grünenden Jungwald.",
+            "ko": "Zu breit ausgehobene Pflanzlöcher kosten Kraft, sodass der oberste Kamm bei Sonnenuntergang noch offenbleibt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w11",
+      "m": "scene",
+      "title": "Holzpreis aushandeln: {a}",
+      "ladder": [
+        "Eichenkantholz auf dem Fünftagemarkt",
+        "Eisenbirkenholz für die Holzgeschirrwerkstatt",
+        "Zelkovenholz für den Stellmacherhof",
+        "Kiefernbohlen am Hafenkai",
+        "Säulenstämme für den Neubau eines Grundherrn",
+        "Getrocknete Dachsparren für die Konfuzianerschule",
+        "Erstklassiges Kantholz für die Provinzwerkstatt",
+        "Stammflöße für Großhändler an der Mapo-Fähre",
+        "Großposten Bauholz für Hauptstadtgilden",
+        "Spitzenbohlen für den Grenzhandelshof"
+      ],
+      "scene": {
+        "setup": "Zähes Feilschen — {a}: Beim Anblick deiner sauer erarbeiteten Lieferung mäkelt der Herbergsmakler über Astlöcher und Restfeuchte, um den Preis zu drücken. Du musst die Güte beweisen, um gerechten Lohn zu erhalten.",
+        "opts": [
+          {
+            "t": "Mit dem Handhobel eine frische Fläche abziehen und schattengetrocknete, verzugsfreie Spitzengüte vorführen",
+            "stat": "cra",
+            "ok": "Seidig schimmernde Maserung unter dem Hobelstrich lässt jede Ausrede verstummen und bringt sofort den Höchstpreis.",
+            "ko": "Ausgerechnet am vorgeführten Probestück tritt ein kleiner Innenast zutage, was dich einen leichten Preisnachlass kostet."
+          },
+          {
+            "t": "Auf Bauholzknappheit der Saison verweisen und kühl androhen, den Posten an ein anderes Handelshaus abzugeben",
+            "stat": "biz",
+            "ok": "Aus Sorge, die knappe Ware zu verlieren, legt der Käufer von sich aus Aufgeld und Anzahlung auf den Tisch.",
+            "ko": "Zu hoch gepokert platzt das Geschäft, sodass du den Ochsenkarren mühsam bis zum nächsten Marktort ziehen musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w12",
+      "m": "scene",
+      "title": "Aus dichtem Bergnebel führen: {a}",
+      "ladder": [
+        "Kräutermädchen am Frühlingshang",
+        "Junger Landgelehrter auf dem Passweg",
+        "Alter Wurzelsucher in der Felsschlucht",
+        "Hausierertrupp auf dem Bergkamm",
+        "Pilgerschar auf dem Rückweg vom Kloster",
+        "Hochzeitszug jenseits des Bergsattels",
+        "Amtsschreiber mit Tributlast aus dem Bergtal",
+        "Landvermesser des Kreisamtes",
+        "Grenzoffiziere auf Gebirgsstreife im Norden",
+        "Königliche Gesandte auf dem Weg zum Bergtempel"
+      ],
+      "scene": {
+        "setup": "Undurchdringlicher Nebel — {a}: Kaum eine Armlänge weit reicht die Sicht, und auf halber Gipfelhöhe hat die Gruppe jede Orientierung verloren. Nur wer jeden Bergrücken wie seine Handfläche kennt, bringt sie vor Dunkelheit ins Tal.",
+        "opts": [
+          {
+            "t": "An Felsmoos und fernem Bachrauschen die Himmelsrichtung ablesen und über den sanftesten Kamm talwärts führen",
+            "stat": "int",
+            "ok": "Selbst im dichten Grau verfehlst du keine einzige Gabelung, führst alle sicher vor die Straßenschenke und erhältst reichen Dank.",
+            "ko": "In einem ähnlichen Seitental kehrst du einmal um, sodass ihr erst im Fackelschein wohlbehalten das Dorf erreicht."
+          },
+          {
+            "t": "Verängstigte Gemüter mit ruhiger Stimme aufrichten und obendrein das schwerste Gepäck selbst schultern",
+            "stat": "cha",
+            "ok": "Dein sicherer Schritt und deine Hilfsbereitschaft beruhigen alle; gefasst folgen sie dir und schließen dauerhafte Freundschaft.",
+            "ko": "Ein Fehltritt erschreckt einen Begleiter, sodass Beruhigen und Rasten den Abstieg merklich verlangsamen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w13",
+      "m": "scene",
+      "title": "Arbeitsplatz vor Wildschweinen schützen: {a}",
+      "ladder": [
+        "Eichelhang am Fuß des Hinterbergs",
+        "Hof einer einsamen Köhlerhütte",
+        "Tiefes Sammlertal im Bergwald",
+        "Rastplatz der Holzfäller am Gebirgsbach",
+        "Stammlagerplatz am Holzschlag",
+        "Fällplatz hinter den Brandrodungshütten",
+        "Großer Meilerhof bei der Nachtwache",
+        "Floßbindeplatz am oberen Flussufer",
+        "Tiefgebirgslager beim Diamantkiefernschlag",
+        "Unterkünfte des großen Staatsforstlagers"
+      ],
+      "scene": {
+        "setup": "Wütende Rotte — {a}: Borstige Wildschweine streifen dicht am Arbeitsplatz umher und bedrohen die Mannschaft. Blindes Draufgehen endet mit Wunden, doch bloße Flucht gibt Holzstapel und Werkzeug der Verwüstung preis.",
+        "opts": [
+          {
+            "t": "Harzige Kiefernfackeln hell entzünden und Gongs gegen Axtblätter schlagen, um die Rotte lärmend zu verjagen",
+            "stat": "tac",
+            "ok": "Von Flammenschein und Eisendröhnen aufgeschreckt stürmt die Rotte über den Kamm davon; niemand wird verletzt.",
+            "ko": "Drehender Wind treibt Fackelqualm kurz in die Mannschaft, doch nach kurzem Tumult ziehen die Wildschweine ab."
+          },
+          {
+            "t": "Mit dickem Eichenknüppel und Axt ganz vorn Stellung beziehen, bis alle Arbeiter sicher zurückgewichen sind",
+            "stat": "str",
+            "ok": "Vor deiner unerschütterlichen Haltung dreht der Leitkeiler ab und verschwindet im dichten Unterholz.",
+            "ko": "Beim Ausweichen vor einem Ansturm reißt dein Gewand im Dornbusch, doch alle Arbeiter gelangen heil in Sicherheit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w14",
+      "m": "scene",
+      "title": "Zähe Werkzeugstiele schnitzen: {a}",
+      "ladder": [
+        "Geräteschuppen der Dorfgemeinschaft",
+        "Getreidemühle und Stampfwerk im Ort",
+        "Holzfällerrotte vom Nachbarhang",
+        "Eisenschmiede auf dem Fünftagemarkt",
+        "Schiffsreparaturwerkstatt am Hafen",
+        "Steinmetztrupp im Kreis-Steinbruch",
+        "Wagenwerkstatt der Poststation",
+        "Waffenmeisterei der Bergfestung",
+        "Stangenwaffen-Werkstatt des Provinzamtes",
+        "Waffenkammer der Hauptstadt-Sondergarde"
+      ],
+      "scene": {
+        "setup": "Dringender Auftrag — {a}: Verlangt werden zähe, bruchfeste Stiele aus Eisenbirke und Esche für Schlägel, Äxte, Speere und Gerät. Verdrehte Faser oder halbtrockenes Holz bricht unter Volllast und führt zu schweren Unfällen.",
+        "opts": [
+          {
+            "t": "Mit Dechsel und Hobel exakt dem Faserverlauf folgen, bis jeder Stiel geschmeidig in der Faust liegt",
+            "stat": "cra",
+            "ok": "Kein Stiel federt krumm oder reibt Blasen in die Hand; begeisterte Handwerker schicken sofort Nachbestellungen.",
+            "ko": "Einige etwas zu dünn gehobelte Stücke müssen aus kräftigen Rohlingen neu geschnitzt werden."
+          },
+          {
+            "t": "Federnde Esche für Schlaggerät und harte Eisenbirke für Stützwerkzeug genau nach Verwendungszweck zuteilen",
+            "stat": "int",
+            "ok": "Die maßgeschneiderte Holzwahl verdoppelt die Haltbarkeit und trägt dir höchstes Lob der Meister ein.",
+            "ko": "Aus lauter schwerer Eisenbirke gefertigte Stiele ermüden die Arme, sodass du einen Teil gegen leichteres Holz tauschst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w15",
+      "m": "scene",
+      "title": "Verklemmtes Treibholz bergen: {a}",
+      "ladder": [
+        "Kleiner Wehrgraben am oberen Reisfeld",
+        "Trittsteine am Dorfwaschplatz",
+        "Zulaufkanal der Wassermühle",
+        "Brückenpfeiler am Unterdorfbach",
+        "Anlegestelle des Fährboots",
+        "Schleusentor des Kreis-Stausees",
+        "Steinbogenbrücke am großen Markt",
+        "Hafeneinfahrt der Steuergetreideschiffe",
+        "Pfeiler der Supyogyo-Brücke am Cheonggyecheon",
+        "Stützpfeiler der Schiffsbrücke über den Han-Fluss"
+      ],
+      "scene": {
+        "setup": "Drohender Dammbruch — {a}: Vom Starkregen angeschwemmte Äste und Stämme haben sich fest verkeilt und stauen das Wasser bis an die Dammkrone. Räumst du nicht sofort, bricht das Ufer — Geborgenes taugt zudem als gutes Brennholz.",
+        "opts": [
+          {
+            "t": "Hakenstangen und Seile anschlagen und die schweren Stämme vom festen Ufer aus kraftvoll herausziehen",
+            "stat": "str",
+            "ok": "Sobald der dickste Grundstamm herausgezogen ist, löst sich der ganze Verhau, und das Wasser schießt frei dahin.",
+            "ko": "Am nassen, schweren Stamm rutscht das Seil weg; du landest im Schlamm, ziehst das Holz aber schließlich ans Ufer."
+          },
+          {
+            "t": "Zuerst den einen verkeilten Schlüsselast mit langer Stange lösen und den Stapel Stück für Stück abtragen",
+            "stat": "tac",
+            "ok": "Wie ein gelöster Knoten treibt der ganze Stapel nach einem gezielten Stoß zahm ans Ufer und lässt sich leicht bergen.",
+            "ko": "Du triffst das falsche Stück, worauf der ganze Haufen flussabwärts rutscht und weiter unten mühsam gefischt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w16",
+      "m": "scene",
+      "title": "Harzige Kienspäne sammeln: {a}",
+      "ladder": [
+        "Herdkammer einer Strohdachhütte",
+        "Nachtwanderer-Geleittrupp",
+        "Abendschule der armen Dorfschreibstube",
+        "Nachtfeuerposten am Fischerhafen",
+        "Winterlampenstuben einer Bergschenke",
+        "Nachtwächterstube des Kreisamtes",
+        "Tiefer Förderschacht eines Erzbergwerks",
+        "Nachtwache am Küsten-Rauchsignalfeuer",
+        "Mauerwache der Bergfestung",
+        "Königlicher Übungsplatz für Nachtmanöver"
+      ],
+      "scene": {
+        "setup": "Knappes Lampenöl — {a}: Dringende Bestellungen gehen ein, um dunkle Nächte zu erhellen und Herdfeuer zu entfachen. Gesucht sind verwitterte Kiefernstümpfe voller Harz, deren Flamme selbst Sturm und Regen trotzt.",
+        "opts": [
+          {
+            "t": "Aus alten Kiefernstümpfen nur das Kernholz schlagen, in dem sich das Harz bernsteindick gesammelt hat",
+            "stat": "int",
+            "ok": "Ein Funke genügt für helle, wohlriechende Flammen; deine volle Traglast erntet überall höchstes Lob.",
+            "ko": "Beigemischte frische, rötliche Kiefernzweige rußen stark, sodass du die Ladung nochmals nachsortieren musst."
+          },
+          {
+            "t": "Handliche, gleich lange Fackelscheite spalten und sauber mit Pfeilwurzrinde zu verkaufsfertigen Bündeln schnüren",
+            "stat": "cra",
+            "ok": "Die ebenmäßigen, ruhig brennenden Fackelbündel liegen gut in der Hand und gehen auf dem Markt reißend weg.",
+            "ko": "Klebriges Harz verschmiert Hände und Ärmel und macht die Bündel grob, doch ihre Flamme brennt kräftig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w17",
+      "m": "scene",
+      "title": "Frisches Edelholz trocknen: {a}",
+      "ladder": [
+        "Kieferndielen für schlichte Küchenschränke",
+        "Hartholz für Webstuhl und Spinnrad",
+        "Lindenbretter für Brauttruhen",
+        "Paulownienbretter für Akademieregale",
+        "Paulownienholz für Zitherbauer",
+        "Bergkirschblöcke für Klosterdruckplatten",
+        "Ginkgobretter für Amtshausschilder",
+        "Schwarzeiben- und Kakiholz für Frauentruhen",
+        "Birkenbohlen für die Druckplattenhalle Haeinsa",
+        "Eisenbirkenstämme für Opfergefäße des Ahnentempels"
+      ],
+      "scene": {
+        "setup": "Empfindliche Trocknung — {a}: Das für edle Zwecke beschaffte Holz steckt noch voller Saft und Feuchte. Pralle Sonne reißt tiefe Spalten, feuchter Schatten lässt es faulen — dein Trocknungsgeschick entscheidet über die Güte.",
+        "opts": [
+          {
+            "t": "Rinde gleichmäßig schälen und die Hölzer luftig unterm Dachüberstand im Kreuzstapel langsam trocknen",
+            "stat": "cra",
+            "ok": "Ohne den kleinsten Haarriss trocknet jedes Brett kerzengerade durch, sodass Werkstattmeister einander mit Aufgeld überbieten.",
+            "ko": "Zu niedrige Unterleghölzer lassen Bodenfeuchte an die unterste Lage ziehen und hinterlassen dunkle Flecken."
+          },
+          {
+            "t": "Beide Schnittenden mit Lehm und Perillaöl bestreichen, damit die Feuchte nicht zu hastig entweicht und Risse treibt",
+            "stat": "int",
+            "ok": "Beide Stirnseiten bleiben rissfrei und der Kern trocknet gleichmäßig, was selbst strengste Schreiner sofort überzeugt.",
+            "ko": "Zu dünn aufgetragener Lehm blättert ab; feine Endrisse zwingen dich, beide Köpfe vor der Lieferung zu kürzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w18",
+      "m": "scene",
+      "title": "Krummholz für den Schiffbau liefern: {a}",
+      "ladder": [
+        "Kleines Flussfährboot",
+        "Küstenfischerkahn an der Bucht",
+        "Salzfrachter der Salzgärten",
+        "Steuergetreidekahn auf dem Strom",
+        "Hochseetüchtiges Handelsschiff",
+        "Tributpferdeschiff auf der Jeju-Route",
+        "Flinkes Spähboot der Flottengarnison",
+        "Kampfschiff Panokseon der Küstenflotte",
+        "Gepanzertes Schildkrötenschiff des Flottenamtes",
+        "Hauptschiff der Gesandtschaft nach Tsushima"
+      ],
+      "scene": {
+        "setup": "Werftauftrag — {a}: Ein Schiffbaumeister bittet um Stammholz für den Neubau. Anders als gerade Haussäulen verlangen Kiel und Schiffswand natürlich krumm gewachsene Küstenkiefern.",
+        "opts": [
+          {
+            "t": "Im Seewind dicht gewachsene Küstenkiefern auswählen, deren natürliche Biegung genau zur Spantenform passt",
+            "stat": "int",
+            "ok": "Ohne gewaltsames Biegen fügt sich das Naturkrummholz nahtlos ins Schiffsgerippe und ergibt einen seefesten Rumpf.",
+            "ko": "Die Krümmung weicht leicht vom Aufriss ab, sodass der Schiffszimmermann lange mit dem Dechsel nacharbeiten muss."
+          },
+          {
+            "t": "Die schweren Stämme auf untergelegten Rollhölzern kratzerfrei bis hinunter zum Hafenkai befördern",
+            "stat": "tac",
+            "ok": "Fließend umgesetzte Rollhölzer bringen das gesamte Bauholz weit vor der Frist unversehrt auf die Werft.",
+            "ko": "Auf schlammigem Grund versinken die Rollen, sodass zwei gemietete Zugochsen deinen Fuhrlohn schmälern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w19",
+      "m": "scene",
+      "title": "Grenzstreit im Forst schlichten: {a}",
+      "ladder": [
+        "Bergrücken zwischen Ober- und Unterdorf",
+        "Eichental zweier Köhlerhütten",
+        "Grenzgipfel zweier benachbarter Sippenwälder",
+        "Tiefer Forst zweier konkurrierender Handelshäuser",
+        "Waldstreifen zwischen Klosterland und Dorfforst",
+        "Dichter Kiefernwald an der Kreisgrenze",
+        "Berghang zwischen Abgabenfällern und Dorfholzfällern",
+        "Grenzwald zwischen Flotten- und Provinzforst",
+        "Großforst südlicher Holzhändlergilden",
+        "Daegwallyeong-Forst der Holzmeister aller Provinzen"
+      ],
+      "scene": {
+        "setup": "Drohendes Handgemenge — {a}: Auf dem Kamm stehen sich zwei Gruppen mit fest umklammerten Axtstielen gegenüber und beanspruchen denselben Schlagbezirk. Bricht Streit aus, gibt es Verletzte und das Kreisamt sperrt den ganzen Berg.",
+        "opts": [
+          {
+            "t": "Gemeinsam alte Forstkarten und Wasserscheidenfelsen abgehen und gerechte Grenzpfähle einschlagen",
+            "stat": "int",
+            "ok": "Die klare Teilung nach Kamm- und Wasserlinie leuchtet beiden Seiten ein, und versöhnt teilt man eine Schale Reiswein.",
+            "ko": "Verblasste Kartenangaben lassen beide Ansprüche offen, doch man einigt sich vorerst auf eine neutrale Pufferzone im Mitteltal."
+          },
+          {
+            "t": "Klarmachen, dass eine Prügelei beide Gruppen mit leeren Händen vor Gericht bringt, und einen gemeinsamen Ziehweg vorschlagen",
+            "stat": "spe",
+            "ok": "Dein nüchterner Blick auf Nutzen und Schaden lässt die Äxte sinken; beide Anführer schlagen auf einen gemeinsamen Abfuhrweg ein.",
+            "ko": "Hitzköpfige junge Arbeiter wollen kaum weichen, bis herbeigeholte Älteste den Streit mühsam dämpfen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w20",
+      "m": "scene",
+      "title": "Verschneiten Abfuhrweg bahnen: {a}",
+      "ladder": [
+        "Waldeingang hinter dem Dorfrand",
+        "Eingeschneiter Berghof",
+        "Passweg zur Köhlerhütte im tiefen Tal",
+        "Bakdal-Pass hinab zum Marktort",
+        "Steiler Talhang am oberen Holzschlag",
+        "Verwehter Kurierpass hinter der Poststation",
+        "Reistransportpfad zum Hochgebirgskloster",
+        "Steiler Nachschubweg zur Bergfestung",
+        "Neunundneunzig Kehren am Daegwallyeong-Pass",
+        "Proviantstraße zu den sechs Nordgarnisonen"
+      ],
+      "scene": {
+        "setup": "Tiefer Wintereinbruch — {a}: Heftiger Schneefall hat den ganzen Abschnitt hüfthoch begraben und hält Träger wie Ochsenschlitten fest. Ehe die Decke vereist, muss eine feste Schlittenspur für das Winterbrennholz getreten werden.",
+        "opts": [
+          {
+            "t": "Schneereifen umschnallen, vorangehen und eine feste, glatte Gleitrinne für die Holzschlitten stampfen",
+            "stat": "tac",
+            "ok": "Auf der hart verdichteten Spur gleiten die Holzschlitten pfeilschnell dahin und schaffen die doppelte Menge ins Tal.",
+            "ko": "Ein gerissener Schneereifenriemen lässt dich tief einsinken, doch vor Sonnenuntergang steht wenigstens eine schmale Spur."
+          },
+          {
+            "t": "Mit breiten Holzschaufeln unermüdlich Schneemassen wegräumen und eine breite Gasse freilegen",
+            "stat": "str",
+            "ok": "Dampfend vor Anstrengung räumst du eine breite Bahn frei, über die Arbeiter wie Dorfbewohner sicher den Pass queren.",
+            "ko": "Scharfer Sturm weht geräumte Stellen immer wieder zu, sodass vorerst nur der dringendste untere Abschnitt frei wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w21",
+      "m": "scene",
+      "title": "Rauchbeschwerden schlichten: {a}",
+      "ladder": [
+        "Bohnenbauer unten im Tal",
+        "Wäscherinnen am Bachufer",
+        "Besitzer des Birnenobstgartens am Hang",
+        "Lehrer der Schreibstube unterm Hügel",
+        "Hustengeplagter Ältester des Stammhauses",
+        "Herbergs- und Schenkenwirte am Marktrand",
+        "Abt und Mönche des alten Bergklosters",
+        "Konfuzianergelehrte und Grundherren der Umgebung",
+        "Staatsminister im Landhaus vor der Stadt",
+        "Grabwächterbeamter am Königlichen Grabmal"
+      ],
+      "scene": {
+        "setup": "Ärger über Qualm — {a}: Meilerrauch und Ruß vom Reisigbrennen ziehen mit dem Wind hinüber und lösen heftige Beschwerden aus. Gelingt keine Versöhnung, droht die Stilllegung deines Feuers.",
+        "opts": [
+          {
+            "t": "Den Schlot passend zur Windrichtung erhöhen und feine Düngerasche samt edler Eichenkohle als Geschenk überreichen",
+            "stat": "cha",
+            "ok": "Nützliche Feldasche und wärmende Eichenkohle lassen den Groll wie Schnee schmelzen und machen Kritiker zu Fürsprechern.",
+            "ko": "Man nimmt die Gabe zwar an, knüpft den Frieden aber an die strenge Auflage, bei Gegenwind das Feuer zu dämpfen."
+          },
+          {
+            "t": "Feuchtes Grünholz aussortieren und nur knochentrockene Eiche brennen, um den beißenden Qualm um mehr als die Hälfte zu senken",
+            "stat": "cra",
+            "ok": "Als statt schwarzem Ruß nur noch klares Hitzeflimmern aus dem Schlot steigt, nicken selbst die schärfsten Nörgler zufrieden.",
+            "ko": "Strenges Vorsortieren drückt zwar leicht die Ausbeute, beendet den Nachbarschaftsstreit dafür restlos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w22",
+      "m": "scene",
+      "title": "Hornissenbaum fällen: {a}",
+      "ladder": [
+        "Alter Aprikosenbaum hinterm Kuhstall",
+        "Hohle Ulme neben dem Schuldach",
+        "Morsche Weide am Dorfbrunnen",
+        "Schiefer Schnurbaum am Dorfschrein",
+        "Abgestorbene Korkeiche mitten im Holzschlag",
+        "Alter Kastanienbaum am Obstgartenzaun",
+        "Ausgehöhlter Zürgelbaum am Poststall",
+        "Blitzgetroffene Tanne am Klostertor",
+        "Rissiger Ginkgo hinter der Amtshalle",
+        "Morsche Zelkove an der Palastgartenmauer"
+      ],
+      "scene": {
+        "setup": "Gefahr im Stamm — {a}: Der innen hohle, umsturzgefährdete Baum muss gefällt werden, doch in seiner Höhlung sitzt ein riesiges Hornissennest. Ein unbedachter Axthieb hetzt den wütenden Schwarm auf dich.",
+        "opts": [
+          {
+            "t": "In der kühlen Morgendämmerung Beifußrauch in die Höhlung blasen und zuerst das Nest sicher abnehmen",
+            "stat": "tac",
+            "ok": "Vom dichten Rauch betäubt regt sich kein Flügel; du birgst das Nest sauber und legst den morschen Stamm sicher nieder.",
+            "ko": "Bevor sich der Rauch ganz verteilt, schießen einige Tiere heraus, sodass du unter einer Strohmatte Deckung suchen musst."
+          },
+          {
+            "t": "Den ganzen Körper lückenlos in dickes Hanftuch und Ranken hüllen und den Stamm Fuß um Fuß rasch umschlagen",
+            "stat": "str",
+            "ok": "Trotz wütenden Summens rundum führst du ruhige Axthiebe, bringst den Stamm zu Fall und ziehst dich unverletzt zurück.",
+            "ko": "Eine Hornisse schlüpft durch den Ärmelspalt und sticht in den Handrücken, doch der gefährliche Baum ist beseitigt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w23",
+      "m": "scene",
+      "title": "Weggespülte Holzbrücke erneuern: {a}",
+      "ladder": [
+        "Karrengraben an den oberen Reisfeldern",
+        "Furtübergang am Eingang des Unterdorfes",
+        "Breiter Bach vor dem Marktplatz",
+        "Schluchtübergang zum Bergkloster",
+        "Gebirgsbach auf der Hausiererroute",
+        "Seitenfluss quer zur Kreisstraße",
+        "Flussübergang der Kurierreiter",
+        "Tiefer Wassergraben vor dem Bergfestungstor",
+        "Großer Strom vor der Provinzhauptstadt",
+        "Breiter Vorstadtfluss auf der Königsroute"
+      ],
+      "scene": {
+        "setup": "Unterbrochener Übergang — {a}: Hochwasser hat Pfähle und Bohlen weggerissen, sodass Wanderer und Fuhrwerke feststecken. Kräftige Stämme müssen als neue Pfeiler eingerammt und mit festen Bohlen belegt werden.",
+        "opts": [
+          {
+            "t": "Nässefeste Kastanienpfähle tief einrammen und genutete Stammbohlen spielfrei verzapfen",
+            "stat": "cra",
+            "ok": "Selbst unter voll beladenen Ochsenkarren knarrt keine Fuge, und alle Reisenden danken dir herzlich.",
+            "ko": "Eine leicht ungleich hohe Bohle klappert beim Überqueren, bis nachgeschlagene Holzkeile die Fahrbahn ebnen."
+          },
+          {
+            "t": "Mit schweren Pfosten und großem Holzschlägel direkt ins kalte Wasser steigen und Stützpfeiler setzen",
+            "stat": "str",
+            "ok": "Der Strömung trotzend rammst du dicke Stützen ein, sodass die Brücke standfester dasteht als je zuvor.",
+            "ko": "Eisiges Wasser zieht Wadenkrämpfe nach sich, sodass ihr euch abwechseln müsst und erst bei Dämmerung beide Ufer verbindet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w24",
+      "m": "scene",
+      "title": "Grünschnäbeln Axtführung beibringen: {a}",
+      "ladder": [
+        "Jüngster Laufbursche der Berghütte",
+        "Strubbelköpfiger Dorfbursche",
+        "Ungeschickter Lehrling am Brennholzhof",
+        "Drei Neulinge im Holzschlag",
+        "Zugereiste Helfer am Kohlenmeiler",
+        "Fünf frische Holzfäller der Fällrotte",
+        "Erstmals eingezogene Frondienstmänner",
+        "Neue Werftholzfäller der Marine",
+        "Zwanzig Lehrknechte der Hauptstadt-Holzgilde",
+        "Junge Vorarbeiter-Anwärter aus acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Verkrampfte Schultern — {a}: Oben am Berg verkrampfen die Neulinge die Arme, schlagen daneben und schnaufen schwer. Damit sich niemand verletzt und jeder seinen Teil schafft, muss zuerst die Grundhaltung sitzen.",
+        "opts": [
+          {
+            "t": "Vormachen, wie man nicht aus bloßer Armkraft, sondern aus Hüftschwung und Axtgewicht zuschlägt",
+            "stat": "cra",
+            "ok": "Kaum begreifen sie, wie lockerer Schwung die Schneide tief ins Holz treibt, wachsen die Scheitstapel zusehends.",
+            "ko": "Dein Vorbild überzeugt, doch ungeübte Handgelenke bringen den Anfängern zunächst noch Blasen an den Handflächen ein."
+          },
+          {
+            "t": "Prüfen der Fallrichtung und laute Warnrufe als eiserne Sicherheitsregeln einschärfen",
+            "stat": "cha",
+            "ok": "Wache Umsicht und klare Zurufe greifen sofort, sodass im ganzen Holzschlag flott und ohne jede Verletzung gearbeitet wird.",
+            "ko": "Ein Leichtsinniger hält Warnrufe für Nörgelei und setzt fast ohne Signal zum Fällen an, bis dein strenger Ruf ihn wachrüttelt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "w25",
+      "m": "scene",
+      "title": "Abgabenbauholz maßgenau liefern: {a}",
+      "ladder": [
+        "Bauhof des Gemeindehauses",
+        "Reparaturamt des Kreisgästehauses",
+        "Instandsetzungsstelle der Amtsspeicher",
+        "Umbauplatz der Poststationsställe",
+        "Erweiterungsbau des Steuerkornspeichers",
+        "Instandsetzungsamt der Statthalterhalle",
+        "Waffenlager-Bauhof der Bergfestung",
+        "Werftlager des Marineoberkommandos",
+        "Werkhof des Hauptstadt-Bauamtes",
+        "Bauleitung des Königlichen Palastbauamtes"
+      ],
+      "scene": {
+        "setup": "Strenge Abnahme — {a}: Der Liefertermin steht unmittelbar bevor, und ein pingeliger Prüfbeamter wartet bereits mit dem Messstab auf Stückzahl und Maß. Um keine Beanstandung zu riskieren, muss jedes Brett exakt stimmen.",
+        "opts": [
+          {
+            "t": "Jedes Maß vorab doppelt nachmessen, Untermaßbretter aussortieren und Ersatzstücke obendrauf schichten",
+            "stat": "int",
+            "ok": "Maße und Stückzahl stimmen haargenau mit dem Register überein; ohne Einwand drückt der Prüfer sofort das Abnahmesiegel auf.",
+            "ko": "Leichter Trocknungsschwund entgeht deiner Rechnung, sodass du vor Ort rasch ein paar Ersatzbohlen nachsägen musst."
+          },
+          {
+            "t": "Dem Prüfer die Lage im Holzschlag sachlich darlegen und höflich beste Reststücke Eichenkohle überreichen",
+            "stat": "biz",
+            "ok": "Saubere Abwicklung und freundliche Geste stimmen den Beamten wohlgesinnt; er überträgt dir gleich den nächsten Amtsauftrag.",
+            "ko": "Der unbestechliche Prüfer lehnt jede Gabe ab, lässt deine ehrlich abgezählte Lieferung aber anstandslos durchgehen."
+          }
+        ]
+      }
+    }
+  ]
+}

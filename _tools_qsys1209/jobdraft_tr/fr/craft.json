@@ -1,0 +1,1018 @@
+{
+  "job": "craft",
+  "name": "Artisan d'art",
+  "chapters": [
+    "Garçon de soufflet d'atelier",
+    "Apprenti limeur de la capitale",
+    "Réparateur de parures de ruelle",
+    "Orfèvre de la place du marché",
+    "Joaillier de noces du comté",
+    "Maître ciseleur des tributs provinciaux",
+    "Maître artisan du Ministère des Travaux",
+    "Chef joaillier de la Garde-robe royale",
+    "Directeur des trésors du Protocole royal",
+    "Grand artisan sans égal du Joseon"
+  ],
+  "templates": [
+    {
+      "id": "cr01",
+      "m": "scene",
+      "title": "Incruster du fil d'argent capillaire sur {a}",
+      "ladder": [
+        "un petit presse-papier de lettré",
+        "un manche de ciseaux de couture de boudoir",
+        "une virole de tuyau de pipe de salon",
+        "un socle de chandelier de maison noble",
+        "une garde de sabre d'officier",
+        "un encensoir en fonte d'autel clanique",
+        "un brasero à main de salle de magistrat",
+        "un coffret à compte-gouttes d'ambassade",
+        "un étui royal de pierre à encre",
+        "une garde d'épée-trésor royale d'apparat"
+      ],
+      "scene": {
+        "setup": "En martelant du fil d'argent plus fin qu'un cheveu en volutes de nuages sur {a} à la surface noircie, de légères bavures de burin dans les coins laissent le fil se soulever. Il faut relever régulièrement les dents de gravure croisées avant de laquer et cuire.",
+        "opts": [
+          {
+            "t": "Incliner un burin à simple biseau pour soulever de nettes bavures de fer croisées, puis tasser le fil d'argent au maillet en bois de cerf",
+            "stat": "cra",
+            "ok": "Les dents de fer microscopiques mordent fermement le fil d'argent, faisant jaillir des nuages brillants sur le fond noir de jais.",
+            "ko": "Des coups de maillet inégaux rompent un fin brin d'argent, obligeant à raccorder soigneusement le joint."
+          },
+          {
+            "t": "Répartir proportionnellement les volutes sur les biseaux courbes pour que les fils évitent les angles vifs",
+            "stat": "int",
+            "ok": "De gracieuses lignes de nuages glissent loin des arêtes vives sans se soulever, donnant à l'œuvre une noble prestance.",
+            "ko": "Absorbé par le calcul des intervalles, la sueur des paumes humidifie le fer gravé, obligeant à le sécher d'abord au charbon."
+          },
+          {
+            "t": "Négocier avec les orfèvres patentés pour obtenir du fil d'argent fin très pur, ductile et sans scories",
+            "stat": "biz",
+            "ok": "Le fil d'argent pur et souple épouse même les rainures peu profondes, améliorant cadence et finition.",
+            "ko": "Marchander le prix livre des écheveaux un peu irréguliers qu'il faut repasser une fois à la filière."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr02",
+      "m": "scene",
+      "title": "Incruster de la nacre sur {a}",
+      "ladder": [
+        "une petite boîte à bobines villageoise",
+        "un coffret à peignes à huile de camélia",
+        "un panier à couture de trousseau nuptial",
+        "un miroir de table à fleurs de prunier",
+        "un meuble bas à écrits de lettré",
+        "une armoire de ministre à trois niveaux",
+        "un coffret-tribut des dix longévités",
+        "un coffre de noces pour la princesse héritière",
+        "les coffres superposés à arabesques de la Reine",
+        "un coffret précieux d'édit d'investiture royal"
+      ],
+      "scene": {
+        "setup": "De la nacre d'ormeau découpée à la scie à chantourner, plus fine que du papier, doit adhérer à l'apprêt de laque brute sec sur {a}, mais les coins arrondis risquent de l'effriter. Viscosité de la colle de poisson et chaleur du fer exigent un équilibre délicat.",
+        "opts": [
+          {
+            "t": "Inciser de fins traits au couteau sur les morceaux courbes pour qu'un léger tapotement les fasse épouser le contour",
+            "stat": "cra",
+            "ok": "De fines facettes irisées épousent sans joint les bords arrondis, s'épanouissant dans une profondeur arc-en-ciel.",
+            "ko": "Une entaille trop appuyée casse la pointe d'un pétale, vous obligeant à scier un nouvel éclat."
+          },
+          {
+            "t": "Adapter la concentration de la colle de vessie de maigre à l'humidité de l'air et modérer le fer sous la cendre",
+            "stat": "int",
+            "ok": "La colle fond uniformément sans grumeaux ni brûlure, fixant la nacre si fermement qu'aucun ongle ne l'entame.",
+            "ko": "La colle prend plus vite que prévu sur un bord, exigeant un passage à la vapeur chaude et un nouveau pressage."
+          },
+          {
+            "t": "Enchaîner les couches de base du maître laqueur et le ponçage à l'eau des apprentis sans poussière",
+            "stat": "tac",
+            "ok": "Séchage et couches intermédiaires s'enchaînent sans laisser un grain de poussière ternir le fini miroir.",
+            "ko": "La fermeture tardive du séchoir laisse du pollen de pin se poser sur un coin, imposant un ponçage local."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr03",
+      "m": "scene",
+      "title": "Polir {a} à l'eau au grenat abrasif",
+      "ladder": [
+        "une épingle de ruban en jade de jeune fille",
+        "une paire d'anneaux de jade unis de jeune mariée",
+        "une épingle prunier-bambou de dame noble",
+        "un pendentif papillon de longévité pour matrone",
+        "un pendentif cérémoniel en jade blanc de bru aînée",
+        "une épingle phénix-lotus d'épouse de ministre",
+        "une double épingle en jade bleu pour noces du clan royal",
+        "une épingle pivoine offerte à la princesse héritière",
+        "un ornement de jade tête-de-dragon pour la Reine douairière",
+        "la grande épingle phénix en jade de la Reine"
+      ],
+      "scene": {
+        "setup": "Après dégrossissage sur meule grossière, {a} garde de fines rayures qui ternissent son éclat intérieur. Des boues de sable calibré et des disques de cuir humides doivent caresser la pierre selon son grain.",
+        "opts": [
+          {
+            "t": "Mettre le sable abrasif en suspension dans l'eau pour décanter cinq calibres selon leur chute, et polir strictement du gros au fin",
+            "stat": "int",
+            "ok": "Sans le moindre gros grain parasite, la boue la plus fine efface chaque rayure et révèle une lueur profonde.",
+            "ko": "Une trace de grain plus gros contamine un bol intermédiaire, vous forçant à repolir une facette à zéro."
+          },
+          {
+            "t": "Moduler au bout des doigts le tour à pédale tout en lustrant au cuir de daim enduit de saindoux et de poudre d'alun",
+            "stat": "cra",
+            "ok": "Un éclat vitreux et perlé comme la rosée émane du jade, tenant chaque spectateur sous le charme.",
+            "ko": "Insister sur un point échauffe par friction et blanchit de fines veines, qu'il faut refroidir et relustrer."
+          },
+          {
+            "t": "Expliquer avec tact le grain du jade et le soin du polissage à la main à un commanditaire impatient pour gagner du répit",
+            "stat": "spe",
+            "ok": "Apprenant que la hâte gâche un trésor de famille, le commanditaire acquiesce et accorde un généreux délai.",
+            "ko": "Convaincu en théorie, il maintient une date de cérémonie immuable, vous condamnant à polir à la lampe jusqu'à l'aube."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr04",
+      "m": "scene",
+      "title": "Contre-percer le trou de cordon à travers {a}",
+      "ladder": [
+        "une perle jujube de premier anniversaire d'enfant",
+        "une perle de cornaline de bourse de demoiselle",
+        "un rameau de corail rouge de cadeau de mariage",
+        "une perle ronde d'ambre doré de dame noble",
+        "une plaque d'ambre papillon de maison noble",
+        "un ambre cédrat des soixante ans d'un ministre",
+        "un pendentif triple en corail rouge pour dames de cour",
+        "un ambre doré à chauve-souris pour noces de princesse",
+        "une parure triple perle-corail de la princesse héritière",
+        "une grande plaque d'ambre de miel offerte à la Reine au Nouvel An"
+      ],
+      "scene": {
+        "setup": "Percer tout droit avec un poinçon à archet à travers {a} de grand prix pour passer un cordon de soie risque de fendre un grain caché ou de fondre la résine sous la friction. Des gouttes d'eau glacée doivent refroidir les trous amorcés aux pôles opposés jusqu'à leur jonction au centre.",
+        "opts": [
+          {
+            "t": "Alléger la tension du poignet sur l'archet comme une plume tout en abreuvant sans cesse la pointe d'eau froide et d'abrasif",
+            "stat": "cra",
+            "ok": "Les fins conduits avancés des deux bouts se rejoignent pile au centre sans un cheveu de décalage.",
+            "ko": "Un léger appui près de la percée détache un éclat gros comme un grain de millet au bord, masqué en creusant la cuvette."
+          },
+          {
+            "t": "Examiner la pierre à contre-jour pour repérer les plans de clivage internes et tracer un axe de perçage diagonal sûr",
+            "stat": "int",
+            "ok": "Contourner les microfissures internes laisse un conduit solide, insensible aux fentes sous tension.",
+            "ko": "Un nuage opaque dissimule une microbulle interne, imposant un détour d'un demi-li à mi-perçage."
+          },
+          {
+            "t": "Conclure d'avance un accord avec le marchand de gemmes pour partager le risque de casse et garantir des pierres brutes de secours",
+            "stat": "biz",
+            "ok": "Choisir les pierres brutes les plus denses avec des perles de réserve garde vos mains calmes et sûres.",
+            "ko": "Les conditions fermes du marchand rognent vos honoraires en échange du choix à la main de la pièce la plus saine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr05",
+      "m": "scene",
+      "title": "Ajourer des bordures en nuages sur {a}",
+      "ladder": [
+        "un bouton de bandeau en corne de bœuf de lettré rural",
+        "un bouton en écaille de tortue de bachelier reçu",
+        "un petit anneau en agate de lettré du Sungkyunkwan",
+        "un bouton en jade blanc uni de fonctionnaire subalterne",
+        "un bouton floral en jade vert de magistrat de comté",
+        "un bouton d'or à prunier de haut dignitaire de troisième rang",
+        "un bouton en jade nuages et grues de gouverneur provincial",
+        "un bouton lisse en or pur de ministre de deuxième rang",
+        "un bouton en jade à deux dragons offert au grand chancelier",
+        "un bouton ajouré en or d'apparat pour grand prince"
+      ],
+      "scene": {
+        "setup": "Creuser des passants de cordon derrière {a} de la taille d'un ongle tout en ajourant des volutes de nuages en dentelle sur son pourtour laisse des parois si fines que le moindre faux pas brise l'anneau. Souffle retenu, l'angle du ciseau doit rester impeccable.",
+        "opts": [
+          {
+            "t": "Noyer fermement l'ébauche dans de la poix refroidie de colophane et poudre de brique avant d'ajourer à la scie-fil et au micro-ciseau",
+            "stat": "cra",
+            "ok": "La poix amortie absorbe chaque tremblement, ouvrant des vrilles de nuages fines comme un cheveu sans aucune cassure.",
+            "ko": "Des résidus de colophane adhèrent aux fines fentes ajourées au démoulage, exigeant un patient trempage à l'huile de périlla."
+          },
+          {
+            "t": "Calculer la traction des liens de bandeau pour ménager des nervures de renfort plus épaisses derrière les passants arrière",
+            "stat": "int",
+            "ok": "Délicat et aérien de face, le bouton résiste sans fendre au serrage énergique du bandeau.",
+            "ko": "Une nervure de renfort arrière transparaît de biais avant d'être dissimulée derrière une boucle de nuage élargie."
+          },
+          {
+            "t": "Citer avec tact les statuts de rang du Grand Code pour détourner un client vaniteux des motifs illicites vers un dessin digne",
+            "stat": "spe",
+            "ok": "En entendant combien les motifs licites reflètent la noblesse d'esprit, le client vous confie volontiers le dessin.",
+            "ko": "Un orgueil têtu pousse le motif jusqu'à la limite légale, entassant des détails épuisants dans un espace minuscule."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr06",
+      "m": "scene",
+      "title": "Peindre au revers des lames de corne pour {a}",
+      "ladder": [
+        "un petit étui à aiguilles de dot de jeune fille",
+        "une plaque dorsale de peigne large de boudoir",
+        "une bobine à fil double bout de jeune mariée",
+        "une règle graduée d'atelier de couture de dame",
+        "des panneaux d'angle de traversin carré de manoir",
+        "un coffre à bas floral de mariée de branche aînée",
+        "un coffret-miroir aux deux grues offert à une dame de cour",
+        "un coffre de noces des dix longévités pour princesse",
+        "un chevet au phénix pour la princesse héritière",
+        "le coffret à bijoux royal aux Cinq Pics de la Reine"
+      ],
+      "scene": {
+        "setup": "Pressées claires comme du verre et fines comme du papier, les lames de corne de bœuf pour {a} doivent être peintes à l'envers avec de l'ocre rouge et de l'orpiment, mais la colle qui épaissit menace de brouiller les teintes. L'ordre des couches doit rester net pour que les traits brillent franchement de face.",
+        "opts": [
+          {
+            "t": "Tracer d'abord de fins contours à l'encre et bien sécher avant de poser blanc vif, feuille d'or et teintes de fond dans l'ordre inverse",
+            "stat": "int",
+            "ok": "Retournées à l'endroit, de vives fleurs aux cinq couleurs des éléments rayonnent comme vivantes sous la corne cristalline.",
+            "ko": "Passer le fond blanc sur un vermillon humide fait baver du rose sur un panneau, obligeant à gratter et repeindre."
+          },
+          {
+            "t": "Aplanir les lames de corne recourbées au fer à charbon, puis les presser sans bulles sur l'âme en pin à la colle de poisson",
+            "stat": "cra",
+            "ok": "Pas la moindre bulle d'air ne gâte l'assemblage, unissant corne et bois sous un éclat lisse et solide.",
+            "ko": "Un fer un peu trop chaud recourbe un coin, rogné net sous une baguette de pin de Corée."
+          },
+          {
+            "t": "Engager un ancien peintre du Bureau de la Peinture pour les cartons maîtres et mener en relais fluide les apprentis coloristes",
+            "stat": "cha",
+            "ok": "Le coup de pinceau magistral et le placage de corne translucide s'unissent en une pièce d'exception.",
+            "ko": "Habitué au papier absorbant, le peintre trace d'abord l'encre un peu trop épaisse avant d'ajuster son geste à la technique sur corne."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr07",
+      "m": "scene",
+      "title": "Souder les fourreaux d'argent et cuire l'émail cloisonné sur {a}",
+      "ladder": [
+        "un simple couteau de poche protecteur de villageoise",
+        "un couteau de ceinture à baguettes de lettré",
+        "un poignard octogonal en argent de jeune fille",
+        "un couteau nuptial à canards mandarins de mariée",
+        "un poignard en argent à prunier et bambou de dame noble",
+        "un couteau d'apparat en or à chrysanthèmes de haute dame",
+        "un poignard orné de gemmes à nœuds de bambou pour émissaires",
+        "un poignard à gemmes et papillons de princesse",
+        "le poignard royal à pivoines de la princesse héritière",
+        "un poignard royal de loyauté aux deux dragons"
+      ],
+      "scene": {
+        "setup": "Le borax et la brasure d'argent sont prêts le long des joints en argent martelé ornant {a}, mais une chaleur excessive noircirait les alvéoles voisines d'émail bleu cloisonné. Un dard de chalumeau fin comme une aiguille doit sceller le joint en un éclair.",
+        "opts": [
+          {
+            "t": "Formuler trois brasures d'argent à fusion étagée afin de souder le corps avant le ramollissement de l'émail cloisonné",
+            "stat": "int",
+            "ok": "Les soudures s'effacent sans trace tandis que les émaux bleu martin-pêcheur et violets brillent comme des gemmes taillées.",
+            "ko": "La brasure à bas point de fusion s'écoule lentement dans un angle, laissant sur l'émail une fine suie nettoyée au vinaigre de prune."
+          },
+          {
+            "t": "Souffler d'un débit régulier dans le chalumeau buccal pour guider un cône bleu d'aiguille le long du seul joint",
+            "stat": "cra",
+            "ok": "L'argent fondu file net dans l'interstice par capillarité, verrouillant d'un coup le fourreau et la garde.",
+            "ko": "Un souffle un peu vif dévie la flamme sur le filigrane voisin et fait fondre un petit pétale qu'il faut refaçonner."
+          },
+          {
+            "t": "Accorder d'avance les cotes de la soie avec le forgeron pour ajuster la gaine en paulownia et le loquet à ressort",
+            "stat": "tac",
+            "ok": "La lame glisse sans aucun jeu et reste solidement verrouillée tant qu'on n'appuie pas sur le bouton à anneau.",
+            "ko": "Forgée d'un demi-pun plus épaisse au dos que sur le plan, la lame exige d'évider davantage la gaine en bois."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr08",
+      "m": "scene",
+      "title": "Graver une sigillaire en miroir sous {a}",
+      "ladder": [
+        "un sceau d'identité en buis de maître d'école",
+        "un cachet de signature en stéatite de peintre à l'encre",
+        "un sceau de bibliothèque en pierre bleue de lettré",
+        "un tampon officiel en laiton de magistrat de district",
+        "un sceau de mandat en bronze coulé de gouverneur provincial",
+        "un sceau généalogique en ivoire du clan royal",
+        "un sceau de jade du Gyujanggak pour éditions royales",
+        "un sceau souverain d'État pour dépêches diplomatiques",
+        "un sceau de jade à tortue pour l'investiture du prince héritier",
+        "un sceau d'or à dragon honorant le titre d'un roi"
+      ],
+      "scene": {
+        "setup": "À ciseler des caractères sigillaires archaïques inversés sur la base rigide formant {a}, les angles droits risquent d'ébrécher les arêtes fragiles. Imprimé à la pâte de cinabre, chaque trait doit imposer une autorité sans faille.",
+        "opts": [
+          {
+            "t": "Consulter attentivement les lexiques sigillaires anciens et contrôler la symétrie et les vides dans un miroir de bronze",
+            "stat": "int",
+            "ok": "Équilibrés comme des rocs, les caractères marquent le papier d'une dignité immédiate et souveraine.",
+            "ko": "Un radical complexe tracé sans miroir reste à l'endroit, repéré de justesse lors du report à l'encre."
+          },
+          {
+            "t": "Tenir le burin à simple biseau bien droit et tailler du centre vers les bords par fines passes pour creuser des parois nettes",
+            "stat": "cra",
+            "ok": "Des sillons profonds aux arêtes vives gardent une netteté sans bavure de cinabre même après mille empreintes.",
+            "ko": "Un nœud serré fait déraper la pointe et entaille la bordure, aussitôt égalisée par un patient polissage à la pierre à aiguiser."
+          },
+          {
+            "t": "Bloquer le corps du sceau d'une main gauche ferme comme un étau de fer tout en frappant le burin d'un coup net",
+            "stat": "str",
+            "ok": "Une prise inflexible propulse chaque coup de ciseau en sillons droits et vigoureux sans aucun broutement.",
+            "ko": "La paume moite laisse pivoter le bloc de serrage en bois, obligeant à interrompre la taille pour resserrer les cales de l'étau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr09",
+      "m": "scene",
+      "title": "Imprimer des motifs à la feuille d'or pur sur {a}",
+      "ladder": [
+        "une coiffe de soie noire pour premier anniversaire",
+        "un ourlet de jupe de mariage indigo de jeune épousée",
+        "des manches de robe nuptiale cramoisie de maison noble",
+        "des rubans de veste cérémonielle d'épouse de ministre",
+        "un linge d'apparat en soie cramoisie pour noces royales",
+        "une jupe d'apparat à bordure de phénix de princesse",
+        "des bordures bleues de robe aux faisans de princesse héritière",
+        "des robes au dragon à nuages pour noces du prince héritier",
+        "des médaillons d'épaule au dragon à cinq griffes de la Reine",
+        "des médaillons de poitrine cramoisis pour intronisation royale"
+      ],
+      "scene": {
+        "setup": "Battue mille fois entre des peaux de cerf jusqu'à voler au moindre souffle, la feuille d'or pur doit se poser sur les motifs encollés ornant {a}. Le moindre courant d'air ou doigt tiède la froisse, exigeant une maîtrise sereine des pinces en bambou.",
+        "opts": [
+          {
+            "t": "Calfeutrer chaque fente des fenêtres et effleurer les pinces de bambou d'huile de pignon pour poser l'or sans pli",
+            "stat": "cra",
+            "ok": "L'or pur épouse chaque croisement de soie et miroite d'un éclat faste au moindre bruissement.",
+            "ko": "Un mouvement de manche replie un coin de feuille d'or, aussitôt raccordé sans trace avec un éclat de réserve."
+          },
+          {
+            "t": "Adapter la viscosité de la colle de poisson sur les blocs de poirier au lustre de la soie foulée pour éviter les bavures",
+            "stat": "int",
+            "ok": "Pas une bavure ne déborde du tracé, imprimant nuages et yeux de phénix avec une netteté tranchante.",
+            "ko": "Une colle un peu fluide fuse le long des fils de chaîne, nettoyée délicatement au tampon de soie une fois sèche."
+          },
+          {
+            "t": "Battre soi-même la feuille d'or entre des cuirs au lourd maillet de fer jusqu'à l'extrême finesse pour limiter les pertes",
+            "stat": "str",
+            "ok": "Un martelage régulier et tenace produit de larges feuilles de premier choix sans un trou, avec de la réserve.",
+            "ko": "Un rythme hésitant aux derniers coups déchire deux feuilles dans la liasse, mises de côté pour les retouches."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr10",
+      "m": "scene",
+      "title": "Tourner les bords en bronze forgé sur {a}",
+      "ladder": [
+        "un bol à vin de riz en laiton de taverne rurale",
+        "un service de cinq bols en laiton à couvercle de jeunes mariés",
+        "un bol d'offrande en bronze de salle du dharma",
+        "un encensoir tripode en laiton de lignée ancestrale",
+        "un réchaud-marmite en laiton de banquet seigneurial",
+        "un jeu de vases rituels en laiton pour sanctuaire confucéen",
+        "un grand broc en laiton pour banquets provinciaux",
+        "un service de sept bols en laiton forgé pour la Cuisine royale",
+        "un service à libations en laiton pour l'autel du Sol et des Moissons",
+        "un lot royal de jarres à vin en bronze pour les rites du Jongmyo"
+      ],
+      "scene": {
+        "setup": "Forgé en alliage cuivre-étain et fixé sur le mandrin du tour, {a} perd sa calamine noire sous le crochet à simple tranchant, mais la paroi mince vibre et menace de se rider. Vitesse de pédale et angle de lame doivent s'accorder pour révéler l'or du métal.",
+        "opts": [
+          {
+            "t": "Caler fermement le long manche du crochet sous l'épaule et le coude tout en adoucissant l'angle de lame sur les bords minces",
+            "stat": "cra",
+            "ok": "Des rubans continus de laiton s'enroulent sans rupture, révélant un éclat doré pur comme un miroir.",
+            "ko": "Un broutement de lame laisse de légères ondes sur le bord mince, aussitôt polies à la pierre fine."
+          },
+          {
+            "t": "Calculer le jeu de dilatation thermique sur la feuillure afin que les mets brûlants ne coincent jamais le couvercle",
+            "stat": "int",
+            "ok": "Même plein de vapeur brûlante, le couvercle ne claque ni ne coince, coulissant sans un bruit.",
+            "ko": "Tourné trop juste à froid, le couvercle serre à l'essai d'eau bouillante jusqu'à reprendre un demi-pun de jeu."
+          },
+          {
+            "t": "Donner une cadence nette au tireur de pédale pour que le couple ne faiblisse jamais sur les fonds épais",
+            "stat": "cha",
+            "ok": "Le jeu de jambes du tireur et le tranchant ne font qu'un, lissant d'un trait même l'épais anneau de base.",
+            "ko": "Un tireur fatigué ralentit en pleine coupe et laisse mordre le crochet, rattrapé en une fine gorge décorative."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr11",
+      "m": "scene",
+      "title": "Ramollir la monture à la vapeur pour sertir le cristal dans {a}",
+      "ladder": [
+        "une loupe de lecture en corne noire de vieux précepteur",
+        "un monocle de comptabilité en corne de bœuf de marchand",
+        "des lunettes d'archives en corne bovine de greffier",
+        "des bésicles en écaille tachetée de vieux lettré",
+        "des lunettes pliantes en quartz fumé d'interprète royal",
+        "des verres d'observation en améthyste d'astronome",
+        "des lunettes en écaille sculptée de nuages pour doyen ministre",
+        "des lunettes en écaille à charnières d'or du Grand Conseiller",
+        "des lunettes de broderie en cristal blanc pour la Reine douairière",
+        "des lunettes royales en écaille cerclée d'or pour le trône"
+      ],
+      "scene": {
+        "setup": "Le cristal de roche de Namseok taillé en rond doit s'enclencher dans les rainures internes équipant {a}, mais l'écaille et la corne se rétractent vite au refroidissement, risquant de lâcher prise ou de fendre. Souplesse à la vapeur et rivets de charnière doivent s'aligner sans erreur.",
+        "opts": [
+          {
+            "t": "Ramollir uniformément les cercles à la vapeur bouillante, enclencher vite les lentilles et refroidir au linge humide pour sertir par retrait",
+            "stat": "cra",
+            "ok": "En se rétractant, l'écaille épouse le bord du cristal sans colle comme une pièce d'un seul tenant.",
+            "ko": "Trop peu étuvée, la corne blanchit sous tension sur une lèvre de rainure, ravivée à l'huile de camélia et à la vapeur."
+          },
+          {
+            "t": "Mesurer l'écart pupillaire et la hauteur de l'arête nasale pour centrer chaque axe optique sur les yeux du porteur",
+            "stat": "int",
+            "ok": "Posées avec légèreté sans causer de vertige, les lentilles rendent les caractères minuscules d'une netteté limpide.",
+            "ko": "Des plaquettes trop basses laissent les cils effleurer le cristal avant d'être rehaussées par de fines cales en écaille."
+          },
+          {
+            "t": "Traiter directement avec les collectionneurs de Gyeongju pour obtenir du cristal de Namseok pur, sans voile ni bulle",
+            "stat": "biz",
+            "ok": "Obtenir un cristal pur comme la glace sous le prix de gros élève la clarté optique à un niveau rare.",
+            "ko": "Une pierre limpide en surface cache une givrure interne au bord, retaillée en lentille de monocle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr12",
+      "m": "scene",
+      "title": "Monter des ressorts d'argent et ornements vibrants sur {a}",
+      "ladder": [
+        "une modeste épingle à papillon louée pour noces rurales",
+        "une épingle vibrante à fleur de prunier de danseuse",
+        "une épingle latérale de diadème cloisonné de mariée noble",
+        "une épingle de couronne florale de bru de ministre",
+        "une épingle ronde à deux papillons de dame invitée à la cour",
+        "une épingle en éventail à pampilles de perles d'épouse princière",
+        "une épingle de chignon ailée en jadéite pour noces de princesse",
+        "des épingles vibrantes à deux phénix pour la princesse héritière",
+        "des tremblements de jade carré au phénix pour la coiffe de la Reine",
+        "le grand ornement royal au phénix honorant la Reine douairière"
+      ],
+      "scene": {
+        "setup": "Papillons et étamines fixés sur {a} doivent frémir à chaque pas, mais des ressorts d'argent trop raides figent l'ensemble et de minuscules soudures d'or menacent de rompre. Des spires plus fines et une flamme effleurée doivent leur donner vie.",
+        "opts": [
+          {
+            "t": "Étirer le fil d'argent d'un calibre plus fin à la filière pour gagner du ressort et l'enrouler régulièrement sur une aiguille",
+            "stat": "cra",
+            "ok": "Au moindre souffle, ailes de papillon et gouttes de perle frémissent comme vivantes en diffusant la lumière.",
+            "ko": "Un fil trop affiné plie sous un lourd rameau de perles, remplacé par un ressort tressé à double brin."
+          },
+          {
+            "t": "Équilibrer la masse des ornements supérieurs avec la tige inférieure afin que le bijou ne penche jamais dans le chignon",
+            "stat": "int",
+            "ok": "Malgré l'abondance des grappes supérieures, l'épingle reste droite et digne sans tirer la coiffure de côté.",
+            "ko": "Une tige un peu courte menace de basculer vers l'avant sous le poids frontal avant d'être crantée pour mieux tenir."
+          },
+          {
+            "t": "Organiser passementiers et enfileurs pour sertir chaque gemme à froid une fois toutes les soudures achevées",
+            "stat": "tac",
+            "ok": "Le sertissage à froid des perles et de la jadéite après le feu préserve intact l'éclat nacré de chaque gemme.",
+            "ko": "Un apprenti pressé enfile les perles trop tôt, obligeant à protéger les grains voisins de hanji mouillé lors des dernières soudures."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr13",
+      "m": "scene",
+      "title": "Ajuster les incrustations de table et chevalets sur {a}",
+      "ladder": [
+        "un petit yanggeum d'amateur de cercle musical",
+        "un modeste gayageum sanjo de club de poésie rural",
+        "une cithare geomungo à six cordes de salon noble",
+        "un luth pipa tang à quatre cordes de première courtisane",
+        "un gayageum de cour pour musicien de banquet provincial",
+        "un geomungo de maître incrusté de grues pour virtuose",
+        "une cithare rituelle à douze cordes pour les danses du Bureau de la musique",
+        "une cithare ajaeng à archet pour l'ensemble de terrasse de Jongmyo",
+        "une cithare solo gravée par le roi pour les banquets du palais",
+        "une cithare royale incrustée de phénix offerte à la cour intérieure"
+      ],
+      "scene": {
+        "setup": "En incrustant des plaquettes d'os fleuries et des bordures de palissandre sur {a}, la colle animale trop épaisse amortit les vibrations et brouille les notes pincées d'un bourdonnement sourd. Les entailles doivent rester fines comme du papier et les pieds du chevalet sans jeu pour libérer une résonance pure.",
+        "opts": [
+          {
+            "t": "Déplacer les plaquettes décoratives le long du fil du bois pour éviter la zone vibrante centrale de la table en paulownia",
+            "stat": "int",
+            "ok": "Les riches incrustations éblouissent le regard tandis que les cordes pincées emplissent la salle d'une résonance claire et profonde.",
+            "ko": "Décalées vers les coins, les plaquettes semblent un peu nues jusqu'à l'ajout d'un fin filet de bordure incrusté."
+          },
+          {
+            "t": "Poncer les chevalets en bois dur et la base des frettes à la prêle jusqu'à ce qu'ils épousent parfaitement la voûte de la table",
+            "stat": "cra",
+            "ok": "Le grésillement parasite disparaît, laissant chanter le moindre vibrato du bout des doigts pour le plus grand plaisir du musicien.",
+            "ko": "Un pied de frette poncé d'un demi-pun en trop fausse légèrement la note jusqu'à ce qu'on le cale d'une fine lame de bambou."
+          },
+          {
+            "t": "Inviter un virtuose exigeant à l'atelier pour qu'il pince quelques traits d'essai afin d'accorder le timbre ensemble",
+            "stat": "cha",
+            "ok": "L'oreille du virtuose et la main de l'artisan s'unissent pour créer un chef-d'œuvre qui charme autant l'œil que l'ouïe.",
+            "ko": "Son perfectionnisme sonore sans fin vous oblige à décoller et affiner une plaquette d'os déjà posée, épuisant votre endurance."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr14",
+      "m": "scene",
+      "title": "Tailler le grain de broyage et la cuvette à encre sur {a}",
+      "ladder": [
+        "une pierre à encre en ardoise noire pour écolier de village",
+        "une pierre à encre en pierre de Nampo de Boryeong pour poète rural",
+        "une pierre à encre de voyage compacte pour candidat aux examens",
+        "une pierre à encre Duan rectangulaire à prunier sculpté pour peintre",
+        "une pierre à encre bleue aux deux dragons pour chroniqueur du Secrétariat royal",
+        "une pierre à encre pourpre à motif de vigne pour érudit du Hongmungwan",
+        "une pierre à encre verte à herbes et insectes pour éditeur du Gyujanggak",
+        "une pierre à encre fleurie de Wiwon sur l'Amnokgang offerte aux émissaires",
+        "la grande pierre à encre soleil et lune des cours du prince héritier",
+        "la pierre à encre royale aux dragons et nuages pour le roi"
+      ],
+      "scene": {
+        "setup": "En taillant une pierre dense pour créer {a}, une fine fissure naturelle affleure près de la cuvette où un seul faux coup de ciseau briserait le rebord. Il faut sublimer les veines naturelles tout en gardant un grain velouté sur le plat de broyage.",
+        "opts": [
+          {
+            "t": "Dissimuler la fissure dans les arêtes sculptées de montagnes et de nuages tout en gardant des bords porteurs épais",
+            "stat": "int",
+            "ok": "La veine jadis imparfaite devient une spectaculaire strate de falaise, donnant naissance à une pièce unique.",
+            "ko": "La veine plongeant plus loin que prévu, il a fallu rétrécir légèrement la largeur de la cuvette à encre."
+          },
+          {
+            "t": "Roder le plat uniquement à la pierre bleue fine et au charbon de saule plutôt qu'au grenat pour préserver son micro-grain givré",
+            "stat": "cra",
+            "ok": "Deux légers passages du bâton libèrent une encre noire riche et onctueuse sans le moindre crissement.",
+            "ko": "Un polissage excessif au charbon rend la surface vitreuse, obligeant à raviver le grain au grès fin."
+          },
+          {
+            "t": "Sculpter un couvercle en noyer épousant les contours naturels de la pierre pour garder l'encre humide et en rehausser la valeur",
+            "stat": "biz",
+            "ok": "Voir le bois et la pierre s'ajuster sans un jour ravit le commanditaire, qui ajoute une belle prime.",
+            "ko": "L'humidité de la mousson fait gonfler le couvercle en noyer, nécessitant un léger raclage du bord intérieur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr15",
+      "m": "scene",
+      "title": "Poser des clous en rosace et des plaques ajourées sur {a}",
+      "ladder": [
+        "un chapeau de patrouille en cuir pour prévôt de province",
+        "un casque à panache de corne pour capitaine de cavalerie",
+        "un casque en fer laqué de rouge pour commandant naval",
+        "un casque d'apparat à couvre-nuque de tigre pour officier royal",
+        "une brigandine cramoisie pour commandant de la garnison de la capitale",
+        "un casque à pointe et ailes de phénix pour commandant d'instruction",
+        "le casque rond à cimier de dragon du grand amiral des Trois Provinces",
+        "la brigandine dorée aux dragons et nuages du ministre de la Guerre",
+        "l'armure et le casque de revue à montures dorées du prince héritier",
+        "le casque d'apparat en or pur au dragon à cinq griffes du roi"
+      ],
+      "scene": {
+        "setup": "Les rangées de rivets en rosace fixant la soie aux écailles de fer sur {a} dévient, tandis que la plaque frontale du dragon baille sur la calotte. Il faut la marteler en dôme et aligner les clous au cordeau pour rendre toute sa majesté martiale à la pièce.",
+        "opts": [
+          {
+            "t": "Marteler la plaque de laiton par l'arrière au marteau boule sur un billot creux pour épouser la calotte",
+            "stat": "cra",
+            "ok": "La plaque du dragon épouse la calotte courbe sans le moindre jeu, resplendissant fièrement au grand soleil.",
+            "ko": "Les fines moustaches ajourées vrillent un peu sous le marteau avant d'être redressées à la pince en bois."
+          },
+          {
+            "t": "Tracer un gabarit en quinconce pour des centaines de clous afin que les écailles de fer internes fléchissent sans bloquer",
+            "stat": "int",
+            "ok": "Alignées comme des constellations au-dehors, les écailles internes accompagnent chaque mouvement sans effort.",
+            "ko": "Une rangée d'épaule dévie d'un demi-pun, écartée doucement au poinçon entre les fils de soie."
+          },
+          {
+            "t": "Placer les braseros et les artisans au vent lors de la dorure au mercure pour chasser les vapeurs toxiques sans danger",
+            "stat": "tac",
+            "ok": "Le vent constant évacue les vapeurs de mercure sans incident, laissant une dorure éclatante.",
+            "ko": "Des rafales tournantes obligent à couvrir le brasero et à faire une pause, retardant le brunissage final à l'agate."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr16",
+      "m": "scene",
+      "title": "Graduer vingt-quatre caps et centrer l'aiguille sur {a}",
+      "ladder": [
+        "une boussole de poche plate de colporteur",
+        "une boussole en bois à trois anneaux de géomancien rural",
+        "un compas de barre en laiton de timonier de barge à grains",
+        "une boussole-tortue en pendentif d'éventail de guilde marchande",
+        "un cadran en jujubier à sept anneaux d'instructeur de géomancie",
+        "une boussole de voyage à couvercle d'ivoire d'interprète d'ambassade",
+        "un cadran géomantique de précision à douze anneaux d'astronome",
+        "un cadran de prospection à dix-huit anneaux des Tombeaux royaux",
+        "un cadran cartographique à huit trigrammes et argent du Gyujanggak",
+        "la boussole de cortège royal à vingt-quatre anneaux portée pour le roi"
+      ],
+      "scene": {
+        "setup": "En gravant des cercles concentriques et des caractères cycliques sur {a} au grain serré, les bandes intérieures étroites font baver l'encre et l'aiguille aimantée penche d'un côté. Il faut décaler la coupelle du pivot central d'un demi-cheveu pour qu'elle flotte parfaitement à niveau.",
+        "opts": [
+          {
+            "t": "Diviser les anneaux au compas à pointes autour du pivot central et équilibrer les deux pointes de l'aiguille sur la magnétite",
+            "stat": "int",
+            "ok": "Tournez le plateau dans n'importe quel sens, l'aiguille s'aligne d'un trait à niveau sur le vrai méridien nord-sud.",
+            "ko": "Trop de passes à la magnétite alourdissent la pointe sud jusqu'à un léger rééquilibrage de la pointe nord sur la pierre."
+          },
+          {
+            "t": "Graver au burin-aiguille des caractères pas plus gros qu'un grain de mil et frotter cinabre et céruse pour un contraste net",
+            "stat": "cra",
+            "ok": "Des centaines de minuscules caractères d'orientation brillent en rouge et blanc sans un seul trait baveux.",
+            "ko": "Des fibres de bois coriaces fendent un minuscule trait, aussitôt scellé d'une fine couche de laque brute avant d'être regravé."
+          },
+          {
+            "t": "Soumettre le cadran achevé aux géomanciens de l'Observatoire royal pour vérifier le méridien et apposer le poinçon officiel au revers",
+            "stat": "spe",
+            "ok": "L'accord parfait avec la matrice de l'Observatoire vous vaut de vifs éloges et une file d'acheteurs empressés.",
+            "ko": "Un vieux professeur pointilleux conteste la variante d'un caractère, vous obligeant à reboucher et regraver la case."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr17",
+      "m": "scene",
+      "title": "Monter des platines en maillechort et des cadenas secrets sur {a}",
+      "ladder": [
+        "un coffret à bons en loupe de bois pour courtier de marché",
+        "une boîte à lettres et documents pour salon de lettré",
+        "un coffret à bijoux en plaqueminier noir de chambre intérieure",
+        "un coffre aux actes en zelkova de demeure ancestrale",
+        "un coffre de recensement cerclé de fer du bureau fiscal",
+        "une vitrine à deux niveaux en palissandre pour ministre",
+        "un coffre cerclé de fer pour brouillons du Bureau des Annales",
+        "un coffret à mémoires monté d'argent du Secrétariat royal",
+        "un coffre en bronze doré de généalogie royale du Jongbusi",
+        "un coffre-fort doré à l'or fin pour sceau royal au Gyujanggak"
+      ],
+      "scene": {
+        "setup": "En posant une platine en maillechort en forme de chauve-souris et un cadenas secret à deux temps sur {a}, les ressorts internes trop mous laissent la clé tourner dans le vide. L'acier trempé doit retrouver son nerf et chaque tête de rivet disparaître.",
+        "opts": [
+          {
+            "t": "Concevoir un loquet décoratif en pétale qu'il faut d'abord coulisser de côté pour dévoiler la serrure cachée",
+            "stat": "int",
+            "ok": "Les intrus ne trouvent même pas le trou de serrure de cet ingénieux cadenas secret à toute épreuve.",
+            "ko": "Des crans internes trop serrés bloquent le pétale coulissant au premier essai, avant un huilage et un léger limage."
+          },
+          {
+            "t": "Limer le maillechort jusqu'à un éclat argenté et tremper proprement les ressorts fendus de verrouillage",
+            "stat": "cra",
+            "ok": "Plus dur que l'argent et inoxydable, le maillechort brille noblement tandis que le verrou claque net et sûr.",
+            "ko": "Une trempe trop brutale dans l'eau glacée brise une lame de ressort, obligeant à la recuire et reforger."
+          },
+          {
+            "t": "Accorder d'avance la profondeur des mortaises avec l'ébéniste pour que les plaques affleurent parfaitement le bois",
+            "stat": "tac",
+            "ok": "Le bois et le maillechort se rejoignent à fleur sans la moindre arête saillante où accrocher les manches de soie.",
+            "ko": "Le bois en séchant se rétracte d'un demi-pun, imposant un léger limage des charnières papillon pour un affleurement parfait."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr18",
+      "m": "scene",
+      "title": "Percer les trous de reliure et lacer le fil d'or sur {a}",
+      "ladder": [
+        "un recueil d'honneur de piété filiale en bambou du clan",
+        "un livre de prières en érable pour l'hommage aux sages d'académie",
+        "un double de brevet de sujet méritant en bambou vert",
+        "un album d'investiture en bambou jaune pour petit-fils royal",
+        "des tablettes d'édit en bambou à soie cinq couleurs pour héritier",
+        "un livre d'investiture en bambou à six volets du prince héritier",
+        "un livre d'investiture en jade doublé de soie pour la princesse héritière",
+        "des tablettes d'investiture royales en jade de Namyang pour la reine",
+        "un livre honorifique en jade blanc à huit volets pour la grande douairière",
+        "des tablettes posthumes en jade blanc pur pour le sanctuaire de Jongmyo"
+      ],
+      "scene": {
+        "setup": "Des dizaines de fines lames gravées et dorées composant {a} doivent se plier en accordéon par des trous percés haut et bas. Avec des lames si minces, un seul perçage de travers fait s'entrechoquer et s'ébrécher les coins voisins au pliage.",
+        "opts": [
+          {
+            "t": "Fabriquer un gabarit de perçage en laiton pour aligner à l'identique chaque trou et forer parfaitement d'aplomb",
+            "stat": "int",
+            "ok": "Repliées en pile, les dizaines de lames s'alignent sur les tranches aussi droit qu'un bloc de tofu.",
+            "ko": "Un serre-joint desserré décale d'un demi-ri le trou de la dernière lame, aussitôt remplacée par une pièce de rechange regravée."
+          },
+          {
+            "t": "Chanfreiner les arêtes vives des trous à la lime-aiguille ronde pour épargner tout frottement au fil d'or et aux cordons de soie",
+            "stat": "cra",
+            "ok": "Plié et déplié des centaines de fois, pas un brin du cordon d'or ne s'effiloche et les feuillets glissent en douceur.",
+            "ko": "La poudre d'or incrustée dans les caractères gravés déteint un peu sur les doigts jusqu'à la pose d'une fine couche de colle animale."
+          },
+          {
+            "t": "Imposer une numérotation stricte entre calligraphes, monteurs sur soie et ferronniers pour éviter toute inversion de lames",
+            "stat": "tac",
+            "ok": "Des repères numérotés au dos guident chaque lame d'une guilde à l'autre sans aucune erreur ni rayure.",
+            "ko": "Le dos en soie arrive encore humide de colle de chez les monteurs, exigeant un séchage à l'ombre ventilée avant le laçage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr19",
+      "m": "scene",
+      "title": "Calibrer l'évent et le bec verseur sur {a}",
+      "ladder": [
+        "un compte-gouttes en porcelaine en forme de pêche pour écolier",
+        "un compte-gouttes grenouille en bronze de calligraphe rural",
+        "un compte-gouttes carpe en porcelaine blanche pour salon lettré",
+        "un compte-gouttes en bronze à paysage offert à Sungkyunkwan",
+        "un compte-gouttes canard damasquiné d'argent du Bureau de peinture",
+        "un compte-gouttes haetae en maillechort de scribe diplomatique",
+        "le compte-gouttes pêche rouge de cuivre du grand académicien",
+        "un compte-gouttes tortue en argent émaillé cloisonné pour émissaires",
+        "le compte-gouttes bouton de lotus en jade du prince héritier",
+        "le compte-gouttes en or pur aux dragons et nuages pour le roi"
+      ],
+      "scene": {
+        "setup": "Boucher puis relâcher le minuscule évent dorsal sur {a} devrait libérer des gouttes nettes une à une, mais l'eau coule sans retenue ou reste bloquée. Les diamètres de l'évent et du bec jurent entre eux, exigeant un ajustement interne à la lime-aiguille.",
+        "opts": [
+          {
+            "t": "Équilibrer pression d'air et tension superficielle en réduisant l'évent à un chas d'aiguille et en ménageant un ressaut interne dans le bec",
+            "stat": "int",
+            "ok": "Poser le doigt sur l'évent coupe le filet net, et le lever libère sur commande des perles d'eau exactes.",
+            "ko": "Un évent extrêmement fin ralentit l'échappée des bulles au remplissage, imposant d'incliner la pièce sous l'eau."
+          },
+          {
+            "t": "Enduire une lime ronde fine comme un cheveu de poudre de grenat pour ébavurer proprement l'intérieur du bec courbé",
+            "stat": "cra",
+            "ok": "Sans accroc interne, l'eau ne bave plus sur le côté et file droit au centre du bec en un jet pur et régulier.",
+            "ko": "La pointe d'une lime fine se brise dans le col courbe, vous faisant suer sang et eau pour l'extraire à la pince fine."
+          },
+          {
+            "t": "Montrez la maîtrise du goutte-à-goutte près d'une pierre à encre tout en contant avec brio le raffinement du bureau lettré.",
+            "stat": "spe",
+            "ok": "Séduits par cette maîtrise digitale de chaque goutte d'eau, les lettrés font la queue pour passer commande.",
+            "ko": "Le trac fait glisser votre doigt mouillé hors du trou d'air, projetant deux gouttes égarées sur le bord de la pierre à encre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr20",
+      "m": "scene",
+      "title": "Sertir embouts métalliques et glands or et argent sur {a}",
+      "ladder": [
+        "un cordon tressé de sachet brodé pour jeune fille",
+        "un cordon à gland de pendentif pour éventail pliant de lettré",
+        "des glands papillon de suspension pour paravent intérieur",
+        "un cordon de pendentif pour ceinture officielle du marié",
+        "des glands de store en bambou pour palanquin noble",
+        "des cordons pentacolores de manches pour jeunes danseurs de cour",
+        "des cordons de soie tressée reliant les jades des courtisans",
+        "des glands phénix multipendes pour noces d'une princesse",
+        "des glands vermillon d'attache pour coffret du sceau royal",
+        "de grands glands d'or ornant le palanquin royal du Roi"
+      ],
+      "scene": {
+        "setup": "En fixant des grelots d'argent et des calottes en filigrane d'or sous {a} en soie tressée serré, de minuscules bavures sur les anneaux métalliques accrochent les brins de soie. Il faut souder les joints bien lisses et les cacher au cœur des nœuds.",
+        "opts": [
+          {
+            "t": "Soudez les anneaux à ras à l'argent, brunissez-les en rond et tournez leurs joints au cœur de l'âme de soie.",
+            "stat": "cra",
+            "ok": "Secoués et frottés sans ménagement, pas un fil de soie ne s'effiloche et embouts comme glands retombent telle une onde fluide.",
+            "ko": "La poudre à polir rouge manque de tacher les pointes de soie claire avant d'être isolée sous un linge de soie serré."
+          },
+          {
+            "t": "Unifiez d'avance le calibre du cordon et l'alésage des calottes avec le maître noueur pour un emboîtement parfait.",
+            "stat": "tac",
+            "ok": "Des centaines de brins se logent à ras dans les calottes florales sans bouffer ni glisser.",
+            "ko": "Fraîchement teinte, la soie gonfle un peu, exigeant d'évider d'un demi-pun le bord interne des calottes."
+          },
+          {
+            "t": "Calculez le pas du papier doré autour de l'âme de soie jaune pour un éclat d'or massif sans lourdeur ni fléchissement.",
+            "stat": "int",
+            "ok": "Légers comme plume, les glands pendent bien droit tout en renvoyant un chaud lustre doré au soleil.",
+            "ko": "Un tronçon trop lâche laisse entrevoir l'âme de soie jaune, vite retiré puis retordu bien serré."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr21",
+      "m": "scene",
+      "title": "Réparer à la laque dorée les fissures sur {a}",
+      "ladder": [
+        "une bague nuptiale en jadéite chère à une vieille mère",
+        "un encensoir buncheong héréditaire du sanctuaire lignager",
+        "un précieux pot à pinceaux en porcelaine à pruniers d'un vieux lettré",
+        "un bol à thé en céladon Goryeo transmis par un abbé d'ancien temple",
+        "une tablette d'identité en jade blanc octroyée à un clan noble",
+        "un ancien brûle-encens tripode en porcelaine blanche du Bureau des Rites",
+        "un vase rituel antique en jade blanc du sanctuaire de Sungkyunkwan",
+        "un vase rituel en céladon incrusté conservé au Bongsangsi",
+        "un mont repose-pinceau en jade antique offert au Gyujanggak",
+        "une aiguière en jade blanc d'un défunt roi issue du Trésor privé"
+      ],
+      "scene": {
+        "setup": "Précieusement gardé au fil des générations avant de se fêler et de s'ébrécher par accident, voici {a} en morceaux, accompagné d'une ardente prière de restauration digne. Une pâte de laque brute raffinée doit souder chaque tesson avant que l'or pur ne sublime la cicatrice.",
+        "opts": [
+          {
+            "t": "Dosez laque brute, colle de riz gluant et poudre d'argile selon la masse, puis durcissez à cœur en étuve humide.",
+            "stat": "int",
+            "ok": "Plus solide que la matière voisine, la jointure sonne clair sous le doigt comme à l'épreuve de l'eau brûlante.",
+            "ko": "L'air un peu sec menace de croûter la surface trop tôt avant la pose de tentures de chanvre humides."
+          },
+          {
+            "t": "Arasez les joints à la dent de sanglier, puis tapotez la poudre d'or pur sur la laque poisseuse en veines étoilées.",
+            "stat": "cra",
+            "ok": "Les fêlures d'antan fleurissent en tiges d'orchidée dorées, émouvant presque aux larmes le commanditaire.",
+            "ko": "Saupoudré sur laque trop fraîche, l'or s'assombrit avant d'être ravivé par un voile transparent et un second poudrage."
+          },
+          {
+            "t": "Réconfortez le client accablé et montrez comment la réparation à l'or inscrit l'histoire vivante dans les reliques familiales.",
+            "stat": "cha",
+            "ok": "Apprendre que ces cicatrices deviennent fière légende familiale apaise le chagrin du mécène et redouble son attachement.",
+            "ko": "Espérant d'abord une réparation invisible, le client cille devant les veines d'or avant qu'une douce explication le convainque."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr22",
+      "m": "scene",
+      "title": "Incruster des filets d'os en grille sur {a}",
+      "ladder": [
+        "un plateau de jeu gonu pour salon des anciens du quartier",
+        "un échiquier janggi en noyer pour salle de jeux du marché",
+        "un plateau pliant de backgammon pour gentilhomme rural",
+        "un goban en bois de torreya pour villa de noble",
+        "un grand plateau tactique d'officiers du corps de garde",
+        "un coffret de backgammon en ébène d'un ministre de la capitale",
+        "un tableau de score de tuho en palissandre offert aux envoyés",
+        "un plateau de tournoi en santal rouge pour joutes poétiques royales",
+        "le plateau de backgammon cloisonné du Prince héritier",
+        "le goban royal en paulownia et nacre des banquets du palais"
+      ],
+      "scene": {
+        "setup": "De fines lamelles d'os blanc incrustées dans les rainures de bois dur sur {a} se sont légèrement soulevées aux croisements avec le séchage. Le moindre voile ou biais gâche la partie: il faut rétablir planéité et angles droits nets.",
+        "opts": [
+          {
+            "t": "Assemblez chaque croisement en onglet diagonal selon le retrait du fil du bois pour contrer les écarts saisonniers.",
+            "stat": "int",
+            "ok": "Les fins filets blancs se croisent au cordeau sans bouger, gardant une surface plane comme un miroir même en hiver sec.",
+            "ko": "Les angles pointilleux aux quatre coins exigent de scier de nouvelles lamelles d'os pour un joint hermétique."
+          },
+          {
+            "t": "Égalisez les rainures au bouvet fin, collez vite les lamelles d'os et affleurez à la prêle et à l'huile de noix.",
+            "stat": "cra",
+            "ok": "Les lignes blanc neige affleurent le veinage sombre sans ressaut, offrant aux pions un claquement sec à la pose.",
+            "ko": "Trop d'huile de noix jaunit légèrement l'os poreux avant qu'un lavage à l'eau d'alun ne lui rende sa blancheur."
+          },
+          {
+            "t": "Nouez des liens durables avec de vieux marchands de bois pour réserver des planches de cœur sciées sur quartier bien sèches.",
+            "stat": "biz",
+            "ok": "Sec à cœur, le bois de choix ne gauchit ni ne se fend après l'incrustation, assurant une planéité durable.",
+            "ko": "Une planche cache un cœur humide sous une croûte sèche, imposant un séchage prolongé en étuve à charbon."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr23",
+      "m": "scene",
+      "title": "Emboutir la panse et former un bec antigoutte sur {a}",
+      "ladder": [
+        "une carafe à vin en laiton blanc pour soixantième anniversaire",
+        "une aiguière à vin argentée en fleur de prunier pour maison de courtisanes",
+        "une aiguière en cuivre à long col pour rites ancestraux nobles",
+        "une aiguière de libation en argent en lotus d'un sanctuaire lignager",
+        "une aiguière en argent à col de grue pour banquets d'adieu aux envoyés",
+        "une aiguière lobée en bronze doré pour banquets de réception d'État",
+        "un flacon d'argent à masque de monstre remis aux vieux ministres",
+        "une aiguière royale en argent pur à nœuds de bambou du Saongwon",
+        "des aiguières or et argent en canards mandarins des noces princières",
+        "une aiguière royale de banquet en or pur à tête de phénix"
+      ],
+      "scene": {
+        "setup": "Façonnée au marteau sur tas d'un seul disque plat pour obtenir {a} à la panse rebondie, l'essai à l'eau révèle des gouttes qui bavent le long du bec sur le flanc. Un réglage d'épaisseur de papier de la lèvre du bec doit couper net le jet au redressement.",
+        "opts": [
+          {
+            "t": "Recourbez la lèvre inférieure vers l'intérieur et aiguisez un bord franc comme une lame pour stopper tout retour d'eau.",
+            "stat": "cra",
+            "ok": "Redresser l'aiguière tranche le jet aussi net qu'une lame sans mouiller la panse d'une seule goutte.",
+            "ko": "Amincir trop le bord risque de le cabosser jusqu'à l'insertion d'un fin ourlet interne en renfort."
+          },
+          {
+            "t": "Accordez par géométrie la courbe interne du bec au centre de gravité de l'anse pour verser sans effort jusqu'au fond.",
+            "stat": "int",
+            "ok": "Pleine ou presque vide, l'aiguière reste légère au poignet et verse proprement jusqu'à la dernière goutte.",
+            "ko": "Poser l'attache haute un peu en arrière force le poignet avant son déplacement d'un demi-chi vers l'avant."
+          },
+          {
+            "t": "Recuisez la feuille d'argent écrouie à la forge et martelez sans relâche sur tas pour lever une panse sans soudure.",
+            "stat": "str",
+            "ok": "Des coups de marteau infatigables tirent une paroi égale aux courbes amples, sans la moindre trace de brasure.",
+            "ko": "Sauter un recuit avant le planage ouvre une microfissure au col, vite scellée sans trace à la soudure d'argent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr24",
+      "m": "scene",
+      "title": "Calibrer les perles et enfiler des brins symétriques pour {a}",
+      "ladder": [
+        "une modeste jugulaire en perles de buis d'un élégant rural",
+        "une jugulaire en bambou noir articulé de lettré du Sungkyunkwan",
+        "une jugulaire en cristal de roche à nœuds de bambou d'un officier subalterne",
+        "une jugulaire d'apparat en perles d'agate d'un magistrat de district",
+        "une jugulaire à plaques d'ambre doré d'un haut ministre",
+        "un cordon de casque de guerre en perles de corail rouge d'un général",
+        "des cordons de jade bleu de tablier dorsal pour grande tenue de cour",
+        "une jugulaire d'apparat en très gros ambre doré d'un chef d'ambassade",
+        "des cordons en perles de cornaline pour coiffe ailée du Prince héritier",
+        "des jugulaires royales d'ambre miel d'élite pour le gat du Roi"
+      ],
+      "scene": {
+        "setup": "En alternant des centaines de perles rondes et de fins tubes jusqu'au torse pour {a}, un dégradé inégal depuis le médaillon central vers les attaches d'oreille fait pencher la boucle. Tamis calibrés et balances d'apothicaire doivent appairer gauche et droite à l'identique.",
+        "opts": [
+          {
+            "t": "Passez les perles aux tamis de laiton étagés et appairez les jumeaux gauche-droite au trébuchet depuis le centre.",
+            "stat": "int",
+            "ok": "Appairés au milligramme et au millimètre, les deux brins tombent droit sur la poitrine même d'un pas vif.",
+            "ko": "Accorder teinte et poids laisse deux paires en manque, exigeant de tailler des perles brutes en renfort."
+          },
+          {
+            "t": "Glissez de minuscules calices intercalaires en or et argent entre perles et tubes pour éviter toute usure mutuelle.",
+            "stat": "cra",
+            "ok": "Les fins calices floraux rehaussent l'éclat des gemmes et adoucissent les cliquetis en un tintement léger.",
+            "ko": "Une bavure d'un calice effiloche l'âme de soie jusqu'à l'alésage lisse de chaque œillet intercalaire."
+          },
+          {
+            "t": "Faites la tournée des lapidaires et apothicaires locaux pour acquérir à bon prix des lots de perles assortis en teinte.",
+            "stat": "biz",
+            "ok": "Réunir des perles assorties dénichées à bas prix produit un cordon bien plus somptueux sans dépasser le budget.",
+            "ko": "Des teintes assorties d'ateliers divers mêlent des perçages inégaux, nécessitant un patient alésage à la main."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cr25",
+      "m": "scene",
+      "title": "Essai à la pierre de touche et gravure du poinçon sur {a}",
+      "ladder": [
+        "une paire d'épingles en argent pur d'une orfèvrerie agréée",
+        "une paire d'anneaux nuptiaux en or pur d'une riche mariée",
+        "un reliquaire en bronze doré de grande salle de temple",
+        "une paire de chandeliers en bronze damasquinés d'argent de tribut",
+        "un lingot étalon en argent pur du ministère des Impôts",
+        "un coffret à ginseng serti d'or offert aux envoyés étrangers",
+        "des plaques pivoine de robe en or pur du ministère des Travaux",
+        "une boîte en or ornée de jade blanc de la Garde-Robe royale",
+        "un coffret intérieur en or abritant le sceau d'apparat de la Reine",
+        "un cadenas tortue en or pur fermant le Grand Sceau royal"
+      ],
+      "scene": {
+        "setup": "Achevées les finitions et avant la remise officielle, il faut frotter {a} sur une pierre de touche noire face aux aiguilles témoins avant de graver date et nom d'artisan dessous. Un alliage impur ou un trait de travers ferait rejeter toute la pièce.",
+        "opts": [
+          {
+            "t": "Tracez douze aiguilles étalons d'or et d'argent près de votre pièce sur la pierre noire pour juger teinte et morsure d'acide au soleil.",
+            "stat": "int",
+            "ok": "La pureté dix dixièmes s'atteste sans l'ombre d'un doute, valant le sceau d'inspection immédiat du fonctionnaire.",
+            "ko": "Une touche trop proche d'une soudure fausse le titre à la baisse avant un nouvel essai franc sous le pied."
+          },
+          {
+            "t": "Calez la paroi mince sur un bloc de plomb contre les bosses et ciselez date et nom en minuscule écriture régulière bien nette.",
+            "stat": "cra",
+            "ok": "Plus petite qu'un grain de mil mais vive jusqu'au moindre délié, la marque porte haut le renom de votre atelier.",
+            "ko": "Un dernier trait du nom reste trop peu profond, vous faisant retenir votre souffle pour replacer le ciseau pile dans le sillon."
+          },
+          {
+            "t": "Présentez calmement des registres de lingots clairs et des bilans de perte étape par étape à l'inspecteur réputé intraitable.",
+            "stat": "spe",
+            "ok": "Une comptabilité irréprochable et des réponses posées arrachent des éloges ouverts à l'inspecteur sévère.",
+            "ko": "Une question vive sur les limailles d'or récupérées vous prend de court avant que les livres de pesée ne prouvent le compte."
+          }
+        ]
+      }
+    }
+  ]
+}

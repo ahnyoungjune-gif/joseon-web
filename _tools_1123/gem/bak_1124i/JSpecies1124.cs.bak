@@ -1,0 +1,128 @@
+﻿// 11/24 사용자: 「고유종·천연기념물도 넣어 예를 들어 독도의 강치 — 카드를 새로 만들라는 소리야 전 세계에 걸쳐서, 그 카드에서 발견된 애들은 동물원에서 만날 수 있게」
+// 생물 카드 119종 (웹 species1124.js 와 같은 자료: Resources/jmain/species1124.json — make_species.py 가 만든다)
+// - 사는 곳(위도·경도·반경) 가까운 고을에 가면 카드를 얻는다.
+// - 짐승은 ZOO.A 에 올려 동물원 표·관람료에 들어가게 하고, 얻으면 동물원이 있으면 바로 전시(명성 +), 없으면 우리(bag)에 담는다.
+// - 그림: Resources/jmain/spcard/<id> 가 있으면 그것, 없으면 이름 글자 카드.
+using System.Collections.Generic;
+using JMain.Eng;
+using JMain.Game;
+using System.Linq;
+using MallangPort;
+using Newtonsoft.Json;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+namespace JMain.Eng
+{
+    public static class SPECIES
+    {
+        public class Sp { public string id, k; public double lat, lon, r; public int pop; }
+        class Data { public List<Sp> sp = new List<Sp>(); public Dictionary<string, Dictionary<string, string[]>> n = new Dictionary<string, Dictionary<string, string[]>>(); public Dictionary<string, string[]> ui = new Dictionary<string, string[]>(); }
+        const string RES = "jmain/species1124";
+        public const string ART_DIR = "jmain/spcard";
+        const int ZOO_DIFF = 40;          // 카드로 만난 새 짐승의 사로잡기 어려움(표 칸 채우기용)
+        static Data D;
+        static Data Dt
+        {
+            get
+            {
+                if (D != null) return D;
+                var ta = Resources.Load<TextAsset>(RES);
+                try { D = ta != null ? JsonConvert.DeserializeObject<Data>(ta.text) : new Data(); } catch (System.Exception e) { Debug.LogException(e); D = new Data(); }
+                Reg(); return D;
+            }
+        }
+        public static List<Sp> L => Dt.sp;
+        static string Lg => JLoc.Lang ?? "ko";
+        public static string[] N(string id)
+        {
+            var d = Dt;
+            if ((d.n.TryGetValue(Lg, out var m) || d.n.TryGetValue("en", out m)) && m.TryGetValue(id, out var v)) return v;
+            if (d.n.TryGetValue("ko", out var k) && k.TryGetValue(id, out var v2)) return v2;
+            return new[] { id, "" };
+        }
+        public static string U(int i, params object[] a)
+        {
+            var d = Dt; if (!d.ui.TryGetValue(Lg, out var u)) d.ui.TryGetValue("en", out u);
+            var s = u != null && i < u.Length ? u[i] : "";
+            for (int k = 0; k < a.Length; k++) s = s.Replace("{" + k + "}", a[k]?.ToString());
+            return s;
+        }
+        static bool regd;
+        /// <summary>카드 짐승을 동물원 목록에 올린다(사냥으로는 안 만나게 w 는 비움)</summary>
+        static void Reg()
+        {
+            if (regd || D == null) return; regd = true;
+            foreach (var x in D.sp) if ((x.k == "a" || EXP1124.ON) && ZOO.Of(x.id) == null) { var n = N(x.id); ZOO.A.Add(new ZOO.Animal { id = x.id, n = n[0], d = n[1], w = new string[0], pop = x.pop, diff = ZOO_DIFF }); }
+        }
+        public static void Ensure() { var _ = Dt; }
+        public static int Got(Player p) => p?.sp1124?.Count ?? 0;
+
+        static void ToZoo(Player p, Sp x, int y, int m, string city, List<string> news)
+        {
+            var Z = ZOO.S(p); var a = ZOO.Of(x.id); if (a == null || Z.has.ContainsKey(x.id) || Z.bag.ContainsKey(x.id)) return;
+            if (ZOO.towns > 0)
+            {
+                Z.has[x.id] = new ZooHas { n = 1, y = y, m = m, city = city };
+                int fame = (int)System.Math.Round(a.pop / 4.0) + 2; p.fame += fame; news?.Add(U(4, a.n, fame));
+            }
+            else { Z.bag[x.id] = 1; news?.Add(U(5, a.n)); }
+        }
+        /// <summary>(lat, lon) 가까이 사는 생물을 만난다 — 새로 얻은 이름 목록</summary>
+        public static List<string> Check(Player p, double lat, double lon, int y, int m, string city, List<string> news)
+        {
+            var got = new List<string>(); if (p == null) return got; p.sp1124 ??= new HashSet<string>();
+            foreach (var x in L)
+            {
+                if (p.sp1124.Contains(x.id)) continue;
+                double d = System.Math.Sqrt((x.lat - lat) * (x.lat - lat) + System.Math.Pow((x.lon - lon) * System.Math.Cos(lat * System.Math.PI / 180), 2));
+                if (d > x.r) continue;
+                p.sp1124.Add(x.id); got.Add(N(x.id)[0]);
+                if (x.k == "a" && !EXP1124.ON) ToZoo(p, x, y, m, city, news);   // 11/24: 발견해야 동물원
+            }
+            return got;
+        }
+        /// <summary>11/24 발견(점령·정보부대·탐험가): 카드 + 동물원(식물도)</summary>
+        public static void Discover(Player p, string id, int y, int m, string city, List<string> news) { Ensure(); p.sp1124 ??= new HashSet<string>(); p.sp1124.Add(id); var x = L.Find(v => v.id == id); if (x != null) ToZoo(p, x, y, m, city, news); }
+        public static List<JMain.View.JCardView.Card> Cards(Player p)
+        {
+            var r = new List<JMain.View.JCardView.Card>();
+            for (int i = 0; i < L.Count; i++)
+            {
+                var x = L[i]; bool got = p?.sp1124 != null && p.sp1124.Contains(x.id); var n = N(x.id);
+                bool art = got && Resources.Load<Texture2D>(ART_DIR + "/" + x.id) != null;
+                r.Add(new JMain.View.JCardView.Card
+                {
+                    title = got ? n[0] : "?", badge = got ? (x.k == "p" ? U(6) : U(7)) : "", desc = got ? n[1] : U(9), foot = $"{i + 1} / {L.Count}",
+                    sheetDir = ART_DIR, single = art ? x.id : null, ph = got ? n[0] : "?", cloud = !got, frame = new Color(0.30f, 0.45f, 0.22f), nar = got ? "sp:" + x.id : null
+                });
+            }
+            return r;
+        }
+    }
+}
+
+namespace JMain.View
+{
+    public static partial class JTown
+    {
+        const int SP_COLS = 4, SP_CELL_W = 170, SP_CELL_H = 54, SP_GAP = 6;
+        /// <summary>생물 카드 창 (개인정보 메뉴)</summary>
+        public static void SpeciesWin()
+        {
+            M23Tick(); var p = G.p; var b = Town.DlgBody(SPECIES.U(0), 760);
+            Note(b, SPECIES.U(1, SPECIES.Got(p), SPECIES.L.Count));
+            var gr = UIBuild.Grid(b, SP_COLS, SP_CELL_W, SP_CELL_H, SP_GAP);
+            for (int i = 0; i < SPECIES.L.Count; i++)
+            {
+                var x = SPECIES.L[i]; bool got = p.sp1124 != null && p.sp1124.Contains(x.id);
+                var cell = UIBuild.Node("sp", gr); var im = cell.AddComponent<Image>(); im.color = got ? UI.Hex("#dfe8c8") : UI.Hex("#d8d0bf");
+                var t = UIBuild.Text(cell.transform, got ? $"<b>{SPECIES.N(x.id)[0]}</b>" : "<b>?</b>", 13, Town.WINK, false, TextAlignmentOptions.Center);
+                UIBuild.Fill(t.rectTransform);
+                int ii = i; var bt = cell.AddComponent<Button>(); bt.targetGraphic = im; bt.onClick.AddListener(() => JCardView.Show(SPECIES.Cards(p), ii));
+            }
+            Back(b, "me", "개인정보로");
+        }
+    }
+}

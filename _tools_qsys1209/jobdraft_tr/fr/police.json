@@ -1,0 +1,808 @@
+{
+  "job": "police",
+  "name": "Connétable",
+  "chapters": [
+    "Coursier du guet de village",
+    "Apprenti patrouilleur de ruelle",
+    "Jeune sergent du bureau cantonal",
+    "Patrouilleur de paix du marché",
+    "Connétable d'élite des portes",
+    "Sergent vétéran de garnison",
+    "Capitaine d'escouade provincial",
+    "Lieutenant du Bureau de la capitale",
+    "Inspecteur en chef de la capitale",
+    "Grand Maréchal du Guet"
+  ],
+  "templates": [
+    {
+      "id": "po01",
+      "m": "scene",
+      "title": "Ronde nocturne après couvre-feu : {a}",
+      "ladder": [
+        "les ruelles en pisé du bas-village",
+        "les venelles près du puits du bourg",
+        "le parvis d'une auberge du bac",
+        "les étals vides du marché des cinq jours",
+        "le pourtour d'une école cantonale",
+        "une rangée de quais portuaires animés",
+        "la grand-route hors d'une porte provinciale",
+        "la rue marchande d'Unjongga à Hanyang",
+        "les ruelles ministérielles de Bukchon",
+        "l'avenue des Six Ministères hors du palais"
+      ],
+      "scene": {
+        "setup": "Dès que la cloche du couvre-feu vide les rues, la ronde sillonne {a}, gourdin à six pans et lanterne en main. Il faut démêler rôdeurs cachés et habitants retardés par une urgence.",
+        "opts": [
+          {
+            "t": "Masquer la lanterne et espacer les claquoirs pour capter d'abord les pas dans le noir",
+            "stat": "tac",
+            "ok": "Surpris dans l'ombre d'un mur en train de forcer un cadenas, un rôdeur a fini ficelé de corde rouge.",
+            "ko": "Des feuilles de bambou froissées imitaient des pas furtifs, menant à un sprint inutile jusqu'au cul-de-sac."
+          },
+          {
+            "t": "Lancer des cris de ronde nets et cadencer le claquoir pour chasser les fauteurs de troubles",
+            "stat": "cha",
+            "ok": "Une discipline ferme a gardé chaque ruelle calme et raccompagné sans heurt un villageois parti chercher un remède.",
+            "ko": "L'écho sonore portait loin devant, laissant à un voleur agile tout le loisir de sauter un muret."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po02",
+      "m": "pact",
+      "title": "Ligoter les coupe-bourses : {a}",
+      "ladder": [
+        "une natte de colporteur en bord de route",
+        "une allée marchande aux bols fumants",
+        "une cour de graineterie en plein mesurage",
+        "un comptoir de soieries en marchandage",
+        "un préau de négoce au marché aux bœufs",
+        "la foule autour d'une arène de lutte Dano",
+        "un quai de barges à grain fiscal",
+        "un grand carrefour marchand du Sud",
+        "les ruelles de camelots du Beffroi",
+        "le grand marché central bondé de marchands"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "po03",
+      "m": "scene",
+      "title": "Pister les indices de faux-monnayage : {a}",
+      "ladder": [
+        "une cabane à charbon déserte en piémont",
+        "une cahute riveraine cachée dans les roseaux",
+        "des tas de pierres à l'entrée d'une mine",
+        "un creux de montagne noyé de brume",
+        "une forge isolée sur une crête",
+        "un hangar à sel côtier reculé",
+        "une ruine escarpée de bandits du Nord",
+        "un tunnel secret derrière un port",
+        "une villa blottie dans une bambouseraie",
+        "un caveau caché sous le jardin d'un dignitaire"
+      ],
+      "scene": {
+        "setup": "Des pièces de laiton contrefaites, trop légères et mal ébarbées, apparaissent vers {a}. Suivre fumée de soufflet et limaille de cuivre doit mener à la fonderie secrète avant le transfert des moules.",
+        "opts": [
+          {
+            "t": "Comparer le sable de fonderie et la cendre charriés par le ruisseau pour localiser les moules",
+            "stat": "int",
+            "ok": "Les traces de trempe ont mené droit au fourneau, saisissant moules et chapelets de pièces neufs.",
+            "ko": "Suivre par erreur la limaille d'un dinandier a laissé aux faussaires le temps de déplacer les châssis."
+          },
+          {
+            "t": "Filer de loin les porteurs nocturnes de charbon et de plomb, puis assaillir le repaire",
+            "stat": "tac",
+            "ok": "En surgissant dès le mot de passe, on a pris et ligoté d'un coup le meneur et sa bande.",
+            "ko": "Un rameau sec brisé a alerté le guetteur au sifflet, ne laissant que des braseros froids."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po04",
+      "m": "pact",
+      "title": "Sonder {a} pour recouvrer les biens volés",
+      "ladder": [
+        "un colporteur itinérant à hotte de ferraille",
+        "un étal de fripes en périphérie",
+        "un mont-de-piété miteux d'arrière-rue",
+        "un passeur guidant des esquifs nocturnes",
+        "un courtier en bronzes au coin du marché",
+        "une auberge bondée de voyageurs",
+        "une échoppe d'antiquités et raretés",
+        "un comptoir privé de négoce frontalier",
+        "le réduit secret d'un chef receleur de la capitale",
+        "un patron de syndicat noir des huit provinces"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "po05",
+      "m": "scene",
+      "title": "Retrouver {a} et ramener au foyer sans heurt",
+      "ladder": [
+        "un jeune enfant de la ruelle voisine",
+        "une aïeule partie cueillir des simples",
+        "un commis d'échoppe parti en course",
+        "un jeune campagnard égaré un jour de marché",
+        "un ancien aux cheveux blancs à la mémoire trouble",
+        "un voyageur bloqué ayant raté le dernier bac",
+        "un lettré égaré sur la route des examens",
+        "une mère et son enfant bloqués par la neige",
+        "un vieux couple de pèlerins séparé par la foule",
+        "une famille dispersée devant le cortège royal"
+      ],
+      "scene": {
+        "setup": "La nuit tombe sans nouvelles concernant {a}, et un appel anxieux alerte la garde. En recoupant tenue et parler auprès des témoins à chaque croisée, il faut ramener qui s'est égaré sain et sauf.",
+        "opts": [
+          {
+            "t": "Décrire les habits aux aubergistes et marchands de sucre d'orge pour lancer vite la rumeur",
+            "stat": "spe",
+            "ok": "L'indice d'une vendeuse de gâteaux de riz a mené sous un pavillon, ramenant l'égaré transi chez lui.",
+            "ko": "Des signalements similaires ont afflué de partout, usant les semelles à trier le vrai du faux."
+          },
+          {
+            "t": "Estimer l'allure et les abris du vent pour fouiller d'abord chapelles routières et moulins à eau",
+            "stat": "int",
+            "ok": "Retrouvé endormi près de la paille d'un moulin, le voyageur a repris force avec un gruau chaud avant de rentrer.",
+            "ko": "Ne vérifier que les sentiers a fait manquer un trajet en char à bœufs déjà rendu au bourg voisin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po06",
+      "m": "pact",
+      "title": "Surveiller {a} pour filtrer les suspects recherchés",
+      "ladder": [
+        "les totems en bois à l'entrée du hameau",
+        "un embarcadère de bac fluvial",
+        "une étroite poterne au sud du rempart",
+        "la cour des abreuvoirs d'un relais",
+        "une écluse pour barges de grain fiscal",
+        "un grand col menant vers la garnison",
+        "un poste d'octroi sur la fourche du Sud",
+        "un poste de guet fluvial à la frontière",
+        "les files d'entrée devant la porte Sungnyemun",
+        "les postes mixtes aux quatre portes royales"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "po07",
+      "m": "scene",
+      "title": "Analyser les traces au sol laissées par {a}",
+      "ladder": [
+        "un chapardeur privé d'une sandale de paille",
+        "un intrus du grenier à riz sous l'averse",
+        "un contrebandier à brouette monoroue",
+        "un cambrioleur nocturne aux sabots inversés",
+        "un trio de trafiquants d'herbes à trois mulets",
+        "un fuyard tirant un char à roues cerclées de fer",
+        "une bande errante semant de fausses pistes",
+        "un messager relayant des poneys rapides",
+        "une équipe infiltrée en coche à deux chevaux",
+        "un convoi clandestin dérobant des livres rares"
+      ],
+      "scene": {
+        "setup": "La boue de la scène garde des traces nettes là où {a} a fui en hâte. Mesurer profondeur d'empreinte et éclaboussures révélera la route de fuite comme le poids du chargement.",
+        "opts": [
+          {
+            "t": "Mesurer l'enfoncement des talons et les gerbes de boue pour localiser le lourd butin",
+            "stat": "int",
+            "ok": "Repérer un brusque repli vers une masure déserte a permis de récupérer chaque ballot intact.",
+            "ko": "Des ornières de bûcherons ont croisé la boue près du ruisseau, effaçant net la piste."
+          },
+          {
+            "t": "Appliquer papier huilé et règle de bambou sur les ornières avant l'averse pour noter l'écart",
+            "stat": "cra",
+            "ok": "En comparant le relevé au poste voisin, le charretier couvert de boue a été arrêté sur-le-champ.",
+            "ko": "Une averse soudaine a frappé en plein relevé, lavant les fines entailles du rebord extérieur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po08",
+      "m": "pact",
+      "title": "Escorter sans faille le transfert : {a}",
+      "ladder": [
+        "un bagarreur local conduit au bailliage",
+        "un escroc transféré au district voisin",
+        "un magasinier pilleur de riz du grenier",
+        "un caïd de tripot franchissant un col",
+        "un baron de contrebande mené au cachot",
+        "une bande de pirates déplacée en barge",
+        "un second de brigands traversant une gorge",
+        "un maître faussaire remonté du Sud",
+        "un traître aux secrets d'État livré au tribunal",
+        "un chef de cartel pris à la frontière"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "po09",
+      "m": "scene",
+      "title": "Calmer et évacuer la foule paniquée : {a}",
+      "ladder": [
+        "un moulin de quartier à la paille roussie",
+        "une ruelle de chaumières balayée par le vent",
+        "une allée de marché nocturne aux lampes renversées",
+        "un étal de galettes au chaudron surchauffé",
+        "un chantier de bois riverain sous les étincelles",
+        "un pont de bois frappé par une lanterne céleste",
+        "un entrepôt de piémont embrasé aux torches",
+        "une collision de charrettes dans la rue animée de la Cloche",
+        "une cour de banquet noble prise par les étincelles",
+        "un embarcadère bondé sur le fleuve Han"
+      ],
+      "scene": {
+        "setup": "Une fumée et un tumulte soudains autour d'{a} risquent de faire piétiner la foule qui se rue vers la même issue étroite. Il faut calmer les cris et séparer sans attendre la chaîne des seaux d'eau de la voie d'évacuation.",
+        "opts": [
+          {
+            "t": "Grimper sur une haute caisse et agiter une lanterne pour séparer les sorties des porteurs d'eau",
+            "stat": "cha",
+            "ok": "Vos ordres calmes et puissants ont vite rétabli l'ordre, éteignant l'incendie sans aucun blessé.",
+            "ko": "La fumée âcre vous a enroué la voix, retardant les consignes jusqu'aux retardataires du fond de la ruelle."
+          },
+          {
+            "t": "Dégager à mains nues les charrettes et caisses en bois qui bloquent l'entrée de la ruelle",
+            "stat": "str",
+            "ok": "Le passage libéré, les aînés ont fui sans peine pendant que les relais de jarres d'eau affluaient.",
+            "ko": "L'effort sur les lourdes caisses a laissé un auvent s'effondrer sur l'étal d'en face."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po10",
+      "m": "pact",
+      "title": "Démasquer les fausses plaques d'identité utilisées par {a}",
+      "ladder": [
+        "un flâneur prétextant des courses du comté",
+        "un resquilleur déguisé en courrier de relais",
+        "un vagabond retaillant la plaque en bois d'autrui",
+        "un courtier se disant parent d'un greffier local",
+        "un filou empruntant le badge d'un chef marchand",
+        "des escrocs déguisés en aides d'inspecteur royal",
+        "un scribe gravant de faux sceaux officiels",
+        "un coupable altérant des plaques d'identité en corne",
+        "un grand imposteur forgeant des cartes d'émissaire provincial",
+        "un réseau national falsifiant des lettres ministérielles"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "po11",
+      "m": "scene",
+      "title": "Cerner et investir les tripots clandestins dans {a}",
+      "ladder": [
+        "un recoin sombre de grange à lampe à huile",
+        "une arrière-salle d'oisifs dans une taverne",
+        "un cercle nocturne sous un sanctuaire désert",
+        "un repaire de bateliers au fond d'un hangar",
+        "un repaire de dés pipés dans un pavillon de bambou",
+        "une arrière-boutique de tricheurs au marché",
+        "une cave annexe liée à des usuriers",
+        "un salon de jeu caché sur un bateau de plaisance",
+        "une salle secrète de gros parieurs à Namchon",
+        "une grande maison de jeu des huit provinces"
+      ],
+      "scene": {
+        "setup": "Ruinant les familles, les joueurs réunis dans {a} ont posté des guetteurs à la porte. Bloquer d'abord les issues arrière permettra de saisir sur-le-champ la cagnotte et les cartes marquées.",
+        "opts": [
+          {
+            "t": "Poster d'abord des gardes aux brèches et portes arrière, puis donner l'assaut au coup de sifflet",
+            "stat": "tac",
+            "ok": "Les tricheurs sautant par les fenêtres sont tombés droit dans vos filets, livrant mises et cartes pipées.",
+            "ko": "L'assaut par l'entrée, trop hâtif d'un rien, a laissé le chef filer par les tuiles du toit arrière."
+          },
+          {
+            "t": "Lancer l'argot des habitués au portier pour qu'il tire lui-même le verrou intérieur",
+            "stat": "spe",
+            "ok": "Maîtriser le guetteur dupé dès le seuil a mené l'opération en silence jusqu'au tapis de jeu.",
+            "ko": "Un mot de passe fraîchement changé vous a trahi, poussant le guetteur à frapper le gong d'alarme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po12",
+      "m": "pact",
+      "title": "S'exercer à la corde de capture avec {a}",
+      "ladder": [
+        "un mannequin de paille dans la cour",
+        "un poteau en bois pour exercer les nœuds",
+        "un duel d'entraînement avec de jeunes patrouilleurs",
+        "des exercices de parade de gourdin et capture",
+        "des manœuvres d'encerclement à deux en ruelle",
+        "une défense nocturne aux torches contre l'embuscade",
+        "un balayage sur fuyard en pleine course",
+        "une poursuite conjointe de sergents de garnison",
+        "des épreuves martiales d'élite de la capitale",
+        "une démonstration martiale devant la cour royale"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "po13",
+      "m": "scene",
+      "title": "Démêler les témoignages dans un litige impliquant {a}",
+      "ladder": [
+        "des voisins se disputant la limite d'un mur",
+        "des colporteurs heurtés par une charrette",
+        "des villageois querellant sur les tours au puits",
+        "une rizerie accusée sur ses mesures de grain",
+        "une teinturerie blâmée pour de la soie tachée",
+        "des charpentiers contestant leurs gages",
+        "un armateur et un aubergiste en litige de fret",
+        "deux clans réclamant le bois d'un versant",
+        "des marchands contestant un billet endossé",
+        "une grande caravane en conflit sur des tributs perdus"
+      ],
+      "scene": {
+        "setup": "Les deux camps d'une querelle impliquant {a} crient à l'injustice tandis que les badauds livrent des récits contraires. Écarter l'émotion pour confronter traces matérielles et chronologie révélera la vérité.",
+        "opts": [
+          {
+            "t": "Séparer les deux parties et comparer un par un les indices du lieu aux écritures du registre",
+            "stat": "int",
+            "ok": "Relever une contradiction horaire dans le récit du menteur a arraché des aveux et un dédommagement complet.",
+            "ko": "De légers torts des deux côtés ont imposé de partager les frais à parts égales."
+          },
+          {
+            "t": "Servir un bol de thé pour calmer les esprits, puis remonter le fil des faits à rebours",
+            "stat": "spe",
+            "ok": "Un interrogatoire apaisé a dissipé un simple malentendu, conclu par une poignée de main sur place.",
+            "ko": "Les plaintes interminables noyaient l'essentiel, rendant laborieux le tri des faits clés."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po14",
+      "m": "pact",
+      "title": "Coincer les pillards de biens publics autour d'{a}",
+      "ladder": [
+        "un hangar de bois d'un grenier villageois",
+        "une grange à fourrage d'écurie de relais",
+        "un dépôt de charbon de tour à feu",
+        "un sentier interdit de pins royaux",
+        "une réserve de tuiles de garnison",
+        "un quai de riz militaire d'un grenier fluvial",
+        "un dépôt de ferrures d'atelier provincial",
+        "un chantier d'abattage de pins rouges pour la marine",
+        "un entrepôt annexe de riz du tribut",
+        "une réserve scellée de poudre à l'arsenal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "po15",
+      "m": "scene",
+      "title": "Dessiner et afficher l'avis de recherche pour {a}",
+      "ladder": [
+        "un chapardeur nocturne de poulaillers",
+        "un colporteur en fuite avec ses dettes",
+        "un charretier enfui avec un char à bœufs",
+        "un trésorier disparu avec la caisse commune",
+        "un cambrioleur ayant forcé un dépôt du comté",
+        "un voleur ayant dérobé un coffre de ginseng",
+        "un commis enfui après avoir déchiré les registres",
+        "une bande ayant gratté l'or d'une statue de temple",
+        "un meneur vendant de faux sceaux officiels",
+        "un fugitif inconnu perturbant les relais des huit provinces"
+      ],
+      "scene": {
+        "setup": "Traquer {a} en fuite dans les comtés voisins exige des affiches claires révélant des traits distinctifs au premier regard. Reproduire fidèlement regard et démarche sur papier mettra chaque carrefour en alerte.",
+        "opts": [
+          {
+            "t": "Réunir les témoignages au pinceau fin jusqu'à la forme des lobes et l'inclinaison des épaules",
+            "stat": "cra",
+            "ok": "Reconnaissant le portrait craché, un passeur a signalé un suspect déguisé embarquant au quai.",
+            "ko": "Un chapeau de bambou rabattu masquait le visage sur la route, exigeant d'autres questions aux quais."
+          },
+          {
+            "t": "Remettre d'abord les copies aux cavaliers des relais et chefs colporteurs avec prime annoncée",
+            "stat": "biz",
+            "ok": "Les avis affichés vite sur les marchés du Sud, le suspect cerné est venu se rendre de lui-même.",
+            "ko": "Attirés par la prime, des curieux ont noyé le bureau sous de vagues pistes à vérifier une à une."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po16",
+      "m": "pact",
+      "title": "Enquêter discrètement avec les damo sur {a}",
+      "ladder": [
+        "un lavoir au bord du ruisseau plein de ragots",
+        "un atelier de couture du quartier",
+        "une riche cour intérieure visitée par les merciers",
+        "une maison à vin animée le soir",
+        "une cour de sanctuaire lors d'un rite chamanique",
+        "un pavillon de jardin où circulent des billets",
+        "une soierie soupçonnée de contrebande",
+        "un thé en annexe chez un haut dignitaire",
+        "un salon privé de dame de haut rang",
+        "un réseau secret de lettres de dames nobles"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "po17",
+      "m": "scene",
+      "title": "Calmer le tapage et les bris de vaisselle causés par {a}",
+      "ladder": [
+        "un tapageur jetant des bols d'alcool de riz",
+        "des voyous exigeant à boire à crédit",
+        "des porteurs furieux ruinés au jeu",
+        "des bateliers se battant pour le tarif",
+        "un mauvais perdant saccageant les étals",
+        "des valets arrogants criant des menaces",
+        "des oisifs faisant claquer leur cravache",
+        "des brutes du port affrontant des voyageurs",
+        "des fils de nobles bravant le couvre-feu",
+        "une bande de vauriens bloquant la rue du marché"
+      ],
+      "scene": {
+        "setup": "Sous l'effet de l'alcool, un esclandre causé par {a} a renversé des tables et menacé taverniers et clients. Immobiliser les poignets sans blesser les passants rétablira l'ordre et réglera la casse.",
+        "opts": [
+          {
+            "t": "Parer doucement les bras au gourdin et verrouiller les poignets à plat contre le sol",
+            "stat": "str",
+            "ok": "Le meneur ligoté sans une égratignure, le reste de la bande s'est aussitôt mis à genoux.",
+            "ko": "La rixe a été maîtrisée, mais un coup de pied a fêlé une jarre d'alcool de plus dans un coin."
+          },
+          {
+            "t": "Brandir l'insigne de la patrouille et tonner sur la rigueur de la loi et l'honneur familial",
+            "stat": "cha",
+            "ok": "Dégrisés net par cette semonce, les fauteurs ont payé sur-le-champ chaque pièce pour les bols brisés.",
+            "ko": "Vos mots fermes ont vidé la salle, même si des grommellements ont traîné jusqu'à la porte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po18",
+      "m": "pact",
+      "title": "Intercepter la contrebande dissimulée à bord d'{a}",
+      "ladder": [
+        "une petite barque de pêche sur la vasière",
+        "une plate cachée dans les roseaux de l'estuaire",
+        "un bateau de sel accostant feux éteints",
+        "une coque de transbordement derrière un îlot",
+        "une jonque côtière cachant des bottes de ginseng",
+        "un navire sans permis chargé de soufre et de cuivre",
+        "un navire marchand étranger glissant dans la brume",
+        "une grande flottille sortant de la porcelaine bleue",
+        "une barque clandestine nocturne traversant l'estuaire frontalier",
+        "un grand navire contrebandier régnant sur les marchés noirs maritimes"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "po19",
+      "m": "scene",
+      "title": "Inspecter les poids et mesures truqués chez {a}",
+      "ladder": [
+        "un petit étal de céréales brutes dans une ruelle",
+        "un marchand de sel qui rase ses mesures",
+        "une boutique de coton à la règle raccourcie",
+        "un marchand de riz de marché périodique à boisseaux truqués",
+        "un boucher de bœuf faussant le poids de sa balance",
+        "une herboristerie truquant les poids des remèdes",
+        "un intendant de domaine falsifiant les cuves de fermage",
+        "un changeur substituant les poids de sa balance à argent",
+        "un commis aux greniers rognant les mesures du riz fiscal",
+        "une guilde monopoliste faussant les prix de la capitale"
+      ],
+      "scene": {
+        "setup": "On rapporte que {a} trompe les gens laborieux avec des boisseaux au fond surélevé et des poids lestés de plomb. Comparer ces outils suspects aux étalons officiels du district prouvera la fraude sans appel.",
+        "opts": [
+          {
+            "t": "Sortir les règles en laiton poinçonnées et les poids étalons pour un contrôle public devant la foule",
+            "stat": "int",
+            "ok": "Les faux fonds et les plombs cachés ont éclaté au grand jour, déclenchant les vivats lors de la saisie du matériel truqué.",
+            "ko": "L'inspection ayant fuité, seules des balances conformes trônaient sur le comptoir ; un avertissement sévère a dû suffire."
+          },
+          {
+            "t": "Acheter d'abord en civil pour garder en main la marchandise écourtée avant d'exhiber le mandat",
+            "stat": "biz",
+            "ok": "Pris sur le fait sans excuse possible, le tricheur a dû rembourser chaque part volée aux acheteurs lésés.",
+            "ko": "Méfiant face à un inconnu, le commerçant a pesé juste, reportant l'arrestation au prochain jour de marché."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po20",
+      "m": "pact",
+      "title": "Patrouiller sur {a} pour protéger les voyageurs",
+      "ladder": [
+        "un sentier de colline ombragé de pins",
+        "un col pierreux emprunté par les marchands",
+        "une crête aux châtaigniers où hurlent les bêtes",
+        "une crête escarpée que franchissent les colporteurs",
+        "le coteau de Chupung parcouru par les lettrés",
+        "un profond ravin sillonné par les chariots d'argent",
+        "un grand col du sud réputé infesté de brigands",
+        "une route de relais du nord à flanc de falaise",
+        "le sentier du mont Daegwan menant le tribut royal",
+        "un col frontalier escarpé franchi par les émissaires"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "po21",
+      "m": "scene",
+      "title": "Analyser les codes saisis dans {a} pour démasquer les complices",
+      "ladder": [
+        "un billet de liaison de petits voleurs du quartier",
+        "des tablettes en bois d'extorqueurs de taxes du marché",
+        "des lattes d'échange de voleurs de chevaux nocturnes",
+        "un livre de comptes d'un réseau d'alcool clandestin",
+        "une lettre à glyphes scindés de trafiquants d'herbes",
+        "un rouleau listant des courtiers en faux laissez-passer",
+        "un tableau de pavillons codés de pirates portuaires",
+        "un recueil secret d'un réseau de receleurs du sud",
+        "une note de collusion citant des complices au bureau",
+        "une directive secrète du chef d'un réseau des huit provinces"
+      ],
+      "scene": {
+        "setup": "Lors de la fouille d'un repaire, on a saisi {a} : au lieu de dates et de marchandises, seuls d'étranges surnoms et des chiffres y figurent. Percer ce code doit trahir les chefs et le prochain rendez-vous.",
+        "opts": [
+          {
+            "t": "Croiser le calendrier sexagésimal des marchés et les tables de marées du bac pour briser le code",
+            "stat": "int",
+            "ok": "Le décodage du port et de l'heure du rendez-vous a permis de capturer d'un coup le chef et ses coursiers.",
+            "ko": "Les quantités de cargaison ont été élucidées, mais les codes de lieux à double clé n'ont livré que la moitié des sites."
+          },
+          {
+            "t": "Glisser l'air de rien un mot de passe décodé devant un messager capturé comme si les chefs avaient déjà avoué",
+            "stat": "spe",
+            "ok": "Convaincu que le patron avait parlé, le messager ébranlé a dévoilé toutes les planques secrètes.",
+            "ko": "Son mutisme obstiné a forcé à comparer les chiffres un par un à la lueur vacillante de la lampe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po22",
+      "m": "pact",
+      "title": "Rédiger le dossier d'enquête et les preuves pour {a}",
+      "ladder": [
+        "une querelle de voisinage pour une poule disparue",
+        "une rixe d'auberge pour une ardoise et de la casse",
+        "un tire-laine pris sur le fait un jour de marché",
+        "des bijoux volés récupérés chez un prêteur sur gages",
+        "des herbes prohibées saisies à un embarcadère",
+        "du grain de secours détourné au grenier du district",
+        "une descente dans une fonderie de fausse monnaie",
+        "un réseau de recel démantelé sur trois provinces",
+        "une affaire majeure de faux billets à la capitale",
+        "un rapport national de sûreté destiné au roi"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "po23",
+      "m": "scene",
+      "title": "Innocenter {a} face aux soupçons et arrêter le coupable",
+      "ladder": [
+        "une couturière tenue pour responsable d'une épingle perdue",
+        "un valet de ferme chargé de sacs de riz disparus",
+        "un vagabond pris à tort pour un voleur de bourse",
+        "un garçon de course tenu de payer un ginseng perdu",
+        "un veilleur de nuit incriminé pour un dépôt incendié",
+        "un tisserand assidu blâmé pour de la soie gâtée",
+        "un capitaine soupçonné d'avoir coulé le riz fiscal",
+        "un étudiant menacé d'expulsion pour des livres volés",
+        "un petit greffier piégé par de faux registres publics",
+        "un magistrat intègre emprisonné sur calomnie"
+      ],
+      "scene": {
+        "setup": "Sur la foi des apparences, on inculpe {a}, qui clame son innocence en larmes en cellule. Au lieu de juger trop vite, recouper les alibis et les infimes indices du lieu révélera qui a monté le coup.",
+        "opts": [
+          {
+            "t": "Reconstituer les rayures du cadenas et les accès pour prouver par logique un coup interne",
+            "stat": "int",
+            "ok": "Une contradiction décisive a blanchi l'innocent sur-le-champ et arraché les aveux du vrai conspirateur.",
+            "ko": "Les preuves ont libéré le détenu innocent, mais le vrai coupable avait déjà franchi la limite du district."
+          },
+          {
+            "t": "Filer discrètement le plus bruyant accusateur la nuit pour surprendre l'échange du butin volé",
+            "stat": "tac",
+            "ok": "Coincer l'accusateur en plein recel du butin a effacé d'un coup toutes les fausses charges.",
+            "ko": "Se sentant observé, le coupable s'est terré, prolongeant la planque et épuisant nos forces."
+          }
+        ]
+      }
+    },
+    {
+      "id": "po24",
+      "m": "pact",
+      "title": "Assurer l'ordre et la garde des abords : {a}",
+      "ladder": [
+        "la place du feu de pleine lune d'un village",
+        "l'arène de lutte du Dano du district",
+        "la grande avenue accueillant le nouveau magistrat",
+        "le portail des rites confucéens de l'école locale",
+        "les portes de la forteresse lors de la tournée du gouverneur",
+        "la rue de la Cloche ornée des lanternes de Bouddha",
+        "le pavillon Taepyeonggwan recevant les envoyés étrangers",
+        "les rues marchandes fêtant le défilé d'un lauréat",
+        "les berges bordant la traversée du pont de bateaux royal",
+        "l'esplanade de Donhwamun saluant le retour du palanquin royal"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "po25",
+      "m": "scene",
+      "title": "Rassembler {a} pour enseigner signaux et arrestations",
+      "ladder": [
+        "des jeunes villageois de la garde des cinq foyers",
+        "des apprentis coursiers coiffés de chapeaux de bambou neufs",
+        "des commis de boutiques veillant contre le feu la nuit",
+        "des passeurs surveillant les traversées nocturnes",
+        "des sentinelles des portes de l'enceinte à la relève",
+        "des chefs d'escouade colporteurs gardant le campement",
+        "de jeunes gardes détachés des garnisons voisines",
+        "de nouveaux sergents d'une brigade d'enquête provinciale",
+        "des lieutenants menant les patrouilles mixtes de la capitale",
+        "des officiers de police venus des huit provinces"
+      ],
+      "scene": {
+        "setup": "La sûreté des villes exige l'œil vif des gardes réguliers et une entente sans faille avec {a} en première ligne. Transmettre clairement les signaux à claquoirs et le bouclage des ruelles renforcera chaque ronde locale.",
+        "opts": [
+          {
+            "t": "Raconter de vraies captures nocturnes tout en montrant les signaux au sifflet et aux claquoirs",
+            "stat": "spe",
+            "ok": "Les récits captivants ont allumé tous les regards et affûté la coordination des rondes dès le soir même.",
+            "ko": "Les récits d'arrestations ont volé la vedette, obligeant à répéter l'exercice des nœuds de corde."
+          },
+          {
+            "t": "Rédiger des livrets illustrés détaillant les comportements suspects et l'encerclement en ruelle",
+            "stat": "cra",
+            "ok": "Ces guides de poche ont aussitôt renforcé la vigilance des rondes dans chaque quartier.",
+            "ko": "Les notes détaillées ayant épaissi le livret, il a fallu guider à l'oral les recrues illettrées."
+          }
+        ]
+      }
+    }
+  ]
+}

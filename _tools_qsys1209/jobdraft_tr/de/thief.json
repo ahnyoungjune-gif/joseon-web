@@ -1,0 +1,808 @@
+{
+  "job": "thief",
+  "name": "Nachtdieb",
+  "chapters": [
+    "Traufenschatten-Nachtläufer",
+    "Gassenmauer-Jungschleicher",
+    "Flinke Marktdach-Schwalbe",
+    "Ziegelläufer des Bezirks",
+    "Geisterhand-Schlossknacker",
+    "Wachen täuschender Schatten",
+    "Nachtschwalbe korrupter Kammern",
+    "Pflaumenblüten-Streiter des Südens",
+    "Mondlicht-Iljimae der Hauptstadt",
+    "Großer Edeldieb des Reiches"
+  ],
+  "templates": [
+    {
+      "id": "tf01",
+      "m": "scene",
+      "title": "Lautlos über die Mondlicht-Ziegel von {a} huschen",
+      "ladder": [
+        "einem niedrigen Lehm-Dienerflügel",
+        "einem Hintergemach eines reichen Bauern",
+        "einer langen Galerie einer Händlerherberge",
+        "einem Doppeltraufen-Anbau eines Wucherers",
+        "einem hochtorigen Quartier eines kleinen Schreibers",
+        "einem Innenflügel eines grausamen Verwalters",
+        "einer hinteren Residenz eines korrupten Amtmanns",
+        "einem Dreifach-Mitteltor eines Großkaufmanns",
+        "einer Neunundneunzig-Kan-Haupthalle eines Bukchon-Granden",
+        "einem Teichpavillon-Flügel eines Machtmaklers"
+      ],
+      "scene": {
+        "setup": "Hoch über {a} ist völlige Stille geboten, damit die wachsamen Diener unten im Hof nicht erwachen. Wer lockere Hohlziegel meidet und nur auf sparrengestützte Firstkanten tritt, gleitet mit jedem Schritt lautlos wie ein Windhauch dahin.",
+        "opts": [
+          {
+            "t": "Das Gewicht auf den Zehenspitzen im Takt raschelnder Zweige verlagern und jeden Schritt federleicht gleiten lassen",
+            "stat": "tac",
+            "ok": "Kein einziger Dachziegel klapperte beim Gleiten über den Hauptfirst bis zur Landung unter der Zieltraufe.",
+            "ko": "Auf taufeuchten Rundziegeln rutschte ein Stiefel leicht weg, was angehaltenen Atem und rasches Ducken erforderte."
+          },
+          {
+            "t": "Kühn von Traufe zu Traufe durch die Nachtluft springen und den gegenüberliegenden Eckbalken sauber fassen",
+            "stat": "str",
+            "ok": "Ein schwalbenschneller Sprung überwand die Lücke in einem Satz, direkt über die Laternenwachen unten hinweg.",
+            "ko": "Der harte Aufprall ließ einen Ziegel unter dem Fuß knarren, sodass man sich reglos flach in den Schatten drücken musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf02",
+      "m": "pact",
+      "title": "Bellende Wachhunde bei {a} mit Leckerbissen beschwichtigen",
+      "ladder": [
+        "einem dösenden gelben Hofköter am Reisigtor",
+        "einem spitzohrigen Scheckenhund neben einer Scheune",
+        "einem angeleinten Jagdhund im Hinterhof",
+        "einem schwarzen Mischling vor der Vorratstür",
+        "einem klugen Jindo-Hund am Brunnenrand",
+        "einem falben Mastiff hinter dem Mitteltor",
+        "zwei freilaufenden Wachhunden im Villengarten",
+        "einem wilden Pungsan-Hund an der Gutsmauer",
+        "abgerichteten Kampfhunden vor einer Schatzkammer",
+        "wechselnden Streifenhunden in einem großen Anwesen"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "tf03",
+      "m": "scene",
+      "title": "Die inneren Federstifte an {a} ertastend knacken",
+      "ladder": [
+        "dem Eisenschloss einer alten Holztruhe",
+        "dem Vierkantriegel eines Hinterlagers",
+        "dem Messing-Karpfenschloss einer Pfandleihe",
+        "dem Doppel-Kuckucksschloss eines Anbaudachs",
+        "dem Dreistufen-Schildkrötenschloss einer Geldkiste",
+        "dem Weißmessing-Geheimschloss einer Schriftenbox",
+        "dem Fünfring-Kettenschloss eines Wucherkellers",
+        "dem Drachenkopf-Trickschloss einer Innenkammer",
+        "dem Siebenstern-Zahnradschloss im Privatgewölbe",
+        "einem meisterlichen Neunfach-Labyrinthschloss"
+      ],
+      "scene": {
+        "setup": "Atemlos vor {a} kauernd versperrt ein verwinkeltes Schlüsselloch die Beute dahinter. Allein geführt von dünnem Kupferdraht und einem Bambusdietrich müssen die inneren Blattfedern der Reihe nach ohne einen einzigen Kratzer nachgeben.",
+        "opts": [
+          {
+            "t": "Winzige Spannungswechsel über zwei Kupferdietriche ertasten und den Riegel ohne jedes Klicken aufschieben",
+            "stat": "cra",
+            "ok": "Der Bolzen glitt sauber zurück und hinterließ nicht die geringste Spur, als hätte der echte Schlüssel geöffnet.",
+            "ko": "Eine schwergängige Endfeder verbog die Dietrichspitze, sodass ein Ersatz-Kupferdraht den Riegel lösen musste."
+          },
+          {
+            "t": "Zuerst Abriebspuren und Rillentiefe am Schlüsselloch prüfen, um die inneren Plättchen vor dem Tasten zu zählen",
+            "stat": "int",
+            "ok": "Das Umgehen falscher Kerben löste die Hauptsperre sofort aus und ließ das schwere Schloss abgleiten.",
+            "ko": "Eine rostige Innenkante für einen Fallenstift zu halten kostete beim behutsamen Nachprüfen kalten Schweiß."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf04",
+      "m": "pact",
+      "title": "Klapper-Echos deuten und bei {a} in den Schatten tauchen",
+      "ladder": [
+        "einem Weidenstamm hinter einem Abendbrunnen",
+        "leeren Tonkrügen unter Marktstand-Traufen",
+        "einem Bambusdickicht an einer Steinmauer-Ecke",
+        "einem umgestürzten Kahn am Flussufer",
+        "einer uralten Zelkovenkrone vor einer Bezirksschule",
+        "einem Ziegelstapel in einer Seitengasse der Glockenstraße",
+        "einem Abzugsgraben vor einer Provinzmauer",
+        "einem Dachbodengeländer über den Läden von Unjongga",
+        "einer schmalen Windlücke zwischen Bukchons Doppelmauern",
+        "einem toten Fackelwinkel entlang einer Hauptstadtstraße"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "tf05",
+      "m": "scene",
+      "title": "Gefälschte Schuldscheine heimlich aus {a} holen",
+      "ladder": [
+        "dem Kissenbeutel eines Tageszins-Verleihers",
+        "dem Schlafzimmerschrank eines gierigen Dorfgutsherrn",
+        "der Holztruhe eines doppelt abkassierenden Vogts",
+        "der geheimen Schuldkassette eines Schiffseigners",
+        "der Eisenkiste eines mit Schreibern paktierenden Pfandleihers",
+        "dem Schreibpult eines landraffenden Gutsherrn",
+        "dem Wandtresor eines südlichen Großgrundbesitzers",
+        "dem Wandschrank eines betrügerischen Kornschreibers",
+        "der Geheimkammer eines Monopol-Gildenchefs",
+        "dem Nebenarchiv eines Wucher über acht Provinzen treibenden Granden"
+      ],
+      "scene": {
+        "setup": "Direkt vor dir verbirgt sich in {a} ein Bündel aufgeblähter Schuldscheine, die den Bauern ihr Ackerland entreißen sollen. Echte Belege von gefälschten Urkunden zu trennen gibt den geprellten Menschen ihre Lebensgrundlage zurück.",
+        "opts": [
+          {
+            "t": "Maulbeerpapier gegen das Mondlicht halten, um nachgedunkelte Tusche und erzwungene Daumenabdrücke zu erkennen",
+            "stat": "int",
+            "ok": "Das Aussortieren jedes gefälschten Scheins bewahrte zwanzig Haushalte vor dem Verlust ihres Daches über dem Kopf.",
+            "ko": "Die krakelige Schreibschrift strengte beide Augen beim einzelnen Prüfen der losen Blätter an."
+          },
+          {
+            "t": "Leere Schriftrollen von gleichem Gewicht und gleicher Dicke in das Fach schieben, um die Entdeckung zu verzögern",
+            "stat": "tac",
+            "ok": "Noch ehe der Besitzer etwas bemerkte, trugen die geschädigten Dorfbewohner ihre Klage sicher dem Bezirksamtmann vor.",
+            "ko": "Ein leicht abweichender Schnurknoten verriet den Tausch im Morgengrauen und löste früh Aufruhr aus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf06",
+      "m": "pact",
+      "title": "Geheime Bestechungsbücher aus {a} entwenden",
+      "ladder": [
+        "einem verstaubten Hochregal in einer Ortshalle",
+        "einer Geheimnische unter dem Heizboden eines Lagerwarts",
+        "dem Vorzimmer eines kornschöpfenden Aufsehers",
+        "dem Dachboden eines bestechlichen Bezirksamtmanns",
+        "der Tuchtruhe eines doppelt besteuernden Heerschreibers",
+        "dem Hinterzimmer einer tributstehlenden Provinzwerkstatt",
+        "einer Wandnische hinter einem Paravent in der Villa eines Gehilfen",
+        "dem Privatstudio eines ämterverkaufenden Ministers",
+        "der geheimen Grundsteuerkammer eines Hauptstadtschreibers",
+        "einer Hauptkammer voller Schmiergeldlisten des ganzen Reiches"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "tf07",
+      "m": "scene",
+      "title": "Den Rahmen von {a} verriegelt aus der Schwelle heben",
+      "ladder": [
+        "dem abgenutzten Bretterladen eines Strohschuppens",
+        "dem einlagigen Gitterfenster einer Dienerstube",
+        "der schweren Gittertür eines reichen Herrenhauses",
+        "der Doppelrippen-Falttür einer Pfandleihe",
+        "dem lackierten Zelkoven-Außenladen einer Herbergskammer",
+        "dem geölten Feingitterflügel eines Dachbodens",
+        "den eisenbeschlagenen Flügeltüren eines Bezirksarchivs",
+        "der schellenbestückten Seiden-Schiebetür einer Schatzkammer",
+        "dem vierteiligen Ebenholzladen einer Adelsgalerie",
+        "der gegengewichtigen Innentür einer Geheimkammer"
+      ],
+      "scene": {
+        "setup": "Hinter {a}, von innen eingehakt, liegt das begehrte Ziel. Den Rahmen im Spielraum der oberen Nut frei anzuheben und den inneren Eisenring ohne ein einziges Knarren abzustreifen, ist der einzige stille Weg hindurch.",
+        "opts": [
+          {
+            "t": "Papierecken mit nasser Pinselspitze anfeuchten, einen dünnen Bambusspan hineinschieben und den Haken hochschnellen",
+            "stat": "cra",
+            "ok": "Ohne auch nur ein Rascheln des Papiers glitt der Eisenring frei und gab lautlos den Weg ins Innere frei.",
+            "ko": "Stoff um den Innenhaken ließ den Bambusspan abrutschen, was mehrere behutsame Versuche erforderte."
+          },
+          {
+            "t": "Den ganzen Rahmen mit reiner Fingerkraft tief in die obere Nut drücken und klar über die Schwelle heben",
+            "stat": "tac",
+            "ok": "Ohne ein Knirschen von Holz herausgehoben, stand der Flügel sauber beiseite und kehrte spurlos zurück.",
+            "ko": "Unerwartet schweres Holz überanstrengte die Handgelenke und entlockte beim Absetzen einen dumpfen Laut."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf08",
+      "m": "pact",
+      "title": "Einen duftenden Tusch-Pflaumenzweig auf {a} hinterlassen",
+      "ladder": [
+        "dem geleerten Reiskrug-Deckel eines knauserigen Geizhalses",
+        "der Holztheke eines unehrlichen Reishändlers",
+        "dem Haupthallen-Pfeiler eines ausbeuterischen Vogts",
+        "dem Schreibtischpapier eines bestechlichen Oberschreibers",
+        "dem Seidenparavent im Schlafgemach eines Wucherers",
+        "dem Sitzkissen eines erpresserischen Bezirksamtmanns",
+        "der Hängerolle im Salon eines hortenden Großkaufmanns",
+        "dem Schreibpult eines korrupten Heerführers",
+        "dem kostbaren Weißporzellan-Wassertropfer eines Hauptstadt-Granden",
+        "dem Blattgold-Faltfächer eines habgierigen Ministers"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "tf09",
+      "m": "scene",
+      "title": "Zurückgeholtes Korn und Münzen an der Schwelle von {a} ablegen",
+      "ladder": [
+        "einer Berghütte mit kaltem Kamin",
+        "einem armen Pächterhaus mit einer kranken Mutter",
+        "einer Witwenkate mit durchhängenden Traufen",
+        "einer ihres Eisentopfs beraubten Brandrodungs-Hütte",
+        "einem mittellosen Handwerkerhaus in Not um Arzneigeld",
+        "zehn hungernden Unterdorf-Haushalten beim Wurzelgraben",
+        "einer schuldengebeutelten Hafengasse der Fischer",
+        "einem von Auflösung bedrohten Süd-Armenviertel voller Kornschulden",
+        "brennholzlosen Bretterhütten vor den Mauern der Hauptstadt",
+        "dürregeplagten Häusern, die bei der Amtshilfe vergessen wurden"
+      ],
+      "scene": {
+        "setup": "Das unrechtmäßig gehortete Gut ist zurückerobert. Nun brauchen die hungrigen Familien in {a} eine stille Lieferung, die sie ohne Scham annehmen können. Jeder Sack muss vor dem ersten Hahnenschrei ohne Schrittgeräusch und Prahlerei auf der Schwelle liegen.",
+        "opts": [
+          {
+            "t": "Gleiche Anteile in verschnürte Säcke füllen und mit dem Wind über Dächer und Mauern huschend rasch verteilen",
+            "stat": "tac",
+            "ok": "Bei Tagesanbruch lagen Reissäcke vor jeder Tür und füllten die Gasse mit strahlendem Lächeln und Dank an den Himmel.",
+            "ko": "In der letzten Gasse wäre man fast einer frühen Wasserträgerin begegnet und tauchte blitzschnell hinter eine Mauer ab."
+          },
+          {
+            "t": "Einen schelmischen Vers obenauf stecken, der die Gabe als Segen des Himmels preist und Bedenken zerstreut",
+            "stat": "cha",
+            "ok": "Die herzlichen Zeilen nahmen die Furcht vor amtlichen Fragen, sodass die Familien in Ruhe weißen Reis kochen konnten.",
+            "ko": "Ein des Lesens unkundiger Ältester hielt den Zettel für einen Talisman, bis ein Nachbarsjunge den Vers vorlas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf10",
+      "m": "pact",
+      "title": "Spuren verwischen, im Nebel abtauchen: {a}",
+      "ladder": [
+        "taufeuchter Erdweg am Gemüsebeet",
+        "laubbedeckter Schrein-Hinterhof",
+        "sandige Trittsteine durch einen Bach",
+        "raureifbedeckte Ziegelmauerkrone",
+        "schlammige Seitengasse am Fähranleger",
+        "schneebestäubte Schatten am Stadtwall",
+        "fackelgejagter Hain hinter dem Provinzamt",
+        "verwinkelte Dächer über der Glockenstraße",
+        "dunkle Wasserbögen unter Cheonggyecheon-Brücken",
+        "stark abgeriegelte Außenwege der Hauptstadt"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "tf11",
+      "m": "scene",
+      "title": "Tagsüber als {a} Anwesen und Wachwechsel ausspähen",
+      "ladder": [
+        "Berg-Holzfäller mit Brennholz-Trage",
+        "Flickhandwerker für Siebe und Bambuskellen",
+        "Kurzwarenhändler mit Feinkamm und Puder",
+        "Dachdecker für undichte Traufziegel",
+        "Zimmermann für den Brunnenflaschenzug",
+        "Fischhändler mit frischem Festtagsfang",
+        "Gartenmeister für kunstvolle Zierfelsen",
+        "Papierladen-Gehilfe für Schriftrollen",
+        "Geomant zur Prüfung günstiger Bauplätze",
+        "Großkaufmann für seltene Süd-Kuriositäten"
+      ],
+      "scene": {
+        "setup": "Reibungslose Nachtarbeit beginnt bei Tageslicht, indem man als {a} getarnt hineinspaziert und sich Speicher sowie Wachwechsel einprägt. Ungezwungener Charme ohne jeden Verdacht macht den Unterschied.",
+        "opts": [
+          {
+            "t": "Diener mit derber Mundart und Scherzen gewinnen, bis sie ungehemmt über die Nachtwache klagen",
+            "stat": "spe",
+            "ok": "Aus lockeren Zungen sickerte durch, wann Wachen zum Reiswein verschwinden und wo Ersatzschlüssel hängen.",
+            "ko": "Das muntere Geplauder am Torhaus ließ nur Zeit für einen flüchtigen Fernblick in den Hintergarten."
+          },
+          {
+            "t": "Schritte im Hof und Pfeilerabstände still mitzählen, um im Kopf ein räumliches Bild zu formen",
+            "stat": "int",
+            "ok": "Tote Mauerwinkel und Kellerlüftungen fügten sich nahtlos zusammen und zeigten den klaren Nachtweg.",
+            "ko": "Ein wachsamer Verwalter blieb stets nah, sodass der Innenhof nur anhand der Dachhöhen geschätzt wurde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf12",
+      "m": "pact",
+      "title": "Stoffumwickelte Enterhaken an {a} einhaken und hochklettern",
+      "ladder": [
+        "einem Felsvorsprung unter alten Ästen",
+        "den Eckziegeln einer reichen Mauer",
+        "dem hohen Giebelfirst eines Speichers",
+        "der Traufspitze eines Teichpavillons",
+        "dem Holzgeländer einer Klippenvilla",
+        "dem moosigen Steinwall der Kreisstadt",
+        "dem hohen Firstbalken eines Dreistock-Turms",
+        "dem Schatzboden einer Graben-Magnatenvilla",
+        "dem steilen Turmgeländer im Adelsgarten",
+        "dem wolkennahen Spitzenpavillon der Hauptstadt"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "tf13",
+      "m": "scene",
+      "title": "Glockenschnüre und Knarrdielen umgehen: {a}",
+      "ladder": [
+        "die Schwelle vor dem Pfandhaus-Gewölbe",
+        "die Passage hinter dem Salon-Wandschirm",
+        "die oberste Stufe einer Wucherertreppe",
+        "die Gitterrahmen der Gasthaus-Silberkammer",
+        "die Dachluke eines Schmiergeld-Schreibers",
+        "die Doppeltür einer inneren Schatzkammer",
+        "die Steingänge zur Schmugglerboss-Kammer",
+        "die Deckenbalken über dem Kaufmannsspeicher",
+        "die verwinkelten Galerien eines Geheimarchivs",
+        "eine Acht-Trigramm-Mechanikkammer eines Sonderlings"
+      ],
+      "scene": {
+        "setup": "Um Nachtbesucher abzuwehren, sichern gespannte Seidenfäden, winzige Kupferglöckchen und Falldielen {a} auf Schritt und Tritt. Schon die leiseste Berührung weckt das ganze Anwesen, wenn man sie nicht lautlos entschärft.",
+        "opts": [
+          {
+            "t": "Seiden-Stolperfäden mit dem Handrücken ertasten und jeden Glockenklöppel mit Rohbaumwolle dämpfen",
+            "stat": "cra",
+            "ok": "Zwölf verkreuzte Alarmschnüre wurden lautlos geknüpft und beim Rückweg wieder ordentlich gespannt.",
+            "ko": "Ein spät entdeckter Deckenfaden erzwang mitten im Schritt ein verrenktes Innehalten nach hinten."
+          },
+          {
+            "t": "Eine Prise Kiefernpollen ins Mondlicht pusten, um straffe Fäden und staubfreie Falldielen zu sehen",
+            "stat": "int",
+            "ok": "Schwebende Pollen machten jede Schnur und Knarrdiele sichtbar und wiesen einen tänzerleichten Weg.",
+            "ko": "Ein Zugwind wehte Pollen zurück zur Nase, sodass ein rascher Griff ein Niesen ersticken musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf14",
+      "m": "pact",
+      "title": "Nachtausrüstung wie {a} fürs Dunkel abstimmen",
+      "ladder": [
+        "eine rußgefärbte Baumwollmaske",
+        "wattierte, lautlose Hanfsandalen",
+        "tuschegeschwärzte Kupferdietriche ohne Glanz",
+        "enganliegende Leder-Armschienen",
+        "eine lautlose Hanf-Knotenleiter",
+        "ein Bambusrohr voller Kiefernpollen-Rauchstaub",
+        "rutschfeste Socken für taufeuchte Dachziegel",
+        "ein reißfestes Seiden-Gleittuch für Dachsprünge",
+        "ein Schilf-Atemrohr mit Öltuchhülle",
+        "pechschwarze Tarntracht aus feiner Seide"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "tf15",
+      "m": "scene",
+      "title": "{a} überlisten, die beide Gassenenden abriegeln",
+      "ladder": [
+        "drei Dorfjünglinge auf Nachtwache",
+        "Amtsläufer der Markt-Feuerwache",
+        "Streifenwächter am Stadtausfalltor",
+        "als Meute losgelassene Gutsdiener",
+        "rasch herbeigeeilte Garnisons-Späher",
+        "Provinz-Verfolger mit Jagdhunden",
+        "Elite-Häscher auf Dachstreife",
+        "gemischte Amtstruppen an der Glockenkreuzung",
+        "Sonderhäscher der Hauptstadt mit Netzen und Seilen",
+        "berühmte Acht-Provinz-Hauptleute in Dreifach-Sperre"
+      ],
+      "scene": {
+        "setup": "Mit Fackeln rücken {a} unter Pfeifen und Klappern von vorn und hinten näher. Alle Blicke auf eine falsche Fährte zu lenken bricht das Netz sauber, ohne einen einzigen Schlag zu tauschen.",
+        "opts": [
+          {
+            "t": "Ein schwarz umhülltes Strohbündel als Köderschatten über die Mauer werfen und unter die Traufe ducken",
+            "stat": "tac",
+            "ok": "Die Verfolger stürmten dem purzelnden Schatten nach und ließen die Seitengasse für einen ruhigen Abgang frei.",
+            "ko": "Ein Nachzügler spähte noch unten umher, sodass man recht lange kräftezehrend am Dachbalken hing."
+          },
+          {
+            "t": "Die raue Stimme des Truppführers aus dem Dunkel nachahmen und rufen, die Beute renne zum Pier",
+            "stat": "spe",
+            "ok": "Vom täuschenden Ruf genarrt schwenkte die Kolonne zum Fluss ab, während die Gegenmauer frei blieb.",
+            "ko": "Der echte Hauptmann brüllte aus der Nachbargasse zurück und erzwang einen Sprung aufs Ziegeldach."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf16",
+      "m": "pact",
+      "title": "Gehortete Waren aus {a} freigeben und auf den Markt werfen",
+      "ladder": [
+        "einer verschlossenen Küstenhütte für Salz-Wucher",
+        "einem Berghang-Holzplatz für Winterbrennholz",
+        "einem versiegelten Kornspeicher für Frühlingswucher",
+        "einem Hintergassen-Keller voller Lampenöl",
+        "einem Monopol-Tuchlager mit gehorteten Ballen",
+        "einem Kräutergewölbe für künstliche Knappheit",
+        "dem Speicher eines Papiermagnaten mit Preistreiberei",
+        "einem privaten Flusskai-Lager für Reisbarken",
+        "einem geheimen Hauptstadtlager für Kohle und Salz",
+        "einem Kartell-Hauptquartier der Südkorn-Spekulanten"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "tf17",
+      "m": "scene",
+      "title": "Tresorbeute prüfen, nur Stehlgut zurückholen: {a}",
+      "ladder": [
+        "ein Paar silberne Hochzeitsringe einer Braut",
+        "der Erbstück-Reibstein einer Gelehrtensippe",
+        "das Schildpatt-Messer eines alten Schnitzmeisters",
+        "die Pflaumenblüten-Rolle eines gefallenen Adelshauses",
+        "ein Bronze-Weihrauchgefäß aus einer Bergeinsiedelei",
+        "eine jadegrüne Seladon-Kanne eines Töpfers",
+        "Holzblockdruck-Bände einer Provinz-Akademie",
+        "die Paulownia-Zither einer Meistersänger-Sippe",
+        "ein königliches Jade-Amtszeichen eines treuen Hauses",
+        "ein vergoldeter Tempel-Reliquienschrein"
+      ],
+      "scene": {
+        "setup": "Auf dämmrigen Tresorregalen liegen rechtmäßige Erbstücke neben erpressten Bündeln, darunter {a}. Die Ehre gebietet, ehrlichen Besitz unberührt zu lassen und nur geraubte Schätze für ihre wahren Eigentümer auszusortieren.",
+        "opts": [
+          {
+            "t": "Unter abgeschirmtem Zunderfunken Bodensiegel und Inschriften prüfen, um echte Eigentümerzeichen zu erkennen",
+            "stat": "int",
+            "ok": "Jedes erpresste Original wurde fehlerfrei erkannt und ordentlich auf der Türschwelle seines Besitzers abgelegt.",
+            "ko": "Geschickte Kopien lagen zwischen Originalen und trieben beim Auseinanderhalten kalten Schweiß über den Rücken."
+          },
+          {
+            "t": "Maße mit auswendig gelernten Verlustlisten abgleichen, ohne rechtmäßige Erbstücke anzurühren",
+            "stat": "biz",
+            "ok": "Nur ungemeldetes Raubgut verschwand vom Regal, sodass das Stadtgespräch den scharfen Blick bestaunte.",
+            "ko": "Da noch weiteres Diebesgut abseits der Liste auftauchte, musste die Beute in zwei Gängen getragen werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf18",
+      "m": "pact",
+      "title": "Bei {a} nach Gerüchten über Geheimtresore lauschen",
+      "ladder": [
+        "Bettelsängern am Feuer unter einer Brücke",
+        "einem Gassenhändler mit Morgentofu",
+        "einem Hausknecht am Wirtshaus-Herdfeuer",
+        "rastenden Rückenträgern am Fähranleger",
+        "einer Festtagsköchin aus einem Adelshaus",
+        "Bambushut-Hausierern von acht Provinz-Märkten",
+        "einem pensionierten Amtsläufer der Kreisämter",
+        "einer betagten Zitherspielerin hoher Bankette",
+        "ein Marktmakler für Schuldscheine der Kaufleute",
+        "ein Unterwelt-Informant, der alle Gerüchte über hohe Herren kennt"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "tf19",
+      "m": "scene",
+      "title": "Gewichtsgleiche Attrappen gegen {a} tauschen",
+      "ladder": [
+        "einen Kupfermünzsack unter dem Kopfkissen eines Geizhalses",
+        "ein in Seide gehülltes Bündel im Pfandhausregal",
+        "eine versiegelte Holzkiste mit Silberbarren im Schreibersaal",
+        "eine Paulownia-Schatulle mit Wildginseng eines gierigen Wirts",
+        "eine Truhe voller Bestechungs-Silbervasen beim Magistrat",
+        "eine Jadesiegel-Kassette auf dem Podest eines Großkaufmanns",
+        "einen Koffer mit Hufsilber eines korrupten Garnisonsoffiziers",
+        "einen seidenen Urkundenband im Studierzimmer eines Großen",
+        "ein Korallen-Schmuckkästchen in der Villa eines Ministers",
+        "eine neunfach versiegelte Goldtruhe des Veruntreuungs-Rädelsführers"
+      ],
+      "scene": {
+        "setup": "Würden strenge Wachen {a} plötzlich vermissen, schrillten sofort die Alarmglocken. Eine nach Aussehen und Gewicht täuschend echte Attrappe muss jede Routinekontrolle restlos hinters Licht führen.",
+        "opts": [
+          {
+            "t": "Ziegelscherben und Kiesel vorab in gleiche Seide wickeln und ein nachgemachtes Wachssiegel aufdrücken",
+            "stat": "cra",
+            "ok": "Die Wachen prüften nur die äußeren Siegel und schöpften keinerlei Verdacht, sodass die Hilfsaktion in aller Ruhe gelang.",
+            "ko": "Das Gewicht stimmte genau, doch ein leicht abweichendes Knotenende löste im Anwesen verfrüht Aufruhr aus."
+          },
+          {
+            "t": "Ein Spottgedicht über geheime Schmiergelder in die Attrappe legen, damit der Besitzer keine Anzeige wagt",
+            "stat": "spe",
+            "ok": "Aus Angst, seine eigene Korruption bloßzustellen, schwieg der Besitzer verbittert hinter verschlossenen Türen.",
+            "ko": "Die bissigen Verse reizten den Besitzer so sehr, dass er mehr Privatwachen anheuerte und künftige Patrouillen verschärfte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf20",
+      "m": "pact",
+      "title": "Lautlos durch {a} in Hinterhöfe schlüpfen",
+      "ladder": [
+        "einen schmalen Graben neben einem Kressebeet",
+        "eine Steinrinne unter einer Wassermühle",
+        "einen Regenabfluss unter einer Herrenhausmauer",
+        "einen lotosbewachsenen Teich im Hintergarten",
+        "eine eisengitterte Schleuse unter dem Stadtwall",
+        "einen verdeckten Kanal vom Kornspeicher-Fluss",
+        "eine Felsgrotte hinter einem Amtsgarten-Wasserfall",
+        "ein tiefes Becken unter einer Bogenbrücke im Herrenhausgarten",
+        "einen unterirdischen Wasserlauf mit Anschluss an den Cheonggyecheon",
+        "ein von dreifachen Gräben und Gittern umgebenes Geheimgewölbe"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "tf21",
+      "m": "scene",
+      "title": "Sichergestellte Korruptionsbeweise heimlich {a} übergeben",
+      "ladder": [
+        "einem für seine Unbestechlichkeit berühmten Dorflehrer",
+        "einem aufrechten Amtsvertreter auf Seiten des Volkes",
+        "einem neu ernannten, tadellosen jungen Kreisvogt",
+        "einem prinzipientreuen, unbestechlichen Hauptmann",
+        "einem zur Prüfung von Volksbeschwerden entsandten Inspektor",
+        "einem geheimen Königsinspektor in der Tracht eines Reisenden",
+        "einem offenen und furchtlosen Ermittler des Zensorats",
+        "einem mutigen Sungkyunkwan-Gelehrten, der eine Eingabe anführt",
+        "einem Oberzensor, der die Ausmerzung der Korruption schwor",
+        "einem unbestechlichen Ersten Staatsrat vor der Audienz"
+      ],
+      "scene": {
+        "setup": "Hart erkämpfte Beweise für Amtsmissbrauch bringen nur Gerechtigkeit, wenn man sie vertrauensvoll {a} anvertraut. Die eigene Identität muss verborgen bleiben, doch an der Echtheit jedes Rechnungsbuchs darf kein Zweifel bestehen.",
+        "opts": [
+          {
+            "t": "Das Geheimbuch im leeren Zimmer ordentlich mit einem Pflaumenblüten-Briefmesser an den Tisch-Stellschirm heften",
+            "stat": "tac",
+            "ok": "Nach sofortiger Prüfung des echten Buchs ritt der Beamte aus und bestrafte die korrupte Bande nach dem Gesetz.",
+            "ko": "Ein vorbeikommender Leibwächter im Hof zwang dazu, das Paket in einen Fensterspalt zu klemmen, sodass es erst abends entdeckt wurde."
+          },
+          {
+            "t": "Eine klare Übersicht beilegen, die veruntreute Summen auf jeder Seite exakt den Amtsiegeln zuordnet",
+            "stat": "int",
+            "ok": "Hieb- und stichfeste Zahlen ließen keine Ausflüchte zu, und unrechtmäßige Steuern gingen direkt an die Dörfler zurück.",
+            "ko": "Das Linkshänderschreiben zum Tarnen der Handschrift verkrampfte das Handgelenk noch vor Abschluss der Reinschrift."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf22",
+      "m": "pact",
+      "title": "Lautlose Landungen und Sprünge auf {a} üben",
+      "ladder": [
+        "einem tauglatten Baumstamm im Morgenwald",
+        "einem schwankenden Einbaumsteg über einem Bach",
+        "dichten Bambuszweigen hinter einem Hügeltempel",
+        "Hof-Holzpfählen mit Wasserschalen obendrauf",
+        "einem steilen Felshang beim Aufstieg mit Sandsäcken",
+        "einem mit Papierbögen bespannten Seil unter Scheunenbalken",
+        "einem windgepeitschten Felsvorsprung nahe dem Gipfel",
+        "zwanzig wackelig gestapelten Hohlziegeln als Treppe",
+        "einer gischtumnebelten Steilwand am Wasserfall",
+        "wolkenumspielten Kiefernwipfeln über einem tiefen Abgrund"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "tf23",
+      "m": "scene",
+      "title": "Nachahmer mit Pflaumenblüten-Zeichen fassen: {a}",
+      "ladder": [
+        "ein plumper Kleindieb an Marktständen",
+        "ein Herumtreiber mit schwarzem Kopftuch",
+        "ein Nachtschleicher mit kruden Kohleblüten",
+        "ein schamloser Einbrecher beim Reissack einer Witwe",
+        "ein dreiköpfiges Einbrecher-Trio von auswärts",
+        "eine Hehlerbande mit falscher Edelmut-Maske",
+        "maskierte Schläger, die Hafenhändler ausrauben",
+        "ein Intrigant mit fingiertem Einbruch für einen Gönner",
+        "eine Nachahmerbande, die Wohnviertel der Hauptstadt aufschreckt",
+        "verkleidete Amtsschläger, die einen Vorwand für Razzien schaffen"
+      ],
+      "scene": {
+        "setup": "Wer einfache Häuser plündert und einen ehrbaren Namen in den Schmutz zieht, wie {a}, darf nicht ungestraft bleiben. Die Betrüger unverletzt in eine clevere Falle zu locken und samt Diebesgut vor dem Tor der Wache abzulegen, stellt die Dinge richtig.",
+        "opts": [
+          {
+            "t": "Sie mit einer falschen Schatztruhe in eine Netzfalle locken und mit Geständnisschildern vor das Wachtor legen",
+            "stat": "tac",
+            "ok": "Die Morgenpatrouille fand die eingeschnürten Betrüger neben dem Diebesgut und reinigte unter Stadtgelächter das Pflaumenzeichen.",
+            "ko": "Lautes Flehen um Gnade im Netz machte es nötig, ihnen für einen stillen Abtransport sanft Tücher vor den Mund zu binden."
+          },
+          {
+            "t": "Im Gegenlicht des Mondes auf dem Dachfirst erscheinen und sie mit einer strengen Rüge in die Knie zwingen",
+            "stat": "cha",
+            "ok": "Ehrfürchtig vor der echten Nachtschwalbe ließen die Fälscher jeden gestohlenen Sack fallen und flehten um Vergebung.",
+            "ko": "Jedes Diebesbündel blieb zurück, doch ein panischer Täter rannte barfuß die Gasse hinunter davon."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf24",
+      "m": "pact",
+      "title": "Heimlich Riegel lösen und unschuldige Gefangene retten: {a}",
+      "ladder": [
+        "eine Scheune mit einem wegen Schulden eingesperrten Knecht",
+        "der Schuppen eines grausamen Verwalters mit einem Pächter",
+        "eine vom gefälschten Vertrag gefangene Dorfschöne",
+        "ein Bandenversteck mit einem entführten jungen Handwerker",
+        "eine Privatzelle eines Wucherers mit einem Hausierer",
+        "eine Villa, die einen Zeugen von Bestechung festhält",
+        "ein illegales Schiffslager voller eingesperrter Wanderer",
+        "ein Hinterzimmer eines korrupten Beamten mit einem Bittsteller",
+        "ein von Privatsoldaten bewachter Nebentrakt mit einem Kronzeugen",
+        "ein Übergabeposten für einen zu Unrecht beschuldigten Beamten"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "tf25",
+      "m": "scene",
+      "title": "Ehrenkodex, Rechtschaffenheit und leisen Schritt {a} vermitteln",
+      "ladder": [
+        "einem flinken Waisenjungen, der hungrige Geschwister versorgt",
+        "einem katzenhaften Seiltänzer-Lehrling",
+        "einem Schmiedelehrling, der Schlösser auf einen Blick durchschaut",
+        "einem jungen Marktboten, der kein Unrecht duldet",
+        "einem nachtsichtigen, lautlosen Bergkräutersammler",
+        "einem jungen Wanderer, der armen Kindern das Lesen lehrt",
+        "einem durch korrupte Schreiber ruinierten, doch ehrbaren Krieger",
+        "einem Erben fahrender Künstler, geübt in Tarnung und Rede",
+        "einem aufstrebenden Talent, empfohlen von Helden des Südens",
+        "einem Meisterschüler, würdig das Pflaumenzeichen fortzuführen"
+      ],
+      "scene": {
+        "setup": "In {a} glänzt großes Talent, bereit für den eisernen Schwur, Armen keinen Faden zu nehmen und niemandem zu schaden. Vor dem Weitergeben der Kunst des Schattenlaufs gilt es, zuerst das Herz und erst dann das Können zu prüfen.",
+        "opts": [
+          {
+            "t": "Einen verlorenen Silberbeutel neben einem hungrigen Alten am Weg auslegen und heimlich auf selbstlose Hilfe warten",
+            "stat": "cha",
+            "ok": "Zuerst ohne Zögern dem Alten zu helfen und den Besitzer des Beutels zu suchen, bewies wahren Charakter für die Geheimlehre.",
+            "ko": "Ein gutes Herz traf auf scharfen Verstand, der die gestellte Probe sofort durchschaute und aus der Deckung ein verlegenes Grinsen entlockte."
+          },
+          {
+            "t": "Atemkontrolle auf mondbeschienenen Dachfirsten und das Erspüren von Schlossfedern Schritt für Schritt lehren",
+            "stat": "cra",
+            "ok": "Wie trockenes Papier Tinte saugt, nahm der Schüler jedes Geheimnis auf und glitt bald lautlos als treuer Schatten hinterher.",
+            "ko": "Die Schrittkunst saß auf Anhieb, doch zu fester Druck auf den Schlossstiften verlangte nach weiteren geschnitzten Übungszylindern."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+  "job": "thief",
+  "name": "Ladrón nocturno",
+  "chapters": [
+    "Mensajero nocturno de los aleros",
+    "Merodeador novato de tapias y callejones",
+    "Golondrina ágil de los tejados del mercado",
+    "Caminante nocturno de tejas comarcales",
+    "Abrecandados de manos espectrales",
+    "Sombra que burla a las patrullas",
+    "Golondrina nocturna de arcas corruptas",
+    "Justiciero del ciruelo sureño",
+    "Iljimae bajo la luna de la capital",
+    "Gran ladrón caballeresco del reino"
+  ],
+  "templates": [
+    {
+      "id": "tf01",
+      "m": "scene",
+      "title": "Cruzar sin ruido tejas bajo la luna sobre {a}",
+      "ladder": [
+        "un ala baja de adobe para sirvientes",
+        "la sala trasera de un labrador rico",
+        "una larga galería de posada mercantil",
+        "un anexo de doble alero de un usurero",
+        "la vivienda de portal alto de un escribano",
+        "un ala interior de mansión de un capataz cruel",
+        "la residencia trasera de un magistrado corrupto",
+        "la triple puerta interior de un gran mercader",
+        "la gran sala de noventa y nueve tramos de un noble de Bukchon",
+        "un ala con pabellón junto al estanque de un magnate"
+      ],
+      "scene": {
+        "setup": "Cruzar en lo alto sobre {a} exige silencio absoluto para no despertar a los sirvientes de sueño ligero en el patio inferior. Evitar las tejas cóncavas sueltas y pisar solo los bordes firmes sobre vigas permite pasar como la brisa.",
+        "opts": [
+          {
+            "t": "Ajusta el peso de las puntas al vaivén de las ramas al viento y desliza cada paso leve como una pluma",
+            "stat": "tac",
+            "ok": "Ni una sola teja repiqueteó al deslizarse por el caballete principal para posarse bajo el alero elegido.",
+            "ko": "Las tejas convexas húmedas de rocío hicieron resbalar una bota, obligando a contener el aliento y agacharse rápido."
+          },
+          {
+            "t": "Salta con arrojo en el vacío de alero a alero y sujeta con limpieza la viga esquinera opuesta",
+            "stat": "str",
+            "ok": "Un impulso veloz como golondrina salvó el hueco de un salto, cruzando sobre los vigías con faroles.",
+            "ko": "El rebote pesado al caer hizo crujir una teja bajo el pie, forzando a pegarse inmóvil a las sombras."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf02",
+      "m": "pact",
+      "title": "Lanzar bocados para acallar ladridos cerca de {a}",
+      "ladder": [
+        "un perro amarillo dormido ante una puerta de ramaje",
+        "un perro manchado de orejas erguidas junto a un granero",
+        "un sabueso de caza atado en un patio trasero",
+        "un perro negro rondando la puerta de un almacén",
+        "un astuto perro Jindo vigilando un pozo",
+        "un mastín leonado rondando tras una puerta media",
+        "dos sabuesos guardianes sueltos en el jardín de una quinta",
+        "un fiero perro Pungsan bajo el muro de una mansión",
+        "unos perros de ataque adiestrados ante una cámara fuerte",
+        "unos perros de patrulla rotativos dentro de una gran finca"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "tf03",
+      "m": "scene",
+      "title": "Forzar al tacto los resortes internos de {a}",
+      "ladder": [
+        "un candado de hierro en un viejo arcón de madera",
+        "una cerradura cuadrada de barra en un almacén trasero",
+        "un candado de carpa en latón de cajón de empeños",
+        "un candado doble de cuco del desván del anexo",
+        "un candado tortuga triple de un cofre mercantil",
+        "una cerradura secreta de alpaca en una caja de estudio",
+        "un candado de cinco aros del sótano de un usurero",
+        "una cerradura trampa cabeza de dragón de cámara interna",
+        "una cerradura dentada de siete estrellas de bóveda",
+        "un candado laberinto de nueve pliegues de maestro forjador"
+      ],
+      "scene": {
+        "setup": "Agazapado sin aliento ante {a}, una bocallave torcida bloquea el botín interior. Guiado solo por un fino alambre de cobre y una púa de bambú, cada lámina elástica interna debe ceder en orden sin dejar ni un rasguño.",
+        "opts": [
+          {
+            "t": "Percibe sutiles cambios de tensión con dos púas de cobre y desliza la barra sin hacer un solo clic",
+            "stat": "cra",
+            "ok": "El pasador se soltó con limpieza sin dejar marca alguna, como abierto con su propia llave.",
+            "ko": "Un último resorte rígido dobló la punta de la púa y exigió un alambre de repuesto para liberarlo."
+          },
+          {
+            "t": "Lee primero el desgaste de la bocallave y la hondura de ranuras para contar las láminas antes de tantear",
+            "stat": "int",
+            "ok": "Esquivar las muescas falsas accionó de golpe el trinquete principal y retiró el pesado candado.",
+            "ko": "Confundir un borde oxidado con un perno trampa provocó sudor frío al tantear con extrema cautela."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf04",
+      "m": "pact",
+      "title": "Medir ecos de matracas y ocultarse en sombras junto a {a}",
+      "ladder": [
+        "un tronco de sauce tras un pozo al caer la tarde",
+        "unas tinajas vacías bajo aleros de un puesto de mercado",
+        "un espeso bambú en la esquina de un muro de piedra",
+        "un esquife volcado en la orilla del río",
+        "la copa de un viejo zelkova ante una escuela comarcal",
+        "una pila de tejas en un callejón de la calle de la Campana",
+        "una zanja de desagüe fuera de un muro provincial",
+        "una baranda del desván sobre tiendas de Unjongga",
+        "un estrecho paso de aire entre muros dobles de Bukchon",
+        "un ángulo muerto de antorchas en una avenida de la capital"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "tf05",
+      "m": "scene",
+      "title": "Sustraer pagarés falsificados de {a}",
+      "ladder": [
+        "una bolsa bajo la almohada de un prestamista diario",
+        "un mueble de alcoba de un terrateniente codicioso",
+        "un arcón de madera de un capataz abusivo",
+        "una caja secreta de contratos de un armador",
+        "un cofre de hierro de prestamista coludido con escribanos",
+        "un escritorio de un hacendado acaparador",
+        "una caja fuerte empotrada de un señor terrateniente del sur",
+        "una alacena de muro de un escribano que amaña grano",
+        "una cámara oculta de un jefe gremial monopolista",
+        "un archivo anexo de un magnate que controla la usura en ocho provincias"
+      ],
+      "scene": {
+        "setup": "Justo delante aguarda {a}, con pagarés de deuda inflados para arrebatar tierras a los plebeyos. Separar los recibos legítimos de las escrituras falsas devolverá el sustento robado a manos agraviadas.",
+        "opts": [
+          {
+            "t": "Alza el papel de morera a la luz lunar para detectar retoques de tinta oscura y huellas forzadas y borrosas",
+            "stat": "int",
+            "ok": "Apartar cada pagaré alterado salvó a veinte hogares de perder el techo sobre sus cabezas.",
+            "ko": "La caligrafía cursiva garabateada fatigó la vista al revisar hoja suelta por hoja suelta."
+          },
+          {
+            "t": "Desliza rollos en blanco de igual peso y grosor en el hueco vacío para retrasar el hallazgo",
+            "stat": "tac",
+            "ok": "Antes de que el dueño notara algo raro, los aldeanos agraviados presentaron a salvo su denuncia ante el magistrado.",
+            "ko": "Un nudo distinto en el cordel delató el cambio al alba y desató un alboroto temprano."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf06",
+      "m": "pact",
+      "title": "Incautar registros secretos de sobornos ocultos en {a}",
+      "ladder": [
+        "un estante alto y polvoriento en la casa noble local",
+        "un nicho secreto bajo el suelo caldeado de un bodeguero",
+        "un salón exterior de un capataz que sisaba grano",
+        "un desván de un magistrado comarcal sobornado",
+        "un arcón de telas de doble tributo de un escribano militar",
+        "una trastienda de taller provincial que robaba tributos",
+        "un nicho tras un biombo en la quinta de un ayudante",
+        "un estudio privado de un ministro que vendía cargos",
+        "una cámara secreta de impuestos de un escribano capitalino",
+        "una bóveda mayor con los sobornos de todo el reino"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "tf07",
+      "m": "scene",
+      "title": "Sacar del quicio hojas atrancadas de {a}",
+      "ladder": [
+        "un postigo gastado de cobertizo de paja",
+        "una ventana celosía simple de cuarto de sirvientes",
+        "una pesada puerta de celosía en un salón señorial",
+        "una puerta plegable doble en una trastienda de empeños",
+        "un postigo exterior de zelkova lacado de cámara de posada",
+        "un ventanal de fina celosía aceitada en un desván",
+        "unas puertas dobles con flejes de hierro del archivo comarcal",
+        "una corredera de seda con cascabeles de un tesoro mercantil",
+        "un postigo de ébano de cuatro hojas de galería nobiliaria",
+        "una puerta interior con contrapeso de tesoro secreto"
+      ],
+      "scene": {
+        "setup": "Detrás de {a}, con cierre de gancho por dentro, aguarda el botín buscado. Aprovechar la holgura del riel superior para alzar el marco y soltar la argolla interior de hierro sin un solo chirrido es la única entrada silenciosa.",
+        "opts": [
+          {
+            "t": "Humedece las esquinas de papel con pincel, desliza una fina tira de bambú y levanta el gancho",
+            "stat": "cra",
+            "ok": "Sin siquiera un susurro del papel, la argolla de hierro se soltó y abrió paso silencioso al interior.",
+            "ko": "La tela enrollada en el gancho interior hizo resbalar el bambú, exigiendo varios intentos cuidadosos."
+          },
+          {
+            "t": "Presiona todo el marco hacia lo hondo del riel superior con la yema de los dedos y sácalo del umbral",
+            "stat": "tac",
+            "ok": "Alzado sin un roce de madera, el panel quedó a un lado con limpieza y volvió a su sitio sin dejar rastro.",
+            "ko": "Una madera más densa de lo previsto tensó las muñecas y dejó escapar un golpe sordo al posarla."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf08",
+      "m": "pact",
+      "title": "Pintar a tinta una rama aromática de ciruelo sobre {a}",
+      "ladder": [
+        "la tapa de una tinaja de arroz vacía de un avaro",
+        "el mostrador de madera de un arrocero deshonesto",
+        "un pilar del salón de un capataz que exprime aparceros",
+        "un pliego sobre la mesa de un escribano ávido de sobornos",
+        "el biombo de seda en la alcoba de un usurero",
+        "el cojín de asiento de un magistrado extorsionador",
+        "el rollo colgante del salón de un magnate acaparador",
+        "la mesa de despacho de un comandante militar corrupto",
+        "el preciado gotero de porcelana blanca de un noble",
+        "el abanico plegable con pan de oro de un ministro codicioso"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "tf09",
+      "m": "scene",
+      "title": "Dejar grano y monedas recuperados en el umbral de {a}",
+      "ladder": [
+        "una choza en la ladera de chimenea fría",
+        "un hogar humilde de aparcero que cuida a su madre enferma",
+        "una cabaña de viuda con aleros vencidos por el monzón",
+        "un jacal de roza al que quitaron su olla de hierro por tributos",
+        "una casa de artesano sin blanca urgida de monedas para medicinas",
+        "diez familias hambrientas del barrio bajo que cavan raíces",
+        "un callejón pesquero del puerto arruinado por deudas",
+        "una aldea pobre del sur a punto de dispersarse por deudas de grano",
+        "unas chozas sin leña tras las murallas de la capital",
+        "unos hogares golpeados por la sequía y olvidados por el socorro oficial"
+      ],
+      "scene": {
+        "setup": "Recuperados los bienes mal habidos, las familias hambrientas de {a} necesitan una entrega discreta que puedan aceptar sin vergüenza. Cada saco debe quedar en el umbral antes del primer canto del gallo, sin pasos ni alardes.",
+        "opts": [
+          {
+            "t": "Reparte raciones iguales en sacos atados y avanza a favor del viento por tejados y muros para dejarlos rápido",
+            "stat": "tac",
+            "ok": "Al alba aparecieron sacos de arroz ante cada puerta, llenando la callejuela de sonrisas y gratitud al cielo.",
+            "ko": "Al doblar el último callejón casi te topas con una aguadora madrugadora y tuviste que agacharte tras un muro."
+          },
+          {
+            "t": "Inserta sobre cada fardo un verso jovial que llame al regalo bendición del cielo para calmar sospechas",
+            "stat": "cha",
+            "ok": "Las cálidas líneas disiparon el miedo a interrogatorios oficiales, dejando a las familias cocer arroz blanco en paz.",
+            "ko": "Un anciano iletrado confundió la nota con un talismán hasta que un escolar vecino leyó el verso en voz alta."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf10",
+      "m": "pact",
+      "title": "Borrando huellas por {a} para fundirse en la niebla",
+      "ladder": [
+        "un sendero de tierra húmedo de rocío en el huerto",
+        "el patio trasero de un santuario lleno de hojas",
+        "unas piedras arenosas para cruzar un arroyo",
+        "un muro de tejas cubierto de escarcha",
+        "un callejón embarrado tras el embarcadero",
+        "las sombras nevadas junto a la muralla del pueblo",
+        "la arboleda trasera provincial bajo acoso de antorchas",
+        "tejados intrincados sobre la calle de la Campana",
+        "los arcos oscuros del canal bajo puentes de Cheonggyecheon",
+        "los accesos exteriores bien acordonados de la capital"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "tf11",
+      "m": "scene",
+      "title": "Reconociendo de día planos y turnos de guardia disfrazado de {a}",
+      "ladder": [
+        "leñador serrano con armazón de carga para leña",
+        "hojalatero que repara cedazos y cucharones de bambú",
+        "buhonero que vende peines finos y polvos",
+        "techador que revisa goteras en las tejas del alero",
+        "carpintero que arregla la polea de un pozo",
+        "pescadero que entrega pescado para banquetes",
+        "jardinero que perfila rocas ornamentales",
+        "dependiente de papelería midiendo monturas de pergamino",
+        "geomántico que inspecciona terrenos propicios para casas",
+        "mercader que exhibe raras curiosidades del sur"
+      ],
+      "scene": {
+        "setup": "Un golpe nocturno limpio empieza a plena luz del día, colándose disfrazado de {a} para grabar en la mente los almacenes y relevos de guardia. Un trato afable que no despierte sospechas marca toda la diferencia.",
+        "opts": [
+          {
+            "t": "Gánate a los sirvientes con habla campechana y bromas para que se quejen sin filtro de las rondas nocturnas",
+            "stat": "spe",
+            "ok": "Las lenguas sueltas revelaron cuándo se escabullen los guardias a beber vino de arroz y dónde cuelgan las llaves de repuesto.",
+            "ko": "Seguir la animada charla en la portería solo dejó margen para ojear de lejos el jardín trasero."
+          },
+          {
+            "t": "Cuenta en silencio los pasos del patio y la distancia entre pilares para trazar un mapa tridimensional mental",
+            "stat": "int",
+            "ok": "Ángulos muertos del muro y respiraderos de la bodega encajaron con precisión, revelando una ruta nocturna infalible.",
+            "ko": "Un mayordomo perspicaz rondaba cerca, obligando a deducir el patio interior solo por la altura de los tejados."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf12",
+      "m": "pact",
+      "title": "Enganchando garfios envueltos en tela a {a} para trepar rápido",
+      "ladder": [
+        "un risco trasero cubierto por ramas centenarias",
+        "las tejas de esquina de un muro señorial de piedra",
+        "la alta cumbre del hastial de un almacén",
+        "la punta del alero de un pabellón junto al estanque",
+        "la barandilla de madera de una villa en el acantilado",
+        "las murallas de piedra con musgo tras una villa",
+        "la viga cumbrera de una torre de tres pisos",
+        "el desván secreto del tesoro de un magnate con foso",
+        "la vertiginosa baranda de una atalaya en jardín noble",
+        "el pabellón más alto de la capital, que roza las nubes"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "tf13",
+      "m": "scene",
+      "title": "Sorteando cuerdas con cascabeles y suelos crujientes en {a}",
+      "ladder": [
+        "el umbral bajo la bóveda trasera de una casa de empeños",
+        "un pasillo tras el biombo de un salón opulento",
+        "lo alto de la escalera al sótano de un usurero",
+        "los marcos de celosía de una cámara de plata en posada",
+        "la trampilla del desván de un escribano corrupto",
+        "las puertas dobles de un tesoro residencial interior",
+        "pasajes de piedra hacia la bóveda de un contrabandista",
+        "las vigas del techo sobre un depósito mercantil",
+        "galerías sinuosas del archivo secreto de un noble",
+        "una cámara mecánica de ocho trigramas obra de un excéntrico"
+      ],
+      "scene": {
+        "setup": "Para ahuyentar intrusos nocturnos, tensos hilos de seda, campanillas de cobre y tablas trampa cubren {a} a cada paso. Rozar una sola hebra alertará a toda la hacienda si no se desactivan en silencio.",
+        "opts": [
+          {
+            "t": "Tantea los hilos trampa de seda con el dorso de la mano y rellena con algodón crudo cada badajo de campana",
+            "stat": "cra",
+            "ok": "Doce líneas de alarma enredadas se apartaron sin sonar y volvieron a su sitio con pulcritud al salir.",
+            "ko": "Descubrir tarde un hilo alto del techo obligó a arquear la espalda y quedar inmóvil a mitad de paso."
+          },
+          {
+            "t": "Sopla una pizca de polen de pino hacia los rayos de luna para delatar hilos tensos y tablas trampa sin polvo",
+            "stat": "int",
+            "ok": "El polen flotante iluminó cada cuerda invisible y tabla crujiente, guiando un paso tan grácil como una danza.",
+            "ko": "Una ráfaga repentina devolvió el polen hacia la nariz y exigió taparse las fosas para ahogar un estornudo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf14",
+      "m": "pact",
+      "title": "Ajustando equipo nocturno como {a} para fundirse con la oscuridad",
+      "ladder": [
+        "un antifaz de algodón teñido de hollín",
+        "sandalias de cáñamo silenciosas acolchadas con algodón",
+        "ganzúas de cobre ennegrecidas con tinta para apagar reflejos",
+        "brazaletes ajustados de cuero para los antebrazos",
+        "una escala silenciosa de cuerda de cáñamo anudada",
+        "un tubo de bambú cargado con polvo fumígeno de pino",
+        "calcetines antideslizantes para tejas húmedas de rocío",
+        "una tela resistente de seda para planear entre tejados",
+        "un tubo de junco para respirar con envoltura aceitada",
+        "atuendo de sigilo en seda fina negro azabache"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "tf15",
+      "m": "scene",
+      "title": "Burlando el bloqueo de {a} en ambos extremos del callejón",
+      "ladder": [
+        "tres jóvenes aldeanos en ronda nocturna",
+        "alguaciles comarcales en guardia contra incendios",
+        "un pelotón de patrulla que vigila un postigo",
+        "sirvientes de la mansión soltados como jauría",
+        "veloces exploradores de guarnición enviados al lugar",
+        "una unidad provincial de captura con sabuesos",
+        "alguaciles de élite que rastrean por los tejados",
+        "escuadras conjuntas cerrando el cruce de la Campana",
+        "una unidad especial capitalina armada con redes y sogas",
+        "un triple cordón al mando de célebres sargentos del reino"
+      ],
+      "scene": {
+        "setup": "Filas con antorchas de {a} se cierran por delante y por detrás haciendo sonar silbatos y matracas. Desviar todas las miradas hacia una pista falsa romperá el cerco limpiamente sin intercambiar un solo golpe.",
+        "opts": [
+          {
+            "t": "Lanza un fardo de paja envuelto en negro sobre el muro opuesto como sombra señuelo y escóndete bajo el alero",
+            "stat": "tac",
+            "ok": "Los perseguidores cargaron tras la sombra rodante y dejaron el callejón trasero libre para salir sin prisas.",
+            "ko": "Un alguacil rezagado se quedó abajo mirando alrededor, poniendo a prueba tus brazos colgado de una viga."
+          },
+          {
+            "t": "Imita desde la oscuridad la voz ronca del jefe de patrulla y grita que la presa huyó hacia el muelle",
+            "stat": "spe",
+            "ok": "Engañada por la imitación exacta, la columna viró hacia el río mientras el muro lejano quedaba sin guardia.",
+            "ko": "El verdadero capitán respondió a gritos desde el callejón contiguo, forzando un salto inmediato a las tejas altas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf16",
+      "m": "pact",
+      "title": "Abriendo reservas acaparadas en {a} para inundar el mercado",
+      "ladder": [
+        "una choza costera cerrada que dispara el precio de la sal",
+        "un maderero al pie del monte que acapara leña invernal",
+        "un granero sellado para lucrar en la escasez primaveral",
+        "un sótano de callejón que oculta aceite de lámpara",
+        "un almacén monopolista que acapara rollos de algodón",
+        "una bóveda de hierbas secas que finge escasez",
+        "el depósito de un magnate que encarece el papel",
+        "un muelle privado ribereño que retiene barcazas de arroz",
+        "un depósito secreto en la capital con carbón y sal",
+        "la sede de un cártel que manipula los mercados de grano del sur"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "tf17",
+      "m": "scene",
+      "title": "Tasando tesoros de bóveda para recuperar solo piezas robadas como {a}",
+      "ladder": [
+        "un par de anillos nupciales de plata",
+        "el tintero ancestral de un linaje erudito rural",
+        "el cuchillo de carey vitalicio de un maestro tallador",
+        "el pergamino de flores de ciruelo de una casa venida a menos",
+        "un incensario de bronce sustraído de una ermita serrana",
+        "un aguamanil de celadón verde jade de un alfarero",
+        "tomos xilográficos de una antología de academia local",
+        "la cítara de paulonia heredada de un clan de cantores",
+        "un sello real de jade arrebatado a una familia leal",
+        "un relicario de bronce dorado sacado de un templo"
+      ],
+      "scene": {
+        "setup": "Los estantes sombríos mezclan reliquias familiares legítimas con fardos extorsionados que contienen {a}. El honor exige dejar intactos los bienes honrados y escoger solo los tesoros robados para devolverlos a sus verdaderos dueños.",
+        "opts": [
+          {
+            "t": "Revisa sellos en la base y lemas grabados bajo una chispa cubierta para confirmar las marcas de los dueños",
+            "stat": "int",
+            "ok": "Cada original extorsionado se distinguió sin error y regresó con orden al umbral del salón de su dueño.",
+            "ko": "Astutas copias estaban mezcladas junto a originales, provocando sudor frío en la espalda al distinguirlas."
+          },
+          {
+            "t": "Compara medidas con listas de pérdidas memorizadas sin poner un dedo sobre las reliquias legítimas",
+            "stat": "biz",
+            "ok": "Solo el botín indenunciable desapareció de los estantes, asombrando al pueblo por tan certero ojo.",
+            "ko": "Detectar otras piezas robadas fuera de la lista obligó a dividir la carga en dos viajes cautelosos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf18",
+      "m": "pact",
+      "title": "Reuniendo rumores de bóvedas secretas al oír junto a {a}",
+      "ladder": [
+        "unos cantores mendicantes calentándose bajo un puente",
+        "un vendedor ambulante de tofu al amanecer",
+        "un mozo interno avivando el fogón de la taberna",
+        "unos cargadores descansando en el embarcadero",
+        "una cocinera de banquetes de casa señorial",
+        "unos buhoneros de sombrero de bambú de ruta por mercados",
+        "un alguacil retirado que sirvió a magistrados locales",
+        "una anciana tañedora de cítara en banquetes",
+        "un corredor de mercado que negocia pagarés mercantiles",
+        "un jefe de rumores del hampa que vigila a nobles de la capital"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "tf19",
+      "m": "scene",
+      "title": "Cambiar {a} por señuelos de peso exacto",
+      "ladder": [
+        "un saco de monedas de cobre bajo la almohada de un avaro",
+        "un fardo envuelto en seda sobre un estante de empeños",
+        "una caja de madera sellada con plata en la sala de un escribano",
+        "un estuche de paulonia con ginseng silvestre de un posadero ruin",
+        "un arcón con jarrones de plata de soborno en casa del magistrado",
+        "un cofre de sello de jade sobre el pedestal de un magnate",
+        "un baúl de plata en lingotes de un oficial corrupto del cuartel",
+        "un álbum de escrituras en seda del estudio de un gran noble",
+        "un joyero de coral en la villa de un ministro",
+        "un cofre de oro con nueve sellos del cabecilla de desfalcos"
+      ],
+      "scene": {
+        "setup": "Un hueco dejado por {a} bajo estrecha guardia haría sonar las alarmas de inmediato. Dejar un señuelo idéntico en aspecto y peso debe burlar por completo las rondas de control.",
+        "opts": [
+          {
+            "t": "Envuelve de antemano tejas rotas y guijarros en seda idéntica y estampa un sello de lacre duplicado",
+            "stat": "cra",
+            "ok": "Los guardias que solo revisaban los sellos exteriores no sospecharon nada, permitiendo concluir el auxilio con calma.",
+            "ko": "El peso exacto resistió la prueba, aunque un cabo distinto en el nudo desató un alboroto temprano en la mansión."
+          },
+          {
+            "t": "Esconde un poema satírico sobre sus sobornos dentro de la caja señuelo para que el dueño no se atreva a denunciarlo",
+            "stat": "spe",
+            "ok": "Aterrado por exponer su propia corrupción, el dueño tragó amargo silencio a puerta cerrada.",
+            "ko": "Los versos mordaces enfurecieron al dueño, que contrató más guardias privados y endureció futuras rondas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf20",
+      "m": "pact",
+      "title": "Colarse en silencio hacia los patios traseros por {a}",
+      "ladder": [
+        "una zanja estrecha junto a un cultivo de berros",
+        "un canal de piedra bajo un molino de agua",
+        "una alcantarilla pluvial bajo el muro de una mansión",
+        "un estanque trasero cubierto de lotos",
+        "una compuerta enrejada bajo la muralla del pueblo",
+        "un conducto oculto alimentado por aguas del granero fluvial",
+        "una gruta rocosa tras la cascada de un jardín provincial",
+        "una poza honda bajo el puente arqueado de una gran mansión",
+        "un canal subterráneo unido a un ramal del Cheonggyecheon",
+        "una bóveda secreta rodeada de triple foso y rejas de agua"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "tf21",
+      "m": "scene",
+      "title": "Entregar en secreto pruebas de corrupción a {a}",
+      "ladder": [
+        "un maestro rural famoso por su férrea integridad",
+        "un regidor local íntegro que defiende al pueblo",
+        "un joven magistrado honesto recién nombrado",
+        "un sargento de ronda íntegro e inmune a sobornos",
+        "un inspector provincial enviado a recoger quejas del pueblo",
+        "un enviado real secreto alojado en posada como viajero",
+        "un investigador franco del censorado",
+        "un erudito audaz de Sungkyunkwan al frente de un memorial",
+        "un censor jefe resuelto a erradicar la corrupción",
+        "un primer ministro incorruptible antes de ver al rey"
+      ],
+      "scene": {
+        "setup": "Las pruebas de sobornos logradas con esfuerzo traerán justicia solo en manos fiables como las de {a}. La identidad debe permanecer oculta, sin dejar duda de que cada registro es auténtico.",
+        "opts": [
+          {
+            "t": "Clava con pulcritud el libro secreto al biombo del escritorio con un abrecartas de flor de ciruelo mientras la sala está vacía",
+            "stat": "tac",
+            "ok": "Tras verificar el registro auténtico al instante, el funcionario salió y castigó a la red corrupta según la ley.",
+            "ko": "El paso de un escolta por el patio obligó a encajar el paquete en una rendija de la ventana, retrasando el hallazgo hasta el ocaso."
+          },
+          {
+            "t": "Adjunta una hoja resumen clara que coteje los totales desfalcados con los sellos oficiales de cada página",
+            "stat": "int",
+            "ok": "Las cifras irrefutables no dejaron escapatoria a excusas y devolvieron a los aldeanos los impuestos cobrados ilegalmente.",
+            "ko": "Escribir con la izquierda para ocultar el trazo acalambró la muñeca antes de terminar el pulcro resumen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf22",
+      "m": "pact",
+      "title": "Pulir saltos y caídas silenciosas sobre {a}",
+      "ladder": [
+        "un tronco húmedo de rocío en un bosque al alba",
+        "un estrecho puente colgante de un tronco sobre un arroyo",
+        "espesas ramas de bambú tras un templo serrano",
+        "estacas de madera del patio con cuencos de agua encima",
+        "una ladera rocosa empinada escalada con lastre de arena",
+        "una maroma con hojas de papel bajo las vigas del granero",
+        "un saliente rocoso azotado por el viento junto a la cima",
+        "veinte tejas huecas apiladas en peldaños inestables",
+        "un muro vertical de roca bañado por bruma de cascada",
+        "copas de pino entre nubes sobre un abismo alpino"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "tf23",
+      "m": "scene",
+      "title": "Atrapar a {a} por usurpar la marca del ciruelo",
+      "ladder": [
+        "un ratero torpe que registra puestos del mercado",
+        "un vago del barrio con pañuelo negro",
+        "un merodeador nocturno que traza toscas flores al carbón",
+        "un ladrón descarado tras el saco de arroz de una viuda",
+        "un trío forastero dedicado a robar casas",
+        "una banda de botín que finge aires justicieros",
+        "unos matones enmascarados que atracan a mercaderes del puerto",
+        "un intrigante que finge un asalto para un patrón rico",
+        "una banda imitadora que alarma barrios de la capital",
+        "unos matones oficiales disfrazados que inventan redadas"
+      ],
+      "scene": {
+        "setup": "Manchando un nombre justo al saquear hogares humildes, hay que frenar sin demora a {a}. Atrapar ilesos a los impostores en una trampa ingeniosa y dejarlos con el botín ante el cuartel de ronda aclarará la verdad.",
+        "opts": [
+          {
+            "t": "Atráelos con un cofre falso a una red trampa y cuélgales carteles de confesión ante la puerta del cuartel",
+            "stat": "tac",
+            "ok": "La ronda del alba halló a los farsantes enredados junto al botín, limpiando la marca del ciruelo entre risas del pueblo.",
+            "ko": "Sus gritos de clemencia en la red obligaron a amordazarlos con paños suaves para entregarlos en silencio."
+          },
+          {
+            "t": "Aparece a contraluz de la luna sobre el tejado y ponlos de rodillas con una sola reprimenda severa",
+            "stat": "cha",
+            "ok": "Sobrecogidos por la presencia de la auténtica golondrina nocturna, soltaron todo lo robado y pidieron perdón.",
+            "ko": "Todos los fardos robados quedaron atrás, aunque un culpable aterrado huyó descalzo callejón abajo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tf24",
+      "m": "pact",
+      "title": "Soltar cerrojos y rescatar en secreto a cautivos injustos: {a}",
+      "ladder": [
+        "un granero donde encierran a un joven peón por deudas",
+        "el cobertizo de un capataz cruel que retiene a un aparcero",
+        "una joven campesina atrapada por un contrato falso",
+        "la guarida de una banda que retiene a un joven artesano",
+        "la celda privada de un usurero con un buhonero preso",
+        "una villa donde confinan a un escribano testigo de sobornos",
+        "un almacén naval ilegal que encierra a errantes",
+        "la trastienda de un funcionario corrupto con un letrado preso",
+        "un pabellón con tropa privada que custodia a un testigo clave",
+        "un puesto de traslado con un funcionario íntegro incriminado"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "tf25",
+      "m": "scene",
+      "title": "Elegir a {a} de corazón recto para legar código y sigilo",
+      "ladder": [
+        "un huérfano ágil que cuida de sus hermanos hambrientos",
+        "un aprendiz de equilibrista con pasos felinos",
+        "un aprendiz de herrero que entiende cerraduras a simple vista",
+        "un joven recadero del mercado que no tolera la injusticia",
+        "un recolector serrano de vista nocturna y paso mudo",
+        "un joven errante que enseña letras a niños pobres",
+        "un guerrero arruinado por escribanos corruptos pero firme en honor",
+        "un heredero de artista ambulante hábil en disfraz y labia",
+        "un joven talento elogiado por valientes del sur",
+        "un discípulo ejemplar digno de portar el emblema del ciruelo"
+      ],
+      "scene": {
+        "setup": "Un talento prometedor brilla en {a}, dispuesto a guardar el voto férreo de no tocar ni un hilo del pobre ni dañar a nadie. Probar el corazón antes que la destreza es lo primero al legar el arte de andar entre sombras nocturnas.",
+        "opts": [
+          {
+            "t": "Finge una bolsa de plata caída junto a un anciano hambriento en el camino y observa en secreto si ayuda sin interés",
+            "stat": "cha",
+            "ok": "Auxiliar primero al anciano sin dudar y buscar al dueño de la bolsa probó un temple digno del saber secreto.",
+            "ko": "Un buen corazón se unió a un ingenio agudo que notó la prueba al instante, arrancando una sonrisa tímida desde el escondite."
+          },
+          {
+            "t": "Enseña paso a paso el control de la respiración sobre caballetes bajo la luna y el tacto de resortes con la yema",
+            "stat": "cra",
+            "ok": "Absorbiendo cada secreto como papel seco la tinta, el discípulo pronto se deslizó detrás en silencio como sombra fiel.",
+            "ko": "Los pasos fluyeron con soltura, aunque demasiada presión en los pernos exigió tallar cilindros extra de práctica."
+          }
+        ]
+      }
+    }
+  ]
+}

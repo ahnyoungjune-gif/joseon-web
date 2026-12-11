@@ -1,0 +1,59 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>장비 1벌 미리보기 v11</title>
+<style>
+html,body{margin:0;height:100%;background:#1c1a17;color:#eadfc8;font:14px "Malgun Gothic",sans-serif;overflow:hidden}
+#c{position:absolute;left:0;top:0;width:calc(100% - 300px);height:100%}
+#win{position:absolute;right:0;top:0;width:300px;height:100%;background:#2a251e;border-left:2px solid #6b5636;padding:10px;box-sizing:border-box}
+.row{display:flex;gap:6px;margin:8px 0}button{flex:1;padding:8px;background:#3b3022;color:#eadfc8;border:1px solid #6b5636;border-radius:4px;cursor:pointer}button.act{background:#7a4b1d;color:#fff}
+#st{font-size:12px;color:#b9a98a;line-height:1.5}</style></head><body>
+<canvas id="c"></canvas>
+<div id="win"><b>장비 1벌 (그림봇)</b>
+<div class="row"><button data-p="stand">서기</button><button data-p="walk">걷기</button><button data-p="attack">공격</button></div>
+<div id="tg"></div><div class="row"><button id="all">전부 켬/끔</button></div><div id="st">로딩…</div></div>
+<script src="lib/three.min.js"></script><script src="lib/GLTFLoader.js"></script><script src="lib/meshopt_decoder.js"></script>
+<script>
+const cv=document.getElementById('c'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true});R.setPixelRatio(1);R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=0.85;
+const S=new THREE.Scene();S.background=new THREE.Color(0x56595c);S.add(new THREE.HemisphereLight(0xffffff,0x4a4a55,0.55));const dl=new THREE.DirectionalLight(0xfff2e0,0.9);dl.position.set(2,4,3);S.add(dl);
+const Q_=new URLSearchParams(location.search);
+(function(){const e=new THREE.Scene();const room=new THREE.Mesh(new THREE.BoxGeometry(10,6,10),new THREE.MeshBasicMaterial({color:0x40444a,side:THREE.BackSide}));room.position.y=2.5;e.add(room);
+ const panel=(w,h,x,y,z,ry,c)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({color:c,side:THREE.DoubleSide}));m.position.set(x,y,z);m.rotation.y=ry;e.add(m)};
+ panel(5,2.5,0,5.2,0,0,0xffffff);
+ panel(2.5,3,-4.5,2.5,0,Math.PI/2,0xfff0dd);panel(2.5,3,4.5,2.5,0,-Math.PI/2,0xdde8ff);panel(4,2,0,2.5,-4.5,0,0xeeeeee);
+ const ceil=new THREE.Mesh(new THREE.PlaneGeometry(4,4),new THREE.MeshBasicMaterial({color:0xffffff,side:THREE.DoubleSide}));ceil.rotation.x=Math.PI/2;ceil.position.y=5.4;e.add(ceil);
+ try{const pm=new THREE.PMREMGenerator(R);S.environment=pm.fromScene(e,0.04).texture;window.ENV_OK=true}catch(err){console.warn('env fail',err)}})();
+const cam=new THREE.PerspectiveCamera(35,1,0.1,50);let az=0.0,el=0.1,dist=3.4,ty=0.95;
+function fit(){const w=cv.clientWidth,h=cv.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}addEventListener('resize',fit);fit();
+const L=new THREE.GLTFLoader();L.setMeshoptDecoder(MeshoptDecoder);const load=u=>new Promise((ok,ng)=>L.load(u,ok,undefined,ng));
+const SET=[['armor_dujeong','두정갑'],['helm_iron','철투구'],['boots_mokhwa','목화'],['glove_leather','가죽토시'],['wpn_hwando','환도']];
+const parts={},boneBy={},on={};let main,mixer,actions={},bodyMesh,pose='stand',curAct=null;
+function fixMat(mt){if(mt.map){mt.map.encoding=THREE.sRGBEncoding}if(mt.metalness>0.3){mt.metalness=Math.min(mt.metalness,0.45);mt.roughness=Math.max(mt.roughness,0.45)}mt.side=THREE.DoubleSide;if(/^Helm_/.test(mt.name)){mt.side=mt.name==='Helm_NavyFlaps'?THREE.DoubleSide:THREE.FrontSide;mt.envMapIntensity=parseFloat(Q_.get('env')||'0.45');if(Q_.get('nonormal')!=='0'&&mt.name!=='Helm_NavyFlaps'){mt.normalMap=null}}if(mt.name==='Helm_NavyFlaps'){mt.roughness=0.9;mt.metalness=0;mt.envMapIntensity=0.1;mt.normalMap=null;mt.roughnessMap=null;mt.metalnessMap=null;const n=parseFloat(new URLSearchParams(location.search).get('navy')||'1');mt.color.setRGB(n,n,n)}mt.needsUpdate=true}
+function bindPart(g){const out=[];g.scene.traverse(o=>{if(o.isSkinnedMesh)out.push(o)});const res=[];
+ for(const m of out){const bs=m.skeleton.bones.map(b=>boneBy[b.name]);if(bs.some(b=>!b)){console.warn('missing bones',m.skeleton.bones.map(b=>b.name));continue}
+  const sk=new THREE.Skeleton(bs,m.skeleton.boneInverses);m.parent&&m.parent.remove(m);m.position.copy(bodyMesh.position);m.quaternion.copy(bodyMesh.quaternion);m.scale.copy(bodyMesh.scale);m.updateMatrix();
+  [].concat(m.material).forEach(fixMat);bodyMesh.parent.add(m);m.bind(sk,bodyMesh.bindMatrix);m.frustumCulled=false;m.visible=false;res.push(m)}return res}
+const BODYSUB={body_torso_arms:'armor_dujeong',body_legs_feet:'boots_mokhwa'};const subs={};
+const EXTRA=['wpn_hwando_scabbard','wpn_hwando_blade'];
+function show(){Object.keys(subs).forEach(n=>{subs[n].visible=!on[BODYSUB[n]]||(n==='body_torso_arms'&&Q_.get('torso')==='show')});SET.forEach(([k])=>(parts[k]||[]).forEach(m=>m.visible=!!on[k]&&!(k==='wpn_hwando'&&pose==='attack')));
+ EXTRA.forEach(k=>(parts[k]||[]).forEach(m=>m.visible=!!on.wpn_hwando&&pose==='attack'))}
+function playPose(){Object.values(actions).forEach(a=>a.stop());curAct=pose==='stand'?actions['Idle']:pose==='walk'?actions['Walk']:actions['Attack'];if(curAct)curAct.reset().play()}
+function set(k,p){if(k!==undefined)on[k]=!on[k];if(p){pose=p;playPose()}show();
+ document.querySelectorAll('[data-p]').forEach(b=>b.classList.toggle('act',b.dataset.p===pose));document.querySelectorAll('[data-k]').forEach(b=>b.classList.toggle('act',!!on[b.dataset.k]));
+ document.getElementById('st').textContent='자세:'+pose+' / 켠 부품:'+SET.filter(([k])=>on[k]).map(x=>x[1]).join(',')}
+let fpsN=0,fpsT=0,fps=0;const clk=new THREE.Clock();let freeze=null;
+function frame(){const d=clk.getDelta();if(freeze===null){if(mixer)mixer.update(d)}else{if(curAct)curAct.time=freeze;mixer.update(0)}
+ main&&main.updateMatrixWorld(true);
+ cam.position.set(Math.sin(az)*Math.cos(el)*dist,ty+Math.sin(el)*dist,Math.cos(az)*Math.cos(el)*dist);cam.lookAt(0,ty,0);R.render(S,cam);
+ fpsN++;fpsT+=d;if(fpsT>=1){fps=fpsN/fpsT;fpsN=0;fpsT=0}}
+(function loop(){requestAnimationFrame(loop);if(main)frame()})();
+const tg=document.getElementById('tg');SET.forEach(([k,n])=>{const b=document.createElement('button');b.dataset.k=k;b.textContent=n;b.style.margin='3px 0';b.style.width='100%';b.onclick=()=>set(k);tg.appendChild(b)});
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>set(undefined,b.dataset.p));
+document.getElementById('all').onclick=()=>{const v=!SET.every(([k])=>on[k]);SET.forEach(([k])=>on[k]=v);set()};
+let drag=null;cv.onmousedown=e=>drag=[e.clientX,e.clientY];addEventListener('mouseup',()=>drag=null);addEventListener('mousemove',e=>{if(drag){az-=(e.clientX-drag[0])*0.01;drag=[e.clientX,e.clientY]}});cv.onwheel=e=>{dist=Math.min(8,Math.max(1.5,dist+e.deltaY*0.002))};
+(async()=>{const g=await load('gear3d_glb/set1210v11/body_modular.glb?v='+Date.now());main=g.scene;S.add(main);main.traverse(o=>{if(o.isSkinnedMesh&&!bodyMesh)bodyMesh=o;if(o.isSkinnedMesh&&BODYSUB[o.name])subs[o.name]=o;if(o.isBone)boneBy[o.name]=o});
+ bodyMesh.skeleton.bones.forEach(b=>boneBy[b.name]=b);bodyMesh.frustumCulled=false;mixer=new THREE.AnimationMixer(main);g.animations.forEach(a=>actions[a.name]=mixer.clipAction(a));
+ const HD=parseFloat(new URLSearchParams(location.search).get('hd')||'0');   // 투구 내림(m, 코드 정렬값)
+ for(const [k] of SET){parts[k]=bindPart(await load('gear3d_glb/set1210v11/'+k+(k==='armor_dujeong'&&new URLSearchParams(location.search).get('fix')?'_fix':'')+'.glb?v='+Date.now()));on[k]=true;if(k==='helm_iron')parts[k].forEach(m=>{m.geometry.translate(0,-HD,0)})}
+ for(const k of EXTRA)parts[k]=bindPart(await load('gear3d_glb/set1210v11/'+k+'.glb?v='+Date.now()));
+ set(undefined,'stand');
+ window.T={snap:()=>{frame();return cv.toDataURL('image/png')},set,freeze:t=>{freeze=t},fps:()=>fps,dur:n=>actions[n]&&actions[n].getClip().duration,all:()=>{SET.forEach(([k])=>on[k]=true);set()},ready:true};
+})().catch(e=>{document.getElementById('st').textContent='오류: '+e;console.error(e)});
+</script></body></html>

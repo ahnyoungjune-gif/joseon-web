@@ -1,0 +1,808 @@
+{
+  "job": "sailor",
+  "name": "Marinheiro",
+  "chapters": [
+    "Ajudante do Cais da Balsa",
+    "Remador Aprendiz das Corredeiras",
+    "Redeiro de Barco Costeiro",
+    "Barqueiro de Carga do Porto",
+    "Marujo de Convés de Mercante",
+    "Remador de Elite da Frota de Tributo",
+    "Remador Veterano da Armada Naval",
+    "Mestre Veleiro de Alto-Mar",
+    "Barqueiro de Vanguarda da Missão Real",
+    "Marujo Lendário das Oito Províncias"
+  ],
+  "templates": [
+    {
+      "id": "sa01",
+      "m": "scene",
+      "title": "Cadência firme dos remos contra a correnteza: {a}",
+      "ladder": [
+        "travessia de riacho cheio pelas chuvas de primavera",
+        "curva de rio com correnteza veloz",
+        "corredeira rasa de cascalho batido",
+        "boca de estuário na subida da maré",
+        "canal de redemoinhos entre ilhotas",
+        "estreito rochoso coberto de espuma branca",
+        "canal de maré do Mar Ocidental sob vento contrário",
+        "passagem de Uldolmok de correntes violentas",
+        "mar aberto sob ondas gigantescas",
+        "águas tempestuosas ao largo de Heuksan"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: ao cortar o meio das águas, qualquer falha no compasso com os remadores vizinhos joga o casco de lado na correnteza. Puxar só na força bruta sem ritmo enrosca e quebra as pás dos remos.",
+        "opts": [
+          {
+            "t": "Jogar o peso da cintura e dos ombros a cada grito de comando, cravando o remo fundo para puxar firme",
+            "stat": "str",
+            "ok": "As remadas pesadas rasgaram a água com firmeza e fizeram o casco deslizar reto sem balançar.",
+            "ko": "O excesso de força travou os ombros cedo demais, estourando bolhas nas palmas e tirando o fôlego."
+          },
+          {
+            "t": "Ler o movimento das costas do colega à frente e acertar ao milímetro o intervalo de puxar e empurrar",
+            "stat": "tac",
+            "ok": "Dezenas de remos bateram na água como um só corpo, abrindo passagem limpa pela corrente brava.",
+            "ko": "Um atraso de meio compasso fez o cabo bater de leve na haste do remador de trás."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa02",
+      "m": "voyage",
+      "title": "Travessia a remo pelas águas: {a}",
+      "ladder": [
+        "boca enevoada de braço secundário de rio",
+        "margem de três rios frequentada por mascates",
+        "baixo curso do rio grande apinhado de feirantes",
+        "ampla baía lodosa de coleta de mariscos",
+        "porto de delta coberto de juncos",
+        "enseada interna do Mar Ocidental cheia de barcas de sal",
+        "rota entre ilhas do arquipélago meridional",
+        "estreito veloz de Gapgot em Ganghwa",
+        "canal marítimo entre grandes ilhas do Mar do Sul",
+        "mar largo rumo a Jeju sob forte vento marinho"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "sa03",
+      "m": "scene",
+      "title": "Recolhimento rápido de vela atingida por rajada: {a}",
+      "ladder": [
+        "vela simples de algodão de pequeno bote",
+        "vela gasta de cânhamo de barca fluvial",
+        "vela ripada de bambu de barco pesqueiro costeiro",
+        "vela grossa de pano de barcaça mercante do porto",
+        "vela larga impermeabilizada a óleo de barca de sal",
+        "velas duplas espessas de navio mercante de alto-mar",
+        "vela de proa estufada de navio de grãos de tributo",
+        "alta vela mestra de embarcação rápida da marinha",
+        "pesada vela principal de navio de guerra panokseon",
+        "imensa vela mestra de navio de embaixada real"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: uma tempestade repentina açoita o convés e faz o pano estufado bater a ponto de rasgar. Qualquer demora pode partir o mastro e adernar o barco, exigindo arriar e amarrar já as vergas.",
+        "opts": [
+          {
+            "t": "Agarrar o cabo grosso com as duas mãos sem ligar para o atrito nas palmas e puxar tudo de um só fôlego",
+            "stat": "str",
+            "ok": "O pano solto dobrou de uma só vez e a borda inclinada recuperou o prumo com segurança.",
+            "ko": "O tranco violento fez a corda correr queimando a palma até que os colegas acudissem."
+          },
+          {
+            "t": "Soltar na ordem certa os nós da roldana para que as ripas da vela desçam deslizando sem travar",
+            "stat": "cra",
+            "ok": "A vela desceu lisa sem um único enrosco, arrancando elogios até dos barqueiros veteranos.",
+            "ko": "O nó inchado pela chuva prendeu no sulco da roldana e deu grande trabalho para soltar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa04",
+      "m": "voyage",
+      "title": "Saída para pesca costeira a bordo: {a}",
+      "ladder": [
+        "canoa escavada em tronco inteiriço",
+        "bote raso trançado com juncos",
+        "barco costeiro movido por dois remadores",
+        "barco de pesca de corvina de um só mastro",
+        "embarcação média carregada de potes de camarão salgado",
+        "veleiro do Mar Oriental atrás de cardumes de arenque",
+        "barco de linha do Mar do Sul para pesca de peixe-espada",
+        "grande pesqueiro seguindo rotas de baleias",
+        "grande veleiro rebocando dezenas de braças de rede",
+        "melhor embarcação pesqueira das oito províncias"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "sa05",
+      "m": "scene",
+      "title": "Remendo minucioso das malhas rasgadas: {a}",
+      "ladder": [
+        "rede manual de peixe miúdo do lodaçal",
+        "tarrafa de carpa da beira do rio",
+        "rede de saco costeira para anchovas",
+        "rede de deriva de cânhamo para corvinas",
+        "rede de emalhar fechada para peixe-espada",
+        "rede de arrasto de praia para cardumes de arenque",
+        "grande rede de alto-mar rasgada por tubarão",
+        "rede grossa de fundo presa por sargo-de-pedra",
+        "grande rede marítima rompida pelo roçar de baleia",
+        "rede gigante de pesqueiro oficial de tributo"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: presa em obstáculos ásperos no fundo da água, a rede rasgada espalha-se em monte pela areia da praia. Antes da próxima maré é preciso fechar cada rasgo com precisão para o pescado não escapar.",
+        "opts": [
+          {
+            "t": "Manejar ligeiro a agulha de bambu emendando os nós no mesmo espaçamento original sem falhas",
+            "stat": "cra",
+            "ok": "Cada malha remendada recuperou a tensão elástica e ficou resistente como rede nova.",
+            "ko": "O intervalo correu uma casa ao lado e enrugou a malha, obrigando a desmanchar a ponta final."
+          },
+          {
+            "t": "Reforçar primeiro os cabos da borda que recebem maior peso para impedir novos rasgos",
+            "stat": "int",
+            "ok": "Com os cabos de força firmes, a rede segurou um cardume pesado na saída seguinte sem ceder.",
+            "ko": "O capricho na borda tomou tempo e deixou alguns furinhos do centro por fechar antes da maré."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa06",
+      "m": "voyage",
+      "title": "Lavagem do convés e organização de cabos após atracar: {a}",
+      "ladder": [
+        "cais de pescado fermentado de Ganggyeong",
+        "atracadouro do lodaçal de Julpo",
+        "píer de corvina seca de Beopseongpo",
+        "ancoradouro da barra de Maryang em Gangjin",
+        "enseada do porto de Dolsan em Yeosu",
+        "cais principal das três províncias em Tongyeong",
+        "baía abrigada do vento em Yeongil de Pohang",
+        "porto pesqueiro do norte da baía de Wonsan",
+        "grande cais portuário de Jemulpo em Incheon",
+        "desembarcadouro de grãos fiscais de Seogang em Hanyang"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "sa07",
+      "m": "scene",
+      "title": "Esgotamento de água do mar e calafetagem com breu de pinho: {a}",
+      "ladder": [
+        "porão fundo de velha balsa de travessia",
+        "fundo de barca fluvial arranhado no cascalho",
+        "assoalho impregnado de sal de barco pesqueiro",
+        "compartimento central de barcaça abarrotada de carga",
+        "porão inferior de barco de salmoura após as monções",
+        "tábuas do fundo de navio mercante torcidas pelas vagas",
+        "porão profundo de navio transportador de grãos fiscais",
+        "casco inferior de mercante recém-chegado de alto-mar",
+        "compartimento baixo de navio de guerra batido em abalroamento",
+        "fundo de tábuas duplas de grande nau após tufão"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: em plena viagem, água fria infiltra-se pelas juntas do madeiramento até cobrir os tornozelos. É preciso esvaziar a água acumulada e vedar a fresta aberta com estopa de cânhamo e breu fervendo.",
+        "opts": [
+          {
+            "t": "Balançar baldes de madeira sem descanso para despejar toda a água acumulada para fora da borda",
+            "stat": "str",
+            "ok": "O fundo ficou seco num piscar de olhos, evitando que a carga preciosa ficasse encharcada.",
+            "ko": "Um balanço brusco do casco enquanto estava curvado virou o balde cheio de volta no assoalho."
+          },
+          {
+            "t": "Socar mechas de cânhamo como cunha na fresta fina e cobrir tudo por igual com breu quente",
+            "stat": "cra",
+            "ok": "O breu esfriou duro como pedra e não deixou passar mais uma gota sequer no mar agitado.",
+            "ko": "Na tábua molhada o breu escorregou, queimando a ponta dos dedos ao socar mais uma camada de estopa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa08",
+      "m": "voyage",
+      "title": "Turno noturno puxado levando carga a bordo: {a}",
+      "ladder": [
+        "cem sacas de carvão de carvalho da serra",
+        "rolos de esteiras floridas de junco de Ganghwa",
+        "fardos de anchovas secas do Mar do Sul",
+        "cestos grandes de bambu cheios de chá de Boseong",
+        "peças amarradas de tecido de cânhamo de Andong",
+        "lingotes pesados de ferro fundido de Gimhae",
+        "caixotes de madeira com peras de Naju e caquis secos",
+        "arroz de tributo das comarcas de Chungcheong",
+        "fardos de algodão de Yeongnam para comércio em Waegwan",
+        "dez mil sacas de arroz fiscal dos celeiros de Honam"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "sa09",
+      "m": "scene",
+      "title": "Içamento de âncora atolada fundo no lodo: {a}",
+      "ladder": [
+        "âncora de pedra de rio amarrada com cipó",
+        "âncora de gancho feita de galho de carvalho",
+        "âncora de madeira pesada lastrada com bloco de pedra",
+        "âncora de ferro de duas unhas de barco costeiro",
+        "âncora de ferro fundido de braço único de barcaça",
+        "pesada âncora dupla de sustentação de navio mercante",
+        "grande ferro de correnteza de navio de tributo",
+        "âncora de quatro garras para mar aberto bravio",
+        "enorme âncora de ferro de formação de navio panokseon",
+        "imensa âncora de ferro fundido de grande nau de embaixada"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: o gongo de partida já soou, mas o cabo fincado na argila do fundo estica duro sem ceder um dedo. Puxar à força bruta pode romper a amarra, fazendo perder equipamento caro e atrasar a viagem.",
+        "opts": [
+          {
+            "t": "Jogar todo o peso do corpo nas barras do cabrestante junto aos colegas, recolhendo palmo a palmo no grito",
+            "stat": "str",
+            "ok": "Com um estalo fundo o ferro arrancou-se do lodo e subiu firme até ficar preso na proa.",
+            "ko": "O pé escorregou no piso úmido e o cabrestante girou meia volta para trás ao escapar a força."
+          },
+          {
+            "t": "Avançar o barco de leve até deixar o cabo na vertical e puxar no instante exato em que desgruda do fundo",
+            "stat": "tac",
+            "ok": "Assim que a tração ficou reta, a âncora soltou leve como por encanto sob aplausos da tripulação.",
+            "ko": "O casco avançou um pouco além da conta e quase raspou o cabo na quilha, exigindo remar logo para trás."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa10",
+      "m": "voyage",
+      "title": "Manobra das escotas avançando contra o vento: {a}",
+      "ladder": [
+        "cabos da brisa dos pinheiros de Byeonsan",
+        "passagem traiçoeira de Anheungnyang ao largo de Taean",
+        "canal de redemoinhos diante da costa de Jindo",
+        "garganta rochosa entre Cheongsan e Wando",
+        "rota de ventos fortes na ponta sul de Haenam",
+        "entrada de mar aberto de Narodo em Goheung",
+        "costa sul cravejada de recifes em Geojedo",
+        "pleno Mar Oriental na travessia para Ulleung",
+        "mar encapelado nos arredores das ilhas Chuja",
+        "travessia de águas abertas rumo à ilha de Tsushima"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "sa11",
+      "m": "scene",
+      "title": "Amarração firme da carga no convés balançando: {a}",
+      "ladder": [
+        "fardos de potes de barro de oleiro",
+        "sacas de sal envoltas em esteira de bambu",
+        "baús forrados de papel oleado cheios de seda",
+        "gaiolas de madeira com pôneis de Jeju",
+        "caixotes acolchoados de palha com louça celadon",
+        "blocos de latão destinados às oficinas do governo",
+        "sacas de arroz novo de tributo vindas de Jeolla",
+        "barris de tronco escavado com pólvora para o quartel",
+        "caixas de madeira de ginseng para comércio em Waegwan",
+        "grandes arcas de porcelana branca de tributo real"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: com o mar grosso inclinando o casco de um bordo ao outro, os nós afrouxam e a carga começa a deslizar. Se o peso correr para um lado o barco vira, exigindo apertar tudo já com cordas grossas.",
+        "opts": [
+          {
+            "t": "Passar voltas duplas de nó de marinheiro que não corre, prendendo firme nos mastros e argolas do piso",
+            "stat": "cra",
+            "ok": "Trançada como rede presa ao casco, a carga não se moveu um milímetro mesmo nas maiores ondas.",
+            "ko": "Com as mãos geladas o nó da ponta ficou meio frouxo, exigindo bater cunhas de madeira às pressas."
+          },
+          {
+            "t": "Escorar com o ombro o volume que desliza para travá-lo e esticar a corda com toda a força",
+            "stat": "str",
+            "ok": "O fardo pesado voltou ao lugar num só impulso e ficou travado com a amarra bem esticada.",
+            "ko": "Quando o casco pendeu para o lado oposto, a pancada forte deixou uma marca roxa no ombro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa12",
+      "m": "voyage",
+      "title": "Vigília noturna atenta no posto de guarda: {a}",
+      "ladder": [
+        "popa de pequeno bote sob a lua crescente",
+        "amurada de balsa coberta pela névoa do rio",
+        "estrado úmido de orvalho de barco pesqueiro",
+        "proa iluminada pelas estrelas de barca de sal",
+        "plataforma do mastro de barcaça sob nevoeiro marinho",
+        "balaustrada alta de navio de passageiros sobre as ondas",
+        "convés superior de navio vigiando grãos de tributo",
+        "castelo de proa de mercante atento a piratas",
+        "posto noturno ao lado dos canhões de navio de guerra",
+        "cesto da gávea mais alto de nau de embaixada"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "sa13",
+      "m": "scene",
+      "title": "Alerta imediato do alto da vigia da proa: {a}",
+      "ladder": [
+        "banco de areia oculto sob água barrenta",
+        "tronco imenso trazido pela correnteza do rio",
+        "laje afiada de ostras exposta na maré baixa",
+        "rochedo costeiro surgido de repente na cerração",
+        "recife cortante escondido atrás da espuma branca",
+        "casco naufragado à deriva sem luz na noite escura",
+        "laje rasa de coral coberta de algas emaranhadas",
+        "campo de estacas de curral de pesca trazido pela maré",
+        "pedra submersa cercada de redemoinhos violentos",
+        "labirinto de pontas rochosas na névoa do arquipélago"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: pendurado no cesto do mastro em rota escura, o olhar capta bem à frente da proa o sinal de perigo iminente. É preciso transmitir direção e distância sem demora ao timoneiro para evitar o choque.",
+        "opts": [
+          {
+            "t": "Gritar a pleno pulmão furando o rugido do vento e indicar com sinais curtos de mão o lado da guinada",
+            "stat": "spe",
+            "ok": "Ao grito retumbante o timoneiro virou logo o leme e passou raspando em segurança pelo obstáculo.",
+            "ko": "O vento contrário espalhou o primeiro aviso e só no segundo grito o leme finalmente girou."
+          },
+          {
+            "t": "Observar até o fim o desenho das águas partidas e apontar junto o canal lateral seguro para desviar",
+            "stat": "tac",
+            "ok": "Com o canal fundo apontado na mosca, a embarcação passou limpa sem sequer perder velocidade.",
+            "ko": "Conferir o canal lateral atrasou o grito meio segundo e fez o costado balançar forte na espuma."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa14",
+      "m": "voyage",
+      "title": "Recolhimento pesado das redes de pesca nas águas: {a}",
+      "ladder": [
+        "canais de maré de Ganghwa no degelo da primavera",
+        "pesqueiro dourado de corvinas do mar de Chilsan",
+        "corredor de siris ao largo de Gunsan",
+        "pesqueiro costeiro de arraias perto de Heuksando",
+        "rota migratória de cavalas diante de Wando",
+        "baixio prateado de anchovas na costa do Mar do Sul",
+        "passagem de cardumes de arenque ao largo de Ulsan",
+        "fossa profunda de caranguejos-gigantes na costa de Yeongdeok",
+        "águas frias cheias de escamudos diante de Jumunjin",
+        "rico pesqueiro de bacalhau no mar distante de Hamgyeong"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "sa15",
+      "m": "scene",
+      "title": "Canto puxado no mar noturno gelado para animar a tripulação: {a}",
+      "ladder": [
+        "cantiga curta de remada de travessia de balsa",
+        "melodia sentida de barqueiro para acalmar a brisa do rio",
+        "canto ritmado de puxar rede em mutirão",
+        "toada vibrante entoada ao içar a âncora",
+        "canção saudosa da terra natal sob a lua cheia",
+        "cantiga ligeira de marujo para espantar o sono",
+        "coro uníssono dos remadores de navio de tributo",
+        "hino ao Rei Dragão para afastar o medo em alto-mar",
+        "canto festivo de fartura ao erguer bandeira de barco cheio",
+        "solene toada marítima de partida da grande frota"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: sob o ar cortante da madrugada e a faina interminável, os ombros dos marujos pesam e as pálpebras fecham. Soltar o primeiro verso com voz firme devolve calor e vigor às mãos dormentes.",
+        "opts": [
+          {
+            "t": "Soltar a voz limpa do fundo do peito no verso guia para puxar em coro a resposta dos companheiros",
+            "stat": "cha",
+            "ok": "O refrão possante tomou o convés inteiro e devolveu força viva e entusiasmo a cada remada.",
+            "ko": "Engolir ar gelado fez a primeira nota aguda falhar de leve, rendendo um pigarro sem graça."
+          },
+          {
+            "t": "Improvisar versos bem-humorados elogiando a terra de cada colega para arrancar risadas e energia",
+            "stat": "spe",
+            "ok": "As rimas engraçadas despertaram gargalhadas de proa a popa, vencendo a noite inteira sem tédio.",
+            "ko": "A empolgação nas piadas acelerou demais o compasso e deixou os remadores um pouco ofegantes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa16",
+      "m": "voyage",
+      "title": "Raspagem de cracas e algas presas ao casco: {a}",
+      "ladder": [
+        "canoa emborcada à beira do riacho",
+        "barca de travessia puxada sobre banco de areia",
+        "barco de pesca apoiado no lodaçal da maré baixa",
+        "barcaça mercante arrastada ao cascalho do porto",
+        "veleiro em reparo ao lado do armazém de sal",
+        "navio de passageiros do Mar Ocidental após longa rota",
+        "barca de fundo chato no estaleiro do celeiro fiscal",
+        "embarcação rápida escorada na base da marinha",
+        "navio de guerra panokseon de volta de patrulha",
+        "grande nau de pavilhão regressada de missão oceânica"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "sa17",
+      "m": "scene",
+      "title": "Lubrificação com banha e reforço de peça rangendo: {a}",
+      "ladder": [
+        "pino de remo desgastado da balsa de travessia",
+        "haste endurecida do leme de direção de barca fluvial",
+        "roldana de driça incrustada de sal de barco pesqueiro",
+        "apoio bamba de carvalho do remo de barcaça mercante",
+        "cunha rachada na base do mastro de navio mercante",
+        "eixo enferrujado do guincho de âncora de barca de sal",
+        "eixo pesado de giro do leme de navio de tributo",
+        "junta da verga castigada pelo vento de navio oceânico",
+        "calço grosso da portinhola de remo de navio panokseon",
+        "estrutura gigante de suporte do mastro real de embaixada"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: após longa navegação, o atrito severo arranca estalos preocupantes da madeira a cada jogo do mar. Se não passar banha de porco e reforçar logo com corda e cavilhas, a peça partirá em pleno oceano.",
+        "opts": [
+          {
+            "t": "Alisar a formão o sulco gasto, embeber bem a junta em banha e cravar firme cavilhas de carvalho",
+            "stat": "cra",
+            "ok": "O rangido áspero sumiu por completo e a peça voltou a trabalhar macia e firme sob carga.",
+            "ko": "O excesso de banha deixou até a empunhadura escorregadia, obrigando a limpar tudo com pano seco."
+          },
+          {
+            "t": "Descobrir o ângulo torto onde o peso força mais e encaixar um calço de madeira para reduzir o desgaste",
+            "stat": "int",
+            "ok": "Com o esforço bem distribuído, o conjunto aguentou mares bravios sem tremer um milímetro.",
+            "ko": "Cortar o calço um pouco grosso demais dobrou o trabalho de desbaste até encaixar justo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa18",
+      "m": "voyage",
+      "title": "Transporte de fardos nas costas até o porão pela prancha: {a}",
+      "ladder": [
+        "prancha estreita de pinho no cais da balsa",
+        "passarela lisa de bambu na barranca do rio",
+        "ponte comprida de tábuas estendidas sobre o lodaçal",
+        "escadaria de pedra úmida da feira de peixe",
+        "rampa grossa de carvalho ligada ao armazém do corretor",
+        "larga ponte de embarque do pátio do celeiro fiscal",
+        "píer de toras de abastecimento da base naval",
+        "degraus do molhe de pedra de grande porto de Yeongnam",
+        "alta escada de embarque de navio oceânico em Jemulpo",
+        "ponte flutuante da grande frota às margens de Mapo"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "sa19",
+      "m": "scene",
+      "title": "Limpeza e salga em talhas do pescado despejado no convés: {a}",
+      "ladder": [
+        "cardume reluzente de anchovas prateadas",
+        "leva farta de savelhas de outono",
+        "corvinas carnudas do Mar Ocidental",
+        "cavalinhas do Mar Oriental do tamanho de um antebraço",
+        "bacalhaus de inverno cheios de ovas",
+        "cavalas gordas da temporada de primavera",
+        "arraias pescadas em águas fundas",
+        "olhetes vigorosos de correnteza forte",
+        "grandes corvinas nobres para ovas curadas",
+        "corvinas douradas gigantes destinadas a tributo real"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: mal passa a alegria da rede cheia, é preciso preparar todo o pescado fresco antes de chegar ao porto para não estragar. Faca rápida e sal na medida certa no convés balançando definem o preço de venda.",
+        "opts": [
+          {
+            "t": "Tirar escamas e vísceras num instante e espalhar sal marinho grosso por igual acomodando em camadas",
+            "stat": "cra",
+            "ok": "A carne firme e o brilho vivo fizeram os comerciantes do porto disputarem a compra no cais.",
+            "ko": "A pressa no barco balançando abriu fundo demais a barriga de alguns peixes e prejudicou a aparência."
+          },
+          {
+            "t": "Carregar sem pausa as talhas pesadas e empilhá-las bem presas no centro do convés sem folga",
+            "stat": "str",
+            "ok": "A montanha de peixes ficou guardada em fileiras retas, liberando passagem ampla pelo convés.",
+            "ko": "Erguer sozinho uma talha cheia forçou a lombar e exigiu carregar o restante em dupla."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa20",
+      "m": "voyage",
+      "title": "Firmeza até o fim na bancada de remos: {a}",
+      "ladder": [
+        "curso alto do rio Han vencendo forte contracorrente",
+        "curva da foz do rio Nakdong após perder a maré",
+        "Mar Ocidental parado num dia sem brisa",
+        "canal estreito da baía de Gyeonggi preso no nevoeiro",
+        "rota de Gunsan correndo contra o prazo do tributo",
+        "manobra conjunta de esquadra naval no Mar do Sul",
+        "rota expressa de correio levando aviso urgente",
+        "mar aberto em resgate de pescadores à deriva",
+        "investida veloz de navio de guerra caçando piratas",
+        "regresso desesperado ao porto antes da tempestade"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "sa21",
+      "m": "scene",
+      "title": "Lançamento de corda para resgatar o que deriva nas ondas: {a}",
+      "ladder": [
+        "remo sobressalente varrido por uma onda",
+        "barril de madeira de água doce rolado do convés",
+        "feixe de boias de rede levado pelo vento",
+        "jovem marujo aprendiz que pisou em falso",
+        "pescador de barco vizinho derrubado pelas vagas",
+        "caixote de sal preso na ponta de uma corda partida",
+        "viajante agarrado a um bote virado no temporal",
+        "placa oficial lacrada caída de barco de tributo",
+        "colega remador enroscado numa verga quebrada",
+        "arca valiosa de ervas medicinais de mercante naufragado"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: no meio da espuma bravia, a silhueta afasta-se cada vez mais da borda da embarcação. Qualquer hesitação fará perdê-la de vista, exigindo lançar na mosca o cabo enrolado ou a vara de gancho.",
+        "opts": [
+          {
+            "t": "Calcular o ritmo das ondas e a distância para encaixar o laço além do alvo num único arremesso",
+            "stat": "tac",
+            "ok": "O laço cortou o ar na medida exata e prendeu firme, trazendo tudo a salvo sob vivas no convés.",
+            "ko": "A espuma enganou a distância e o primeiro lance caiu curto, obrigando a recolher e lançar às pressas."
+          },
+          {
+            "t": "Atar firme a ponta da corda na cintura, fincar o pé na amurada e puxar vencendo a força da água",
+            "stat": "str",
+            "ok": "A força dos braços superou o puxão do redemoinho e trouxe tudo para dentro da borda num instante.",
+            "ko": "Uma onda lateral repentina desequilibrou o corpo, exigindo agarrar o pilar da amurada para não cair."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa22",
+      "m": "voyage",
+      "title": "Torção de fibras para tecer cabos novos de âncora e vela: {a}",
+      "ladder": [
+        "feixes resistentes de junco cortados na margem do rio",
+        "fibras tenazes descascadas de cipó da encosta",
+        "meadas de cânhamo secas ao sol de outono",
+        "cordões de rami fervidos e batidos em água salgada",
+        "tiras internas de bambu rachado trançadas firmes",
+        "cabo grosso de três pernas embebido em óleo vegetal",
+        "adriças flexíveis trançadas com crina de cavalo",
+        "amarras duplas resistentes untadas com óleo de arenque",
+        "cabos grossos como braço para argolas de panokseon",
+        "grandes amarras de cem braças para o mastro da frota"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "sa23",
+      "m": "scene",
+      "title": "Arremesso certeiro de laço de atracação da proa: {a}",
+      "ladder": [
+        "tronco baixo de salgueiro no ancoradouro do rio",
+        "estaca grossa de madeira da aldeia costeira",
+        "pilar de pedras empilhadas do pequeno porto",
+        "poste de amarração de carvalho do cais da feira",
+        "coluna de pedra com argola de ferro do quebra-mar",
+        "poste privativo de cais diante de grande estalagem",
+        "cabeço de granito em frente ao celeiro fiscal",
+        "grande estaca de ferro ao pé da muralha naval",
+        "imenso cabeço de pedra do píer comercial de Busanpo",
+        "coluna real de pedra do desembarcadouro de Mapo"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: conforme o barco chega perto da margem, as ondas empurram o casco com risco de bater e rachar no paredão. De pé na proa, é preciso encaixar o laço de primeira no topo do poste para frear o embalo.",
+        "opts": [
+          {
+            "t": "Girar o pulso treinado para lançar a rodilha aberta e fazê-la fechar bem no centro do poste",
+            "stat": "cra",
+            "ok": "O laço abraçou o poste com perfeição e fez o casco pesado parar suave sem nenhum solavanco.",
+            "ko": "O vento desviou de leve a ponta do laço e só na segunda tentativa foi possível prender firme."
+          },
+          {
+            "t": "Saltar para a margem rasa antes de o casco encostar e dar voltas rápidas no poste segurando no corpo",
+            "stat": "str",
+            "ok": "Com os pés bem fincados e três voltas rápidas na madeira, a borda estancou a um palmo do cais.",
+            "ko": "O pé escorregou na pedra molhada e molhou toda a barra da roupa antes de firmar o nó."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sa24",
+      "m": "voyage",
+      "title": "Travessia completa de longa rota como marujo de escolta: {a}",
+      "ladder": [
+        "barco transportador de livros reais para Ganghwado",
+        "primeiro navio de tributo de primavera de Chungcheong",
+        "navio de transporte de cavalos reais vindos de Jeju",
+        "navio de patrulha naval do inspetor de Ulleungdo",
+        "embarcação de suprimentos da comitiva de Pyeongan",
+        "navio de arroz de socorro rumo ao norte de Hamgyeong",
+        "embarcação oficial de escolta rumo a Heuksando",
+        "barco de despacho de intérpretes enviado a Tsushima",
+        "navio oceânico de repatriação de náufragos de Ryukyu",
+        "nau capitânia da grandiosa missão diplomática Tongsinsa"
+      ],
+      "n": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "sa25",
+      "m": "scene",
+      "title": "Arejamento e proteção dos mantimentos do porão úmido: {a}",
+      "ladder": [
+        "sacos de farinha de cevada torrada",
+        "potes de tiras de nabo seco curadas no sal",
+        "feixes de algas marinhas secas",
+        "sacolas de arroz tostado de emergência da tripulação",
+        "sacas de soja para fermentação em viagens longas",
+        "potes vidrados cheios de pasta de soja curada",
+        "fardos de escamudo seco e peixe salgado",
+        "talhas de conserva curada para saúde em alto-mar",
+        "sacas de arroz integral dos remadores da frota fiscal",
+        "caixotes de carne seca defumada da nau de embaixada"
+      ],
+      "scene": {
+        "setup": "Situação — {a}: com a neblina e a umidade do mar subindo no paiol, o exterior dos volumes umedece e os ratos do porão espreitam qualquer brecha. Secar tudo ao sol no convés e reforçar as tampas garante comida até o fim da rota.",
+        "opts": [
+          {
+            "t": "Escolher um canto ensolarado junto ao mastro livre de respingos e virar os volumes até secarem por dentro",
+            "stat": "int",
+            "ok": "Os mantimentos enxutos recuperaram o aroma saboroso e alimentaram todos sem falha durante a viagem.",
+            "ko": "Respingos de uma onda repentina molharam algumas bordas e obrigaram a recolher tudo depressa."
+          },
+          {
+            "t": "Fechar cada boca com tampas trançadas de bambu e pano com breu para barrar dentes de rato",
+            "stat": "cra",
+            "ok": "Nenhum rato conseguiu roer os fechos à noite, preservando cada grão intacto até chegar ao porto.",
+            "ko": "Amarrar as tampas apertadas demais fez suar a camisa toda vez que chegava a hora das refeições."
+          }
+        ]
+      }
+    }
+  ]
+}

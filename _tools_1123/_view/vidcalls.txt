@@ -1,0 +1,41 @@
+﻿D:\ai game\unity\JoseonArenaUnity\Assets\Hovl Studio\HSFiles\Scripts\HS_EffectSound.cs:52: soundComponent.clip = clip;
+AudioManager.cs:49: if (bgm == null && SB.TryGetValue("bgm_battle", out var b)) { bgm = host.AddComponent<AudioSource>(); bgm.clip = b; bgm.loop = true; bgm.volume = 0.22f * BVol(); bgm.Play
+AudioManager.cs:50: if (amb == null && SB.TryGetValue("sfx_battle", out var a)) { amb = host.AddComponent<AudioSource>(); amb.clip = a; amb.loop = true; amb.volume = 0; amb.Play(); }
+AudioManager.cs:56: public static void ApplyMain() { SFX_MUL = PlayerPrefs.GetFloat("jmain_vol_sfx", 0.8f); BGM_MUL = PlayerPrefs.GetFloat("jmain_vol_bgm", 0.6f); if (bgm) bgm.volume = (bgm.
+AudioManager.cs:61: var c = res == null ? (bgmBattle ?? (SB.TryGetValue("bgm_battle", out var bb) ? bb : null)) : Resources.Load<AudioClip>(res); if (c == null) return; if (bgm.clip != c) { 
+AudioManager.cs:70: var old = bgm.clip; bgm.clip = c; bgm.loop = false; bgm.time = 0; bgm.Play(); PlayerPrefs.SetInt("jmain_bgm_i", plIdx); if (old != null && old != c && old != bgmBattle) R
+AudioManager.cs:82: public static void BattleBgm() { plMode = false; if (bgm == null) return; var c = bgmBattle ?? (SB.TryGetValue("bgm_battle", out var bb) ? bb : null); if (c == null) retu
+AudioManager.cs:94: var s = Get(); if (s == null) return null; s.clip = c; s.volume = vol * Vol(); s.pitch = rate; s.panStereo = pan; s.time = 0;
+AudioManager.cs:162: if (bgm) bgm.volume = (bgm.clip == bgmBattle ? 0.22f : 0.5f) * BVol(); var b = UIController.I?.b_snd; if (b) { UI.On(b, sndOn); b.GetComponentInChildren<TMPro.TMP_Text>()
+Footsteps.cs:16: host ??= new GameObject("MvLoops"); var s = host.AddComponent<AudioSource>(); s.clip = b; s.loop = true; s.volume = 0; s.playOnAwake = false; s.time = Rand() * Mathf.Min(
+Footsteps.cs:59: static AudioSource one; static void Play(AudioClip c, float g, float rate) { host ??= new GameObject("MvLoops"); var s = host.AddComponent<AudioSource>(); s.clip = c; s.v
+GenHunt.cs:135: heart = gameObject.AddComponent<AudioSource>(); heart.clip = HeartClip(); heart.loop = true; heart.volume = HEART_VOL; heart.spatialBlend = 0;
+Nar6.cs:90: src.Stop(); src.clip = c; src.volume = VoVol(); src.Play(); return src;
+Orders.cs:292: if (want && drums == null) { drums = new GameObject("WarDrums").AddComponent<AudioSource>(); drums.clip = drumsClip; drums.loop = true; drums.spatialBlend = 0; drums.volu
+Town.cs:50: voSrc.Stop(); if (string.IsNullOrEmpty(k)) return; if (Nar6.HasVo(k)) { Nar6.Play("vo", k); return; } var c = Resources.Load<AudioClip>("jmain_vo/vo_" + k); if (c == null
+Town_PaperVid1126.cs:15: var clip = Resources.Load<VideoClip>(PCB_DIR + id); if (clip == null) return false;
+Town_PaperVid1126.cs:27: vp.renderMode = VideoRenderMode.RenderTexture; vp.targetTexture = rt; vp.clip = clip; vp.prepareCompleted += p => { ri.color = Color.white; p.Play(); }; vp.Prepare();
+JoseonMain\View\JBldVid.cs:54: for (int n = 1; n <= CLIPS_MAX; n++) { var c = Resources.Load<VideoClip>(VID_DIR + inn + "_" + n); if (c != null) cycle.Add(c); }
+JoseonMain\View\JBldVid.cs:55: if (cycle.Count == 0) { var one = Resources.Load<VideoClip>(VID_DIR + inn); if (one != null) cycle.Add(one); }
+JoseonMain\View\JBldVid.cs:61: if (p.clip != clip) { p.Stop(); p.clip = clip; } if (!p.isPlaying) p.Play();
+JoseonMain\View\JBldVid.cs:67: cycleAt = (cycleAt + 1) % cycle.Count; p.clip = cycle[cycleAt]; p.Play();
+JoseonMain\View\JBldVid.cs:167: CloseTech(); var clip = Resources.Load<VideoClip>("tech_vid/" + id); bool n6 = MallangPort.Nar6.HasTech(id); if (clip == null && !n6) { Town.Toast("이 기술 영상은 아직 없다."); ret
+JoseonMain\View\JBldVid.cs:179: trt = new RenderTexture(1280, 720, 0); trt.Create(); tvp = tv.AddComponent<VideoPlayer>(); tvp.playOnAwake = false; tvp.isLooping = false; tvp.renderMode = VideoRenderMod
+JoseonMain\View\JCardView.cs:35: var clip = Resources.Load<VideoClip>(k.StartsWith("sp:") ? "sp_vid/" + k.Substring(3) : LM_VID_DIR + k);   // 1124 생물 영상
+JoseonMain\View\JCardView.cs:40: vp.targetTexture = vrt; vp.clip = clip; vp.Play();
+JoseonMain\View\JCardView.cs:43: if (ac != null) { if (ambSrc == null) { ambSrc = gameObject.AddComponent<AudioSource>(); ambSrc.loop = true; ambSrc.playOnAwake = false; ambSrc.spatialBlend = 0; } ambSrc
+JoseonMain\View\JCardView.cs:49: if (vp != null) { vp.Stop(); vp.clip = null; }
+JoseonMain\View\JCardView.cs:50: if (ambSrc != null) { ambSrc.Stop(); ambSrc.clip = null; } ambTarget = 0;
+JoseonMain\View\JCardView.cs:51: if (callSrc != null) { callSrc.Stop(); callSrc.clip = null; }
+JoseonMain\View\JCardView.cs:59: if (cc != null) { if (callSrc == null) { callSrc = gameObject.AddComponent<AudioSource>(); callSrc.playOnAwake = false; callSrc.spatialBlend = 0; } callSrc.clip = cc; cal
+JoseonMain\View\JEvents.cs:123: if (clip != null) { src.clip = clip; src.volume = SND_VOL; src.Play(); }
+JoseonMain\View\JEventsCine.cs:13: var clip = string.IsNullOrEmpty(c.img) ? null : Resources.Load<VideoClip>("ev_vid/" + c.img);
+JoseonMain\View\JEventsCine.cs:17: cvp.Stop(); vidOk = false; cvp.clip = clip; cvp.Prepare();
+JoseonMain\View\JIntroFilm.cs:42: if ((JLoc.Lang ?? "ko") == "en") { clip = Resources.Load<VideoClip>(CLIP_RES + "_en"); if (clip != null) subsRes = SUBS_RES + "_en"; }
+JoseonMain\View\JIntroFilm.cs:43: if (clip == null) clip = Resources.Load<VideoClip>(CLIP_RES);
+JoseonMain\View\JIntroFilm.cs:56: vp.renderMode = VideoRenderMode.RenderTexture; vp.targetTexture = rt; vp.clip = clip;
+JoseonMain\View\JStart1130.cs:89: var go = new GameObject("s30_dice_sfx"); var a = go.AddComponent<AudioSource>(); a.spatialBlend = 0; a.volume = PlayerPrefs.GetFloat("jmain_vol_sfx", 0.8f); a.clip = clip
+JoseonMain\View\JStartWZ1126.cs:136: a.spatialBlend = 0; a.volume = PlayerPrefs.GetFloat("jmain_vol_sfx", 0.8f); a.clip = eraTokClip; a.Play();
+JoseonMain\View\JSubLife100_1126.cs:95: lifeVoxSrc.Stop(); lifeVoxSrc.clip = clip; lifeVoxSrc.volume = MallangPort.Nar6.VoVol(); lifeVoxSrc.Play();
+JoseonMain\View\JSubLife1126.cs:79: lifeVoxSrc.Stop(); lifeVoxSrc.clip = clip; lifeVoxSrc.volume = MallangPort.Nar6.VoVol(); lifeVoxSrc.Play();
+JoseonMain\View\KQView1202.cs:36: vp.source = VideoSource.Url; vp.url = path; rt = new RenderTexture(RT_W, RT_H, 0); rt.Create(); vp.renderMode = VideoRenderMode.RenderTexture; vp.targetTexture = rt;

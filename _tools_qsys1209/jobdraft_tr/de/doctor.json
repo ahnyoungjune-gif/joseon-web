@@ -1,0 +1,916 @@
+{
+  "job": "doctor",
+  "name": "Arzt",
+  "chapters": [
+    "Kräuterstuben-Laufbursche",
+    "Heiler-Lehrling",
+    "Gassen-Kräuterkundiger",
+    "Dorfarzt",
+    "Markt-Akupunkteur",
+    "Gelehrter Kreisheiler",
+    "Berufener Amtsarzt",
+    "Arzt der Volksapotheke",
+    "Leibarzt der Hofklinik",
+    "Göttlicher Heiler der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "d01",
+      "m": "scene",
+      "title": "Fieber senken: {a}",
+      "ladder": [
+        "Jüngstes Kind im Gassenhaus",
+        "Kleine Geschwister von nebenan",
+        "Schüler der Dorfschule",
+        "Kinder aus dem Unterdorf",
+        "Familie eines Markthändlers",
+        "Stallburschen der Poststation",
+        "Schützlinge der Kreis-Armenhilfe",
+        "Geflüchtete Familie vor der Hauptstadt",
+        "Internatsschüler der Königlichen Akademie",
+        "Junge Königssprosse am Sippenamt"
+      ],
+      "scene": {
+        "setup": "Heftiges Fieber — {a}: Plötzliche Hitze hat eingesetzt, und alle am Krankenlager laufen ratlos auf und ab. Der Atem geht rasselnd, die Stirn glüht wie Kohle, sofortige Hilfe tut not.",
+        "opts": [
+          {
+            "t": "Den Puls fühlen, die Wurzel der Hitze ergründen und einen fiebersenkenden Sud kochen",
+            "stat": "int",
+            "ok": "Die genaue Pulsdiagnose treibt befreienden Schweiß hervor, und das Fieber weicht restlos. Die Angehörigen wischen sich dankbar die Tränen ab und verneigen sich tief.",
+            "ko": "Die Arzneikraft verteilt sich nur träge, und die Hitze will kaum sinken. Erst mit einem alten Rezept deines Lehrmeisters wird die Krise knapp überwunden."
+          },
+          {
+            "t": "Den Körper mit kühlen Tüchern abreiben und rasch die Punkte an den Fingerspitzen stechen",
+            "stat": "cra",
+            "ok": "Gestaute Leitbahnen lösen sich sofort, und der raue Atem beruhigt sich gleichmäßig. Die Umstehenden staunen über deine sichere Hand.",
+            "ko": "Ein leichtes Zittern lässt den Stich beim ersten Mal fehlgehen. Unter kaltem Schweiß hältst du mit kühlen Umschlägen Wache, bis die Hitze nachlässt."
+          },
+          {
+            "t": "Die aufgelösten Helfer beruhigen und Wasser sowie dünnen Reisschleim geordnet reichen lassen",
+            "stat": "cha",
+            "ok": "Sobald Ruhe einkehrt, greifen Pflege und Reisschleimgabe sauber ineinander, sodass die Krankheit rasch abklingt.",
+            "ko": "In der Hektik der Umstehenden wird der rechte Moment für die Arznei verpasst, was die Genesung verzögert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d02",
+      "m": "scene",
+      "title": "Heilkräuter graben: {a}",
+      "ladder": [
+        "Ballonblumenwurzel am Hinterhang",
+        "Kalmus am Bachufer",
+        "Engelwurz aus tiefer Schlucht",
+        "Gastrodia aus Felsspalten",
+        "Kiefernporling im Waldschatten",
+        "Tragant vom Hochkamm",
+        "Knöterichwurzel unter der Steilwand",
+        "Scheinglockenwurzel im Bergtal",
+        "Glockenwindenwurzel der Nordhochebene",
+        "Wilder Himmelsginseng vom heiligen Gipfel"
+      ],
+      "scene": {
+        "setup": "Leere Arzneiladen — {a}: Du ziehst selbst zum Sammeln in die Berge hinaus. Das Gelände ist schroff, und vor Einbruch der Dämmerung müssen unversehrte Wurzeln ausgegraben werden, damit die Heilkraft erhalten bleibt.",
+        "opts": [
+          {
+            "t": "Blattform und Erdfarbe abgleichen, um den Standort mit der stärksten Heilkraft zu finden",
+            "stat": "int",
+            "ok": "Ganz wie in den Heilschriften beschrieben spürst du den besten Platz auf und füllst den Tragekorb mit erstklassigen Wurzeln ohne eine einzige angerissene Faser.",
+            "ko": "Ähnliches Unkraut täuscht dein Auge, sodass du erst bei Sonnenuntergang ein paar gewöhnliche Wurzeln ausgräbst."
+          },
+          {
+            "t": "Beherzt den steilen Hang erklimmen und tief sitzende Wurzeln freilegen",
+            "stat": "str",
+            "ok": "Mit zäher Ausdauer überwindest du schroffe Felsabsätze und birgst kräftige Heilwurzeln, an die sich sonst niemand heranwagt.",
+            "ko": "Am Hang rutscht dein Fuß weg, das Gewand wird schlammig, und bei der Hälfte der Wurzeln reißen die feinen Fasern ab."
+          },
+          {
+            "t": "Mit einem einheimischen Bergsammler Wege teilen und Pfadkniffe erfragen",
+            "stat": "tac",
+            "ok": "Über den verborgenen Seitenpfad des Einheimischen sparst du Kraft und liest nur gehaltvolle Kräuter in deinen Korb.",
+            "ko": "Auf unbekannten Pfaden verlierst du die Richtung, während andere Sammler die besten Plätze bereits vor dir abernten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d03",
+      "m": "scene",
+      "title": "Verrenkte Knochen richten: {a}",
+      "ladder": [
+        "Junger Knecht vom Nachbarhof",
+        "Lediger Lastträger vom Markt",
+        "Zwei Brauereiknechte",
+        "Wachsoldat auf Streife",
+        "Steinmetz aus dem Steinbruch",
+        "Kurierreiter der Poststation",
+        "Arbeiter der Stadtmauerreparatur",
+        "Wachmannschaft der Bergfestung",
+        "Reiter des Hauptstadt-Übungskorps",
+        "Gardeoffizier vor dem Feldzug"
+      ],
+      "scene": {
+        "setup": "Gelenkverrenkung — {a}: Auf einer Trage trifft der Verletzte mit ausgerenktem Knöchel und verschobener Schulter ein. Bevor Schwellung aufsteigt, müssen die Knochen eingerenkt und geschient werden.",
+        "opts": [
+          {
+            "t": "Mit einem entschlossenen Ruck das ausgerenkte Gelenk wieder in die Pfanne drücken",
+            "stat": "str",
+            "ok": "Unter deinem kräftigen Griff rastet der Knochen sofort sauber ein; nach einem kurzen Aufschrei atmet der Verletzte spürbar erleichtert aus.",
+            "ko": "Falsch bemessene Kraft lässt den Patienten zusammenzucken, sodass du unter Schweißperlen ein zweites Mal ansetzen musst."
+          },
+          {
+            "t": "Bambusschiene und Hanfbinde lückenlos wickeln, um jedes Wackeln zu unterbinden",
+            "stat": "cra",
+            "ok": "Die Knoten sitzen straff, ohne das Blut abzuschnüren, sodass die Schwellung rasch weicht und der Knochen gerade zusammenwächst.",
+            "ko": "Die etwas lockere Schiene löst sich bis zum Morgengrauen, sodass du den Verband früh neu anlegen musst."
+          },
+          {
+            "t": "Mit lockerem Geplauder die Anspannung lösen und im unbemerkten Moment einrenken",
+            "stat": "spe",
+            "ok": "Genau als ein Scherz Gelächter auslöst, sitzt das Gelenk wieder; verblüfft meint der Patient, er habe den Schmerz kaum bemerkt.",
+            "ko": "Der Patient durchschaut deine Ablenkung sofort und spannt alle Muskeln an, was das Einrenken doppelt mühsam macht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d04",
+      "m": "scene",
+      "title": "Seuche eindämmen: {a}",
+      "ladder": [
+        "Kleiner Weiler jenseits des Baches",
+        "Schenkensiedlung an der Fähre",
+        "Hüttenviertel vor der Stadtmauer",
+        "Brandrodungsdorf im Bergtal",
+        "Zwanzig Fischerhäuser an der Bucht",
+        "Großer Marktplatz der Kreisstadt",
+        "Drei Dörfer hinter der Poststation",
+        "Behelfslager des Fürsorgeamtes",
+        "Armenviertel vor den Hauptstadttoren",
+        "Flutgeplagte Kreise der Südprovinzen"
+      ],
+      "scene": {
+        "setup": "Ausbruch — {a}: Durch verunreinigtes Wasser greifen Bauchkrämpfe und Fieber um sich, und immer mehr Menschen liegen darnieder. Wird kein Wasser abgekocht und keine Arznei verteilt, droht schweres Unheil.",
+        "opts": [
+          {
+            "t": "Den verseuchten Brunnen sperren sowie Speichelkraut und Beifuß zum Ausräuchern verbrennen",
+            "stat": "int",
+            "ok": "Als der alte Brunnen als Seuchenherd versiegelt wird, reißen die Neuerkrankungen schlagartig ab.",
+            "ko": "Die Ursache wird erst spät erkannt, sodass das Fieber schon Nachbargassen erfasst, ehe du es eindämmst."
+          },
+          {
+            "t": "Verängstigte Bewohner hinter verriegelten Türen überzeugen, abgekochtes Wasser und Arznei zu teilen",
+            "stat": "cha",
+            "ok": "Dein aufrichtiger Zuspruch bewegt die Ältesten zum Mithelfen; gemeinsam hängen sie Arzneikessel auf und pflegen die Kranken.",
+            "ko": "Düstere Gerüchte halten die Türen fest verschlossen, sodass du Arzneipäckchen nur auf die Schwellen legen kannst."
+          },
+          {
+            "t": "Mit umliegenden Kräuterhändlern rasch verhandeln und Hilfsarznei in großen Mengen sichern",
+            "stat": "biz",
+            "ok": "Flinkes Feilschen drückt den Kräuterpreis und sorgt für volle Vorräte, sodass selbst die ärmsten Hütten versorgt werden.",
+            "ko": "Wucherpreise sprengen deine Mittel, weshalb die Arznei zunächst nur knapp für die Schwerstkranken reicht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d05",
+      "m": "scene",
+      "title": "Schwere Geburt begleiten: {a}",
+      "ladder": [
+        "Junge Frau vom Haus gegenüber",
+        "Jungvermählte aus der Mühle",
+        "Hausfrau des Tuchladens am Markt",
+        "Schwiegertochter im Schreiberhaus",
+        "Spätgebärende aus reichem Hause",
+        "Hochschwangere auf der Fluchtstraße",
+        "Hausherrin des Kreisvorstehers",
+        "Gattin im Wohnhof des Landrats",
+        "Stammherrin einer Ministerfamilie",
+        "Hauptgemahlin eines Königlichen Verwandten"
+      ],
+      "scene": {
+        "setup": "Nächtlicher Hilferuf — {a}: Aus dem Frauengemach kommt dringende Botschaft, dass die schwere Geburt alle Kräfte aufgezehrt hat. Die Hebamme weiß allein keinen Rat mehr und blickt hoffnungsvoll auf deine Kunst.",
+        "opts": [
+          {
+            "t": "Kräftigenden Geburtssud und warmen Ginsengaufguss löffelweise einflößen",
+            "stat": "int",
+            "ok": "Die warme Arzneikraft weckt letzte Reserven, und bald erfüllt ein kräftiger Säuglingsschrei die Kammer.",
+            "ko": "Brechreiz erschwert das Schlucken der Arznei, doch im Morgengrauen gelingt nach bangem Ringen die Geburt."
+          },
+          {
+            "t": "Hand in Hand mit der Hebamme die Atmung ruhig lenken und den Leib warm einhüllen",
+            "stat": "tac",
+            "ok": "Unter deiner besonnenen Leitung legt sich die Unruhe im Raum, und Mutter wie Kind überstehen die Geburt wohlbehalten.",
+            "ko": "Ungeduldige Zurufe von drinnen und draußen bringen die Handgriffe durcheinander, sodass die Erholung mühsam verläuft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d06",
+      "m": "scene",
+      "title": "Echte Heilwaren prüfen: {a}",
+      "ladder": [
+        "Süßholzbündel im Hausiererpacken",
+        "Pfingstrosengarben vom Landmarkt",
+        "Zimtsäcke aus der Hafenschenke",
+        "Liebstöckeltruhen am Kräutermarkttor",
+        "Moschuskrüge aus der Arzneigasse von Daegu",
+        "Ginsengballen der Kaufleute aus Gaeseong",
+        "Adlerholzkisten vom Handelshof Waegwan",
+        "Goldfadenkarren vom Grenzmarkt Uiju",
+        "Bezoarkästchen für die Volksapotheke",
+        "Borneoltruhen für die Königliche Hofklinik"
+      ],
+      "scene": {
+        "setup": "Verdächtiges Angebot — {a}: Ein großer Posten wird spottbillig feilgeboten, doch muffiger Geruch und beigemischte Fälschungen wecken Argwohn. Ein Fehlkauf ruiniert sowohl die Heilwirkung als auch den Ruf deiner Kräuterstube.",
+        "opts": [
+          {
+            "t": "Stücke aufbrechen und Schnittfläche, Duft sowie Geschmack einzeln auf Echtheit prüfen",
+            "stat": "int",
+            "ok": "Treffsicher sortierst du jede Fälschung aus, worauf der Makler kleinlaut seine beste Originalware hervorholt.",
+            "ko": "Vom bloßen Äußeren getäuscht bemerkst du erst später die tief unten beigemischte Altware und trägst Verlust."
+          },
+          {
+            "t": "Marktpreise und Erntelage der Herkunftsorte aufzeigen, um den Bluff des Maklers zu brechen",
+            "stat": "biz",
+            "ok": "Deine genaue Kenntnis der Erntelage nimmt dem Verkäufer den Wind aus den Segeln und sichert gute Ware zum ehrlichen Preis.",
+            "ko": "Vom glatten Redeschwall des Maklers eingewickelt zahlst du über Marktpreis für mittelmäßige Ware."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d07",
+      "m": "scene",
+      "title": "Schwachen Puls ergründen: {a}",
+      "ladder": [
+        "Alleinlebende Greisin der Hintergasse",
+        "Alter Lehrer der Schreibstube",
+        "Ruheständler vom Fährboot",
+        "Großherrin des Stammhauses",
+        "Würdenträger der Konfuzianischen Schule",
+        "Heimgekehrter Alt-Landrat",
+        "Betagter Gelehrter der Bergakademie",
+        "Betagte Mutter des Provinzstatthalters",
+        "Altgedienter Staatsrat bei Hofe",
+        "Hohe Älteste im Palast der Königinwitwe"
+      ],
+      "scene": {
+        "setup": "Schwindende Lebenskraft — {a}: Ohne Appetit ans Lager gefesselt zeigt sich trotz vieler Heilerbesuche keine Besserung. Äußeres Fieber fehlt, doch der Puls schlägt dünn wie ein Seidenfaden.",
+        "opts": [
+          {
+            "t": "Alle drei Pulsstellen beider Handgelenke tief ertasten und aufgestauten Kummer als Ursache aufdecken",
+            "stat": "int",
+            "ok": "Du erkennst angestauten Gram als wahre Wurzel, verordnest einen geistlösenden Stärkungssud, und rasch kehrt der Appetit zurück.",
+            "ko": "Feine Pulsunterschiede entgehen dir, sodass deine gewöhnliche Magenarznei kaum Besserung bringt."
+          },
+          {
+            "t": "Mit alten Geschichten und warmherzigem Gespräch zuerst das verschlossene Gemüt öffnen",
+            "stat": "cha",
+            "ok": "Nachdem alter Kummer ausgesprochen ist, kehrt das Lächeln zurück; willig wird die Arzneischale geleert und frische Kraft geschöpft.",
+            "ko": "Allzu steife Höflichkeit wirkt befremdlich und lässt das Gegenüber verstummen, sodass tiefere Beschwerden verborgen bleiben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d08",
+      "m": "scene",
+      "title": "Hitzschlag kurieren: {a}",
+      "ladder": [
+        "Gemeinschaftsbauern beim Reisfeldjäten",
+        "Knechte beim Gerstendreschen",
+        "Lastträger am Fähranleger",
+        "Blasebalgzieher der Eisenschmiede",
+        "Wachleute auf Mittagsstreife",
+        "Deichbau-Arbeitertrupp",
+        "Bergleute aus dem Steinbruch",
+        "Bauleute an der Festungsmauer",
+        "Ruderer bei der Flottenübung",
+        "Geleittruppen des Königsgrabzuges"
+      ],
+      "scene": {
+        "setup": "Sengende Hundstage — {a}: Unter praller Mittagssonne sind mehrere Personen schwindlig nacheinander zusammengesunken. Sie müssen rasch in den Schatten gebracht und von der inneren Hitzeglut befreit werden.",
+        "opts": [
+          {
+            "t": "Rasch Nasenrinne und Fingerspitzen nadeln sowie mit kaltem Brunnenwasser kühlen",
+            "stat": "cra",
+            "ok": "Kaum sitzt die Nadelspitze, schlagen die Ohnmächtigen klar die Augen auf, und die Menge spendet begeistert Beifall.",
+            "ko": "Bei so vielen Ohnmächtigen geraten deine Handgriffe ins Stocken, sodass du im Schatten Luft zufächeln musst, bis sie erwachen."
+          },
+          {
+            "t": "Einen großen Krug kühlenden Kräutertrank aus Schisandra und Schlangenbart ansetzen und verteilen",
+            "stat": "int",
+            "ok": "Der säuerlich-frische Heiltrank löscht Durst und Hitzeglut zugleich, sodass alle Gestürzten wieder kräftig aufstehen.",
+            "ko": "In der Eile bleibt der Sud lauwarm; er stillt zwar den Durst, doch die Erholung schreitet nur schleppend voran."
+          },
+          {
+            "t": "Den Vorarbeiter überzeugen, die Mittagsarbeit auszusetzen und ein Schattenzelt aufzuspannen",
+            "stat": "spe",
+            "ok": "Das klare Argument, dass weitere Ausfälle den Bauplan erst recht verzögern, überzeugt den Vorarbeiter und verhindert neue Opfer.",
+            "ko": "Ein zäher Wortwechsel mit dem sturen Aufseher kostet wertvolle Momente, bis endlich Schattenplanen stehen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d09",
+      "m": "scene",
+      "title": "Vergiftung ausleiten: {a}",
+      "ladder": [
+        "Kind nach hastig verschlucktem Wildkraut",
+        "Holzfäller nach gekochten Waldpilzen",
+        "Wanderer nach verdorbener Fischlake",
+        "Fischer nach Kugelfischsuppe",
+        "Tagelöhner nach unreifen Aprikosenkernen",
+        "Festgäste nach verdorbenem Rohfisch",
+        "Soldaten nach schimmligem Proviant",
+        "Edelmann nach überdosierten Elixierpillen",
+        "Gefolge nach einem Bankett im Gästehaus",
+        "Vorkoster-Hofdamen der Königlichen Küche"
+      ],
+      "scene": {
+        "setup": "Akute Vergiftung — {a}: Mit heftigen Bauchkrämpfen und Lähmungszeichen wird der kreidebleiche Patient hereingetragen. Ehe das Gift tiefer dringt, muss der Auslöser erkannt und ausgeleitet werden.",
+        "opts": [
+          {
+            "t": "Speisereste und Lippenfarbe prüfen, dann einen Entgiftungssud aus Süßholz und schwarzen Bohnen kochen",
+            "stat": "int",
+            "ok": "Du durchschaust die Natur des Giftes sofort; der Sud spült den Magen rein und bringt rasch gesunde Farbe ins Gesicht zurück.",
+            "ko": "Du verwechselst die Giftart und lässt nur klares Wasser erbrechen, was den Kranken völlig entkräftet."
+          },
+          {
+            "t": "Mit lauwarmem Salzwasser sofort Erbrechen auslösen und den Handpunkt zur Beruhigung nadeln",
+            "stat": "tac",
+            "ok": "Entschlossene Nothilfe schneidet dem Gift den Weg ab und führt sicher über die lebensbedrohliche Schwelle.",
+            "ko": "Aufruhr ringsum verzögert den Eingriff um einen Moment, sodass der Kranke erst nach schwerer Bettruhe wieder aufsteht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d10",
+      "m": "scene",
+      "title": "Mittellose Kranke versorgen: {a}",
+      "ladder": [
+        "Pachtbauer in der mageren Frühjahrsnot",
+        "Hirtenjunge mit verwitweter Mutter",
+        "Umherziehende Brüder vom Marktplatz",
+        "Brandrodungsbauer nach Missernte",
+        "Familie eines verletzten Fährmanns",
+        "Obdachlose Flutopfer",
+        "Wandervolk aus dem Hüttendorf",
+        "Erschöpfter Wanderkranker am Fürsorgehaus",
+        "Hungernde Siedler eines Grenzpostens",
+        "Bürger an der Hungerhilfe der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "Leerer Geldbeutel — {a}: Vor der Schwelle deiner Kräuterstube drückt sich jemand verlegen herum und nestelt am leeren Beutel. Wegschicken verschlimmert das Leiden, doch endloses Verschenken bringt deine Stube ins Wanken.",
+        "opts": [
+          {
+            "t": "Teure Importkräuter durch heimische Wildpflanzen gleicher Heilkraft ersetzen",
+            "stat": "int",
+            "ok": "Aus schlichten Feld- und Heimkräutern stellst du eine günstige, wirksame Arznei zusammen, die Kranke wie Kräuterstube rettet.",
+            "ko": "Ein ungenaues Mischverhältnis der Ersatzkräuter schwächt die Wirkung, sodass du zweimal nachkochen musst."
+          },
+          {
+            "t": "Wohlhabenden Bürgern ehrenvollen Wohltäterruhm anbieten und eine Arzneikasse gründen",
+            "stat": "biz",
+            "ok": "Begierig auf guten Ruf steuern reiche Gönner Reis und Münzen bei, sodass arme Kranke großzügig versorgt werden.",
+            "ko": "Nur wenige Reiche öffnen den Beutel, sodass du für die dringendsten Päckchen eigenes Kapital zuschießen musst."
+          },
+          {
+            "t": "Anbieten, die Kosten nach der Genesung durch Kräuterputzen oder Hofarbeit abzugelten",
+            "stat": "cha",
+            "ok": "Tief gerührt über das gewahrte Ehrgefühl spaltet der Geheilte nach seiner Genesung bergeweise Brennholz in deinem Hof.",
+            "ko": "Aus Scham nimmt der Kranke nur ein Päckchen an, hinterlässt im Morgengrauen stillen Dank und zieht weiter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d11",
+      "m": "scene",
+      "title": "Feuchte Vorräte retten: {a}",
+      "ladder": [
+        "Kräuterbeutel in der Hinterkammer",
+        "Dreißig Schubladen des kleinen Arzneischranks",
+        "Frische Heilwurzeln auf dem Trockengestell",
+        "Vorratsäcke im Schuppen der Gassenapotheke",
+        "Gemeinschaftslager der Markt-Kräuterhändler",
+        "Vorratskeller des Kreisamtes",
+        "Sanitätsspeicher der Bergfestung",
+        "Abgabenkammern am Flussspeicher",
+        "Großlager der Königlichen Volksapotheke",
+        "Tributspeicher der Palastapotheke"
+      ],
+      "scene": {
+        "setup": "Drohender Schimmel — {a}: Durch anhaltende Regenfeuchte zeigt sich erster Schimmel an den gelagerten Heilkräutern. Wird nicht sofort aussortiert und mit Sonne sowie Herdwärme getrocknet, verdirbt kostbarer Vorrat.",
+        "opts": [
+          {
+            "t": "Die Fußbodenheizung sanft regulieren und Flechtsiebe mehrstöckig zum gleichmäßigen Trocknen stapeln",
+            "stat": "cra",
+            "ok": "Keine einzige Wurzel verbrennt oder verfärbt sich; alles trocknet raschelnd und duftend mit voller Heilkraft.",
+            "ko": "Die Hitze staut sich auf einer Seite und sengt untere Kräuterspitzen leicht an, sodass ein Teil aussortiert werden muss."
+          },
+          {
+            "t": "Fächer nach Feuchteempfindlichkeit ordnen und mit gebranntem Kalk frische Luftwege schaffen",
+            "stat": "tac",
+            "ok": "Bessere Belüftung und Kalksäckchen halten bis zum Ende der Regenzeit jede Spur von Schimmel fern.",
+            "ko": "Während schwere Säcke zuerst geschleppt werden, verderben inzwischen mehrere empfindliche Blattkräuterbündel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d12",
+      "m": "scene",
+      "title": "Erfrierungen behandeln: {a}",
+      "ladder": [
+        "Wäscherin vom vereisten Bach",
+        "Holzsammlerjunge vom Schneepfad",
+        "Tofuhändler vom Frühmarkt",
+        "Fischer von der Wintersee",
+        "Hausierer vom verschneiten Gebirgspass",
+        "Torwächter nach eisiger Nachtwache",
+        "Eishaus-Arbeiter vom gefrorenen Fluss",
+        "Eilbote aus dem Schneesturm",
+        "Wachposten der sechs Nordgarnisonen",
+        "Grenzstreife vom verschneiten Gebirgskamm"
+      ],
+      "scene": {
+        "setup": "Bitterer Frost — {a}: Mit dunkelrot geschwollenen Händen und Füßen schleppt sich der Betroffene in deine Stube. Jähe Feuerhitze würde das Gewebe schädigen, daher muss behutsam erwärmt werden.",
+        "opts": [
+          {
+            "t": "Glieder langsam in lauwarmem Ingwerwasser baden und anschließend Engelwurzsalbe auftragen",
+            "stat": "int",
+            "ok": "Die erstarrten Gefäße lösen sich sanft, das Gefühl kehrt unversehrt zurück, und kein einziger Finger nimmt Schaden.",
+            "ko": "Die richtige Wassertemperatur gelingt nicht ganz, sodass hartnäckiges Kribbeln weitere Kräuterumschläge erfordert."
+          },
+          {
+            "t": "Von den Zehen- und Fingerspitzen beharrlich zum Rumpf hin kneten, um das stockende Blut anzuregen",
+            "stat": "str",
+            "ok": "Unermüdliches Massieren bis in deine schmerzenden Arme hinein bringt rosige Wärme in die bläulichen Glieder zurück.",
+            "ko": "Deine Armkraft erlahmt vorzeitig, sodass du die Glieder stattdessen dick in Baumwolldecken hüllen musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d13",
+      "m": "scene",
+      "title": "Nadelangst besänftigen: {a}",
+      "ladder": [
+        "Weinender kleiner Rotznasenjunge",
+        "Wehleidiger Junker aus reichem Haus",
+        "Breitschultriger junger Ringer",
+        "Dickköpfiger Marktschmied",
+        "Stolzer Landedelmann",
+        "Ängstlicher Amtsschreiber",
+        "Grimmiger Offizier der Stadtwache",
+        "Heikler Kreislandrat",
+        "Empfindsame Edelfräulein der Hauptstadt",
+        "Junger Königlicher Thronenkel"
+      ],
+      "scene": {
+        "setup": "Scheu vor dem Stich — {a}: Ein einziger Nadelstich würde Magenstockung und Nackenstarre sofort lösen, doch schon beim Anblick des Nadelköchers weicht der Patient erschrocken zurück. Zwang ließe das Qi nur verkehrt aufsteigen.",
+        "opts": [
+          {
+            "t": "Mit einer kurzweiligen alten Geschichte ablenken und blitzschnell zustechen",
+            "stat": "spe",
+            "ok": "Gebannt nickt der Patient zur Erzählung, während die Nadel längst gesetzt und gezogen ist; verlegen lacht er auf.",
+            "ko": "Schon beim ersten Satz wittert der Patient die List und versteckt die Arme, sodass du auf Moxa und Trank ausweichst."
+          },
+          {
+            "t": "Mit einer haarfeinen Nadel so sanft wie ein unmerklicher Mückenhauch stechen",
+            "stat": "cra",
+            "ok": "Nicht einmal ein Pieksen ist zu spüren; verblüfft bittet der Patient beim nächsten Mal gleich zuerst um die Nadel.",
+            "ko": "Leichte Anspannung lässt den Einstich zwicken, worauf lautes Wehklagen die ganze Stube erschüttert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d14",
+      "m": "scene",
+      "title": "Rezeptschriften berichtigen: {a}",
+      "ladder": [
+        "Abgegriffenes Geheimbuch der Familie",
+        "Abgegriffene Heilschrift des Lehrmeisters",
+        "Verworrenes Mischbuch einer Nachbarpraxis",
+        "Heimkräuter-Abschrift ländlicher Heilschüler",
+        "Behandlungsakten der Kreis-Armenhilfe",
+        "Gemeinsamer Rezeptentwurf der Provinzialärzte",
+        "Alte Abschrift der Heimischen Rezeptsammlung",
+        "Standard-Sudregister der Volksapotheke",
+        "Korrekturentwurf eines großen Heilklassikers",
+        "Stärkungssud-Register der Hofklinik"
+      ],
+      "scene": {
+        "setup": "Fehlerhafte Rezeptur — {a}: Beim Durchsehen entdeckst du unverträgliche Kräuterpaarungen und falsch abgeschriebene Mengenangaben. Bleibt dies unkorrigiert, schlucken viele Kranke nutzlose oder schädliche Tränke.",
+        "opts": [
+          {
+            "t": "Mehrere Heilklassiker gegenprüfen, widerstreitende Kräuter streichen und genaue Mengen neu eintragen",
+            "stat": "int",
+            "ok": "Dank der klaren Berichtigung entfalten die nach dem neuen Text gekochten Tränke sichtbar stärkere Heilkraft.",
+            "ko": "Verblichene Schriftzeichen kosten Mühe, sodass nur die Hälfte berichtigt wird und am Rand Warnvermerke bleiben."
+          },
+          {
+            "t": "Den Stolz der alten Heiler wahren, die den Text nutzten, und behutsam Verbesserungen vorschlagen",
+            "stat": "cha",
+            "ok": "Dein ehrerbietiger Ton gewinnt die alten Ärzte sofort; bereitwillig stimmen sie zu und teilen sogar eigene Erfahrungen.",
+            "ko": "Verärgert über Belehrungen eines Jüngeren weisen die Alten dich ab, sodass du still zuerst deine eigenen Schriften korrigierst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d15",
+      "m": "scene",
+      "title": "Tierbisse versorgen: {a}",
+      "ladder": [
+        "Nachbarskind aus der Gasse",
+        "Hühnerstallhüter im Hinterhof",
+        "Frühlingskräutersammler am Berghang",
+        "Kurzwarenhändler auf nächtlicher Straße",
+        "Wurzelgräber aus der Felsschlucht",
+        "Hausierer vom Gebirgspass",
+        "Pferdeknecht der Poststation",
+        "Treiber der Tigerjagdtruppe",
+        "Offizier der Nachtwache auf der Bergfestung",
+        "Gardesoldat vom Königlichen Jagdrevier"
+      ],
+      "scene": {
+        "setup": "Klaffende Bisswunde — {a}: Von den Zähnen eines streunenden Hundes oder Wildtiers verletzt eilt der Patient herbei und presst die Hand auf den Riss. Werden Gift und Schmutz nicht gründlich ausgewaschen, droht schweres Wundfieber.",
+        "opts": [
+          {
+            "t": "Die Wunde sorgfältig mit Salzwasser und klarem Branntwein auswaschen, dann blutstillendes Pulver aufstreuen",
+            "stat": "int",
+            "ok": "Die saubere Reinigung verhindert jede Entzündung; frisches Gewebe schließt die Wunde fast ohne Narbe.",
+            "ko": "Vor Brennen zuckt der Patient zurück, sodass die Spülung flach bleibt und noch länger Wundhitze bekämpft werden muss."
+          },
+          {
+            "t": "Die klaffenden Ränder mit ruhiger Hand zusammenführen und einen festen Verband anlegen",
+            "stat": "cra",
+            "ok": "Unter dem sauberen, straffen Verband steht die Blutung sofort, und beruhigt kehrt der Verletzte heim.",
+            "ko": "Der Verbandsknoten scheuert bei jeder Bewegung, sodass du ihn nochmals weich mit Baumwolltuch neu wickelst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d16",
+      "m": "scene",
+      "title": "Brandwunden salben: {a}",
+      "ladder": [
+        "Junge Küchenmagd im Gesindehaus",
+        "Kohlenbecken-Diener im Teehaus",
+        "Wirtin der Reisbrühschenke",
+        "Arbeiter am Eichenkohlenmeiler",
+        "Grobschmied der Marktgasse",
+        "Feuerwächter am Ziegelbrennofen",
+        "Kesselknechte der Vorstadtbrauerei",
+        "Kanoniere am Pulverlager",
+        "Löschmannschaft der Hauptstadt-Feuerwehr",
+        "Geschützgießer der Königlichen Waffenmanufaktur"
+      ],
+      "scene": {
+        "setup": "Schmerzhafte Verbrennung — {a}: Von heißer Glut und Funkenflug getroffen klopft der Verletzte mit brennendem Arm an deine Tür. Ehe Blasen aufplatzen und eitern, muss die Hitzeglut gezogen und Ölsalbe aufgetragen werden.",
+        "opts": [
+          {
+            "t": "Goldfaden und Bienenwachs in Sesamöl schmelzen und frisch eine geschmeidige Brandsalbe anrühren",
+            "stat": "cra",
+            "ok": "Kühl und geschmeidig legt sich die Salbe auf die Haut, stillt das Brennen und lässt die Wunde sauber verheilen.",
+            "ko": "Etwas zu viel Wachs macht die Salbe zäh beim Verstreichen, doch die schlimmste Brandhitze klingt dennoch sicher ab."
+          },
+          {
+            "t": "Mit kaltem Brunnenwasser ausgiebig kühlen und zugleich einen Sud gegen innere Hitze verabreichen",
+            "stat": "int",
+            "ok": "Da äußere und innere Glut zugleich gebändigt werden, entzünden sich keine Blasen, und die Heilung gelingt rasch.",
+            "ko": "Weil du hastig nur die äußere Wunde versorgst, bleibt leichtes Fieber zurück und erfordert tags darauf weiteren Sud."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d17",
+      "m": "scene",
+      "title": "Erstickungsnot retten: {a}",
+      "ladder": [
+        "Siebzigjähriger Greis aus der Gasse",
+        "Kleines Enkelkind im Festhaus",
+        "Dorfschüler beim Mittagsessen",
+        "Ehrengast einer Hochzeitsfeier",
+        "Hausierer in der Markt-Suppenschenke",
+        "Gast beim Sechzigsten Jubiläumsfest",
+        "Beisitzer beim Festmahl des Gemeinderats",
+        "Adjutant an der Tafel des Statthalters",
+        "Dolmetscher beim Gesandtschaftsbankett",
+        "Königlicher Verwandter beim Hofbankett"
+      ],
+      "scene": {
+        "setup": "Atemnot — {a}: Hastig geschluckter Reiskuchen oder Fleisch steckt fest im Hals; rot angelaufen ringt der Betroffene nach Luft. Ringsum klopfen die Leute nur hilflos auf den Rücken.",
+        "opts": [
+          {
+            "t": "Von hinten kräftig unter das Brustbein greifen und ruckartig nach oben drücken, um den Bissen zu lösen",
+            "stat": "str",
+            "ok": "Ein einziger gezielter Druck befördert den festsitzenden Brocken heraus, gefolgt von einem tiefen, freien Atemzug.",
+            "ko": "Aus ungünstiger Haltung gelingt es erst beim dritten Nachfassen, die Atemwege endlich freizubekommen."
+          },
+          {
+            "t": "Mit dem Löffelstiel gezielt den Zungengrund drücken, um Würgereiz auszulösen und den Brocken auszuwerfen",
+            "stat": "cra",
+            "ok": "Mit flinker, ruhiger Hand löst sich der Pfropf auf Anhieb und bringt dir tosenden Beifall der Runde ein.",
+            "ko": "Zusammengebissene Zähne sperren den Mund, bis eine zusätzliche Nadel am Handpunkt hilft, den Brocken hervorzuwürgen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d18",
+      "m": "scene",
+      "title": "Steifen Rücken mit Moxa wärmen: {a}",
+      "ladder": [
+        "Alte Nachbarin vom Gemüsegarten",
+        "Frau mit Wasserkrug am Brunnen",
+        "Alter Tagelöhner mit Holztrage",
+        "Weberin vor dem Webstuhl",
+        "Fährmann mit schwerem Ruder",
+        "Dienstälterer Schreiber des Kreisamtes",
+        "Meldereiter der Poststation",
+        "Altgedienter Hauptmann nach Marsch in Rüstung",
+        "Betagter Gelehrter der Königlichen Vorlesung",
+        "Würdiger Altminister nahe dem Thron"
+      ],
+      "scene": {
+        "setup": "Erstarrtes Kreuz — {a}: Auf einen Stock gestützt erscheint der Patient mit von Kälte und Plackerei steifem Rückgrat. Um tief sitzende Kälte zu vertreiben, muss fein geriebener Beifuß genau auf die Leitpunkte gesetzt werden.",
+        "opts": [
+          {
+            "t": "Gut gereiften Beifuß reiskorngroß formen und milde Wärme ohne Brandspur einziehen lassen",
+            "stat": "cra",
+            "ok": "Ohne jedes Brandmal dringt wohltuende Wärme tief ein, sodass der Geheilte aufrecht gestreckt nach Hause geht.",
+            "ko": "Ungleich große Moxakegel werden an einer Stelle zu heiß; der Patient zuckt zusammen und streift die Glut früh ab."
+          },
+          {
+            "t": "Nieren- und Rückenleitbahnen abtasten und Moxapunkte genau mit warmen Packungen abstimmen",
+            "stat": "int",
+            "ok": "Da das Zentrum der Kälte exakt getroffen wird, lösen sich dumpfer Rückenschmerz und Beintaubheit auf einmal.",
+            "ko": "Oberflächliche Muskeln lockern sich zwar, doch tiefe Kälte bleibt, sodass bald eine weitere Sitzung nötig wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d19",
+      "m": "scene",
+      "title": "Reisepillen drehen: {a}",
+      "ladder": [
+        "Landgelehrter auf dem Weg zur Staatsprüfung",
+        "Schar fahrender Hausierer",
+        "Hafenmatrosen eines Salzschiffes",
+        "Eilboten der Fernpostroute",
+        "Flottensoldaten des Steuergetreidegeleits",
+        "Geheimer Königlicher Inspektor mit Gefolge",
+        "Grenzkommandant vor dem Amtsantritt im Norden",
+        "Gesandtschaft auf großer Überfahrt",
+        "Wintersonnenwende-Gesandtschaft nach Peking",
+        "Leibgarde des Königlichen Badezuges"
+      ],
+      "scene": {
+        "setup": "Weiter Weg — {a}: Vor dem Aufbruch bittet man dich um handliche Reisepillen gegen fremdes Wasser, Magendrücken und Hitze unterwegs. Die Pillen müssen feuchtefest und leicht zu schlucken sein.",
+        "opts": [
+          {
+            "t": "Honig und Kräuterpulver exakt abstimmen und feste, runde Beruhigungs- sowie Verdauungspillen rollen",
+            "stat": "cra",
+            "ok": "Gleichmäßige, duftende Pillen in Ölpapier und Wachsdosen begeistern die Reisenden als wahrer Schatz für unterwegs.",
+            "ko": "Etwas zu viel Honig lässt die Pillen aneinanderkleben, sodass du nochmals Pulver darüberstäuben und neu verpacken musst."
+          },
+          {
+            "t": "Wasserqualität und örtliche Leiden des Reiseziels bedenken und ein passendes Arzneiset zusammenstellen",
+            "stat": "int",
+            "ok": "Weil du vorsorglich auch Mittel gegen Wasserwechsel beilegst, erreicht dich später froher Dank über eine sichere Heimkehr.",
+            "ko": "Vor allem auf Erkältungsmittel bedacht fällt unterwegs das Mittel gegen Durchfall etwas zu knapp aus."
+          },
+          {
+            "t": "Passend zur Reisegruppe einen vernünftigen Paketpreis aushandeln und feste Abnahme vereinbaren",
+            "stat": "biz",
+            "ok": "Saubere Kästchen und reichliche Stückzahl überzeugen so sehr, dass man dir künftig vor jeder Reise Aufträge zusichert.",
+            "ko": "Großzügig bemessene Zutaten bringen dir zwar viel Lob ein, lassen aber kaum Gewinn in der Kasse übrig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d20",
+      "m": "scene",
+      "title": "Arzneiverweigerer überzeugen: {a}",
+      "ladder": [
+        "Abergläubische Alte aus der Gasse",
+        "Schifferfamilie voll Vertrauen auf Schamanenrituale",
+        "Reiche Hausherrin mit Abscheu vor bitterem Sud",
+        "Starrköpfiger Hausherr des Stammhauses",
+        "Landbeamtensippe voll Amulettzettel",
+        "Eigensinniger fastender Konfuzianerschüler",
+        "Standesstolzer Kreisbeisitzer",
+        "Alter Feldherr voller Misstrauen gegen Ärzte",
+        "Mächtiges Hauptstadthaus im bloßen Gebetseifer",
+        "Betagte Palasthofdame, die jede Schale wegstößt"
+      ],
+      "scene": {
+        "setup": "Sturer Widerstand — {a}: Trotz ernster Krankheit weist man im Haus die Arzneischale zurück und erklärt Heilkunst für nutzlos. Lässt sich dieser Eigensinn nicht erweichen, wächst ein heilbares Leiden zu ernster Gefahr.",
+        "opts": [
+          {
+            "t": "Gebete und Hingabe achten und heilende Wurzeln des Himmels als Teil ebendieser Fürsorge deuten",
+            "stat": "cha",
+            "ok": "Warmherzige Worte ohne Kränkung lösen den Trotz; die Schale wird geleert, und schon bald setzt Besserung ein.",
+            "ko": "Die Mauer des Eigensinns bröckelt nur halb, sodass du lediglich etwas Arzneisaft unter dünnen Reisschleim mischen kannst."
+          },
+          {
+            "t": "Gegenwärtige Beschwerden und kommende Anzeichen treffsicher benennen, um Vertrauen in deine Kunst zu wecken",
+            "stat": "spe",
+            "ok": "Als jedes genannte Zeichen genau zutrifft, weicht Unglaube tiefem Staunen, und man bittet selbst um Arznei.",
+            "ko": "Allzu unverblümte Worte jagen eher Schrecken ein; nur knapp vor der Türabweisung kannst du ein Arzneipäckchen dalassen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d21",
+      "m": "scene",
+      "title": "Quälenden Husten lindern: {a}",
+      "ladder": [
+        "Erkältetes Schulkind im Jahreszeitenwechsel",
+        "Rauchgeplagter Herdknecht",
+        "Steinstaub atmender Steinmetzlehrling",
+        "Flussfährmann im eisigen Uferwind",
+        "Heiserer Marktschreier der Morgengasse",
+        "Schmiedemeister im feinen Eisenstaub",
+        "Von Nachtlektüre geschwächter Gelehrter",
+        "Kreislandrat mit altem Bronchialleiden",
+        "Heerführer aus dem schneidenden Nordsturm",
+        "Schlafloser Altminister in kalter Zugluft"
+      ],
+      "scene": {
+        "setup": "Trockener Reizhusten — {a}: Unablässiges Husten raubt die Nachtruhe und zieht stechenden Brustschmerz nach sich. Die ausgedörrte Lunge muss befeuchtet und zäher Schleim gelöst werden, um freien Atem zu schenken.",
+        "opts": [
+          {
+            "t": "Gedämpfte Heilbirne mit Ballonblumenwurzel, Honig und Ingwer samt Lungenkräutersud reichen",
+            "stat": "int",
+            "ok": "Süß-warme Heilkraft benetzt die Kehle, lässt die Hustenanfälle abebben und schenkt endlich wieder tiefen Schlaf.",
+            "ko": "Der Sud mundet zwar mild, doch ein kalter Windzug reizt den Hals erneut und macht weitere Kräutergaben nötig."
+          },
+          {
+            "t": "Am Lungenpunkt des Rückens warme Schröpfköpfe und erwärmte Nadeln setzen, um die Brustenge zu lösen",
+            "stat": "cra",
+            "ok": "Mit strahlendem Gesicht erhebt sich der Kranke und rühmt, wie frei und leicht sich die bedrückte Brust nun anfühlt.",
+            "ko": "Ein plötzlicher Hustenstoß lässt die Nadelstelle verrutschen, sodass du die Behandlung behutsam mit warmen Umschlägen abschließt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d22",
+      "m": "scene",
+      "title": "Entzündete Augen spülen: {a}",
+      "ladder": [
+        "Kinder nach dem Schlammspiel am Bach",
+        "Küchenleute der verqualmten Schenke",
+        "Drescher im fliegenden Gerstengrannenstaub",
+        "Schüler nach dem sommerlichen Bachbad",
+        "Fischer im salzigen Hafenwind",
+        "Hausierergruppe im Marktquartier",
+        "Rekruten in der engen Kasernenstube",
+        "Festungsarbeiter im dichten Baustaub",
+        "Kaufmannsgilde der Hauptstadt-Ladenzeile",
+        "Anwärter der Militärprüfung vor dem Bogenschießen"
+      ],
+      "scene": {
+        "setup": "Ansteckendes Augenleiden — {a}: Gerötete, verklebte Augen greifen in der Gruppe rasch um sich. Niemand darf sich die Lider reiben, und klare Kräuterspülung muss die Hitze rasch auswaschen.",
+        "opts": [
+          {
+            "t": "Goldfaden und Chrysantheme abkochen, kühl und glasklar abseihen und die gereizten Augen spülen",
+            "stat": "int",
+            "ok": "Das brennende Hitzegefühl weicht wie fortgewaschen, und Schwellung wie Rötung klingen zusehends ab.",
+            "ko": "Der etwas kräftig geratene Sud brennt in den Augen, sodass du rasch mit klarem, abgekochtem Wasser nachspülst."
+          },
+          {
+            "t": "Getrennte Tücher und Waschschüsseln vorschreiben, um die Ansteckungskette zu durchbrechen",
+            "stat": "tac",
+            "ok": "Einfache, klare Sauberkeitsregeln bewahren alle noch Gesunden zuverlässig vor einer Ansteckung.",
+            "ko": "Aus alter Gewohnheit greifen manche weiter zum Gemeinschaftstuch, bis erst nach einer Runde Beschwerden Ruhe einkehrt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d23",
+      "m": "scene",
+      "title": "Arzneikochen anleiten: {a}",
+      "ladder": [
+        "Frisch eingestellter Laufjunge",
+        "Erster Lehrling am Kräutermesser",
+        "Lehrjunge am Kohlenbecken",
+        "Junger Heilschüler aus dem Nachbardorf",
+        "Fünf Lehrlinge der Kreis-Kräutergasse",
+        "Anwärter der Provinzialheilstube",
+        "Abgeordnete Heilschüler der Armenstation",
+        "Neue Heilerinnen und Schüler der Volksapotheke",
+        "Frisch geprüfte Medizinalbeamte",
+        "Nachwuchsärzte der Königlichen Palastapotheke"
+      ],
+      "scene": {
+        "setup": "Unsichere Handgriffe — {a}: Kaum überlässt du Arzneitopf und Schneidmesser den Anfängern, kocht der Sud bei zu starker Glut ein oder die Scheiben geraten ungleich dick. Ohne saubere Grundlagen lässt sich ihnen keine Arbeit anvertrauen.",
+        "opts": [
+          {
+            "t": "Handgelenkwinkel am Schneidmesser und das Ablesen der Glut an der Kohlenflamme vormachen",
+            "stat": "cra",
+            "ok": "Papierdünne Kräuterscheiben und milder Sudduft überzeugen sofort; mit wachem Blick ahmen sie deine Griffe sauber nach.",
+            "ko": "Stummes Vormachen ohne genug Erklärung führt beim Nachahmen prompt dazu, dass wieder ein Topf überkocht."
+          },
+          {
+            "t": "Statt Fehler zu schelten ruhig bewusst machen, dass an jeder Dosis ein Menschenleben hängt",
+            "stat": "cha",
+            "ok": "Mit gefestigter Haltung wachen sie gewissenhaft vor dem Kohlenbecken und sieden tadellose Arzneitränke.",
+            "ko": "Vor lauter Ehrfurcht verkrampfen ihre Hände, sodass du bis zum Schluss neben ihnen auf die Glut achten musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d24",
+      "m": "scene",
+      "title": "Fremde Heilstoffe erforschen: {a}",
+      "ladder": [
+        "Getrocknete Frucht einer Südinsel",
+        "Kräuterwurzel von Seeleuten aus Ryukyu",
+        "Baumrinde eines Händlers aus Waegwan",
+        "Importdroge der Grenzkaufleute aus Uiju",
+        "Duftharz eines südlichen Handelsschiffes",
+        "Seltenes Mineral eines Pekinger Kaufmanns",
+        "Gewürzsamen einer Westkarawane",
+        "Übersee-Fieberkraut eines Dolmetschers",
+        "Seltene Wunderpflanze fremder Gesandter",
+        "Versiegeltes Übersee-Tributkraut der Hofkammer"
+      ],
+      "scene": {
+        "setup": "Unbekannte Probe — {a}: Ein nie zuvor gesehenes Muster gelangt in deine Hände. Gerüchte preisen seine Heilkraft bei schweren Leiden, doch ohne Kenntnis von Wirkung und Giftigkeit darf kein Kranker es einnehmen.",
+        "opts": [
+          {
+            "t": "Geschmack, Duft sowie Löslichkeit in Wasser und Weingeist nach Regeln der Kräuterkunde prüfen und aufzeichnen",
+            "stat": "int",
+            "ok": "Du entschlüsselst kühlende Natur, feine Giftigkeit sowie richtige Aufbereitung und gewinnst eine kostbare neue Geheimzutat.",
+            "ko": "In keinem Buch verzeichnet gibt das Muster nur die Hälfte seiner Natur preis, weshalb du es vorerst vorsichtig in Salben nutzt."
+          },
+          {
+            "t": "Dolmetscher und fremde Kaufleute befragen, um Einnahmeweise und Verbote im Herkunftsland zu erfahren",
+            "stat": "spe",
+            "ok": "Du erfährst den entscheidenden Kniff heimischer Heiler, das Gift durch Mitkochen von Ingwer zu bannen, und nutzt es sicher.",
+            "ko": "Holprige Übersetzung liefert prahlerische Geschichten statt genauer Mengen, sodass du die Dosierung selbst erproben musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "d25",
+      "m": "scene",
+      "title": "Erschöpfte Versprengte versorgen: {a}",
+      "ladder": [
+        "Gerettete Hausierer aus Bergnot",
+        "Erschöpfte Bauern vom Deichbau im Starkregen",
+        "Verletzte Dorfbewohner nach Räuberüberfall",
+        "Sturmgezeichnete Fischer nach schwerer Heimfahrt",
+        "Provinzmiliz nach hartem Festungsdrill",
+        "Häschertrupp nach der Räuberjagd",
+        "Frondienstleute der Hochwasserhilfe",
+        "Seesoldaten nach Abwehr von Piraten",
+        "Abgelöste Grenzwächter des Nordens",
+        "Heimgekehrte Freiwillige und Soldaten nach großem Krieg"
+      ],
+      "scene": {
+        "setup": "Massenandrang — {a}: Nach schwerer Prüfung strömen Verwundete und völlig Entkräftete auf einmal herbei. Bei knappen Helfern und Kräutern entscheidet kluge Einteilung darüber, wen du zuerst rettest.",
+        "opts": [
+          {
+            "t": "Schwerverletzte und leicht Erschöpfte in drei klare Reihen teilen und durch die Hilfszelte leiten",
+            "stat": "tac",
+            "ok": "Dank straffer Ordnung werden Schwerverletzte zuerst versorgt, sodass am Ende jeder Einzelne wieder zu Kräften kommt.",
+            "ko": "Lautstarke Leichtverletzte drängen nach vorn und verwandeln das Zelt in ein schweißtreibendes Durcheinander."
+          },
+          {
+            "t": "In großen Kesseln gesalzenen Reisschleim und Stärkungssud zugleich kochen, um zuerst die Kräfte zu heben",
+            "stat": "int",
+            "ok": "Warmer Heilschleim und kräftiger Sud bringen Farbe in blasse Gesichter, und überall in den Zelten wird Dank laut.",
+            "ko": "Zu wenige Kessel verzögern die Ausgabe an die hinteren Reihen, sodass einige in der Kälte frösteln."
+          },
+          {
+            "t": "Unversehrte ermutigen, beim Verbinden und Wasserholen tatkräftig mitanzupacken",
+            "stat": "cha",
+            "ok": "Kameradschaftliche Hilfe erwacht im ganzen Lager und bewältigt mühelos die Arbeit von zehn Ärzten.",
+            "ko": "Alle sind zu erschöpft zum Helfen, sodass du mit einem einzigen Gehilfen atemlos hin und her eilen musst."
+          }
+        ]
+      }
+    }
+  ]
+}

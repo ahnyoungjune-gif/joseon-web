@@ -1,0 +1,1018 @@
+{
+  "job": "thug",
+  "name": "Straßenschläger",
+  "chapters": [
+    "Hintergassen-Laufbursche",
+    "Jungfaust vom Marktplatz",
+    "Schänken-Türsteher",
+    "Vorposten der Gassenbande",
+    "Marktplatz-Problemlöser",
+    "Bandenboss am Fähranleger",
+    "Wächter des Kreismarkts",
+    "Hauptstadt-Bandenführer",
+    "Gönner der Sechs-Gilden-Straße",
+    "Ehrenführer der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "tg01",
+      "m": "scene",
+      "title": "Randalierenden Trunkenbold aus {a} werfen",
+      "ladder": [
+        "einer Reiswein-Hütte am Hang",
+        "einer Nudelstube am Bach",
+        "einem Katersuppen-Stand vorm Tor",
+        "einer Fischbrei-Bude an der Fähre",
+        "einer Ochsensuppen-Schänke am Posthof",
+        "einer Rindersuppen-Schänke hinter dem Kreisamt",
+        "der Trübwein-Schänke Baedari",
+        "einer Schänke an der Jongno-Kreuzung",
+        "der Klarwein-Halle am Namdaemun",
+        "einer Vergnügungsschänke am Mapo-Ufer"
+      ],
+      "scene": {
+        "setup": "In {a} kippt ein sturzbetrunkener Schläger einen Tisch um und brüllt bis unter das Dachgebälk. Erschrockene Gäste weichen zurück, während der Wirt den Tränen nahe um sein Geschirr bangt, falls der Kerl nicht rasch vor der Tür landet.",
+        "opts": [
+          {
+            "t": "Packe ihn mit einem Griff an Gürtel und Kragen, hebe ihn hoch und setze ihn draußen auf die Bank",
+            "stat": "str",
+            "ok": "Nach draußen geschleppt, bevor er treten konnte, schnarchte der Betrunkene an der kühlen Luft bald friedlich unter dem Beifall der Gäste.",
+            "ko": "Weil er sich an einen Pfeiler klammerte, kippte ein Suppentisch um, bevor ihn heftiges Schieben aus der Tür beförderte."
+          },
+          {
+            "t": "Lache herzlich, lege ihm einen Arm um die Schulter und locke ihn mit einem angeblich besseren Gelage nach draußen",
+            "stat": "cha",
+            "ok": "Sofort besänftigt trottete der Betrunkene hinaus, nannte alle Brüder und ließ jede einzelne Schale heil.",
+            "ko": "Da er eine List witterte, brüllte er noch lauter und zog ein mühsames Zerren an der Tür in die Länge."
+          },
+          {
+            "t": "Tippe mitten im Schwung sein Standbein am Knöchel an, sodass ihn die eigene Wucht platt zu Boden setzt",
+            "stat": "tac",
+            "ok": "Der harte Sturz auf den Hintern nahm ihm jeden Übermut, und Kameraden führten ihn zahm davon.",
+            "ko": "Durch sein wildes Taumeln ging der Feger daneben und fegte zwei Weinkrüge klirrend vom Tresen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg02",
+      "m": "scene",
+      "title": "Herumtreiber verjagen, die {a} zusetzen",
+      "ladder": [
+        "einem alten Strohsandalen-Flechter",
+        "einem struppigen Malzbonbon-Jungen",
+        "einer Frau mit einem Tofukorb auf dem Kopf",
+        "einem Kesselflicker mit kleinem Blasebalg",
+        "einer Witwe mit Baumwollballen auf einer Matte",
+        "einem Kiepenhändler beim Absetzen seiner Tonkrüge",
+        "einem Wanderkrämer mit Trockenfisch auf Stroh",
+        "einem Kornhändler beim Reisabmessen in der Korngasse",
+        "einem Pinsel- und Tuschehändler unter der Gwangtonggyo",
+        "einem Fischmakler auf dem Chilpae-Markt"
+      ],
+      "scene": {
+        "setup": "Fremde Streuner flegeln sich direkt vor {a} hin und fordern lautstark Schutzgeld. Hart erarbeitete Waren drohen im Schlamm zu landen, wenn niemand dazwischengeht.",
+        "opts": [
+          {
+            "t": "Verdrehe dem Anführer mit einem scharfen Knacken das Handgelenk und brülle das Pack an, sofort zu verschwinden",
+            "stat": "str",
+            "ok": "Kreidebleich vor dieser eisernen Griffkraft stoben die Strolche ohne zurückzublicken davon, während die Händler jubelten.",
+            "ko": "Alle drei stürmten gemeinsam los, rissen im staubigen Handgemenge eine Ärmelnaht auf und zogen erst dann ab."
+          },
+          {
+            "t": "Nenne mit ruhiger, eisiger Stimme die Marktregeln und den Namen unserer Bande, damit sie von selbst abziehen",
+            "stat": "spe",
+            "ok": "Eingeschüchtert von ruhiger Haltung und stechendem Blick hüstelten die Streuner nervös und schlichen davon.",
+            "ko": "Da die Auswärtigen den Namen nicht kannten, höhnten sie laut, sodass Fäuste ihnen Manieren beibringen mussten."
+          },
+          {
+            "t": "Rufe benachbarte Standbetreiber zu einem engen Ring zusammen, um ihre Schikane öffentlich bloßzustellen",
+            "stat": "tac",
+            "ok": "Umzingelt von Dutzenden finster blickenden Marktleuten zogen die Schläger die Köpfe ein und huschten fort.",
+            "ko": "Verängstigte Händler zögerten im Hintergrund und überließen dir ein hartes Drei-gegen-eins im Dreck."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg03",
+      "m": "scene",
+      "title": "Ausstehendes Geld für {a} von einem dreisten Zechpreller eintreiben",
+      "ladder": [
+        "angeschriebene Zechen im Eckladen",
+        "Schmiedelohn fürs Hackenschärfen",
+        "Akkord-Nählohn",
+        "Mahllohn in der Wassermühle",
+        "Fährlohn für übergesetzte Fracht",
+        "Pferdefutter und Stallunterkunft",
+        "Dachsparren-Holz vom Holzhof",
+        "Seiden-Kreditschulden beim Tuchladen",
+        "Ginsengsud-Rechnungen beim Apotheker",
+        "Frachtgebühren eines Flusskahns"
+      ],
+      "scene": {
+        "setup": "Die Zahlung für {a} ist längst überfällig, doch ein schamloser Schuldner stellt sich ohne mit der Wimper zu zucken dumm. Völlig verzweifelt bittet der kleine Betreiber um Hilfe, wenigstens den Grundbetrag einzutreiben.",
+        "opts": [
+          {
+            "t": "Stelle dich mit verschränkten Armen samt deinen Leuten vors Haupttor, bis das Getuschel der Nachbarn an seinem Stolz nagt",
+            "stat": "cha",
+            "ok": "Unter den Blicken der Nachbarn knallrot angelaufen, eilte der Schuldner heraus und reichte beidhändig eine volle Münzschnur.",
+            "ko": "Weil er sich heimlich durch das Hintertor davonschlich, stand deine Truppe bis Sonnenuntergang mit leeren Händen da."
+          },
+          {
+            "t": "Lege die unterzeichneten Kerbholz-Zettel auf den Tisch und zwinge ihn zur Wahl zwischen Barzahlung oder Klage beim Magistrat",
+            "stat": "biz",
+            "ok": "Von der lückenlosen Rechnung in die Enge getrieben, zog der Schuldner einen versteckten Geldbeutel unter einer Truhe hervor.",
+            "ko": "Sein Versuch, staubigen Hausrat statt Kupfermünzen anzudrehen, drückte den Ertrag am Ende auf die Hälfte."
+          },
+          {
+            "t": "Hebe den Mühlstein im Hof schweigend mit einer Hand an einen anderen Platz, um rohe Kraft zu beweisen",
+            "stat": "str",
+            "ok": "Bis ins Mark erschüttert von dieser Muskelkraft, zahlte der zitternde Schuldner den Betrag samt großzügigem Laufgeld.",
+            "ko": "Bei der Kraftprobe splitterte ein Sojakrug-Deckel daneben, was lautstarken Streit um das zerbrochene Tonzeug auslöste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg04",
+      "m": "scene",
+      "title": "Gezinktes Spiel auf Kosten von {a} sprengen",
+      "ladder": [
+        "einem Dorfältesten nach dem Ochsenverkauf",
+        "einem Knecht mit seinem Jahreslohn",
+        "einem Junggesellen mit seinem Heiratsersparten",
+        "einem Holzfäller mit seinen Brennholz-Münzen",
+        "einem Salzhändler mit leerer Tragekiepe",
+        "einem Bergsucher nach dem Wildginseng-Verkauf",
+        "einem jungen Schiffer eines Steuerkorn-Kahns",
+        "einem Landgelehrten vor der Hauptstadt-Prüfung",
+        "einem Kreisschreiber mit Tributgeldern",
+        "einem Boten einer Gaeseong-Händlergilde"
+      ],
+      "scene": {
+        "setup": "In einer stillen Ecke locken Schlepper auf einer Matte, um den Geldbeutel von {a} zu leeren. Gezinkte Steine haben den kostbaren Gurt fast geleert, also musst du sofort eingreifen.",
+        "opts": [
+          {
+            "t": "Decke den doppelten Stein im Ärmel des Gebers auf und entlarve den Trick vor allen Zuschauern",
+            "stat": "int",
+            "ok": "Zwei gleiche Steine klapperten aus seinem Ärmel, ließen den Schwindel platzen und retteten jede Münze.",
+            "ko": "Da er den Ersatzstein blitzschnell verschluckte, fehlte jeder Beweis und ein lautstarkes Wortgefecht entbrannte."
+          },
+          {
+            "t": "Stampfe hart mitten auf die Matte, um das Spiel zu stoppen, und packe zwei Schlepper mit je einer Faust am Kragen",
+            "stat": "str",
+            "ok": "Eingeschüchtert von der donnernden Gewalt ließen die Betrüger den Einsatz liegen und rannten die Gasse hinab.",
+            "ko": "Fliehende Schlepper warfen lose Kupfermünzen in die Luft und zwangen dich zu einer mühsamen Jagd im Straßenstaub."
+          },
+          {
+            "t": "Mische dich scheinbar leichtgläubig in die Runde und schnappe dir das Handgelenk des Gebers mitten beim Tausch",
+            "stat": "tac",
+            "ok": "Auf frischer Tat ertappt, rückte der Geber auch jedes Kupferstück heraus, das er früheren Opfern abgeknöpft hatte.",
+            "ko": "Ein wachsamer Späher pfiff frühzeitig Warnung, sodass die Bande ihre Matte zusammenraffte und verschwand."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg05",
+      "m": "scene",
+      "title": "Revierstreit bei {a} beilegen",
+      "ladder": [
+        "dem Fähr-Ladeplatz am Dorftor",
+        "dem Brennholzmarkt an der Bachbrücke",
+        "einem Holzkohleplatz vor der Stadtmauer",
+        "dem Ochsenkarren-Hof an der Kreuzung",
+        "einem Floß-Anleger an der Flussfähre",
+        "dem Wagenhof am Kreismarkt",
+        "dem Lastkahn-Kai am Steuerspeicher",
+        "dem Salz-Pier im Hafen Seogang",
+        "dem Holz-Umschlagplatz am Fluss Yongsan",
+        "dem Tiefwasser-Ankerplatz von Jemulpo"
+      ],
+      "scene": {
+        "setup": "Bei {a} stehen sich erfahrene Träger und eine eindringende Truppe mit kräftigen Tragegestell-Stützen gegenüber. Ein einziger Funke löst eine Schlägerei aus, die wertvolle Fracht direkt in Schlamm und Wasser stürzt.",
+        "opts": [
+          {
+            "t": "Tritt genau zwischen beide Reihen und zerbrich die dickste Eichenstütze mit bloßen Händen, um Ruhe zu erzwingen",
+            "stat": "str",
+            "ok": "Still wie mit Eiswasser übergossen senkten beide Anführer ihre Stöcke und baten um eine faire Schlichtung.",
+            "ko": "Hitzköpfe stürmten gleichzeitig von beiden Seiten vor und verpassten dir eine geprellte Schulter, bevor sie abließen."
+          },
+          {
+            "t": "Erstelle auf der Stelle einen Schichtplan, der Morgenkähne und Abendkarren gerecht unter beiden Gruppen aufteilt",
+            "stat": "biz",
+            "ok": "Die klare Rechnung ohne Benachteiligung für beide Seiten brachte Nicken und einen festen Handschlag.",
+            "ko": "Das Gezänk um die besten Mittagsschichten zog die Gespräche in kleinliches Pfennigfuchsen."
+          },
+          {
+            "t": "Erinnere beide Anführer scharf daran, dass beschädigte Fracht die Händler für alle Aufträge streichen lässt",
+            "stat": "spe",
+            "ok": "Die Aussicht auf leere Reisschalen kühlte das erhitzte Blut ab und schickte beide Reihen zurück an die Arbeit.",
+            "ko": "Heißblütige Burschen brüllten, Ehre gehe vor Lohn, sodass du dich heiser reden musstest, um sie zu beruhigen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg06",
+      "m": "scene",
+      "title": "Raufbolde vertreiben, die {a} blockieren",
+      "ladder": [
+        "eine enge Mauergasse am Brunnen",
+        "die Hintergasse hinter dem Schutzbaum",
+        "einen Einplankensteg über den Bach",
+        "einen Hangpfad vorbei am Steinhügel",
+        "einen Bambuspfad hinter der Konfuzius-Schule",
+        "den Weidendamm-Pfad vor dem Südtor",
+        "eine Bukchon-Ziegeldach-Gasse",
+        "den Brückenkopf der Supyogyo am Cheonggyecheon",
+        "den Wehrgang-Pfad neben dem Sungnyemun",
+        "die Wangsimni-Nachtstraße vor dem Osttor"
+      ],
+      "scene": {
+        "setup": "In der Dämmerung versperren stämmige Raufbolde {a} und rempeln Passanten absichtlich an, um Händel zu suchen. Verängstigte Nachbarn nehmen weite Umwege in Kauf, um überhaupt heimzukommen.",
+        "opts": [
+          {
+            "t": "Ramme den Anführer im vollen Lauf mit der Schulter, strecke ihn in den Staub und mach den Weg frei",
+            "stat": "str",
+            "ok": "Als ihr Boss nach einem felsenfesten Stoß der Länge nach hinfiel, stob der Rest wie trockenes Laub auseinander.",
+            "ko": "Dem bulligen Klotz Schlag um Schlag zu trotzen kostete aufgeschürfte Knöchel, bevor die Gasse wieder frei war."
+          },
+          {
+            "t": "Lasse beiläufig fallen, dass die Nachtwache gerade um die ferne Ecke biegt",
+            "stat": "tac",
+            "ok": "Aufgeschreckt beim Gedanken an die Schlagstöcke der Wache stoben die Schläger durch die Seitengassen davon.",
+            "ko": "Ein gewitzter Späher spähte um die Ecke, durchschaute den Bluff und erzwang doch noch eine Schlägerei."
+          },
+          {
+            "t": "Tadle sie mit tiefer, fester Stimme dafür, einen Weg zu entehren, den die Ältesten des Viertels gehen",
+            "stat": "cha",
+            "ok": "Eingeschüchtert von ruhiger Autorität und schierer Ausstrahlung wichen die Raufbolde still zur Seite und gaben die Straße frei.",
+            "ko": "Die betrunkenen Halbstarken hörten auf keine würdigen Worte, bis ein kräftiger Griff an den Kragen sie zur Vernunft rüttelte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg07",
+      "m": "scene",
+      "title": "Nächtliche Wache: {a}",
+      "ladder": [
+        "ein Kornschuppen hinter einem Bauernhaus",
+        "ein Sesamlager einer Ölmühle",
+        "eine Gärkrug-Hütte einer Brauerei",
+        "ein Roheisen-Schuppen einer Schmiede",
+        "ein Frachtlager der Markt-Tuchgilde",
+        "ein Trockenfisch-Lager eines Fährhändlers",
+        "ein Speicher des Bezirks-Kräutermarkts",
+        "ein Seidengewölbe der Sechs Gilden in Hanyang",
+        "ein Salzlager eines Mapo-Flusshändlers",
+        "eine Hauptschatzkammer der Ginseng-Gilde in Songdo"
+      ],
+      "scene": {
+        "setup": "Gerüchte über umherstreifende Kleindiebe rauben dem Besitzer den Schlaf, sodass er um Schutz bittet; bewacht wird {a}. Dichte Wolken verschlucken selbst das Mondlicht in pechschwarzer Nacht, weshalb du auf jeden noch so leisen Schritt achten musst.",
+        "opts": [
+          {
+            "t": "Stelle die jüngeren Brüder abwechselnd zu zweit in Mauerschatten und Dachzugängen auf, damit keine Ameise vorbeischlüpft",
+            "stat": "tac",
+            "ok": "Ein Einbrecher, der im Morgengrauen über die Mauer kletterte, blickte direkt in wachsame Augen und ergriff panisch die Flucht.",
+            "ko": "Ein einnickender Wächter hätte beinahe ein Klappern am Riegel überhört, stürzte aber noch rechtzeitig vor und verjagte den Eindringling."
+          },
+          {
+            "t": "Entzünde ein Wachfeuer mitten im Hof und sitze dort unbeirrt auf einen dicken Eichenknüppel gestützt",
+            "stat": "str",
+            "ok": "Riesige Schatten im Feuerschein und ein dröhnendes Räuspern hielten Diebe die ganze Straße fern.",
+            "ko": "Stocksteif im kalten Nachttau auszuharren, ließ alle Gelenke bis zum Sonnenaufgang bretthart werden."
+          },
+          {
+            "t": "Spanne kleine Messingglöckchen straff über Schlösser und Fenstergitter, damit jede Berührung klingelt",
+            "stat": "cra",
+            "ok": "Ein einziges Klingeln am hinteren Gitter genügte, und blitzschnelle Hände packten den Einbrecher am Kragen.",
+            "ko": "Streunende Katzen lösten die Glöckchenschnur bis zum Morgen dreimal aus und sorgten für nervöse Fehlalarme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg08",
+      "m": "scene",
+      "title": "Strenge Manieren einbläuen: {a}",
+      "ladder": [
+        "der jüngste Laufbursche, der einen Botengang schwänzte",
+        "ein Neuling, der seine Suppe anschreiben ließ",
+        "ein Gassenbursche, der Händler frech anpöbelte",
+        "ein Anführer, dessen Suffprahlerei eine Schlägerei entfachte",
+        "ein Bandenmitglied, das Fährträger schikanierte",
+        "ein Marktschläger, erwischt an den Würfelmatten",
+        "ein Hitzkopf der Nebentruppe, der im Nachbarviertel Streit suchte",
+        "ein junger Unterboss mit Zechschulden in der Hauptstadt",
+        "ein Truppführer, der beim Karawanengeleit faulenzte",
+        "ein Zweigstellenboss, der den Namen der Bande für Gratisgelage missbrauchte"
+      ],
+      "scene": {
+        "setup": "Klagen der Nachbarschaftsältesten haben das Hauptquartier erreicht; verantwortlich ist {a}. In einer Bruderschaft der Ehre verlangt jede Schikane gegen einfache Leute nach einer scharfen Zurechtweisung.",
+        "opts": [
+          {
+            "t": "Lass ihn vor der ganzen Truppe niederknien und schicke ihn dann sofort los, sich bei den geschädigten Nachbarn tief zu entschuldigen",
+            "stat": "cha",
+            "ok": "Von echter Scham getroffen wischte sich der Übeltäter die Tränen ab und fegte den Hof des Nachbarn blitzblank.",
+            "ko": "Vorneherum brav zu nicken und hinter dem Rücken zu murren brachte ihm eine zweite strenge Vorladung ein."
+          },
+          {
+            "t": "Verordne ihm Hintergassen-Fegen und schweres Wasserjoch-Tragen, damit ehrlicher Schweiß die Schuld abträgt",
+            "stat": "tac",
+            "ok": "Schweißgebadet unter schweren Wassereimern lernte er am eigenen Leib, wie hart das Volk sich seinen Reis verdient.",
+            "ko": "Da er beim Trödeln hinter einer Mauer erwischt wurde, musstest du bis zum letzten Eimer neben ihm Wache stehen."
+          },
+          {
+            "t": "Greife zum Zuchtstock und verpasse ihm stramme Hiebe auf die Waden, um das Gesetz der Bande einzuprägen",
+            "stat": "str",
+            "ok": "Eisig strenge Disziplin straffte sofort die lässige Haltung aller zusehenden Mitglieder im Hof.",
+            "ko": "Ihm hinterherzurennen, während er im Kreis durch den Hof flitzte, wirkte etwas wenig würdevoll."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg09",
+      "m": "scene",
+      "title": "Fliehenden Taschendieb fassen: {a}",
+      "ladder": [
+        "der Gürtel-Münzbeutel einer Großmutter",
+        "der Seidenbeutel mit Haarnadel einer jungen Braut",
+        "das Hanftuch mit Arzneigeld einer Bäuerin",
+        "der schweißfleckige Münzgürtel eines Hausierers",
+        "der Ärmelbeutel mit Ausweismarke eines Gelehrten",
+        "der lederne Lohnbeutel eines Zimmermanns",
+        "der Wildginseng-Seidengurt eines Wurzelsuchers",
+        "die Wechselmappe eines zugelassenen Kaufmanns",
+        "die Brokattasche mit Silberbarren eines Dolmetschers",
+        "das versiegelte Schuldschein-Kästchen eines Großhändlers"
+      ],
+      "scene": {
+        "setup": "Flinke Finger schnappen sich im dichten Marktgedränge blitzschnell die Beute und sausen davon wie der Wind; verschwunden ist {a}. Während der bestürzte Besitzer weinend zusammensinkt, musst du Abkürzungen durch Hintergassen im Kopf behalten, um die Flucht abzuschneiden.",
+        "opts": [
+          {
+            "t": "Springe über eine vertraute Abkürzungsmauer, um dem Dieb genau in der Fluchtgasse den Weg abzuschneiden",
+            "stat": "tac",
+            "ok": "Hinter einer blinden Kurve auf eine massive Muskelwand zu prallen ließ den verdutzten Dieb die Beute beidhändig übergeben.",
+            "ko": "Mit der Sandale an gestapeltem Tonzeug hängen zu bleiben kostete einen Schritt und erzwang einen Vollsprint."
+          },
+          {
+            "t": "Pflüge stiergleich an Tragegestellen und Ständen vorbei, um ihn im erbarmungslosen Sprint am Kragen zu packen",
+            "stat": "str",
+            "ok": "Unerschöpfliche Ausdauer jagte den keuchenden Beutelschneider so lange, bis ihn weiche Knie in den Staub warfen.",
+            "ko": "In der dichten Menge glitt sein Saum gerade so durch die Finger, sodass erst zusätzliche Läufer der Bande ihn einkreisten."
+          },
+          {
+            "t": "Gib den über den Markt verteilten Bandenbrüdern schrille Pfeifsignale, um ein Netz zusammenzuziehen",
+            "stat": "cha",
+            "ok": "Aus jeder Seitengasse hervorspringende Brüder fingen den Dieb wie eine Maus im Tonkrug ein.",
+            "ko": "Lauter Marktlärm übertönte einen Pfiff, sodass der Dieb zuerst durch eine unbewachte Gasse schlüpfte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg10",
+      "m": "scene",
+      "title": "Türwache gegen unfaire Räumung: {a}",
+      "ladder": [
+        "eine verwitwete Mutter in einer ärmlichen Miethütte",
+        "ein armer Gelehrtenschüler in einer strohgedeckten Nebenkammer",
+        "ein betagter Schmied in einem gemieteten Blasbalg-Schuppen",
+        "eine Großmutter, die in einer Scheune Sojablock-Paste gärt",
+        "ein Reiskuchen-Ehepaar mit Dämpftöpfen an der Straßenecke",
+        "eine Schankwirtin mit Suppenkessel in einer Marktecke",
+        "ein pensionierter Schreiber mit Bittschriften-Tisch am Amtstor",
+        "eine Nähstube neben einem Waschstein am Cheonggyecheon",
+        "ein alter Buchverleiher in einem Laden in einer Jongno-Seitengasse",
+        "eine Armenapotheke bescheidener Ärzte in Namchon"
+      ],
+      "scene": {
+        "setup": "Ein gieriger Vermieter lässt angeheuerte Schläger aufmarschieren, um den Hausrat auf die Straße zu werfen; betroffen ist {a}. Da noch klare Mietzeit im Vertrag steht, hilft nur noch, sich felsenfest in den Türrahmen zu stellen.",
+        "opts": [
+          {
+            "t": "Stehe unerschütterlich wie ein Berg auf der Schwelle und drohe, dass ein einziger angefasster Topf Fäuste nach sich zieht",
+            "stat": "str",
+            "ok": "Eingeschüchtert von der breitschultrigen Erscheinung legten die Miet-Schläger ihre Brechstangen ab und zogen sich zurück.",
+            "ko": "Von beiden Seiten gleichzeitig schiebende Schläger brachten die Türpfosten heftig zum Wackeln, bevor sie nachgaben."
+          },
+          {
+            "t": "Lege Mietquittungen samt Zeugen aus der Nachbarschaft vor und fordere Vertragsbruch-Strafen",
+            "stat": "int",
+            "ok": "Klare Vertragspunkte und die Standpauke der Ältesten trieben dem Vermieter die Röte ins Gesicht, bis er einlenkte.",
+            "ko": "Das dreiste Geschrei des starrköpfigen Vermieters zog das bittere Wortgefecht in praller Sonne endlos hin."
+          },
+          {
+            "t": "Nimm den Anführer der Miet-Schläger ruhig beiseite und appelliere an seine Straßenehre, den Armen keine Tränen abzupressen",
+            "stat": "cha",
+            "ok": "Als der gegnerische Boss die Wahrheit hörte, warf er dem Vermieter den Tagelohn vor die Füße und zog mit seinen Leuten ab.",
+            "ko": "Geldgierige Auswärtige kümmerten sich nicht um örtliche Ehre, sodass am Ende nur rohe Muskelkraft sie zurückdrängen konnte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg11",
+      "m": "scene",
+      "title": "Nachteskorte für einen Frachtkarren: {a}",
+      "ladder": [
+        "frische Ernte-Reissäcke für den Markttag",
+        "Baumwollballen für Steppdecken eines Hochzeitshauses",
+        "frische Hefelaibe auf dem Weg zu einer Brauerei",
+        "Messinggeschirr-Bündel für einen Geschirrladen",
+        "Trockenseelachs-Ballen für einen Hafenmakler",
+        "Maulbeerpapier-Rollen aus einer Kreispapiermühle",
+        "Hirschgeweih-Kisten für den Kräutermarkt",
+        "Weißporzellan-Truhen für Gilden der Hauptstadt",
+        "gemusterte Ganghwa-Binsenmatten als Amtstribut",
+        "Silbervasen-Kisten auf dem Weg zum Gilden-Haupttresor"
+      ],
+      "scene": {
+        "setup": "Gerüchte über Bergbanditen und wegelagerndes Gesindel am Pass bewegen einen nervösen Kaufmann, Wegeschutz anzuheuern. Geht auch nur ein Teil der Fracht verloren, nämlich {a}, bricht die Lebensgrundlage vieler zusammen, also gilt höchste Wachsamkeit bis über den Kamm.",
+        "opts": [
+          {
+            "t": "Schleudere an typischen Hinterhalt-Kurven vorab Steine ins dichte Weggebüsch, um Lauernde früh aufzuscheuchen",
+            "stat": "tac",
+            "ok": "Versteckte Wegelagerer glaubten sich entdeckt und flohen ungesehen in Panik, noch bevor der Karren vorbeirollte.",
+            "ko": "Beim Absuchen leerer Büsche vorn entgingen dir Räuber im Rücken, sodass rasche Paraden nötig wurden."
+          },
+          {
+            "t": "Halte eine helle Kiefernfackel hoch und schreite mit dröhnenden Rufen voraus, um Herausforderer abzuschrecken",
+            "stat": "str",
+            "ok": "Schwere Schritte und wilder Kampfgeist ließen dunkle Gestalten bis zur Stadt immer wieder ins Gebüsch zurückweichen.",
+            "ko": "Ein achsentief im Schlamm versunkenes Rad ließ vom Holzstemmen bei ständiger Schattenwacht die Arme schmerzen."
+          },
+          {
+            "t": "Schicke Grüße voraus an die Raufbolde der Passschenke, damit ortskundige Fackeln heikle Abschnitte leiten",
+            "stat": "cha",
+            "ok": "Ortskundige Schläger mit Laternen vorn und hinten machten den gefährlichen Nachtpass zum ruhigen Spaziergang.",
+            "ko": "Die Pass-Raufbolde großzügig in der Schenke freizuhalten kostete den halben Geleitschutzlohn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg12",
+      "m": "scene",
+      "title": "Platzstreit schlichten: {a}",
+      "ladder": [
+        "der gemeinsame Waschplatz am Dorfrand",
+        "die schattige Rastplattform neben dem Meilenpfahl",
+        "ein Bach-Schleusentor für zwei Reisfelder",
+        "eine begehrte Ecke am Eingang des Fünftagemarkts",
+        "der Anrufplatz für Fahrgäste am Bug der Fähre",
+        "eine Schöpfquelle für klares Bergtrinkwasser",
+        "ein früher Gemüsematten-Stand vor dem Stadttor",
+        "ein Hausierer-Zeltplatz am Glockenturm-Platz",
+        "der Fischkutter-Entladekai im Hafen von Mapo",
+        "der Ladeplatz vor einem Eishaus am Hangang"
+      ],
+      "scene": {
+        "setup": "Nachbarn streiten so erbittert um das Nutzungsrecht, dass sie sich beinahe an die Kragen gehen; umstritten ist {a}. Beide Seiten durch klare Wechselzeiten und Kreidelinien ihr Gesicht wahren zu lassen, ist besser als blaue Flecken.",
+        "opts": [
+          {
+            "t": "Stelle einen vollen Krug Reiswein zwischen sie, höre beiden geduldig zu und ziehe eine gerechte Linie",
+            "stat": "cha",
+            "ok": "Abgekühlt durch eine großzügige Schale Reiswein grinsten beide Seiten verlegen und nahmen die Grenze an.",
+            "ko": "Kreisende Becher lösten die Zungen über alte Kränkungen, sodass geduldiges Schlichten nötig war, um neuen Groll zu beruhigen."
+          },
+          {
+            "t": "Schnitze Holzmarken, die den vorderen Platz fair zwischen ungeraden und geraden Kalendertagen wechseln",
+            "stat": "int",
+            "ok": "Eine kluge Aufteilung ohne Benachteiligung brachte anerkennendes Nicken der zusehenden Ältesten ein.",
+            "ko": "Da Festmarkttage häufiger auf gerade Daten fielen, musste rasch eine Zusatzregel für Ausnahmen her."
+          },
+          {
+            "t": "Kremple die Ärmel hoch und räume nahe Felsbrocken samt Unkraut weg, damit die vergrößerte Fläche bequem beiden reicht",
+            "stat": "str",
+            "ok": "Zu sehen, wie du für mehr Platz schwitzt, beschämte beide Rivalen so sehr, dass sie friedlich nebeneinander auspackten.",
+            "ko": "Ein tief verwurzelter Felsbrocken schürfte die Handflächen wund und ließ den unteren Rücken schmerzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg13",
+      "m": "scene",
+      "title": "Wucherschuldscheine für nichtig erklären: {a}",
+      "ladder": [
+        "ein Holzfäller, der für Heilkräuter seiner kranken Mutter lieh",
+        "ein Pachtbauer, der in der Hungersnot ein Maß Gerste lieh",
+        "eine Weberin, deren Holzwebstuhl als Pfand feststeckt",
+        "ein alter Fischer, dessen Netze als Sicherheit einbehalten sind",
+        "ein Ochsenkarren-Führer, dessen Rinder vor der Pfändung stehen",
+        "ein armer Töpfer, der die letzten Gluten seines Ofens hütet",
+        "einen Fährmann, der sich nach dem Sturmverlust seines Kahns verschuldete",
+        "einen Namdaemun-Standhändler, der seinen Hausrat verpfänden musste",
+        "einen Messingschmied der Sechs Gilden nach einem Ladenbrand",
+        "einen Hafenreeder, den im Sturm verlorene Fracht ruinierte"
+      ],
+      "scene": {
+        "setup": "Ein skrupelloser Wucherer verlangt ein Vielfaches der Schuldsumme und bedrängt {a}, um ihm selbst das Arbeitsgerät zu pfänden. Die manipulierten Zahlen des krummen Schuldscheins müssen entlarvt werden, um die Erpressung zu zerschlagen.",
+        "opts": [
+          {
+            "t": "Gesetzliche Zinsobergrenzen nennen, übermalte Tintenziffern entlarven und sofort mit Gerichtsklage drohen",
+            "stat": "int",
+            "ok": "Auf frischer Tat bei der Tintenfälschung ertappt, nahm der bleiche Geldverleiher die legale Summe an und zerriss den Schein.",
+            "ko": "Ein vorab gestempelter leerer Rand verzögerte die Einigung, bis weitere Zeugen vortraten."
+          },
+          {
+            "t": "Von der Truppe zusammengelegte Kupfermünzen auf den Tisch knallen und sofortige Herausgabe der Pfandpapiere fordern",
+            "stat": "biz",
+            "ok": "Hartes Bargeld gepaart mit eiskalter Entschlossenheit ließ den Geldverleiher die Urkunde mucksmäuschenstill herausgeben.",
+            "ko": "Pingelige Gebührenforderungen leerten die letzten Taschen, bis der letzte Kupfer bezahlt war."
+          },
+          {
+            "t": "Direkt vor dem Tor des Verleihers laut den Halsabschneider-Wucher anprangern, um zahlende Kundschaft abzuschrecken",
+            "stat": "spe",
+            "ok": "Aus Angst um seinen Ruf auf der Straße stürzte der Wucherer abwinkend heraus und strich die überhöhten Zinsen.",
+            "ko": "Lautstarke Wortgefechte mit angeheuerten Ladenwachen machten die Kehlen heiser, bevor er einlenkte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg14",
+      "m": "scene",
+      "title": "Störenfriede still bei {a} wegschaffen",
+      "ladder": [
+        "einem Festmahl zum 70. Geburtstag eines Nachbarn",
+        "einer Hochzeitsfeier auf einem Dorfplatz",
+        "einem Bachfest zum Dano-Haarewaschen mit Kalmus",
+        "einem Freudenfeuerfest zum Ersten Vollmond",
+        "einer Seiltanz-Vorführung auf dem Jahrmarkt",
+        "einem Musikumzug für den neuen Amtsrichter",
+        "einem Straßenumzug für einen Prüfungsbesten",
+        "einem Herbst-Dichterfest in Hanyangs Namsangol",
+        "dem Brückenlauf auf Gwangtonggyo am Ersten Mond",
+        "einer Maskentanz-Bühne beim Hauptstadtfest"
+      ],
+      "scene": {
+        "setup": "Ungebetene Raufbolde platzen direkt bei {a} herein, schlingen Festgerichte hinunter und zetteln lauten Streit an. Sie am Kragen hinauszubefördern, ohne die Feststimmung zu verderben, erfordert geschicktes Timing.",
+        "opts": [
+          {
+            "t": "Sich beim Anschwellen von Gongs und Trommeln heranmachen, beidseitig unterhaken und sie um die Ecke lotsen",
+            "stat": "tac",
+            "ok": "Kein einziger Gast bemerkte, wie die Störenfriede für eine scharfe Standpauke in der Hintergasse landeten.",
+            "ko": "Ein Randalierer brüllte hartnäckig weiter, sodass laute Gongschläge seinen Abgang kaum übertönten."
+          },
+          {
+            "t": "Listig flüstern, hinten warte ein übervoller Tisch mit Gratiswein, um sie vors Tor zu locken",
+            "stat": "cha",
+            "ok": "Bei der Aussicht auf Gratiswein spitzten die grinsenden Rüpel die Ohren und trotteten bereitwillig vom Fest fort.",
+            "ko": "Ihr Gezeter draußen nach dem versprochenen Tisch kostete ein paar Schalen Reiswein, um sie loszuwerden."
+          },
+          {
+            "t": "Schulternervenpunkte und Handgelenke fest genug zudrücken, um jeden Aufschrei beim Hinausführen zu ersticken",
+            "stat": "str",
+            "ok": "Lähmende Schraubstockgriffe machten die Unruhestifter zahm wie Lämmer, die gesenkten Hauptes abzogen.",
+            "ko": "Ein etwas zu fester Griff entlockte einen schrillen Schrei, nach dem sich nahe Festgäste umdrehten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg15",
+      "m": "scene",
+      "title": "Einen Betrüger verjagen, der {a} feilbietet",
+      "ladder": [
+        "verwässerte Perillaöl-Flaschen",
+        "mit Sand versetzte alte Gerstensäcke",
+        "Allheilpillen aus Gerstenteig",
+        "kalkpolierte weiche Messingimitat-Schalen",
+        "mit falschen Ginsengfasern beklebte Glockenblumenwurzeln",
+        "stark gestärkte morsche Hanfballen",
+        "spröde Gusseisen-Pflugscharen voller Haarrisse",
+        "leicht am Rand parfümierte Wasser-Moschusdosen",
+        "gefärbtes Lehmpulver als edles Zinnoberpigment",
+        "dünn mit Blattsilber umhüllte Bleibarren"
+      ],
+      "scene": {
+        "setup": "Ein redegewandter Gauner schart gutgläubige Bürger um sich und preist {a} zu Wucherpreisen als seltene Schätze an. Bevor die Nachbarn ihre Geldschnüre lösen, muss der Schwindel aufgedeckt und er vom Markt gejagt werden.",
+        "opts": [
+          {
+            "t": "Vortreten, Geruch und Beschaffenheit offen prüfen und jeden Fälschertrick vor der Menge bloßlegen",
+            "stat": "int",
+            "ok": "Der unwiderlegbare Betrug löste empörte Rufe aus, die den Schwindler ohne sein Tragegestell davonrennen ließen.",
+            "ko": "Das Unterschieben eines echten Probestücks erforderte zwei weitere Tests, um den Trick zu entlarven."
+          },
+          {
+            "t": "Dem Hausierer laut befehlen, seine eigene Ware zu schlucken oder hart zu schlagen, bis er ins Schwitzen gerät",
+            "stat": "spe",
+            "ok": "Aus Angst, seine gefälschte Ware selbst zu testen, zahlte der schwitzende Krämer die Münzen zurück und ergriff die Flucht.",
+            "ko": "Dreiste Ausflüchte zogen das laute Hin und Her in die Länge, bevor sich die Menge gegen ihn wandte."
+          },
+          {
+            "t": "Den eingeschleusten Lockvogel am Kragen packen, bis er das abgekartete Spiel gesteht",
+            "stat": "tac",
+            "ok": "Sobald der falsche Käufer laut gestand, brach der ganze Schwindel zusammen, ohne dass jemand eine Münze verlor.",
+            "ko": "Beinahe wäre ein unbeteiligter Zuschauer gepackt worden, was einen schnellen Gegencheck der Handzeichen nötig machte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg16",
+      "m": "scene",
+      "title": "{a} sicher durch dunkle Gassen heimbringen",
+      "ladder": [
+        "einen Nachbarsjungen mit eingewickelten Kräuterpäckchen",
+        "eine spät von der Stückarbeit kommende Näherin",
+        "eine alte Gemüsehändlerin nach dem Aufräumen ihres Stands",
+        "einen jungen Schüler nach spätem Pinselunterricht",
+        "eine zu einer schweren Geburt eilende Hebamme",
+        "einen Kreisschreiber mit Steuerregistern im Arm",
+        "eine Frau auf dem Rückweg vom Gefängnisbesuch",
+        "einen jungen Gildenschreiber nach der Nachtabrechnung",
+        "eine Palastnäherin nach der Schicht in der Hofklinik",
+        "einen Gildenverwalter mit wertvollen Schuldwechseln"
+      ],
+      "scene": {
+        "setup": "Schleichende Schatten in verlassenen Nachtgassen lassen {a} vor Angst erstarren. Stille Wache vorn und hinten bis zur Haustür wehrt jedes böse Unheil ab.",
+        "opts": [
+          {
+            "t": "Mit einer Papierlaterne ein paar Schritte vorausgehen und mit warmherzigen Scherzen die Angst vertreiben",
+            "stat": "cha",
+            "ok": "Freundliches Geplauder löste die Anspannung in Lachen auf, bis das Hoftor sicher ins Schloss fiel.",
+            "ko": "Eine finstere Miene erschreckte anfangs, sodass abwinkende Hände und ruhige Erklärungen nötig waren."
+          },
+          {
+            "t": "Bei Verfolgerschritten im Dunkeln abrupt anhalten, stahlhart dreinblicken und laut hüsteln",
+            "stat": "str",
+            "ok": "Ein einziger Blick auf die breiten Schultern ließ einen lauernden Strauchdieb in eine Seitengasse huschen.",
+            "ko": "Knurrende Streuner sprangen aus einer Gasse und verzögerten den Gang, bis ein geschwungener Stock sie vertrieb."
+          },
+          {
+            "t": "Einen gut beleuchteten Umweg über Hauptstraßen wählen, auf denen Nachtwächter streifen",
+            "stat": "tac",
+            "ok": "Das Meiden jeder Sackgasse brachte dankbare Angehörige barfuß herbeieilend zu tiefen Verbeugungen.",
+            "ko": "Der weite Umweg ermüdete die Beine, sodass auf den letzten Gassen die Bündel geschultert werden mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg17",
+      "m": "scene",
+      "title": "Reviergrenzen für {a} beim Umtrunk festlegen",
+      "ladder": [
+        "den Eingang zur Brunnengasse des Unterdorfs",
+        "die Ostgasse des äußeren Fünftagemarkts",
+        "das Schenkenviertel jenseits der Namcheon-Brücke",
+        "den Marktplatz vor den Poststations-Trögen",
+        "die Fischstand-Zeile an der Sampo-Fähre",
+        "die Gasthaus-Hintergasse vor dem Nordtor",
+        "den Gemüsemarkt hinter dem Aeogae-Pass",
+        "die Tuchstraße am Großen Markt von Baeogae",
+        "die Hintergassen östlich von Unjonggas Sechs Gilden",
+        "den Flusshandel-Abschnitt der acht Gyeonggang-Häfen"
+      ],
+      "scene": {
+        "setup": "Rund um {a} brodeln die Spannungen, da zwei rivalisierende Banden Schutzrechte über die Stände beanspruchen. Statt junge Brüder bluten zu lassen, stoßen die Bosse mit Trinkschalen an, um klare Grenzen zu ziehen.",
+        "opts": [
+          {
+            "t": "Eine randvolle Schale starken Schnaps in einem Zug leeren und dabei weite Brüderlichkeit und gemeinsames Auskommen predigen",
+            "stat": "cha",
+            "ok": "Von kühner Großmut überzeugt, schwor der Rivale Bruderschaft und trat die Grenze ab.",
+            "ko": "Das stolze Wettsaufen Schale um Schale bescherte am nächsten Morgen brummende Kopfschmerzen."
+          },
+          {
+            "t": "Markt-Schutzgelder und Abladelöhne sauber aufteilen, damit beide Seiten satt werden",
+            "stat": "biz",
+            "ok": "Die handfeste Rechnung ging auf dem Abakus des Rivalen auf und besiegelte den Pakt ohne Widerrede.",
+            "ko": "Festgefahrene Zahlen um eine lukrative Ecke leerten alle Beilagenteller bei zähem Feilschen."
+          },
+          {
+            "t": "Ruhig auf Patrouillen der Stadtwache und Schwachstellen des Rivalen hinweisen, um zu zeigen, wer im Krieg mehr verliert",
+            "stat": "tac",
+            "ok": "Genau am wunden Punkt getroffen, räusperte sich der Gegenboss und reichte zuerst die Hand zum Frieden.",
+            "ko": "Subtile Warnungen als offene Drohung aufzufassen trübte die Stimmung, bis ruhige Trinksprüche glätteten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg18",
+      "m": "scene",
+      "title": "In {a} stürmen, um Nachbarshab und Gut zu retten",
+      "ladder": [
+        "eine vom Sturm abgedeckte Strohhütte",
+        "eine nach Dammbruch überflutete Bachhütte",
+        "einen von Funken entflammten Holzschuppen",
+        "einen unter schwerem Schnee ächzenden Kuhstall",
+        "einen von Monsunwasser gefüllten Reisladen",
+        "einen im Flusswind eingestürzten Fähr-Marktstand",
+        "ein nach Blitzeinschlag qualmendes Rasthauslager",
+        "einen vom Hochwasser getroffenen Hangang-Holzplatz",
+        "die brennende Ölwarengasse von Jongno",
+        "einen vor Mapo abgetriebenen Steuerkahn"
+      ],
+      "scene": {
+        "setup": "Ein jähes Unglück stürzt {a} ins Chaos, während fassungslose Bewohner hilflos auf der Stelle treten. Erfahrene Straßenbrüder müssen rasch zupacken und wertvolle Truhen ins Trockene schaffen.",
+        "opts": [
+          {
+            "t": "Die schwersten Truhen und Krüge beidhändig umfassen und voran eine Schneise bahnen",
+            "stat": "str",
+            "ok": "Der Anblick des Chefs mit riesigen Lasten spornte Bande und Dorfjugend an, jedes Stück zu retten.",
+            "ko": "Beim Heben zweier Truhen zugleich rutschte der Fuß im Schlamm weg, was aufgeschürfte Knie und nasse Gewänder brachte."
+          },
+          {
+            "t": "Die Brüder in Doppelreihen aufstellen und Hab und Gut blitzschnell von Hand zu Hand aus der Gefahr reichen",
+            "stat": "tac",
+            "ok": "Die Panik wich einer reibungslosen Menschenkette, die selbst jede kleine Schale heil rettete.",
+            "ko": "Aufgeregte Bewohner liefen quer durch die Kette, bis scharfe Zurufe die Reihen wieder ordneten."
+          },
+          {
+            "t": "Verängstigte Alte und Kinder zuerst bergauf in Sicherheit bringen, dann die Bergungstrupps lenken",
+            "stat": "cha",
+            "ok": "Menschenleben über Habe zu stellen rührte das ganze Viertel und brachte sogar Lob von strengen Ältesten.",
+            "ko": "Einen weinenden Besitzer zurückzuhalten, der für ein Bündel wieder hineinstürmen wollte, kostete Schweiß."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg19",
+      "m": "scene",
+      "title": "Zeugen finden, um {a} reinzuwaschen",
+      "ladder": [
+        "einen als Dieb verleumdeten Nachbarsjungen",
+        "eine für zerbrochenes Geschirr beschuldigte Schankmagd",
+        "einen wegen eines verletzten Pferdes verhafteten Stallknecht",
+        "einen als Schlägerei-Anstifter bezichtigten jüngsten Bruder",
+        "einen der Waagenmanipulation verdächtigten Reishändler",
+        "einen wegen eines aufgebrochenen Lagers gefassten Nachtwächter",
+        "eine wegen Schwarzbrennerei angezeigte arme Alte",
+        "einen der Wechselfälschung beschuldigten Gildenboten",
+        "einen wegen fehlenden Staatskorns eingesperrten Kahnknecht",
+        "einen des Schmuggels bezichtigten Hafenaufseher"
+      ],
+      "scene": {
+        "setup": "Während der wahre Täter frei herumläuft, haben Häscher {a} in Fesseln gelegt und drohen mit Stockschlägen. Jedes Auge und Ohr in den Hintergassen muss einen Augenzeugen auftreiben.",
+        "opts": [
+          {
+            "t": "Bettlertrupps und Schankwirtinnen alarmieren, um jeden Passanten nahe jener Ecke aufzuspüren",
+            "stat": "cha",
+            "ok": "Eingedenk früherer Güte trat ein alter Malzzucker-Händler vor Gericht auf und nannte den wahren Täter.",
+            "ko": "Furcht vor dem Gericht ließ den Zeugen nervös abwinken, bis feste Schutzversprechen ihn umstimmten."
+          },
+          {
+            "t": "Fallengelassene Spuren und Hehlergassen zurückverfolgen, um den wahren Täter samt Diebesgut zu fassen",
+            "stat": "int",
+            "ok": "Der wahre Dieb wurde beim Hehlerverkauf geschnappt und vorgeführt, worauf die falschen Fesseln sofort fielen.",
+            "ko": "Verschwiegene Hehler stellten sich dumm, sodass drei weitere Durchsuchungen in den Hintergassen nötig wurden."
+          },
+          {
+            "t": "Einen bekannten Wachoffizier höflich um kurzen Aufschub vor der Prügelstrafe bitten, um die Wahrheit zu klären",
+            "stat": "spe",
+            "ok": "Die aufrichtige Bitte verschaffte genug Aufschub, um den Zeugen rechtzeitig vorzuführen und die Falschanklage zu entkräften.",
+            "ko": "Ein strenger Sergeant pochte auf knappe Fristen und erzwang atemlose Sprints quer durch die Stadt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg20",
+      "m": "scene",
+      "title": "Arroganten Kraftprotz bei {a} bezwingen",
+      "ladder": [
+        "einer Hebestein-Wettrunde unter der Zelkove",
+        "einem Ankerseil-Tauziehen am Fähranleger",
+        "einem Mörsertrage-Wettstreit an der Wassermühle",
+        "einem Stammtrage-Wettringen auf dem Holzplatz",
+        "einem Stierhalfter-Wettkampf zum Baekjung-Fest",
+        "einem Ambosshebe-Auflauf vor der Schmiede",
+        "einem Reissackstapel-Duell vor dem Außentor",
+        "einem Ankerstein-Schleppen am Steuerkai",
+        "einem Armdrücken auf der Hangang-Sandbank",
+        "dem großen Kraftwettkampf an der Jongno-Kreuzung"
+      ],
+      "scene": {
+        "setup": "Ein bulliger Fremder taucht bei {a} auf, verhöhnt die Jugend vor Ort und streicht jeden Einsatz ein. Zeit, die Ärmel hochzukrempeln, seinem Prahlgehabe ein Ende zu setzen und den Stolz der Gegend zu retten.",
+        "opts": [
+          {
+            "t": "Tief im Bauch Atem sammeln und mit reiner Muskelkraft frontal gegenhalten, ohne einen Zoll zu weichen",
+            "stat": "str",
+            "ok": "Mit prallen Adern im zähen Kräftemessen ging der Hüne schließlich in die Knie, und der Jubel der Menge brach los.",
+            "ko": "Das Ringen gegen seine gewaltige Kraft endete in einem zermürbenden Unentschieden mit pochenden Unterarmen."
+          },
+          {
+            "t": "Anfangs leicht nachgeben, um ihn übermütig zu machen, und genau bei seinem Ausatmen mit voller Wucht kontern",
+            "stat": "tac",
+            "ok": "Mitten im Atemzug überrumpelt, kippte der Prahler rücklings um und überließ den Gewinn dem Dorf für Getränke.",
+            "ko": "Zu viel Spielraum am Anfang brachte die Knöchel beinahe zu Boden, ehe die Rettung gelang."
+          },
+          {
+            "t": "Die Zuschauer zu rhythmischen Anfeuerungsrufen antreiben, um die Stimmung auf die eigene Seite zu ziehen",
+            "stat": "cha",
+            "ok": "Verunsichert vom tosenden Chor der Einheimischen geriet der Fremde ins Wanken und ließ vorzeitig los.",
+            "ko": "Seine eisenharten Nerven ließen alle Rufe abprallen und erzwangen einen zähen Kampf reiner Willenskraft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg21",
+      "m": "scene",
+      "title": "Unterschlupf von {a} stürmen",
+      "ladder": [
+        "dem nachts geflüchteten Spieler Chilseong",
+        "einem mit Mitgiftgeld durchgebrannten Vermittler",
+        "einem mit Rindergeld flüchtigen Viehhändler",
+        "einem mit dem Lohn entlaufenen Vorarbeiter",
+        "einem mit Begräbnisgeld abgetauchten Kassenwart",
+        "einem mit Frachterlös versteckten Bootsmann",
+        "einem nach Urkundenbetrug geflohenen Makler",
+        "einem mit Zunftkasse verschwundenen Schreiber",
+        "einem Blei-für-Silber-Wechsler auf der Flucht",
+        "einem mit Steuerreis-Vorschuss geflohenen Lieferanten"
+      ],
+      "scene": {
+        "setup": "Die Spur von {a}, der sich mit dem Schweißgeld der Nachbarn davongemacht hat, führt zu einem verlassenen Haus am Berghang. Jedes Schlupfloch muss abgeriegelt werden, um den Geldbeutel unversehrt zurückzuholen.",
+        "opts": [
+          {
+            "t": "Kameraden still an Schlupflöchern und Rückmauern postieren, dann kräftig ans Haupttor hämmern",
+            "stat": "tac",
+            "ok": "Beim Sprung über die Hintermauer fiel der Flüchtige mitsamt Beutel direkt in wartende Arme.",
+            "ko": "Durch eine Lücke am Dachschlot geschlüpft, löste er eine wilde Verfolgung über dornige Hänge aus."
+          },
+          {
+            "t": "Die verriegelte Brettertür mit einem Schulterstoß aufbrechen und das Bündel sichern, ehe er zuckt",
+            "stat": "str",
+            "ok": "Vom blitzschnellen Zugriff überrumpelt erstarrte der Gauner, während die Geldsäcke heil zurückkehrten.",
+            "ko": "Im dunklen Raum aufgewirbelte Herdasche brannte in den Augen, während ein wildes Handgemenge tobte."
+          },
+          {
+            "t": "Lockere Dielen und kalte Herdasche gründlich absuchen und dabei auf die zuckenden Blicke des Täters achten",
+            "stat": "int",
+            "ok": "Ein nervöser Seitenblick zum Eckherd verriet einen vergrabenen Krug mit jeder einzelnen Kupfermünze.",
+            "ko": "Da die Beute geschickt auf zwei Verstecke verteilt war, musste jede Diele in der Ruine aufgestemmt werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg22",
+      "m": "scene",
+      "title": "Heiße Reissuppe für {a} ausschenken",
+      "ladder": [
+        "junge Bettler auf Matten unter der Brücke",
+        "fröstelnde Kraxenträger auf dem Frühmarkt",
+        "einsame alte Leute in kalten Hinterkammern",
+        "junge Laufburschen bei klirrendem Frost",
+        "Fährleute mit klammen Händen beim Eisbrechen",
+        "am Pass eingeschneite auswärtige Händler",
+        "Hungernde in einer Bezirks-Notunterkunft",
+        "arme Fronarbeiter beim Cheonggyecheon-Aushub",
+        "Familien von Winterkranken vor dem Armenlazarett",
+        "hungernde Samnam-Dörfler in der Armenspeisung"
+      ],
+      "scene": {
+        "setup": "Schneidende Winterböen peitschen über die Straße, während {a} ohne ein einziges Fünkchen Glut zitternd zusammenkauern. Mit dem ehrenhaft verdienten Geld der Truppe heizen wir den Eisenkessel an und verteilen dampfende Schalen.",
+        "opts": [
+          {
+            "t": "Befreundete Metzger und Reishändler abklappern und großzügige Spenden an Markknochen und Getreide sammeln",
+            "stat": "cha",
+            "ok": "Gerührte Händler häuften Rinderknochen und frischen Reis auf und ermöglichten ein Festmahl für alle.",
+            "ko": "Knappe Ladenkassen ließen Lücken offen, sodass die Beutel der Truppe bis auf den letzten Heller geleert wurden."
+          },
+          {
+            "t": "Trockenes Bergfeuerholz gemeinsam auf dem Rücken heranschaffen, schwere Kessel aufhängen und prasselndes Feuer schüren",
+            "stat": "str",
+            "ok": "Von rauen Händen geschöpft, zauberte die kräftige Brühe wieder Farbe und Lächeln auf erfrorene Wangen.",
+            "ko": "Feuchtes Holz im Stapel trieb beißenden Rauch auf, der beim Anfachen der Glut die Augen tränen ließ."
+          },
+          {
+            "t": "Geordnete Reihen beginnend mit Alten und Kindern bilden und geflochtene Stroh-Windschutze aufstellen",
+            "stat": "tac",
+            "ok": "Die geschützte, geordnete Ausgabe sättigte jeden warm, ohne dass etwas verschüttet oder verbrüht wurde.",
+            "ko": "Im hungrigen Gedränge brach ein hölzerner Schöpfkellenstiel, sodass ein flacher Reislöffel aushelfen musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg23",
+      "m": "scene",
+      "title": "Nachteinbrechern rund um {a} auflauern",
+      "ladder": [
+        "einen einsamen Obstgartenzaun am Berghang",
+        "eine Dorfhintergasse voller Hühnerställe",
+        "eine enge Sackgasse hinter den Markt-Reisständen",
+        "den Eingang zum Fischtrockenplatz am Hafen",
+        "eine Ziegelmauerecke im Adelsviertel",
+        "das Tor zum Kräutermarkt-Trockenhof",
+        "eine Wohlhabenden-Gasse hinter Seobinggo",
+        "die Hintergasse der Jongno-Silberschmiede",
+        "die Lagerhausstraße vor den Namdaemun-Gasthäusern",
+        "die Tributlagergassen an der Sechs-Ministerien-Allee"
+      ],
+      "scene": {
+        "setup": "Es heißt, sobald der Monduntergang {a} in Dunkel hüllt, schleichen vermummte Räuber herbei, um Eisenschlösser aufzubrechen. Atemlos im Schatten von Dachziegeln und Mauern lauern wir der ganzen Bande auf frischer Tat auf.",
+        "opts": [
+          {
+            "t": "Warten, bis beide Hände beim Säcke-Vollstopfen beschäftigt sind, dann vorn und hinten gleichzeitig abriegeln",
+            "stat": "tac",
+            "ok": "In der Sackgasse gestellt, wanderte die gefesselte Bande schnurstracks an die Morgenpatrouille.",
+            "ko": "Ein wachsamer Späher bemerkte den Dachschatten zu früh, sodass die Hälfte entkam und nur der Anführer blieb."
+          },
+          {
+            "t": "Lautlos von der Traufe direkt auf den größten Rädelsführer springen und ihn flach zu Boden drücken",
+            "stat": "str",
+            "ok": "Als ihr Chef lautlos am Boden lag, fielen die zitternden Handlanger sofort auf die Knie.",
+            "ko": "Ein leichtes Umknicken bei der Landung verwandelte die Festnahme in ein dreckiges Gerangel am Boden."
+          },
+          {
+            "t": "Stiefelspuren und Hebelkerben deuten, um direkt am lohnendsten Zieltor Wache zu halten",
+            "stat": "int",
+            "ok": "Als die Einbrecher genau zum erwarteten Riegel schlichen, ging die gesamte Bande mühelos ins Netz.",
+            "ko": "Die Diebe brachen zuerst in einen schäbigen Nachbarschuppen ein, was einen Sprint zum Klapperlärm auslöste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg24",
+      "m": "scene",
+      "title": "Eine Entschuldigung erzwingen: {a}",
+      "ladder": [
+        "ein verwöhnter jüngster Gutsherrnsohn",
+        "ein rüpelhafter Neffe des Kreisvorstehers",
+        "ein mit Steueramt-Einfluss protzender Schreiber",
+        "ein eingebildeter Junker aus reichem Hause",
+        "ein ungezogener Einzelsohn eines Großhändlers",
+        "ein hochnäsiger Schmarotzer eines Provinzfürsten",
+        "ein angeblicher Ministerverwandter und Tunichtgut",
+        "ein ungestümer Nebensohn aus einem Bukchon-Haus",
+        "ein mit Monopolmacht schikanierender Zunftaufseher",
+        "ein im Namen eines Ministers auftretender Verwalter"
+      ],
+      "scene": {
+        "setup": "Hinter dem Einfluss seiner Familie versteckt, demütigte {a} einen wehrlosen Ladenbesitzer, der keine Anzeige wagt. Das Gesetz der Straße verlangt eine klare Lektion, dass hohe Beziehungen kein Freibrief sind, ehrliche Leute mit Füßen zu treten.",
+        "opts": [
+          {
+            "t": "Mitten auf dem Markt laut fragen, ob es Stolz einbringt, den ehrbaren Namen eines Familienältesten zu beschmutzen",
+            "stat": "spe",
+            "ok": "Aus Angst, strenge Älteste könnten davon erfahren, verbeugte sich der Prahler tief vor dem Händler.",
+            "ko": "Vor Wut feuerrot angelaufen, zog er erst eine laute Menge an, bevor die Scham endlich durchdrang."
+          },
+          {
+            "t": "Die Arme der Leibdiener mühelos beiseiteschieben und ihm mit eisigem Blick leise eine Warnung zuflüstern",
+            "stat": "str",
+            "ok": "Als die Diener wie Schilf weggedrückt wurden, schwand sein Hochmut zu doppeltem Ersatz und einer Verbeugung.",
+            "ko": "Verzweifelte Diener klammerten sich an die Hosenbeine und zerknitterten die Gewänder, ehe sie abfielen."
+          },
+          {
+            "t": "Unauffällig einen Zettel mit früheren Fehltritten zeigen und ihm still Gelegenheit zur Wiedergutmachung geben",
+            "stat": "int",
+            "ok": "Kalten Schweiß über die aufgedeckten Geheimnisse abwischend, räumte der Schläger den Laden auf und schwor wegzubleiben.",
+            "ko": "Spitzfindige Ausreden, um sich herauszureden, erforderten das direkte Vorführen der Zeugen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "tg25",
+      "m": "scene",
+      "title": "Lebensunterhalt für {a} sichern",
+      "ladder": [
+        "einen hinkenden alten Gassen-Veteranen",
+        "einen zur Pflege seiner Mutter aussteigenden Freund",
+        "einen vor der Heirat aussteigenden Waffenbruder",
+        "einen am Rücken verletzten früheren Kraftprotz",
+        "einen vom Hafendienst gezeichneten alten Wächter",
+        "einen zur Feldarbeit heimkehrenden Stellvertreter",
+        "einen frisch aus dem Kerker entlassenen Ehrenmann",
+        "einen weißhaarigen Ehrenkämpfer der Straßen Hanyangs",
+        "einen am Pass verwundeten Karawanenwach-Chef",
+        "einen in acht Provinzen geachteten Altmeister"
+      ],
+      "scene": {
+        "setup": "Es ist an der Zeit, für {a} nach all den Jahren Straßenehre in rauen Gassen einen ruhigen kleinen Laden für ein sicheres Auskommen einzurichten. Waffenbrüder und dankbare Händler legen zusammen und ermöglichen einen ehrlichen Neuanfang.",
+        "opts": [
+          {
+            "t": "Belebte Ecken gründlich auskundschaften, um ein bezahlbares Ladenlokal zu pachten und Startware einzukaufen",
+            "stat": "biz",
+            "ok": "Der Nudelladen an der belebten Ecke füllte vom ersten Morgen an alle Bänke und rührte zu dankbaren Tränen.",
+            "ko": "Unerwartete Holzarbeiten sprengten die Planung, sodass eigene Münzbeutel für die Theken geleert wurden."
+          },
+          {
+            "t": "Dankbare Nachbarschaftshändler und alte Weggefährten zu einer schlichten, herzlichen Eröffnungsfeier einladen",
+            "stat": "cha",
+            "ok": "Nachbarn brachten Reissäcke sowie ein geschnitztes Ladenschild und wünschten dem Geschäft herzlich Glück.",
+            "ko": "So viele alte Freunde drängten sich hinein, dass die Platten sich leerten und rasch Pfannkuchen gebraten wurden."
+          },
+          {
+            "t": "Mit den Gefährten Säge und Hammer greifen, durchhängende Traufen richten und stabile Theken hobeln",
+            "stat": "cra",
+            "ok": "Aus der schäbigen Bude wurde ein schmucker, solider Laden, was Lob wie für Zimmermeister einbrachte.",
+            "ko": "Fäuste, die eher ans Raufen als ans Hobeln gewöhnt waren, verdarben erst etliche Kiefernbretter, ehe die Kanten passten."
+          }
+        ]
+      }
+    }
+  ]
+}

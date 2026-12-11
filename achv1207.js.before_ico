@@ -1,0 +1,257 @@
+/* ==== achv1207.js (12/07 설계5, 사용자 지시): 업적 달성 · 기록 보드 제출 한 곳 — 스팀(웹판은 홈페이지/Patch) 연결 층
+   ① Achv1207.unlock(api)  업적 달성: 로컬 저장 + 스팀 래퍼(window.SteamWrapper1207.unlock)가 있으면 그쪽으로도 보낸다.
+   ② Achv1207.submit(board, score) 기록 제출: 로컬 최고 기록 저장 + 스팀 래퍼(submitScore) + 홈페이지/Patch 로 보낼 자리(BOARD_URL — 사용자 답 대기라 비워 둠, 비면 보내지 않음).
+   ③ Achv1207.event(이름, 자료) — 이 파일이 아는 사건(대회·파천·명분 배틀·숙청 …)을 받아 업적·기록을 갱신. 다른 모듈은 이것만 부르면 된다(없으면 아무 일 없음).
+   ④ 폴링: 5초마다 새 업적 조건(재산·기술 수·즉위·조선 통일·혼인·유학 단계 …)을 보고, 기존 ach1123.js 업적(localStorage tj_ach·tj_ach_demo)이 새로 생기면 스팀으로 미러한다(ach1123 은 고치지 않음).
+   ⑤ Achv1207.export() — 스팀 업적 표(API 이름·이름·설명 18개 언어·숨김·종류)와 기록 보드 표를 돌려준다 → 감시_인계\스팀업적_1207.md/json 은 이것으로 뽑는다(gen_steam.js).
+   치트 켠 판(cheatOn())은 쌓지 않는다. 체험판(DEMO.years<=2)은 로컬 저장만(스팀 래퍼가 있어도 안 보냄).
+   스팀 래퍼 규약(유니티 Steam1207.cs / 데스크톱 래퍼가 만든다): window.SteamWrapper1207 = { available(): bool, unlock(api), submitScore(boardId, score), isUnlocked?(api) } — 없으면 로컬만.
+   글 18개 언어(기술·대회 이름은 각 모듈 표를 재사용, 나머지는 아래 BASE). 수치·목록은 이 파일 상단 한 곳 // 결정 대기(스팀 앱 번호·홈페이지 주소: 사용자 답 → 감시) */
+(function () {
+'use strict';
+if (window.__ACHV1207) return; window.__ACHV1207 = true;
+const DEMO_MAX_YEARS = 2;
+const IS_DEMO = !!(window.DEMO && +window.DEMO.years <= DEMO_MAX_YEARS);
+const BOARD_URL = '';                 // 기록 보드 서버 주소(끝에 / 없이). Cloudflare Worker 배포 뒤 감시가 채운다(예: 'https://records.bread-fish-games.com'). 비면 보내지 않고 로컬 최고 기록만. 로컬 시험은 페이지에서 window.BOARD_API_URL='http://localhost:8787' 로 덮어쓴다.
+const SIGN_KEY = '';                  // 제출 서명(HMAC-SHA256) 키 — 서버 HMAC_SECRET 과 같은 값. 빌드에 들어가므로 완전 방어는 아님(서버가 시각·nonce·속도·범위도 검사). 비우면 서명 없이 보냄(서버 REQUIRE_SIG=false 일 때만 통과). 로컬 시험은 window.BOARD_SIGN_KEY 로 덮어쓴다.
+const POLL_MS = 5000;
+const KEY = IS_DEMO ? 'tj_achv1207_demo' : 'tj_achv1207';
+const LANGS = ['ko','en','ja','zh-CN','zh-TW','es','pt','de','fr','ru','vi','id','tr','pl','it','uk','th','ar'];
+const curLang = () => { try { return (typeof lang === 'function' ? lang() : window.LANG) || 'ko'; } catch (e) { return window.LANG || 'ko'; } };
+const li = () => { const i = LANGS.indexOf(curLang()); return i < 0 ? 1 : i; };
+const pick = s => { const a = String(s).split('|'); return a[li()] || a[1] || a[0]; };
+const fill = (s, o) => String(s).replace(/\{(\w+)\}/g, (m, k) => (o && o[k] != null ? o[k] : m));
+const hasG = () => typeof G !== 'undefined' && !!G && !!G.p;
+const cheat = () => { try { return typeof cheatOn === 'function' && cheatOn(); } catch (e) { return false; } };
+
+/* ---- 저장 ---- */
+let S = (() => { try { return JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { return {}; } })();
+if (!S.u) S.u = {}; if (!S.b) S.b = {}; if (!S.c) S.c = {}; if (!S.k) S.k = {}; if (!S.q) S.q = [];
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const steam = () => { try { const w = window.SteamWrapper1207; return !IS_DEMO && w && (typeof w.available !== 'function' || w.available()) ? w : null; } catch (e) { return null; } };
+
+/* ---- 글 틀(18개 언어): {n} = 기술·대회 이름 ---- */
+const TPL = {
+ techDesc: '「{n}」 연구를 마친다|Finish researching "{n}"|「{n}」の研究を終える|完成「{n}」的研究|完成「{n}」的研究|Termina de investigar «{n}»|Conclua a pesquisa de «{n}»|Schließe die Forschung „{n}“ ab|Terminez la recherche « {n} »|Завершите исследование «{n}»|Hoàn tất nghiên cứu "{n}"|Selesaikan penelitian "{n}"|"{n}" araştırmasını tamamla|Ukończ badanie „{n}”|Completa la ricerca «{n}»|Завершіть дослідження «{n}»|วิจัย "{n}" ให้เสร็จ|أكمل بحث «{n}»',
+ winName: '{n} 우승|{n}: Champion|{n}優勝|{n}冠军|{n}冠軍|{n}: Campeón|{n}: Campeão|{n}: Sieger|{n} : Champion|{n}: Победитель|Vô địch {n}|Juara {n}|{n}: Şampiyon|{n}: Zwycięzca|{n}: Campione|{n}: Переможець|แชมป์ {n}|بطل {n}',
+ winDesc: '「{n}」에서 우승한다|Win the "{n}"|「{n}」で優勝する|在「{n}」中夺冠|在「{n}」中奪冠|Gana el «{n}»|Vença o «{n}»|Gewinne das „{n}“|Remportez le « {n} »|Победите в «{n}»|Giành chức vô địch "{n}"|Menangkan "{n}"|"{n}" turnuvasını kazan|Wygraj „{n}”|Vinci il «{n}»|Переможіть у «{n}»|ชนะ "{n}"|فُز بـ«{n}»'
+};
+/* 개별 업적 글: [이름|설명] 쌍 */
+const BASE = {
+ king: ['왕이 되다|Become King|王になる|成为国王|成為國王|Conviértete en rey|Torne-se rei|Werde König|Devenez roi|Стать королём|Trở thành vua|Menjadi raja|Kral ol|Zostań królem|Diventa re|Стати королем|ขึ้นเป็นพระราชา|كن ملكًا', '새 임금으로 즉위한다|Take the throne as the new king|新しい王として即位する|登基为新国王|登基為新國王|Asciende al trono como nuevo rey|Suba ao trono como novo rei|Besteige als neuer König den Thron|Montez sur le trône en nouveau roi|Взойдите на трон как новый король|Lên ngôi vua mới|Naik takhta sebagai raja baru|Yeni kral olarak tahta çık|Zasiądź na tronie jako nowy król|Sali al trono come nuovo re|Зійдіть на трон як новий король|ขึ้นครองราชย์เป็นพระราชาองค์ใหม่|اعتلِ العرش ملكًا جديدًا'],
+ fleeSee: ['왕의 파천|The King Flees|王の播遷|国王迁都|國王遷都|La huida del rey|A fuga do rei|Die Flucht des Königs|La fuite du roi|Бегство короля|Vua chạy loạn|Raja Mengungsi|Kralın Kaçışı|Ucieczka króla|La fuga del re|Втеча короля|พระราชาเสด็จหนี|فرار الملك', '한양을 함락시켜 임금이 파천하게 한다|Capture the capital and force the king to flee|漢陽を陥落させ、王を播遷させる|攻陷汉阳，迫使国王迁都|攻陷漢陽，迫使國王遷都|Toma la capital y obliga al rey a huir|Tome a capital e force o rei a fugir|Erobere die Hauptstadt und zwinge den König zur Flucht|Prenez la capitale et forcez le roi à fuir|Захватите столицу и заставьте короля бежать|Chiếm kinh đô và buộc nhà vua chạy loạn|Rebut ibu kota dan paksa raja mengungsi|Başkenti ele geçirip kralı kaçmaya zorla|Zdobądź stolicę i zmuś króla do ucieczki|Conquista la capitale e costringi il re a fuggire|Захопіть столицю й змусьте короля тікати|ยึดเมืองหลวงจนพระราชาต้องเสด็จหนี|استولِ على العاصمة وأجبر الملك على الفرار'],
+ fleeLast: ['마지막 고을까지|To the Last Town|最後の邑まで|直至最后一城|直至最後一城|Hasta el último pueblo|Até a última cidade|Bis zur letzten Stadt|Jusqu\'à la dernière ville|До последнего города|Đến thành cuối cùng|Hingga kota terakhir|Son kente kadar|Do ostatniego miasta|Fino all\'ultima città|До останнього міста|จนถึงเมืองสุดท้าย|حتى آخر مدينة', '왕이 도망 다니는 조선의 마지막 고을까지 함락시켜 저항을 끝낸다|Take Joseon\'s very last town and end the fleeing court\'s resistance|逃れる朝鮮の最後の邑まで陥落させ、抵抗を終わらせる|攻下逃亡朝廷最后一座城邑，结束抵抗|攻下逃亡朝廷最後一座城邑，結束抵抗|Toma el último pueblo de Joseon y acaba con la resistencia de la corte fugitiva|Tome a última cidade de Joseon e encerre a resistência da corte em fuga|Nimm Joseons letzte Stadt und beende den Widerstand des fliehenden Hofs|Prenez la dernière ville de Joseon et mettez fin à la résistance de la cour en fuite|Возьмите последний город Чосона и покончите с сопротивлением беглого двора|Chiếm thành cuối cùng của Joseon, chấm dứt kháng cự của triều đình lưu vong|Rebut kota terakhir Joseon dan akhiri perlawanan istana pelarian|Joseon\'un son kentini alıp kaçak sarayın direnişini bitir|Zdobądź ostatnie miasto Joseon i zakończ opór uciekającego dworu|Conquista l\'ultima città di Joseon e poni fine alla resistenza della corte in fuga|Візьміть останнє місто Чосону й покладіть край опору двору в утечі|ยึดเมืองสุดท้ายของโชซอนและยุติการต่อต้านของราชสำนักที่หนี|استولِ على آخر مدينة في جوسون وأنهِ مقاومة البلاط الهارب'],
+ fleeKing: ['임금을 사로잡다|Capture the King|王を捕らえる|生擒国王|生擒國王|Captura al rey|Capture o rei|Nimm den König gefangen|Capturez le roi|Взять короля в плен|Bắt sống nhà vua|Tangkap sang raja|Kralı yakala|Pojmaj króla|Cattura il re|Візьміть короля в полон|จับพระราชา|أسر الملك', '행재소를 함락시켜 도망 중인 임금을 사로잡는다|Take the temporary court and capture the fleeing king|行在所を陥落させ、逃れる王を捕らえる|攻陷行在所，生擒逃亡的国王|攻陷行在所，生擒逃亡的國王|Toma la corte provisional y captura al rey fugitivo|Tome a corte provisória e capture o rei fugitivo|Erobere den Notpalast und nimm den flüchtigen König gefangen|Prenez la cour provisoire et capturez le roi fugitif|Захватите временный дворец и возьмите беглого короля в плен|Chiếm hành cung và bắt sống nhà vua đang chạy|Rebut istana sementara dan tangkap raja yang melarikan diri|Geçici sarayı alıp kaçan kralı yakala|Zdobądź tymczasowy pałac i pojmaj uciekającego króla|Conquista la corte provvisoria e cattura il re in fuga|Захопіть тимчасовий палац і візьміть тікаючого короля в полон|ยึดวังชั่วคราวและจับพระราชาที่กำลังหนี|استولِ على القصر المؤقت وأسر الملك الهارب'],
+ rising: ['의병 봉기|Righteous Militia|義兵蜂起|义兵起事|義兵起事|Alzamiento de la milicia|Levante da milícia|Aufstand der Bürgerwehr|Soulèvement des justes|Восстание ополчения|Nghĩa binh nổi dậy|Bangkitnya Laskar|Gönüllü Milis Ayaklanması|Powstanie pospolitego ruszenia|Insurrezione della milizia|Повстання ополчення|ทหารอาสาลุกฮือ|انتفاضة الميليشيا', '점령한 조선 고을에서 의병이 봉기해 고을을 되찾아 간다|Righteous militia rise in a captured Joseon town and retake it|占領した朝鮮の邑で義兵が蜂起し、邑を取り戻す|在占领的朝鲜城邑，义兵起事夺回城邑|在佔領的朝鮮城邑，義兵起事奪回城邑|La milicia se alza en un pueblo de Joseon capturado y lo recupera|A milícia se levanta numa cidade de Joseon tomada e a retoma|Die Bürgerwehr erhebt sich in einer eroberten Stadt Joseons und erobert sie zurück|La milice se soulève dans une ville de Joseon prise et la reprend|Ополчение поднимается в захваченном городе Чосона и возвращает его|Nghĩa binh nổi dậy ở thành Joseon bị chiếm và giành lại|Laskar rakyat bangkit di kota Joseon yang direbut dan merebutnya kembali|Ele geçirilen bir Joseon kentinde milisler ayaklanıp kenti geri alır|Pospolite ruszenie powstaje w zdobytym mieście Joseon i odzyskuje je|La milizia insorge in una città di Joseon conquistata e la riprende|Ополчення повстає в захопленому місті Чосону й повертає його|ทหารอาสาลุกขึ้นในเมืองโชซอนที่ถูกยึดและยึดคืน|تنهض الميليشيا في مدينة جوسونية محتلة وتستعيدها'],
+ pfled: ['몽진|Royal Flight|蒙塵|蒙尘|蒙塵|Huida real|Fuga real|Königliche Flucht|Fuite royale|Бегство двора|Vua lánh nạn|Pelarian Raja|Kraliyet Kaçışı|Ucieczka królewska|Fuga reale|Втеча двору|การเสด็จลี้ภัย|هروب الملك', '조선의 왕으로서 한양을 잃고 파천한다|As Joseon\'s king, lose the capital and flee|朝鮮の王として漢陽を失い播遷する|身为朝鲜国王，失去汉阳并迁都|身為朝鮮國王，失去漢陽並遷都|Como rey de Joseon, pierde la capital y huye|Como rei de Joseon, perca a capital e fuja|Verliere als König Joseons die Hauptstadt und fliehe|En tant que roi de Joseon, perdez la capitale et fuyez|Будучи королём Чосона, потеряйте столицу и бегите|Là vua Joseon, mất kinh đô và chạy loạn|Sebagai raja Joseon, kehilangan ibu kota dan mengungsi|Joseon kralı olarak başkenti kaybedip kaç|Jako król Joseon utrać stolicę i uciekaj|Come re di Joseon, perdi la capitale e fuggi|Як король Чосону, втратьте столицю й тікайте|ในฐานะพระราชาโชซอน เสียเมืองหลวงและเสด็จลี้ภัย|بصفتك ملك جوسون، اخسر العاصمة واهرب'],
+ courtWin: ['명분의 승리|Victory of Principle|名分の勝利|名分之胜|名分之勝|Victoria de los principios|Vitória dos princípios|Sieg der Prinzipien|Victoire des principes|Победа принципов|Chiến thắng danh phận|Kemenangan Prinsip|İlkenin Zaferi|Zwycięstwo zasad|Vittoria dei principi|Перемога принципів|ชัยชนะแห่งหลักธรรม|انتصار المبدأ', '명분 배틀에서 조정 대신을 꺾는다|Defeat a court minister in a debate of principle|名分論争で朝廷の大臣を打ち負かす|在名分之争中击败朝廷大臣|在名分之爭中擊敗朝廷大臣|Derrota a un ministro de la corte en un debate de principios|Derrote um ministro da corte num debate de princípios|Besiege einen Hofminister in einer Grundsatzdebatte|Battez un ministre de la cour lors d\'un débat de principe|Победите придворного министра в споре о принципах|Đánh bại đại thần triều đình trong tranh biện danh phận|Kalahkan menteri istana dalam debat prinsip|İlke tartışmasında saray bakanını yen|Pokonaj ministra dworu w debacie o zasady|Sconfiggi un ministro di corte in un dibattito di principio|Переможіть придворного міністра в суперечці про принципи|ชนะเสนาบดีในการโต้วาทีหลักธรรม|اهزم وزير البلاط في مناظرة المبادئ'],
+ purge: ['숙청|The Purge|粛清|肃清|肅清|La purga|A purga|Die Säuberung|La purge|Чистка|Thanh trừng|Pembersihan|Tasfiye|Czystka|L\'epurazione|Чистка|การกวาดล้าง|التطهير', '신하를 숙청한다|Purge a retainer|家臣を粛清する|肃清一名臣子|肅清一名臣子|Purga a un vasallo|Expurgue um vassalo|Säubere einen Gefolgsmann|Purgez un vassal|Устраните вассала|Thanh trừng một gia thần|Singkirkan seorang pengikut|Bir vasalı tasfiye et|Usuń wasala|Epura un vassallo|Усуньте васала|กวาดล้างบริวารหนึ่งคน|طهّر أحد الأتباع'],
+ fearLord: ['공포 군주|Tyrant of Fear|恐怖の君主|恐怖君主|恐懼君主|Tirano del Miedo|Tirano do Medo|Furchtherrscher|Tyran de la peur|Король страха|Bạo chúa nỗi sợ|Raja Teror|Korku Hükümdarı|Władca Strachu|Sovrano del Terrore|Король страху|ราชาแห่งความกลัว|ملك الرعب', '공포 명성이 높아져 모두가 임금을 두려워한다|Your fear fame grows until everyone dreads the king|恐怖名声が高まり、誰もが王を恐れる|恐惧声望升高，人人畏惧君王|恐懼聲望升高，人人畏懼君王|Tu fama de miedo crece hasta que todos temen al rey|Sua fama de medo cresce até todos temerem o rei|Euer Furchtruf wächst, bis alle den König fürchten|Votre renom de peur grandit jusqu\'à ce que tous craignent le roi|Ваша слава страха растёт, пока все не начнут бояться короля|Danh tiếng sợ hãi tăng đến khi ai cũng sợ nhà vua|Ketenaran teror tumbuh hingga semua takut pada raja|Korku şöhretiniz herkesin kraldan korkacağı kadar artar|Twoja sława strachu rośnie, aż wszyscy boją się króla|La tua fama di paura cresce finché tutti temono il re|Ваша слава страху зростає, поки всі не злякаються короля|ชื่อเสียงแห่งความกลัวเพิ่มจนทุกคนเกรงกลัวพระราชา|تزداد شهرة الرعب حتى يخشى الجميع الملك'],
+ ctFirst: ['대회 첫 참가|First Tournament|初めての大会|首次参赛|首次參賽|Primer torneo|Primeiro torneio|Erstes Turnier|Premier tournoi|Первый турнир|Lần đầu dự đại hội|Turnamen Pertama|İlk Turnuva|Pierwszy turniej|Primo torneo|Перший турнір|ลงแข่งครั้งแรก|أول بطولة', '「천하제일」 대회에 처음 참가한다|Enter a "Grand Championship" for the first time|「天下第一」大会に初めて参加する|首次参加「天下第一」大赛|首次參加「天下第一」大賽|Participa por primera vez en un «Gran Campeonato»|Participe pela primeira vez de um «Grande Campeonato»|Nimm zum ersten Mal an einer „Großen Meisterschaft“ teil|Participez pour la première fois à un « Grand Championnat »|Впервые примите участие в «Великом чемпионате»|Lần đầu tham gia "Đại hội thiên hạ đệ nhất"|Ikut "Kejuaraan Terbesar" untuk pertama kali|İlk kez bir "Büyük Şampiyona"ya katıl|Weź udział w „Wielkim Turnieju” po raz pierwszy|Partecipa per la prima volta a un «Grande Campionato»|Вперше візьміть участь у «Великому чемпіонаті»|เข้าร่วมการแข่งขัน "ยิ่งใหญ่ที่สุด" เป็นครั้งแรก|شارك في «بطولة كبرى» لأول مرة'],
+ ctHost: ['대회 개최자|Tournament Host|大会の主催者|大赛主办者|大賽主辦者|Anfitrión del torneo|Anfitrião do torneio|Turnier-Gastgeber|Hôte du tournoi|Организатор турнира|Chủ nhà đại hội|Tuan Rumah Turnamen|Turnuva Ev Sahibi|Gospodarz turnieju|Ospite del torneo|Організатор турніру|เจ้าภาพการแข่งขัน|مضيف البطولة', '「천하제일」 대회를 직접 연다|Host a "Grand Championship" yourself|「天下第一」大会を自ら開催する|亲自举办「天下第一」大赛|親自舉辦「天下第一」大賽|Organiza tú mismo un «Gran Campeonato»|Sedie você mesmo um «Grande Campeonato»|Richte selbst eine „Große Meisterschaft“ aus|Organisez vous-même un « Grand Championnat »|Проведите «Великий чемпионат» сами|Tự tổ chức một "Đại hội thiên hạ đệ nhất"|Selenggarakan sendiri sebuah "Kejuaraan Terbesar"|Kendin bir "Büyük Şampiyona" düzenle|Zorganizuj samodzielnie „Wielki Turniej”|Organizza tu stesso un «Grande Campionato»|Проведіть «Великий чемпіонат» самі|จัดการแข่งขัน "ยิ่งใหญ่ที่สุด" ด้วยตนเอง|نظّم «بطولة كبرى» بنفسك'],
+ ctHostKing: ['왕의 대회|The King\'s Tournament|王の大会|国王的大赛|國王的大賽|El torneo del rey|O torneio do rei|Das Turnier des Königs|Le tournoi du roi|Турнир короля|Đại hội của nhà vua|Turnamen Raja|Kralın Turnuvası|Turniej króla|Il torneo del re|Турнір короля|การแข่งขันของพระราชา|بطولة الملك', '왕으로서 「천하제일」 대회를 연다(규모·상금·효과가 크다)|As king, host a "Grand Championship" (bigger scale, prizes and effects)|王として「天下第一」大会を開く（規模・賞金・効果が大きい）|身为国王举办「天下第一」大赛（规模、奖金、效果更大）|身為國王舉辦「天下第一」大賽（規模、獎金、效果更大）|Como rey, organiza un «Gran Campeonato» (mayor escala, premios y efectos)|Como rei, sedie um «Grande Campeonato» (maior escala, prêmios e efeitos)|Richte als König eine „Große Meisterschaft“ aus (größere Reichweite, Preise, Wirkung)|En tant que roi, organisez un « Grand Championnat » (plus grande échelle, prix et effets)|Как король проведите «Великий чемпионат» (больший масштаб, призы и эффекты)|Với tư cách vua, tổ chức "Đại hội thiên hạ đệ nhất" (quy mô, giải thưởng, hiệu ứng lớn hơn)|Sebagai raja, selenggarakan "Kejuaraan Terbesar" (skala, hadiah, efek lebih besar)|Kral olarak bir "Büyük Şampiyona" düzenle (daha büyük ölçek, ödül ve etki)|Jako król zorganizuj „Wielki Turniej” (większa skala, nagrody i efekty)|Come re, organizza un «Grande Campionato» (scala, premi ed effetti maggiori)|Як король проведіть «Великий чемпіонат» (більший масштаб, призи й ефекти)|ในฐานะพระราชา จัดการแข่งขัน "ยิ่งใหญ่ที่สุด" (ขนาด รางวัล และผลใหญ่กว่า)|بصفتك ملكًا، نظّم «بطولة كبرى» (نطاق وجوائز وتأثيرات أكبر)'],
+ ctWin3: ['대회 3회 우승|Three-Time Champion|大会3回優勝|三次夺冠|三次奪冠|Tres veces campeón|Tricampeão|Dreifacher Sieger|Triple champion|Трёхкратный победитель|Ba lần vô địch|Juara Tiga Kali|Üç Kez Şampiyon|Trzykrotny zwycięzca|Tre volte campione|Триразовий переможець|แชมป์สามสมัย|بطل ثلاث مرات', '「천하제일」 대회에서 모두 합쳐 3번 우승한다|Win "Grand Championships" three times in total|「天下第一」大会で通算3回優勝する|在「天下第一」大赛中累计夺冠3次|在「天下第一」大賽中累計奪冠3次|Gana «Grandes Campeonatos» tres veces en total|Vença «Grandes Campeonatos» três vezes no total|Gewinne insgesamt dreimal eine „Große Meisterschaft“|Remportez trois « Grands Championnats » au total|Выиграйте «Великие чемпионаты» в сумме три раза|Giành tổng cộng 3 lần vô địch "Đại hội thiên hạ đệ nhất"|Menangkan "Kejuaraan Terbesar" total tiga kali|Toplamda üç "Büyük Şampiyona" kazan|Wygraj „Wielkie Turnieje” łącznie trzy razy|Vinci in totale tre «Grandi Campionati»|Виграйте «Великі чемпіонати» загалом тричі|ชนะการแข่งขัน "ยิ่งใหญ่ที่สุด" รวมสามครั้ง|فُز ببطولات كبرى ثلاث مرات إجمالًا'],
+ ctWin10: ['대회 10회 우승|Ten-Time Champion|大会10回優勝|十次夺冠|十次奪冠|Diez veces campeón|Dez vezes campeão|Zehnfacher Sieger|Dix fois champion|Десятикратный победитель|Mười lần vô địch|Juara Sepuluh Kali|On Kez Şampiyon|Dziesięciokrotny zwycięzca|Dieci volte campione|Десятиразовий переможець|แชมป์สิบสมัย|بطل عشر مرات', '「천하제일」 대회에서 모두 합쳐 10번 우승한다|Win "Grand Championships" ten times in total|「天下第一」大会で通算10回優勝する|在「天下第一」大赛中累计夺冠10次|在「天下第一」大賽中累計奪冠10次|Gana «Grandes Campeonatos» diez veces en total|Vença «Grandes Campeonatos» dez vezes no total|Gewinne insgesamt zehnmal eine „Große Meisterschaft“|Remportez dix « Grands Championnats » au total|Выиграйте «Великие чемпионаты» в сумме десять раз|Giành tổng cộng 10 lần vô địch "Đại hội thiên hạ đệ nhất"|Menangkan "Kejuaraan Terbesar" total sepuluh kali|Toplamda on "Büyük Şampiyona" kazan|Wygraj „Wielkie Turnieje” łącznie dziesięć razy|Vinci in totale dieci «Grandi Campionati»|Виграйте «Великі чемпіонати» загалом десять разів|ชนะการแข่งขัน "ยิ่งใหญ่ที่สุด" รวมสิบครั้ง|فُز ببطولات كبرى عشر مرات إجمالًا'],
+ ctAll: ['천하제일 중의 천하제일|Champion of Champions|天下第一の中の天下第一|天下第一中的天下第一|天下第一中的天下第一|Campeón de campeones|Campeão dos campeões|Meister der Meister|Champion des champions|Чемпион чемпионов|Vô địch trong các vô địch|Juara di antara Juara|Şampiyonların Şampiyonu|Mistrz mistrzów|Campione dei campioni|Чемпіон чемпіонів|แชมป์ของแชมป์|بطل الأبطال', '모든 종류의 「천하제일」 대회에서 우승한다|Win every kind of "Grand Championship"|すべての種類の「天下第一」大会で優勝する|在所有种类的「天下第一」大赛中夺冠|在所有種類的「天下第一」大賽中奪冠|Gana todos los tipos de «Gran Campeonato»|Vença todos os tipos de «Grande Campeonato»|Gewinne jede Art von „Großer Meisterschaft“|Remportez tous les types de « Grand Championnat »|Победите во всех видах «Великого чемпионата»|Giành chức vô địch ở mọi loại "Đại hội thiên hạ đệ nhất"|Menangkan semua jenis "Kejuaraan Terbesar"|Her türden "Büyük Şampiyona"yı kazan|Wygraj każdy rodzaj „Wielkiego Turnieju”|Vinci ogni tipo di «Grande Campionato»|Виграйте всі види «Великого чемпіонату»|ชนะการแข่งขัน "ยิ่งใหญ่ที่สุด" ทุกประเภท|فُز بكل أنواع «البطولة الكبرى»'],
+ rich: ['백만장자|Millionaire|百万長者|百万富翁|百萬富翁|Millonario|Milionário|Millionär|Millionnaire|Миллионер|Triệu phú|Jutawan|Milyoner|Milioner|Milionario|Мільйонер|เศรษฐีล้าน|مليونير', '재산 100만 냥을 모은다|Amass 1,000,000 nyang|財産100万両を貯める|积累100万两财产|累積100萬兩財產|Acumula 1.000.000 nyang|Acumule 1.000.000 nyang|Sammle 1.000.000 Nyang|Amassez 1 000 000 nyang|Накопите 1 000 000 нян|Tích lũy 1.000.000 兩|Kumpulkan 1.000.000 nyang|1.000.000 nyang biriktir|Zgromadź 1 000 000 nyang|Accumula 1.000.000 nyang|Накопичте 1 000 000 нян|สะสมเงิน 1,000,000 นยาง|اجمع مليون نيانغ'],
+ tech100: ['백 가지 지혜|A Hundred Wisdoms|百の知恵|百般智慧|百般智慧|Cien saberes|Cem saberes|Hundert Weisheiten|Cent savoirs|Сто мудростей|Trăm tri thức|Seratus Kebijaksanaan|Yüz Bilgelik|Sto mądrości|Cento saperi|Сто мудростей|หนึ่งร้อยปัญญา|مئة حكمة', '기술을 100개 익힌다|Learn 100 technologies|技術を100個習得する|掌握100项技术|掌握100項技術|Aprende 100 tecnologías|Aprenda 100 tecnologias|Erlerne 100 Technologien|Maîtrisez 100 technologies|Освойте 100 технологий|Học 100 công nghệ|Kuasai 100 teknologi|100 teknoloji öğren|Poznaj 100 technologii|Impara 100 tecnologie|Опануйте 100 технологій|เรียนรู้เทคโนโลยี 100 อย่าง|أتقن 100 تقنية'],
+ tech300: ['삼백 가지 기술|Three Hundred Arts|三百の技術|三百种技术|三百種技術|Trescientas artes|Trezentas artes|Dreihundert Künste|Trois cents arts|Триста искусств|Ba trăm kỹ thuật|Tiga Ratus Seni|Üç Yüz Sanat|Trzysta sztuk|Trecento arti|Триста мистецтв|สามร้อยศิลป์|ثلاثمئة فن', '기술을 300개 익힌다|Learn 300 technologies|技術を300個習得する|掌握300项技术|掌握300項技術|Aprende 300 tecnologías|Aprenda 300 tecnologias|Erlerne 300 Technologien|Maîtrisez 300 technologies|Освойте 300 технологий|Học 300 công nghệ|Kuasai 300 teknologi|300 teknoloji öğren|Poznaj 300 technologii|Impara 300 tecnologie|Опануйте 300 технологій|เรียนรู้เทคโนโลยี 300 อย่าง|أتقن 300 تقنية'],
+ unify: ['조선 통일|Unifier of Joseon|朝鮮統一|统一朝鲜|統一朝鮮|Unificador de Joseon|Unificador de Joseon|Einiger Joseons|Unificateur de Joseon|Объединитель Чосона|Thống nhất Joseon|Pemersatu Joseon|Joseon\'un Birleştiricisi|Zjednoczyciel Joseon|Unificatore di Joseon|Об\'єднувач Чосону|ผู้รวมโชซอน|موحِّد جوسون', '조선의 모든 고을을 내 영지로 삼는다|Make every town of Joseon your own domain|朝鮮のすべての邑を自らの領地とする|将朝鲜所有城邑纳入自己的领地|將朝鮮所有城邑納入自己的領地|Haz de cada pueblo de Joseon tu dominio|Faça de cada cidade de Joseon seu domínio|Mache jede Stadt Joseons zu Eurem Besitz|Faites de chaque ville de Joseon votre domaine|Сделайте каждый город Чосона своим владением|Biến mọi thành của Joseon thành lãnh địa của bạn|Jadikan setiap kota Joseon wilayah Anda|Joseon\'un her kentini kendi topraklarına kat|Uczyń każde miasto Joseon swoją domeną|Rendi ogni città di Joseon un tuo dominio|Зробіть кожне місто Чосону своїм володінням|ทำให้ทุกเมืองของโชซอนเป็นแดนของท่าน|اجعل كل مدينة في جوسون من أملاكك'],
+ marry: ['백년가약|Wedding Vows|百年の契り|百年好合|百年好合|Votos de boda|Votos de casamento|Ehegelübde|Vœux de mariage|Брачный обет|Lễ kết duyên|Ikrar Pernikahan|Evlilik Yemini|Śluby małżeńskie|Voti nuziali|Шлюбні обітниці|คำสัตย์สมรส|عهد الزواج', '배우자를 맞아 혼인한다|Take a spouse and marry|配偶者を迎え、結婚する|迎娶配偶，成婚|迎娶配偶，成婚|Toma un cónyuge y cásate|Tome um cônjuge e case-se|Nimm einen Ehepartner und heirate|Prenez un conjoint et mariez-vous|Найдите супруга и женитесь|Cưới một người bạn đời|Ambil pasangan dan menikahlah|Bir eş al ve evlen|Weź małżonka i ożeń się|Prendi un coniuge e sposati|Знайдіть чоловіка чи дружину й одружіться|แต่งงานกับคู่สมรส|اتخذ زوجًا وتزوّج'],
+ munTop: ['문과 장원 급제|Top of the Literary Exam|文科首席合格|文科状元及第|文科狀元及第|Primero del examen literario|Primeiro do exame literário|Bester der Literaturprüfung|Major de l\'examen littéraire|Лучший на литературном экзамене|Đỗ đầu khoa văn|Juara Ujian Sastra|Edebiyat Sınavı Birincisi|Prymus egzaminu literackiego|Primo all\'esame letterario|Найкращий на літературному іспиті|ที่หนึ่งการสอบอักษรศาสตร์|الأول في الامتحان الأدبي', '문과(유학 배틀)에서 장원급제한다|Pass the literary exam (Confucian debate) as top scorer|文科（儒学論争）で壮元及第する|在文科（儒学论辩）中状元及第|在文科（儒學論辯）中狀元及第|Aprueba el examen literario (debate confuciano) como primero|Seja aprovado no exame literário (debate confuciano) em primeiro|Bestehe die Literaturprüfung (konfuzianische Debatte) als Bester|Réussissez l\'examen littéraire (débat confucéen) en tête|Сдайте литературный экзамен (конфуцианский спор) лучшим|Đỗ đầu khoa văn (tranh biện nho học)|Lulus ujian sastra (debat Konfusian) sebagai juara|Edebiyat sınavını (Konfüçyüsçü münazara) birinci geç|Zdaj egzamin literacki (debata konfucjańska) jako najlepszy|Supera l\'esame letterario (dibattito confuciano) come primo|Складіть літературний іспит (конфуціанська суперечка) найкращим|สอบอักษรศาสตร์ (โต้วาทีขงจื๊อ) ได้ที่หนึ่ง|انجح في الامتحان الأدبي (مناظرة كونفوشيوسية) بالمركز الأول'],
+ silhak: ['실학전시 장원|Silhak Exam Top Scorer|実学展示の壮元|实学展示状元|實學展示狀元|Primero del examen Silhak|Primeiro do exame Silhak|Bester der Silhak-Prüfung|Major de l\'examen Silhak|Лучший на экзамене Силхак|Trạng nguyên khoa Thực học|Juara Ujian Silhak|Silhak Sınavı Birincisi|Prymus egzaminu Silhak|Primo all\'esame Silhak|Найкращий на іспиті Сіль-хак|ที่หนึ่งการสอบซิลฮัก|الأول في امتحان سيلهاك', '실학전시에서 장원을 한다|Finish first in the Silhak exhibition exam|実学展示で壮元になる|在实学展示中摘得状元|在實學展示中摘得狀元|Queda primero en el examen de exposición Silhak|Fique em primeiro no exame de exposição Silhak|Werde Bester in der Silhak-Ausstellungsprüfung|Terminez premier à l\'examen d\'exposition Silhak|Займите первое место на выставочном экзамене Силхак|Đỗ đầu kỳ thi triển lãm Thực học|Raih peringkat pertama pada ujian pameran Silhak|Silhak sergi sınavında birinci ol|Zajmij pierwsze miejsce w egzaminie wystawowym Silhak|Arriva primo all\'esame espositivo Silhak|Посядьте перше місце на екзамені-виставці Сіль-хак|ได้ที่หนึ่งในการสอบนิทรรศการซิลฮัก|احتل المركز الأول في امتحان معرض سيلهاك'],
+ collect100: ['도감 백 장|Hundred Cards|図鑑100枚|图鉴百张|圖鑑百張|Cien cartas|Cem cartas|Hundert Karten|Cent cartes|Сто карточек|Trăm thẻ|Seratus Kartu|Yüz Kart|Sto kart|Cento carte|Сто карток|การ์ดร้อยใบ|مئة بطاقة', '생물·명소 도감을 100종 모은다|Collect 100 creature and landmark cards|生物・名所の図鑑を100種集める|收集100种生物·名胜图鉴|收集100種生物·名勝圖鑑|Colecciona 100 cartas de criaturas y lugares|Colecione 100 cartas de criaturas e lugares|Sammle 100 Kreatur- und Ortskarten|Collectionnez 100 cartes de créatures et de lieux|Соберите 100 карточек существ и мест|Sưu tầm 100 thẻ sinh vật và danh thắng|Kumpulkan 100 kartu makhluk dan tempat|100 yaratık ve mekân kartı topla|Zbierz 100 kart stworzeń i miejsc|Raccogli 100 carte di creature e luoghi|Зберіть 100 карток істот і місць|สะสมการ์ดสิ่งมีชีวิตและสถานที่ 100 ใบ|اجمع 100 بطاقة مخلوقات وأماكن'],
+ collect500: ['도감 오백 장|Five Hundred Cards|図鑑500枚|图鉴五百张|圖鑑五百張|Quinientas cartas|Quinhentas cartas|Fünfhundert Karten|Cinq cents cartes|Пятьсот карточек|Năm trăm thẻ|Lima Ratus Kartu|Beş Yüz Kart|Pięćset kart|Cinquecento carte|П\'ятсот карток|การ์ดห้าร้อยใบ|خمسمئة بطاقة', '생물·명소 도감을 500종 모은다|Collect 500 creature and landmark cards|生物・名所の図鑑を500種集める|收集500种生物·名胜图鉴|收集500種生物·名勝圖鑑|Colecciona 500 cartas de criaturas y lugares|Colecione 500 cartas de criaturas e lugares|Sammle 500 Kreatur- und Ortskarten|Collectionnez 500 cartes de créatures et de lieux|Соберите 500 карточек существ и мест|Sưu tầm 500 thẻ sinh vật và danh thắng|Kumpulkan 500 kartu makhluk dan tempat|500 yaratık ve mekân kartı topla|Zbierz 500 kart stworzeń i miejsc|Raccogli 500 carte di creature e luoghi|Зберіть 500 карток істот і місць|สะสมการ์ดสิ่งมีชีวิตและสถานที่ 500 ใบ|اجمع 500 بطاقة مخلوقات وأماكن'],
+ extinct: ['멸종의 파수꾼|Guardian of the Extinct|絶滅の番人|灭绝守护者|滅絕守護者|Guardián de lo extinto|Guardião dos extintos|Hüter des Ausgestorbenen|Gardien des disparus|Хранитель вымерших|Người gác loài tuyệt chủng|Penjaga yang Punah|Nesli Tükenenlerin Bekçisi|Strażnik wymarłych|Custode degli estinti|Охоронець вимерлих|ผู้พิทักษ์สายพันธุ์สูญพันธุ์|حارس المنقرضات', '멸종 위기·멸종종 보존 사업을 성공시킨다|Succeed in conserving an extinct or endangered species|絶滅危惧種・絶滅種の保全事業を成功させる|成功完成濒危·灭绝物种保护项目|成功完成瀕危·滅絕物種保護項目|Logra conservar una especie extinta o en peligro|Consiga conservar uma espécie extinta ou ameaçada|Erhalte erfolgreich eine ausgestorbene oder bedrohte Art|Réussissez à préserver une espèce disparue ou menacée|Успешно сохраните вымерший или исчезающий вид|Bảo tồn thành công một loài tuyệt chủng hoặc nguy cấp|Berhasil melestarikan spesies punah atau terancam|Nesli tükenmiş ya da tehlikedeki bir türü korumayı başar|Z powodzeniem chroń gatunek wymarły lub zagrożony|Riesci a preservare una specie estinta o minacciata|Успішно збережіть вимерлий або зникаючий вид|อนุรักษ์สายพันธุ์สูญพันธุ์หรือใกล้สูญพันธุ์ให้สำเร็จ|انجح في حماية نوع منقرض أو مهدد'],
+ mpWin1: ['첫 대전 승리|First Duel Win|初めての対戦勝利|首次对战获胜|首次對戰獲勝|Primera victoria en duelo|Primeira vitória em duelo|Erster Duellsieg|Première victoire en duel|Первая победа в дуэли|Thắng trận đầu|Kemenangan Duel Pertama|İlk Düello Zaferi|Pierwsze zwycięstwo w pojedynku|Prima vittoria in duello|Перша перемога в дуелі|ชนะดวลครั้งแรก|أول فوز في مبارزة', '멀티플레이 대전에서 처음 이긴다|Win your first multiplayer match|マルチ対戦で初めて勝つ|首次在多人对战中获胜|首次在多人對戰中獲勝|Gana tu primera partida multijugador|Vença sua primeira partida multijogador|Gewinne Dein erstes Mehrspielerspiel|Remportez votre premier match multijoueur|Выиграйте свой первый мультиплеерный матч|Thắng trận nhiều người chơi đầu tiên|Menangkan pertandingan multipemain pertama|İlk çok oyunculu maçını kazan|Wygraj swój pierwszy mecz wieloosobowy|Vinci la tua prima partita multigiocatore|Виграйте свій перший мультиплеєрний матч|ชนะแมตช์มัลติเพลเยอร์ครั้งแรก|فُز بأول مباراة متعددة اللاعبين'],
+ mpWin10: ['대전 열 번 승리|Ten Duel Wins|対戦10勝|对战十胜|對戰十勝|Diez victorias en duelo|Dez vitórias em duelo|Zehn Duellsiege|Dix victoires en duel|Десять побед в дуэлях|Mười trận thắng|Sepuluh Kemenangan Duel|On Düello Zaferi|Dziesięć zwycięstw w pojedynkach|Dieci vittorie in duello|Десять перемог у дуелях|ชนะดวลสิบครั้ง|عشرة انتصارات في المبارزات', '멀티플레이 대전에서 모두 합쳐 10번 이긴다|Win ten multiplayer matches in total|マルチ対戦で通算10回勝つ|在多人对战中累计获胜10次|在多人對戰中累計獲勝10次|Gana diez partidas multijugador en total|Vença dez partidas multijogador no total|Gewinne insgesamt zehn Mehrspielerspiele|Remportez dix matchs multijoueurs au total|Выиграйте десять мультиплеерных матчей в сумме|Thắng tổng cộng 10 trận nhiều người chơi|Menangkan total sepuluh pertandingan multipemain|Toplamda on çok oyunculu maç kazan|Wygraj łącznie dziesięć meczów wieloosobowych|Vinci in totale dieci partite multigiocatore|Виграйте загалом десять мультиплеєрних матчів|ชนะแมตช์มัลติเพลเยอร์รวมสิบครั้ง|فُز بعشر مباريات متعددة اللاعبين إجمالًا']
+};
+/* 기록 보드: [id, 방향(asc 작을수록 좋음/desc 클수록 좋음), 이름 18개 언어, 단위·설명 18개 언어] */
+const BOARDS = [
+ ['unify_fast', 'asc', '최단 통일 (일수)|Fastest Unification (days)|最速統一（日数）|最快统一（天数）|最快統一（天數）|Unificación más rápida (días)|Unificação mais rápida (dias)|Schnellste Einigung (Tage)|Unification la plus rapide (jours)|Самое быстрое объединение (дни)|Thống nhất nhanh nhất (ngày)|Unifikasi Tercepat (hari)|En Hızlı Birleşme (gün)|Najszybsze zjednoczenie (dni)|Unificazione più rapida (giorni)|Найшвидше об\'єднання (дні)|รวมชาติเร็วที่สุด (วัน)|أسرع توحيد (أيام)'],
+ ['richest', 'desc', '최고 재산 (냥)|Greatest Fortune (nyang)|最高の財産（両）|最高财富（两）|最高財富（兩）|Mayor fortuna (nyang)|Maior fortuna (nyang)|Größtes Vermögen (Nyang)|Plus grande fortune (nyang)|Наибольшее состояние (нян)|Gia tài lớn nhất (兩)|Kekayaan Terbesar (nyang)|En Büyük Servet (nyang)|Największy majątek (nyang)|Maggior fortuna (nyang)|Найбільший статок (нян)|ทรัพย์สินสูงสุด (นยาง)|أكبر ثروة (نيانغ)'],
+ ['contest_wins', 'desc', '대회 우승 수|Tournament Wins|大会優勝回数|大赛夺冠次数|大賽奪冠次數|Torneos ganados|Torneios vencidos|Turniersiege|Victoires en tournoi|Победы в турнирах|Số lần vô địch đại hội|Jumlah Juara Turnamen|Turnuva Zaferleri|Zwycięstwa w turniejach|Tornei vinti|Перемоги в турнірах|จำนวนครั้งที่ชนะการแข่งขัน|عدد الفوز بالبطولات'],
+ ['collection', 'desc', '도감 수집 수|Cards Collected|図鑑収集数|图鉴收集数|圖鑑收集數|Cartas coleccionadas|Cartas colecionadas|Gesammelte Karten|Cartes collectionnées|Собрано карточек|Số thẻ sưu tầm|Kartu Terkumpul|Toplanan Kartlar|Zebrane karty|Carte collezionate|Зібрано карток|จำนวนการ์ดที่สะสม|عدد البطاقات المجمّعة'],
+ ['techs', 'desc', '익힌 기술 수|Technologies Learned|習得技術数|掌握技术数|掌握技術數|Tecnologías aprendidas|Tecnologias aprendidas|Erlernte Technologien|Technologies maîtrisées|Освоено технологий|Số công nghệ đã học|Teknologi Dikuasai|Öğrenilen Teknolojiler|Poznane technologie|Tecnologie apprese|Опановано технологій|จำนวนเทคโนโลยีที่เรียนรู้|عدد التقنيات المتقنة'],
+ ['duel_wins', 'desc', '멀티 대전 승수|Multiplayer Wins|マルチ対戦勝利数|多人对战胜场|多人對戰勝場|Victorias multijugador|Vitórias multijogador|Mehrspielersiege|Victoires multijoueur|Победы в мультиплеере|Số trận thắng nhiều người|Kemenangan Multipemain|Çok Oyunculu Zaferler|Zwycięstwa wieloosobowe|Vittorie multigiocatore|Перемоги в мультиплеєрі|จำนวนชนะมัลติเพลเยอร์|انتصارات متعددة اللاعبين']
+];
+/* 기존 ach1123.js 업적 중 스팀에 올릴 것(엔딩·탐험·바다·재물·기술·전투·출세, 글 18개 언어가 다 있는 것) — gen_steam.js 가 뽑아 넣음. 나머지는 게임 안 카드로만 */
+const OLD_STEAM = ["ACH_FIRST_OFFICE", "ACH_TOP_EXAM", "ACH_MINISTER", "ACH_THRONE", "ACH_LEVEL_100", "ACH_FIRST_WIN", "ACH_10K_WIN", "ACH_FLAWLESS", "ACH_SIEGE_TAKE", "ACH_SIEGE_HOLD", "ACH_LONE_100", "ACH_FIRST_BOARD", "ACH_TURTLE_SHIP", "ACH_OVERSEAS_WIN", "ACH_FIRST_TECH", "ACH_STEAM", "ACH_INDUSTRY", "ACH_SATELLITE", "ACH_TECH_3DAY", "ACH_MILLION", "ACH_FIRST_TRADE", "ACH_GAMBLE_BUST", "ACH_FOG_50", "ACH_FOUND_TOWN", "ACH_TIGER_ESCAPE", "ACH_UNIFY_JOSEON", "ACH_UNIFY_EASTASIA", "ACH_CULTURE_WIN", "ACH_FIRST_RUN", "ACH_ALL_RUNS", "ACH_HELL_UNIFY"];
+const OLD_SET = {}; for (const a of OLD_STEAM) OLD_SET[a] = 1;
+const CT_KINDS = ['war', 'ssi', 'baduk', 'arch', 'gyeok', 'dance', 'janggi', 'jochong', 'nongum', 'pungmul'];   // contest1207 KINDS 와 같은 10종(12/08 R-11: 풍물 누락 보정)
+const TECH_ACH = ['yuhak_1', 'yuhak_2', 'yuhak_3', 'food_acorn', 'mil_tongah', 'soc_bangjung', 'cul_museum', 'eng_space', 'eng_timemachine'];
+const HIDDEN = { purge: 1, fearLord: 1, fleeKing: 1, rising: 1, soc_bangjung: 1, eng_timemachine: 1, extinct: 0 };
+const has = id => { try { return G.p.techs.indexOf(id) >= 0; } catch (e) { return false; } };
+
+/* ---- 업적 표: { api, key, steam, hidden, cat, cond(): bool | null(이벤트·신호 전용) } ---- */
+const LIST = [];
+const add = (api, key, o) => LIST.push(Object.assign({ api, key, steam: true, hidden: !!HIDDEN[key], cat: 'x', cond: null }, o));
+add('ACH_X_KING', 'king', { cat: '정치', cond: () => !!G.king });
+add('ACH_X_FLEE_SEE', 'fleeSee', { cat: '전쟁', cond: () => !!(G.butterfly && G.butterfly.fall && G.butterfly.fall.on) });
+add('ACH_X_FLEE_LAST', 'fleeLast', { cat: '전쟁' });
+add('ACH_X_FLEE_KING', 'fleeKing', { cat: '전쟁' });
+add('ACH_X_RISING', 'rising', { cat: '전쟁' });
+add('ACH_X_PFLED', 'pfled', { cat: '전쟁', cond: () => !!(G.butterfly && G.butterfly.fall && G.butterfly.fall.pfled) });
+add('ACH_X_COURT_WIN', 'courtWin', { cat: '정치' });
+add('ACH_X_PURGE', 'purge', { cat: '정치' });
+add('ACH_X_FEAR_LORD', 'fearLord', { cat: '정치', cond: () => !!(window.Yuhak1207 && Yuhak1207.feared()) });
+add('ACH_X_CT_FIRST', 'ctFirst', { cat: '대회' });
+add('ACH_X_CT_HOST', 'ctHost', { cat: '대회' });
+add('ACH_X_CT_HOST_KING', 'ctHostKing', { cat: '대회' });
+add('ACH_X_CT_WIN3', 'ctWin3', { cat: '대회', cond: () => ctWins() >= 3 });
+add('ACH_X_CT_WIN10', 'ctWin10', { cat: '대회', cond: () => ctWins() >= 10 });
+add('ACH_X_CT_ALL', 'ctAll', { cat: '대회', cond: () => CT_KINDS.every(k => !!ctKinds()[k]) });
+add('ACH_X_RICH1M', 'rich', { cat: '재물', cond: () => (G.p.money || 0) >= 1000000 });
+add('ACH_X_TECH100', 'tech100', { cat: '기술', cond: () => G.p.techs.length >= 100 });
+add('ACH_X_TECH300', 'tech300', { cat: '기술', cond: () => G.p.techs.length >= 300 });
+add('ACH_X_UNIFY', 'unify', { cat: '전쟁', cond: () => { const j = Object.values(G.cities || {}).filter(c => c && c.nation === 'joseon'); return j.length > 3 && j.every(c => c.owner === 'player'); } });
+add('ACH_X_MARRY', 'marry', { cat: '인물', cond: () => !!(window.Dynasty1207 && Dynasty1207.spouses && Dynasty1207.spouses().length > 0) });
+add('ACH_X_SILHAK_TOP', 'silhak', { cat: '시험' });
+add('ACH_X_MUN_TOP', 'munTop', { cat: '시험' });
+add('ACH_X_COLLECT100', 'collect100', { cat: '수집' });
+add('ACH_X_COLLECT500', 'collect500', { cat: '수집' });
+add('ACH_X_EXTINCT', 'extinct', { cat: '수집' });
+// 멀티 대전 업적: 멀티 기능이 생길 때까지 목록(업적 창·Steam 내보내기)에서 뺀다. 멀티를 넣을 때 MULTI_READY 를 true 로.
+const MULTI_READY = false;
+if (MULTI_READY) {
+  add('ACH_X_MP_WIN1', 'mpWin1', { cat: '멀티' });
+  add('ACH_X_MP_WIN10', 'mpWin10', { cat: '멀티', cond: () => (S.c.duel_wins || 0) >= 10 });
+}
+for (const t of TECH_ACH) add('ACH_X_T_' + t.toUpperCase(), t, { cat: '기술', tech: t, cond: () => has(t) });
+for (const k of CT_KINDS) add('ACH_X_CTW_' + k.toUpperCase(), 'ctw_' + k, { cat: '대회', ctKind: k, cond: () => !!ctKinds()[k] });
+const BY_API = {}; for (const a of LIST) BY_API[a.api] = a;
+function ctWins() { return (S.c.ct_wins || 0); }
+function ctKinds() { return S.k; }
+
+/* ---- 달성 ---- */
+function toast(api) {
+  try {
+    const a = BY_API[api]; if (!a || typeof document === 'undefined' || !document.body) return;
+    const t = text(a, 'name'); const el = document.createElement('div');
+    el.style.cssText = 'position:fixed;right:14px;top:14px;z-index:99998;background:#2b1d10;color:#f3e2b8;border:1px solid #c9a35a;padding:8px 12px;border-radius:6px;font-size:14px;opacity:0;transition:opacity .4s;pointer-events:none';
+    el.textContent = '★ ' + t; document.body.appendChild(el);
+    requestAnimationFrame(() => { el.style.opacity = '1'; }); setTimeout(() => { el.style.opacity = '0'; setTimeout(() => { try { el.remove(); } catch (e) {} }, 500); }, 3200);
+  } catch (e) {}
+}
+function send(api) { const w = steam(); if (w && !S.k_sent) { /* noop */ } if (w && typeof w.unlock === 'function') { try { w.unlock(api); } catch (e) { console.error(e); } } }
+function unlock(api, quiet) {
+  try {
+    if (!api || cheat()) return false; if (S.u[api]) return false;
+    S.u[api] = { t: Date.now(), y: hasG() ? G.y : 0, m: hasG() ? G.m : 0 }; save(); send(api); enqueue({ k: 'achv', api }); if (!quiet) toast(api); return true;
+  } catch (e) { console.error(e); return false; }
+}
+/* ---- 기록 ---- */
+/* 제출 JSON(홈페이지_추가안_1207.md 형식): POST {BASE}/submit { board, score, unit, name, pid, build, ver, ts(초), nonce(16자), sig }
+   sig = HMAC-SHA256(키, `${board}|${score}|${pid}|${ts}|${nonce}`) 소문자 16진 — score 는 JSON 으로 보내는 그 숫자 그대로 문자열화. 업적은 POST {BASE}/achv { api, pid, ts, nonce, sig } sig 대상 `achv|${api}|${pid}|${ts}|${nonce}`.
+   오프라인·실패하면 큐(S.q)에 두고 online 이벤트와 5초 폴링 때 다시 보낸다(큐는 매번 새 ts·nonce·sig 로 다시 만든다). 서버가 4xx(서명·범위·재사용)로 거절하면 그 항목은 버린다. */
+const base = () => String(window.BOARD_API_URL || BOARD_URL || '').replace(/\/+$/, '');
+const rnd16 = () => { const c = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'; let o = ''; const a = (window.crypto && crypto.getRandomValues) ? crypto.getRandomValues(new Uint8Array(16)) : null; for (let i = 0; i < 16; i++) o += c[(a ? a[i] : Math.floor(Math.random() * 256)) % c.length]; return o; };
+function pid() { try { let v = localStorage.getItem('tj_pid1207'); if (!v) { v = ((window.crypto && crypto.randomUUID) ? crypto.randomUUID() : 'p' + rnd16() + rnd16()).replace(/[^A-Za-z0-9_-]/g, ''); localStorage.setItem('tj_pid1207', v); } return v; } catch (e) { return 'anon' + rnd16(); } }
+const buildName = () => IS_DEMO ? 'trial' : (steam() ? 'steam' : (window.Capacitor ? 'android' : 'web'));
+const playerName = () => String(window.BOARD_NAME || (hasG() && G.p && G.p.name) || '').slice(0, 12);
+async function hmacHex(key, msg) { const e = new TextEncoder(); const k = await crypto.subtle.importKey('raw', e.encode(key), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']); const sig = await crypto.subtle.sign('HMAC', k, e.encode(msg)); return Array.from(new Uint8Array(sig)).map(b => b.toString(16).padStart(2, '0')).join(''); }
+async function post(path, body, signBase) {
+  const key = window.BOARD_SIGN_KEY || SIGN_KEY;
+  if (key && window.crypto && crypto.subtle) body.sig = await hmacHex(key, signBase);
+  const r = await fetch(base() + path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+  return r.status;
+}
+async function sendItem(it) {
+  const ts = Math.floor(Date.now() / 1000), nonce = rnd16(), p = pid();
+  if (it.k === 'score') return post('/submit', { board: it.board, score: it.score, unit: it.unit || '', name: it.name || '', pid: p, build: buildName(), ver: 1207, ts, nonce }, `${it.board}|${it.score}|${p}|${ts}|${nonce}`);
+  return post('/achv', { api: it.api, pid: p, ts, nonce }, `achv|${it.api}|${p}|${ts}|${nonce}`);
+}
+let flushing = false, lastFlush = 0;
+async function flush() {
+  if (flushing || !base() || IS_DEMO || typeof fetch !== 'function') return; if (!S.q || !S.q.length) return;
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+  flushing = true; lastFlush = Date.now();
+  try {
+    while (S.q.length) {
+      let st; try { st = await sendItem(S.q[0]); } catch (e) { break; }            // 네트워크 실패 → 다음에 다시
+      if (st >= 500 || st === 429) break;                                          // 서버·속도 제한 → 다음에 다시
+      S.q.shift(); save();                                                          // 성공(2xx)이거나 거절(4xx: 다시 보내도 소용없음)
+    }
+  } finally { flushing = false; }
+}
+function enqueue(it) { if (!base() || IS_DEMO) return; S.q = S.q || []; if (it.k === 'score') S.q = S.q.filter(x => !(x.k === 'score' && x.board === it.board)); S.q.push(it); if (S.q.length > 60) S.q.shift(); save(); flush(); }
+if (typeof window.addEventListener === 'function') window.addEventListener('online', () => { try { flush(); } catch (e) {} });
+function submit(board, score) {
+  try {
+    if (cheat() || !isFinite(score)) return false; const def = BOARDS.find(b => b[0] === board); if (!def) return false;
+    const cur = S.b[board], better = cur == null || (def[1] === 'asc' ? score < cur : score > cur);
+    if (!better) return false; S.b[board] = score; save();
+    const w = steam(); if (w && typeof w.submitScore === 'function') { try { w.submitScore(board, score); } catch (e) { console.error(e); } }
+    { const def2 = BOARDS.find(b => b[0] === board); enqueue({ k: 'score', board, score, unit: ({ unify_fast: 'day', richest: 'nyang', contest_wins: 'wins', collection: 'cards', techs: 'techs', duel_wins: 'wins' })[board] || '', name: playerName() }); }
+    if (typeof window.BoardUploader1207 === 'function') { try { window.BoardUploader1207(board, score); } catch (e) {} }   // Patch 리더보드 등 다른 보낼 곳이 생기면 이 함수 하나만 꽂는다
+    return true;
+  } catch (e) { console.error(e); return false; }
+}
+const count = k => (S.c[k] = (S.c[k] || 0));
+/* ---- 사건 받기(다른 모듈은 이것만 부른다) ---- */
+function event(name, d) {
+  try {
+    if (!hasG() || cheat()) return;
+    d = d || {};
+    switch (name) {
+      case 'ct_join': unlock('ACH_X_CT_FIRST'); break;
+      case 'ct_host': unlock('ACH_X_CT_HOST'); if (d.king) unlock('ACH_X_CT_HOST_KING'); break;
+      case 'ct_win': S.c.ct_wins = count('ct_wins') + 1; if (d.kind) S.k[d.kind] = 1; save(); submit('contest_wins', S.c.ct_wins); break;
+      case 'court_win': unlock('ACH_X_COURT_WIN'); break;
+      case 'purge': unlock('ACH_X_PURGE'); break;
+      case 'fall_start': unlock('ACH_X_FLEE_SEE'); break;
+      case 'fall_last': unlock('ACH_X_FLEE_LAST'); break;
+      case 'fall_king': unlock('ACH_X_FLEE_KING'); break;
+      case 'rising': unlock('ACH_X_RISING'); break;
+      case 'pfled': unlock('ACH_X_PFLED'); break;
+      case 'silhak_top': unlock('ACH_X_SILHAK_TOP'); break;
+      case 'mun_top': unlock('ACH_X_MUN_TOP'); break;
+      case 'collect': { const n = +d.n || 0; if (n >= 100) unlock('ACH_X_COLLECT100'); if (n >= 500) unlock('ACH_X_COLLECT500'); submit('collection', n); break; }
+      case 'extinct': unlock('ACH_X_EXTINCT'); break;
+      case 'mp_win': if (!MULTI_READY) break; S.c.duel_wins = count('duel_wins') + 1; save(); unlock('ACH_X_MP_WIN1'); submit('duel_wins', S.c.duel_wins); break;
+      case 'unify': submit('unify_fast', G.p.days || 0); break;
+    }
+  } catch (e) { console.error(e); }
+}
+/* ---- 폴링: 새 업적 조건 · 기록 · 기존 업적 미러 ---- */
+let seenOld = {};
+function mirrorOld() {
+  try {
+    for (const k of ['tj_ach', 'tj_ach_demo']) {
+      const o = JSON.parse(localStorage.getItem(k) || '{}') || {};
+      for (const api of Object.keys(o)) if (!seenOld[api]) { seenOld[api] = 1; if (!S.u[api]) { S.u[api] = { t: o[api] && o[api].t || Date.now(), y: o[api] && o[api].y || 0, m: o[api] && o[api].m || 0, old: 1 }; save(); if (OLD_SET[api]) send(api); } }
+    }
+  } catch (e) {}
+}
+let unifyDone = false, lastCollect = -1;
+function collectCount() { let n = 0; try { n += Object.keys((G.p && G.p.sp1124) || {}).length; for (const k of ['tj_city', 'tj_city_demo']) { const o = JSON.parse(localStorage.getItem(k) || '{}') || {}; n += Object.keys(o).length; } } catch (e) {} return n; }
+function tick() {
+  try {
+    if (!hasG() || cheat()) return;
+    for (const a of LIST) if (a.cond && !S.u[a.api]) { let ok = false; try { ok = !!a.cond(); } catch (e) {} if (ok) unlock(a.api); }
+    submit('richest', Math.round(G.p.money || 0)); submit('techs', G.p.techs.length);
+    { const n = collectCount(); if (n !== lastCollect) { lastCollect = n; event('collect', { n }); } }   // 도감 수집 수: 생물 카드(p.sp1124) + 도시·명소 카드(localStorage tj_city)
+    if (!unifyDone && S.u.ACH_X_UNIFY) { unifyDone = true; event('unify'); }
+    mirrorOld();
+    if (S.q && S.q.length && Date.now() - lastFlush > 15000) flush();
+  } catch (e) {}
+}
+setInterval(tick, POLL_MS);
+
+/* ---- 글: 지금 언어 / 18개 언어 ---- */
+function text(a, which) { const t = parts(a); return pick(which === 'name' ? t.name : t.desc); }
+const TECHNAMES = () => { const m = {}; const all = [].concat(window.__TECH1207_DEFS || [], window.__TECH1207B_DEFS || [], window.__TECH1207C_DEFS || []); for (const d of all) m[d[0]] = d[5]; if (window.__BJ1207_TX) m.soc_bangjung = window.__BJ1207_TX.name; const yd = window.__YUHAK1207_DICT; if (yd) { m.yuhak_1 = yd.yh_n1; m.yuhak_2 = yd.yh_n2; m.yuhak_3 = yd.yh_n3; } return m; };
+const CTNAMES = () => { const d = window.__CT1207_DICT || {}; const m = {}; for (const k of CT_KINDS) if (d['ct_n_' + k]) m[k] = d['ct_n_' + k]; return m; };
+function sub18(tpl, nm) { const T = String(tpl).split('|'), N = String(nm).split('|'); return LANGS.map((l, i) => fill(T[i] || T[1], { n: N[i] || N[1] || N[0] })).join('|'); }
+function parts(a) {
+  if (a.tech) { const n = TECHNAMES()[a.tech] || a.tech; return { name: n, desc: sub18(TPL.techDesc, n) }; }
+  if (a.ctKind) { const n = CTNAMES()[a.ctKind] || a.ctKind; return { name: sub18(TPL.winName, n), desc: sub18(TPL.winDesc, n) }; }
+  const b = BASE[a.key]; return b ? { name: b[0], desc: b[1] } : { name: a.api, desc: a.api };
+}
+function exportAll() {
+  const ach = LIST.map(a => { const t = parts(a); return { api: a.api, steam: a.steam, hidden: a.hidden, cat: a.cat, names: t.name.split('|'), descs: t.desc.split('|'), cond: a.cond ? 'poll' : 'event' }; });
+  const boards = BOARDS.map(b => ({ id: b[0], dir: b[1], names: b[2].split('|') }));
+  return { langs: LANGS, achievements: ach, boards };
+}
+window.Achv1207 = { unlock, submit, event, export: exportAll, tick, list: () => LIST.map(a => a.api), state: () => S, isUnlocked: api => !!S.u[api], consts: { BOARD_URL, POLL_MS, KEY, boards: BOARDS.map(b => b[0]) } };
+})();

@@ -1,0 +1,1018 @@
+{
+  "job": "conman",
+  "name": "Mystificateur",
+  "chapters": [
+    "Jongleur de mots des ruelles",
+    "Illusionniste aux bols du marché",
+    "Conteur hâbleur d'auberge",
+    "Bouffon du débarcadère",
+    "Conteur satirique du district",
+    "Conteur errant des Huit Provinces",
+    "Blagueur humiliant les grands",
+    "Bel esprit célèbre de la capitale",
+    "Héritier de Bongi Kim Seondal",
+    "Maître inégalé de l'humour populaire"
+  ],
+  "templates": [
+    {
+      "id": "cm01",
+      "m": "scene",
+      "title": "Tour de bols en laiton devant {a}",
+      "ladder": [
+        "les enfants de la ruelle",
+        "les femmes réunies au puits",
+        "les clients du stand de caramel à la foire",
+        "les passagers en attente au bac",
+        "les voyageurs à l'auberge du bourg",
+        "les spectateurs de la lutte de Dano",
+        "les foules du marché devant le camp provincial",
+        "les passants de la porte Sud de Songdo",
+        "les promeneurs d'Unjongga des Six Guildes",
+        "les foules des lanternes de la capitale"
+      ],
+      "scene": {
+        "setup": "En cercle serré, {a} rivent leurs yeux sur trois bols en laiton retournés et un caillou blanc. Dissimuler le trajet du caillou avec adresse suscite exclamations, rires et pluie de pièces porte-bonheur.",
+        "opts": [
+          {
+            "t": "Faire prestement passer le caillou d'un bol à l'autre d'un revers de manche et des doigts",
+            "stat": "cra",
+            "ok": "Quand le caillou placé à gauche surgit sous le bol de droite, les vivats fusèrent et les pièces s'empilèrent.",
+            "ko": "Un doigt accrocha le bord du bol, laissant échapper un tintement révélateur sous des rires gênés."
+          },
+          {
+            "t": "Lancer un boniment vif et pointer le ciel pour détourner les regards en inversant les bols",
+            "stat": "spe",
+            "ok": "Captivés par le baratin, les curieux choisirent le mauvais bol, éclatèrent de rire et jetèrent volontiers des pièces.",
+            "ko": "Un gamin à l'œil vif fixa les mains sans ciller et gâcha la surprise avant l'heure."
+          },
+          {
+            "t": "Feindre une maladresse pour endormir les spectateurs trop sûrs d'eux avant un coup de théâtre final",
+            "stat": "tac",
+            "ok": "Les malins qui croyaient connaître le truc restèrent bouche bée devant un bol vide sous l'hilarité générale.",
+            "ko": "À trop jouer la maladresse au début, les passants pressés haussèrent les épaules et partirent avant la fin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm02",
+      "m": "scene",
+      "title": "Donner une leçon à {a} grâce à un pari de mots",
+      "ladder": [
+        "un commis aux grains avare",
+        "un courtier du marché rancunier",
+        "un maître d'écurie têtu",
+        "un sous-gérant d'auberge vantard",
+        "un notable avare du village voisin",
+        "un conseiller de district guindé",
+        "un grossiste en soie étranger arrogant",
+        "un intendant retraité vaniteux",
+        "un majordome de la capitale hautain",
+        "un parasite avide d'un grand domaine"
+      ],
+      "scene": {
+        "setup": "Après avoir tancé ses subalternes à grands cris, {a} se vante de ne jamais perdre un pari sous le ciel. Lui lancer une devinette malicieuse à la Bongi Kim Seondal dégonflera son orgueil sans causer la moindre perte d'argent.",
+        "opts": [
+          {
+            "t": "Parier de le faire lever, puis inverser la mise en pariant qu'on n'arrivera pas à le faire lever",
+            "stat": "int",
+            "ok": "Bondissant pour vous donner tort, il comprit qu'il s'était piégé lui-même et la foule éclata de rire.",
+            "ko": "Flairant le piège d'emblée, il resta figé comme une statue de pierre jusqu'à ce que la blague tombe à plat."
+          },
+          {
+            "t": "Flatter habilement sa vanité jusqu'à ce qu'il offre d'abord un plateau de gâteaux de riz en gage",
+            "stat": "cha",
+            "ok": "Gonflé d'orgueil, il commanda gâteaux de riz et boisson sucrée qui régalèrent tous les curieux rieurs.",
+            "ko": "Des éloges trop appuyés lui mirent la puce à l'oreille et il partit furieux, rouge de colère."
+          },
+          {
+            "t": "Poser une devinette à double sens où chaque réponse le fait tomber dans une plaisanterie bon enfant",
+            "stat": "spe",
+            "ok": "Pris au piège de ses propres mots dans les deux sens, il finit par rire franchement et s'avouer vaincu.",
+            "ko": "S'emmêler dans l'énoncé fit trébucher le conteur le premier et retourna les rires contre lui."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm03",
+      "m": "scene",
+      "title": "Effrayer {a} par une imitation vocale parfaite",
+      "ladder": [
+        "un voyou de ruelle hargneux",
+        "un malfrat de marché arrogant",
+        "un coursier du quai aboyeur",
+        "un fauteur de troubles ivre",
+        "un page de magistrat arrogant",
+        "un bailli de relais paresseux",
+        "un chasseur de col vantard",
+        "un valet du camp provincial méchant",
+        "un chef de bande tyrannique du marché",
+        "un laquais suffisant d'un clan influent"
+      ],
+      "scene": {
+        "setup": "En bloquant le passage et en aboyant des menaces aux passants paisibles, {a} fige toute la ruelle. Se cacher derrière un mur pour lancer une imitation saisissante lui glacera le sang et amusera le quartier.",
+        "opts": [
+          {
+            "t": "Projeter le rugissement d'un tigre et le grondement d'un molosse comme s'ils bondissaient à deux pas",
+            "stat": "cra",
+            "ok": "Le bravache tomba assis et détala à toutes jambes, laissant les passants soulagés pliés de rire.",
+            "ko": "La gorge sèche en plein grondement changea le rugissement en quinte de toux et trahit la cachette."
+          },
+          {
+            "t": "Imiter les reproches tonitruants et sévères de son propre supérieur pour le faire reculer de lui-même",
+            "stat": "spe",
+            "ok": "Persuadé que son maître arrivait au coin de la rue, il recula en multipliant les courbettes et libéra la voie.",
+            "ko": "Un soupçon d'accent provincial trahit la ruse et le lança à la charge, bâton au poing."
+          },
+          {
+            "t": "Exploiter le vent et l'écho des ruelles étroites pour faire tonner la voix spectrale de partout",
+            "stat": "tac",
+            "ok": "Effrayé par ce tonnerre de lutin sans visage, il s'enfuit blême et ne brutalisa plus jamais ce coin.",
+            "ko": "Un vent de face soutenu étouffa l'appel net avant même qu'il n'atteigne ses oreilles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm04",
+      "m": "scene",
+      "title": "Vendre de simples {a} grâce à une légende chanceuse",
+      "ladder": [
+        "louches en calebasse rondes",
+        "gratte-dos en bambou",
+        "éventails en jonc tressé",
+        "cannes noueuses en zelkova",
+        "gourdes en calebasse cintrées",
+        "repose-têtes carrés en paulownia",
+        "pelles à riz porte-bonheur au pin",
+        "blagues à tabac à cordon noué",
+        "pierres de rivière curieuses",
+        "canards nuptiaux en vieux pin sculpté"
+      ],
+      "scene": {
+        "setup": "Sur une natte du marché, de simples {a} n'attirent guère le regard des acheteurs pressés. Enrober chaque pièce d'humour populaire et de récits porte-bonheur transforme de banals objets en une joyeuse affaire.",
+        "opts": [
+          {
+            "t": "Raconter imperturbablement qu'un vieil immortel des montagnes a oublié ce porte-bonheur après sa sieste",
+            "stat": "spe",
+            "ok": "Sachant fort bien que c'était une fable, les clients rieurs payèrent de bon cœur rien que pour l'histoire.",
+            "ko": "Étirer le préambule trop longtemps fit passer les chalands pressés au stand voisin avant la chute."
+          },
+          {
+            "t": "Désigner avec esprit les nœuds et veines naturels comme des cochons chanceux et des grues en vol",
+            "stat": "int",
+            "ok": "En plissant les yeux, les acheteurs virent de bons augures et payèrent généreusement pour la chance.",
+            "ko": "À trop forcer la comparaison d'un nœud, un curieux plaisanta qu'il ressemblait plutôt à un poisson-chat."
+          },
+          {
+            "t": "Offrir des vœux sur mesure aux jeunes mariés et lettrés de passage pour égayer l'étal",
+            "stat": "cha",
+            "ok": "Séduits par ces vœux chaleureux, les clients ravis achetèrent deux ou trois cadeaux jusqu'à vider la natte.",
+            "ko": "Lancer une plaisanterie trop légère à un vieux lettré sévère valut un sermon sec sur les convenances."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm05",
+      "m": "scene",
+      "title": "Déchaîner les rires au tournoi d'hableries à {a}",
+      "ladder": [
+        "une veillée au pavillon du village",
+        "l'avant-salle d'une taverne de marché",
+        "un feu de camp près du débarcadère",
+        "une auberge de col pour voyageurs",
+        "un cercle de notables du bourg",
+        "une buvette de marins du port",
+        "la salle d'une auberge aux herbes",
+        "la salle des voyageurs à Ganggyeong",
+        "un cercle poétique de Songdo",
+        "un cercle de conteurs sous le pont Cheonggye de Hanyang"
+      ],
+      "scene": {
+        "setup": "En ce moment même à {a}, des conteurs de toutes les provinces rivalisent pour filer la plus folle hablerie. Pas de mensonges gauches : seule une énorme exagération comique à se taper les genoux décrochera la couronne.",
+        "opts": [
+          {
+            "t": "Raconter un gel si rude que les mots gelaient en plein air et dégelaient bruyamment au printemps",
+            "stat": "spe",
+            "ok": "Ravis d'une absurdité si inventive, les gens se roulèrent par terre en saluant le champion de l'année.",
+            "ko": "Éclater de rire avant sa propre chute fit retomber tout l'effet comique trop tôt."
+          },
+          {
+            "t": "Attraper au vol l'hablerie du concurrent et la surpasser avec une réplique encore plus énorme",
+            "stat": "int",
+            "ok": "Surenchérir sur une citrouille grande comme une maison avec un chaudron pour la cuire fit capituler le rival.",
+            "ko": "Confondre des détails du récit précédent embrouilla la réplique et laissa l'auditoire perplexe."
+          },
+          {
+            "t": "Mimer chaque scène folle avec un visage impassible et de grands gestes juste sous leurs yeux",
+            "stat": "cha",
+            "ok": "Captivée par une pantomime impayable, la foule hilare offrit coupes et plats sans compter au conteur.",
+            "ko": "Un geste trop ample renversa le bol de boisson sucrée d'un voisin et interrompit le spectacle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm06",
+      "m": "scene",
+      "title": "Guérir {a} de ses frayeurs par une farce de minuit",
+      "ladder": [
+        "un propriétaire accusant les esprits du logis",
+        "un propriétaire de champ semant de faux présages",
+        "un avare inventant un spectre du puits",
+        "un garde bloquant les sentiers par fausse colère divine",
+        "un chef d'entrepôt simulant des feux follets",
+        "un courtier criant au mauvais augure géomantique",
+        "un intendant inventant des sorts contre ses fermiers",
+        "un grossiste monopoliste prêchant de faux tabous",
+        "un riche bourgeois montant une farce de maison hantée",
+        "un intendant de grand seigneur feignant des malédictions pour prendre une ruelle"
+      ],
+      "scene": {
+        "setup": "On apprend qu'{a} a inventé de fausses histoires de fantômes pour effrayer d'honnêtes voisins. Plutôt que de se quereller, monter une farce nocturne inoffensive retourne sa propre fable contre lui jusqu'à le faire rougir.",
+        "opts": [
+          {
+            "t": "Enfiler un masque en calebasse et un drap blanc en lutin comique jusqu'à ce que le coupable avoue sa fable",
+            "stat": "tac",
+            "ok": "Croyant voir un vrai lutin, il avoua son canular sur-le-champ tandis que les voisins cachés riaient aux éclats.",
+            "ko": "Le clair de lune trahit les sandales de paille sous le drap, déclenchant une course ridicule."
+          },
+          {
+            "t": "Réunir les voisins d'avance pour moquer sa fausse rumeur de fantôme dans une farce de cour animée",
+            "stat": "spe",
+            "ok": "Rouge pivoine sous les rires de la foule devant sa ruse grossière, il jura de ne plus jamais semer la peur.",
+            "ko": "Une satire trop subtile laissa le coupable sans gêne applaudir benoîtement avec tout le monde."
+          },
+          {
+            "t": "Souffler des rafales étranges mais grotesques dans une flûte en bambou et une jarre vide devant son volet",
+            "stat": "cra",
+            "ok": "Réveillé en sursaut par les jarres aux hurlements comiques, l'intrigant penaud offrit des gâteaux de riz d'excuse dès le matin.",
+            "ko": "Mal placer ses lèvres sur le rebord de la jarre produisit un bruit grossier qui fit rire le farceur aux éclats."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm07",
+      "m": "scene",
+      "title": "Animer {a} avec des tours de foulard en soie",
+      "ladder": [
+        "le premier anniversaire d'un enfant voisin",
+        "la cour d'un mariage du bas-village",
+        "la fête de fin de livre d'une école",
+        "le banquet des soixante ans d'un aîné",
+        "une fête rurale pour la bonne moisson",
+        "un festin célébrant la pêche du port",
+        "le défilé d'un nouveau lauréat en ville",
+        "le banquet d'accueil du nouveau gouverneur",
+        "le banquet de longévité d'un clan noble",
+        "une sortie printanière du clan royal en fleurs"
+      ],
+      "scene": {
+        "setup": "Bien que les tables ploient sous les mets, une raideur figée pèse sur {a} lorsque le bateleur s'avance. Faire surgir des rameaux fleuris et des biscuits au miel d'un carré de soie vide et d'un éventail pliant brisera la glace.",
+        "opts": [
+          {
+            "t": "Sortir d'un geste fluide un rameau de prunier et un gâteau au miel d'une double poche secrète pour l'invité d'honneur",
+            "stat": "cra",
+            "ok": "Secouer le carré de soie vide pour révéler des fleurs fraîches arracha des cris surpris et de lourdes liasses de pièces porte-bonheur.",
+            "ko": "Le miel collant souda la pâtisserie à la doublure de la poche cachée, causant un tiraillement gênant."
+          },
+          {
+            "t": "Inviter l'ancien le plus sévère sur la natte pour souffler sur l'éventail juste avant d'exhiber le présent caché",
+            "stat": "cha",
+            "ok": "Faire jaillir le prodige au souffle même de l'ancien dérida tous les visages en applaudissements chaleureux.",
+            "ko": "Au lieu de souffler sur l'éventail, l'ancien curieux jeta un œil sous le tissu et repéra la poche secrète."
+          },
+          {
+            "t": "Scander des distiques fastes de longévité à sept syllabes au rythme de chaque passe du foulard",
+            "stat": "spe",
+            "ok": "Les vers de bénédiction fluides mêlés aux tours adroits valurent aussitôt des invitations pour les prochains banquets.",
+            "ko": "Emporté par la déclamation des vers, vous ratez le signal et dépliez le foulard complètement vide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm08",
+      "m": "scene",
+      "title": "Coller {a} avec une énigme sur les traits d'écriture",
+      "ladder": [
+        "un doyen arrogant de petite école",
+        "un scribe du marché étalant des signes rares",
+        "un vieux maître d'école rural obstiné",
+        "un candidat recalé aussi pompeux qu'assidu",
+        "un élève vantard de l'école provinciale",
+        "un poète condescendant de maison d'hôtes",
+        "un pique-assiette pédant de riche demeure",
+        "un étudiant infatué des Quatre Écoles",
+        "un lettré hautain de la capitale",
+        "un habitué arrogant des cercles poétiques nobles"
+      ],
+      "scene": {
+        "setup": "Multipliant les formules classiques obscures pour railler les gens du marché, {a} se racle fièrement la gorge. Scinder et recomposer des traits de pinceau dans une énigme malicieuse révélera ce qu'est un esprit vif.",
+        "opts": [
+          {
+            "t": "Scinder et inverser trois caractères simples en un casse-tête subtil qui désarçonne les érudits",
+            "stat": "int",
+            "ok": "Séchant jusqu'à entendre la réponse toute simple, il se frappa le genou et s'inclina, jurant de ne plus mépriser les gens simples.",
+            "ko": "Trop tordre l'énigme de caractères égara aussi les badauds et jeta un froid."
+          },
+          {
+            "t": "Détourner sur-le-champ son noble vers classique en un calembour populaire malicieux",
+            "stat": "spe",
+            "ok": "Entendre sa poésie pompeuse virer en rime rustique fit hurler la foule de rire et tira au lettré un sourire crispé.",
+            "ko": "Manquer une rime classique vous valut un sermon suffisant vous renvoyant à vos abécédaires."
+          },
+          {
+            "t": "Poser une énigme de bon sens connue de tout enfant du village pour exposer son aveuglement livresque",
+            "stat": "tac",
+            "ok": "Quand un gamin cria la réponse pendant que le lettré bafouillait, il se cacha derrière son éventail et s'esquiva.",
+            "ko": "Par pure malchance, il se souvenait de cette énigme depuis l'enfance, répondit aussitôt et se rengorgea davantage."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm09",
+      "m": "scene",
+      "title": "Éblouir la foule d'évasions de corde éclair devant {a}",
+      "ladder": [
+        "le pavillon du zelkova au village",
+        "la rangée aux grains du marché quinaire",
+        "le banc de l'auberge au carrefour",
+        "l'esplanade de l'embarcadère du bac",
+        "la place du marché hors la porte Sud",
+        "la rue des étals à la foire d'Anseong",
+        "le carrefour de Pungnammun à Jeonju",
+        "la rue marchande Daedongmun à Pyeongyang",
+        "la place près du pont Seonjuk à Gaeseong",
+        "la grand-rue près du beffroi de Hanyang"
+      ],
+      "scene": {
+        "setup": "Posté devant {a}, vous invitez un badaud à serrer une grosse corde de chanvre de dix nœuds solides. Jeter un linge sur l'enchevêtrement et libérer la corde en un clin d'œil fige aussitôt les passants.",
+        "opts": [
+          {
+            "t": "Tordre subtilement le poignet pendant qu'on vous lie pour ménager un nœud coulant prêt à céder",
+            "stat": "cra",
+            "ok": "Le chanvre noué serré glissa d'un coup comme un souffle, poussant la foule ébahie à jeter une pluie de sapèques sur la natte.",
+            "ko": "Un portefaix costaud tira si fort sur le chanvre que le passage se bloqua, forçant une contorsion gênante."
+          },
+          {
+            "t": "Désigner le colosse le plus musclé de la foule pour faire les nœuds tout en pimentant l'attente de boniments",
+            "stat": "cha",
+            "ok": "Voyant ses nœuds serrés à la sueur tomber d'un seul geste, le colosse stupéfait éclata de rire et paya à boire.",
+            "ko": "Taquin, le colosse mouilla d'abord la corde de chanvre, vous écorchant les jointures avant qu'elle cède."
+          },
+          {
+            "t": "Lancer la corde libérée en l'air pour qu'elle retombe nouée en rosette de fleur de prunier en rappel",
+            "stat": "tac",
+            "ok": "S'évader tenait déjà du prodige, et voir la corde retomber en nœud fleuri souleva un tonnerre d'applaudissements.",
+            "ko": "Le second lancer retomba en un sac de nœuds confus, ternissant la belle évasion."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm10",
+      "m": "scene",
+      "title": "Ridiculiser {a} en lui vendant le clair de lune",
+      "ladder": [
+        "un vieux voisin profiteur",
+        "un brutal accaparant la source du village",
+        "un profiteur taxant l'ombre d'un arbre",
+        "un riche propriétaire clôturant la rive de pêche",
+        "un propriétaire vendant la vue d'un pavillon",
+        "un châtelain confisquant la vue du bac",
+        "un potentat bloquant une source de montagne",
+        "un marchand clôturant la colline du clair de lune",
+        "un magnat voulant tarifer l'eau du fleuve",
+        "un intendant fermant un célèbre belvédère"
+      ],
+      "scene": {
+        "setup": "La rancœur gronde contre {a}, qui clôture une nature faite pour être partagée. Inspiré par Bongi Kim Seondal vendant l'eau du fleuve Daedong, marchander la brise et le clair de lune offrira une leçon mémorable.",
+        "opts": [
+          {
+            "t": "Présenter imperturbablement une facture de location pour le clair de lune baignant sa cour",
+            "stat": "spe",
+            "ok": "Crier que la lune n'appartient à personne le piégea à son propre jeu et le força, honteux, à abattre sa clôture.",
+            "ko": "Passant à côté de l'ironie, il menaça d'en appeler au magistrat jusqu'à ce qu'on l'apaise."
+          },
+          {
+            "t": "S'allier aux villageois agitant des éventails pour acheter des sacs de vent et railler son avidité",
+            "stat": "tac",
+            "ok": "Cerné de voisins négociant gravement le prix du vent, le coupable rouge de honte rouvrit le chemin.",
+            "ko": "Un gars du village oublia sa réplique en pleine farce et lâcha une sottise qui gâcha le trait."
+          },
+          {
+            "t": "Expliquer avec malice la parabole d'un sage déclarant le ciel et le fleuve communs à tous",
+            "stat": "int",
+            "ok": "Incapable de contredire la sagesse antique sans perdre la face, il rit jaune et retira sa corde.",
+            "ko": "Prendre le ton d'un sermon sec plutôt que d'une boutade le fit tourner les talons d'un air boudeur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm11",
+      "m": "scene",
+      "title": "Monter une comédie d'ombres à la lampe devant {a}",
+      "ladder": [
+        "le perron en terre d'une chaumière",
+        "la porte en papier d'un salon voisin",
+        "l'arrière-salle d'une auberge du col",
+        "la toile intérieure d'une tente du marché",
+        "la salle en bois d'une auberge du bac",
+        "l'aile des dortoirs d'une académie",
+        "un pavillon nocturne de la foire de Dano",
+        "la cour du soir d'une fête de pêche au port",
+        "la cour des serviteurs d'un manoir de la capitale",
+        "la foire nocturne de Jongno à la pleine lune"
+      ],
+      "scene": {
+        "setup": "À mesure que le soir tombe et que les curieux s'assemblent devant {a}, une lampe à huile luit derrière un écran blanc. Plier des doigts agiles en lapins, faucons et profils de vieillards comiques change une nuit calme en franche gaieté.",
+        "opts": [
+          {
+            "t": "Mêler dix doigts et bout d'éventail pour animer une course-poursuite entre renard et lièvre",
+            "stat": "cra",
+            "ok": "Voir les ombres du renard et du lièvre filer sur l'écran de papier fascina petits et vieux.",
+            "ko": "Une crampe soudaine replia les ailes du faucon en plein piqué, déclenchant de joyeux gloussements."
+          },
+          {
+            "t": "Donner à chaque ombre une voix comique distincte dans une querelle improvisée",
+            "stat": "spe",
+            "ok": "Les chamailleries truculentes des ombres du grand-père et de la grand-mère firent trembler les poutres et valurent des collations.",
+            "ko": "À force de jouer les voix, vos mains s'éloignèrent de la mèche et rendirent les silhouettes floues."
+          },
+          {
+            "t": "Glisser le profil d'un volontaire devant la lampe et lui faire pousser de malicieuses oreilles de lapin",
+            "stat": "cha",
+            "ok": "Voyant des oreilles de lapin frémir sur son profil, l'invité ravi éclata de rire et jeta des pièces porte-bonheur.",
+            "ko": "Choisir un badaud trop timide le fit se cacher derrière ses manches, obligeant à vite changer de figure."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm12",
+      "m": "scene",
+      "title": "Dérider {a} par une rafale de calembours",
+      "ladder": [
+        "des écoliers somnolents qui piquent du nez",
+        "des marchands d'étal abattus par les ventes",
+        "des voyageurs serrés à l'abri de la pluie",
+        "des marcheurs las qui attendent le bac",
+        "des portefaix du port écrasés de chaleur",
+        "des colporteurs lassés d'une longue route",
+        "des lettrés abattus après un échec aux examens",
+        "des hôtes d'auberge bloqués par la mousson",
+        "des membres guindés d'une assemblée de guilde",
+        "des promeneurs éreintés de la capitale"
+      ],
+      "scene": {
+        "setup": "Affalés sans entrain, {a} font grise mine, sans l'ombre d'un sourire. Décocher à toute allure des jeux de mots homophones et des devinettes inversées déridera ces visages figés en un instant.",
+        "opts": [
+          {
+            "t": "Débiter un virelangue d'homophones sur une poire mangée en barque jusqu'à avoir mal au ventre",
+            "stat": "spe",
+            "ok": "La cascade ininterrompue de jeux de mots provoqua des rires étouffés qui enflèrent vite en franche hilarité.",
+            "ko": "Accélérer le débit vous fit fourcher la langue en plein vers et vous gratter la nuque, penaud."
+          },
+          {
+            "t": "Guider l'auditoire vers un sens évident avant de retourner la réponse en calembour inattendu",
+            "stat": "int",
+            "ok": "Pris de court par ce retournement malin, les gens se tapèrent sur les cuisses et oublièrent leur fatigue.",
+            "ko": "Un badaud vif d'esprit cria la chute avant l'heure, coupant tout effet à la tirade."
+          },
+          {
+            "t": "S'asseoir près du plus morose avec un sourire communicatif et des battements de mains rythmés",
+            "stat": "cha",
+            "ok": "Réchauffés par cette bonhomie, les inconnus las battirent la mesure et rirent à s'en secouer les épaules.",
+            "ko": "Importuner un voyageur qui voulait juste du calme vous valut un regard noir de travers."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm13",
+      "m": "scene",
+      "title": "Simuler une force herculéenne avec un faux poids devant {a}",
+      "ladder": [
+        "le lavoir près du puits du village",
+        "le bord de l'arène de lutte du bourg",
+        "une halte de bûcherons en montagne",
+        "le quai de déchargement du bac",
+        "l'ombre du zelkova face à la préfecture",
+        "la cour d'un relais de colporteurs",
+        "l'esplanade du festival Dano de Gangneung",
+        "la foire sur la grève du Nam à Jinju",
+        "la plaine champêtre de Manwoldae à Songdo",
+        "une clairière printanière sur le flanc du Namsan"
+      ],
+      "scene": {
+        "setup": "Cerné par des badauds en quête de distraction à {a}, vous posez un gros ballot sur la natte. En ahanant jusqu'à virer au pourpre tel un colosse avant de laisser un bambin soulever le leurre plume, vous déclencherez un fou rire général.",
+        "opts": [
+          {
+            "t": "Mimer des veines saillantes en soulevant une calebasse creuse noircie à l'encre telle une marmite de fonte",
+            "stat": "cha",
+            "ok": "Après vous être essuyé le front, laisser un bambin la soulever d'un doigt a fait crouler la cour de rire.",
+            "ko": "Une bourrasque soudaine a fait rouler la fausse marmite dans la poussière avant même le début du numéro."
+          },
+          {
+            "t": "Soulever d'abord une vraie meule bien lourde pour doubler la surprise lors du tour comique",
+            "stat": "str",
+            "ok": "Ébahir la foule par votre vraie force avant la chute burlesque a doublé les bravos et les pièces.",
+            "ko": "Un faux mouvement sur la vraie pierre a laissé le public hésiter entre comédie et douleur réelle."
+          },
+          {
+            "t": "Échanger discrètement le leurre creux contre du granit massif avant d'inviter un spectateur costaud à tenter sa chance",
+            "stat": "cra",
+            "ok": "Voir un solide gaillard ahaner en vain sur ce que vous lanciez d'une main a soulevé des cris d'étonnement.",
+            "ko": "Un léger retard dans l'échange a laissé le premier rang apercevoir la vraie pierre sous votre manche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm14",
+      "m": "scene",
+      "title": "Louer {a} avec malice tel un nectar céleste",
+      "ladder": [
+        "l'eau de source du col dans une calebasse",
+        "l'eau du seau de puits de la ferme",
+        "un bol d'eau de riz grillé d'auberge",
+        "un thé d'orge froid de buvette du bac",
+        "une louche d'eau de roche du temple",
+        "l'eau fraîche du puits du relais",
+        "l'eau tiède et fade d'une tasse de lettré",
+        "l'eau du seau d'un porteur de ruelle",
+        "l'eau froide mesquine au seuil d'un riche",
+        "l'eau claire servie froidement chez un grand seigneur"
+      ],
+      "scene": {
+        "setup": "Pour tout accueil au voyageur assoiffé, on ne sert que {a}, rendant la réception glaciale ou mesquine. En vantant une gorgée tel un vin céleste à la manière de Jeong Sudong, vous déclencherez les rires et gagnerez un vrai festin.",
+        "opts": [
+          {
+            "t": "Célébrer en vers pompeux le bouquet, la douceur en gorge et l'arrière-goût lunaire jusqu'à faire sourire l'hôte",
+            "stat": "spe",
+            "ok": "Éclatant de rire devant cet éloge de nectar, l'hôte confus a servi de vrais gâteaux et un repas copieux.",
+            "ko": "Un ton trop mordant a fait pincer les lèvres à l'hôte susceptible, qui a repris même le bol vide."
+          },
+          {
+            "t": "Incliner le bol et savourer chaque goutte avec la gravité d'un maître de thé de la cour",
+            "stat": "cha",
+            "ok": "À vous voir siroter de l'eau claire comme une rosée d'immortel, les convives se sont tordu de rire et liés d'amitié.",
+            "ko": "Inspirer trop solennellement a fait passer l'eau de travers dans une quinte de toux."
+          },
+          {
+            "t": "Deviner à voix haute de quelle source vient l'eau rien qu'au goût pour éblouir l'assemblée",
+            "stat": "int",
+            "ok": "Identifier la source ombragée derrière la crête à son goût minéral frais a stupéfié tout le monde.",
+            "ko": "Proclamer l'eau d'une source de l'est quand elle venait du tonneau de pluie à l'ouest a déclenché un tollé de rires."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm15",
+      "m": "scene",
+      "title": "Apaiser {a} grâce à l'oiseau de papier",
+      "ladder": [
+        "des bambins pleurnichards de ruelle",
+        "un frère et une sœur qui se disputent une sucrerie",
+        "des enfants agités à bord d'un bac",
+        "des commis se disputant des places au marché",
+        "de jeunes voyageurs grognons bloqués par la pluie",
+        "des polissons galopant dans une cour de banquet",
+        "des écoliers bruyants en l'absence du précepteur",
+        "des petits épuisés qui pleurent sur la route boueuse",
+        "de jeunes messagers se chamaillant dans la rue marchande",
+        "des enfants impatients attendant un cortège dans la capitale"
+      ],
+      "scene": {
+        "setup": "Quand {a} mènent grand tapage et pleurent sans répit, les adultes voisins en suent à grosses gouttes. Plier en un éclair une feuille de papier de mûrier en oiseau battant des ailes dans votre paume captivera tous les regards.",
+        "opts": [
+          {
+            "t": "Plier trois fois le papier de mûrier et agiter la paume pour faire battre des ailes une grue plus vraie que nature",
+            "stat": "cra",
+            "ok": "Quand la grue de papier s'est animée, les pleurs ont cessé net et des yeux brillants se sont pressés autour.",
+            "ko": "Plier trop vite a déchiré une aile, changeant la grue en moineau froissé qui n'a distrait presque personne."
+          },
+          {
+            "t": "Nouer subtilement un cheveu invisible pour faire planer un papillon de papier en plein vol",
+            "stat": "tac",
+            "ok": "Même les adultes émerveillés par le papillon flottant vous ont glissé gâteaux de riz et pièces en merci.",
+            "ko": "Un rayon rasant a fait briller le cheveu, et un enfant vif l'a tiré vers le bas."
+          },
+          {
+            "t": "Lancer un salut flûté de ventriloque pour que l'oiseau de papier parle aux enfants",
+            "stat": "cha",
+            "ok": "Entendre l'oiseau parler sans que vos lèvres bougent a fait rire et s'enlacer les petits querelleurs.",
+            "ko": "Un frémissement des lèvres a trahi le tour, et les enfants se sont moqués de votre voix."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm16",
+      "m": "scene",
+      "title": "Désarmer {a} par un esprit de contradiction",
+      "ladder": [
+        "un doyen d'académie au front sévère",
+        "un greffier en chef au visage impassible",
+        "un jeune maître obsédé par l'étiquette",
+        "un vieil armateur du port à l'air bourru",
+        "un maître apothicaire d'une rigueur célèbre",
+        "un magistrat de district aux manières guindées",
+        "un directeur taciturne du Songbang de Gaeseong",
+        "un juge retraité réputé ne jamais sourire",
+        "un noble de la capitale aux façons glaciales",
+        "un parent royal célèbre en ville pour sa gravité de marbre"
+      ],
+      "scene": {
+        "setup": "Devant {a}, aucun sourcil ne bouge quelle que soit la farce, ce qui lance un pari amical pour lui arracher un rire. Imiter Jeong Sudong réclamant un brasero en plein été et s'éventant au cœur de l'hiver fendra cette armure de glace.",
+        "opts": [
+          {
+            "t": "Lancer d'un ton mordant que si le monde marche à l'envers, les saisons doivent suivre",
+            "stat": "int",
+            "ok": "Frappé par la vérité acerbe sous l'absurde, il a fini par éclater d'un rire sonore en se tapant la cuisse.",
+            "ko": "Une satire trop philosophique n'a attiré que de graves hochements et un débat politique."
+          },
+          {
+            "t": "Tenir un éventail à l'envers avec un sérieux de marbre et s'éventer vigoureusement du manche",
+            "stat": "cha",
+            "ok": "Se mordant la lèvre pour garder son calme, il a fini par pouffer tout haut et concéder le pari.",
+            "ko": "Il est resté de marbre tandis que les jeunes pages derrière son siège gloussaient et se faisaient gronder."
+          },
+          {
+            "t": "Singer ses propres manières solennelles avec une pointe d'espièglerie",
+            "stat": "tac",
+            "ok": "Imiter tendrement son tic de caresser sa barbe lui a arraché un sourire complice et un généreux plateau de vin.",
+            "ko": "Pousser l'imitation un poil trop loin a frôlé le blâme, mais une profonde révérence a sauvé la mise."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm17",
+      "m": "scene",
+      "title": "Jouer seul une comédie à trois voix derrière un paravent à {a}",
+      "ladder": [
+        "l'aire de battage du bas-village",
+        "la ruelle aux gâteaux de riz un jour de marché",
+        "la cour près de l'écurie de l'auberge du col",
+        "la halle aux poissons séchés du port de Ganggyeong",
+        "l'esplanade devant le pavillon Gwanghallu de Namwon",
+        "la cour d'auberge thermale à Suanbo de Chungju",
+        "la berge sous le Yeongnamnu de Miryang",
+        "la grève de sable blanc du bac de Hahoe à Andong",
+        "la rue marchande devant le palais Hwaseong de Suwon",
+        "la grande foire hors de la porte Est de Hanyang"
+      ],
+      "scene": {
+        "setup": "Dressant un simple paravent à {a}, vous lancez seul une saynète à trois voix mêlant vieillard, ménagère et enfant. Persuader la foule que trois acteurs se cachent derrière les panneaux fera bruisser toute la place.",
+        "opts": [
+          {
+            "t": "Passer sans reprendre souffle du vieux rauque à la matrone sonore puis à l'enfant fluet",
+            "stat": "cra",
+            "ok": "Replier le paravent à la fin sur un sol vide a laissé la foule bouche bée sous un tonnerre d'applaudissements.",
+            "ko": "Un enchaînement trop vif a prêté au grand-père la voix aiguë du bambin, déclenchant des rires imprévus."
+          },
+          {
+            "t": "Tisser une tendre dispute conjugale dénouée par un mot candide d'enfant",
+            "stat": "spe",
+            "ok": "Cet humour chaleureux a fait pleurer de rire ménagères et portefaix sous une pluie de pièces.",
+            "ko": "Étirer trop les répliques a laissé des curieux contourner le paravent et gâcher l'illusion."
+          },
+          {
+            "t": "Changer vivement chapeaux et fichus pour incarner trois personnages d'un simple mouvement de tête",
+            "stat": "str",
+            "ok": "Trempé de sueur, ce numéro endiablé a laissé le public réclamer aussitôt un rappel.",
+            "ko": "Tourner le cou trop brusquement a défait le cordon du chapeau de crin devant vos yeux en pleine réplique."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm18",
+      "m": "scene",
+      "title": "Pousser {a} à payer par fausse compassion",
+      "ladder": [
+        "un ami prétextant un mal de ventre après un pari perdu",
+        "un oisif toussant fort à l'arrivée de l'addition",
+        "un commissionnaire boitant avec emphase à l'heure des colis",
+        "un compagnon de boisson feignant le sommeil au règlement",
+        "un marchand se frottant le coude pour éviter sa tournée",
+        "un courtier contemplant les monts lors de la collecte",
+        "un commis feignant d'oublier la tournée promise",
+        "un riche avare gémissant faiblement pour éviter sa part",
+        "un pique-assiette invoquant une indigestion au moment du thé",
+        "un jeune noble radin geignant pour esquiver les frais de route"
+      ],
+      "scene": {
+        "setup": "Une fois rassasié, {a} simule soudain un malaise et recule à l'heure de régler. Plutôt que de le gronder, surenchérir avec malice d'une inquiétude médicale outrée l'amènera à délier sa bourse de bon gré.",
+        "opts": [
+          {
+            "t": "S'alarmer d'un mal grave et offrir d'aller chercher aussitôt moxas brûlants et jus d'armoise amer",
+            "stat": "tac",
+            "ok": "Effaré par la menace d'énormes brûlures de moxa, il s'est dit guéri par miracle et a payé de bon cœur.",
+            "ko": "Obstiné dans sa comédie, il a avalé de force l'armoise amère et continué de gémir."
+          },
+          {
+            "t": "Réciter un faux adage d'ancien médecin avertissant qu'une bourse trop lourde aggrave les crampes",
+            "stat": "spe",
+            "ok": "Toute la tablée approuvant dans un rire, le resquilleur penaud a souri et dénoué sa liasse de pièces.",
+            "ko": "Raconter cette fable médicale avec trop d'aplomb a poussé un voisin crédule à sortir pinceau et papier."
+          },
+          {
+            "t": "Présenter l'addition comme un toast à son prompt rétablissement pour ménager son orgueil",
+            "stat": "cha",
+            "ok": "Ravi de cette porte de sortie honorable, il vous a chaleureusement remercié et commandé un plat en plus.",
+            "ko": "Sous-entendre la note trop finement l'a laissé jouer l'innocent et filer par la porte arrière."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm19",
+      "m": "scene",
+      "title": "Escamoter une pièce de laiton devant {a}",
+      "ladder": [
+        "une ruelle de puits de campagne",
+        "l'étal voisin d'un vendeur de gâteaux au marché",
+        "la ruelle au mur de pierre du gîte",
+        "l'entrée de l'auberge du bac",
+        "la rue des herboristes de la foire",
+        "la porte du marché aux poissons du port",
+        "la rue des Six Bureaux près du camp",
+        "le carrefour du marché au ginseng à Gaeseong",
+        "l'entrée du pont Gwangtong à Hanyang",
+        "la grande esplanade de la porte Sungnyemun"
+      ],
+      "scene": {
+        "setup": "Posté à un recoin animé devant {a}, vous brandissez une pièce Sangpyeong Tongbo en laiton sur la paume ouverte. La faire disparaître dans le poing fermé pour l'extraire du bord d'un chapeau figera les passants.",
+        "opts": [
+          {
+            "t": "Coincer la pièce entre les phalanges du revers de la main avant de la cueillir derrière l'oreille d'un badaud",
+            "stat": "cra",
+            "ok": "Ravis de voir des pièces jaillir de leurs oreilles, les badauds ont lancé de vraies poignées de pourboires.",
+            "ko": "Les paumes moites ont laissé glisser la pièce cachée qui a tinté sur un pied sous les rires."
+          },
+          {
+            "t": "Affirmer que la chance s'accroche à son oreille et offrir la pièce de laiton en porte-bonheur",
+            "stat": "biz",
+            "ok": "Touchés par ce sou porte-bonheur, les clients ravis ont lancé dix ou vingt pièces en retour.",
+            "ko": "Un passant avare a empoché la pièce porte-bonheur sans ciller avant de filer d'un pas vif."
+          },
+          {
+            "t": "Suivre des yeux une pièce imaginaire lancée en l'air pour masquer totalement l'escamotage",
+            "stat": "tac",
+            "ok": "Tandis que chacun levait les yeux au ciel, faire tomber la pièce d'un bord de chapeau a soulevé des cris d'admiration.",
+            "ko": "Les jeunes enfants, ignorant le ciel, ont fixé vos mains et repéré la pièce coincée entre vos doigts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm20",
+      "m": "scene",
+      "title": "Envoyer {a} trop possessifs sur une fausse piste par une énigme",
+      "ladder": [
+        "des rôdeurs hargneux au coin de la ruelle",
+        "des vauriens bloquant les étals du marché",
+        "des rustres resquillant à l'embarcadère",
+        "des bandits exigeant un faux péage au col",
+        "des tapageurs accaparant les bancs de la taverne",
+        "des perturbateurs sur les quais du port",
+        "des durs locaux harcelant les herboristes de passage",
+        "des trouble-fête gâchant la place du festival",
+        "des malfrats fanfaronnant dans les ruelles du marché",
+        "des oisifs volant les places aux jardins de la capitale"
+      ],
+      "scene": {
+        "setup": "Cherchant querelle aux honnêtes marchands et bloquant le passage, {a} font la loi dans le secteur. Plutôt que d'échanger des coups, leur annoncer à bout de souffle qu'un festin au vin gratuit se tient à l'autre bout de la ville les fera détaler d'eux-mêmes.",
+        "opts": [
+          {
+            "t": "Arriver essoufflé en annonçant qu'un riche notable vient d'ouvrir des cuves de vin gratuites",
+            "stat": "spe",
+            "ok": "Aveuglée par l'appât du vin gratuit, toute la bande a filé à toutes jambes, rendant la paix au marché.",
+            "ko": "Un voyou a fait remarquer qu'il venait de passer devant cette porte, vous forçant à rétropédaler habilement."
+          },
+          {
+            "t": "Laisser tomber un billet codé façon carte au trésor pour les envoyer fouiller la colline voisine",
+            "stat": "int",
+            "ok": "Saisissant le billet, ils ont gravi la pente boisée au pas de course sous les bravos des marchands.",
+            "ko": "Incapable de lire un seul caractère, une brute s'est mouchée dans l'indice avant de le jeter."
+          },
+          {
+            "t": "Siffler entre deux doigts l'appel strident des patrouilles de la garde pour les disperser",
+            "stat": "cra",
+            "ok": "Effrayée par ce coup de sifflet sec, la bande a détalé dans quatre ruelles et les marchands ont soufflé.",
+            "ko": "Vos lèvres sèches n'ont émis qu'un couinement faiblard, installant un silence gêné."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm21",
+      "m": "scene",
+      "title": "Improviser un récit enlevé sur rouleau vierge dans {a}",
+      "ladder": [
+        "un salon d'hiver au village",
+        "une auberge du marché par un après-midi pluvieux",
+        "un dortoir de marins bloqués par le vent au port",
+        "un pavillon d'après-concours poétique",
+        "une veillée autour du feu de paysans montagnards",
+        "un campement de guilde de colporteurs",
+        "une salle en bois de bains thermaux",
+        "une réunion de thé de marchands à Ganggyeong",
+        "un pavillon de lettrés de Songdo sous la lune",
+        "un salon privé d'une grande demeure de Hanyang"
+      ],
+      "scene": {
+        "setup": "Pressé de lire à voix haute un récit rare dans {a}, vous déroulez votre paquet pour n'y trouver qu'un rouleau blanc sans une goutte d'encre. Sans ciller, vous le déployez tel un manuscrit secret inestimable pour improviser une farce savoureuse.",
+        "opts": [
+          {
+            "t": "Suivre gravement le papier vierge du doigt en improvisant le procès vif entre un lièvre rusé et un tigre vantard",
+            "stat": "spe",
+            "ok": "Captivés, les auditeurs se sont penchés en silence, puis ont sursauté de stupeur devant le rouleau vierge.",
+            "ko": "Confondre les noms en plein climax a fait rugir le lièvre comme le tigre, imposant l'excuse d'un rêve."
+          },
+          {
+            "t": "Plaisanter d'un air grave que seuls les cœurs purs voient l'encre et inviter chacun à broder la suite",
+            "stat": "tac",
+            "ok": "Les convives spirituels ont joué le jeu, ajoutant réplique sur réplique pour tisser un joyeux récit collectif.",
+            "ko": "Un aîné trop sérieux s'est frotté les yeux de crainte de devenir aveugle avant de comprendre la farce."
+          },
+          {
+            "t": "Plier et déployer le rouleau vierge en éventail, épée ou barque au fil des péripéties du récit",
+            "stat": "cra",
+            "ok": "Voir le papier devenir barque puis sommet a tellement ébloui la salle que nul ne s'est soucié de l'encre.",
+            "ko": "Un pli trop vif a fendu le rouleau en deux, aussitôt présenté avec aplomb comme les tomes un et deux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm22",
+      "m": "scene",
+      "title": "Débiter une satire en tenue à l'envers devant {a}",
+      "ladder": [
+        "la porte aux totems du bas-village",
+        "le carrefour à trois voies du marché",
+        "les saules ombragés près de l'embarcadère",
+        "le pont de pierre hors de la porte du comté",
+        "le carrefour du relais sur la route du Yeongnam",
+        "la grand-rue devant la porte Sud de Jeonju",
+        "la foire de Mokgye-naru à Chungju",
+        "la rue marchande près de Botongmun à Pyeongyang",
+        "le pavillon de la cloche au sud de Gaeseong",
+        "le carrefour du beffroi Bosingak à Hanyang"
+      ],
+      "scene": {
+        "setup": "Déambuler devant {a} avec un chapeau en crin à l'envers et un manteau retourné attire aussitôt les curieux. Capter les regards par cette mise bouffonne ouvre la scène à une satire mordante contre l'hypocrisie du monde.",
+        "opts": [
+          {
+            "t": "Chanter une ballade railleuse visant les hypocrites à l'habit lustré mais au cœur tordu",
+            "stat": "spe",
+            "ok": "Cette satire libératrice a soulevé les vivats des badauds, qui ont rempli votre panier de pièces.",
+            "ko": "Un rythme trop rapide a brouillé les paroles, laissant croire aux passants à une simple pitrerie."
+          },
+          {
+            "t": "Répondre à chaque remarque sur votre manteau à l'envers par des paradoxes cinglants",
+            "stat": "int",
+            "ok": "Répliquer que votre habit est droit et que le monde marche à rebours a ravi même les lettrés.",
+            "ko": "Un bambin a crié naïvement que le monsieur s'était juste habillé dans le noir, déclenchant l'hilarité."
+          },
+          {
+            "t": "Pivoter d'un coup sec pour remettre manteau et chapeau à l'endroit en tenue de gentilhomme",
+            "stat": "cra",
+            "ok": "Passer de cet accoutrement grotesque à une mise impeccable en une pirouette a sidéré le carrefour.",
+            "ko": "Un bras coincé en plein tour vous a enfoui la tête dans une manche, sauvé par une cabriole burlesque."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm23",
+      "m": "scene",
+      "title": "Tour de passe-passe aux haricots et bambous dans {a}",
+      "ladder": [
+        "un cercle de curieux au coin d'une ruelle",
+        "un recoin près des gâteaux du marché de cinq jours",
+        "un pavillon d'attente à l'embarcadère",
+        "un relais de palefreniers en ville",
+        "une aire de saltimbanques à la foire de Dano",
+        "une vaste cour d'auberge marchande au port",
+        "un coin de thé du marché aux herbes",
+        "une fête de tir à la corde de Chuseok",
+        "un cercle de badauds au marché de Songdo",
+        "une cour de conteurs près de Tapgol à Hanyang"
+      ],
+      "scene": {
+        "setup": "Posant deux courts tubes de bambou et trois haricots azuki rouges dans {a}, vous annoncez d'emblée un pur numéro d'illusion, sans un sou de jeu d'argent. Faire sauter les grains d'un tube clos à l'autre mettra votre dextérité à l'épreuve.",
+        "opts": [
+          {
+            "t": "Dissimuler des grains entre vos doigts pour les faire voyager par magie d'un tube clos à l'autre",
+            "stat": "cra",
+            "ok": "Voir des haricots jaillir d'un tube censé être vide a fait écarquiller les yeux et pleuvoir les pourboires.",
+            "ko": "Un rebord étroit a coincé un grain caché, vous forçant à tapoter le tube au risque de trahir le truc."
+          },
+          {
+            "t": "Éconduire avec humour un trouble-fête proposant des paris pour garder le spectacle familial",
+            "stat": "cha",
+            "ok": "Annoncer des mises payées en rires a rassuré les familles, doublant aussitôt l'assistance.",
+            "ko": "Discuter trop longtemps avec le parieur obstiné a refroidi l'ambiance et clairsemé le premier rang."
+          },
+          {
+            "t": "Finir en versant du minuscule tube une pleine poignée de soja grillé à distribuer au public",
+            "stat": "tac",
+            "ok": "Voir une mesure de graines chaudes couler d'un tube grand comme le pouce a ravi petits et grands.",
+            "ko": "Une bourse cachée s'est éventrée trop tôt, semant des graines grillées le long de votre pantalon."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm24",
+      "m": "scene",
+      "title": "Obtenir de vrais en-cas d'{a} grâce à un gâteau dessiné",
+      "ladder": [
+        "un propriétaire pingre sur le riz d'orge",
+        "un maître de rizière n'offrant que de l'eau froide",
+        "un patron oubliant les repas des couvreurs de chaume",
+        "un riche notable liardant sur les maçons du mur",
+        "un maître d'entrepôt rationnant le vin trouble",
+        "un patron de verger détournant les yeux à midi",
+        "un chef de chantier affamant ses charpentiers",
+        "un propriétaire de maison à tuiles très avare",
+        "un intendant radin servant des plateaux vides",
+        "un intendant de grand seigneur n'offrant pas une goutte de bouillon"
+      ],
+      "scene": {
+        "setup": "Malgré la sueur des ouvriers, {a} aboie des ordres sans offrir le moindre quignon pendant que les ventres gargouillent. Plutôt que de chercher querelle, dessiner des gâteaux de riz et des nouilles dans la poussière pour mimer un festin piquera sa conscience.",
+        "opts": [
+          {
+            "t": "Dessiner un appétissant gâteau de riz étagé sur une planche et mimer un festin avec l'équipe",
+            "stat": "cra",
+            "ok": "Rougissant devant les éloges sur ce gâteau fictif, le maître confus a ri et fait servir de vrais gâteaux et du punch de riz.",
+            "ko": "Un tracé maladroit faisait ressembler le gâteau à des briques empilées, laissant le maître perplexe."
+          },
+          {
+            "t": "Lancer façon Kim Seondal que rassasiés d'en-cas dessinés, les ouvriers travailleront aussi en dessin",
+            "stat": "spe",
+            "ok": "Piqué au vif par la réplique, le maître s'est tapé la cuisse et a fait bouillir des montagnes de nouilles.",
+            "ko": "Un ton trop mordant a paru provocateur et a jeté un bref froid dans la cour."
+          },
+          {
+            "t": "Tendre poliment des baguettes vides au maître pour l'inviter à goûter au gâteau tracé au sol",
+            "stat": "cha",
+            "ok": "Saisissant les baguettes vides, le maître a éclaté de rire, s'est excusé de son avarice et a offert un vrai banquet.",
+            "ko": "Jouant le jeu sans honte, le maître au cuir épais a vanté le gâteau de terre, vous forçant à trouver une autre ruse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm25",
+      "m": "scene",
+      "title": "Spectacle des dialectes des huit provinces dans {a}",
+      "ladder": [
+        "une taverne rurale d'embarcadère",
+        "un gîte de voyageurs au relais de Samnye",
+        "une auberge au col de Mungyeong Saejae",
+        "une auberge de marchands au port de Ganggyeong",
+        "un grand hall d'auberge aux herbes de Daegu",
+        "un salon de poissonniers au port de Wonsan",
+        "un gîte fluvial près du Daedong à Pyeongyang",
+        "un banquet de directeurs du Songbang de Gaeseong",
+        "une grande auberge hors porte Sud de Hanyang",
+        "une réunion poétique de lettrés à l'Académie royale"
+      ],
+      "scene": {
+        "setup": "Une douce nostalgie gagne les voyageurs venus de loin et réunis dans {a}. Passer d'un trait des accents du Gyeongsang et du Jeolla à ceux du Chungcheong, du Pyeongan et du Hamgyeong fait revivre les marchés du pays.",
+        "opts": [
+          {
+            "t": "Jouer cinq colporteurs commandant du riz en soupe avec leurs accents régionaux impeccables",
+            "stat": "spe",
+            "ok": "Retrouver ces intonations natales a fait rugir d'enthousiasme les voyageurs, prodigues en pièces de route.",
+            "ko": "Mêler l'accent du Hamgyeong à celui du Gyeongsang en pleine phrase a provoqué d'affectueuses taquineries."
+          },
+          {
+            "t": "Deviner la province de chacun à ses nœuds d'habit et finales de phrase tout en vantant ses spécialités",
+            "stat": "int",
+            "ok": "Votre flair infaillible et vos éloges ont dissipé le mal du pays en récits joyeux jusque tard dans la nuit.",
+            "ko": "Prendre un lettré du Chungcheong pour un natif du Jeolla a imposé un sourire vif et un changement de sujet."
+          },
+          {
+            "t": "Enchaîner des refrains folkloriques de chaque province pour faire chanter et battre des mains toute la salle",
+            "stat": "cha",
+            "ok": "Les voyageurs des huit provinces ont chanté en chœur, poussant l'aubergiste à offrir un souper de minuit.",
+            "ko": "Attaquer trop haut vous a fait dérailler sur la note aiguë, finissant dans un grand éclat de rire amical."
+          }
+        ]
+      }
+    }
+  ]
+}

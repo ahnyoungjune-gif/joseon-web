@@ -1,0 +1,676 @@
+{
+  "job": "singer",
+  "name": "Pansori-Sänger",
+  "chapters": [
+    "Laufbursche der Gesangsstube",
+    "Trommeltakt-Lehrling",
+    "Sänger vor der Schenkentür",
+    "Marktplatz-Spielmann",
+    "Dorffest-Sänger",
+    "Gastkünstler im Adelssalon",
+    "Festspielmann des Kreisamtes",
+    "Wandernder Meister des Südens",
+    "Großmeister der Acht Provinzen",
+    "Königlicher Meistersänger bei Hofe"
+  ],
+  "templates": [
+    {
+      "id": "s01",
+      "m": "scene",
+      "title": "Stimme gegen die Natur schulen: {a}",
+      "ladder": [
+        "Kleiner Bach am Hinterberg",
+        "Schilfufer im Morgengrauen",
+        "Windumtoster Kiefernpass",
+        "Schäumende Stromschnelle der Felsschlucht",
+        "Kalter Wasserfall hinterm Bergkloster",
+        "Brandungsfelsen am Ostmeer",
+        "Großer Wasserfall tief am Jirisan",
+        "Wolkenverhangene Felshöhle im Hochgebirge",
+        "Eisgeborstener Klippenwasserfall im Winter",
+        "Donnernder Biryong-Wasserfall am heiligen Gipfel"
+      ],
+      "scene": {
+        "setup": "Einsame Stimmübung — {a}: Du trittst allein ans Ufer, um einen tragenden Brustton zu schmieden, der selbst tosende Naturgewalten durchdringt. Gepresster Kehlkopfklang verletzt die Stimme; die Kraft muss tief aus der Leibesmitte steigen.",
+        "opts": [
+          {
+            "t": "Kraft im Unterbauch sammeln und voll hinaussingen, bis der Klang Wasser- und Windgetöse klar durchbricht",
+            "stat": "str",
+            "ok": "Die blockierte Stimme bricht kraftvoll auf, und ein eisenfester, tiefer Klang hallt weit über Fels und Wasser.",
+            "ko": "Übereifer presst zu viel Druck in die Kehle, sodass du nur mit kratzig heiserer Stimme ins Tal hinabsteigst."
+          },
+          {
+            "t": "Vom langsamen Atemzug bis zum raschen Wirbeltakt den Stimmklang sauber entlang der Rhythmen schleifen",
+            "stat": "cra",
+            "ok": "Selbst in höchster Lage perlt der Ton rund wie Jade ohne jedes Brechen, und die neue Passage sitzt mühelos.",
+            "ko": "Am Ende der höchsten Linie wird der Atem knapp und zeigt dir, dass noch feinerer Schliff nötig ist."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s02",
+      "m": "pact",
+      "title": "Gesangsrunde eröffnen: {a}",
+      "ladder": [
+        "Freier Platz am Dorfbrunnen",
+        "Hof der Passhöhe-Schenke",
+        "Warteplatz am Fähranleger",
+        "Mitte der Gasse am Fünftagemarkt",
+        "Großer Dorfplatz im reichen Erntejahr",
+        "Vorhof einer belebten Hafenherberge",
+        "Großer Markt vor dem Provinzstadttor",
+        "Berühmter Spielplatz einer Südstadt",
+        "Ladenkreuzung Jongno in Hanyang",
+        "Großer Festplatz voll Volk aus acht Provinzen"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "s03",
+      "m": "scene",
+      "title": "Takt mit dem Trommler abstimmen: {a}",
+      "ladder": [
+        "Junger Trommler aus dem Unterdorf",
+        "Alter Stammtrommler der Schenke",
+        "Neuer Spielmann einer Wandertruppe",
+        "Langjähriger Musikgefährte aus dem Nachbarkreis",
+        "Hausmusiker eines bekannten Künstlerhauses",
+        "Erfahrener Trommelmeister der Südprovinzen",
+        "Strenger, eigenwilliger Rhythmusmeister",
+        "Erster Musiker der Provinzial-Künstlerschule",
+        "Oberster Ältester der Acht-Provinzen-Zunft",
+        "Erster Hoftrommler des Königlichen Musikamtes"
+      ],
+      "scene": {
+        "setup": "Erst der Trommler, dann der Sänger — {a}: Die Schlägelführung deines heutigen Partners ist außergewöhnlich. Geraten Atemzug und Zuruf aus dem Gleichschritt, verliert selbst die beste Stimme ihren Schwung.",
+        "opts": [
+          {
+            "t": "Mit Fächerspitze und Blickzeichen vorab Einsätze absprechen und das Taktgefühl haargenau abgleichen",
+            "stat": "tac",
+            "ok": "Trommelschlag und Gesang verschmelzen wie ein einziger Körper und entlocken der Runde begeisterte Zurufe.",
+            "ko": "Beim Übergang in den schnellen Takt verrutscht ein halber Schlag, den ihr mit verlegenem Lächeln wieder einfangt."
+          },
+          {
+            "t": "Zuerst das Trommelspiel des Partners rühmen und bei einer Schale Reiswein Herz und Stimmung öffnen",
+            "stat": "cha",
+            "ok": "Bestens gelaunt trägt der Trommler jede Zeile mit feurigen Zurufen und macht den Auftritt doppelt mitreißend.",
+            "ko": "Zu viel Bescheidenheit verleitet den Partner zu eigenmächtigem Tempo, dem du schweißgebadet hinterherjagen musst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "m": "pact",
+      "title": "Segenslied vortragen: {a}",
+      "ladder": [
+        "Erster Geburtstag im Nachbarhaus",
+        "Hochzeitshof eines wohlhabenden Bauern",
+        "Sechzigster Geburtstag eines Dorfältesten",
+        "Fischfang-Opferfest eines Hafenreeders",
+        "Prüfungsfeier einer Amtsschreiberfamilie",
+        "Richtfest eines reichen Grundherrn",
+        "Geburtstagsbankett des Kreislandrats",
+        "Empfangsfest für den neuen Provinzstatthalter",
+        "Diamanthochzeit im Haus eines Staatsministers",
+        "Freudenbankett des Hofadels"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "s05",
+      "m": "scene",
+      "title": "Unruhige Störer bändigen: {a}",
+      "ladder": [
+        "Angetrunkener Tagedieb aus dem Viertel",
+        "Lauter Zecher der Marktgasse",
+        "Hochmütiger Gassenmüßiggänger mit Fächer",
+        "Raufbolde auf Standgeldsuche",
+        "Tischklopfende Zecher im Festhaus",
+        "Parteiischer Schreihals im Publikum",
+        "Streitsüchtiger betrunkener Amtsschreiber",
+        "Rauflustige Seeleute aus dem Hafen",
+        "Hochnäsige Söhne vornehmer Häuser",
+        "Trinkfeste Hauptleute aus der Kaserne"
+      ],
+      "scene": {
+        "setup": "Zwischenrufe — {a}: Mitten auf dem Höhepunkt deines Vortrags fährt lautes Gepöbel dazwischen und droht die Stimmung zu sprengen. Offener Streit beendet das Spiel sofort, während Kleinbeigeben die Menge vertreibt.",
+        "opts": [
+          {
+            "t": "Den Pöbelton schlagfertig in einen witzigen Stegreifvers verwandeln und schallendes Gelächter entfachen",
+            "stat": "spe",
+            "ok": "Ein treffsicherer Scherz verwandelt den Hof in ein Meer aus Lachen; verlegen grinsend wirft selbst der Störer Münzen.",
+            "ko": "Dein Spott gerät etwas zu spitz und treibt dem Störer Zornröte ins Gesicht, bis ein rascher Trommelwirbel ablenkt."
+          },
+          {
+            "t": "Mit einem einzigen brusterschütternden Vollton allen Lärm auf dem Platz augenblicklich übertönen",
+            "stat": "cha",
+            "ok": "Der donnernde Klang füllt den ganzen Hof; offene Münder verstummen, und atemlos lauscht alles deiner Melodie.",
+            "ko": "Um den Lärm zu übertrumpfen, überziehst du den Spitzenton leicht, sodass das Ende ein wenig anreißt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "m": "pact",
+      "title": "Glanzpassage aufführen: {a}",
+      "ladder": [
+        "Holzpritsche vor der Abendschenke",
+        "Dorfpavillon unterm Vollmond",
+        "Herbergshof zum Ausklang des Markttags",
+        "Zuschauerkreis am Dano-Schaukelplatz",
+        "Regelmäßiges Treffen der Kreis-Künstlerstube",
+        "Nachtfest auf der Veranda eines Adelshauses",
+        "Festbankett in der Statthalterhalle",
+        "Meistersängertreffen am Gwanghallu-Pavillon",
+        "Große Kunstgeselligkeit im Südviertel von Hanyang",
+        "Großer Sängerwettstreit von Jeonju"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "s07",
+      "m": "scene",
+      "title": "Geheime Meisterpassage erlernen: {a}",
+      "ladder": [
+        "Ruheständler-Spielmann im Nachbarkreis",
+        "Einsiedlerkünstler einer Bergklause",
+        "Klageton-Meister eines Südhafens",
+        "Alter Chungcheong-Meister der Mitteltradition",
+        "Stimmgewaltiger Großmeister der Ostschule",
+        "Wehmütiger Großmeister der Westschule",
+        "Bewanderter Meister für Kurzlied und Sijo",
+        "Altmeister für Trommelkunst und Gesang",
+        "Zurückgezogener einstiger Reichsmeistersänger",
+        "Sagenumwobener ältester Großmeister der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Hüter geheimer Kunst — {a}: Um die nächste Stufe zu erklimmen, brauchst du unbedingt jene besondere Glanzstelle, die nur dieser Meister bewahrt. Doch bei seinem bambusgeraden Eigensinn öffnen gewöhnlicher Eifer und halbes Können keine Tür.",
+        "opts": [
+          {
+            "t": "Stillschweigend Hofkehren und Holzspalten übernehmen, um durch aufrichtige Ehrerbietung das Herz zu erweichen",
+            "stat": "cha",
+            "ok": "Gerührt von deiner schlichten Hingabe ruft der Meister dich abends in die Stube und gibt seine geheimste Stimmführung weiter.",
+            "ko": "Deine Mühe trägt dir zwar eine Kostprobe ein, doch der Meister heißt dich wiederkommen, sobald deine Reife tiefer reicht."
+          },
+          {
+            "t": "Mit ganzer Seele zuerst deinen besten geschliffenen Gesang vortragen, um dein wahres Talent zu beweisen",
+            "stat": "cra",
+            "ok": "Mit leuchtenden Augen lobt der Meister dein festes Fundament, schlägt sich aufs Knie und lehrt dich freigebig Text wie Melodie.",
+            "ko": "Vor Lampenfieber bleibt deine Stimme unter ihren Möglichkeiten und bringt dir die Mahnung ein, erst den Grundton zu festigen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s08",
+      "m": "pact",
+      "title": "Witzigen Schwankgesang darbieten: {a}",
+      "ladder": [
+        "Rastplatz am Dorfwaschstein",
+        "Weidenschenke an der Weggabelung",
+        "Posthof voller Hausierer",
+        "Tuchladenzeile auf dem Fünftagemarkt",
+        "Großer Fährhafen der Salzschiffe",
+        "Platz neben dem Baekjung-Ringkampf",
+        "Belebte Straße vor dem Stadttor",
+        "Handelsmarkt nahe Waegwan",
+        "Großer Marktplatz Baeogae in Hanyang",
+        "Großer Festplatz voll Kaufleuten und Kunstfreunden"
+      ],
+      "n": [1, 1, 2, 2, 3, 3, 4, 5, 6, 8]
+    },
+    {
+      "id": "s09",
+      "m": "scene",
+      "title": "Heisere Stimme kurieren: {a}",
+      "ladder": [
+        "Erster Straßenauftritt am kommenden Markttag",
+        "Hochzeitslied im Nachbardorf",
+        "Leistungsprüfung vor älteren Künstlern",
+        "Einladung zum Sechzigsten im reichen Haus",
+        "Große Festbühne zum Dano-Tag",
+        "Willkommensbankett für den neuen Landrat",
+        "Gemeinsames Gastspiel südlicher Künstler",
+        "Herbstliches Kunstbankett des Statthalters",
+        "Meistersängerabend im Haus eines Ministers",
+        "Hofkonzert vor dem Thron des Königs"
+      ],
+      "scene": {
+        "setup": "Belegte Kehle — {a}: Durch unablässiges Üben ist deine Stimme rau geworden, während der wichtige Auftritt unmittelbar bevorsteht. Bekommst du den brüchigen Klang nicht in den Griff, droht bittere Blamage.",
+        "opts": [
+          {
+            "t": "Die Kehle mit warmem Sud aus Ballonblumenwurzel, Honig und Birne benetzen und jedes unnötige Wort meiden",
+            "stat": "int",
+            "ok": "Die Schwellung im Hals klingt wohltuend ab, sodass beim Auftritt glockenklare Spitzentöne mühelos aufsteigen.",
+            "ko": "Das Kratzen lässt zwar nach, verschwindet aber nicht ganz, sodass du in hohen Lagen behutsam Kraft dosieren musst."
+          },
+          {
+            "t": "Den rauen, schattierten Stimmklang bewusst nutzen und das Programm auf ergreifende Klagepassagen umstellen",
+            "stat": "tac",
+            "ok": "Gerade der herbe, angeraute Ton verdoppelt den Schmerz in der Szene des blinden Vaters Sim und rührt alle zu Tränen.",
+            "ko": "In munteren Passagen fällt die Rauheit leicht auf, doch routiniertes Fächerspiel und Mienenspiel retten den Vortrag."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s10",
+      "m": "pact",
+      "title": "Bankettgesellschaft besingen: {a}",
+      "ladder": [
+        "Trinkrunde des Ortsvorstehers",
+        "Dichtertreffen der Konfuzianerschüler",
+        "Ratsrunde der Kreishonoratioren",
+        "Hauptversammlung einer reichen Kaufmannsgilde",
+        "Gastmahl beim Landrat des Nachbarkreises",
+        "Geburtstagsfest eines Stadtpräfekten",
+        "Truppenfest beim Heerführer der Provinz",
+        "Großes Festbankett des Provinzstatthalters",
+        "Kunstabend im Haus eines Ministers in Hanyang",
+        "Großes Hofbankett am Gyeonghoeru-Pavillon"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "s11",
+      "m": "scene",
+      "title": "Fächerbruch und matte Trommel retten: {a}",
+      "ladder": [
+        "Abendspiel auf dem Landhof",
+        "Nachtbühne an der Fährschenke",
+        "Dicht umlagerter Platz am Fünftagemarkt",
+        "Festmatte im Innenhof eines Reichen",
+        "Festspiel nach einer Klosterweihe",
+        "Gästeempfang im Kreisgästehaus",
+        "Gemeinsame Nachtbühne südlicher Wandertruppen",
+        "Volksfest vor dem Statthalterpavillon",
+        "Geladener Abend im Salon eines Hauptstadtadligen",
+        "Abschiedsbankett für ausländische Gesandte"
+      ],
+      "scene": {
+        "setup": "Missgeschick auf dem Höhepunkt — {a}: Mitten im feurigsten Vortrag knackt eine Rippe deines Faltfächers, und das feuchte Trommelfell klingt plötzlich dumpf. Reißt der Fluss jetzt ab, kühlt die Begeisterung sofort aus.",
+        "opts": [
+          {
+            "t": "Den gebrochenen Faltfächer geistesgegenwärtig als Schwertgriff und Wanderstab ins Gebärdenspiel einbauen",
+            "stat": "cra",
+            "ok": "Niemand ahnt den Schaden; die geschmeidige Darstellung erntet vielmehr lautes Staunen als meisterhafte Schauspielkunst.",
+            "ko": "Das flatternde Papierblatt entlockt einigen kurzes Kichern, doch unbeirrt führst du die Szene sauber zu Ende."
+          },
+          {
+            "t": "Während Kohlenwärme das Trommelfell strafft, mit unbegleitetem Klagelied und launigem Wortwitz die Spannung halten",
+            "stat": "spe",
+            "ok": "Dein ergreifender Sologesang und würziger Humor fesseln die Runde, bis die Trommel wieder hell und kräftig dröhnt.",
+            "ko": "Der Schwank zieht sich etwas hin und weckt Gemurmel hinten, doch das straffe Trommelfell gewinnt sofort wieder alle Ohren."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s12",
+      "m": "pact",
+      "title": "Spottverse knüpfen und singen: {a}",
+      "ladder": [
+        "Plauderrunde der Frauen am Brunnen",
+        "Reisweinrunde in der Markt-Suppenschenke",
+        "Schattenrast der Fährträger",
+        "Straßenstände-Kreuzung am Markttag",
+        "Nachfeier nach dem Regenopfer",
+        "Nächtliches Lagerfeuer nach dem Frondienst",
+        "Kreisfest nach Absetzung eines Raffgier-Beamten",
+        "Großtreffen der Hausierer aus acht Provinzen",
+        "Brückentreten-Fest am Cheonggyecheon in Hanyang",
+        "Großer Straßenplatz voll Hauptstadtvolk"
+      ],
+      "n": [1, 2, 2, 3, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "s13",
+      "m": "scene",
+      "title": "Gesangswettstreit austragen: {a}",
+      "ladder": [
+        "Mitschüler derselben Gesangsschule",
+        "Bekannter Jungspielmann vom Nachbarmarkt",
+        "Alteingesessener Sänger der Hafenschenken",
+        "Zugereister Wandermeister aus der Fremde",
+        "Ständiger Rivale auf Kreisfesten",
+        "Kunstfertiger Sänger aus dem Unterhaltungsviertel",
+        "Stimmgewaltiger Bergsänger",
+        "Gefeierter Meistersänger der Südprovinzen",
+        "Von Mächtigen geförderter Hauptstadtmeister",
+        "Endrundengegner beim großen Wettstreit aller Provinzen"
+      ],
+      "scene": {
+        "setup": "Sängerduell — {a}: Seite an Seite auf einer Matte geht es um Ehre und Rang. Im ersten Durchgang hat dein Gegenüber die Menge bereits mit blendenden Spitzentönen beeindruckt.",
+        "opts": [
+          {
+            "t": "Statt prunkvoller Technik einen herzzerreißenden Klageton anschlagen, der den Zuhörern echte Tränen entlockt",
+            "stat": "cha",
+            "ok": "Eben noch lachende Zuschauer tupfen sich nasse Ärmel an die Augen und sprechen dir mit donnernden Zurufen den Sieg zu.",
+            "ko": "Die Stimmung wird gar zu schwermütig, sodass die Hälfte der feierlustigen Zecher lieber für die Gegenseite stimmt."
+          },
+          {
+            "t": "Atemlos jagende Schnellverse ohne das kleinste Stocken silbengenau hervorsprudeln",
+            "stat": "cra",
+            "ok": "Stürmisches Tempo bei glasklarer Aussprache zwingt selbst deinen Rivalen, den Faltfächer zu schließen und sich geschlagen zu geben.",
+            "ko": "Ganz am Ende der Schnellpassage stockt dir einmal kurz der Atem, sodass der Wettstreit unentschieden endet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s14",
+      "m": "pact",
+      "title": "Vollständiges Epos durchsingen: {a}",
+      "ladder": [
+        "Erste Prüfung vor dem Lehrmeister",
+        "Winterabendrunde im Gastzimmer des Dorfes",
+        "Stammgastabend in der Marktherberge",
+        "Sommerpavillon des Kunstliebhaberkreises",
+        "Ehrenrunde vor Ältesten der Konfuzianerschule",
+        "Abendhof eines großen Reichenfestes",
+        "Gemeinsame Bühne für Provinzbeamte und Volk",
+        "Meisterrunde in der Kunstprovinz Jeolla",
+        "Großer Kennerabend der Hauptstadt Hanyang",
+        "Denkwürdiger Hofvortrag vor dem König"
+      ],
+      "n": [1, 1, 1, 2, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "s15",
+      "m": "scene",
+      "title": "Gemeinsames Festspiel gestalten: {a}",
+      "ladder": [
+        "Handtrommler der dörflichen Bauernmusik",
+        "Fahrender Reifendreher-Artist",
+        "Maskentänzer vom Fähranleger",
+        "Seiltänzertruppe auf Wanderschaft",
+        "Akrobaten einer Namsadang-Wandertruppe",
+        "Puppenspieler der Pak-Cheomji-Bühne",
+        "Tanz- und Musikgruppe des Kreisamtes",
+        "Vereinigte Spielleute großer Südstädte",
+        "Haupttruppe des Maskenspiels der Hauptstadt",
+        "Hofgauklerschar zum Gesandtenempfang"
+      ],
+      "scene": {
+        "setup": "Streit um die Reihenfolge — {a}: Zum großen Fest sollt ihr gemeinsam auftreten, doch jede Gruppe will den besten Platz im Ablauf, sodass Chaos herrscht. Nur ein stimmiger Bogen begeistert das Publikum und füllt die Geldkörbe.",
+        "opts": [
+          {
+            "t": "Zuerst mit deren bunter Körperkunst alle Blicke anziehen und deinen Gesang als krönenden Abschluss setzen",
+            "stat": "tac",
+            "ok": "Spannungsbogen und Steigerung sitzen perfekt; kein einziger Zuschauer geht vorzeitig, und der Münzkorb quillt über.",
+            "ko": "Die Vornummer zieht sich in die Länge, drängt deinen Auftritt in die Dämmerung und zwingt zur Kürzung auf Hauptstellen."
+          },
+          {
+            "t": "Die Aufteilung der Festgaben vorab gerecht festlegen und dem fremden Truppenführer gebührend Ehre erweisen",
+            "stat": "biz",
+            "ok": "Klare Anteile heben die Laune aller; mit kräftigen Zurufen unterstützt man dich und vereinbart gleich den nächsten Marktauftritt.",
+            "ko": "Bei der Endabrechnung flackert kurzes Gezänk auf, das du durch kleinen Verzicht am eigenen Anteil gütlich beilegst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s16",
+      "m": "pact",
+      "title": "Feiertagsgesang anführen: {a}",
+      "ladder": [
+        "Vollmondfeuerplatz zu Jahresbeginn",
+        "Frühlingshügel beim Blütenkuchenfest",
+        "Laternenfestplatz am Buddha-Feiertag",
+        "Rasenringplatz zum Dano-Fest",
+        "Sommerlicher Wasserfest-Pavillon",
+        "Bauernmusikplatz zum Hackenwaschfest",
+        "Reigentanzhof zum Mittherbstfest",
+        "Chrysanthemen-Dichtergarten im Herbst",
+        "Großer Schutzgeist-Opferplatz des Kreises",
+        "Jahresend-Festplatz vor Palast und Hauptstadt"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 4, 5, 6, 8]
+    },
+    {
+      "id": "s17",
+      "m": "scene",
+      "title": "Gesangstextbuch verfeinern: {a}",
+      "ladder": [
+        "Drei mündlich tradierte Eingangslieder",
+        "Abgegriffenes Abschreibheft vom Lehrmeister",
+        "Marktschwank-Fassung des Hasenliedes",
+        "Abweichende Kreisfassungen des Heungbo-Liedes",
+        "Tränenreiche Vollfassung des Simcheong-Liedes",
+        "Dichterisch geschmückte Fassung des Chunhyang-Liedes",
+        "Schlachtgewaltige Fassung des Liedes der Roten Klippen",
+        "Bereinigte Ausgabe für Gelehrte und Volk",
+        "Meisterausgabe für Leihbuchstuben in Hanyang",
+        "Gesamtausgabe der fünf großen Werke für Hof und Nachwelt"
+      ],
+      "scene": {
+        "setup": "Textarbeit — {a}: Gemeinsam mit einem belesenen Gelehrten willst du unstimmige oder holprige Stellen der alten Vorlage glätten. Erst wenn edler Sprachklang sich geschmeidig an den Trommeltakt schmiegt, entsteht ein Meisterwerk.",
+        "opts": [
+          {
+            "t": "Klassische Verse und treffende Gleichnisse maßvoll einflechten, damit auch gebildete Edelleute staunen",
+            "stat": "int",
+            "ok": "Witz und Würde verbinden sich so kunstvoll, dass bald eine Einladung nach der anderen aus Adelssalons eintrifft.",
+            "ko": "Einige Stellen geraten zu gelehrt, sodass du sie für Marktauftritte nochmals in schlichte Volkssprache übertragen musst."
+          },
+          {
+            "t": "Jede Zeile laut zum Trommelschlag erproben und sperrige Wörter durch lebendige, griffige Umgangssprache ersetzen",
+            "stat": "spe",
+            "ok": "Jede Wendung schmiegt sich griffig an den Schlag, und die Zuhörer rühmen, wie unmittelbar jedes Bild ins Ohr geht.",
+            "ko": "Deine Vorliebe für derbe Mundart führt zu langen Debatten mit dem Gelehrten über den rechten Feinschliff."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s18",
+      "m": "pact",
+      "title": "Gesangsschüler ausbilden: {a}",
+      "ladder": [
+        "Lautstarker kleiner Junge aus dem Viertel",
+        "Frischer Laufbursche der Künstlerstube",
+        "Zwei Jungschüler am Trommeltakt",
+        "Meisterschüler beim ersten Kurzlied",
+        "Angereiste Schüler aus Nachbarkreisen",
+        "Junge Zöglinge der örtlichen Musikschulen",
+        "Fünf Nachwuchssänger deiner Stilrichtung",
+        "Zwanzig Schüler aus den Südprovinzen",
+        "Kommende Meistersänger-Anwärter der Hauptstadt",
+        "Meisterschülerkreis deiner Kunst in acht Provinzen"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "s19",
+      "m": "scene",
+      "title": "Verregnete Aufführung retten: {a}",
+      "ladder": [
+        "Breites Vordach der Kreuzungsschenke",
+        "Tuchladenplane auf dem Fünftagemarkt",
+        "Überdachter Schuppenhof der Fährherberge",
+        "Zelkovenpavillon im Unterdorf",
+        "Breiter Wandelgang im Nebentrakt eines Reichen",
+        "Ostflügel-Traufe des Kreisgästehauses",
+        "Pilgerrast unterm Glockenturm des Bergklosters",
+        "Gartenpavillon im Hinterhof des Provinzamtes",
+        "Überdachte Ladenzeile der Hauptstadtgilden",
+        "Viereckpavillon im Königlichen Palastgarten"
+      ],
+      "scene": {
+        "setup": "Plötzlicher Wolkenbruch — {a}: Mitten im Freiluftvortrag prasselt Regen nieder und drängt das Publikum dicht unters Dach. Das unruhige Prasseln droht die Aufmerksamkeit zu zerstreuen — oder wird in deiner Hand zur besonderen Stimmung.",
+        "opts": [
+          {
+            "t": "Das Tropfen vom Dach als natürlichen Trommeltakt aufnehmen und aus dem Stegreif eine wehmütige Abschiedsszene singen",
+            "stat": "cra",
+            "ok": "Regenprasseln und klagender Gesang verweben sich so ergreifend, dass selbst nach dem Aufklaren niemand aufstehen mag.",
+            "ko": "Stärkerer Platzregen verschluckt feine Verzierungen für die hinteren Reihen, sodass du auf kräftigen Vollton wechseln musst."
+          },
+          {
+            "t": "Den Gastgeber überzeugen, Planen und Matten zu erweitern sowie warmen Tee und Gebäck reichen zu lassen",
+            "stat": "biz",
+            "ok": "Im Trockenen bei warmem Imbiss und edlem Gesang entsteht eine stimmungsvolle Runde, die dir reichen Lohn einträgt.",
+            "ko": "Bis zusätzliche Planen gespannt sind, geht die Hälfte der Ungeduldigen heim, doch der Rest lauscht behaglich bis zum Schluss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s20",
+      "m": "pact",
+      "title": "Auf Wanderschaft singen: {a}",
+      "ladder": [
+        "Rundweg durch drei Nachbardörfer",
+        "Fünf Fähranleger entlang des Flusses",
+        "Inlands-Marktroute mit den Hausierern",
+        "Seeweg zu Fischerhäfen der Südküste",
+        "Rundreise durch die Kunstkreise von Jeolla",
+        "Große Poststraße durch Chungcheong und Gyeonggi",
+        "Amtsstädte und große Märkte in Yeongnam",
+        "Einladungsroute der Kaufleute nach Pjöngjang und Uiju",
+        "Große Rundfahrt zu berühmten Orten aller Provinzen",
+        "Große Sängerstraße von Hanyang bis zur Südküste"
+      ],
+      "n": [1, 2, 2, 3, 4, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "s21",
+      "m": "scene",
+      "title": "Passende Passage fürs Publikum wählen: {a}",
+      "ladder": [
+        "Bauernrunde nach harter Reispflanzarbeit",
+        "Trinkgelage rauer Matrosen vor dem Auslaufen",
+        "Rührselige Frauenrunde aus der Nachbarschaft",
+        "Würdevolle Gelehrte der Konfuzianerschule",
+        "Welterfahrene Großkaufleute der Handelsherberge",
+        "Frauengemach hinter herabgelassenen Bambusvorhängen",
+        "Bankett kampfesfroher Garnisonsoffiziere",
+        "Klassikfeste Gelehrtenrunde der Hauptstadt",
+        "Gesandtenbankett zwischen Heiterkeit und Etikette",
+        "Hoftafel vor König und höchsten Würdenträgern"
+      ],
+      "scene": {
+        "setup": "Anspruchsvolle Zuhörer — {a}: Die heute versammelten Gäste bringen ganz eigenen Geschmack und Maßstab mit. Greifst du zur falschen Stelle, erntest du bloß Gähnen oder missbilligende Blicke.",
+        "opts": [
+          {
+            "t": "Stand der Gäste und Anlass des Treffens abwägen und genau jene Glanzstelle wählen, die alle Herzen trifft",
+            "stat": "int",
+            "ok": "Kaum erklingt der erste Vers, schlagen sich die Gäste begeistert aufs Knie, und das Fest wird ein voller Erfolg.",
+            "ko": "Zu streng auf Etikette bedacht wählst du allzu brave Verse, die man beim Umtrunk danach etwas trocken nennt."
+          },
+          {
+            "t": "Mit einem kurzen Eingangslied erst Mienen und Stimmung prüfen und die Hauptfolge gewandt aus dem Stegreif anpassen",
+            "stat": "tac",
+            "ok": "Als ein heiterer Vers sofort Lachen weckt, schwenkst du auf Schwankgesang um und reißt den ganzen Saal mit.",
+            "ko": "Vorsichtiges Umstellen lässt den Fluss kurz stocken, doch ein leidenschaftliches Finale bügelt alles wieder glatt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s22",
+      "m": "pact",
+      "title": "Ehrengesang zum Empfang vortragen: {a}",
+      "ladder": [
+        "Hochzeitsfest für angereiste Schwiegereltern",
+        "Heimkehrfeier eines frisch gekürten Prüfungsbesten",
+        "Empfangstafel für den Oberherrn einer Großgilde",
+        "Freundschaftsmahl benachbarter Kreislandräte",
+        "Bürgerfest nach dem Auftritt des Geheiminspektors",
+        "Gästehausempfang für den neuen Provinzstatthalter",
+        "Bewirtungsbankett für Handelsboten aus Waegwan",
+        "Großes Abschiedsfest der Übersee-Gesandtschaft",
+        "Offizielles Staatsgästebankett für fremde Gesandte",
+        "Königliches Hofbankett für hohe Staatsgäste"
+      ],
+      "n": [1, 1, 2, 2, 3, 3, 4, 5, 6, 7]
+    },
+    {
+      "id": "s23",
+      "m": "scene",
+      "title": "Besten Spielplatz gegen Platzhirsche sichern: {a}",
+      "ladder": [
+        "Standgeldeintreiber der Marktgasse",
+        "Malzzuckerhändler am besten Fährplatz",
+        "Hochnäsiger Ortsspielmann auf dem Fünftagemarkt",
+        "Hofaufseher der Hafenherberge",
+        "Hausiererobmann eines großen Jahrmarkts",
+        "Platzboss vor dem großen Stadttor",
+        "Tonangebende Lebemänner der Künstlergasse",
+        "Gildenherr eines städtischen Spielhofes",
+        "Alteingesessene Truppe an der Jongno-Kreuzung",
+        "Strenger Spielleiter der Acht-Provinzen-Meisterbühne"
+      ],
+      "scene": {
+        "setup": "Abweisende Platzhirsche — {a}: Gerade willst du am belebtesten Platz deine Strohmatte ausrollen, da stellt man sich dir als unerwünschtem Fremdling in den Weg. Erst wenn diese Hürde fällt, kann dein Gesang erklingen.",
+        "opts": [
+          {
+            "t": "Vorrechnen, wie dichtes Publikum auch Nachbarumsatz und Einnahmen hebt, und faire Gewinnbeteiligung anbieten",
+            "stat": "biz",
+            "ok": "Der vorteilhafte Vorschlag glättet sofort jede Miene, und man räumt dir eigenhändig den besten Mittelplatz frei.",
+            "ko": "Das geforderte Standgeld fällt höher aus als gehofft, öffnet dir aber immerhin den Zugang zum neuen Markt."
+          },
+          {
+            "t": "Statt langer Worte eine Kostprobe kraftvoll hinausschmettern, die vorbeiziehende Passanten augenblicklich bannt",
+            "stat": "cha",
+            "ok": "Im Nu umringen über hundert klatschende Zuhörer deine Matte, sodass der Widersacher kleinlaut zur Seite tritt.",
+            "ko": "Zwar strömen Zuschauer herbei, doch mürrisch drängt man dich trotzdem in eine beengte Seitenecke ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "s24",
+      "m": "pact",
+      "title": "Jahreszeitlichen Segensgesang leiten: {a}",
+      "ladder": [
+        "Neujahrs-Erdgeiststampfen im Dorf",
+        "Frühlingsbeginn-Segensrunde auf Bauernhöfen",
+        "Schiffsopfer für reichen Fang im Hafen",
+        "Erntegebet am Feldrand vor der Reispflanzung",
+        "Wohlstandsopfer der Markt-Kaufmannsgilde",
+        "Dörfliches Erntedankfest im Herbst",
+        "Wintersonnenwende-Schutzfest im Kreisamt",
+        "Truppensegensfeier in der Bergfestung",
+        "Neujahrs-Geschäftseröffnung der Hauptstadtgilden",
+        "Hofbankett für Reichsfrieden und reiche Ernte"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 5, 6, 8]
+    },
+    {
+      "id": "s25",
+      "m": "scene",
+      "title": "Faltfächer und Gesangstrommel herrichten: {a}",
+      "ladder": [
+        "Erster Straßen-Soloauftritt am Fünftagemarkt",
+        "Geladene Nachtbühne der Passherberge",
+        "Großes Erntedankfest eines Dorfes",
+        "Großes Fischerfest eines Hafenreeders",
+        "Sechzigster Geburtstag eines reichen Bürgers",
+        "Kunsttreffen von Konfuzianerschule und Akademie",
+        "Meisterschau der Südprovinzen am Statthalteramt",
+        "Acht-Provinzen-Sängerwettstreit am Gwanghallu",
+        "Hauptstadt-Meisterkonzert im Ministerpalais",
+        "Großer Wettstreit von Jeonju und Hofkür zum Reichsmeister"
+      ],
+      "scene": {
+        "setup": "Handwerkszeug des Sängers — {a}: Der Faltfächer ist Schwert wie Blüte des Künstlers, die Trommel sein schlagendes Herz. Vor dem großen Termin musst du ein handgerechtes Paar aus Faltfächer und Trommel beschaffen oder eigenhändig einspielen.",
+        "opts": [
+          {
+            "t": "Spannkraft der Bambusrippen und Lederstärke sorgfältig prüfen und jedes Stück eigenhändig auf deinen Griff abstimmen",
+            "stat": "cra",
+            "ok": "Ein schneidig aufklappender Faltfächer und satter Trommelklang heben die Würde deines Auftritts vom ersten Schlag an.",
+            "ko": "Das frische Trommelleder ist anfangs noch steif und lässt die Fingerspitzen brennen, gewinnt im Spiel aber bald warmen Klang."
+          },
+          {
+            "t": "Einen berühmten Fächermeister und eine Trommelwerkstatt aufsuchen und gegen Nennung ihres Namens bei Auftritten feilschen",
+            "stat": "biz",
+            "ok": "Überzeugt, dass die Hand eines Meistersängers das beste Aushängeschild ist, überlässt dir der Meister Spitzenstücke günstig.",
+            "ko": "Stolzes Handwerk duldet keinen Nachlass, doch für dein Silber erhältst du ein makelloses Meisterpaar."
+          }
+        ]
+      }
+    }
+  ]
+}

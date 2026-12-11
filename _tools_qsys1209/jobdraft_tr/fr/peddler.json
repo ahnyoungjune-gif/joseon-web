@@ -1,0 +1,1018 @@
+{
+  "job": "peddler",
+  "name": "Colporteur à hotte",
+  "chapters": [
+    "Coursier des marchés",
+    "Apprenti mercier ambulant",
+    "Portefaix du marché de cinq jours",
+    "Colporteur de l'arrière-pays",
+    "Marchand itinérant des trois provinces",
+    "Adjoint de loge cantonale",
+    "Officier des marchés de district",
+    "Chef de section provinciale",
+    "Grand chef de guilde des huit provinces",
+    "Grand chef du Bureau des colporteurs"
+  ],
+  "templates": [
+    {
+      "id": "pd01",
+      "m": "scene",
+      "title": "Fixer {a} au chapeau de bambou pour montrer son rang",
+      "ladder": [
+        "une petite touffe de coton frais",
+        "une capsule de coton aux fleurs sauvages",
+        "un pompon de coton ceint de fil bleu",
+        "une touffe de coton à nœud carmin",
+        "un insigne de coton aux cinq soies",
+        "un emblème de coton blanc de Dongnae",
+        "une fleur de coton en soie de Jeonju",
+        "un gland de coton à sceau de Pyeongyang",
+        "un cimier de coton brodé d'or des huit provinces",
+        "un rameau de coton fleuri offert par l'émissaire"
+      ],
+      "scene": {
+        "setup": "Avant de partir vers un marché lointain, il faut fixer {a} de chaque côté du chapeau de bambou tressé. Sur les cols et aux portes, collègues marchands et gardes reconnaissent à cet insigne votre statut officiel dans la guilde.",
+        "opts": [
+          {
+            "t": "Coudre solidement le nœud interne au fil de chanvre pour que ni pluie ni vent ne le délogent",
+            "stat": "cra",
+            "ok": "Même les rafales des cols n'ont pas déplacé l'insigne, attirant les saluts des collègues croisés.",
+            "ko": "Un point lâche a fait pencher la touffe en chemin, vous attirant les remontrances d'un ancien."
+          },
+          {
+            "t": "Aligner les angles gauche et droit selon le code de la loge et avancer d'un pas digne",
+            "stat": "cha",
+            "ok": "Votre tenue soignée a inspiré confiance aussitôt, décidant un aubergiste à vous céder une belle chambre.",
+            "ko": "À force de veiller à la symétrie, la jugulaire trop serrée vous a meurtri les tempes en route."
+          },
+          {
+            "t": "Orienter le nœud selon le code secret indiquant votre comté et votre rang dans la guilde",
+            "stat": "int",
+            "ok": "Les gardes des portes voisines ont lu le code d'un coup d'œil et vous ont laissé passer sans délai.",
+            "ko": "Avoir inversé gauche et droite vous a valu un long interrogatoire d'un inspecteur du district voisin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd02",
+      "m": "scene",
+      "title": "Étaler {a} près du puits d'un hameau pour attirer l'œil",
+      "ladder": [
+        "des pochettes d'aiguilles en toile",
+        "des écheveaux de fil coloré sur bambou",
+        "des peignes fins en bois de bouleau",
+        "des flacons d'huile capillaire de camélia",
+        "des houppettes de poudre blanche florale",
+        "des miroirs à main nacrés tout délicats",
+        "des épingles d'argent émaillées prunier",
+        "des bobines en corne laquée de Namwon",
+        "des bourses de soie brodées de deux grues",
+        "des pampilles d'atelier provincial"
+      ],
+      "scene": {
+        "setup": "Près du puits d'un hameau reculé loin des bourgs marchands, vous disposez {a} avec soin sur un tissu. Les villageoises venues laver le linge ou puiser l'eau s'approchent, curieuses.",
+        "opts": [
+          {
+            "t": "Raconter les nouvelles des bourgs lointains en tendant doucement les articles à toucher",
+            "stat": "cha",
+            "ok": "Des rires ont fusé près du puits et les tabliers se sont déliés pour payer en sapèques et en grain.",
+            "ko": "Le bavardage fut vif, mais trop peu de bourses ouvertes avant le soir vous ont fait remballer."
+          },
+          {
+            "t": "Orienter le tissu d'étalage en plein soleil pour faire briller les couleurs et le travail fin",
+            "stat": "tac",
+            "ok": "Un éclat vif a séduit aussitôt les jeunes mariées, formant vite une file d'acheteuses.",
+            "ko": "Une rafale sèche a jeté de la poussière sur les surfaces polies, obligeant à tout essuyer."
+          },
+          {
+            "t": "Accepter graines de sésame et œufs frais à bon taux des foyers à court de pièces de cuivre",
+            "stat": "biz",
+            "ok": "Le troc a pris feu dans ce hameau sans monnaie, emplissant un lourd sac de grain au départ.",
+            "ko": "Avoir surestimé les œufs troqués a laissé juste assez de marge en ville pour couvrir vos frais."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd03",
+      "m": "scene",
+      "title": "Troquer {a} entre port et hameaux pour le profit",
+      "ladder": [
+        "du wakamé séché et du soja des hauteurs",
+        "du garum d'anchois et de l'orge nouvelle",
+        "du gros sel marin bouilli et du chanvre brut",
+        "du colin séché et du miel de falaise du Jirisan",
+        "du tambour séché et du gingembre d'Andong",
+        "des moules séchées et de la ramie fine de Hansan",
+        "des œufs de mulet salés et du ginseng de Punggi",
+        "de l'holothurie séchée et du ginseng sauvage de Ganggye",
+        "des grosses crevettes séchées et des zibelines du nord",
+        "de l'ormeau séché royal et du jade blanc brut"
+      ],
+      "scene": {
+        "setup": "En portant la pêche côtière par les cols escarpés, vous troquez {a} sur la place d'un village intérieur. Chaque région prise les produits de l'autre, promettant de beaux gains si le taux est juste.",
+        "opts": [
+          {
+            "t": "Comparer les récoltes récentes et la pêche côtière pour fixer un taux de troc exact",
+            "stat": "biz",
+            "ok": "Un échange équitable a ravi les deux camps tout en vous laissant un beau bénéfice en poche.",
+            "ko": "Ignorer la baisse des cours du grain intérieur a réduit vos gains au marché suivant."
+          },
+          {
+            "t": "Trier chaque ballot à la main pour n'accepter que des denrées de premier choix bien séchées",
+            "stat": "int",
+            "ok": "Sans la moindre cosse vide dans le lot, vos produits de choix ont attiré des primes ensuite.",
+            "ko": "Un bel emballage cachait des denrées médiocres qui vous ont fait soupirer au déballage."
+          },
+          {
+            "t": "Forcer l'allure dans les cols sous la charge pour devancer les rivaux dans la vallée",
+            "stat": "spe",
+            "ok": "Arriver au village avant tous les concurrents vous a assuré l'exclusivité des meilleurs taux.",
+            "ko": "La course effrénée vous a coupé le souffle au moment de marchander avec les villageois."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd04",
+      "m": "scene",
+      "title": "Livrer {a} en chemin à des proches du pays",
+      "ladder": [
+        "la lettre d'une fille mariée",
+        "le billet froissé d'un mineur",
+        "un cordon de sapèques d'un valet de ferme",
+        "la lettre d'arrivée d'un lettré en voyage",
+        "le mot de bon retour au port d'un marin",
+        "le message ému d'un soldat de garnison",
+        "le billet d'un commis de relais à sa mère",
+        "l'épître fervente d'un lettré exilé",
+        "les consignes d'un chef frontalier aux siens",
+        "la lettre scellée d'un interprète d'ambassade"
+      ],
+      "scene": {
+        "setup": "Comptant sur le réseau des colporteurs à travers les huit provinces, un voyageur vous a confié {a} à livrer. À l'abri de la pluie sous votre veste, l'envoi doit atteindre intact une cour familiale isolée.",
+        "opts": [
+          {
+            "t": "Envelopper le pli dans deux couches de papier huilé et le coudre dans la poche intérieure",
+            "stat": "cra",
+            "ok": "Malgré les grains et le vent des fleuves, pas un pli n'a froissé avant la remise en main propre.",
+            "ko": "La sueur a légèrement traversé le pli et un peu bavé sur les traits d'encre extérieurs."
+          },
+          {
+            "t": "Interroger les anciens à chaque croisement sur les clans et écriteaux pour trouver la maison",
+            "stat": "int",
+            "ok": "Retrouver même un déménagement récent a permis de livrer le message avant la tombée du soir.",
+            "ko": "Confondre une maison cousine du même nom vous a fait errer dans de mauvaises ruelles."
+          },
+          {
+            "t": "Lire chaque ligne avec chaleur aux parents illettrés en vantant la bonne santé de l'auteur",
+            "stat": "cha",
+            "ok": "Essuyant leurs larmes de joie, les anciens vous ont offert du riz d'orge chaud et des pièces.",
+            "ko": "Une voix sèche et hésitante a effrayé les anciens avant que le sens du message ne les rassure."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd05",
+      "m": "scene",
+      "title": "Entonner {a} à l'entrée du marché pour attirer la foule",
+      "ladder": [
+        "un boniment rythmé aux ciseaux à caramel",
+        "une chanson de ménestrel listant les articles",
+        "un appel marchand rythmé en battant des mains",
+        "un chant de colporteur frappant du bâton",
+        "une complainte chantante de crieur du sud",
+        "une ballade malicieuse vantant les huit provinces",
+        "un air festif de guilde au tambour-sablier",
+        "une grande ballade de maître chanteur",
+        "un grand chant forain arrêtant tous les passants",
+        "l'hymne célèbre des colporteurs de la capitale"
+      ],
+      "scene": {
+        "setup": "Une natte de paille est posée dans un coin animé du marché, mais les passants filent vers les étals voisins. En vous éclaircissant la voix pour lancer {a}, vous devez attirer les curieux vers vous.",
+        "opts": [
+          {
+            "t": "Projeter une voix puissante depuis le diaphragme pour que l'appel porte sur toute la place",
+            "stat": "str",
+            "ok": "Vos notes tonnantes ont attiré les curieux jusque des étals de riz autour de votre natte.",
+            "ko": "Forcer trop sur la gorge vous a enroué après deux couplets, ne laissant qu'une toux sèche."
+          },
+          {
+            "t": "Mêler parler local et satire espiègle des travers quotidiens pour faire rire aux éclats",
+            "stat": "cha",
+            "ok": "Riant aux éclats et applaudissant, les chalands ravis ont vite délié leurs bourses autour.",
+            "ko": "Une pique trop hardie a fait claquer la langue d'un lettré sévère qui s'est éloigné."
+          },
+          {
+            "t": "Prendre place au vent à l'entrée de la route du bac où la foule du marché afflue le plus",
+            "stat": "tac",
+            "ok": "Porté par la brise le long de l'allée centrale, votre coin est devenu le plus animé du marché.",
+            "ko": "Les coups de marteau d'une forge voisine ont couvert les paroles et clairsemé l'auditoire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd06",
+      "m": "scene",
+      "title": "Garder {a} au sec dans une auberge sous l'orage",
+      "ladder": [
+        "des liasses de papier mûrier sous la veste",
+        "une bourse en cuir de mousse d'amadou sèche",
+        "des ballots de poisson séché salé",
+        "des chutes de soie teinte pour broderie",
+        "des sacs en filet d'herbes médicinales",
+        "des paquets d'éventails en bambou collé",
+        "des coffrets fins de pinceaux et d'encre",
+        "des boîtes de rubans de mariée argentés",
+        "des tables d'harmonie de cithare en paulownia",
+        "de gros ballots de papier coton blanc fin"
+      ],
+      "scene": {
+        "setup": "Des trombes d'eau vous forcent à vous abriter dans une modeste auberge de col, mais l'humidité gagne tout le porche en terre. Si l'eau imprègne {a} pour le marché de demain, toute la valeur s'effondre.",
+        "opts": [
+          {
+            "t": "Emprunter à l'aubergiste l'étagère haute sur le foyer pour éloigner les ballots du sol froid",
+            "stat": "tac",
+            "ok": "La douce chaleur du foyer a chassé toute humidité et gardé chaque paquet sec jusqu'au matin.",
+            "ko": "Poser un coin trop près du conduit a roussi et jauni l'emballage extérieur."
+          },
+          {
+            "t": "Envelopper serré la charge de papier huilé ciré et de paille sèche sous une corde nouée",
+            "stat": "cra",
+            "ok": "Ni brume de l'aube ni gouttière n'ont percé un seul pli, préservant une fraîcheur parfaite.",
+            "ko": "Un joint mal replié dans un coin a laissé la brume nocturne humecter un bord extérieur."
+          },
+          {
+            "t": "Offrir une tournée d'alcool de riz aux voisins serrés pour gagner un coin chaud au sol chauffé",
+            "stat": "cha",
+            "ok": "\"Les voyageurs enjoués s'écartèrent de bon cœur, cédant le recoin le plus chaud et sec au précieux baluchon.\"",
+            "ko": "\"L'argent du vin fut dépensé en vain quand un dormeur éméché bourra le baluchon de coups de pied dans le noir.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd07",
+      "m": "scene",
+      "title": "\"Convoyer {a} entre comtés pour capter les écarts de prix\"",
+      "ladder": [
+        "\"de la farine de sarrasin pour un hameau en disette\"",
+        "\"des racines d'acore avant les fêtes de Dano\"",
+        "\"du fil de coton pour les villages en saison de tissage\"",
+        "\"des crevettes salées pour les bourgs à l'approche du kimchi\"",
+        "\"des pinceaux en poil de belette avant les examens\"",
+        "\"des fagots d'encens pour un rite de pluie du magistrat\"",
+        "\"des bassines en bois sculpté pour les noces d'automne\"",
+        "\"des chapelets vendus devant les temples aux érables rouges\"",
+        "\"des guirlandes de kakis séchés pour le Nouvel An royal\"",
+        "\"des pilules apaisantes sur la route d'un envoyé impérial\""
+      ],
+      "scene": {
+        "setup": "\"Les denrées abondantes et bon marché dans la basse vallée s'arrachent à prix d'or juste au-delà du col. Acheminer {a} dans les temps promet trois ou quatre fois le gain habituel.\"",
+        "opts": [
+          {
+            "t": "\"Compter à rebours depuis les foires voisines et les pics saisonniers pour acheter au moment exact\"",
+            "stat": "biz",
+            "ok": "\"Déballer au matin même où la pénurie culminait permit de tout écouler au prix demandé.\"",
+            "ko": "\"Arriver un cycle de foire après les concurrents obligea à brader le stock au tarif ordinaire.\""
+          },
+          {
+            "t": "\"Presser le pas sur les raccourcis humides de rosée pour arriver dès la cloche d'ouverture\"",
+            "stat": "spe",
+            "ok": "\"Atteindre les halles avant que la brume de l'aube ne se lève assura le meilleur étal d'angle.\"",
+            "ko": "\"Un faux pas sur la crête sombre imposa un détour qui retarda l'arrivée plus que la grand-route.\""
+          },
+          {
+            "t": "\"Sortir des sapèques comptant en collectant les petits lots de la vallée pour rabaisser le prix unitaire\"",
+            "stat": "tac",
+            "ok": "\"Le faible coût d'achat permit de vendre juste sous le cours du bourg tout en empochant gros.\"",
+            "ko": "\"Marchander trop âprement vexa un producteur et ne laissa le bât chargé qu'à moitié.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd08",
+      "m": "scene",
+      "title": "\"Collecter des fonds de secours pour {a} dans la cour du gîte\"",
+      "ladder": [
+        "\"un jeune compagnon à la cheville foulée\"",
+        "\"un novice grelottant de fièvre tierce\"",
+        "\"un vieux porteur effondré dans une grange\"",
+        "\"un camarade de sentier mordu par des bêtes venimeuses\"",
+        "\"une mercière ambulante alitée par un coup de froid\"",
+        "\"un collègue gelé de retour des tournées du Nord\"",
+        "\"un adjoint voisin blessé en repoussant des brigands\"",
+        "\"un chef de section vétéran épuisé par la tâche\"",
+        "\"un proche endeuillé resté seul après une épidémie\"",
+        "\"un ancien de la guilde à bout de forces après une vie sur les routes\""
+      ],
+      "scene": {
+        "setup": "\"Tenus par la loi de la guilde de voir leurs compagnons en frères, tous se réunissent le soir dans la cour à l'appel de la circulaire. Annoncer que {a} languit au loin doit réunir assez de pièces pour remèdes et gruau.\"",
+        "opts": [
+          {
+            "t": "\"Vider d'abord sa propre bourse dans le bol tout en parlant avec cœur de fraternité\"",
+            "stat": "cha",
+            "ok": "\"Des paroles sincères mouillèrent les yeux dans la cour, amassant assez pour les remèdes et les vivres.\"",
+            "ko": "\"Un discours trop véhément fit reculer discrètement vers l'arrière les colporteurs aux bourses vides.\""
+          },
+          {
+            "t": "\"Fixer des parts équitables selon les gains des gros marchands et les maigres bourses des novices\"",
+            "stat": "biz",
+            "ok": "\"Des parts justes n'éveillèrent aucun murmure et soldèrent proprement le registre de secours.\"",
+            "ko": "\"Débattre des barèmes déclencha de mesquines querelles qui troublèrent l'atmosphère solennelle.\""
+          },
+          {
+            "t": "\"Courir aussitôt chez les apothicaires du bourg obtenir des tisanes à crédit au nom de la guilde\"",
+            "stat": "spe",
+            "ok": "\"La décoction fumante atteignit le malade avant même la fin des comptes, écartant le danger.\"",
+            "ko": "\"Courir dans des ruelles fermées retarda jusqu'à l'aube la découverte d'une officine ouverte.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd09",
+      "m": "scene",
+      "title": "\"Obtenir l'accord de la guilde pour occuper {a}\"",
+      "ladder": [
+        "\"une petite place de marché matinal au pied des monts\"",
+        "\"un coin de marché éphémère au bord de la rivière\"",
+        "\"l'entrée du marché quinquennal hors des remparts\"",
+        "\"l'allée centrale d'un marché de relais à trois routes\"",
+        "\"la cour de ravitaillement devant une garnison\"",
+        "\"une allée d'étals animée en capitale provinciale\"",
+        "\"le champ de foire frontalier d'un port\"",
+        "\"la cour marchande du ginseng à Gaeseong\"",
+        "\"la halle aux poissons de Chilpae hors de Hanyang\"",
+        "\"un emplacement prisé du grand marché de Baeogae à Hanyang\""
+      ],
+      "scene": {
+        "setup": "\"S'aventurer en terre inconnue pour occuper {a} attire les regards acérés des marchands locaux. Gagner un accueil ouvert exige de rendre les honneurs rituels de la guilde au prévôt du marché.\"",
+        "opts": [
+          {
+            "t": "\"Tenir le chapeau de bambou contre la poitrine et saluer les anciens selon le jargon et les rites de la guilde\"",
+            "stat": "int",
+            "ok": "\"Ravi par ces égards à l'ancienne, le doyen local se frappa le genou et céda une place de choix au soleil.\"",
+            "ko": "\"Bafouiller un mot du jargon fit passer pour un vagabond et valut un recoin poussiéreux à l'arrière.\""
+          },
+          {
+            "t": "\"Promettre de ne vendre que de rares spécialités lointaines sans concurrencer les étals locaux\"",
+            "stat": "tac",
+            "ok": "\"Attirer de nouveaux chalands sans nuire aux gagne-pain locaux valut de chaleureux vivats sur toute la rangée.\"",
+            "ko": "\"La moitié du baluchon doublonnait les produits locaux et dut rester nouée dans sa toile.\""
+          },
+          {
+            "t": "\"Dresser sur un plateau du vin de riz du pays et des mets savoureux pour régaler les délégués locaux\"",
+            "stat": "cha",
+            "ok": "\"Les coupes partagées firent de parfaits étrangers des frères jurés et assurèrent un bon étal pour la foire suivante.\"",
+            "ko": "\"Les toasts animés scellèrent l'entente, mais les frais de réception amincirent les marges du premier jour.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd10",
+      "m": "scene",
+      "title": "\"Franchir {a} en formation serrée contre bêtes et brigands\"",
+      "ladder": [
+        "\"le col du Renard envahi d'eulalies\"",
+        "\"la crête des Ormes noyée de brume\"",
+        "\"le col des Glands hanté par les sangliers\"",
+        "\"le col des Bouleaux réputé pour ses bandits\"",
+        "\"le col des Neuf-Courbes aux falaises abruptes\"",
+        "\"la crête de Hangyeryeong où hurlent les loups\"",
+        "\"le col enneigé de Daegwallyeong\"",
+        "\"la gorge de Chupungnyeong guettée par les brigands\"",
+        "\"le col de Mungyeong Saejae marqué par le tigre\"",
+        "\"le col nordique de Macheonnyeong aux pillards montés\""
+      ],
+      "scene": {
+        "setup": "\"Une vingtaine de colporteurs se regroupent devant {a}, passage escarpé où un voyageur solitaire risque baluchon et vie. Avant la tombée du jour, les rangs doivent se resserrer, bâtons de frêne bien en main, pour franchir la crête.\"",
+        "opts": [
+          {
+            "t": "\"Poster de solides porteurs devant et derrière tout en sonnant gongs et cymbales pour marcher fièrement\"",
+            "stat": "tac",
+            "ok": "\"Les rangs serrés et le fracas du bronze tinrent les ombres tapis dans les bois sans le moindre assaut.\"",
+            "ko": "\"Les anciens plus lents restèrent loin derrière l'avant-garde, forçant une halte à mi-pente pour reformer la file.\""
+          },
+          {
+            "t": "\"Empoigner à deux mains un épais bâton de frêne en tête pour frayer un passage dans les broussailles\"",
+            "stat": "str",
+            "ok": "\"L'élan assuré de l'avant-garde dissipa la peur et porta toute la colonne vivement par-delà le sommet.\"",
+            "ko": "\"Dégager les troncs abattus épuisa les jambes et laissa les genoux tremblants dans la descente.\""
+          },
+          {
+            "t": "\"Interpréter cris d'oiseaux effrayés et rameaux brisés pour choisir une crête sans embuscade\"",
+            "stat": "int",
+            "ok": "\"Repérer tôt les fils pièges des brigands permit de contourner le danger par une vieille piste de chasseurs.\"",
+            "ko": "\"Un détour trop prudent par les hautes crêtes étira la marche jusqu'à la nuit et imposa les torches de pin.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd11",
+      "m": "scene",
+      "title": "\"Tapoter {a} pour déceler les fêlures avant chargement\"",
+      "ladder": [
+        "\"de petits cuiseurs en terre cuite cendrée\"",
+        "\"des pots à tisane en argile rouge\"",
+        "\"de larges jarres à saumure ventrues\"",
+        "\"des marmites et poêlons en grès rustique\"",
+        "\"de grands chaudrons de cuisine en fonte et couvercles\"",
+        "\"des jarres à vin de riz bleu-gris vernissées\"",
+        "\"de lustrés bols à riz en laiton martelé\"",
+        "\"de grandes cuves à sauce soja de maison noble\"",
+        "\"des coffrets étagés en porcelaine à friandises\"",
+        "\"d'énormes chaudrons de temple en fonte\""
+      ],
+      "scene": {
+        "setup": "\"En provenance directe du four ou de la fonderie, il faut tapoter {a} d'un coup de phalange avant le chargement sur le bât. La moindre fêlure cachée éclaterait en tessons sous les cahots de la route.\"",
+        "opts": [
+          {
+            "t": "\"Retenir son souffle et frapper doucement chaque bord pour distinguer le son clair du bruit sourd\"",
+            "stat": "int",
+            "ok": "\"Repérer aussitôt les sons étouffés permit d'échanger chaque pièce fêlée contre du neuf au four.\"",
+            "ko": "\"Le vacarme du marché couvrit un son terne, et un récipient fêlé se brisa en plein col.\""
+          },
+          {
+            "t": "\"Glisser des coussins de paille souple et des torsades d'aiguilles de pin entre chaque pièce pour éviter tout frottement\"",
+            "stat": "cra",
+            "ok": "\"Même trente li sur des sentiers rocailleux laissèrent chaque bord intact sans la moindre ébréchure.\"",
+            "ko": "\"Un lit d'aiguilles de pin trop mince au fond fit s'entrechoquer deux bords et érafla l'émail.\""
+          },
+          {
+            "t": "\"Tancer fermement le maître potier d'avoir glissé des rebuts et exiger une pièce en prime\"",
+            "stat": "biz",
+            "ok": "\"Confus devant cet œil avisé, le patron remballa des pièces de premier choix et offrit un bol en plus.\"",
+            "ko": "\"Insister avec trop d'ardeur déclencha une vive querelle qui engloutit les meilleures heures de marche.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd12",
+      "m": "scene",
+      "title": "\"Emballer avec soin {a} pour réduire le volume et hausser le gain\"",
+      "ladder": [
+        "\"des chutes de tissu coloré et dés brodés\"",
+        "\"des fils de soie à broder et étuis d'aiguilles en bambou\"",
+        "\"des épingles en argent et bagues de jade\"",
+        "\"des sachets de musc et fines pinces en laiton\"",
+        "\"des perles et cure-oreilles en jadéite\"",
+        "\"du cinabre vermillon et papier jaune à talismans\"",
+        "\"des épingles de corail et boutons d'ambre\"",
+        "\"des perles de verre d'Occident et plumes de paon\"",
+        "\"de l'encens de bornéol et doubles anneaux d'or pur\"",
+        "\"des miroirs d'argent de Waegwan et peignes en écaille\""
+      ],
+      "scene": {
+        "setup": "\"Sur les tournées de cent li, des lots compacts et précieux comme {a} valent mieux que la pacotille encombrante pour garder le pas léger. Chaque casier du coffret en paulownia doit s'ajuster au millimètre sans le moindre vide.\"",
+        "opts": [
+          {
+            "t": "\"Classer les articles strictement selon le gain au poids pour répartir le capital dans les casiers\"",
+            "stat": "biz",
+            "ok": "\"Le poids du ballot diminua de moitié tandis que le bénéfice net de la tournée doubla aisément.\"",
+            "ko": "\"N'emporter que des articles de luxe bloqua les ventes au comptant dans les modestes marchés ruraux.\""
+          },
+          {
+            "t": "\"Façonner des cloisons matelassées de soie afin que les parures fragiles ne s'éraflent jamais entre elles\"",
+            "stat": "cra",
+            "ok": "\"À l'ouverture, le coffret brilla tel un écrin de joyaux, arrachant des soupirs aux dames nobles.\"",
+            "ko": "\"Un rembourrage de soie trop épais rogna la place et obligea à laisser plusieurs articles prévus.\""
+          },
+          {
+            "t": "\"Sonder les rumeurs de banquets et de noces le long de la route pour n'emporter que des valeurs sûres\"",
+            "stat": "int",
+            "ok": "\"Chaque famille fiancée trouva exactement les parures voulues, vidant le coffret à vue d'œil.\"",
+            "ko": "\"Se fier à des rumeurs erronées fit emporter des styles décalés des goûts locaux qui restèrent invendus.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd13",
+      "m": "scene",
+      "title": "\"Convertir le lourd pécule de {a} en lettres de change\"",
+      "ladder": [
+        "\"deux ligatures de sapèques du marché à l'orge\"",
+        "\"liasses de pièces Sangpyeong Tongbo de tournée\"",
+        "\"sacs de pièces des ventes de poisson séché au port\"",
+        "\"la vente de vingt rouleaux de chanvre en bourse pleine\"",
+        "\"cinq ligatures reçues pour des lots d'herbes médicinales\"",
+        "\"caisses en bois pleines de sapèques du circuit du Sud\"",
+        "cent nyangs de recettes du ginseng de Gaeseong",
+        "une charretée de pièces pour livraisons au gouverneur",
+        "un fonds commun de guilde de mille nyangs",
+        "le grand bilan des ventes des huit provinces"
+      ],
+      "scene": {
+        "setup": "Plus les ventes marchent, plus porter {a} tire sur les reins et attire l'œil des brigands sur les cols isolés. Passer chez un grand courtier fiable change ce lourd cuivre en billet encaissable au prochain comptoir.",
+        "opts": [
+          {
+            "t": "Comparer commissions et réserves des comptoirs pour traiter avec le courtier le plus solide",
+            "stat": "biz",
+            "ok": "Frais réduits et paiement rapide en pièces neuves à l'arrivée ont fait fructifier le capital.",
+            "ko": "Choisir un petit courtier au rabais a forcé à patienter en ville le temps qu'il réunisse les fonds."
+          },
+          {
+            "t": "Vérifier trait par trait les moitiés du sceau fendu et les marques secrètes sur le billet déchiré",
+            "stat": "int",
+            "ok": "Les marques infalsifiables ont assuré un esprit serein et un sommeil paisible dans chaque auberge.",
+            "ko": "Plier le billet avant que l'encre sèche a bavé sur le sceau et compliqué le contrôle au comptoir."
+          },
+          {
+            "t": "Glisser le vrai billet sous la semelle d'une chaussette et porter une fausse bourse contre les voleurs",
+            "stat": "tac",
+            "ok": "Un coupe-bourse d'auberge n'a pris que le leurre à la ceinture, laissant les gains durement gagnés intacts.",
+            "ko": "L'avoir caché trop habilement a déclenché une fouille fébrile au débarcadère pour retrouver la bonne chaussette."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd14",
+      "m": "scene",
+      "title": "Glaner des rumeurs sur {a} au salon du courtier après la fermeture",
+      "ladder": [
+        "les récoltes de pousses printanières voisines",
+        "les récoltes de cocons de soie outre-fleuve",
+        "les prises côtières de maigres jaunes",
+        "la cueillette d'herbes médicinales en altitude",
+        "les avis de sécheresse et pluie des plaines du Sud",
+        "les arrivages de fourrures de la frontière nord",
+        "les cours du cuivre au comptoir de Dongnae",
+        "les prix de la soie Qing aux portes d'Uiju",
+        "les cargaisons de wakamé et mandarines de Jeju",
+        "les quotas changeants du Bureau des Tributs"
+      ],
+      "scene": {
+        "setup": "Au crépuscule, les colporteurs des huit provinces se réunissent sous les lanternes d'auberge autour de bols de vin de riz trouble. Tirer une info sûre sur {a} des bavardages décide du succès ou de la perte sur la prochaine route.",
+        "opts": [
+          {
+            "t": "Faire passer un généreux plat d'amuse-bouches pour délier la langue d'un vieux marchand venu de loin",
+            "stat": "cha",
+            "ok": "Réchauffé par cette générosité, le vétéran a chuchoté l'annonce d'une pénurie locale encore secrète.",
+            "ko": "À trop verser de tournées, l'esprit s'est embrumé et chaque tuyau était oublié au matin."
+          },
+          {
+            "t": "Recouper les vantardises avec l'état réel des récoltes pour séparer les vrais cours des rumeurs",
+            "stat": "int",
+            "ok": "Pendant que les rivaux suivaient de faux bruits, partir en sens inverse a assuré de riches ventes sans rival.",
+            "ko": "Un excès de méfiance a fait écarter un vrai tuyau et manquer une occasion d'achat idéale."
+          },
+          {
+            "t": "Garder son itinéraire secret tout en sondant les marchandises dans les ballots des concurrents",
+            "stat": "tac",
+            "ok": "Connaître les charges des rivaux a permis de bifurquer tôt vers un bourg marchand peu encombré.",
+            "ko": "Un silence trop prudent a paru suspect et a jeté un froid sur les échanges autour de la natte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd15",
+      "m": "scene",
+      "title": "Avancer {a} à crédit à un habitué montagnard jusqu'au prochain marché",
+      "ladder": [
+        "une bobine de fil pour une veuve pressée",
+        "des chutes de tissu rayé pour l'habit d'un an d'un bébé",
+        "un peigne en jujubier pour coiffer une vieille mère",
+        "un sachet de racine de réglisse pour un père malade",
+        "un poudrier pour le trousseau d'une future mariée",
+        "un manche de houe en pleine saison de sarclage",
+        "du tissu de chanvre pour un linceul de deuil",
+        "des bottes de wakamé séché pour une jeune mère",
+        "trois paires de sandales de paille pour l'examen d'un jeune lettré",
+        "un boisseau de sel pour un hameau montagnard en disette"
+      ],
+      "scene": {
+        "setup": "Un client fidèle des montagnes, visité chaque saison, hésite sans cuivre en main, avouant qu'il lui faut d'urgence {a}. Tenir parole gagne un client à vie, mais un crédit imprudent peut immobiliser un capital vital.",
+        "opts": [
+          {
+            "t": "Évaluer le sérieux du foyer et fixer un remboursement en grain clair après la moisson d'automne",
+            "stat": "biz",
+            "ok": "Revenir à la moisson a rapporté des mesures combles de haricots frais et de sésame au-delà du prix.",
+            "ko": "Surestimer la récolte a laissé la moitié du solde de printemps impayée après les neiges d'hiver."
+          },
+          {
+            "t": "Préserver la fierté du chef de foyer d'un sourire chaleureux et offrir l'article de bonne grâce",
+            "stat": "cha",
+            "ok": "Les éloges émus ont parcouru la vallée et rallié dix nouveaux foyers fidèles le long du chemin.",
+            "ko": "Éviter de noter par politesse a laissé les deux parties floues sur la somme exacte plus tard."
+          },
+          {
+            "t": "Entailler article et date à l'identique sur deux moitiés de bambou fendu pour en garder chacun une",
+            "stat": "cra",
+            "ok": "Les encoches concordantes ont réglé les comptes sans encre ni erreur, évitant tout litige.",
+            "ko": "Tailler les entailles à la hâte a biaisé la coupe, décalant légèrement les deux moitiés au règlement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd16",
+      "m": "scene",
+      "title": "Négocier un passage sur {a} quand la crue bloque le bac",
+      "ladder": [
+        "un esquif en roseaux lié d'un pêcheur",
+        "un radeau de rondins sanglés d'un bûcheron",
+        "un canot remorqué le long d'une barge de sel",
+        "une barque de pêcheur d'avant l'aube",
+        "une barque officielle de dépêches offrant un recoin",
+        "un bateau en bois portant le riz d'aumône",
+        "une allège suivant un navire de grain de tribut",
+        "un bac à fagots partagé par des confrères",
+        "un bateau à proue de fer fendant la glace du Daedong",
+        "un navire marchand au large pont à Mapo"
+      ],
+      "scene": {
+        "setup": "Les eaux gonflées retiennent le bac public à quai, mais rater le marché d'outre-fleuve demain matin ruinerait toute la tournée. En longeant la berge, on découvre {a} qui largue les amarres : une seule chance d'implorer le passage.",
+        "opts": [
+          {
+            "t": "Offrir un beau peigne de bouleau et de l'huile capillaire du ballot à la place du cuivre",
+            "stat": "cha",
+            "ok": "Indifférent aux pièces, le batelier a souri devant ce cadeau pour sa femme et dégagé la proue.",
+            "ko": "Offrir de l'huile pour femme à un batelier veuf a forcé à chercher vite du tabac à la place."
+          },
+          {
+            "t": "Observer tirant d'eau et courant en promettant de centrer le lourd ballot pour stabiliser l'assiette",
+            "stat": "int",
+            "ok": "Ces propos avisés ont convaincu le batelier, menant ballot et marchand à bon port à l'heure.",
+            "ko": "De bons calculs de courant n'ont pas empêché une botte de s'enfoncer jusqu'au genou dans la vase."
+          },
+          {
+            "t": "Retrousser ses manches et offrir des bras robustes à la perche et à la godille pour aider",
+            "stat": "str",
+            "ok": "La force d'un porteur aguerri a poussé l'embarcation vers le banc de sable bien plus vite qu'en solo.",
+            "ko": "Une perche maladroite a éclaboussé le plat-bord et valu de vifs grognements du barreur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd17",
+      "m": "scene",
+      "title": "Sanctionner {a} devant la loge pour avoir trompé les clients",
+      "ladder": [
+        "un bleu surpris à couper l'huile de sésame à l'eau",
+        "un rôdeur cachant du poisson avarié sous le frais",
+        "un marchand coupant l'huile de camélia au saindoux",
+        "un bimbelotier vendant du laiton poli pour de l'or",
+        "un saunier limant la base des poids de sa balance",
+        "un herboriste mêlant des racines moisies aux bottes",
+        "un drapier amidonnant lourdement de la soie usée",
+        "un adjoint avide braconnant sur la route d'un pair",
+        "un escroc errant muni d'un insigne de chapeau faux",
+        "un officier corrompu puisant dans la caisse"
+      ],
+      "scene": {
+        "setup": "Pris à traîner dans la boue la réputation vitale de la guilde, {a} comparaît devant l'assemblée plénière. Sans justice ni discipline ferme aux yeux des habitants lésés, toutes les portes des marchés du comté risquent de se fermer.",
+        "opts": [
+          {
+            "t": "Lire les anciens statuts à haute voix, retirer l'insigne de paille et exiger réparation intégrale",
+            "stat": "int",
+            "ok": "Un jugement impartial a valu aux colporteurs le respect des badauds pour leur honneur et leur rigueur.",
+            "ko": "Débattre des statuts a retardé les remboursements et attiré des regards froids près de la porte du marché."
+          },
+          {
+            "t": "Aller s'excuser en personne avec une profonde révérence auprès des clients lésés et remplacer les articles sur les fonds",
+            "stat": "cha",
+            "ok": "Apaisés, les acheteurs ont loué l'intégrité de la guilde et juré de n'acheter qu'aux marchands brevetés.",
+            "ko": "Les clients ont pardonné, mais les lourdes dépenses de caisse ont fait gronder à la réunion suivante."
+          },
+          {
+            "t": "Poster des équipes d'inspection tournantes à chaque entrée de marché pour prévenir toute fraude",
+            "stat": "tac",
+            "ok": "Les contrôles surprises ont banni la camelote et nettement haussé les ventes dans tout le comté.",
+            "ko": "Des contrôles trop fréquents ont irrité les confrères honnêtes, agacés par ces retards inutiles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd18",
+      "m": "scene",
+      "title": "Réparer et lacer des {a} sur une route éreintante",
+      "ladder": [
+        "sandales usées en paille de riz tressée lâche",
+        "sandales souples tressées avec du jonc de massette",
+        "sandales en écorce de chanvre au tressage serré",
+        "bandes molletières en coton serrant bien les mollets",
+        "sandales de marche longue à semelle en cuir de vache",
+        "raquettes en liane de kudzu agrippant la glace",
+        "socques hauts en bois pour les ornières boueuses",
+        "sandales serrées en laîche pour sentiers rocheux",
+        "bottes d'hiver fourrées bravant le gel du Nord",
+        "sandales fines à bout de soie pour missions spéciales"
+      ],
+      "scene": {
+        "setup": "Battre des routes de cent li met les talons à vif, et même la paire de rechange de {a} à la taille a les cordons lâches. S'asseoir sous un pavillon offre une pause pour soigner les ampoules et resserrer les brides.",
+        "opts": [
+          {
+            "t": "Percer proprement les ampoules au fil de coton et retresser les cordons à la forme exacte du pied",
+            "stat": "cra",
+            "ok": "Ce maintien parfait a rendu les trente derniers li par la crête aussi légers que l'air.",
+            "ko": "Trop serrer le bout a engourdi les orteils et forcé à tout dénouer un peu plus loin."
+          },
+          {
+            "t": "Serrer les dents malgré la douleur et ajuster sa foulée pour atteindre l'auberge avant la nuit",
+            "stat": "str",
+            "ok": "Des jambes de fer ont gagné l'auberge avant la nuit, où l'eau salée chaude a apaisé la fatigue.",
+            "ko": "Forcer sur des talons à vif a creusé les ampoules et imposé un départ tardif en boitant à l'aube."
+          },
+          {
+            "t": "Appliquer des feuilles de saule écrasées sur les cous-de-pied brûlants et rythmer les pauses",
+            "stat": "tac",
+            "ok": "L'enflure a bien diminué, menant sur la place du marché pile à la cloche d'ouverture.",
+            "ko": "L'ombre fraîche du pavillon a invité à un somme imprévu, forçant une course effrénée sous le haut soleil."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd19",
+      "m": "scene",
+      "title": "Présenter avec grâce des {a} dans une cour noble",
+      "ladder": [
+        "ceintures brodées de premier anniversaire d'un héritier",
+        "épingles à cheveux fleur de prunier pour jeune mariée",
+        "anneaux en jade blanc pur pour une matrone de lignée",
+        "lunettes de lecture en écaille pour dame douairière",
+        "compte-gouttes en porcelaine fleurie pour jeune fille",
+        "pendentifs d'ambre pour demoiselle de pavillon",
+        "bordures dorées de robe d'apparat pour épouse de ministre",
+        "diadèmes nuptiaux cloisonnés pour maison de ministre",
+        "parures de tête en jade pour suivantes de princesse",
+        "dagues d'argent aux deux phénix dignes du palais"
+      ],
+      "scene": {
+        "setup": "Convié dans la cour intérieure d'une demeure noble fermée aux étrangers, vous étalez avec respect des {a} devant le store de bambou. Un mot grossier vaut un renvoi immédiat, tandis qu'un goût sûr gagne un grand mécène.",
+        "opts": [
+          {
+            "t": "Garder les yeux baissés vers le plancher et expliquer avec calme le sens des motifs fastes",
+            "stat": "cha",
+            "ok": "Des manières impeccables et des mots raffinés ont conquis la matrone, qui a commandé tout un trousseau.",
+            "ko": "Le trac a trop baissé la voix, obligeant l'intendante derrière le store à faire répéter trois fois."
+          },
+          {
+            "t": "Adapter d'avance les choix à la sobriété ou au faste de la maison et à l'âge de la destinataire",
+            "stat": "int",
+            "ok": "Choisir des chefs-d'œuvre sobres, dignes d'une maison frugale, a valu la confiance durable de la maîtresse.",
+            "ko": "Montrer d'abord des parures voyantes a valu un reproche sur le luxe avant d'ouvrir des ballots plus sobres."
+          },
+          {
+            "t": "Laisser le marchandage de côté et confier les meilleures pièces à l'essai pour qu'on s'y attache",
+            "stat": "biz",
+            "ok": "Revenir au jour dit a rapporté le plein prix demandé, plus un généreux pourboire pour le thé.",
+            "ko": "Laissés à l'essai, les fins glands de soie ont été emmêlés par un enfant curieux et ont exigé un lissage patient."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd20",
+      "m": "scene",
+      "title": "Secourir {a} sur le col et prévenir la guilde",
+      "ladder": [
+        "un voyageur inconnu loin de chez lui",
+        "un vieillard épuisé affalé sur un col",
+        "un porteur du comté voisin serrant son insigne",
+        "un saltimbanque errant pris de fièvre",
+        "un herboriste tombé d'une pente raide",
+        "un messager de relais bloqué dans la neige",
+        "un mercier étranger dépouillé de ses sacs",
+        "un vieux marchand effondré dans une auberge",
+        "une famille épuisée fuyant des pillards côtiers",
+        "un courrier évanoui portant un pli scellé"
+      ],
+      "scene": {
+        "setup": "Au détour d'un col isolé gît {a}, à bout de forces et immobile près de l'ornière. Fidèle au serment de la guilde de ne jamais délaisser un malade ou un blessé, il faut d'abord porter secours et envoyer un avis scellé aux proches.",
+        "opts": [
+          {
+            "t": "Délayer de la farine d'urgence et des pilules fortifiantes dans l'eau, puis couvrir ses épaules glacées de son propre gilet",
+            "stat": "cra",
+            "ok": "Des premiers soins attentifs ont rendu des couleurs aux joues pâles jusqu'à ce que les paupières s'entrouvrent.",
+            "ko": "Verser l'eau trop vite a causé une quinte de toux, obligeant à le porter sur le dos jusqu'à l'auberge."
+          },
+          {
+            "t": "Lire les marques de la plaque d'identité et envoyer des circulaires par les camarades en partance",
+            "stat": "int",
+            "ok": "La famille est arrivée essoufflée de cent li de distance, s'inclinant en larmes devant la guilde.",
+            "ko": "Les caractères usés sur la plaquette de bois ont égaré le premier avis vers un mauvais chef-lieu."
+          },
+          {
+            "t": "Reporter le marché et porter le malade sur le dos trente li durant jusqu'au dispensaire et au magistrat",
+            "stat": "str",
+            "ok": "Porter à la fois ballot et malade a sauvé une vie et valu une mention officielle du magistrat.",
+            "ko": "Sauver une vie a fait manquer l'ouverture du marché et réduit la bourse de route pour l'étape suivante."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd21",
+      "m": "scene",
+      "title": "Opposer les chartes royales à {a}",
+      "ladder": [
+        "des droits de natte d'un demi-jour au marché",
+        "des sapèques abusives exigées au bac",
+        "des surtaxes d'étal gonflées par les commis",
+        "une rançon de protection exigée par des voyous",
+        "des droits d'amarrage enflés par les scribes",
+        "des pots-de-vin exigés par les gardes de porte",
+        "des péages doubles imposés par la province",
+        "un droit de passage exigé par des bandes rivales",
+        "des prélèvements levés par l'intendant d'un noble",
+        "des taxes fictives inventées par un magistrat avide"
+      ],
+      "scene": {
+        "setup": "Des hommes barrent l'entrée du marché et exigent {a} hors de tout règlement, menaçant chaque ballot. Céder ici priverait de leurs maigres gains tous les colporteurs qui suivent.",
+        "opts": [
+          {
+            "t": "Réciter mot pour mot les chartes royales et les clauses fiscales pour dénoncer l'extorsion",
+            "stat": "int",
+            "ok": "Face au sceau royal officiel, commis et brutes se sont tus et ont cédé le passage.",
+            "ko": "Des brutes illettrées ont ignoré les textes écrits jusqu'à la venue du greffier du comté."
+          },
+          {
+            "t": "Frapper le petit gong pour menacer d'une grève unie de tous les colporteurs de la place",
+            "stat": "tac",
+            "ok": "Craignant un jour de marché mort, les officiers locaux ont accouru et annulé la taxe illégale sur-le-champ.",
+            "ko": "L'impasse prolongée à la porte a rendu nerveux les petits marchands vivant au jour le jour."
+          },
+          {
+            "t": "Prendre le meneur à part pour sauver sa face en public et régler le passage contre une pièce symbolique",
+            "stat": "biz",
+            "ok": "Éviter une rixe pour quelques sapèques a préservé les meilleures heures de vente pour tous.",
+            "ko": "Céder une pièce une fois a incité les mains avides à se tendre encore au marché suivant."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd22",
+      "m": "scene",
+      "title": "Essayer {a} devant la foule pour prouver la qualité",
+      "ladder": [
+        "un briquet en silex aux vives étincelles",
+        "des ciseaux en fer tranchant net le coton",
+        "un peigne en jujubier démêlant sans effort",
+        "du savon à la cendre ôtant les taches tenaces",
+        "une pierre à aiguiser affûtant les faucilles",
+        "un baume à la cire apaisant les gerçures",
+        "des sachets de menthe chassant les souris",
+        "du papier huilé au périlla repoussant l'eau",
+        "des lanternes pliantes éclairant les sentiers",
+        "une longue-vue occidentale scrutant les crêtes"
+      ],
+      "scene": {
+        "setup": "Les bras croisés devant ces articles inconnus, les badauds attendent de voir {a} à l'épreuve. Une démonstration nette changera vite les doutes en mains tendues pleines de pièces.",
+        "opts": [
+          {
+            "t": "Manier l'objet avec adresse pour offrir une preuve spectaculaire qui arrache des soupirs à la foule",
+            "stat": "cra",
+            "ok": "Ébahis dès le premier essai, les acheteurs se sont rués en tendant leurs ligatures avant rupture.",
+            "ko": "Les mains moites ont dérapé au premier essai, refroidissant un peu l'ardeur malgré le succès du second."
+          },
+          {
+            "t": "Inviter l'ancien du village le plus sceptique à venir tester l'article de ses propres mains",
+            "stat": "cha",
+            "ok": "Quand le vieillard exigeant a hoché la tête en vantant sa merveille, la confiance a gagné toute la foule.",
+            "ko": "Un volontaire maladroit a failli lâcher la prise, exigeant un geste rapide à ses côtés pour sauver l'essai."
+          },
+          {
+            "t": "Promettre un remplacement gratuit à ce même étal au marché suivant en cas de défaut à l'usage",
+            "stat": "biz",
+            "ok": "Rassurées par la ferme garantie d'un colporteur fidèle, les mères en ont pris deux ou trois d'un coup.",
+            "ko": "Un acheteur a malmené l'outil sous garantie et l'a rapporté tordu pour une réparation gratuite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd23",
+      "m": "scene",
+      "title": "Parcourir les villages avant la foire pour récolter {a}",
+      "ladder": [
+        "des pousses d'angélique et des fougères de printemps",
+        "de la laque brute des vallées de Namwon",
+        "du fil de ramie fin filé en plein été",
+        "du ginseng frais de Geumsan de septième lune",
+        "des kakis séchés sans pépins de Cheongdo",
+        "de l'angélique et du cnidium pour les foires",
+        "des écorces de mandarine séchées de Jeju",
+        "du papier blanc de mûrier de Jeonju d'hiver",
+        "des pignons et des noix du Nouvel An de Jeongseon",
+        "des herbes médicinales sauvages de Ganggye"
+      ],
+      "scene": {
+        "setup": "Bien avant la grande foire attirant les marchands du pays, les sentiers mènent de ferme en cabane pour amasser {a} par petits lots. Sécuriser les meilleurs stocks avant les gros négociants fait la fortune du colporteur.",
+        "opts": [
+          {
+            "t": "Parcourir douze hameaux de l'aube au soir pour recueillir jusqu'aux moindres paniers paysans",
+            "stat": "spe",
+            "ok": "Glaner dans les hameaux oubliés des gros marchands a rempli une lourde hotte jusqu'au bord.",
+            "ko": "Réunir de minuscules lots en maints foyers a rendu le tri par qualité délicat au moment de classer."
+          },
+          {
+            "t": "Apporter sel et aiguilles indispensables aux fermes pour mêler troc et pièces à bas prix",
+            "stat": "biz",
+            "ok": "Épargnés d'un long trajet en ville, les fermiers reconnaissants ont sorti leur premier choix.",
+            "ko": "À court de sel et d'aiguilles trop tôt, il a fallu payer plein tarif en cuivre dans les hauts villages."
+          },
+          {
+            "t": "Tester sécheresse et arôme au doigt et au nez pour que rien ne s'abîme sur les longues routes",
+            "stat": "int",
+            "ok": "Déballés à la grande foire, leur parfum et leur teinte sans pareils ont attiré les primes des grossistes.",
+            "ko": "Mêler un lot mal séché a causé des taches de moisissure et forcé un séchage au soleil en chemin."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd24",
+      "m": "scene",
+      "title": "Transmettre en secret {a} via le réseau des colporteurs",
+      "ladder": [
+        "des croquis de raccourcis pour une garnison",
+        "des ordres de réapprovisionnement en flèches",
+        "des relevés de mouvements d'éclaireurs ennemis",
+        "des copies d'un appel aux armes de l'armée vertueuse",
+        "des codes de signaux de fumée de guerre",
+        "des positions secrètes de réserves de grain",
+        "des ballots d'herbes médicinales pour un fort assiégé",
+        "un appel à l'aide urgent du gouverneur provincial",
+        "des ordres scellés du commandant suprême",
+        "des mémoires sur l'opinion adressés à la cour"
+      ],
+      "scene": {
+        "setup": "La guerre coupant les relais officiels, la cour confie {a} à la guilde des colporteurs qui connaît chaque sentier des huit provinces. Déguisé en modeste marchand, le courrier doit déjouer les postes ennemis pour rallier les lignes alliées.",
+        "opts": [
+          {
+            "t": "Glisser les plis dans les lattes du chapeau et les semelles de paille en jouant le colporteur niais",
+            "stat": "tac",
+            "ok": "Les sentinelles n'ont fouillé que la camelote et laissé passer l'humble colporteur sain et sauf.",
+            "ko": "Croiser gauchement le regard d'un garde a coûté la saisie de la moitié du ballot avant d'être relâché."
+          },
+          {
+            "t": "Courir sans trêve sur des pistes de gibier et des cols nocturnes pour devancer le délai militaire",
+            "stat": "spe",
+            "ok": "Arriver au quartier général bien en avance a permis aux alliés de tendre une embuscade d'abord.",
+            "ko": "Dévaler des ravins rocheux de nuit a meurtri un genou, obligeant à finir appuyé sur un bâton."
+          },
+          {
+            "t": "Échanger des couplets codés avec les chefs de relais à chaque étape pour passer le pli sans arrêt",
+            "stat": "int",
+            "ok": "Les camarades postés sur des centaines de li ont agi d'un bloc, devançant les cavaliers de poste.",
+            "ko": "Un relais s'est trouvé vide parmi les réfugiés, forçant une course en solitaire sur deux étapes de plus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd25",
+      "m": "scene",
+      "title": "Forger un accord sur {a} à la grande assemblée",
+      "ladder": [
+        "les dates de marché chevauchées entre trois bourgs",
+        "le partage des zones de vente entre monts et côtes",
+        "la remise d'insignes de chapeau aux nouveaux membres",
+        "l'ouverture de marchés de secours contre la famine",
+        "la désignation d'auberges communes nord-sud",
+        "l'adoption de sceaux fendus anti-contrefaçon",
+        "la formation d'escortes armées sur les cols risqués",
+        "l'établissement de barèmes de troc équitables",
+        "la création d'un fonds pour les anciens retraités",
+        "la proclamation d'une grande charte des colporteurs"
+      ],
+      "scene": {
+        "setup": "Les délégués des provinces emplissent la salle tandis que marchands à balluchon et porteurs à hotte s'opposent sur {a}. Mener les deux camps vers un sage accord sans léser aucune branche scellera l'unité de la guilde.",
+        "opts": [
+          {
+            "t": "Invoquer la fraternité jurée entre porteurs de balluchon et de hotte sur la même route pour inspirer des concessions",
+            "stat": "cha",
+            "ok": "Cet appel sincère a apaisé les éclats de voix et rallié toutes les signatures sur la nouvelle charte.",
+            "ko": "Privilégier la fraternité aux détails précis a laissé les délégués des petits comtés mécontents."
+          },
+          {
+            "t": "Ouvrir les registres de distances, d'habitants et de ventes pour prouver l'équilibre par les chiffres",
+            "stat": "biz",
+            "ok": "Des chiffres de rotation irréfutables ont prouvé le gain des deux camps et emporté l'accord.",
+            "ko": "Les chiffres précis ont impressionné les délégués, bien que les anciens aient tiqué devant l'entorse à la coutume."
+          },
+          {
+            "t": "Proposer un essai jusqu'à l'assemblée d'automne, le fonds de guilde couvrant toute perte locale",
+            "stat": "tac",
+            "ok": "Atténuer le risque de perte a brisé l'impasse aussitôt et fait adopter la motion sans heurts.",
+            "ko": "Peaufiner les clauses de l'essai a fait crisser les pinceaux sur les statuts tard dans la nuit."
+          }
+        ]
+      }
+    }
+  ]
+}

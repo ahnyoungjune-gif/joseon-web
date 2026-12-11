@@ -1,0 +1,63 @@
+﻿
+=== function intelScopes
+=== function corpsMen
+=== intel:\{|intel:\s*\{
+=== function intelLv
+=== scope
+nation.js:57: T({id:'n_scope',n:'망원경',lane:'phys',t:2,req:['phys_1_0'],city:{order:1},d:'조선 중기 · 물리 — 렌즈 두 개로 먼 곳을 끌어당겨 본다 (정두원이 들여온 천리경). 왜구·도적이 내 고을이나 내가 머무는 고을로 다가오면 망루에서 망원경으로 정찰해 그 수와 무기를 미리 알고, 미리 대비해 고을 방어가 1.25배가 된다.'}),
+nation.js:58: T({id:'n_micro',n:'현미경',lane:'bio',t:3,req:['bio_2_0','n_scope'],city:{san:3},d:'조선 후기 · 생물 — 렌즈를 겹쳐 아주 작은 것을 크게 본다. 병의 씨앗을 들여다봐 고을 위생 +3, 역병 피해가 준다.'}),
+memo1123.js:117: const keep = new Set(); const tbl = body.querySelector(':scope > table.tbl'); if (tbl) keep.add(tbl);
+memo1123.js:118: body.querySelectorAll(':scope > .acts').forEach(a => keep.add(a));
+memo1123.js:119: const h4s = [...body.querySelectorAll(':scope > h4')];
+world.js:172: if(typeof intelScopes==='function'&&intelScopes().has('world')){const men=corpsMen('intel');const n=Math.min(WCITIES.length,Math.round(men/100*2));const L2=WCITIES.filter(wExists).sort(()=>Math.random()-0.5).slice(0,n);for(const c of L2)wcState(c.id).seen=G.y*
+=== 외국인
+nation.js:2: 희망·공포 명성 · 배고픔 · 유민·외국인 · 학교·도장 인재 · 감옥 갱생 · 질서 · 전기·송전선 · 인공위성 통신
+nation.js:62: T({id:'n_multi',n:'다문화민 교육센터',lane:'edu',t:6,req:['edu_5_0'],d:'산업화 · 교육 — 이주해 온 외국인에게 말과 법을 가르친다. 고을에 「다문화민 교육센터」를 세우면 외국인 유민이 질서를 해치지 않고 일꾼이 된다.'}),
+nation.js:67: T({id:'n_philking',n:'철인 정치',lane:'adm',t:8,req:['n_income','n_medins','n_4ins','n_equal','n_rehab'],city:{mind:15,order:5},d:'미래 · 정치 — 지혜와 덕을 갖춘 철인이 나라를 다스린다(플라톤). 희망 기술의 끝 — 연구하면 희망 명성이 100이 되고 다시 식지 않는다. 유민·외국인이 끊임없이 몰려오고 모든 고을 민심이 크게 오른다.'}),
+nation.js:116: await say(`${c.name} 다문화민 교육센터. 일본말·중국말·영어·러시아말·베트남말·프랑스말·독일말·태국말… 온갖 나라 말이 들린다. 외국인 ${fmt(Math.round(c.foreign||0))}명이 우리말과 법을 배우고 있다.`);}
+nation.js:145: /* ---------- 매달: 배고픔·유민·외국인·질서·범죄·인재·감옥·전기·위성·자연재해 ---------- */
+nation.js:167: if(p.hope>=80){const k=Math.round(R(50,300)*p.hope/80);const d=pick(own);d.foreign=(d.foreign||0)+k;d.pop+=k*POPK;G.news.push(`바다 건너 외국인 ${fmt(k)}명이 ${d.name}에 살겠다고 찾아왔다${nbld('multicul')?'':' — 「다문화민 교육센터」가 없으면 말이 안 통해 질서가 흔들린다'}`);}}
+nation.js:168: // 3) 질서: 시설·외국인·공포
+nation.js:236: openWin('나라 살림 · 희망과 공포',`<p class="sub">희망 명성 <b>${Math.round(p.hope)}</b> (구휼·생활 기술·복지) · 공포 명성 <b>${Math.round(p.fear)}</b> (적 섬멸·군사 기술·유폐). 희망이 50을 넘으면 유민이, 80을 넘으면 외국인이 몰려온다. 질서가 40 아래면 범죄, 15 아래면 폭동이 난다.</p>
+=== foreign
+game.js:455: function makeNpc(c){const job0=pick(NPC_JOBS);const sex=JOB_M.includes(job0)?'m':JOB_F.includes(job0)?'f':(Math.random()<0.6?'m':'f');const foreign=c.nation==='japan'?'jp':c.nation==='china'||c.nation==='jurchen'?'cn':'';
+game.js:456: const n=foreign==='jp'?pick(JP_SURN)+' '+pick(JP_GIV):foreign==='cn'?pick(CN_SURN)+pick(CN_GIV)+pick(CN_GIV):pick(SURN)+pick(sex==='m'?GIVEN_M:GIVEN_F);
+nation.js:8: for(const c of Object.values(G.cities)){if(c.order==null)c.order=c.owner==='player'?40:R(25,45);if(c.foreign==null)c.foreign=0;}
+nation.js:10: function cEnsure(c){if(c&&c.order==null)c.order=R(25,45);if(c&&c.foreign==null)c.foreign=0;}
+nation.js:116: await say(`${c.name} 다문화민 교육센터. 일본말·중국말·영어·러시아말·베트남말·프랑스말·독일말·태국말… 온갖 나라 말이 들린다. 외국인 ${fmt(Math.round(c.foreign||0))}명이 우리말과 법을 배우고 있다.`);}
+nation.js:167: if(p.hope>=80){const k=Math.round(R(50,300)*p.hope/80);const d=pick(own);d.foreign=(d.foreign||0)+k;d.pop+=k*POPK;G.news.push(`바다 건너 외국인 ${fmt(k)}명이 ${d.name}에 살겠다고 찾아왔다${nbld('multicul')?'':' — 「다문화민 교육센터」가 없으면 말이 안 통해 질서가 흔들린다'}`);}}
+nation.js:169: for(const c of own){let d=0;for(const[k,v]of Object.entries(BLD_ORDER))if(c.bld.includes(k))d+=v*0.08;if((c.foreign||0)>0)d+=c.bld.includes('multicul')?0.2:-Math.min(1.5,c.foreign/2000);d+=Math.min(1,p.fear/200);d+=(c.safe-50)/200;c.order=clamp(c.order+d,0,100
+nation.js:170: if(c.bld.includes('multicul')&&c.foreign>0){const k=Math.min(c.foreign,50+c.foreign*0.05);c.foreign-=k;c.biz=clamp(c.biz+k/2000,0,100);}}
+=== function nationPop|pop\(n|nationPopulation
+=== NATIONS\s*=|const NATION
+=== dipWin|function diplo|외교
+=== respect|두려|굽신|위세
+nation.js:126: if(t.id==='n_caste'){NP().fear=100;G.news.push('!시민 계급제가 시행되었다 — 모든 시민이 등급으로 매겨진다. 온 나라가 두려움에 숨을 죽인다. 공포 명성 100');}
+=== conquer|occupy|점령
+world.js:145: ${mine?`<button class="act" disabled><span>내 해외 영지</span><small>매달 조공·세금이 들어온다</small></button>`:`<button class="act" id="wc-war"${why?' disabled':''}><span>원정 점령 (편도 약 ${days}일)</span><small>${why||`내 군대 ${fmt(armyTotal())}명 · 배로 실을 수 있는 병사 ${fmt(typeof fleet
+world.js:167: await say(`${jo(c.n,'을')} 점령했다! 우리 깃발이 ${WRG[c.rg]}에 나부낀다. 매달 조공이 들어온다.`);}
+game_th.js 3440580
+game_uk.js 3245074
+game_ru.js 3225387
+game_ar.js 3115454
+game_vi.js 3020927
+game_fr.js 3007566
+game_it.js 3000418
+game_es.js 2989258
+game_de.js 2988552
+game_pl.js 2985003
+game_pt.js 2981358
+game_tr.js 2971938
+game_id.js 2970274
+game_ja.js 2945810
+game_en.js 2938580
+game_zh-TW.js 2877011
+game_zh-CN.js 2876969
+i18n1123.js 2548001
+evcard.js 993706
+navy.js 412455
+navy_before_runs.js 410637
+navy_before_rename.js 410631
+navy_before_retlang.js 407031
+cityinfo8.js 273414
+estate.js 229554

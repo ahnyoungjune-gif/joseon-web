@@ -1,0 +1,1018 @@
+{
+  "job": "phys",
+  "name": "Physiker",
+  "chapters": [
+    "Sonnenuhr-Schattenhüter",
+    "Wasseruhr-Schwimmerwart",
+    "Maß- und Gewichtsprüfer",
+    "Stimmpfeifen-Stimmer",
+    "Kreis-Wetterbeobachter",
+    "Kadett der Hofsternwarte",
+    "Heumgyeonggak-Klepsydra-Beamter",
+    "Königlicher Tonhöhendoktor",
+    "Ganuidae-Kalenderbeamter",
+    "Großmeister der Naturprinzipien"
+  ],
+  "templates": [
+    {
+      "id": "ph01",
+      "m": "scene",
+      "title": "Schattenwinkel justieren: {a}",
+      "ladder": [
+        "eine Gnomon-Tafel im Dorfschulhof",
+        "eine flache Steinsonnenuhr am Markttor",
+        "eine kleine Sonnenuhr vor der Halle Myeongnyundang",
+        "eine steinerne Wegsonnenuhr an einer Poststation-Gabelung",
+        "eine bronzene Lotsonnenuhr im Provinzhof",
+        "eine tragbare Reisesonnenuhr am Bergfestungsposten",
+        "eine öffentliche Halbkugel-Sonnenuhr an der Jongnu-Kreuzung",
+        "die genormte Halbkugel-Sonnenuhr an der Hyejeong-Brücke",
+        "das große Sonnenwende-Schattenmaß an der Hofsternwarte",
+        "die königliche Sonnen- und Sternenuhr im Heumgyeonggak-Pavillon"
+      ],
+      "scene": {
+        "setup": "Für {a} gilt: Der Schatten der Gnomonspitze verfehlt den wahren Sonnenmittag und stiftet Verwirrung bei der täglichen Zeitmessung. Entweder hat sich der Steinsockel schief gesetzt oder die Polneigung der Nadel hat sich verzogen.",
+        "opts": [
+          {
+            "t": "Morgen- und Nachmittagsschattenspitze auf einem konzentrischen Kreis verbinden, um die wahre Meridianlinie neu zu ziehen",
+            "stat": "int",
+            "ok": "Geografisch Nord und die Gnomonneigung stimmen haargenau, sodass Jahreszeitenlinien und Zeitmarken exakt übereinstimmen.",
+            "ko": "Vorbeiziehende Wolken verdecken die Sonne an einem Kreisrand, sodass der neu gezogene Meridian schief gerät."
+          },
+          {
+            "t": "Die Bodenrille mit Wasser zur Nivellierung füllen und den Sockel mit Steinkeilen sowie flüssigem Blei sichern",
+            "stat": "cra",
+            "ok": "Das Wasser liegt spiegelglatt und führt die Schattenspitze sauber entlang jedes Jahreszeitenbogens.",
+            "ko": "Beim Abkühlen des gegossenen Bleis hebt sich eine Kante leicht und verschiebt die Abendwerte um einen halben Strich."
+          },
+          {
+            "t": "Nachts Polarstern und Großen Wagen anpeilen, um geografisch Nord vor der Prüfung der Tagesskala festzulegen",
+            "stat": "tac",
+            "ok": "Nächtliche Sternpeilungen und Tagesschatten greifen so präzise ineinander, dass niemand mehr die Stunde anzweifelt.",
+            "ko": "Dichter Morgennebel zieht auf, bevor die Polarstern-Peilung beendet ist, und der Tag bricht zu früh an."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph02",
+      "m": "scene",
+      "title": "Wasseruhr-Durchfluss regeln: {a}",
+      "ladder": [
+        "ein kleines Lese-Tropfgefäß in einer Privatakademie",
+        "ein einstufiges Tempel-Wassergefäß für Morgengesänge",
+        "ein tragbares Gezeiten-Tropfgefäß an einem Hafen",
+        "ein bronzenes Wächter-Tropfgefäß auf Festungsmauern",
+        "ein zweistufiges Auffanggefäß an einem Provinz-Trommelturm",
+        "eine dreistufige Vorrats-Klepsydra für Hauptstadt-Torzeiten",
+        "ein Präzisions-Eichtropfgefäß im Dienstzimmer der Sternwarte",
+        "die Hilfs-Nachtwachen-Klepsydra im Changgyeonggung",
+        "die selbstschlagende Hauptklepsydra im Borugak des Gyeongbokgung",
+        "die königliche Himmels-Wasseruhr im Heumgyeonggak"
+      ],
+      "scene": {
+        "setup": "Für {a} gilt: Sinkt der Wasserspiegel im Inneren, lässt der Druck nach, sodass der skalierte Schwimmerstab spät nachts träge steigt. Der Pegel im Pufferbehälter muss konstant bleiben, während Mineralbelag und winterliche Zähflüssigkeit im Auslaufrohr behoben werden.",
+        "opts": [
+          {
+            "t": "Überlaufhöhe eines Ausgleichsbehälters berechnen, damit der obere Wasserdruck stets konstant bleibt",
+            "stat": "int",
+            "ok": "Der Wasserdruck bleibt zu jeder Wache felsenfest, und der Schwimmerstab steigt exakt im Gleichschritt mit dem Sonnenmittag.",
+            "ko": "Ein zu kleines Überlaufloch lässt den Druck beim schnellen Nachgießen hochschnellen und treibt den Stab vor."
+          },
+          {
+            "t": "Seidenschnur durch die schmale Jadetülle ziehen, um Schleim zu lösen, und das Gestell mit einem Kohlenbecken wärmen",
+            "stat": "cra",
+            "ok": "Selbst in frostigen Nächten bleibt die Wasserzähigkeit gleichmäßig, sodass die Morgentrommel punktgenau erklingt.",
+            "ko": "Eine lose Seidenfaser verfängt sich im engen Rohr, schwächt den Tropfenfluss und verzögert den Glockenschlag."
+          },
+          {
+            "t": "Nachtwachen auf strenge Nachfüllzeiten und Prüfschritte für den Schwimmerstab drillen",
+            "stat": "cha",
+            "ok": "Jede Wachmannschaft hält den Wasserstand fehlerfrei, sodass die Zeitsignale makellos bleiben.",
+            "ko": "Ein schläfriger Wächter kippt einen ganzen Eimer auf einmal hinein, wodurch der Schwimmer die Kugelsperre zu früh auslöst."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph03",
+      "m": "scene",
+      "title": "Magnetische Missweisung messen: {a}",
+      "ladder": [
+        "eine Schwimmnadel eines Kräutersammlers für Nebelwälder",
+        "eine Taschen-Geomantikscheibe eines Holzfällers für Kammwege",
+        "eine Acht-Trigramm-Kompassplatte eines Geomanten",
+        "ein Küsten-Getreideschiff-Kompassgerät zum Riff-Ausweichen",
+        "ein flaches Routen-Kompassbrett eines Poststraßen-Kartografen",
+        "ein tragbares Marsch-Kompassgerät eines Grenzspähers",
+        "eine Panokseon-Kriegsschiff-Kompassrose für Nachtmanöver",
+        "ein Doppelring-Seekompassgerät eines Gesandtenschiffs",
+        "eine Sechsunddreißig-Strich-Vermessungsscheibe der Hofsternwarte",
+        "das königliche Meister-Azimutgerät zur Grenzvermessung"
+      ],
+      "scene": {
+        "setup": "Was {a} betrifft, weicht magnetisch Nord leicht von der wahren Polarstern-Nordrichtung ab und lenkt ferne Peilungen vom Kurs ab. Die Magnetkraft der Nadel muss erneuert und die örtliche Missweisung direkt in den Skalenring geritzt werden.",
+        "opts": [
+          {
+            "t": "Den genauen Winkel zwischen Polarstern und Nadel messen und den Nullpunkt der Skala um diese Missweisung versetzen",
+            "stat": "int",
+            "ok": "Mit sauber korrigierter Missweisung peilen Reisende ferne Landmarken selbst durch dichten Nebel exakt an.",
+            "ko": "Unbemerkte Eisenwerkzeuge in der Nähe ziehen die Nadel weg und verleiten zum Einritzen einer falschen Abweichung."
+          },
+          {
+            "t": "Die Stahlnadel in eine Richtung über natürlichen Magnetstein streichen und an einem Seidenfaden oder auf Wasser lagern",
+            "stat": "cra",
+            "ok": "Die Lagerreibung verschwindet und der Magnetismus steigt, sodass die Nadel nach jedem Stoß sofort nach Nord-Süd schnellt.",
+            "ko": "Hin- und Herreiben am Magnetstein hebt die Ladung auf und lässt die Nadel kraftlos treiben."
+          },
+          {
+            "t": "Die Schale in zwei konzentrischen Ringen auf rechtwinkligen Zapfen lagern, damit Wellen sie nicht kippen",
+            "stat": "tac",
+            "ok": "Selbst auf rauer Dünung liegt die Kompassschale waagerecht und hält das Schiff genau auf Kurs.",
+            "ko": "Schwergängige Lagerzapfen klemmen bei Krängung des Decks und kippen die Schale, bis die Nadel am Boden schleift."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph04",
+      "m": "scene",
+      "title": "Linsen und Hohlspiegel fokussieren: {a}",
+      "ladder": [
+        "die Kristall-Lesegläser eines betagten Schulmeisters",
+        "eine bronzene Sonnenzünd-Spiegelschale eines Signalturms",
+        "ein Nampo-Kristall-Prüfglas eines Juweliers",
+        "eine Bündel-Laternenhaube für Nachtwächter",
+        "ein einrohriges Fernrohr für einen Bergfestungsturm",
+        "eine Hafenfeuer-Reflektorplatte der Marine",
+        "eine Sonnenflecken-Lochkamera in der Hofsternwarte",
+        "eine Dunkelkammer-Projektionsbox im Malereiamt",
+        "eine bronzene Sonnenfeuer-Schale für Jongmyo-Riten",
+        "ein königliches Langstrecken-Teleskop zur Palastbeobachtung"
+      ],
+      "scene": {
+        "setup": "Für {a} gilt: Eine ungleichmäßige Krümmung zerstreut das Licht, statt es scharf zu bündeln, und trübt das Bild. Die Brennkrümmung muss berechnet und die Fläche glatt poliert werden, damit gebrochene oder reflektierte Strahlen sauber zusammenlaufen.",
+        "opts": [
+          {
+            "t": "Messen, wo parallele Sonnenstrahlen zum hellsten Punkt schrumpfen, und den Krümmungsradius rückrechnen",
+            "stat": "int",
+            "ok": "Der Brennpunkt sitzt so messerscharf, dass Beifußzunder sofort raucht und feine Schrift gestochen scharf erscheint.",
+            "ko": "Das Ignorieren der äußeren sphärischen Aberration lässt die Mitte hell, während Regenbogensäume den Rand trüben."
+          },
+          {
+            "t": "Die gewölbte Fläche in konzentrischen Kreisen mit feinem Granatpulver und Hirschleder schleifen, um Mikrorillen zu tilgen",
+            "stat": "cra",
+            "ok": "Spiegelglatt poliert lenkt die Oberfläche zuvor zerstreute Strahlen in einem einzigen klaren Bündel.",
+            "ko": "Ungleichmäßiger Handdruck verschiebt das optische Zentrum und spaltet jede Form in ein Doppelbild."
+          },
+          {
+            "t": "Mit Edelsteinschleifern verhandeln, um reinen, blasenfreien Kernbergkristall ohne innere Adern zu sichern",
+            "stat": "biz",
+            "ok": "Makelloser weißer Bergkristall verdoppelt die Lichtdurchlässigkeit und macht die fertige Optik doppelt so hell.",
+            "ko": "Ein billiger Kristallblock verbirgt einen Haarriss im Inneren und bricht beim Schleifen genau an der Naht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph05",
+      "m": "scene",
+      "title": "Frequenz und Tonhöhe stimmen: {a}",
+      "ladder": [
+        "eine kleine Messing-Signalglocke für Dorfschüler",
+        "ein Paar heller Hausiererglocken für Marktgassen",
+        "eine Bambus-Stimmpfeife für Proben am Kreisschrein",
+        "eine bronzene Tempel-Klangplatte für Sutra-Gesänge",
+        "die Bundteilung einer Geomungo-Zither im Provinzsaal",
+        "eine L-förmige Klangsteinplatte aus einer Instrumentenwerkstatt",
+        "die Haupt-Hwangjong-Stimmpfeife im Musikamt",
+        "ein Zwölfton-Bronzeglockengestell für Jongmyo-Riten",
+        "ein königliches Einzel- und Reihen-Klangspiel aus Namyang-Jadestein",
+        "das höfische Stimmnormal zur Einheit von Maß und Musik"
+      ],
+      "scene": {
+        "setup": "Beim Anschlagen oder Anblasen klingt {a} etwas höher als der Grundton Hwangjong und erzeugt eine Schwebung, die den Zusammenklang stört. Rohrlänge sowie Metall- oder Steinstärke müssen abgetragen werden, bis die Schwingungsraten übereinstimmen.",
+        "opts": [
+          {
+            "t": "Exakte Längen- und Dickenverhältnisse über die Drittel-Zu-und-Abnahme-Methode sowie Hirsekorngröße berechnen",
+            "stat": "int",
+            "ok": "Zusammen angeschlagen verlieren beide Töne jede Schwebung und erklingen in reiner Resonanz.",
+            "ko": "Wird die Luftwärme übersehen, steigt die Tonhöhe der Pfeife im beheizten Saal nach oben."
+          },
+          {
+            "t": "Die Fläche statt mit dem Meißel papierdünn mit Wetzsteinpulver abreiben, um den Ton schrittweise zu senken",
+            "stat": "cra",
+            "ok": "Genau beim Zielton ohne Überschliff anzuhalten bewahrt einen tiefen, lang anhaltenden Nachklang.",
+            "ko": "Ein ungeduldiger Meißelhieb trägt zu viel Material ab und senkt den Ton unrettbar."
+          },
+          {
+            "t": "Erfahrene Hofmusiker und an Seide hängende Resonanzperlen einsetzen, um die Tonhöhe mit Ohr und Auge zu prüfen",
+            "stat": "cha",
+            "ok": "Zu sehen, wie die Perle nur beim exakten Ton erzittert, entlockt selbst den strengsten Hofmusikern ein Nicken.",
+            "ko": "Straßenlärm dringt in den Prüfhof ein und überdeckt eine feine Reibung in den Obertönen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph06",
+      "m": "scene",
+      "title": "Regenmesser und Skalen eichen: {a}",
+      "ladder": [
+        "ein tönernes Regenauffanggefäß auf einem Bauernhof",
+        "ein hölzernes Regenmessgefäß einer Gemeinde zur Stauprüfung",
+        "ein kleines eisernes Regenmaß im Hof eines Bezirksrichters",
+        "eine Flutwarn-Regenröhre am Bachufer einer Poststation",
+        "ein genormtes kupfernes Regenmaß für Kreis-Erntesteuern",
+        "ein schweres Sturmmessgefäß auf Steinsockel im Marinestützpunkt",
+        "ein genormtes bronzenes Provinz-Regenmaß für Hofberichte",
+        "eine mit Supyogyo verbundene Hochwasser-Messstation für Hanseong",
+        "das Haupt-Geumyeong-Regenmaß an der Hofsternwarte",
+        "das königliche Prüf-Regenmaß vor der Halle des Kronprinzen"
+      ],
+      "scene": {
+        "setup": "Für {a} gilt: Abweichende Rand- und Innendurchmesser oder von Sockelsteinen abprallende Tropfen verfälschen die Messwerte zwischen den Kreisen. Die Innenform muss echten Zylinderprinzipien folgen und jeder Jucheok-Maßstab muss exakt passen.",
+        "opts": [
+          {
+            "t": "Mathematisch belegen, dass Randfläche und Innenquerschnitt gleich sein müssen, damit die Tiefe unabhängig von der Breite stimmt",
+            "stat": "int",
+            "ok": "Unterschiedlich breite Gefäße messen bei demselben Sturm exakt dieselbe Tiefe in Chi und Pun und setzen einen Reichsstandard.",
+            "ko": "Ein leicht verjüngter Boden bleibt unkorrigiert und übertreibt die Tiefenwerte bei leichtem Nieselregen."
+          },
+          {
+            "t": "Den Steinsockel über Spritzwasserhöhe anheben und lackierte Markierungen in abgelagerte Bambusmaßstäbe gravieren",
+            "stat": "cra",
+            "ok": "Selbst bei Wolkenbrüchen erreicht kein Schlammspritzer den Rand, und der lackierte Maßstab quillt bei Nässe nicht auf.",
+            "ko": "Eine zu dünne Lackschicht lässt das Holz beim Messen aufquellen und dehnt die Skalenstriche."
+          },
+          {
+            "t": "Den Sockel in die offene Hofmitte verlegen, fern von Dachtraufen und vom Wind gepeitschten Ästen",
+            "stat": "tac",
+            "ok": "Egal aus welcher Richtung Böen wehen, im Inneren sammelt sich störungsfrei nur reiner Regen von oben.",
+            "ko": "Zu nah an einer hohen Mauer aufgestellt, bleiben Böen hängen und füllen nur die halbe wahre Tiefe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph07",
+      "m": "scene",
+      "title": "Auftrieb und Tiefgangsmarken für {a} berechnen",
+      "ladder": [
+        "ein kleines Fährboot mit Marktgepäck",
+        "einen Flachboden-Flusskahn voller Brennholz",
+        "eine Prielschute mit Säcken voller Meersalz",
+        "einen robusten Mapo-Flussfrachter mit behauenen Steinen",
+        "ein flachbodiges Steuerkorn-Küstenschiff im Westmeer",
+        "ein hochseetaugliches Tamna-Tributschiff in hoher Dünung",
+        "ein Panokseon-Hauptkriegsschiff mit Schiffsgeschützen und Vorräten",
+        "ein schwer gepanzertes Schildschiff in den Ganghwa-Stromschnellen",
+        "einen Spezialkahn für Druckstöcke und Tempelglocken",
+        "die königliche Pontonflottille unter der Flussbrücke des Königs"
+      ],
+      "scene": {
+        "setup": "Für {a} musst du am Rumpf verdrängtes Wasser gegen den Tiefgang abwägen, um eine sichere Ladelinie aufzumalen. Im Süßwasser voll beladene Schiffe oder solche, die aus salziger See in Flussmündungen einlaufen, tauchen anders tief ein und drohen aufzulaufen.",
+        "opts": [
+          {
+            "t": "Berechne den Dichteunterschied zwischen Fluss- und Meerwasser samt Unterwasservolumen des Rumpfes, um zwei Ladelinien aufzumalen",
+            "stat": "int",
+            "ok": "Beim Wechsel von salziger See in die Flussmündung passiert das Kornschiff jede Sandbank und legt sicher an.",
+            "ko": "Wer das tiefere Einsinken im Süßwasser vergisst, lässt den voll beladenen Rumpf auf einer Untiefe schrammen."
+          },
+          {
+            "t": "Schnitze ein maßstabsgetreues Holzrumpf-Modell und belade es im Wasserbottich mit Messinggewichten, um die Aufrichtstabilität zu prüfen",
+            "stat": "cra",
+            "ok": "Die Tests liefern einen genauen Stauplan, der schwere Fracht tief am Kiel hält, damit Wellen das Schiff nicht kentern.",
+            "ko": "Unversiegeltes Modellholz saugt sich voll Wasser und verfälscht die Verdrängung unter den wahren Auftrieb."
+          },
+          {
+            "t": "Führe gierigen Bootseignern und Steuerleuten live ein sinkendes Modell vor, um die Ladelinientreue durchzusetzen",
+            "stat": "cha",
+            "ok": "Zu sehen, wie das überladene Modell im Nu kentert, überzeugt jeden Schiffer, die aufgemalte Tiefgangsmarke zu achten.",
+            "ko": "Bloße mündliche Warnungen halten die Mannschaften nicht davon ab, nachts heimlich Zusatzfracht an Bord zu schmuggeln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph08",
+      "m": "scene",
+      "title": "Hebeldrehpunkte und Flaschenzüge für {a} entwerfen",
+      "ladder": [
+        "einen Ziehbrunnen mit Gegengewicht für tiefe Wassereimer",
+        "ein Holzhebelgestell zum Anheben schwerer Mühlsteine",
+        "eine einsträngige Kaipulle zum Löschen von Salzsäcken",
+        "eine eiserne Brechstangenwinde für gespaltenen Bruchgranit",
+        "eine mehrstufige Winde zum Aufhängen einer großen Tempelglocke",
+        "einen Zweischeiben-Hebezug für Bronzekanonen auf der Brustwehr",
+        "eine Spillwinde, die einen gestrandeten Rumpf aus dem Watt zieht",
+        "einen Mehrblock-Flaschenzug für schwere Pontonbrücken-Anker",
+        "einen Vierscheiben-Hebezug zum Setzen gewaltiger Palast-Sockelsteine",
+        "den Präzisionskran, der einen Königsgrab-Seelenstein waagerecht hebt"
+      ],
+      "scene": {
+        "setup": "Die Takelung für {a} muss einer kleinen Mannschaft ermöglichen, enorme Lasten ohne Schwanken zu heben. Wer das Hebelverhältnis oder die Zahl der losen Rollen falsch berechnet, bündelt die Zugkraft auf einen Strang und reißt Taue oder bricht Spieren.",
+        "opts": [
+          {
+            "t": "Berechne Hebelarmverhältnisse und tragende Seilstränge über lose Rollen, damit die Zuglast pro Seil sicher bleibt",
+            "stat": "int",
+            "ok": "Wenige Männer am Spill heben eine felsbrockengroße Last so sanft wie eine Feder empor.",
+            "ko": "Wer übersieht, wie Flaschenzüge den Seileinzug vervielfachen, lässt die Seiltrommel auf halber Strecke überlaufen."
+          },
+          {
+            "t": "Setze mit Schmalz gefettete Birkenholz-Lagerbuchsen in die Rollenachsen ein, um Reibung zu mindern, und montiere eine Rücklaufsperre",
+            "stat": "cra",
+            "ok": "Die Rollen drehen lautlos, und die eiserne Sperrklinke greift fest zu, sobald die Hände die Stangen loslassen.",
+            "ko": "Raue Rollenrillen scheuern das Hanfseil auf, erzeugen ausgefranste Fasern und bedrohliche Reibungshitze."
+          },
+          {
+            "t": "Vereinheitliche Zugrufe und Flaggensignale zum Anhalten, damit linke und rechte Züge haargenau gleichzeitig steigen",
+            "stat": "tac",
+            "ok": "Beide Seiten steigen völlig waagerecht auf und setzen sich ohne einen einzigen Kratzer am Stein auf das Lager.",
+            "ko": "Die Backbord-Mannschaft zieht zu früh, verschiebt den Schwerpunkt seitwärts und lässt den Stützbock erzittern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph09",
+      "m": "scene",
+      "title": "Einen atmosphärischen Saugheber für {a} verlegen",
+      "ladder": [
+        "einen Brauerei-Heber für klaren Reiswein über dem Bodensatz",
+        "ein Färbereirohr für heißes Indigo ohne Kippen der Bottiche",
+        "ein Deich-Bambusrohr zur Bewässerung unterer Reisfelder",
+        "eine Gruben-Entwässerungsleitung über eine Stollenschwelle",
+        "einen Bambus-Reinigungssiphon für eine Festungs-Felszisterne",
+        "einen Bilgenheber, der Meerwasser über das Schanzkleid ablässt",
+        "einen dichten Ablauf für Schmelzwasser aus einem Eishaus",
+        "ein gebogenes Kupferrohr für klare Sojasauce zwischen Amtskrügen",
+        "eine verborgene Hügelleitung für die Palastgarten-Teichpegel",
+        "eine antriebslose Umlaufleitung für den Miniatur-Wasserfall im Heumgyeonggak"
+      ],
+      "scene": {
+        "setup": "Um {a} einzurichten, musst du ein gebogenes Bambus- oder Kupferrohr vollständig mit Flüssigkeit vorfüllen, sodass Gefälle und Luftdruck den Fluss über die Kuppe treiben. Schon ein nadelkleines Luftleck oder ein zu hoher Scheitel lässt die Säule sofort abreißen.",
+        "opts": [
+          {
+            "t": "Berechne die maximale atmosphärische Saughöhe und das Auslaufgefälle, um den Heber-Scheitel sicher niedrig zu halten",
+            "stat": "int",
+            "ok": "Sobald der Auslaufstopfen gezogen ist, schießt die Flüssigkeit von selbst in stetigem Strahl über die Kuppe.",
+            "ko": "Liegt die Auslaufspitze höher als der Zulaufspiegel, rauscht das Füllwasser rückwärts zurück in den Bottich."
+          },
+          {
+            "t": "Bohre Bambusknoten innen glatt aus und umwickle jede Fuge mit geleimtem Rindsleder samt Kolophonium und Bienenwachs",
+            "stat": "cra",
+            "ok": "Keine einzige Luftblase dringt ein, sodass der Heber sauber bis zum letzten Tropfen durchläuft.",
+            "ko": "Ein Haarriss in der Fuge saugt Luft in eine obere Tasche und trennt die Flüssigkeitssäule glatt entzwei."
+          },
+          {
+            "t": "Stimme die Teams an beiden Enden des weiten Rohrs ab, damit sie die Stopfen auf Signal zugleich verschließen und ziehen",
+            "stat": "spe",
+            "ok": "Exaktes Stopfen-Timing verhindert jedes Verschütten und erzeugt sofort einen kräftigen atmosphärischen Zug.",
+            "ko": "Das untere Team zieht seinen Stopfen einen Takt zu früh, vergießt das Füllwasser und schluckt nur Luft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph10",
+      "m": "scene",
+      "title": "Waagebalken und Normgewichte bei {a} eichen",
+      "ladder": [
+        "Kornmaßen und Schnellwaagen eines Marktreisladens",
+        "einer kleinen Apothekerwaage für Don und Pun",
+        "einer Bambus-Schnellwaage für Baumwollgarn beim Tuchhändler",
+        "einer Feinwaage zur Silberbarren-Reinheitsprüfung",
+        "geeichten Prüfgewichten der Marktaufsichtsbeamten",
+        "schweren Gusseisen-Laufgewichten im Steuerkorn-Speicher",
+        "Münzamts-Kontrollwaagen für die Masse von Sangpyeong-Münzen",
+        "Präzisionswaagen ohne Abweichung im Waffenarsenal",
+        "Messingmaßstäben und Amtsgewichtskästen des Steueramts",
+        "den vor dem Thron verwahrten Maß- und Gewichtsnormen"
+      ],
+      "scene": {
+        "setup": "Abgenutzte Kerben und veränderte Gewichte bei {a} lösen ständigen Streit in Handel und Mischung aus. Mithilfe von Wasser- oder Hirsevolumen der Hwangjong-Stimmröhre müssen Aufhängeschnüre und Hebelmomente streng geprüft werden.",
+        "opts": [
+          {
+            "t": "Vertausche Ware und Gewichte zwischen linker und rechter Schale bei der Doppelwägung, um Armlängenfehler aufzuheben",
+            "stat": "int",
+            "ok": "Selbst winzige Balken-Asymmetrien treten zutage und sichern wahre Referenzgewichte ohne ein Pun Abweichung.",
+            "ko": "Wer Schnursteifheit und Luftauftrieb außer Acht lässt, behält winzige Fehler an den feinsten Pun-Marken."
+          },
+          {
+            "t": "Feile Messinggewichte exakt auf Maß herunter und präge gegen Manipulation tiefe Prüfsiegel in ihre Flanken",
+            "stat": "cra",
+            "ok": "Fälschungssichere Normgewichte bringen jeden Streit auf dem Prüfboden des Speichers sofort zum Verstummen.",
+            "ko": "Ein zu harter Stempelschlag sprengt eine Messingecke ab und erzwingt eine neue Eichung."
+          },
+          {
+            "t": "Führe vor misstrauischen Händlern eine öffentliche Prüfung mit Normwasser-Gefäßmasse durch, um Vertrauen zu gewinnen",
+            "stat": "cha",
+            "ok": "Als sie den klaren Beweis mit eigenen Augen sehen, übernehmen Händler wie Bürger die neuen Waagen bereitwillig.",
+            "ko": "Laute Händlerproteste lassen die Vorführung in Geschrei untergehen, ehe sich Autorität durchsetzt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph11",
+      "m": "scene",
+      "title": "Isochrone Pendelschwingungen bei {a} testen",
+      "ladder": [
+        "einem Seidenfaden-Bleilot für den Studientakt an einer Akademie",
+        "einem kurzen Perlenpendel zur Pulsmessung bei Patienten",
+        "einem verstellbaren Tempopendel für Hofmusiker",
+        "einem Messing-Pendelrahmen für Wellenintervalle am Hafen",
+        "einem Signalpendel für Kanonensalven auf Festungsmauern",
+        "einem Langschnur-Pendel zur Schätzung der Schachttiefe",
+        "einem Kurztakt-Pendel für Meteorspuren am Observatorium",
+        "einem Referenzpendel für den Durchfluss der Borugak-Wasseruhr",
+        "einem Präzisionspendel für Sternmeridiandurchgänge am Ganuidae",
+        "dem Haupt-Hemmungspendel in der mechanischen Uhr des Heumgyeonggak"
+      ],
+      "scene": {
+        "setup": "Mit {a} zählen Beobachter kurze, gleichmäßige Takte ohne Wasseruhr, doch Luftwiderstand und Schnurdehnung lassen die Periode abdriften. Du musst beweisen und verfeinern, wie Schnurlänge statt Gewichtsmasse jede Schwingung bestimmt.",
+        "opts": [
+          {
+            "t": "Halte die Schwingungsweite klein und passe die wirksame Schnurlänge bis zum Schwerpunkt im Quadratverhältnis an",
+            "stat": "int",
+            "ok": "Kleine Bögen erschließen echte Isochronie und halten den Takt über hundert Schwingungen identisch.",
+            "ko": "Ein zu weiter Anfangsbogen lässt den Takt merklich schneller werden, sobald der Ausschlag abklingt."
+          },
+          {
+            "t": "Ersetze die dehnbare Schnur durch feinen Messingdraht und ein flaches Bleilot in Go-Stein-Form, das sauber durch die Luft schneidet",
+            "stat": "cra",
+            "ok": "Geringerer Luftwiderstand lässt schon ein leichtes Antippen stetige, unermüdliche Takte halten.",
+            "ko": "Ein außermittiger Aufhängungsknoten verdreht jede Schwingung in eine taumelnde Ellipse."
+          },
+          {
+            "t": "Schließe den Rahmen in einen klaren Glas- oder Ölpapier-Windschutzkasten ein, um Außenmessungen abzuschirmen",
+            "stat": "tac",
+            "ok": "Nachtbrisen auf der offenen Plattform stören das Lot nicht mehr und zählen exakte Takte zwischen Sterndurchgängen.",
+            "ko": "Ein Luftzug durch eine Kastenfuge stößt das Lot gegen die Seitenwand und verdirbt die Zählung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph12",
+      "m": "scene",
+      "title": "Polachsen bei {a} ausrichten",
+      "ladder": [
+        "einer hölzernen Lehr-Armillarsphäre einer Kreisschule",
+        "einer tragbaren Bronze-Planisphäre für Jahreszeit-Unterricht",
+        "einem kompakten Sternhöhen-Quadranten eines Kapitäns",
+        "einem mittelgroßen Vier-Richtungs-Peilring im Provinzamt",
+        "einem Drei-Ring-Übungsgestell für Observatoriums-Kadetten",
+        "einem Präzisions-Sternplatteninstrument für daoistische Altarpeilungen",
+        "der kompakten Tag-Nacht-Äquatorialmontierung im Changgyeonggung",
+        "dem großen Himmelskoordinaten-Gerät auf der Gyeongbokgung-Plattform",
+        "dem wassergetriebenen Himmelsglobus im Heumgyeonggak",
+        "der königlichen Ekliptik-Armillarsphäre für Hofkalender-Prüfungen"
+      ],
+      "scene": {
+        "setup": "Drehen sich die verschachtelten Ringe bei {a}, verfehlt ihre Mittelachse die wahre Polhöhe von Hanyang, sodass anvisierte Sterne aus dem Peilrohr wandern. Horizontwaage, Meridianausrichtung und Äquatorneigung müssen exakt auf den Himmelspol einrasten.",
+        "opts": [
+          {
+            "t": "Mittle obere und untere Meridiandurchgänge von Zirkumpolarsternen bei korrigierter atmosphärischer Refraktion",
+            "stat": "int",
+            "ok": "Die Achse deckt sich so genau mit dem Himmelspol, dass bloßes Drehen der Rektaszension einen Stern mittig hält.",
+            "ko": "Wer vergisst, dass Polaris leicht abseits des wahren Pols kreist, lässt die Achse einen kleinen Versatzkreis ziehen."
+          },
+          {
+            "t": "Verstärke die Lager mit Stahlkernen gegen Ringdurchhang und unterteile die Gradmarken am Rand gleichmäßig neu",
+            "stat": "cra",
+            "ok": "Schwere Bronzeringe gleiten sanft auf einen Fingerdruck und weisen auf exakte Himmelsgrade.",
+            "ko": "Zu wenig geschmierte Lager klemmen beim Feinnachführen, sodass der Ring ruckartig am Zielstern vorbeischießt."
+          },
+          {
+            "t": "Hieve schwere Bronzegussringe ohne Dellen über Seile und Planken auf den steinernen Observatoriumsturm",
+            "stat": "str",
+            "ok": "Jeder wuchtige Bronzering steigt unverbogen empor und gleitet sauber in seine steinerne Zapfenfassung.",
+            "ko": "Ermüdung mitten im Hub stößt einen Ringrand gegen die Steinbrüstung und erzwingt ein Nachrichten der Rundung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph13",
+      "m": "scene",
+      "title": "Wurfparabeln und Erhöhungswinkel für {a} berechnen",
+      "ladder": [
+        "ferne Bambusbogen-Ziele auf einem Gelehrten-Schießplatz",
+        "bergauf gerichtete Luntenschloss-Salven am Musketier-Übungshang",
+        "abwärts gezielte Kurzpfeilschüsse von einer Bergfestungsmauer",
+        "Schmalpfeil-Feuer von einem rollenden Panokseon-Deck",
+        "Eisenkugel-Treffer der Hyeonja-Kanone auf ein Grenztor",
+        "mehrfache Singijeon-Raketensalven an einer Leuchtfeuer-Schanze",
+        "Cheonja-Großpfeil-Reichweitentests im Artillerieamt",
+        "über Bergkämme geschleuderte Donnerkeilgranaten zur Festungsverteidigung",
+        "weitreichende Hongipo-Kanonenkugeln zur Blockade einer Meerenge",
+        "gemeinsame königliche Artillerie-Schießtafeln im Waffenamt"
+      ],
+      "scene": {
+        "setup": "Um die Treffsicherheit für {a} zu verbessern, braucht es Schießtafeln, die Rohrerhöhung, Flugweite und Einschlagpunkt verknüpfen. Selbst bei gleicher Pulverladung oder Zugkraft verschieben Anhöhen und Gegenwind den Treffpunkt stark.",
+        "opts": [
+          {
+            "t": "Erstelle gemessene Schießtafeln mit Maximalreichweite bei halbem rechtem Winkel samt Höhenkorrekturen",
+            "stat": "int",
+            "ok": "Winkel-Entfernungstabellen lenken schon die erste Salve genau ins Zielzentrum.",
+            "ko": "Lineare Hochrechnung ignoriert den starken Luftwiderstand am Ende, sodass Schüsse zu kurz im Staub landen."
+          },
+          {
+            "t": "Fertige einen Bronze-Quadranten mit Senklot für das Rohr an, um den Winkel sofort abzulesen",
+            "stat": "cra",
+            "ok": "Selbst bei stockdunkler Nacht ertasten Kanoniere die Lotschnur an den Kerben und stellen den Winkel exakt ein.",
+            "ko": "Der Rückstoß lockert die Haltestifte des Quadranten und verstellt die Nullmarke ab dem zweiten Schuss."
+          },
+          {
+            "t": "Stufe Seitenwind nach dem Wimpelwinkel ein und übe mit den Mannschaften sofortige Seitenkorrekturen",
+            "stat": "tac",
+            "ok": "Selbst bei steifen Küstenböen greifen die Windkorrekturen und lassen die Trefferquote hochschnellen.",
+            "ko": "Wirbelnde Schluchtböen drehen im Flug um und tragen die Geschosse in den Seitenhang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph14",
+      "m": "scene",
+      "title": "Eishaus-Dämmung und Schmelzwasserabfluss in {a} verbessern",
+      "ladder": [
+        "einer kleinen strohgedeckten Hof-Eisgrube eines Edelmanns für Sommerpunsch",
+        "einem mit Spreu gedeckten Fischhändler-Eiskeller nahe dem Markt",
+        "einer nordseitigen Steineiskammer für Sommerzeremonien des Kreises",
+        "einer kleinen Hofklinik-Kühlkammer zur Lagerung von Fieberkräutern",
+        "einem tiefen unterirdischen Poststations-Eisgewölbe für Gesandte",
+        "einem windbelüfteten Küsten-Kühlraum für Fischrationen der Flotte",
+        "einem entwässerten Steineisgewölbe für Staatsbankett-Eis bei Yebinsi",
+        "dem großen Östlichen Eishaus für Flusseis aus Dumopo",
+        "dem großen Westlichen Eishaus zur Versorgung der Hofbeamten",
+        "der makellosen königlichen Eiskammer für die Jongmyo-Opfergaben"
+      ],
+      "scene": {
+        "setup": "Die in {a} gestapelten Winter-Eisblöcke schmelzen schon vor dem Hochsommer viel zu schnell. Warmluftabzüge, ein Bodengefälle zum Ableiten des Schmelzwassers von den Blöcken und stehende Spreu-Luftschichten müssen physikalisch neu ausgelegt werden.",
+        "opts": [
+          {
+            "t": "Brich im Deckengewölbe Abzüge für steigende Warmluft durch und neige den Boden zu einer Mittelrinne vom Eis weg",
+            "stat": "int",
+            "ok": "Warme Luft entweicht nach oben, schwere Kälte sammelt sich unten und hält die Eiskanten selbst in der Hundstagshitze messerscharf.",
+            "ko": "Zu knappe Regenkappen auf den Deckenabzügen lassen Sommerschauer eindringen und die oberste Lage einbrechen."
+          },
+          {
+            "t": "Stopfe trockene Reisspelzen und Stroh fest um jeden Block, um geschichtete Ruheluftpolster einzuschließen",
+            "stat": "cra",
+            "ok": "Stehende Luftpolster sperren die Bodenwärme aus, verhindern ein Zusammenfrieren und halbieren den Schmelzverlust.",
+            "ko": "Feuchtes, halbtrockenes Stroh leitet Wärme nach innen, fault und beschleunigt das Schmelzen."
+          },
+          {
+            "t": "Brich nur blasenfreies Morgeneis aus der Flussmitte und beschränke streng jedes Türöffnen",
+            "stat": "tac",
+            "ok": "Dichte, glasklare Blöcke und strenge Türdisziplin bewahren bis in den Frühherbst reiche Eisvorräte.",
+            "ko": "Die am Mittag offen gelassene Kammertür lässt heiße Böen herein und verdirbt beste Eisblöcke."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph15",
+      "m": "scene",
+      "title": "Akustische Resonanz und Echos bei {a} steuern",
+      "ladder": [
+        "einer hölzernen Schallwand hinter dem Lehrpult einer Akademie",
+        "einem Stellschirm als Schallblende hinter der Matte einer Markttruppe",
+        "einer Resonanzgrube unter dem Glockenpavillon eines Tempels",
+        "Unterboden-Schallkammern für Ritualgesänge am Kreisschrein",
+        "Trennblenden für klare Anhörungen des Magistrats in einer Halle",
+        "vergrabenen Horchkrügen gegen Mineure entlang der Festungsmauern",
+        "Kassettendeckenfeldern für den Ensemble-Nachhall im Jangagwon",
+        "grob behauenen Hofplatten zur Klangstreuung beim Jongmyo-Ritual",
+        "Kreuzgängen zur Schallprojektion königlicher Erlasse über den Geunjeongjeon-Hof",
+        "einer präzisen Sprachbündelungsvertäfelung im königlichen Hörsaal"
+      ],
+      "scene": {
+        "setup": "Bei {a} verschwimmen gesprochene Worte durch überlagernden Nachhall zu einem Dröhnen oder verfliegen dünn, ehe sie die Zuhörer erreichen. Wellenreflexion an harten Flächen und Hohlraumresonanz leerer Krüge müssen aufeinander abgestimmt werden.",
+        "opts": [
+          {
+            "t": "Miss Reflexionswinkel und Laufzeiten, hänge hinten Schilfmatten auf und richte Decken- sowie Bodenreflektoren aus",
+            "stat": "int",
+            "ok": "Dumpfe Echos schwinden, und selbst eine ruhige Stimme trägt klar und kraftvoll bis zum hinteren Tor.",
+            "ko": "Eine konkave Wand bündelt Schallwellen auf einen einzigen Platz, sodass dort allein die Ohren schmerzen."
+          },
+          {
+            "t": "Vergrabe leere Tonkrüge mit unterschiedlichen Öffnungen unter Böden oder Wänden, um Bässe zu heben und Hall zu schlucken",
+            "stat": "cra",
+            "ok": "Tiefe Glocken- und Saitentöne rollen sanft durch den Boden und bewegen jedem Zuhörer die Brust.",
+            "ko": "Sickerndes Grundwasser füllt die vergrabenen Krüge, verkleinert den Hohlraum und lässt nur ein dumpfes Pochen übrig."
+          },
+          {
+            "t": "Senke fellbespannte Horchkrüge im Wallfuß ein und stelle scharfhörige Posten zur Ortung von Grabungen ab",
+            "stat": "tac",
+            "ok": "Leise nächtliche Spitzhacken-Stöße verraten die genaue Tunnelrichtung und vereiteln den Durchbruch.",
+            "ko": "Schritte eigener Patrouillen lassen dieselbe Krugmembran beben und lösen einen Fehlalarm um Mitternacht aus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph16",
+      "m": "scene",
+      "title": "Ondol-Wärmeleitung und Kaminzug in {a} ausgleichen",
+      "ladder": [
+        "einer kleinen Lehmstube mit Einzelzug in einer Brandrodungshütte",
+        "einem Dorfschul-Schlafsaal mit ungleichmäßiger Bodenwärme",
+        "einem von Rauchstau geplagten Gasthaus-Seitentrakt an der Straße",
+        "einer Tempel-Meditationshalle mit fächerförmigen Winterzügen",
+        "einem Empfangszimmer mit Doppelzug neben der Herrenhaus-Veranda",
+        "einem Provinzarchiv-Trockenraum für schonende Papiererwärmung",
+        "einer Nordgarnison-Kaserne mit doppelten Aschegruben",
+        "den Ost- und West-Gelehrtenschlafsälen in Sungkyunkwan",
+        "den rauchfreien Schlafgemachzügen der Königin im Daejojeon von Changdeokgung",
+        "den gleichmäßig beheizten Königsgemächern im Gangnyeongjeon"
+      ],
+      "scene": {
+        "setup": "Entzündet man die Feuerung in {a}, schlägt beißender Rauch aus der Öffnung zurück oder der vordere Boden verkohlt, während das Ende eisig bleibt. Heißgasauftrieb, Kamin-Druckgefälle und die Abstufung der Plattenstärke müssen neu geplant werden.",
+        "opts": [
+          {
+            "t": "Lege dicke Wärmespeicherplatten nahe der Feuerung und dünnere Steine über steigenden Zügen zur Rückwand",
+            "stat": "int",
+            "ok": "Schon ein bescheidenes Bündel Feuerholz wärmt alle vier Ecken gleichmäßig und hält die Wärme bis zum Morgengrauen.",
+            "ko": "Ein zu steiler Zug treibt die Flammen rasch ans Ende und lässt den vorderen Boden kühl zurück."
+          },
+          {
+            "t": "Führe den Schornstein über den Dachfirst gegen Fallwinde und grabe am Zugende eine tiefe Kaltluftsenke",
+            "stat": "cra",
+            "ok": "Selbst bei Regen und Böen zieht die Feuerung die Flammen gierig ein, ohne ein Wölkchen Rauch zu verlieren.",
+            "ko": "Trocknender Lehmmörtel reißt zwischen den Platten und lässt beißenden Rauch durch das Ölpapier dringen."
+          },
+          {
+            "t": "Verbrenne zuerst eine Handvoll trockenes Stroh am Kaminfuß, um vor dem Nachlegen den kalten Luftpfropf auszutreiben",
+            "stat": "tac",
+            "ok": "Selbst ein kalter, leerer Raum baut sofort Aufwind ohne Rückstau auf und fängt sauber Feuer.",
+            "ko": "Feuchte Scheite direkt in einem kalten, klammen Kamin hüllen den ganzen Hof in Qualm."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph17",
+      "m": "scene",
+      "title": "Sonnen- und Mondfinsterniszeiten für {a} berechnen",
+      "ladder": [
+        "eine Vollmond-Finsternistafel zur Beruhigung besorgter Dorfältester",
+        "eine Zeichentafel zur partiellen Mondfinsternis für Kreisgelehrte",
+        "eine Syzygien-Gezeitentabelle für Hafenlotsen",
+        "ein Provinz-Bereitschaftsprotokoll für den ersten Sonnenfinsternis-Kontakt",
+        "ein Prüfbogen früherer Finsternisse für Sternwarten-Novizen",
+        "eine Hanyang-Meridian-Abweichungstafel zum Abgleich mit Pekinger Almanachen",
+        "einen Vorhersagebericht des Ritenministeriums zu Finsternistiefe und Austrittsrichtung",
+        "eine Chiljeongsan-Vergleichstabelle der inneren und äußeren Tafeln",
+        "einen Eilbericht des Königlichen Sekretariats zum Totalitätszeitpunkt",
+        "den fehlerfreien königlichen Finsternis-Almanach für das Rettungsritual"
+      ],
+      "scene": {
+        "setup": "Für {a} müssen die genauen Schnittpunkte von Ekliptik und Mondknoten samt Hanyangs Breite und Länge für Kontaktzeit und Größe berechnet werden. Schon ein einziger Strich Abweichung stört die Hofriten und bringt allen Astronomen Tadel ein.",
+        "opts": [
+          {
+            "t": "Prüfe Mondgeschwindigkeiten zwischen Perigäum und Apogäum sowie die Hanyang-Meridianverschiebung mit Rechenstäbchen gegen",
+            "stat": "int",
+            "ok": "Genau zur berechneten Marke und Richtung verdunkelt sich der Sonnenrand und versetzt die Hofminister in Staunen.",
+            "ko": "Ein Vorzeichenfehler beim Längenversatz Peking-Hanyang verschiebt den ersten Kontakt von der Marke weg."
+          },
+          {
+            "t": "Stelle ein geschwärztes Tuschbecken und einen Rauchkristall-Rahmen auf, um die Finsterniszolle blendfrei zu messen",
+            "stat": "cra",
+            "ok": "Ohne die Augen zu belasten, protokollieren Beobachter Tiefe und Austritt im Tuschespiegel auf den Strich genau.",
+            "ko": "Eine Brise kräuselt das Tuschbecken genau beim ersten Kontakt und verwischt den ersten Biss am Rand."
+          },
+          {
+            "t": "Verteile Hilfsbeobachter auf vier Gipfeln rund um die Hauptstadt, um selbst durch Wolkenlücken Messdaten zu sichern",
+            "stat": "tac",
+            "ok": "Wolken verhüllen den Haupthof, doch der Namsan-Posten erfasst den ersten Kontakt durch eine Lücke und rettet die Messung.",
+            "ko": "Vertauschte Signalflaggen zwischen den Hügelposten verhindern das Zusammenführen der Zeitprotokolle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph18",
+      "m": "scene",
+      "title": "Zahnrad-Untersetzung an {a} abstimmen",
+      "ladder": [
+        "einem einrädrigen Furchenmessstab",
+        "einem Handkarren-Radzähler für Kreisstraßen-Ausbesserungen",
+        "einem Postrouten-Messwagen zum Setzen von Meilensteinen",
+        "einem Fünf-Ri-Glockenwagen zur Kartierung von Provinzgrenzen",
+        "einem geländegängigen Wegmesswagen für Grenzpatrouillenpfade",
+        "einem kompakten Zahnradwagen für Festungswälle und Gräben",
+        "einem präzisen Landvermessungs-Wegmesser für das Finanzministerium",
+        "einem Zehn-Ri-Schlagwerkwagen für Gesandtschaftsreisen ins Ausland",
+        "einem Sternwarten-Messwagen für Breitengradmessungen im Norden",
+        "dem königlichen Prozessions-Schlagwerkwagen für Gräberbesuche"
+      ],
+      "scene": {
+        "setup": "In {a} müssen Radumdrehungen über Zahnradstufen untersetzt werden, damit Holzfiguren alle ein und zehn Ri automatisch Trommel und Gong schlagen. Selbst eine winzige Abweichung zwischen Radumfang und Zähnezahl wächst auf langen Straßen stark an.",
+        "opts": [
+          {
+            "t": "Miss den wahren Radumfang in Jucheok und zerlege die Zähnezahl des oberen, mittleren und unteren Zahnrads genau auf ein Ri",
+            "stat": "int",
+            "ok": "Direkt neben dem vermessenen Zehn-Ri-Stein schlägt die Holzfigur ihren Gong unter dem Jubel der Landvermesser.",
+            "ko": "Das Vergessen der Eisenreifenstärke beim Radradius lässt den Gong Dutzende Schritte zu früh erklingen."
+          },
+          {
+            "t": "Schnitze abgerundete Birkenholzzähne gegen Verklemmen und setze am Berg eine Rücklaufsperre ein",
+            "stat": "cra",
+            "ok": "Selbst über schottrige Spuren bricht oder springt kein einziger Zahn, und alles greift meilenweit sauber ineinander.",
+            "ko": "Zu viel Zahnspiel lässt die Räder bergab um zwei Kerben überspringen und bringt den Zähler durcheinander."
+          },
+          {
+            "t": "Lege ein gleichmäßiges Zugtempo fest, um Schlammrutschen und Schotterhüpfen auf rauen Straßen zu mindern",
+            "stat": "tac",
+            "ok": "Schlupfkorrekturen über steile Bergpässe schärfen die Maßstabsgenauigkeit der Karten spürbar.",
+            "ko": "Geradeaus durch regennassen Morast zu rollen verklebt den Reifen dick mit Schlamm und verändert den Radumfang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph19",
+      "m": "scene",
+      "title": "Windrichtung und Windstärke an {a} messen",
+      "ladder": [
+        "einem Schilf-und-Feder-Wetterhahn für Fährenabfahrten",
+        "einem Seiden-Windsack neben der Schießscheibe eines Bogenplatzes",
+        "einem Windmast der Bergkamm-Waldbrandwache mit Bronzeglocken",
+        "einem hohen Hanf-Windwimpel für die Salzpfannen-Verdunstung",
+        "einer Acht-Richtungs-Hafenwindfahne für Auslaufbefehle der Flotte",
+        "einer bronzenen Wall-Windfahne zur Abwehr von Feuerangriffen",
+        "einer genormten Bambus-Rauchstange neben einem Leuchtfeuerturm",
+        "dem Vielrichtungs-Wind-und-Böenstand der Königlichen Sternwarte",
+        "der wolkenverzierten Granit-Windwimpelsäule im Changgyeonggung",
+        "dem Hof-Windstärkemesser für Berichte an den inneren Palast"
+      ],
+      "scene": {
+        "setup": "Oben auf {a} muss ein schmaler Stoffwimpel oder eine drehende Fahne anzeigen, aus welcher der vierundzwanzig Richtungen der Wind weht und mit welcher Stärkestufe. Schwergängige Achsen übersehen leichte Brisen, während regengetränktes Tuch durchhängt und die Werte verfälscht.",
+        "opts": [
+          {
+            "t": "Lege acht objektive Windstärkestufen nach Wimpelwinkel und Winddruck fest, damit alle gleich protokollieren",
+            "stat": "int",
+            "ok": "Vage Notizen über Brise oder Sturm weichen in jedem Wachbuch einer einheitlichen Acht-Stufen-Skala.",
+            "ko": "Das Vermischen plötzlicher Böenspitzen mit Mittelwerten lässt die notierten Windstufen wild springen."
+          },
+          {
+            "t": "Setze glatte Jadeperlen-Lager in den Drehring ein und imprägniere den Stoff leicht mit Perillaöl gegen Regengewicht",
+            "stat": "cra",
+            "ok": "Selbst ein Lufthauch dreht die Fahne mühelos, und Regenwetter zieht das Band nie zu Boden.",
+            "ko": "Zu viel Imprägnieröl macht das Tuch steif, sodass eine sanfte Brise es gar nicht mehr bewegt."
+          },
+          {
+            "t": "Den Steinsockel auf einer freien Anhöhe über Dächern und Bäumen errichten, um Windwirbeln zu entgehen",
+            "stat": "tac",
+            "ok": "Frei von Hofwirbeln folgt das Windband sauber der wahren oberen Strömung.",
+            "ko": "Direkt hinter einem hohen Hallendach verleiten Rückwirbel dazu, Gegenwind falsch zu protokollieren."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph20",
+      "m": "scene",
+      "title": "Ferne Strecken per Dreiecksverhältnis vermessen: {a}",
+      "ladder": [
+        "die Fährbreite über einen angeschwollenen, unpassierbaren Fluss",
+        "die Kronenhöhe einer gewaltigen Geumgang-Kiefer vor dem Fällen",
+        "die Luftlinie über eine Schlucht zu einem Banditenwachturm",
+        "die relative Gipfelhöhe eines Bergs für eine Festungsmauer",
+        "die horizontale Seedistanz übers Watt zu einer kleinen Insel",
+        "die vertikale Spitzenhöhe einer fünfstöckigen Holzpagode",
+        "die Geschützreichweite über einen Grenzfluss zum Feindlager",
+        "die direkte Sichtlinie zwischen Namsan und Bugaksan über Hanyang",
+        "ein Dreiecksnetz großer Gipfel für eine Acht-Provinzen-Karte",
+        "das präzise Hauptstadt-Koordinatennetz für einen königlichen Stadtplan"
+      ],
+      "scene": {
+        "setup": "Kein Seil kann {a} im Gelände direkt messen, daher sind Dreiecksverhältnisse und Schattenähnlichkeit zweier Stäbe nötig. Schon eine schiefe Basislinie oder ein winziger Visierfehler wächst in der Ferne um Hunderte Schritte.",
+        "opts": [
+          {
+            "t": "Auf ebenem Grund eine exakte rechtwinklige Basislinie abstecken und die Distanz per Dreiecksähnlichkeit an beiden Enden berechnen",
+            "stat": "int",
+            "ok": "Ohne einen Tropfen Wasser zu überqueren berechnet, stimmt die Spanne auf den Schritt mit dem Bootseil überein.",
+            "ko": "Eine zu kurze Basislinie erzeugt extrem spitze Visierwinkel, sodass kleinste Ablesefehler gewaltige Abweichungen bringen."
+          },
+          {
+            "t": "Ein Visierlineal mit Senklot und Wasserrinnen-Libelle bauen, um ferne Spitzen ruhig anzupeilen",
+            "stat": "cra",
+            "ok": "Lochvisier und Fadenkreuz teilen die ferne Spitze sauber und liefern dreimal exakt denselben Wert.",
+            "ko": "Ein Stativbein sinkt vor der zweiten Peilung in weichen Lehm ein und neigt die Waagerechte."
+          },
+          {
+            "t": "Von mindestens drei Stationen aus peilen, um Bergkämme zu umgehen und Restfehler zu mitteln",
+            "stat": "tac",
+            "ok": "Dreiecke aus drei Peilungen treffen sich exakt in einem Punkt und überwinden jedes Bergrücken-Hindernis.",
+            "ko": "Ein Gehilfe verwechselt eine Zwillingsklippe auf dem Nachbarkamm mit dem Ziel und verzerrt das Dreiecksnetz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph21",
+      "m": "scene",
+      "title": "Kolbengebläse und Druckpumpen abdichten: {a}",
+      "ladder": [
+        "ein zweiseitiges Doppelkammer-Kastengebläse einer Schmiede",
+        "eine Bambus-Wasserspritze für hochgelegene Gärten",
+        "eine tragbare Messing-Feuerspritze für Strohdächer",
+        "ein doppeltwirkendes Gießerei-Kastengebläse für Weißglut",
+        "eine Frischluft-Druckleitung für tiefe Grubenstollen",
+        "eine manuelle Deck-Lenzpumpe gegen Leckwasser auf See",
+        "eine Zweizylinder-Fernlöschpumpe für ein Pulvermagazin",
+        "eine Gleichdruck-Windlade für Hof-Holzblasinstrumente",
+        "eine bronzene Hochdruck-Feuerspritze für Jongmyo und Archive",
+        "die bronzene Meister-Hochdruckspritze der Palastfeuerwehr"
+      ],
+      "scene": {
+        "setup": "Um {a} zuverlässig zu betreiben, muss jeder Kolbenhub ein Klappenventil zum Ansaugen öffnen und das andere schließen, damit ein stetiger Luft- oder Wasserstrahl entsteht. Undichte Zylinder oder träge Ventile vergeuden Kraft und zerhacken den Strahl.",
+        "opts": [
+          {
+            "t": "Wechselhübe zweier Zylinder in einen zentralen Windkessel leiten, um Druckstöße auszugleichen",
+            "stat": "int",
+            "ok": "Selbst beim Richtungswechsel der Kolben steigt eine geschlossene Wassersäule sauber bis zum hohen Dachgesims.",
+            "ko": "Ein zu kleiner Windkessel lässt den Druck bei jedem Hubwechsel abfallen, sodass der Strahl schwach pulsiert."
+          },
+          {
+            "t": "Zylinderbohrungen glatt ausschleifen und ölgetränkte weiche Lederringe samt Fischblasen-Ventilen einsetzen",
+            "stat": "cra",
+            "ok": "Kein Tropfen und kein Hauch entweicht rückwärts, was Saugkraft und Ausstoßdruck maximiert.",
+            "ko": "Eine zu stramme Lederpackung klemmt hart an der Zylinderwand und blockiert den Pumpenhebel."
+          },
+          {
+            "t": "Kräftige Mannschaften einander gegenüber an langen Schwengeln aufstellen, um im straffen Wechseltakt zu pumpen",
+            "stat": "str",
+            "ok": "Kraftvolles, gleichmäßiges Pumpen treibt einen festen Strahl direkt auf die Dachmarkierung.",
+            "ko": "Uneinige Mannschaften schlagen gegeneinander, verbiegen den Drehzapfen und lassen Druck entweichen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph22",
+      "m": "scene",
+      "title": "Lichtbrechung und Regenbogenspektren nachweisen: {a}",
+      "ladder": [
+        "Parallaxe-Diagramme zur scheinbaren Tiefe von Bachfischen",
+        "Sichtlinien-Versuche mit einer Münze in sich füllendem Wasser",
+        "fünffarbige Regenbogenbänder durch ein sechseckiges Jadeprisma",
+        "Sonnenhöhen-Messungen von Regenbögen im Wasserfall-Sprühnebel",
+        "Farbsaum-Korrekturen am Rand dicker Kristall-Brillengläser",
+        "Eiskristall-Streuungsstudien zu Sonnen- und Mondhalos",
+        "Luftdichte-Beweise für Fata-Morgana-Verzerrungen über Ebenen",
+        "Horizont-Refraktionstabellen zur Korrektur tiefer Sternhöhen",
+        "Brechungswinkel-Prüfungen für echte Edelsteine bei Naesusa",
+        "Schautafeln zu Lichtstrahl, Reflexion und Brechung bei Hofe"
+      ],
+      "scene": {
+        "setup": "Um {a} zu untersuchen, muss experimentell bewiesen werden, wie Licht beim Eintritt in Wasser oder Kristall bricht und weißes Sonnenlicht sich in Farben spaltet. Messbare Winkel und wiederholbare Spektren müssen furchtsames Omen-Gerede ersetzen.",
+        "opts": [
+          {
+            "t": "Im abgedunkelten Raum einen einzelnen Sonnenstrahl durch ein Ladenloch lassen und Einfalls- sowie Brechungswinkel per Gradscheibe messen",
+            "stat": "int",
+            "ok": "Beständige Brechungsverhältnisse bei jedem Winkel beweisen feste Naturgesetze und beenden alle Omen-Gerüchte.",
+            "ko": "Ein zu großes Loch im Fensterladen streut den Strahl unscharf und verdeckt die gebrochene Grenzlinie."
+          },
+          {
+            "t": "Einen makellosen dreieckigen Bergkristall polieren, um Sonnenlicht in sieben Farben zu spalten und durch ein zweites Prisma wieder zu vereinen",
+            "stat": "cra",
+            "ok": "Die Wiedervereinigung zu reinem Weißlicht vor aller Augen beweist, dass Farbe im Sonnenlicht steckt statt im Stein.",
+            "ko": "Wellige Prismenkanten streuen den Strahl und verwischen die Farbbänder milchig."
+          },
+          {
+            "t": "Neben den Kristallversuchen feinen Sprühnebel im Sonnenlicht erzeugen, um Beamte bei Himmelserscheinungen zu beruhigen",
+            "stat": "cha",
+            "ok": "Ein greifbarer Regenbogen vor den Augen erntet zustimmendes Nicken und beendet die Unruhe bei Hofe.",
+            "ko": "Zu viele trockene Rechenbegriffe langweilen die Zuhörer und führen zu Missverständnissen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph23",
+      "m": "scene",
+      "title": "Reibungsschutz, Schmierung und Rollentransport verfeinern: {a}",
+      "ladder": [
+        "das Beruhigen quietschender Holzachsen an einer Tretmühle",
+        "verbesserte Naben-Schmierkästen an schweren Ochsenkarren",
+        "Birkenstamm-Rollen zum Anlanden von Fährbooten am Sandufer",
+        "geneigte Holzrutschen für riesige Eisblöcke in Eiskellern",
+        "Keil-Bremsrahmen für Kanonenkarren an Festungshängen",
+        "gedrechselte Hartholzrollen für eine riesige Steinbruch-Stele",
+        "verschleißarme Drehlager unter Pontonbrücken-Deckbalken",
+        "Bronze-Kugelrinnen mit gleichmäßigem Lauf in der Wasseruhr",
+        "eisglatte Kufenschlitten für gewaltige Palast-Firstbalken",
+        "mehrreihige Rollen und Lagerlegierungen für Königsgrab-Skulpturen"
+      ],
+      "scene": {
+        "setup": "Rund um {a} rauben reibende Flächen enorme Kraft und verkohlen Holzachsen, oder Lasten rutschen am Hang ungebremst davon. Gleitreibung muss Rollkontakt weichen, kombiniert mit lastgerechtem Schmierfett und Bremsschuhen.",
+        "opts": [
+          {
+            "t": "Zugkraft verschiedener Auflagearten mit der Federwaage messen, um einheitliche Rollendurchmesser und sichere Hangwinkel festzulegen",
+            "stat": "int",
+            "ok": "Die Zugmannschaft sinkt auf ein Drittel der Stärke, während die Hangneigung sicher vor Abrutschen bleibt.",
+            "ko": "Ungleich dicke Rollen sammeln das ganze Steingewicht auf einem dicken Stamm, bis er birst."
+          },
+          {
+            "t": "Achssitze mit Bronzehülsen auskleiden und mit hitzefester Mischung aus Talg, Bienenwachs und Graphit schmieren",
+            "stat": "cra",
+            "ok": "Selbst unter schwerem Dauerbetrieb bleiben Achsen kühl und rauchfrei und gleiten so glatt wie Flusseis.",
+            "ko": "Dünnes Pflanzenöl presst sich unter Last heraus, sodass rohes Holz sich locker schleift."
+          },
+          {
+            "t": "Staffeltrupps leiten, die frei werdende Hinterrollen im Gleichtakt mit Keilbrems-Teams am Hang nach vorn setzen",
+            "stat": "spe",
+            "ok": "Die Rollen wandern reibungslos von hinten nach vorn und bringen die Last ohne Stocken ans Ziel.",
+            "ko": "Vorn zögert ein Helfer einen Takt zu lang beim Unterlegen, sodass die Schlittenspitze im Dreck stecken bleibt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph24",
+      "m": "scene",
+      "title": "Haar- und Kiefernzapfen-Hygrometer eichen: {a}",
+      "ladder": [
+        "hängende Kiefernzapfen-Feuchtemesser in einem Salzlager",
+        "eine Bambusspan-Biegelehre zum Schutz von Hornbogenleim",
+        "eine Hanfschnur-Dehnungsanzeige gegen Bücher-Schimmel",
+        "eine Haarzeiger-Trockenheitslehre in einer Hanji-Werkstatt",
+        "eine Nass-Trocken-Latte für Lüftungsgitter im Druckstock-Saal",
+        "eine Holzkohle-Salz-Waage als Feuchtewarner im Pulvermagazin",
+        "eine Haarpendel-Spannungslehre für Seidensaiten im Jangagwon",
+        "eine präzise Feuchteanzeige für Lüftungstage in Königsarchiven",
+        "eine Luftfeuchte-Skala für Regenprognosen am Observatorium",
+        "das Haupt-Hygrometer für Königssiegel und Gemälde im Naesusa"
+      ],
+      "scene": {
+        "setup": "Wer {a} baut, übersetzt unsichtbare Luftfeuchte in ablesbare Skalengrade oder Waagenneigung. Entfettetes Menschenhaar, das sich bei Feuchte dehnt, sowie trockene Holzkohle und Steinsalz, die durch Wasseraufnahme schwerer werden, müssen exakte Skalen bilden.",
+        "opts": [
+          {
+            "t": "Regensättigung und Glutbecken-Trockenheit als Endpunkte festlegen und gleichmäßige Teilstriche dazwischen einteilen",
+            "stat": "int",
+            "ok": "Steigende Luftfeuchte zeigt der Zeiger noch vor dem Regen an, sodass Pulver und Bücher rechtzeitig geschützt werden.",
+            "ko": "Wird die Wärmeausdehnung des Metallrahmens mit Feuchte verwechselt, wandern die Mittagswerte ab."
+          },
+          {
+            "t": "Eine lange Haarsträhne in Lauge entfetten und um eine leichte Bambus-Zeigernabe wickeln, um winzige Dehnung zu verstärken",
+            "stat": "cra",
+            "ok": "Schon ein Atemzug lässt die empfindliche Nadel rasch ausschlagen, bevor sie exakt auf die Marke zurückkehrt.",
+            "ko": "Restfett stößt Feuchtigkeit an der Strähne ab, sodass der Zeiger bei schwüler Luft träge bleibt."
+          },
+          {
+            "t": "Lagerverwalter schulen, bei Überschreiten der Grenzmarken Lüftungsklappen zu öffnen oder zu schließen und Kohlenbecken hineinzustellen",
+            "stat": "cha",
+            "ok": "Verwalter regeln den Luftzug streng nach der Skala und halten Hornbögen und Schießpulver selbst im Monsun trocken.",
+            "ko": "Ein verwirrter Wärter reißt bei Platzregen die Fenster auf und flutet das Lager mit feuchter Luft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ph25",
+      "m": "scene",
+      "title": "Naturgesetze und Maßnormen in Hofprotokollen festhalten: {a}",
+      "ladder": [
+        "ein Bezirkshandbuch für Sonnenuhren und Regenmesser",
+        "ein Markthandbuch zur Eichung von Waagen und Kornmaßen",
+        "ein Küsten-Lotbuch für Gezeiten und Kompassmissweisung",
+        "ein illustriertes Festungswerk zu Schusswinkeln und Flaschenzügen",
+        "eine Provinz-Jahreschronik über Wind- und Regenmessungen",
+        "ein Kompendium des Musikamts für Hwangjong-Pfeifen und Klangspiele",
+        "Borugak-Konstruktionspläne für Wasseruhr-Schwimmer und Auslösehebel",
+        "Ganuidae-Aufzeichnungen zu Sternvisierung und Finsternisrechnung",
+        "eine Heumgyeonggak-Abhandlung über Wasseruhren und Meilenwagen",
+        "das königliche Acht-Provinzen-Kompendium für Maßwesen und Astronomie"
+      ],
+      "scene": {
+        "setup": "Wer {a} verfasst, bündelt verstreute Messwerte, Bauteilmaße und Naturgesetze in Bauplänen und Formeln, damit künftige Generationen jedes Gerät exakt nachbauen können. Nie wieder darf ein Brand oder der Tod eines Meisters technisches Wissen abreißen lassen.",
+        "opts": [
+          {
+            "t": "Alle Maße in unveränderlichen Hwangjong-Jucheok-Einheiten vereinheitlichen und Wirkprinzip sowie Fehlerformeln Schritt für Schritt belegen",
+            "stat": "int",
+            "ok": "Allein nach deinen Formeln und Maßen fertigen Handwerker in den Provinzen fehlerfreie Präzisionsgeräte nach.",
+            "ko": "Unbereinigte örtliche Ellenmaße direkt in den Text zu übernehmen führt zu widersprüchlichen Bauteilgrößen."
+          },
+          {
+            "t": "Frontansichten und Schnitt-Explosionszeichnungen verborgener Zahnräder, Hebel und Ventile samt exakter Montagereihenfolge anfertigen",
+            "stat": "cra",
+            "ok": "Das Innenleben von Wasseruhr und Meilenwagen liegt klar wie eine offene Handfläche und bildet ein unerreichtes Handbuch.",
+            "ko": "Schöne Außenansichten lassen innere Lagerverbindungen aus, sodass Erbauer nach den Tafeln nichts montieren können."
+          },
+          {
+            "t": "Astronomen, Hofmusiker und Schmiedemeister zusammenrufen, um einheitliche Begriffe und Prüfregeln zu beschließen",
+            "stat": "cha",
+            "ok": "Verschiedene Amtsnamen und Skaleneinheiten verschmelzen zu einer Norm und vereinheitlichen das Messwesen im ganzen Reich.",
+            "ko": "Ungeklärter Behördenstolz lässt zwei widersprüchliche Vorschriften für dasselbe Gerät nebeneinander drucken."
+          }
+        ]
+      }
+    }
+  ]
+}

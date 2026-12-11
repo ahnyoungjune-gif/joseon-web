@@ -1,0 +1,808 @@
+{
+  "job": "painter",
+  "name": "Peintre",
+  "chapters": [
+    "Apprenti broyeur d'encre",
+    "Apprenti encolleur à l'alun",
+    "Croquiste du marché",
+    "Artisan en paravents du village",
+    "Peintre de scènes de genre local",
+    "Artiste invité des salons nobles",
+    "Peintre de paysages réels célèbres",
+    "Membre du Bureau royal de peinture",
+    "Peintre en chef des annales royales",
+    "Maître du portrait royal"
+  ],
+  "templates": [
+    {
+      "id": "pn01",
+      "m": "scene",
+      "title": "Apprêter {a} à l'alun et à la colle",
+      "ladder": [
+        "une demi-feuille de papier de mûrier brut",
+        "du papier pur de monteur du marché",
+        "un épais papier de mûrier de doublage",
+        "du papier de coton blanc de galerie locale",
+        "du fin papier de mûrier de Namwon",
+        "une soie brute pour rouleau de salon",
+        "huit larges panneaux de fin papier à peindre",
+        "la soie raffinée du Bureau royal de peinture",
+        "un papier épais choisi pour les annales royales",
+        "une soie diaphane suprême pour portrait royal"
+      ],
+      "scene": {
+        "setup": "La colle alunée doit imbiber {a} uniformément et sécher bien tendue pour retenir l'encre et ancrer les pigments. Tout coup de pinceau épais laisse des taches qui gâchent ce précieux support.",
+        "opts": [
+          {
+            "t": "Humidifier modérément une large brosse et balayer chaîne et trame d'une pression régulière",
+            "stat": "cra",
+            "ok": "Un support lisse et tendu comme un tambour apparaît, prêt à recevoir le trait d'encre le plus fin.",
+            "ko": "De la colle accumulée laisse une pâle tache au coin après séchage, obligeant à rogner le bord."
+          },
+          {
+            "t": "Étendre la feuille à plat dans une brise ombragée et surveiller l'humidité et le séchage",
+            "stat": "int",
+            "ok": "Alun et colle s'accordent au climat, offrant aux fibres du papier un lustre ferme et soyeux.",
+            "ko": "Un courant d'air mal jugé fait gondoler un coin trop tôt, exigeant un pressage patient pour l'aplanir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn02",
+      "m": "pact",
+      "title": "Peindre un album illustrant {a}",
+      "ladder": [
+        "les lavandières au puits du village",
+        "des enfants jouant au bâtonnet en ruelle",
+        "les soufflets d'une forge de campagne",
+        "une auberge de soupe au riz à l'embarcadère",
+        "une leçon d'été dans une école de village",
+        "les étals bondés d'un marché de cinq jours",
+        "une arène de lutte au ruisseau pour Dano",
+        "une aire de battage d'automne en plein champ",
+        "les échoppes animées de la rue Jongno",
+        "une grande fête célébrant la paix"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn03",
+      "m": "scene",
+      "title": "Broyer {a} en pigment minéral naturel",
+      "ladder": [
+        "un bloc d'encre de suie de pin",
+        "des grains d'ocre rouge de la colline",
+        "de la poudre blanche de coquillage calciné",
+        "une teinture bleue d'indigo fermenté",
+        "de la résine jaune durcie de gomme-gutte",
+        "de la malachite verte de cuivre broyée",
+        "de l'azurite minérale d'un bleu profond",
+        "du cinabre vermillon prisé pour les temples",
+        "du lapis outremer venu des terres de l'Ouest",
+        "de la poudre d'or pur pour œuvres royales"
+      ],
+      "scene": {
+        "setup": "Dans un mortier de porcelaine, il faut broyer finement {a} avec de la colle tiède pour révéler sa vraie teinte. Un grain grossier s'écaille sur la soie et une colle épaisse raidit le pinceau.",
+        "opts": [
+          {
+            "t": "Appuyer régulièrement sur le pilon et ne décanter que les plus fines particules en surface",
+            "stat": "str",
+            "ok": "Un éclat pur de joyau surgit en teintes riches qui ne terniront jamais avec le temps.",
+            "ko": "Un broyage hâtif laisse passer de gros grains qui rendent la texture peinte rugueuse."
+          },
+          {
+            "t": "Tester du bout du doigt la chaleur de la colle au bain-marie et doser goutte à goutte",
+            "stat": "cra",
+            "ok": "Le mélange fluide enrobe la pointe du pinceau, superposant des couleurs lumineuses sans jamais ternir.",
+            "ko": "Mélanger la colle tiédie fait grumeler le pigment, obligeant à la réchauffer doucement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn04",
+      "m": "pact",
+      "title": "Préparer {a} pour le travail de précision",
+      "ladder": [
+        "un pinceau d'exercice en poil de chèvre usé",
+        "un pinceau en poil de mouton sur bambou",
+        "un pinceau souple en queue de belette",
+        "un pinceau fin en poil de lièvre sauvage",
+        "un pinceau ferme de contour en poil de blaireau",
+        "un pinceau facial ultrafin pour les sourcils",
+        "un large pinceau plat pour les grands lavis",
+        "un long pinceau de maître en poil d'écureuil",
+        "un pinceau de zibeline du Bureau royal",
+        "un pinceau suprême transmis par les maîtres"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pn05",
+      "m": "scene",
+      "title": "Gravir {a} pour esquisser le paysage réel",
+      "ladder": [
+        "la crête boisée de pins derrière le village",
+        "un éperon rocheux voilé de brume au bord du fleuve",
+        "les pics rocheux surgissant du mont Inwang",
+        "le cap Jamdubong sur les méandres du fleuve Han",
+        "une gorge à cascade au cœur du mont Samgak",
+        "les falaises côtières boisées de pins du Gwandong",
+        "les pics Oksun ceints de nuages à Danyang",
+        "les piliers de basalte du pavillon Chongseok",
+        "les mille cimes vertigineuses du mont Geumgang",
+        "les douze mille aiguilles enneigées du mont Gaegol"
+      ],
+      "scene": {
+        "setup": "Étui à pinceaux en bandoulière en gravissant {a}, l'ossature vivante des roches attend d'être saisie sur papier. Les rafales du vallon et la brume mouvante métamorphosent la falaise à chaque regard.",
+        "opts": [
+          {
+            "t": "Lancer de vigoureux traits en coup de hache tel du granit fendu pour saisir d'un jet l'élan du roc",
+            "stat": "cra",
+            "ok": "Falaises vivantes et pins balayés par le vent vibrent sur la feuille comme prêts à déborder du cadre.",
+            "ko": "Foncer sur sa lancée comprime l'espace céleste au loin et force à dérouler une feuille neuve."
+          },
+          {
+            "t": "Observer patiemment la brume qui se dissipe et les crêtes lointaines jusqu'à l'essentiel des lignes",
+            "stat": "tac",
+            "ok": "Des choix nets d'épure et d'accent révèlent la majesté limpide des monts de Joseon.",
+            "ko": "Attendre la lumière idéale laisse tomber le crépuscule, reportant les menus détails à l'auberge."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn06",
+      "m": "pact",
+      "title": "Peindre un paravent des Quatre Nobles pour {a}",
+      "ladder": [
+        "le cabinet d'un maître d'école rural",
+        "la chambre d'un riche fermier voisin",
+        "la véranda d'étude d'une école de comté",
+        "la suite d'honneur d'un relais de comté",
+        "le grand salon extérieur d'une maison noble",
+        "la salle d'audience d'un gouverneur",
+        "le grand salon d'un ministre de la capitale",
+        "une salle de réunion de l'Académie royale",
+        "la bibliothèque privée d'un prince royal",
+        "le mur derrière le trône quotidien du roi"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "pn07",
+      "m": "scene",
+      "title": "Rendre l'esprit vivant en portraiturant {a}",
+      "ladder": [
+        "un chef de village fêtant ses soixante ans",
+        "un doux lettré âgé du comté",
+        "un conseiller local au regard perçant",
+        "un officier militaire de garnison imposant",
+        "un érudit directeur d'académie privée",
+        "un sévère Inspecteur général du Censorat",
+        "un amiral aguerri de la flotte des Trois Provinces",
+        "un vénérable Premier ministre aux cheveux d'argent",
+        "un grand dignitaire méritant de premier rang",
+        "le souverain régnant vénéré du peuple"
+      ],
+      "scene": {
+        "setup": "Assis juste devant {a}, chaque trait du visage et l'éclat du regard doivent passer sur la soie. Un poil ou un pli mal placé suffit à faire rejeter l'œuvre pour manque de présence.",
+        "opts": [
+          {
+            "t": "Retenir son souffle et bâtir chaque poil de barbe et tache d'âge couche par couche au pinceau aiguille",
+            "stat": "cra",
+            "ok": "Le teint fidèle comme un miroir et le regard perçant prennent vie, tirant des cris d'admiration.",
+            "ko": "Trop travailler les ridules fige un peu le regard, obligeant à refaire l'éclat des pupilles."
+          },
+          {
+            "t": "Détendre la posture par une causerie aisée pour saisir la chaleur naturelle du caractère",
+            "stat": "cha",
+            "ok": "Les lèvres crispées s'adoucissent, laissant une dignité singulière imprégner la soie.",
+            "ko": "La causerie déplace un peu les épaules du modèle, forçant à réaligner coiffe et robe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn08",
+      "m": "pact",
+      "title": "Peindre les motifs dancheong sur {a}",
+      "ladder": [
+        "un petit pavillon à l'entrée du village",
+        "le portail à un pilier d'un ermitage alpin",
+        "l'avant-toit extérieur d'une école confucéenne",
+        "un pavillon fluvial pittoresque à étage",
+        "les poutres d'un temple millénaire en montagne",
+        "la grande porte sud d'une ville fortifiée",
+        "le plafond du porche d'un quartier provincial",
+        "l'avant-toit d'un sanctuaire et portique royal",
+        "les consoles médianes de la Grande Porte Sud",
+        "le dais aux dragons du trône principal du palais"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "pn09",
+      "m": "scene",
+      "title": "Tracer la planche de cortège pour {a}",
+      "ladder": [
+        "l'arrivée solennelle d'un nouveau magistrat",
+        "la suite d'inspection d'un gouverneur",
+        "une ambassade partant outre-mer",
+        "le rite d'investiture du prince héritier",
+        "le cortège de palanquins des noces royales",
+        "l'escorte du char royal vers le sanctuaire",
+        "les funérailles nationales d'un roi défunt",
+        "un grand cortège royal vers la forteresse de Hwaseong",
+        "une fastueuse cérémonie de banquet de cour",
+        "la grande assemblée d'intronisation d'un nouveau roi"
+      ],
+      "scene": {
+        "setup": "Des centaines de chevaux, suivants et bannières déployés pendant {a} doivent être consignés selon le strict protocole de cour. La moindre erreur de teinte ou de lance vaut un blâme officiel pour atteinte aux rites.",
+        "opts": [
+          {
+            "t": "Recouper d'abord les registres des Rites pour placer couleurs de rang et insignes sans faille",
+            "stat": "int",
+            "ok": "D'innombrables figures et emblèmes s'alignaient avec une précision exemplaire, louée pour la postérité.",
+            "ko": "Les recherches poussées approchèrent l'échéance, exigeant un travail acharné à la lampe tard dans la nuit."
+          },
+          {
+            "t": "Tracer d'abord une grille nette, puis insuffler de la vie à chaque sabot et chaque pas",
+            "stat": "cra",
+            "ok": "Tambours et sabots semblaient résonner hors des rangs solennels de ce chef-d'œuvre.",
+            "ko": "Le panache d'un garde à l'arrière prit la mauvaise teinte, exigeant une retouche au blanc de coquille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn10",
+      "m": "pact",
+      "title": "Maîtriser le pinceau en copiant {a}",
+      "ladder": [
+        "un manuel de bambou à l'encre laissé par un maître",
+        "le carnet de paysages d'un ancien peintre de cour",
+        "une réplique du Voyage rêvé aux pêchers d'An Gyeon",
+        "un rouleau style Lettré contemplant l'eau de Kang Hui-an",
+        "une étude colorée d'Herbes et insectes de Sin Saimdang",
+        "un Bodhidharma vigoureux d'après Kim Myeong-guk",
+        "une étude fine de l'Autoportrait de Yun Du-seo",
+        "le grand rouleau des monts Geumgang de Jeong Seon",
+        "le rouleau des Immortels de Kim Hong-do au Bureau des peintres",
+        "les chefs-d'œuvre originaux du trésor royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn11",
+      "m": "scene",
+      "title": "Retoucher l'esquisse pour satisfaire {a}",
+      "ladder": [
+        "un propriétaire rural soucieux de son rang",
+        "un chef de guilde tatillon de la capitale",
+        "un doyen interprète féru de géomancie",
+        "un héritier rigoriste d'un grand clan",
+        "un poète esthète exigeant du Village Sud",
+        "un lettré pointilleux du Bureau des conseillers",
+        "une maîtresse raffinée de maison noble",
+        "un secrétaire critique du ministère des Rites",
+        "un commissaire sévère de la direction royale",
+        "un dignitaire du clan royal au goût exigeant"
+      ],
+      "scene": {
+        "setup": "En voyant l'ébauche au fusain de saule, {a} critique la composition et les plis des vêtements. Obéir aveuglément tue l'âme de l'œuvre, mais argumenter risque de faire perdre la commande.",
+        "opts": [
+          {
+            "t": "Expliquer avec aplomb le symbolisme faste et la dignité lettrée inscrits dans la composition",
+            "stat": "spe",
+            "ok": "Frappant son genou d'admiration, le mécène avoua sa vue étroite et ajouta une généreuse prime.",
+            "ko": "Une théorie picturale trop abstruse froissa son orgueil et entraîna de multiples retouches."
+          },
+          {
+            "t": "Épousseter le fusain et tracer sur-le-champ un compromis respectant la demande et l'élan du pinceau",
+            "stat": "biz",
+            "ok": "Voir les traits sûrs remodeler la scène en direct valut son accord et la commande d'un paravent.",
+            "ko": "Des ornements ajoutés chargèrent le vide pour lui plaire, laissant un léger regret artistique."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn12",
+      "m": "pact",
+      "title": "Peindre des images protectrices du Nouvel An pour {a}",
+      "ladder": [
+        "la barrière en branchages d'un voisin",
+        "les battants en bois d'une taverne",
+        "le grenier d'un courtier portuaire",
+        "la porte intérieure d'un greffier local",
+        "le haut portail d'un riche notable",
+        "la porte du quartier général d'un commandant",
+        "les portails d'entrée des Six Ministères",
+        "le grand portail d'un parent du roi",
+        "les portes latérales du palais princier",
+        "les portails du Nouvel An du palais royal"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn13",
+      "m": "scene",
+      "title": "Passer l'examen de peintre de cour pour {a}",
+      "ladder": [
+        "les bases du pinceau des apprentis",
+        "l'épreuve de bambou à l'encre des novices",
+        "le concours saisonnier d'oiseaux et d'animaux",
+        "la perspective de paysages et pavillons",
+        "l'examen de costumes et postures vivantes",
+        "l'évaluation régulière de promotion",
+        "le concours spécial de recrutement",
+        "la sélection spéciale des peintres royaux",
+        "le test de talent pour la direction royale",
+        "la sélection du premier peintre de cour"
+      ],
+      "scene": {
+        "setup": "Avant qu'un bâton d'encens ne se consume, une toile achevée selon le sujet poétique fixé pour {a} doit être posée sur la table. Se laisser presser par les pinceaux rivaux alentour brise aussitôt la vigueur de l'encre.",
+        "opts": [
+          {
+            "t": "Décrypter l'allusion classique cachée dans les vers pour bâtir une composition noble et inédite",
+            "stat": "int",
+            "ok": "Les juges décernèrent la note maximale à cette composition audacieuse qui perçait le cœur du poème.",
+            "ko": "La longue réflexion écourta les finitions, laissant un vide un peu hâtif autour du sceau."
+          },
+          {
+            "t": "Se fier à l'instinct aguerri des doigts et tracer d'un seul souffle des traits nuancés d'encre",
+            "stat": "cra",
+            "ok": "Feuilles de bambou et veines rocheuses dansèrent sous un pinceau sûr, décrochant la première place à l'unanimité.",
+            "ko": "L'élan projeta une goutte d'encre, aussitôt changée en mousse sur la roche pour sauver l'œuvre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn14",
+      "m": "pact",
+      "title": "Peindre un rouleau commémoratif pour {a}",
+      "ladder": [
+        "les anciens élèves d'une école confucéenne",
+        "une réunion de promotion d'examen classique",
+        "le banquet d'adieu d'un magistrat partant",
+        "l'assemblée de jeunes lettrés royaux",
+        "le festin des scribes du Secrétariat royal",
+        "le banquet des inspecteurs du Censorat",
+        "la sortie sur le Han du ministère des Impôts",
+        "les ministres entrant au Pavillon des Anciens",
+        "les lauréats civils honorant leurs jurys",
+        "le grand banquet du Cercle des hauts anciens"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "id": "pn15",
+      "m": "scene",
+      "title": "Restaurer et remonter une pièce abîmée : {a}",
+      "ladder": [
+        "un vieux rouleau d'école gondolé par l'humidité",
+        "un paravent familial mité d'une grande maison",
+        "une grande bannière de temple noircie de suie",
+        "un recueil illustré effiloché d'un grand sage",
+        "un portrait moisi d'un ancien sujet méritant",
+        "une carte de district tachée par la pluie",
+        "un album fané de trois générations nobles",
+        "une carte ancienne écaillée du Gyujanggak",
+        "un registre généalogique royal aux montures usées",
+        "un portrait d'un ancien roi abîmé par le feu"
+      ],
+      "scene": {
+        "setup": "Le dos cassant et les pigments écaillés sur {a} exigent un démontage minutieux pour redonner vie à ce patrimoine fragile. Un seul faux geste en décollant le vieux papier déchirerait les traits subsistants.",
+        "opts": [
+          {
+            "t": "Ramollir la vieille colle à la vapeur tiède et soulever les couches une à une avec une spatule en bambou",
+            "stat": "cra",
+            "ok": "Pas un seul trait d'origine ne souffrit lors du remontage sur papier de mûrier frais à la teinte fidèle.",
+            "ko": "Un bord friable se fendit d'un cheveu, aussitôt consolidé par l'arrière avec de fines bandes de papier."
+          },
+          {
+            "t": "Analyser d'abord les pigments d'époque et le grain des fibres pour des réparations invisibles",
+            "stat": "int",
+            "ok": "L'esprit d'époque revécut sans trace visible de retouche, émouvant le collectionneur aux larmes.",
+            "ko": "Trouver du papier ancien assorti doubla l'effort, mais évita totalement tout gondolement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn16",
+      "m": "pact",
+      "title": "Peindre une étude faune et flore montrant {a}",
+      "ladder": [
+        "des moineaux et chrysanthèmes près des jarres",
+        "des loriots perchés dans un saule printanier",
+        "un chat guettant des papillons sous les fleurs",
+        "un couple de canards mandarins sur un étang",
+        "un paon resplendissant parmi les pivoines",
+        "un faucon de chasse perché sur un pin",
+        "des oies sauvages sur les roseaux au clair de lune",
+        "un tigre rugissant au sommet d'une falaise",
+        "de vieux pins et grues blanches de longévité",
+        "des phénix royaux posés sur un paulownia"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn17",
+      "m": "scene",
+      "title": "Improviser un lavis en direct pendant {a}",
+      "ladder": [
+        "une veillée lunaire de lettrés de village",
+        "un cercle poétique printanier au bord de l'eau",
+        "un cercle d'esthètes admirant les pruniers",
+        "un banquet des lotus offert par le magistrat",
+        "une société estivale de poésie au ruisseau",
+        "une soirée littéraire d'automne au Village Sud",
+        "un banquet hivernal de notables au Village Nord",
+        "un festin poétique en l'honneur d'émissaires",
+        "une assemblée de vers royaux au Gyujanggak",
+        "un banquet floral devant le trône au jardin royal"
+      ],
+      "scene": {
+        "setup": "Les coupes de vin et les vers tout frais circulent durant {a}, appelant une peinture à l'encre improvisée à la hauteur de l'instant. Des dizaines de regards lettrés fixent la pointe du pinceau sans laisser place à l'hésitation.",
+        "opts": [
+          {
+            "t": "Murmurer les vers à mi-voix et répondre à leur émotion par des lavis sobres et expressifs",
+            "stat": "cha",
+            "ok": "Poème et encre ne firent plus qu'un seul souffle, suscitant des applaudissements au sommet de la fête.",
+            "ko": "Emporté par l'élan, le pinceau empiéta sur l'espace du colophon, obligeant le poète à écrire tout petit."
+          },
+          {
+            "t": "Saisir l'humeur de l'assemblée et de l'invité d'honneur pour tracer sans hésiter un motif faste de saison",
+            "stat": "tac",
+            "ok": "L'élégance de saison convenait si bien que l'hôte déclara aussitôt le rouleau trésor familial.",
+            "ko": "Jouer la prudence évita tout défaut, mais les jeunes poètes espérant plus d'audace restèrent un peu déçus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn18",
+      "m": "pact",
+      "title": "Dresser une carte fidèle couvrant {a}",
+      "ladder": [
+        "les barrages et chemins ruraux du bas village",
+        "les chenaux et quais près d'un embarcadère",
+        "les bâtiments publics et marchés du district",
+        "les remparts de montagne et abords des fanaux",
+        "les routes de relais des neuf districts du Gwandong",
+        "les routes maritimes du grain fiscal au sud",
+        "les lignes défensives des garnisons du nord",
+        "les secteurs détaillés des cinq districts de la capitale",
+        "une grande carte générale des Huit Provinces",
+        "une carte militaire des frontières pour revue royale"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "pn19",
+      "m": "scene",
+      "title": "Achever au revers un chaekgado : {a}",
+      "ladder": [
+        "une pierre à encre et des livres sur un bureau de lettré",
+        "un vase en porcelaine bleu et blanc et des narcisses",
+        "un ancien brûle-parfum en bronze et des rouleaux",
+        "un pot à pinceaux aux plumes de paon près de sceaux gravés",
+        "un plateau garni de grenades et de cédrats",
+        "une étagère rare ornée de lunettes et d'une horloge à sonnerie",
+        "une composition symétrique à quatre panneaux de trésors d'étude",
+        "un paravent décoratif à six panneaux pour une riche bibliothèque",
+        "un grand paravent à huit panneaux pour la Bibliothèque royale",
+        "un paravent-étagère à dix panneaux derrière le trône royal"
+      ],
+      "scene": {
+        "setup": "Un tracé précis structure {a}, tandis que la coloration brossée au revers de la soie crée une riche profondeur. Mal doser la diffusion entre recto et verso aplatit les objets en volumes ternes.",
+        "opts": [
+          {
+            "t": "Superposer d'abord de doux tons de fond au revers, puis modeler des ombres nettes sur l'endroit",
+            "stat": "cra",
+            "ok": "Livres et porcelaines luisaient d'une telle profondeur qu'on aurait cru pouvoir y plonger la main.",
+            "ko": "La teinte au revers a percé un peu trop sombre, exigeant des rehauts de blanc de coquille sur le devant."
+          },
+          {
+            "t": "Calculer avec précision points de fuite et proportions des rayons pour fondre les panneaux en une seule pièce",
+            "stat": "int",
+            "ok": "Une profondeur continue a ouvert chaque casier, transformant la salle en un cabinet d'étude majestueux.",
+            "ko": "La rigueur de la perspective a serré les objets d'angle, demandant de minutieux réglages d'espacement."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn20",
+      "m": "pact",
+      "title": "Réaliser une peinture bouddhique sacrée : {a}",
+      "ladder": [
+        "un sanctuaire d'esprit montagnard en ermitage",
+        "un pavillon des Sept Étoiles de temple villageois",
+        "des rouleaux des Dix Rois pour un monastère",
+        "un rouleau d'Avalokitesvara de la Lune sur l'Eau",
+        "un tableau du Bouddha des Trois Âges de grande salle",
+        "des rouleaux des Huit Scènes du Pic du Vautour",
+        "une peinture du Nectar sacré pour un rite terre-et-eau",
+        "un rouleau du Paradis aux Neuf Degrés pour un temple royal",
+        "une bannière géante de plein air pour un grand monastère",
+        "un Amitabha aux traits d'or pour la chapelle du palais"
+      ],
+      "n": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "pn21",
+      "m": "scene",
+      "title": "Capter l'atmosphère nocturne et les lanternes dans {a}",
+      "ladder": [
+        "une veillée arrosée sous la pleine lune au pavillon du village",
+        "un cortège de lanternes sur un ruisseau printanier",
+        "une cour de temple montagnard emplie de lanternes de lotus",
+        "un départ de barques de pêche aux torches hors du port",
+        "un récital de cithare dans le jardin secret d'un lettré",
+        "un banquet nocturne en barque sur l'étang du gouverneur",
+        "la foule lumineuse de la Fête des Lanternes à Jongno",
+        "les réjouissances des lettrés de l'Académie royale",
+        "un banquet nocturne de cour pour l'anniversaire du prince",
+        "un festin royal nocturne au bassin Buyong à Changdeokgung"
+      ],
+      "scene": {
+        "setup": "Dans {a}, les lanternes vacillantes qui percent l'obscurité doivent briller par les seuls dégradés d'encre et lavis subtils. Un fond trop sombre noie les silhouettes, tandis qu'un lavis trop clair efface le charme nocturne.",
+        "opts": [
+          {
+            "t": "Créer peu à peu un profond crépuscule par de fins lavis d'encre tout en réservant de chauds halos ambrés autour des lanternes",
+            "stat": "cra",
+            "ok": "Une douce chaleur semblait rayonner du papier, composant une scène nocturne d'une lueur saisissante.",
+            "ko": "Un second lavis posé trop tôt a laissé une légère auréole, fondue habilement en brume du soir."
+          },
+          {
+            "t": "Saisir avec acuité les visages éclairés par les flammes et l'angle des ombres pour animer la fête",
+            "stat": "tac",
+            "ok": "Rires et musique semblaient s'élever de l'ombre dans un chef-d'œuvre plein de vie.",
+            "ko": "À trop soigner les visages, les crêtes lointaines s'assombrirent jusqu'à ce que des contours argentés les sauvent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn22",
+      "m": "pact",
+      "title": "Dessiner les gravures sur bois pour {a}",
+      "ladder": [
+        "un abécédaire enfantin du Classique des Mille Caractères",
+        "un almanach agricole mensuel pour foyers ruraux",
+        "une édition gravée populaire du Chant de Chunhyang",
+        "une édition prisée en librairie du Conte de Simcheong",
+        "un manuel illustré d'armes à la lance et au sabre",
+        "un recueil de piété filiale pour les écoles locales",
+        "un traité officiel des Cinq Préceptes moraux",
+        "un recueil médical illustré de plantes curatives",
+        "un traité musical de cour illustrant instruments et insignes",
+        "le code cérémoniel illustré des Cinq Rites d'État"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "pn23",
+      "m": "scene",
+      "title": "Peindre un paysage estival à l'encre sur {a}",
+      "ladder": [
+        "un simple éventail de papier blanc pour un ancien",
+        "un éventail pliant ordinaire de lettré du marché",
+        "un éventail en bambou à fines lamelles façonné à Jeonju",
+        "un éventail de danse peint pour une célèbre artiste",
+        "un éventail pliant en grand bambou de Naju",
+        "un éventail laqué offert pour la fête de Dano",
+        "un grand éventail à cinquante brins offert par un gouverneur",
+        "un éventail diplomatique doré à la feuille pour une ambassade",
+        "un éventail du Bureau royal remis à un inspecteur secret",
+        "un éventail huilé suprême présenté au trône pour Dano"
+      ],
+      "scene": {
+        "setup": "Les brins de bambou serrés strient le papier sur {a}, exigeant un trait fluide de monts et d'eaux sans accroc. Si la pointe accroche une nervure, l'encre gicle et gâche irrémédiablement l'éventail.",
+        "opts": [
+          {
+            "t": "Maintenir le poignet libre en l'air pour glisser souplement sur les nervures de bambou en courbes fluides",
+            "stat": "cra",
+            "ok": "Un vent frais de rivière et des cascades se sont déployés sur l'arc, chassant la chaleur à chaque battement.",
+            "ko": "Un rebond sur le brin central a projeté deux gouttes d'encre, habilement changées en hirondelles en vol."
+          },
+          {
+            "t": "Laisser le bas étroit dégagé et ancrer pins et rochers uniquement le long du large arc supérieur",
+            "stat": "tac",
+            "ok": "Un vide harmonieux dévoilait le paysage brin après brin au dépliage, charmant chaque destinataire.",
+            "ko": "Ce large vide paraissait un peu nu jusqu'à ce qu'un sceau et un court poème viennent équilibrer l'arc."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pn24",
+      "m": "pact",
+      "title": "Former {a} au trait de pinceau",
+      "ladder": [
+        "le benjamin d'atelier qui apprend à broyer l'encre",
+        "un apprenti novice s'exerçant aux lignes droites",
+        "un jeune élève qui mélange les pigments minéraux",
+        "un jeune artisan travaillant le modelé des roches",
+        "un étudiant zélé maîtrisant le trait fin de portrait",
+        "un élève préparant son entrée au Bureau de Peinture",
+        "le disciple d'un maître charpentier étudiant les motifs de poutre",
+        "un jeune peintre du Bureau visant les honneurs du concours",
+        "un artiste adjoint de cour chargé des rouleaux protocolaires",
+        "un disciple principal héritier de la lignée d'atelier"
+      ],
+      "n": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "pn25",
+      "m": "scene",
+      "title": "Prouver sa véritable maîtrise en critique picturale contre {a}",
+      "ladder": [
+        "un vieux peintre aguerri renommé au marché voisin",
+        "un fin connaisseur de l'encre de la galerie locale",
+        "un artiste itinérant vantard venu d'une autre province",
+        "un lettré fidèle à l'encre de l'École du Sud",
+        "un maître du Nord réputé pour ses pigments minéraux éclatants",
+        "un interprète-peintre rompu aux ombres et perspectives occidentales",
+        "un doyen traditionaliste du Bureau de Peinture",
+        "un prodige soutenu par les riches collectionneurs de la capitale",
+        "un maître peintre étranger accompagnant une ambassade",
+        "le grand maître suprême célébré dans tout le royaume"
+      ],
+      "scene": {
+        "setup": "Connaisseurs et curieux se pressent alors qu'une œuvre neuve côtoie celle peinte par {a} pour un jugement public. Les artifices ne trompent personne ici : seule une résonance vivante capable de couper le souffle consacre la vraie maîtrise.",
+        "opts": [
+          {
+            "t": "Déployer des contrastes audacieux et un trait vigoureux des paysages de Joseon affûté toute une vie",
+            "stat": "cra",
+            "ok": "Une vitalité saisissante et une noble clarté ont amené même le rival à s'incliner avec un respect sincère.",
+            "ko": "Une vigueur égale a suscité les éloges, bien que des touches finales un peu rudes aient conclu sur un nul."
+          },
+          {
+            "t": "Saluer d'abord avec grâce les qualités du style rival, puis dévoiler la philosophie sereine du rouleau",
+            "stat": "cha",
+            "ok": "Un esprit généreux et une vision artistique profonde ont conquis l'assemblée, couronnant l'œuvre suprême.",
+            "ko": "De généreux éloges ont clos la rencontre avec chaleur, laissant nostalgiques ceux qui espéraient un duel plus vif."
+          }
+        ]
+      }
+    }
+  ]
+}

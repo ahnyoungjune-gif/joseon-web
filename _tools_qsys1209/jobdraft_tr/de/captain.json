@@ -1,0 +1,676 @@
+{
+  "job": "captain",
+  "name": "Kapitän",
+  "chapters": [
+    "Obmann einer kleinen Flussfähre",
+    "Schiffsführer eines Flussfrachtkahns",
+    "Anführer einer Küstenfischerflotte",
+    "Vertragsschiffsherr der Hafenherberge",
+    "Handelskapitän auf dem Westmeer",
+    "Geleitkapitän der Steuergetreideflotte",
+    "Reeder eines Hochseehandelsschiffs",
+    "Flottenmeister des Getreidetransports",
+    "Erster Kapitän des Gesandtschaftsschiffs",
+    "Großkapitän über die Meere der acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "cp01",
+      "m": "scene",
+      "title": "Wetterzeichen prüfen und den Ankerlicht-Befehl geben: {a}",
+      "ladder": [
+        "Morgendlicher Flussnebel unter dem Halbmond",
+        "Ruhiges Niedrigwasser der schwachen Nipptide",
+        "Randvoll auflaufende Springflut bei Vollmond",
+        "Abendhimmel über dem Westmeer unterm Großen Wagen",
+        "Tief streichende Möwen als Vorboten des Südwinds",
+        "Trüber Seenebel mit zitternder Kompassnadel",
+        "Scharfer Nordwestmonsun zur Wintersonnenwende",
+        "Abendlicher Gezeitenwechsel im Chilsan-Meer",
+        "Helles Südgestirn am klaren Himmel nach dem Taifun",
+        "Große Springtide mit kreuzenden Strömen vor Heuksan"
+      ],
+      "scene": {
+        "setup": "{a} — Die Frachtherren drängen ungeduldig zum sofortigen Auslaufen, doch vor der Hafeneinfahrt stehen deutliche Zeichen über dem Wasser. Als Herr über Schiff und Leben gilt es entschieden festzulegen, ob jetzt gesegelt oder gewartet wird.",
+        "opts": [
+          {
+            "t": "Alte Bordbücher mit Sternstand und Windrichtung abgleichen und das sicherste Fenster für günstigen Wind bestimmen",
+            "stat": "int",
+            "ok": "Genau wie berechnet öffnete sich das Fahrwasser mit Rückenwind und trug das Schiff rasch und sicher ans Ziel.",
+            "ko": "Der Wind drehte etwas langsamer als gedacht, sodass wir kurz vor der Hafenmündung nochmals ankern mussten."
+          },
+          {
+            "t": "Ungeduldige Kaufleute und Schiffer an Deck versammeln und würdevoll darlegen, warum Abwarten alle rettet",
+            "stat": "cha",
+            "ok": "Unerschütterliche Ruhe überzeugte selbst die Frachtherren, die nickten und sich ganz dem Befehl fügten.",
+            "ko": "Ein hitziger Kaufmann murrte bis zum Ablegen weiter und musste geduldig beschwichtigt werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp02",
+      "m": "voyage",
+      "title": "Steuerkorn und Tributgüter sicher ans Ziel führen: {a}",
+      "ladder": [
+        "Getreideroute ab Speicher Gongsegot in der Asan-Bucht",
+        "Wasserweg ab Speicher Seongdang an der Geum-Mündung",
+        "Flussroute ab Speicher Yeongsan bei Naju",
+        "Westmeer-Getreidelinie ab Speicher Beopseong bei Yeonggwang",
+        "Fluss-See-Verbindung ab Speicher Hamna in Hamyeol",
+        "Südmeerroute ab Speicher Gasan bei Jinju",
+        "Unterlaufroute des Nakdong ab Speicher Samnang",
+        "Süd-Han-Wasserweg ab Speicher Gaheung bei Chungju",
+        "Flussstrecke über Yeoju ab Speicher Heungwon bei Wonju",
+        "Direktroute aller neun Südspeicher nach Hanyang"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "cp03",
+      "m": "scene",
+      "title": "Frachtlohn und Haftungsvertrag aushandeln: {a}",
+      "ladder": [
+        "Brennmeister einer Tonkrugwerkstatt am Flussufer",
+        "Küstenherr über weite Salzpfannen",
+        "Kräuterkaufmann der Handelsgilde aus Gaeseong",
+        "Großer Salzfisch-Kontorherr aus Ganggyeong",
+        "Messingwaren-Kaufmannsgilde aus Anseong",
+        "Seidenhändler der Sechs Hofläden aus Hanyang",
+        "Finanzschreiber der Provinzverwaltung für Steuerreis",
+        "Grenzhandelskaufmann für Ginseng aus Uiju",
+        "Großhändler für Überseewaren aus Dongnae",
+        "Beamter der Tributbehörde für königliche Hofgüter"
+      ],
+      "scene": {
+        "setup": "{a} — Für eine große Fracht will der Auftraggeber den Tarif drücken und verlangt zugleich vollen Ersatz für jedes im Sturm durchnässte Bündel. Wer hier vorschnell sein Siegel setzt, steht am Ende mit leeren Händen und Schulden da.",
+        "opts": [
+          {
+            "t": "Strecke und Gefahrenzuschlag Punkt für Punkt vorrechnen sowie höhere Gewalt und halbe Anzahlung festschreiben",
+            "stat": "biz",
+            "ok": "Klare Rechnung und triftige Gründe überzeugten das Gegenüber, zu großzügigen Bedingungen zu unterzeichnen.",
+            "ko": "Zu scharfes Feilschen um jede Klausel erhitzte die Gemüter, bis ein Vermittler den Kompromiss rettete."
+          },
+          {
+            "t": "Mit unfallfreier Bilanz und pünktlicher Ankunft werben und stattdessen einen Aufschlag für Verlässlichkeit erzielen",
+            "stat": "spe",
+            "ok": "Souveräne Worte gewannen Vertrauen auf Anhieb und brachten Aufgeld samt Folgeauftrag der nächsten Saison.",
+            "ko": "Ein knapp zugesagter Ankunftstermin hielt auf der gesamten Fahrt die Anspannung hoch."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp04",
+      "m": "voyage",
+      "title": "Handelsflotte führen und Lieferfristen wahren: {a}",
+      "ladder": [
+        "Binnenwasserweg von Yesan nach Ganggyeong",
+        "Fischroute zwischen Boryeong und Wonsando",
+        "Seladon- und Reisroute vor Haenam und Gangjin",
+        "Südmeer-Marktroute zwischen Yeosu und Suncheon",
+        "Trockenfischlinie von Tongyeong nach Masan",
+        "Außenhandelsroute vor Busan und Dongnae",
+        "Ostmeer-Küstenlinie von Pohang nach Gangneung",
+        "Nördliche Seelachsroute von Wonsan nach Dancheon",
+        "Daedong-Flussweg von Jinnampo nach Pyeongyang",
+        "Große Westmeer-Längsroute von Jemulpo nach Uiju"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "id": "cp05",
+      "m": "scene",
+      "title": "Vor aufziehender Sturmwand rechtzeitig Schutzbucht anlaufen: {a}",
+      "ladder": [
+        "Schilfgesäumte stille Flussbucht hinter der Biegung",
+        "Schmale Felsbucht im Windschatten steiler Klippen",
+        "Abgelegener Fischerhafen im dichten Kiefernring",
+        "Hinter Sandbänken geschütztes stilles Innenbecken",
+        "Natürlicher Windschutzhafen zwischen zwei Nachbarinseln",
+        "Tiefe Meeresbucht unter dem Signalfeuerturm der Flotte",
+        "Geschützter Ankerplatz auf der Innenseite von Gunsando",
+        "Windabgewandte Zufluchtsbucht hinter der Insel Wido",
+        "Ruhiges Binnenwasser zwischen den drei Inseln von Geomundo",
+        "Steingeschützter Nothafen Hwabukpo auf Jeju"
+      ],
+      "scene": {
+        "setup": "{a} — Schwarzrote Wolken färben die Kimm und schwüle Böen frischen auf, doch der Steuermann drängt aus Fristangst aufs Weitersegeln. Läuft das Schiff nicht sofort die geschützte Einfahrt an, droht bei Dunkelheit schweres Unheil.",
+        "opts": [
+          {
+            "t": "Wolkenzug und Distanz berechnen und unverzüglich die sicherste Ansteuerung zum ersten Ankerplatz befehlen",
+            "stat": "tac",
+            "ok": "Kaum griff der Anker im Grund, brach draußen das Unwetter los, und die Mannschaft pries meine Weitsicht.",
+            "ko": "In der engen Rinne drängten sich weitere Schutzsuchende, sodass uns erste Schauer beim Anlegen trafen."
+          },
+          {
+            "t": "Jede Verspätungshaftung persönlich übernehmen und mit machtvollem Befehl die schwankende Crew geschlossen lenken",
+            "stat": "cha",
+            "ok": "Entschlossene Führung beendete jedes Murren und brachte Schiff wie Fracht unversehrt durch den Sturm.",
+            "ko": "Der gekränkte Stolz des Steuermanns musste an Land erst bei einem Becher Wein wieder geglättet werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp06",
+      "m": "voyage",
+      "title": "Fangflotte führen und reiche Saisonbeute einfahren: {a}",
+      "ladder": [
+        "Frühlings-Sardellenflotte an der Han-Mündung",
+        "Garnelenfanggeschwader vor Seongmodo bei Ganghwa",
+        "Frühlings-Umberfischflotte vor der Insel Yeonpyeongdo",
+        "Sardellen-Zugnetzflotte der Gogunsan-Inseln",
+        "Adlerfisch-Fangverband im Chilsan-Meer vor Yeonggwang",
+        "Makrelenflotte vor Wando und Cheongsando",
+        "Winter-Kabeljauflotte vor Oepo auf Geoje",
+        "Große Herbst-Heringsflotte der Bucht von Yeongil",
+        "Winter-Seelachsflotte vor Sokcho und Goseong",
+        "Großes Hochsee-Walfanggeschwader im Ostmeer"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "cp07",
+      "m": "scene",
+      "title": "Nach Piratenwarnung sicheren Umweg auf See bahnen: {a}",
+      "ladder": [
+        "Nebelreiche abgelegene Inselenge im Westmeer",
+        "Strömungsträge Zufahrt vor dem Küstenspeicher",
+        "Verwinkelte Riffpassage im südlichen Inselmeer",
+        "Offene Handelsrinne im Gelben Meer unter Räuberblick",
+        "Äußeres Südmeer mit versprengten Küstenplünderern",
+        "Unbewohnte Inselstraße mit lauernden Seeräubern",
+        "Von Schmugglerschiffen durchsetztes Nordwestgewässer",
+        "Äußere Chilsan-Rinne auf der Route der Getreideschiffe",
+        "Nach Sturm unbewachte Passage Richtung Tsushima",
+        "Von Schatzgerüchten umwehte Grenze zum Ostchinesischen Meer"
+      ],
+      "scene": {
+        "setup": "{a} — Düstere Kunde von einem geplünderten Handelsschiff liegt über dem nahen Seegebiet. Ein weiter Bogen über offene See macht das Trinkwasser knapp, doch die Abkürzung setzt Fracht und Leben aufs Spiel.",
+        "opts": [
+          {
+            "t": "Seekarten und Lotungen genau abgleichen und eine nächtliche Außenroute außer Sicht feindlicher Ausgucke wählen",
+            "stat": "int",
+            "ok": "Weit außerhalb der Späher glitt das Schiff unbemerkt vorbei und meisterte die Passage ohne einen Pfeilschuss.",
+            "ko": "Der weite Umweg zwang zum Rationieren des Trinkwassers, sodass wir mit trockenen Lippen einliefen."
+          },
+          {
+            "t": "Tagsüber alte Netze als armes Fischerboot tarnen und erst im Nachtnebel volle Segel setzen",
+            "stat": "tac",
+            "ok": "Verdächtige Schiffe am Horizont hielten uns für einen leeren Fischkutter und ließen uns unbehelligt ziehen.",
+            "ko": "Die Tarnnetze nahmen Wind aus den Segeln und hielten die Wachen in der Dunkelheit in ständiger Spannung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp08",
+      "m": "voyage",
+      "title": "Nach Kompasspeilung das offene Meer bezwingen: {a}",
+      "ladder": [
+        "Direkte Westmeerquerung vor der Halbinsel Anheung",
+        "Weiter Hochseeweg zwischen Heuksando und Hongdo",
+        "Überfahrt von Haenam durch die Straße von Chuja nach Jeju",
+        "Offene Seeroute von Cheongsando nach Sanjipo auf Jeju",
+        "Überseeroute von Busanpo nach Izuhara auf Tsushima",
+        "Direktkurs durchs Ostmeer von Gangneung nach Ulleungdo",
+        "Küstenumrundung am Kap Jangsangot bis zur Yalu-Mündung",
+        "Nordroute vor Nokdundo an der Tumen-Mündung",
+        "Ferne Südroute über die offene See hinter Heuksan",
+        "Gesandtschaftsseeweg über Tsushima bis nach Osaka"
+      ],
+      "n": [1, 2, 3, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "cp09",
+      "m": "scene",
+      "title": "Streit schlichten und Anteile gerecht verteilen: {a}",
+      "ladder": [
+        "Frisch angeheuerte Neulinge und altgediente Ruderer",
+        "Netzfischer und Steuerleute eines voll beladenen Fangboots",
+        "Um Nachtwachen streitende Decksmannschaft",
+        "Über Entladeprämien uneinige Hafenträger",
+        "Hochseeschiffer nach überstandenem schwerem Sturm",
+        "Fernhandelsmatrosen nach weiter Überfahrt",
+        "Getreideschiff-Ruderer nach bezwungener Stromenge",
+        "Geleitsoldaten vor der Verteilung von Prisengut",
+        "Schiffsgenossen bei der Teilung des Überseegewinns",
+        "Heimgekehrte Seeleute der großen Gesandtschaftsflotte"
+      ],
+      "scene": {
+        "setup": "{a} — Kaum fällt nach harter Fahrt der Anker im Hafen, entbrennt lauter Streit darüber, wer die schwerste Last trug. Spricht sich ungerechte Behandlung herum, findet sich beim nächsten Auslaufen keine fähige Mannschaft mehr.",
+        "opts": [
+          {
+            "t": "Vereinbarte Rangtarife und Gefahrenlisten offen auslegen und jeden Anteil auf die letzte Münze klar abrechnen",
+            "stat": "biz",
+            "ok": "Angesichts transparenter Zahlen nahm jeder zufrieden seinen Lohn und bat gleich um die nächste Heuer.",
+            "ko": "Strenge Abrechnung ließ den jüngsten Laufburschen enttäuscht zurück, bis ein kleines Reisegeld ihn tröstete."
+          },
+          {
+            "t": "Zuerst den Einsatz an den härtesten Posten ehren und aus eigener Tasche ein kräftiges Hafenfest spendieren",
+            "stat": "cha",
+            "ok": "Großzügigkeit löste jeden Groll sofort auf und schweißte die Crew in unverbrüchlicher Treue zusammen.",
+            "ko": "Die ausgelassene Feier trieb die Zeche ordentlich hoch und machte den eigenen Geldbeutel merklich leichter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp10",
+      "m": "voyage",
+      "title": "Hohe Würdenträger als Geleitkapitän sicher befördern: {a}",
+      "ladder": [
+        "Amtsantrittsschiff eines neu ernannten Landrats samt Familie",
+        "Chronistenschiff zur Lüftung der Reichsannalen auf Ganghwa",
+        "Sammelschiff für Prüflinge auf dem Weg nach Hanyang",
+        "Überfahrtsschiff des neuen Inselgouverneurs von Jeju",
+        "Geheimes Inspektionsboot eines königlichen Geheimkommissars",
+        "Insel-Visitationsschiff des Provinzgouverneurs von Jeolla",
+        "Amtliches Wach- und Inspektionsschiff nach Ulleungdo",
+        "Diplomatisches Dolmetscherschiff nach Tsushima",
+        "Regierungsschiff zur Rückführung schiffbrüchiger Adliger aus Ryukyu",
+        "Prunkvolles Hauptschiff des Obergesandten nach Japan"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "cp11",
+      "m": "scene",
+      "title": "Schiffspapiere vorweisen und Durchfahrtserlaubnis erwirken: {a}",
+      "ladder": [
+        "Fährkontrollposten Yanghwajin am Eingang des Han-Flusses",
+        "Meerengen-Wachposten Chojijin auf Ganghwa",
+        "Flottenstützpunkt Anheungjin der Marine von Chungcheong",
+        "Steuerkorn-Kontrollreede am Speicher von Gunsan",
+        "Wachgeschwader des linken Flottenkommandos vor Yeosu",
+        "Hauptreede des Drei-Provinzen-Flottenamts vor Tongyeong",
+        "Hafenwachstelle Busanjin vor dem Handelskontor in Dongnae",
+        "Küstenverteidigungsposten Seoncheon in Pyeongan",
+        "Amtliches Hafentor Jocheonpo unter dem Magistrat von Jeju",
+        "Grenzdurchsuchungsposten Yongampo an der Yalu-Mündung"
+      ],
+      "scene": {
+        "setup": "{a} — Bewaffnete Wachschiffe sperren die Rinne und stoppen die Fahrt zur Kontrolle. Weicht auch nur ein Schriftzeichen zwischen Frachtliste und Mannschaftsrolle ab, droht Festsetzung unter Schmuggelverdacht.",
+        "opts": [
+          {
+            "t": "Amtliche Reisepässe und Frachtsiegel klar und formvollendet erläutern, sodass kein Hauch von Zweifel aufkommt",
+            "stat": "spe",
+            "ok": "Angetan von sicherer Form und Rede wünschte der Marineoffizier guten Wind und gab die Durchfahrt sofort frei.",
+            "ko": "Ein kleinlicher Schreiber verglich selbst die Pinselstriche und verzögerte die Weiterfahrt über das Hochwasser hinaus."
+          },
+          {
+            "t": "Den Laderaum vorab streng nach Sperrgutregeln ordnen, damit die Prüfer alles auf einen Blick abnehmen",
+            "stat": "int",
+            "ok": "Mustergültige Stauung verkürzte die Beschau drastisch und ließ uns weit vor anderen Wartenden auslaufen.",
+            "ko": "Ein Matrose meldete sein Privatbündel verspätet, was hektisches Nachtragen auf der Liste erforderte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp12",
+      "m": "voyage",
+      "title": "Wassertiefen loten und sichere Fahrrinnen erschließen: {a}",
+      "ladder": [
+        "Han-Flussmündung mit ständig wandernden Sandbänken",
+        "Verzweigtes Wattpriel-Labyrinth der Bucht von Asan",
+        "Felsdurchsetzte Meerenge vor Anmyeondo bei Taean",
+        "Inselgewirr zwischen tausend Eilanden vor Sinan",
+        "Strudelreiche Stromenge Myeongnyang vor Jindo",
+        "Steingespickte Untiefen vor der Insel Sonjukdo",
+        "Kreuzsee am Zusammenfluss von Nakdong und Gadeokdo",
+        "Sturmumtoste Küstenbiegung rund um das Kap Homigot",
+        "Nebelfalle zwischen Baengnyeongdo und Kap Jangsangot",
+        "Aufeinanderprallende Hochseeströme südlich Richtung Ieodo"
+      ],
+      "n": [1, 1, 2, 3, 4, 4, 5, 6, 7, 9]
+    },
+    {
+      "id": "cp13",
+      "m": "scene",
+      "title": "Bei Schlagseite Fracht über Bord werfen, um das Schiff zu retten: {a}",
+      "ladder": [
+        "Sperrige Kramfässer an der äußeren Bordwand",
+        "Vollgesogene schwere Salzsäcke an Deck",
+        "Bündel aus billiger Tonware und Gusseisentöpfen",
+        "Als Reserve mitgeführte schwere Bauholzstämme",
+        "Halbe Ladung anvertrauter Salzfischkrüge",
+        "Zwanzig Ballen Vertragstuch einer Kaufmannsgilde",
+        "Gebrochener Ersatzmast samt schwerem Zweitanker",
+        "Private Luxustruhen eines ländlichen Grundherrn",
+        "Teilbestand an Seide und Heilkräutern für den Grenzhandel",
+        "Oberdecksäcke mit Steuerkorn auf einem Großtransporter"
+      ],
+      "scene": {
+        "setup": "{a} — In schwerer See schrammt der Kiel und legt das Schiff gefährlich schräg, während blasse Matrosen auf Befehl warten. Wird jetzt nicht augenblicklich Ballast geopfert, versinken Rumpf und Mannschaft gemeinsam in der Tiefe.",
+        "opts": [
+          {
+            "t": "Auftrieb und Gegengewicht kühl berechnen und nur die exakt nötige Mindestmenge abwerfen lassen",
+            "stat": "tac",
+            "ok": "Kaum fiel das berechnete Gewicht, richtete sich der Rumpf waagerecht auf und rettete Crew wie Hauptfracht.",
+            "ko": "Vorsichtiges Abwerfen in kleinen Stücken ließ noch einen schweren Brecher überkommen, ehe das Deck ruhig lag."
+          },
+          {
+            "t": "Mit eigenem Vermögen für den Verlust bürgen und Leben über Fracht stellen, um erstarrte Hände in Bewegung zu setzen",
+            "stat": "cha",
+            "ok": "Auf den entschlossenen Ruf packten alle zu, retteten das Schiff und fanden später Verständnis beim Frachtherrn.",
+            "ko": "Alle Leben waren gerettet, doch im Hafen kostete die Rechtfertigung vor den Kaufleuten zähe Gespräche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp14",
+      "m": "voyage",
+      "title": "Hilfsreis verschiffen und hungernde Küstenorte versorgen: {a}",
+      "ladder": [
+        "Überschwemmte Uferdörfer am Unterlauf des Han-Flusses",
+        "Von Dürre geplagte Küstensiedlungen auf Gyodongdo",
+        "Vom Taifun verwüstete Fischerdörfer auf Deokjeokdo",
+        "Unter Frühjahrshunger leidende Häfen auf Anmyeondo",
+        "Durch Sturm abgeschnittene Fischerorte auf Wido",
+        "Von Sturmflut getroffene Außeninsel Heuksando",
+        "Nach Missernte darbende Inseldörfer südlich von Jindo",
+        "Unter Kälteschäden leidende Küstenkreise in Hamgyeong",
+        "Von Hungersnot bedrängter Hafen Jeongui auf Jeju",
+        "Notleidende Inselwelt der gesamten südlichen Provinzen"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "id": "cp15",
+      "m": "scene",
+      "title": "Flottenverband im dichten Seenebel geschlossen führen: {a}",
+      "ladder": [
+        "Drei Küstenboote auf Sardellenfang",
+        "Fünf Salzfrachtkähne auf Fahrt nach Ganggyeong",
+        "Sieben mittelgroße Fangschiffe im Südmeer",
+        "Handelsgeleitzug verbündeter Westmeer-Kontore",
+        "Steuergetreidegeschwader des Speichers von Chungcheong",
+        "Großer Getreidekonvoi ab Speicher Yeongsan in Honam",
+        "Bewaffnete Nachschubflottille für den Heeresproviant",
+        "Amtlicher Schiffskonvoi mit Tributpferden aus Jeju",
+        "Dolmetschergeschwader auf Überfahrt nach Tsushima",
+        "Großflotte des Haupt- und Nebengesandten"
+      ],
+      "scene": {
+        "setup": "{a} — Undurchdringlicher Seenebel senkt sich aufs Wasser und verschluckt jeden Schatten der nachfolgenden Schiffe. Mit Klang- und Laternenzeichen muss der Verband geführt werden, damit kein Boot rammt oder abtreibt.",
+        "opts": [
+          {
+            "t": "Gong- und Trommelschläge als feste Codes für Tempo und Kurswechsel setzen und gleichen Abstand wahren",
+            "stat": "tac",
+            "ok": "Als der Nebel aufklarte, schwamm der gesamte Verband vollzählig in unveränderter Ordnung nebeneinander.",
+            "ko": "Wellendonner verschluckte die Trommel, sodass das Schlussboot kurz zurückfiel, ehe der Gong es heranführte."
+          },
+          {
+            "t": "Die Strömungsdrift einrechnen und langsamere Schiffe direkt hinter das Führungsschiff setzen",
+            "stat": "int",
+            "ok": "Am Tempo des Langsamsten ausgerichtet verschwand jede Rammgefahr, und alle erreichten sicher den Hafen.",
+            "ko": "Das Umstellen der Formation drosselte die Fahrt, sodass wir erst nach der geplanten Tide einliefen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp16",
+      "m": "voyage",
+      "title": "Fähige Seeleute für eine Elitemannschaft anwerben: {a}",
+      "ladder": [
+        "Treffplatz der Flussschiffer an der Fähre von Mapo",
+        "Binnenschiffermarkt am Hafenkai von Ganggyeong",
+        "Anwerbestelle für Getreideruderer in Gunsanpo",
+        "Seemannsschenke an der Yeongsan-Mündung in Mokpo",
+        "Wartehalle für Hochseematrosen in Beopseongpo",
+        "Dorf gedienter Marineruderer nahe dem Flottenamt Yeosu",
+        "Siedlung erfahrener Steuerleute auf Hansando bei Tongyeong",
+        "Lotsenstube für die Tsushima-Rinne in Busanpo",
+        "Gilde fernfahrtserprobter Schiffsmeister in Jemulpo",
+        "Große Schifferstube Seogang für Spitzenleute aller Provinzen"
+      ],
+      "n": [1, 1, 2, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "cp17",
+      "m": "scene",
+      "title": "Schiffsbau auf der Werft mit dem Zimmermeister prüfen: {a}",
+      "ladder": [
+        "Flachbodiges Fährboot für breite Flussübergänge",
+        "Stromschnellenfestes Flussboot aus hartem Eichenholz",
+        "Wellenwendiges Küstenfischerboot",
+        "Tragfähiger Flachbodenfrachter für das Westmeer",
+        "Salzwasserfestes Hochseeschiff aus Nusseibenholz",
+        "Robuster Getreidesegler für tausend Sack Steuerkorn",
+        "Dickwandiges Handelsschiff aus wetterfestem Zedernholz",
+        "Wendiger Schnellsegler für den Geleitschutz",
+        "Großes Überseehandelsschiff mit doppelter Kiefernhaut",
+        "Taifunfestes Pavillonschiff für Staatsgesandtschaften"
+      ],
+      "scene": {
+        "setup": "{a} — Vor der neuen Reise ragt auf dem Werftplatz das Spantengerüst des Neubaus empor. Prüft der Kapitän Trocknungsgrad und Holznägel nicht eigenhändig, drohen verzogene Planken auf rauer See zum Verhängnis zu werden.",
+        "opts": [
+          {
+            "t": "Kiel und Plankenfugen eigenhändig abklopfen und astiges Weichholz konsequent gegen dichte Rotkiefer tauschen lassen",
+            "stat": "cra",
+            "ok": "Mein geschulter Blick beeindruckte selbst die Meister und schuf ein Schiff von makelloser Festigkeit und Lage.",
+            "ko": "Die Nachlese besseren Holzes schob den Stapellauf leicht hinaus, bescherte dafür aber einen grundsoliden Rumpf."
+          },
+          {
+            "t": "Holzgeld und Handwerkerlohn großzügig vorstrecken und im Gegenzug feste Baufrist samt Dichtheitsbürgschaft sichern",
+            "stat": "biz",
+            "ok": "Angespornte Schiffbauer arbeiteten mit voller Hingabe und übergaben pünktlich ein tadelloses Fahrzeug.",
+            "ko": "Der hohe Vorschuss hielt die Kasse eng, bis die Einnahmen der Jungfernfahrt wieder Luft verschafften."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp18",
+      "m": "voyage",
+      "title": "Frachtprivileg sichern und exklusive Schiffsrouten betreiben: {a}",
+      "ladder": [
+        "Brennholz- und Bauholzfrachtrecht am Süd-Han bei Yangpyeong",
+        "Porzellan-Umschlagrecht an der Fähre Ipo bei Yeoju",
+        "Salz- und Garnelenlinie ab Gapgot auf Ganghwa",
+        "Exklusivfähre der feinen Ramiehändler von Hansan",
+        "Stammschiff der Reiskontore von Yeongsanpo bei Naju",
+        "Hanf- und Heilkräuter-Schifffahrtsrecht am Nakdong bei Andong",
+        "Sonderlinie für Trockendorsch ab dem Hafen Wonsan",
+        "Westmeer-Umschlaglinie der Grenzkaufleute von Uiju",
+        "Alleinfrachtrecht für Kupfer und Schwefel in Dongnae",
+        "Hauptfrachtlinie der Flusshändler für die Hofläden Hanyangs"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 6, 7, 8, 9]
+    },
+    {
+      "id": "cp19",
+      "m": "scene",
+      "title": "Opfertisch am Bug richten und den Mut der Mannschaft einen: {a}",
+      "ladder": [
+        "Reiswein-Trankopfer für den Flussgeist an der Fähre",
+        "Schlichtes Auslaufritual am Schutzschrein des Küstendorfs",
+        "Fischerboot-Segnung vor dem ersten Auswerfen neuer Netze",
+        "Eberkopf-Opfer zur Taufe eines neuen Frachtkahns",
+        "Gemeinsames Frühlings-Fangfest der Hafenherbergen",
+        "Drachenkönig-Opfer vor der ersten Ausfahrt aufs Westmeer",
+        "Bittzeremonie für sichere Fahrt der Steuergetreideschiffe",
+        "Großes Meeresgeist-Ritual am heiligen Baum der Südküste",
+        "Feierliches Volle-Fahrt-Opfer einer Überseehandelsflotte",
+        "Staatliches Meeresgott-Opfer für das Gesandtschaftsschiff"
+      ],
+      "scene": {
+        "setup": "{a} — Vor gefährlicher Seestrecke geht banges Flüstern über böse Vorzeichen durch die Reihen der Schiffer. Als Schiffsherr gilt es, das Opfer am Bug würdig zu vollziehen, Furcht zu vertreiben und alle zu einer Gemeinschaft zu schmieden.",
+        "opts": [
+          {
+            "t": "Feierlich die erste Schale darbringen und verkünden, dass an Bord dieses Schiffs alle eine einzige Familie sind",
+            "stat": "cha",
+            "ok": "Warmes Vertrauen erfüllte das Deck und verwandelte unruhige Blicke in feste Entschlossenheit.",
+            "ko": "Der allzu ernste Tonfall ließ einige junge Neulinge vor Ehrfurcht erst recht steif die Schultern einziehen."
+          },
+          {
+            "t": "Schlagfertig günstige Zeichen des Meeresgeistes für Rückenwind deuten und Lächeln auf ernste Gesichter zaubern",
+            "stat": "spe",
+            "ok": "Herzlicher Zuspruch lockerte die Stimmung, und nach dem Teilen der Opferspeisen lief das Ablegen wie geschmiert.",
+            "ko": "Der Opferwein kreiste etwas zu reichlich, sodass schläfrige Ruderer vor dem Auslaufen kaltes Waschwasser brauchten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp20",
+      "m": "voyage",
+      "title": "Flotte mit Laternensignalen durch dunkle Gewässer leiten: {a}",
+      "ladder": [
+        "Stockfinstere Neumondrinne der Bucht von Gyeonggi",
+        "Wolkenverhangenes Außengewässer vor Taean",
+        "Lichterdurchzogene Nachtfischgründe im Chilsan-Meer",
+        "Von Inselschatten gesäumtes Nachtfahrwasser vor Wando",
+        "Nebelverhangene Nachtstraße von Hallyeosudo im Südmeer",
+        "Sternschnuppenhelle Tiefseewege im nächtlichen Ostmeer",
+        "Streng bewachtes Nordwestmeer unter Piratenwarnung",
+        "Mitternächtlicher Stromwechsel vor der Enge Uldolmok",
+        "Allein nach Sternlicht gesteuerte Nachtfahrt nach Jeju",
+        "Nächtliche Hochseeroute über die offene Seegrenze"
+      ],
+      "n": [1, 1, 2, 3, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "id": "cp21",
+      "m": "scene",
+      "title": "Steuerloses Schiff mit einem Notruder aus der Gefahr lenken: {a}",
+      "ladder": [
+        "In Stromschnellen gerissenes Flussholzfloß",
+        "Über einer Sandbank kreiselnder Frachtkahn",
+        "Von einer Windhose erfasstes Küstenfischerboot",
+        "Salztransporter mit gespaltenem Ruderblatt",
+        "Fahrgastschiff mit gebrochenem Pfosten auf offener See",
+        "Von reißender Strömung quergedrückter Vollfrachter",
+        "Im Rifffeld gefangenes Steuergetreideschiff aus Chungcheong",
+        "Im Auge des Sturms treibendes Überseehandelsschiff",
+        "Im nächtlichen Seenebel abgekommenes Amtsschiff",
+        "Großschiff mit zerschmettertem Tiefenruder auf hoher See"
+      ],
+      "scene": {
+        "setup": "{a} — Eine schwere Woge bricht das Ruder und wirft den Rumpf quer zur See, sodass Kentern unmittelbar bevorsteht. Klare Notbefehle müssen die ratlose Mannschaft sofort ordnen und den Bug wieder frontal in die Wellen drehen.",
+        "opts": [
+          {
+            "t": "Zwei lange Ersatzriemen beidseits am Heck als Behelfsruder verzurren und über die Segelstellung steuern lassen",
+            "stat": "int",
+            "ok": "Geistesgegenwärtige Improvisation gab dem Schiff Steuerkraft zurück und führte es sicher in den nächsten Hafen.",
+            "ko": "Bis beide Heckruder im Gleichtakt arbeiteten, krängte die Bordwand noch mehrmals bedenklich tief."
+          },
+          {
+            "t": "Schwere Taubündel als Schleppanker achtern ausbringen und den Rumpf ruhig entlang der Wellentäler stabilisieren",
+            "stat": "tac",
+            "ok": "Der Zug am Heck drehte den Bug von selbst gegen den Wind und bannte die Kentergefahr.",
+            "ko": "Die Schleppleinen fingen dicke Tangteppiche ein, deren Einholen hinterher schwere Muskelarbeit verlangte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp22",
+      "m": "voyage",
+      "title": "Havariertes Schiff aufspüren und sicher in den Hafen schleppen: {a}",
+      "ladder": [
+        "Mit gebrochenem Ruder abgetriebener Fährkahn",
+        "Im Küstennebel verirrtes Muschelboot aus dem Watt",
+        "Unter zerrissenem Segel treibendes Umberfischboot",
+        "Orientierungslos kreisende Salzbarke im Westmeer",
+        "Am Riff aufgeschrammter Frachtkahn im Südmeer",
+        "Nach dem Sturm vermisstes Hochseefischerboot",
+        "Ohne Trinkwasser umherirrendes Handelsschiff",
+        "Im Seegang entmastetes Steuergetreideschiff",
+        "Weit aufs Meer hinausgetriebenes Schiff aus Ryukyu",
+        "Nach einem Taifun um Hilfe signalisierendes Begleitschiff"
+      ],
+      "n": [1, 2, 2, 3, 4, 5, 5, 6, 7, 9]
+    },
+    {
+      "id": "cp23",
+      "m": "scene",
+      "title": "In fremdem Nothafen Wasser und Proviant erwirken: {a}",
+      "ladder": [
+        "Misstrauischer Vorsteher eines entlegenen Flussdorfs",
+        "Insel-Fischergemeinschaft im Westmeer mit knappen Brunnen",
+        "Wachsame Dorfälteste einer Bucht an der Südküste",
+        "Fremdenfeindlicher Vorsteher eines auswärtigen Hafenkontors",
+        "Vorrat streng hütender Marinekommandant der Küstenwache",
+        "Amtsleute eines mit Schutzsuchenden überfüllten Inselhafens",
+        "Küstenwachgarnison am Strand von Ulleungdo",
+        "Strenge Aufsichtsbeamte und Dolmetscher am Handelskontor",
+        "Küstenaufseher im Hafen Naha auf Ryukyu",
+        "Seeverteidigungsbeamte im Hafen Dengzhou auf Shandong"
+      ],
+      "scene": {
+        "setup": "{a} — Gegenwind hat Wasser und Brennholz an Bord aufgezehrt, doch am Ankerplatz verweigert man fremden Schiffen argwöhnisch den Landgang. Nur gütliches und rechtmäßiges Verhandeln sichert Nachschub für die Weiterfahrt.",
+        "opts": [
+          {
+            "t": "Schutzgrund und baldige Abreise höflich darlegen und frische Nachrichten vom Festland teilen, um Wohlwollen zu wecken",
+            "stat": "spe",
+            "ok": "Höfliches Auftreten und willkommene Neuigkeiten lösten das Misstrauen und brachten Quellwasser samt trockenem Holz.",
+            "ko": "Langes Befragen kostete Geduld, und nur zwei Matrosen durften stellvertretend Wasserfässer an Land holen."
+          },
+          {
+            "t": "Einen Teil der regionalen Bordwaren zu gutem Kurs zum Tausch anbieten und reichlich Gemüse sowie Korn einhandeln",
+            "stat": "biz",
+            "ok": "Der beiderseits lohnende Handel erfreute die Gastgeber und füllte den Raum mit Obst, Korn und frischem Wasser.",
+            "ko": "Hohe Gegenforderungen vor Ort kosteten einen zusätzlichen Warenballen für volle Wasserfässer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cp24",
+      "m": "voyage",
+      "title": "Ins Führungsamt berufen werden und die Seeordnung festigen: {a}",
+      "ladder": [
+        "Vorsteher einer kleinen Flussschiffergilde",
+        "Hauptsprecher des Eignerbunds dreier Küstenhäfen",
+        "Aufseher der Frachtschiffervereinigung am Süd-Han",
+        "Vertreter der Salztransportflotte von Naepo in Chungcheong",
+        "Oberster Schiffsherr des Kontorverbands Ganggyeong-Gunsan",
+        "Hauptreeder der Hochseehandelsflotte von Jeolla",
+        "Gesamtsprecher der Geleitkapitäne der Steuergetreideflotte",
+        "Großvorsteher der Flussschiffergilde vor Hanyang",
+        "Oberster Reeder für Kontor- und Nordküstenhandel",
+        "Großkommodore aller Seewege der acht Provinzen"
+      ],
+      "n": [1, 2, 3, 4, 4, 5, 6, 7, 8, 10]
+    },
+    {
+      "id": "cp25",
+      "m": "scene",
+      "title": "Gesammelte Seeerfahrung in einem Seehandbuch vereinen: {a}",
+      "ladder": [
+        "Bildheft verborgener Unterwasserfelsen in Flussstromschnellen",
+        "Gezeitenmerkheft für Ebbe und Flut an Küstenfähren",
+        "Aufzeichnung sicherer Umgehungsrinnen im Westmeerwatt",
+        "Seekarte sicherer Durchfahrten im südlichen Inselmeer",
+        "Saisonales Windmerkblatt für die Fischgründe von Chilsan",
+        "Lotsenleitfaden für schwierige Getreiderouten im Südwesten",
+        "Strömungs- und Sternnavigationskarte der Straße von Jeju",
+        "Kompassregister für den Ostmeerweg nach Ulleungdo",
+        "Hochseeroutensammlung für Fahrten nach Tsushima",
+        "Große Seechronik sämtlicher Küsten und offenen Meere"
+      ],
+      "scene": {
+        "setup": "{a} — Wassertiefen, Riffe und wechselnde Winde aus unzähligen gefährlichen Fahrten sollen in einem Werk zusammengefasst werden. Nur wenn altes Augenmaß zu verlässlicher Schrift wird, bewahrt es künftige Seeleute vor dem Untergang.",
+        "opts": [
+          {
+            "t": "Kompasspeilungen, Sternhöhen und Wasserfärbung exakt abgleichen und zu fehlerfreien Richtwerten ordnen",
+            "stat": "int",
+            "ok": "Ein präzises Meisterwerk entstand, das unter Seefahrern bald wertvoller als pures Gold galt.",
+            "ko": "Sorgfältiges Gegenprüfen ließ die letzten zwei Abschnitte offen für eine nochmalige Lotung auf nächster Fahrt."
+          },
+          {
+            "t": "Küstenberge und Gefahrenstellen in feinen Umrisszeichnungen festhalten, damit jeder sie auf einen Blick erkennt",
+            "stat": "cra",
+            "ok": "Selbst leseunkundige Schiffer fanden anhand der Bergprofile die Rinne, was zahllose Schiffe vor Grundberührung bewahrte.",
+            "ko": "Feuchte Seeluft ließ frische Tusche leicht verlaufen, sodass auf Ölpapier sauber neu gezeichnet werden musste."
+          }
+        ]
+      }
+    }
+  ]
+}

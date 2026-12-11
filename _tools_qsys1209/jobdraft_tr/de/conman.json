@@ -1,0 +1,1018 @@
+{
+  "job": "conman",
+  "name": "Trickser",
+  "chapters": [
+    "Wortspiel-Trickser der Gassen",
+    "Markt-Schalengaukler",
+    "Schenken-Fabulierer",
+    "Schelm vom Fähranleger",
+    "Spott-Erzähler des Kreises",
+    "Fahrender Erzähler der acht Provinzen",
+    "Mächtige-foppender Spaßvogel",
+    "Berühmter Witzbold der Hauptstadt",
+    "Erbe des Bongi Kim Seondal",
+    "Unvergleichlicher Meister des Volkswitzes"
+  ],
+  "templates": [
+    {
+      "id": "cm01",
+      "m": "scene",
+      "title": "Messingschalen-Taschenspiel für {a}",
+      "ladder": [
+        "Nachbarskinder in der Gasse",
+        "Hausfrauen am Brunnen",
+        "Malzbonbon-Kunden auf dem Fünftagemarkt",
+        "wartende Fährgäste am Anleger",
+        "rastende Reisende in der Stadtschenke",
+        "Zuschauer beim Dano-Ringkampf",
+        "Marktbesucher vor dem Provinzlager",
+        "Passanten am Südtor von Songdo",
+        "Flanierende auf der Unjongga-Gildenstraße",
+        "Scharen beim Laternenfest der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "Dicht im Kreis versammelt richten {a} jeden Blick auf drei umgestülpte Messingschalen und einen weißen Kiesel. Den Weg des Steins mit makelloser Fingerfertigkeit zu verbergen, entlockt Staunen, Gelächter und einen Regen aus Glücksmünzen.",
+        "opts": [
+          {
+            "t": "Ärmelsaum und Fingerknöchel geschickt schnippen, um den Kiesel unbemerkt von Schale zu Schale zu zaubern",
+            "stat": "cra",
+            "ok": "Als der links versteckte Kiesel unter der rechten Schale auftauchte, brach Jubel aus und Messingmünzen häuften sich.",
+            "ko": "Eine am Messingrand hängengebliebene Fingerspitze verriet den Trick mit einem Klirren unter verlegenem Kichern."
+          },
+          {
+            "t": "Munteres Geplapper spinnen und himmelwärts zeigen, um beim Tausch der Schalen alle Blicke abzulenken",
+            "stat": "spe",
+            "ok": "Vom Gerede gebannt tippten die Zuschauer auf die falsche Schale, brüllten vor Lachen und warfen gern Münzen.",
+            "ko": "Ein scharfäugiger Junge starrte ohne zu blinzeln auf die Hände und verdarb die Enthüllung vorzeitig."
+          },
+          {
+            "t": "Einmal ein ungeschicktes Missgeschick vortäuschen, um siegessichere Zuschauer vor dem großen Finale einzulullen",
+            "stat": "tac",
+            "ok": "Selbstgefällige Zuschauer, die den Trick zu kennen glaubten, starrten fassungslos auf eine leere Schale, während der ganze Hof lachte.",
+            "ko": "Das übertriebene Missgeschick zu Beginn ließ ungeduldige Passanten achselzuckend weiterziehen, bevor die Pointe kam."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm02",
+      "m": "scene",
+      "title": "Clevere Wortspiel-Wette, bei der {a} kleinlaut wird",
+      "ladder": [
+        "ein knausriger Reisladen-Schreiber",
+        "ein gehässiger Marktmäkler",
+        "ein starrköpfiger Packpferd-Stallmeister",
+        "ein prahlerischer Gasthof-Vizeverwalter",
+        "ein geiziger Gutsherr aus dem Nachbardorf",
+        "ein steifer Bezirksrats-Ältester",
+        "ein arroganter fremder Seidengroßhändler",
+        "ein dünkelhafter Verwalter im Ruhestand",
+        "ein hochmütiger Hauptstadt-Haushofmeister",
+        "ein gieriger Schmarotzer auf einem Adelssitz"
+      ],
+      "scene": {
+        "setup": "Nachdem {a} seine Untergebenen laut gescholten hat, prahlt er damit, unter dem Himmel noch nie eine Wette verloren zu haben. Eine verspielte Worträtsel-Wette nach Art des Bongi Kim Seondal wird diese Großspurigkeit dämpfen, ohne jemandem auch nur eine Münze Schaden zuzufügen.",
+        "opts": [
+          {
+            "t": "Wetten, ihn zum Aufstehen zu bringen, dann die Behauptung umdrehen und wetten, dass er nicht aufstehen kann",
+            "stat": "int",
+            "ok": "Als er aufsprang, um das Gegenteil zu beweisen, merkte er, dass er sich selbst ausgetrickst hatte, und die Menge brüllte vor Lachen.",
+            "ko": "Er witterte die Falle früh und blieb reglos wie eine Steinstatue sitzen, bis der Scherz verpuffte."
+          },
+          {
+            "t": "Seine Eitelkeit mit schlauer Schmeichelei kitzeln, bis er darauf besteht, zuerst ein Tablett Wettreiskuchen aufzutischen",
+            "stat": "cha",
+            "ok": "Vor Stolz geschwellt bestellte er Reiskuchen und süßen Reistrunk, die jeden grinsenden Zuschauer ringsum satt machten.",
+            "ko": "Zu dick aufgetragene Schmeichelei ließ ihn Verdacht schöpfen, sodass er hochrot davonschoss."
+          },
+          {
+            "t": "Ein doppeldeutiges Rätsel stellen, bei dem ihn jede Antwort mitten in einen harmlosen Scherz führt",
+            "stat": "spe",
+            "ok": "Von den eigenen Worten in die Zange genommen, lachte er schließlich laut auf und gab sich fair geschlagen.",
+            "ko": "Eine verhedderte Einleitung brachte zuerst den Erzähler zu Fall und kehrte das Gelächter um."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm03",
+      "m": "scene",
+      "title": "Stimmenimitation, durch die {a} erschrickt",
+      "ladder": [
+        "ein boshafter Gassenraufbold",
+        "ein herrischer Markt-Raufbold",
+        "ein kläffender Fähranleger-Büttel",
+        "ein betrunkener Schenken-Störenfried",
+        "ein arroganter Landrats-Diener",
+        "ein fauler Poststation-Vogt",
+        "ein großspuriger Bergpass-Jäger",
+        "ein gehässiger Provinzlager-Bursche",
+        "ein herrschsüchtiger Marktbanden-Anführer",
+        "ein stolzierender Lakai eines Machtklans"
+      ],
+      "scene": {
+        "setup": "Indem {a} den Weg versperrt und harmlose Passanten anbellt, lässt er die ganze Gasse erstarren. Hinter einer Mauer in Deckung zu gehen und eine unheimliche Stimmenimitation abzufeuern, wird ihm einen Schauer über den Rücken jagen und die Straße begeistern.",
+        "opts": [
+          {
+            "t": "Das Brüllen eines Bergtigers und das Knurren eines wilden Hundes ausstoßen, als würden sie aus zwei Schritt Entfernung anspringen",
+            "stat": "cra",
+            "ok": "Der großspurige Schläger landete platt auf dem Hintern und rannte davon, während sich die erleichterten Zuschauer vor Lachen krümmten.",
+            "ko": "Ein trockener Hals mitten im Knurren verwandelte das Brüllen in einen Hustenanfall, der das Versteck verriet."
+          },
+          {
+            "t": "Den strengen, dröhnenden Tadel seines eigenen Vorgesetzten nachahmen, damit er von selbst zurückweicht",
+            "stat": "spe",
+            "ok": "Überzeugt, sein Herr sei um die Ecke gebogen, verbeugte er sich hektisch rückwärts und machte den Weg breit frei.",
+            "ko": "Ein durchschimmernder Provinzakzent flog auf und ließ ihn mit dem Stock in der Hand heranstürmen."
+          },
+          {
+            "t": "Windrichtung und das Echo enger Gassen nutzen, sodass die geisterhafte Stimme von allen Seiten zugleich dröhnt",
+            "stat": "tac",
+            "ok": "Vom körperlosen Kobolddonner verschreckt, floh er kreidebleich und schikanierte diese Ecke nie wieder.",
+            "ko": "Ein steifer Gegenwind verschluckte den Ruf völlig, bevor er überhaupt seine Ohren erreichte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm04",
+      "m": "scene",
+      "title": "Alltägliche {a} mit kecker Glückslegende verkaufen",
+      "ladder": [
+        "runde Kürbis-Schöpfkellen",
+        "Bambus-Rückenkratzer",
+        "geflochtene Binsen-Handfächer",
+        "knorrige Zelkoven-Gehstöcke",
+        "taillierte Kürbis-Feldflaschen",
+        "kantige Paulownia-Kopfstützen",
+        "zapfenverzierte Glücksreiskellen",
+        "verknotete Kordel-Tabaksbeutel",
+        "seltsam geformte Fluss-Ziersteine",
+        "aus Altkiefer geschnitzte Hochzeitsenten"
+      ],
+      "scene": {
+        "setup": "Schlicht auf einer Marktmatte ausgelegt, erhaschen gewöhnliche {a} kaum einen flüchtigen Blick eiliger Käufer. Jedes Stück in harmlosen Volkswitz und Glückslegenden zu hüllen, macht aus schlichter Ware ein fröhliches Geschäft.",
+        "opts": [
+          {
+            "t": "Mit ernster Miene auftischen, ein alter Bergunsterblicher habe den Glücksbringer nach einem Nickerchen liegen lassen",
+            "stat": "spe",
+            "ok": "Obwohl sie genau wussten, dass es ein Märchenspaß war, zahlten grinsende Käufer gern allein für die Geschichte.",
+            "ko": "Die Einleitung zu sehr in die Länge zu ziehen, ließ eilige Marktbesucher vor der Pointe zum Nachbarstand abwandern."
+          },
+          {
+            "t": "Natürliche Astlöcher und Maserungen geschickt als Glücksschweine und schwebende Kraniche deuten",
+            "stat": "int",
+            "ok": "Die Käufer kniffen die Augen zusammen, sahen ebenfalls glückliche Omen und zahlten großzügige Glückspreise.",
+            "ko": "Den Vergleich eines Astlochs zu weit zu treiben, verleitete einen Zuschauer zu dem Witz, es ähnele eher einem Wels als einem Kranich."
+          },
+          {
+            "t": "Vorbeigehenden Frischvermählten und Gelehrten passende Segenswünsche mitgeben, um den Stand mit Fröhlichkeit zu füllen",
+            "stat": "cha",
+            "ok": "Von den herzlichen Wünschen bezaubert, kauften lächelnde Kunden je zwei oder drei als Geschenke, bis die Matte leer war.",
+            "ko": "Einem strengen alten Gelehrten allzu lockere Sprüche zuzuwerfen, brachte eine knackige Standpauke über Anstand ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm05",
+      "m": "scene",
+      "title": "Tosendes Lachen beim Flunkern in {a}",
+      "ladder": [
+        "einer Nachtrunde am Dorfpavillon",
+        "der Vorstube einer Marktsuppen-Schenke",
+        "einer Lagerfeuerrunde am Fähranleger",
+        "einer Bergpass-Reiseschänke",
+        "einer Herrenrunde im Städtchen",
+        "einer Seemanns-Hafenschänke",
+        "der Holzhalle des Kräutermarkt-Gasthofs",
+        "der Reisestube im Gasthof Ganggyeong",
+        "einer Herren-Dichterrunde in Songdo",
+        "einer Erzählrunde unter Hanyangs Cheonggye-Brücke"
+      ],
+      "scene": {
+        "setup": "Mitten in {a} wetteifern schlagfertige Geschichtenerzähler aus allen Provinzen um die wildeste Lügengeschichte. Keine plumpe Flunkerei, nur großartige komische Übertreibung, bei der sich die Zuhörer auf die Schenkel klopfen, holt die Krone.",
+        "opts": [
+          {
+            "t": "Von einem so klirrenden Winterfrost erzählen, dass gesprochene Worte in der Luft gefroren und im Frühling lautstark auftauten",
+            "stat": "spe",
+            "ok": "Von solch einfallsreichem Unsinn entzückt, kugelte sich die Runde vor Lachen und feierte den besten Witzbold des Jahres.",
+            "ko": "Noch vor der eigenen Pointe loszulachen, ließ die ganze komische Spannung verpuffen."
+          },
+          {
+            "t": "Das Seemannsgarn des Vorredners im Flug auffangen und es mit einem noch größeren Gegengarn übertrumpfen",
+            "stat": "int",
+            "ok": "Einen hausgroßen Kürbis mit einem Kessel zu überbieten, der groß genug war, ihn zu kochen, ließ den Rivalen sich geschlagen geben.",
+            "ko": "Sich an Einzelheiten der vorigen Prahlerei falsch zu erinnern, brachte die Erwiderung durcheinander und ließ die Zuhörer verblüfft blinzeln."
+          },
+          {
+            "t": "Jede haarsträubende Szene mit unbewegter Miene und großen Gesten direkt vor ihren Augen vorspielen",
+            "stat": "cha",
+            "ok": "Von der dreisten Pantomime gebannt, spendierte die johlende Menge dem Erzähler endlose Becher und Platten.",
+            "ko": "Ein zu weiter Armschwung fegte die Schale mit süßem Reistrunk des Nachbarn um und stoppte die Vorführung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm06",
+      "m": "scene",
+      "title": "Nachtposse, durch die {a} von Panikmache geheilt wird",
+      "ladder": [
+        "ein Hausgeister vorschiebender Mietwucherer",
+        "ein Unheilsgerüchte streuender Feldbesitzer",
+        "ein Brunnengeister erfindender Geizhals",
+        "ein Bergpfade mit Geisterzorn sperrender Hüter",
+        "ein falsche Irrlichter inszenierender Lagerherr",
+        "ein Geomantie-Flüche rufender Makler",
+        "ein Pächter mit Flüchen schikanierender Vogt",
+        "ein falsche Tabus predigender Monopolhändler",
+        "ein Spukhaus-Panik schürender reicher Städter",
+        "ein mit Scheinflüchen Gassen raubender Gutsverwalter"
+      ],
+      "scene": {
+        "setup": "Es spricht sich herum, dass {a} erfundene Geistergeschichten aufgetischt hat, um ehrliche Nachbarn zu verscheuchen. Statt wütend zu schimpfen, kehrt eine harmlose komische Mitternachtsposse sein eigenes Schauermärchen gegen ihn, bis er vor Scham errötet.",
+        "opts": [
+          {
+            "t": "Kürbismaske und weißes Hanftuch als komischer Kobold überwerfen, bis der Übeltäter seine eigene Lüge gesteht",
+            "stat": "tac",
+            "ok": "Im Glauben, ein echter Kobold stehe vor ihm, platzte er mit seinem Schwindel heraus, während versteckte Nachbarn vor Lachen brüllten.",
+            "ko": "Helles Mondlicht verriet die Strohsandalen unter dem Laken und löste eine würdelose Verfolgungsjagd aus."
+          },
+          {
+            "t": "Vorher die Nachbarn versammeln und sein falsches Geistergerücht in einer lebhaften Hofposse verspotten",
+            "stat": "spe",
+            "ok": "Puterrot anlaufend, als die Menge über seine durchschaubare Masche lachte, schwor er, nie wieder Angst zu schüren.",
+            "ko": "Eine zu subtile Satire ließ den dickfelligen Übeltäter ahnungslos neben allen anderen mitklatschen."
+          },
+          {
+            "t": "Unheimliche und doch alberne hohle Windstöße über eine Bambusflöte und einen leeren Tonkrug vor seinem Fensterladen blasen",
+            "stat": "cra",
+            "ok": "Vom unheimlich-komischen Geheul der Krüge wachgerüttelt, verteilte der reumütige Intrigant am nächsten Morgen Reiskuchen zur Entschuldigung.",
+            "ko": "Weil die Lippen falsch am Krugrand anlagen, erklang statt eines Flötentons nur ein freches Prusten, das den Schelm selbst laut loskichern ließ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm07",
+      "m": "scene",
+      "title": "Stimmung heben mit Seidentuch-Tricks: {a}",
+      "ladder": [
+        "die erste Geburtstagsfeier eines Nachbarkinds",
+        "der Hochzeitshof im Unterdorf",
+        "ein Buchabschlussfest in der Dorfschule",
+        "das Sechzigjahrfest eines Dorfältesten",
+        "eine Dorfversammlung für reiche Ernte",
+        "ein Hafenfest zum voll beladenen Fang",
+        "der Siegesumzug eines neuen Prüfungsabsolventen",
+        "ein Willkommensbankett für den neuen Gouverneur",
+        "ein Langlebigkeitsfest im Hauptstadt-Adelshaus",
+        "ein Frühlingsblüten-Ausflug des Königlichen Klans"
+      ],
+      "scene": {
+        "setup": "Obwohl sich die Tische unter Köstlichkeiten biegen, ist {a} von steifer Förmlichkeit geprägt, als der Gaukler vortritt. Aus einem leeren Seidentuch und einem Faltfächer Blütenzweige und Honiggebäck hervorzuzaubern wird das Eis brechen.",
+        "opts": [
+          {
+            "t": "Einen Pflaumenblütenzweig und Honiggebäck flüssig aus einer doppelten Innentasche für den Ehrengast hervorziehen",
+            "stat": "cra",
+            "ok": "Ein leeres Seidentuch auszuschütteln, aus dem frische Blüten erschienen, entlockte den Gästen erstaunte Rufe und dicke Schnüre Glücksmünzen.",
+            "ko": "Klebriger Honig verklebte das Gebäck im versteckten Taschenfutter, was ein peinliches Zerren auslöste."
+          },
+          {
+            "t": "Den strengsten Ältesten auf die Matte bitten, kurz bevor das versteckte Geschenk erscheint sanft auf den Fächer zu pusten",
+            "stat": "cha",
+            "ok": "Dass der Zauber durch den eigenen Atem des Ältesten geschah, verwandelte jede steife Miene in herzlichen Applaus.",
+            "ko": "Statt auf den Fächer zu pusten, linste der neugierige Älteste unter das Tuch und entdeckte den geheimen Beutel."
+          },
+          {
+            "t": "Glücksverheißende siebensilbige Langlebigkeitsverse im Takt zu jedem Schwung des Tuchs vortragen",
+            "stat": "spe",
+            "ok": "Mühelose Segensverse gepaart mit geschickter Zauberei brachten sofort Einladungen für künftige Familienfeste ein.",
+            "ko": "Vom Versgesang mitgerissen, wurde das Handzeichen verpasst und das Tuch völlig leer aufgeschlagen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm08",
+      "m": "scene",
+      "title": "Schriftzeichen-Rätsel: Wie {a} verstummt",
+      "ladder": [
+        "ein hochmütiger Dorfschul-Aufseher",
+        "ein prahlerischer Marktschreiber mit raren Zeichen",
+        "ein sturer alter Dorfschulmeister",
+        "ein dünkelhafter, oft gescheiterter Prüfling",
+        "ein großspuriger Internatsschüler der Bezirksakademie",
+        "ein herablassender Gasthaus-Dichter",
+        "ein pedantischer Schmarotzer in reichem Haus",
+        "ein stolzierender Gelehrtenschüler der Vier Schulen",
+        "ein steifer Literat aus der Hauptstadt",
+        "ein arroganter Stammgast vornehmer Dichterkreise"
+      ],
+      "scene": {
+        "setup": "Mit gestelzten Klassiker-Phrasen prahlend, um schlichte Marktleute zu verspotten, räuspert sich {a} stolz. Pinselstriche in einem geistreichen Schriftzeichen-Rätsel zu zerlegen und neu zu fügen wird zeigen, wie wahrer Scharfsinn aussieht.",
+        "opts": [
+          {
+            "t": "Drei einfache Schriftzeichen zerlegen und umkehren, um selbst belesene Gelehrte aufs Glatteis zu führen",
+            "stat": "int",
+            "ok": "Nach vergeblichem Grübeln über die schlichte Lösung schlug er sich ans Knie, verbeugte sich und schwor, nie wieder auf einfache Leute herabzusehen.",
+            "ko": "Das Zeichenrätsel zu vertrackt zu verdrehen ließ auch die Zuschauer ratlos zurück und dämpfte den Beifall."
+          },
+          {
+            "t": "Seinen hochtrabenden klassischen Vers aus dem Stegreif in ein verspieltes Alltagswortspiel ummünzen",
+            "stat": "spe",
+            "ok": "Als die hochgestochene Dichtung zum derben Volksreim wurde, grölten die Zuschauer, und der Gelehrte lächelte säuerlich.",
+            "ko": "Einen klassischen Reimton zu verfehlen brachte nur eine süffisante Standpauke ein, fleißiger die Fibel zu pauken."
+          },
+          {
+            "t": "Ein Alltagsrätsel stellen, das jedes Dorfkind kennt, um die Weltfremdheit des Bücherwurms bloßzustellen",
+            "stat": "tac",
+            "ok": "Als ein Straßenjunge die Antwort rief, während der Gelehrte noch stammelte, verbarg dieser sich hinter seinem Fächer und schlich davon.",
+            "ko": "Aus reinem Pech erinnerte er sich an genau dieses Rätsel aus Kindertagen, antwortete sofort und blähte sich noch stolzer auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm09",
+      "m": "scene",
+      "title": "Publikum verblüffen mit blitzschneller Knotenlösung: {a}",
+      "ladder": [
+        "der Zelkova-Rastpavillon im Dorf",
+        "die Getreidezeile auf dem Fünftagemarkt",
+        "die Bank vor der Wegkreuzungs-Schenke",
+        "der Vorplatz der Flussfähre",
+        "der Marktplatz vor dem Südtor",
+        "die belebte Krämergasse auf dem Markt von Anseong",
+        "die Pungnammun-Kreuzung in Jeonju",
+        "die Daedongmun-Marktstraße in Pjöngjang",
+        "der Platz nahe der Seonjuk-Brücke in Gaeseong",
+        "die Hauptstraße am Glockenturm von Hanyang"
+      ],
+      "scene": {
+        "setup": "Heute ist {a} deine Bühne: Du trittst in die Mitte und bittest einen Zuschauer, dich mit dickem Hanfseil in zehn festen Knoten zu fesseln. Ein Tuch über das Gewirr zu werfen und sich im Nu zu befreien lässt Passanten wie angewurzelt stehen bleiben.",
+        "opts": [
+          {
+            "t": "Beim Fesseln geschickt das Handgelenk drehen, um eine Schlaufe zum blitzschnellen Lösen freizuhalten",
+            "stat": "cra",
+            "ok": "Das fest verknotete Hanfseil glitt wie ein Windhauch davon, und verblüffte Zuschauer warfen haufenweise Messingmünzen auf die Matte.",
+            "ko": "Ein stämmiger Träger zog das Hanfseil so gnadenlos fest, dass die Schlaufe sich zuzog und peinliches Winden folgte."
+          },
+          {
+            "t": "Den muskelbepacktesten Hünen der Menge zum Knotenknüpfen holen und mit flotten Sprüchen Spannung aufbauen",
+            "stat": "cha",
+            "ok": "Als seine schweißtreibend gezurrten Knoten mit einem Ruck fielen, lachte der verblüffte Hüne und gab eine Runde aus.",
+            "ko": "Aus Schabernack feuchtete der Kraftprotz das Hanfseil vorher an, sodass die Knöchel wund scheuerten, ehe es sich löste."
+          },
+          {
+            "t": "Das befreite Seil als Zugabe in die Luft werfen, damit es als saubere Pflaumenblüten-Rosette verknotet landet",
+            "stat": "tac",
+            "ok": "Die Befreiung war schon ein Wunder, doch die Landung als Blütenknoten brachte von allen Seiten tosenden Applaus.",
+            "ko": "Der zweite Luftwurf landete als wirres Knäuel und trübte den Glanz der sauberen Befreiung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm10",
+      "m": "scene",
+      "title": "Mondlicht-Posse: Wie {a} bloßgestellt wird",
+      "ladder": [
+        "ein schnorrender alter Nachbar",
+        "ein Tyrann an der Dorfquelle",
+        "ein Raffzahn mit Baumschatten-Zoll",
+        "ein reicher Grundherr am eingezäunten Flussufer",
+        "ein Gutsherr, der Geld für den Pavillonblick fordert",
+        "ein Villenbesitzer, der die Fährlandschaft beansprucht",
+        "ein Ortsgewaltiger vor einer Berg-Heilquelle",
+        "ein Händler, der den Mondhügel einzäunt",
+        "ein Großkaufmann, der Flusswasser bepreisen will",
+        "ein Gutsverwalter, der einen berühmten Aussichtspunkt sperrt"
+      ],
+      "scene": {
+        "setup": "Großer Unmut herrscht, weil {a} die Natur für alle einzäunt. Mit dem Witz des Bongi Kim Seondal, der einst das Wasser des Daedong-Flusses verkaufte, wird ein Feilschen um herrenloses Mondlicht und eine Brise eine unvergessliche Lektion erteilen.",
+        "opts": [
+          {
+            "t": "Eine todernste Rechnung über Miete für das Mondlicht in seinem Hof vorlegen",
+            "stat": "spe",
+            "ok": "Sein Geschrei, niemandem gehöre das Mondlicht, verfing ihn in der eigenen Logik, sodass er beschämt seinen Zaun einriss.",
+            "ko": "Da er die Ironie völlig verkannte, drohte er mit dem Magistrat, bis man ihn beruhigen konnte."
+          },
+          {
+            "t": "Mit Dörflern zusammentun, die fächeln und Säcke voll Wind kaufen wollen, um seine Gier offen zu verspotten",
+            "stat": "tac",
+            "ok": "Umringt von Nachbarn, die ernsthaft um Windpreise feilschten, gab der hochrot angelaufene Übeltäter den Weg frei.",
+            "ko": "Ein Dorfbursche vergaß mitten im Stück seinen Text und platzte mit Unsinn heraus, der die Pointe verdarb."
+          },
+          {
+            "t": "Ein altes Gleichnis der Weisen über Himmel und Fluss als Gemeingut mit heiterem Humor auslegen",
+            "stat": "int",
+            "ok": "Unfähig, gegen alte Weisheit ohne Gesichtsverlust zu streiten, kicherte er verlegen und nahm sein Absperrseil ab.",
+            "ko": "Da es eher wie eine trockene Predigt statt spielerischen Witzes klang, wandte er sich schmollend ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm11",
+      "m": "scene",
+      "title": "Schattenspiel-Komödie im Lampenschein: {a}",
+      "ladder": [
+        "die Lehmveranda einer Strohhütte",
+        "eine Papierschiebetür der Nachbarsstube",
+        "das Hinterzimmer einer Bergpass-Schenke",
+        "der innere Vorhang eines Marktzelts",
+        "die Holzhalle einer Fähr-Herberge",
+        "ein Schlaftrakt der Gelehrtenakademie",
+        "ein Dano-Nachtmarktpavillon des Bezirks",
+        "ein abendlicher Hafen-Festhof zum reichen Fang",
+        "der Dienerhof eines Hauptstadt-Herrenhauses",
+        "der Jongno-Nachtmarkt zum ersten Vollmond"
+      ],
+      "scene": {
+        "setup": "Als der Abend hereinbricht und sich unruhige Leute versammeln, ist {a} der Schauplatz: Eine einzelne Öllampe glüht hinter einem weißen Schirm. Flinke Finger zu Hasen, Falken und komischen Greisenprofilen zu biegen verwandelt eine ruhige Nacht in schallendes Gelächter.",
+        "opts": [
+          {
+            "t": "Zehn Finger und eine Fächerspitze zu einer lebensechten Schattenjagd zwischen Fuchs und Hase verbinden",
+            "stat": "cra",
+            "ok": "Dem Schattenfuchs und -hasen über den Papierschirm zuzusehen zog Kinder wie Älteste gleichermaßen in den Bann.",
+            "ko": "Ein plötzlicher Fingerkrampf klappte dem Falken im Sturzflug die Flügel ein und sorgte für gutmütiges Gekicher."
+          },
+          {
+            "t": "Jeder Schattenfigur im improvisierten Zankgespräch eine eigene komische Stimme verleihen",
+            "stat": "spe",
+            "ok": "Der derbe Schlagabtausch zwischen Schatten-Opa und -Oma ließ die Balken vor Lachen beben und brachte Mitternachtsimbisse ein.",
+            "ko": "Vor lauter Hingabe beim Sprechen wanderten die Hände zu weit vom Docht weg und die Schatten verschwammen."
+          },
+          {
+            "t": "Das Seitenprofil eines willigen Zuschauers in den Lampenschein rücken und ihm freche Schatten-Hasenohren aufsetzen",
+            "stat": "cha",
+            "ok": "Als er die Hasenohren über seiner eigenen Nase zucken sah, brüllte der entzückte Gast vor Lachen und warf Glücksmünzen.",
+            "ko": "Einen unerwartet scheuen Zuschauer zu wählen ließ ihn hinter den Ärmeln abtauchen und erzwang einen schnellen Wechsel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm12",
+      "m": "scene",
+      "title": "Schnelle Wortspiele heitern {a} auf",
+      "ladder": [
+        "schläfrige, einnickende Dorfschüler",
+        "trübsinnige Marktstand-Händler bei flauem Geschäft",
+        "vor dem Regen zusammengekauerte Reisende",
+        "müde Wanderer beim Warten auf die Fähre",
+        "von der Hitze erschöpfte Hafen-Lastenträger",
+        "gelangweilte Bündelkrämer auf langem Marsch",
+        "niedergeschlagene Prüflinge nach dem Durchfallen",
+        "vom Monsunregen im Gasthaus festgehaltene Gäste",
+        "steife Teilnehmer einer ernsten Gildenversammlung",
+        "fußmüde Festtags-Spaziergänger in der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "Zusammengesunken und ohne jeden Funken Freude sitzen {a} mit langen Gesichtern ohne ein Lächeln da. Blitzschnelle Gleichklang-Wortspiele und verdrehte Rätsel werden die steifen Mienen im Nu aufhellen.",
+        "opts": [
+          {
+            "t": "Einen rollenden Zungenbrecher voller Gleichklänge über Birnenessen auf einem Boot bis zum Bauchweh anstimmen",
+            "stat": "spe",
+            "ok": "Pausenlos purzelnde Wortspiele entlockten erst unterdrücktes Kichern, das rasch zu einem Meer aus Gelächter anschwoll.",
+            "ko": "Zu schnelles Aufsagen verknotete mitten im Vers die Zunge und endete mit verlegenem Kopfkratzen."
+          },
+          {
+            "t": "Zuhörer auf eine naheliegende Spur locken, bevor die Antwort in ein unerwartetes Wortspiel umschlägt",
+            "stat": "int",
+            "ok": "Von der gewitzten Wendung überrumpelt, schlugen sich die Leute aufs Knie und vergaßen ihre Müdigkeit im lebhaften Plausch.",
+            "ko": "Ein schlagfertiger Zuschauer rief die Pointe zu früh dazwischen und nahm dem Aufbau den Schwung."
+          },
+          {
+            "t": "Sich neben das finsterste Gesicht setzen und mit ansteckendem Grinsen samt Taktklatschen die Lebensgeister wecken",
+            "stat": "cha",
+            "ok": "Von freundlichem Charme aufgetaut, klatschten erschöpfte Fremde im Takt mit und lachten, bis ihre Schultern bebten.",
+            "ko": "Einem Reisenden auf die Pelle zu rücken, der nur in Ruhe rasten wollte, brachte einen schroffen Seitenblick ein."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm13",
+      "m": "scene",
+      "title": "Vorgetäuschte Riesenkraft mit federleichter Requisite: {a}",
+      "ladder": [
+        "der Waschplatz am Dorfbrunnen",
+        "der Rand der Markt-Ringkampfgrube",
+        "eine Rastlichtung der Bergholzfäller",
+        "der Frachtsteg der Flussfähre",
+        "der Zelkova-Schatten vor dem Bezirksamt",
+        "ein Hof einer Krämer-Poststation",
+        "dem Festplatz des Gangneung-Dano-Fests",
+        "dem Sandbank-Jahrmarkt am Nam-Fluss in Jinju",
+        "dem Ausflugsgelände Manwoldae in Songdo",
+        "einer Frühlingslichtung am Hang des Namsan"
+      ],
+      "scene": {
+        "setup": "Umringt von schaulustigen Mengen bei {a} landet ein pralles Requisitenbündel auf der Matte. Du stöhnst mit hochrotem Kopf wie ein gewaltiger Kraftprotz, bevor ein Kleinkind die federleichte Attrappe hebt und schallendes Gelächter ausbricht.",
+        "opts": [
+          {
+            "t": "Mit geschwollenen Adern so tun, als stemme man einen als Eisenguss-Kessel getarnten, geschwärzten Hohlkürbis",
+            "stat": "cha",
+            "ok": "Als du dir den Schweiß abwischtest und das Ding dann von einem Knirps mit einem Finger heben ließest, tobte der ganze Hof vor Lachen.",
+            "ko": "Ein plötzlicher Windstoß ließ den falschen Eisenkessel über den Staub davonkullern, noch bevor die Nummer begann."
+          },
+          {
+            "t": "Zuerst einen echten schweren Mühlstein sauber stemmen, damit die federleichte Pointe danach doppelt einschlägt",
+            "stat": "str",
+            "ok": "Erst echtes Muskelspiel für staunende Augen, dann die Slapstick-Wende — das brachte doppelten Applaus und doppelte Münzen.",
+            "ko": "Ein kleiner Stich im Kreuz beim Heben des echten Steins ließ die Zuschauer rätseln, ob die Grimasse gespielt oder echt war."
+          },
+          {
+            "t": "Die hohle Attrappe unbemerkt gegen massiven Granit tauschen, kurz bevor ein kräftiger Zuschauer sie heben darf",
+            "stat": "cra",
+            "ok": "Als der stämmige Bursche hilflos über der Last keuchte, die du einhändig geworfen hattest, staunte man ringsum.",
+            "ko": "Ein Zögern beim Tausch reichte, und die vorderste Reihe sah den echten Stein unter deinem Ärmel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm14",
+      "m": "scene",
+      "title": "{a} spielerisch wie Götternektar preisen",
+      "ladder": [
+        "Quellwasser vom Gebirgspass im Kürbisgefäß",
+        "Brunnenwasser aus dem Bauernhof-Eimer",
+        "Röstreiswasser in einer Schänken-Schale",
+        "eine Schale kalten Gerstentees vom Fähr-Teehaus",
+        "Felsquellwasser in einer Kelle am Tempeltor",
+        "kaltes Brunnenwasser an einer Poststation",
+        "lauwarmes Wasser in der Tasse eines Gelehrten",
+        "Wasser aus dem Eimer eines Gassen-Wasserträgers",
+        "knauseriges kaltes Wasser am Tor eines Reichen",
+        "kühl serviertes Wasser in der Halle eines Edlen"
+      ],
+      "scene": {
+        "setup": "Einem durstigen Wanderer wird nur {a} gereicht, was den Empfang steif oder schlicht geizig wirken lässt. Einen Schluck wie Jeong Sudong als himmlischen Tropfen zu preisen, wird Gelächter wecken und echte Gastfreundschaft hervorlocken.",
+        "opts": [
+          {
+            "t": "Duft, Abgang und mondhellen Nachklang in hohen Versen rühmen, bis dem Gastgeber ein Lächeln entschlüpft",
+            "stat": "spe",
+            "ok": "Vor Lachen über deine edle Nektar-Kritik prustend, brachte der verlegene Wirt echtes Gebäck und eine volle Mahlzeit.",
+            "ko": "Zu viel Spott im Ton ließ den empfindlichen Wirt die Lippen schürzen und sogar die leere Schale wegschnappen."
+          },
+          {
+            "t": "Die Schale neigen und jeden Tropfen mit der feierlichen Haltung eines höfischen Teemeisters genießen",
+            "stat": "cha",
+            "ok": "Als du schlichtes Wasser wie Unsterblichen-Tau schlürftest, hielten sich die Gäste vor Lachen den Bauch und boten Freundschaft an.",
+            "ko": "Zu feierliches Lufteinziehen ließ dich das Wasser verschlucken und einen Hustenanfall erleiden."
+          },
+          {
+            "t": "Laut allein am Geschmack erraten, aus welcher Bergquelle das Wasser stammt, um den Raum zu verblüffen",
+            "stat": "int",
+            "ok": "Die schattige Felsquelle hinter dem Grat am kühlen Mineralton zu erkennen, brachte alle zum Staunen.",
+            "ko": "Stolz Ostbrunnen-Quellwasser zu verkünden, obwohl es aus dem westlichen Regenfass kam, sorgte für schallendes Gelächter."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm15",
+      "m": "scene",
+      "title": "{a} mit einem flatternden Papiervogel beruhigen",
+      "ladder": [
+        "quengelnde Gassenkinder",
+        "Geschwister im Streit um Malzbonbons",
+        "unruhige Kinder auf einer Flussfähre",
+        "um Marktstandplätze streitende Laufburschen",
+        "vom Regen im Gasthaus aufgehaltene junge Reisende",
+        "durch den Festsaalhof tollende kleine Racker",
+        "ohne Lehrer lärmende Schulstubenkinder",
+        "erschöpfte, auf schlammigem Weg weinende Kinder",
+        "in der Ladengasse zankende Botenjungen",
+        "ungeduldig auf die Parade wartende Stadtkinder"
+      ],
+      "scene": {
+        "setup": "Lautes Gezänk und endlose Tränen: {a} treiben den Erwachsenen ringsum den Schweiß auf die Stirn. Aus einem Blatt Maulbeerpapier blitzschnell einen Vogel zu falten, der von deiner Hand flattert, zieht sofort jeden Kinderblick an.",
+        "opts": [
+          {
+            "t": "Maulbeerpapier dreimal falten und mit der Hand fächeln, bis ein Papierkranich lebendig mit den Flügeln schlägt",
+            "stat": "cra",
+            "ok": "Als der Papierkranich wie lebendig flatterte, versiegten die Tränen und leuchtende Augen drängten sich heran.",
+            "ko": "Hastiges Falten riss einen Flügel ein und machte den Kranich zum zerknitterten Spatz, der kaum jemanden ablenkte."
+          },
+          {
+            "t": "Ein unsichtbares Haar geschickt so schlingen, dass ein Papierschmetterling schwerelos in der Luft schwebt",
+            "stat": "tac",
+            "ok": "Selbst Erwachsene staunten über den schwebenden Falter und drückten dir dankbar Reiskuchen und Münzen in die Hand.",
+            "ko": "Schräges Sonnenlicht glitzerte auf dem Haar, sodass ein scharfäugiges Kind daran zog."
+          },
+          {
+            "t": "Mit piepsiger Bauchrednerstimme grüßen, damit der Papiervogel direkt mit den Kindern plaudert",
+            "stat": "cha",
+            "ok": "Als der Vogel bei stillen Lippen sprach, fielen sich die streitenden Kinder kichernd um den Hals.",
+            "ko": "Zuckende Lippen verrieten die Bauchstimme, und die Kinder neckten dich, du hättest selbst gesprochen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm16",
+      "m": "scene",
+      "title": "Mit verkehrtem Schalk {a} entwaffnen",
+      "ladder": [
+        "einen strengen Gelehrtenvorsteher einer Akademie",
+        "einen ausdruckslosen Bezirks-Oberschreiber",
+        "einen sittenstrengen jungen Erben eines Stammhauses",
+        "einen schroffen alten Hafenreeder",
+        "einen als überpingelig bekannten Apothekermeister",
+        "einen steifen Landrat auf Besuch",
+        "einen wortkargen Songbang-Leiter aus Gaeseong",
+        "einen für seinen Ernst bekannten Richter im Ruhestand",
+        "einen eiskalten Adligen aus der Hauptstadt",
+        "einen stadtbekannt ernsten königlichen Verwandten"
+      ],
+      "scene": {
+        "setup": "Kein Witz bringt {a} auch nur zum Zucken mit einer Braue, sodass eine muntere Wette auf ein Lachen entbrennt. Wie Jeong Sudong im Hochsommer nach einem Kohlenbecken zu fragen und sich im Winter Luft zuzufächeln, wird diesen Eispanzer knacken.",
+        "opts": [
+          {
+            "t": "Spitzfindig spotten, da alles auf der Welt verkehrt laufe, müssten es auch die Jahreszeiten tun",
+            "stat": "int",
+            "ok": "Getroffen von der scharfen Wahrheit im Unsinn, brach er endlich in dröhnendes Lachen aus und schlug sich aufs Knie.",
+            "ko": "Zu viel Tiefgang in der Satire brachte ernste Nicker und lenkte das Gespräch auf Staatskunst."
+          },
+          {
+            "t": "Einen Faltfächer mit todernster Miene verkehrt herum halten und sich eifrig mit dem schmalen Griff Luft zufächeln",
+            "stat": "cha",
+            "ok": "Verzweifelt auf die Lippen beißend, um Haltung zu wahren, schnaubte er schließlich los und gab die Wette verloren.",
+            "ko": "Er blieb versteinert, während hinter seinem Stuhl die jungen Diener loskicherten und prompt gescholten wurden."
+          },
+          {
+            "t": "Seine würdevollen Gesten mit sanftem, verspieltem Dreh zurückspiegeln",
+            "stat": "tac",
+            "ok": "Sein typisches Bartstreicheln liebevoll nachzuahmen, entlockte ihm ein schiefes Grinsen und ein großzügiges Weintablett.",
+            "ko": "Die Nachahmung geriet einen Hauch zu weit und zog fast ein Donnerwetter nach sich, bis eine tiefe Verbeugung die Lage rettete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm17",
+      "m": "scene",
+      "title": "Eine Solo-Posse mit drei Stimmen hinter dem Schirm {a} aufführen",
+      "ladder": [
+        "auf dem unteren Dorfdreschplatz",
+        "in der Reiskuchengasse am Markttag",
+        "auf dem Hof beim Schänkenstall am Pass",
+        "auf dem Trockenfischmarkt am Hafen Ganggyeong",
+        "auf dem Platz vor dem Gwanghallu in Namwon",
+        "im Gasthof an der Thermalquelle Suanbo",
+        "am Flussufer unter Miryangs Yeongnamnu",
+        "auf der Sandbank der Fähre in Andong Hahoe",
+        "auf der Marktstraße vor Palast Suwon Hwaseong",
+        "auf dem großen Marktplatz vor Hanyangs Osttor"
+      ],
+      "scene": {
+        "setup": "Du stellst {a} einen einzigen Stellschirm auf und spielst ganz allein ein Dreier-Stück mit den Stimmen von Greis, Hausfrau und Kind. Wenn alle glauben, dahinter steckten drei echte Spieler, gerät der ganze Platz in Aufruhr.",
+        "opts": [
+          {
+            "t": "Ohne Atem zu holen mühelos zwischen krächzendem Alten, heller Hausfrau und piepsigem Kind wechseln",
+            "stat": "cra",
+            "ok": "Als der Schirm am Ende flach lag und leeren Boden zeigte, standen unter tosendem Beifall alle Münder offen.",
+            "ko": "Zu schneller Wechsel ließ die Opa-Zeile im Kinderpiepsen erklingen und löste ungewolltes Kichern aus."
+          },
+          {
+            "t": "Einen herzlichen Ehezwist weben, den ein einziger unschuldiger Kindersatz schlichtet",
+            "stat": "spe",
+            "ok": "Warmherziger Alltagshumor trieb Hausfrauen wie Lastträgern Lachtränen in die Augen, und Münzen prasselten nieder.",
+            "ko": "Zu lange Dialoge ließen Neugierige hinter den Schirm spähen und die Illusion sprengen."
+          },
+          {
+            "t": "Hüte und Tücher blitzschnell wechseln, sodass bloße Kopfneigungen drei Figuren klar trennen",
+            "stat": "str",
+            "ok": "Nach dem schweißtreibenden, rasanten Auftritt flehte dich die Menge sofort um eine Zugabe an.",
+            "ko": "Zu heftiges Kopfdrehen löste mitten im Satz das Rosshaarhut-Band genau über deinen Augen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm18",
+      "m": "scene",
+      "title": "Mit trockenem Mitgefühl dafür sorgen, dass {a} bezahlt",
+      "ladder": [
+        "ein Freund mit vorgetäuschtem Bauchweh nach verlorener Wette",
+        "ein beim Eintreffen der Suppenrechnung laut hüstelnder Müßiggänger",
+        "ein beim Schleppen theatralisch hinkender Laufbursche",
+        "ein Trinkkumpan, der beim Zahlen plötzlich Müdigkeit mimt",
+        "ein Händler, der sich den Ellbogen reibt, um sich vor seiner Runde zu drücken",
+        "ein Makler, der beim Beitragssammeln in die Ferne starrt",
+        "ein Schreiber, der seine versprochene Einladung zu vergessen vorgibt",
+        "ein reicher Geizhals, der leise stöhnt, um seinen Festanteil zu sparen",
+        "ein Mitläufer, der bei der Tee-Rechnung des Dichterklubs über Magenweh klagt",
+        "ein knauseriger junger Herr, der beim Wegegeldanteil jammert"
+      ],
+      "scene": {
+        "setup": "Kaum hat sich {a} sattgegessen, packt er sich beim fälligen Zahlen plötzlich wegen einer Scheinbeschwerde an den Leib und weicht zurück. Statt wütend zu schimpfen, treibst du die gespielte Arztsorge witzig auf die Spitze und entlockst ihm so freiwillig den Geldbeutel.",
+        "opts": [
+          {
+            "t": "Laut über ein ernstes Leiden klagen und sofort glühende Moxa-Kegel samt bitterem Beifußsaft holen wollen",
+            "stat": "tac",
+            "ok": "Entsetzt vor den riesigen Moxa-Brandblasen verkündete er prompte Wunderheilung und zahlte gern.",
+            "ko": "Stur in seiner Rolle bleibend, würgte er den bitteren Beifußsaft hinunter und stöhnte tapfer weiter."
+          },
+          {
+            "t": "Einen erfundenen Ärztespruch zitieren, wonach ein zu schwerer Geldbeutel Bauchkrämpfe verschlimmert",
+            "stat": "spe",
+            "ok": "Als die ganze Runde lachend einstimmte, grinste der erwischte Drückeberger verlegen und löste seine Münzschnur.",
+            "ko": "Das medizinische Seemannsgarn klang so echt, dass ein ernster Tischnachbar Pinsel und Papier zum Mitschreiben zückte."
+          },
+          {
+            "t": "Die Rechnung geschickt als Festtrunk auf seine rasche Genesung verpacken, damit sein Stolz heil bleibt",
+            "stat": "cha",
+            "ok": "Dank des gesichtswahrenden Auswegs dankte er dir herzlich und bestellte sogar noch eine Beilage dazu.",
+            "ko": "Bei der zu zarten Andeutung spielte er den Ahnungslosen und schlich leise durch die Hintertür davon."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm19",
+      "m": "scene",
+      "title": "Messingmünzen-Verschwindetrick nahe {a} vorführen",
+      "ladder": [
+        "einer ländlichen Brunnengasse",
+        "dem Stand des Reiskuchenhändlers am Fünftagemarkt",
+        "der Steinmauergasse beim Rasthaus",
+        "dem Eingang der Fähranleger-Schänke",
+        "der Kräutergasse des Heilmittelmarkts",
+        "dem Tor des Hafen-Fischmarkts",
+        "der Sechs-Ämter-Straße am Provinzlager",
+        "der Ginsengmarkt-Kreuzung in Gaeseong",
+        "dem Kopf der Hanyanger Gwangtong-Brücke",
+        "dem weiten Platz vor dem Sungnyemun-Tor"
+      ],
+      "scene": {
+        "setup": "Auf einem belebten Platz neben {a} hältst du eine Sangpyeong-Tongbo-Messingmünze hoch auf offener Handfläche. Sie in der geschlossenen Faust verschwinden zu lassen und unter der Hutkrempe eines Zuschauers hervorzuziehen, lässt Passanten staunend stehen bleiben.",
+        "opts": [
+          {
+            "t": "Die Messingmünze sauber zwischen die Handrücken-Knöchel klemmen und hinter dem Ohr eines Zuschauers hervorziehen",
+            "stat": "cra",
+            "ok": "Begeistert, wie scheinbar Münzen aus ihren eigenen Ohren kamen, warfen Zuschauer händeweise echtes Trinkgeld.",
+            "ko": "Schwitzige Hände ließen die versteckte Münze abrutschen und unter allgemeinem Gelächter laut auf einen Spann klirren."
+          },
+          {
+            "t": "Verkünden, dass ihm das Glück am Ohr klebe, und die hervorgezauberte Messingmünze als Glücksbringer schenken",
+            "stat": "biz",
+            "ok": "Gerührt vom Glückspfennig warfen begeisterte Gäste gleich zehn oder zwanzig Münzen zurück.",
+            "ko": "Ein knausriger Passant steckte die Gratis-Glücksmünze ohne mit der Wimper zu zucken ein und marschierte davon."
+          },
+          {
+            "t": "Blicke einer gedachten, hochgeworfenen Münze hinterher, um das Verbergen in der Handfläche völlig zu kaschieren",
+            "stat": "tac",
+            "ok": "Während alle nach oben starrten, sorgte die von der Rosshaarhut-Krempe geklopfte Münze für lautes Staunen.",
+            "ko": "Kleine Kinder ignorierten den Himmel, starrten auf Hüfthöhe und entdeckten die Münze zwischen den Fingerknöcheln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm20",
+      "m": "scene",
+      "title": "Herrische {a} mit einem Lockrätsel in die Irre schicken",
+      "ladder": [
+        "Gassenstrolche an der Ecke",
+        "Marktstand-Blockierer und Tagediebe",
+        "Vordrängler am Fähranleger",
+        "Passzoll-Erpresser auf dem Bergweg",
+        "Störenfriede auf den Wirtshausbänken",
+        "Krawallmacher am Hafenpier",
+        "Schläger gegen fremde Kräuterhändler",
+        "Spielverderber auf dem Festplatz",
+        "Großmäuler in den Markthintergassen",
+        "Platzräuber im Hauptstadtpark"
+      ],
+      "scene": {
+        "setup": "Auf Krawall mit ehrlichen Händlern aus und den Weg blockierend, machen sich {a} breit. Statt Fäuste fliegen zu lassen, lässt das atemlose Gerücht vom kostenlosen Festwein am anderen Ende der Stadt sie von selbst davonsprinten.",
+        "opts": [
+          {
+            "t": "Komm völlig außer Atem angerannt und verkünde, ein reicher Gutsherr am anderen Stadtende habe gerade Fässer voller Gratis-Festwein angestochen",
+            "stat": "spe",
+            "ok": "Geblendet vom Gratiswein stürmte die ganze Meute Hals über Kopf davon und ließ den Markt friedlich zurück.",
+            "ko": "Ein Faulenzer bemerkte, er sei gerade an genau jenem Tor vorbeigegangen, was flinkes Zurückrudern erzwang."
+          },
+          {
+            "t": "Lass einen rätselhaften Schriftzeichen-Zettel wie eine Schatzkarte fallen, um sie den Hinterhügel absuchen zu lassen",
+            "stat": "int",
+            "ok": "Sie schnappten sich den Zettel und rannten um die Wette den Waldhang hinauf, während dankbare Händler Beifall klatschten.",
+            "ko": "Da er kein einziges Schriftzeichen lesen konnte, putzte sich ein Schläger mit dem Hinweis die Nase und warf ihn weg."
+          },
+          {
+            "t": "Pfeife auf zwei Fingern das schrille Signalhorn der Stadtwache nach, um die Bande zu zerstreuen",
+            "stat": "cra",
+            "ok": "Aufgeschreckt vom scharfen Wachpfiff stob die Bande in alle Gassen davon und die Händler atmeten auf.",
+            "ko": "Trockene Lippen brachten nur ein piepsiges Keuchen statt eines Pfiffs hervor, gefolgt von betretenem Schweigen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm21",
+      "m": "scene",
+      "title": "Lebhafte Geschichte von einer leeren Schriftrolle in {a}",
+      "ladder": [
+        "einer winterlichen Dorfstube",
+        "einem Marktgasthaus an einem Regentag",
+        "einer Hafenkajüte gestrandeter Seeleute",
+        "einem Pavillon nach einem Dichterwettstreit",
+        "einer Brandrodungs-Runde am Bergfeuer",
+        "einem Lager der Wanderhändler-Gilde",
+        "einer Holzhalle eines Thermalbads",
+        "einer Teerunde von Ganggyeong-Kaufleuten",
+        "einem Mondschau-Pavillon von Songdo-Gelehrten",
+        "einem Salon eines Hanyang-Herrenhauses"
+      ],
+      "scene": {
+        "setup": "In {a} drängt man dich, aus einem seltenen Geschichtenbuch vorzulesen, doch beim Ausrollen entdeckst du eine versehentlich eingepackte, völlig leere weiße Schriftrolle. Ohne mit der Wimper zu zucken, schlägst du sie wie ein unbezahlbares Geheimwerk auf und improvisierst eine komische Erzählung.",
+        "opts": [
+          {
+            "t": "Fahre ernst mit dem Finger über das leere Papier und improvisiere einen lebhaften Gerichtsstreit zwischen klugem Hasen und prahlerischem Tiger",
+            "stat": "spe",
+            "ok": "Gebannt lehnten sich die Zuhörer vor und schnappten doppelt so laut nach Luft, als sie die schneeweiße Rolle sahen.",
+            "ko": "Als du mitten im Höhepunkt die Namen verwechseltest und der Hase Tigerzeilen brüllte, half nur eine schnelle Traum-Ausrede."
+          },
+          {
+            "t": "Witzle mit ernster Miene, nur reine Herzen sähen die Tinte, und lade geistreiche Gäste zum Weiterdichten ein",
+            "stat": "tac",
+            "ok": "Schlagfertige Gäste spielten sofort mit und fügten Vers um Vers zu einer fröhlichen Gemeinschaftsgeschichte zusammen.",
+            "ko": "Ein buchstabengetreuer Ältester rieb sich besorgt die Augen um sein Augenlicht, bis man ihn sanft in den Scherz einweihte."
+          },
+          {
+            "t": "Falte und schwinge die leere Rolle im Fluss der Geschichte nahtlos zu Fächer, Schwert und Boot",
+            "stat": "cra",
+            "ok": "Das Papier vom Flussboot zum Berggipfel verwandelt zu sehen, verzückte alle so sehr, dass niemand nach Tinte fragte.",
+            "ko": "Zu scharfes Falten riss die Rolle mittendurch, was du frech als Band eins und Band zwei überspieltest."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm22",
+      "m": "scene",
+      "title": "Spottverse im verkehrten Gewand bei {a}",
+      "ladder": [
+        "den Totempfählen des Unterdorfs",
+        "der Dreiergabelung am Ortsmarkt",
+        "den schattigen Weiden am Fähranleger",
+        "der Steinbrücke vor dem Bezirkstor",
+        "der Postkreuzung der Yeongnam-Straße",
+        "der Hauptstraße vor Jeonjus Südtor",
+        "der Festwiese der Mokgye-Fähre in Chungju",
+        "der Marktstraße am Botong-Tor in Pyeongyang",
+        "der Glockenhalle vor Gaeseongs Südtor",
+        "der Bosingak-Kreuzung in Hanyang"
+      ],
+      "scene": {
+        "setup": "Mit verkehrt aufgesetztem Rosshaarhut und umgestülptem Mantel bei {a} aufzukreuzen, zieht im Nu Neugierige an. Die närrische Kluft weckt Aufmerksamkeit für bissige Satire auf eine verkehrte Welt voller Heuchelei.",
+        "opts": [
+          {
+            "t": "Singe eine schwungvolle Volksballade über glatte Heuchler mit blitzenden Mänteln und verdrehten Herzen",
+            "stat": "spe",
+            "ok": "Die befreiende Satire erntete laute Zustimmung der Marktleute, die deinen Korb mit Messingmünzen füllten.",
+            "ko": "Ein zu gehetztes Tempo verschluckte den Text, sodass Passanten bloß einen albernen Tänzer vermuteten."
+          },
+          {
+            "t": "Kontere jedem Zuschauer, der auf deinen verdrehten Mantel zeigt, mit messerscharfer paradoxer Schlagfertigkeit",
+            "stat": "int",
+            "ok": "Die Spitze, dein Mantel sitze richtig und nur die Welt gehe rückwärts, brachte sogar Trinkgeld von Gelehrten ein.",
+            "ko": "Ein argloses Kleinkind rief, der Herr habe sich bloß im Dunkeln falsch angezogen, was gutmütiges Gelächter auslöste."
+          },
+          {
+            "t": "Drehe dich blitzschnell einmal im Kreis, um Mantel und Hut makellos in feine Gelehrtentracht zu wenden",
+            "stat": "cra",
+            "ok": "Sich in einer Drehung vom närrischen Aufzug in tadellose Gelehrtenroben zu werfen, entlockte der Kreuzung Staunen.",
+            "ko": "Ein verhedderter Arm begrub deinen Kopf im Ärmel, sodass dich nur noch tollpatschiges Stolpern rettete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm23",
+      "m": "scene",
+      "title": "Bambusrohr-Bohnenzauber in {a}",
+      "ladder": [
+        "einer geselligen Gassenecken-Runde",
+        "einer Zuschauerecke am Reiskuchenstand des Markts",
+        "dem Wartepavillon am Fähranleger",
+        "einer Rastecke der Packpferdknechte",
+        "dem Gauklerkreis beim Dano-Markt",
+        "dem weiten Hof einer Hafenherberge",
+        "einer Teematte für Kräutermarkt-Reisende",
+        "einer Chuseok-Festrunde nach dem Tauziehen",
+        "einer Zuschauerfläche auf dem Songdo-Markt",
+        "einem Erzählhof nahe Hanyangs Tapgol"
+      ],
+      "scene": {
+        "setup": "In {a} legst du zwei kurze Bambusröhrchen und drei rote Adzukibohnen aus und erklärst vorab, dass dies reine Zauberkunst ohne jeden Einsatz ist. Unsichtbar zwischen verschlossenen Röhren springende Bohnen zeigen flinke Fingerfertigkeit.",
+        "opts": [
+          {
+            "t": "Verbirg Ersatzbohnen geschickt zwischen den Fingergelenken, sodass sie wie von Zauberhand durch verschlossene Röhren hüpfen",
+            "stat": "cra",
+            "ok": "Als Bohnen aus einem verschlossenen leeren Röhrchen purzelten, rieben sich die Zuschauer die Augen und warfen Trinkgeld zu.",
+            "ko": "Ein enger Bambusrand klemmte eine Ersatzbohne ein, sodass verräterisches Klopfen sie erst lösen musste."
+          },
+          {
+            "t": "Weise einen Störer, der Nebenwetten fordert, mit warmem Humor ab, damit Familien sich wohlfühlen",
+            "stat": "cha",
+            "ok": "Die Ansage, Einsätze würden nur in Gelächter bezahlt, beruhigte Familien und verdoppelte die Zuschauermenge.",
+            "ko": "Das lange Wortgefecht mit dem hartnäckigen Wetter ließ die Stimmung abkühlen, bis die erste Reihe abwanderte."
+          },
+          {
+            "t": "Schütte zum Abschluss eine gehäufte Handvoll nussig gerösteter Sojabohnen als Snack aus dem winzigen Röhrchen",
+            "stat": "tac",
+            "ok": "Zu sehen, wie eine ganze Kelle warmer gerösteter Bohnen aus dem daumengroßen Röhrchen strömte, begeisterte Jung und Alt.",
+            "ko": "Ein versteckter Bohnenbeutel platzte zu früh und ließ bei jedem Schritt Röstbohnen aus dem Hosenbein rieseln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm24",
+      "m": "scene",
+      "title": "Gemalter Reiskuchen bringt echte Brotzeit, wenn {a} sie verwehrt",
+      "ladder": [
+        "ein mit Gerstenreis knausernder Feldbesitzer",
+        "ein beim Jäten nur kaltes Wasser reichender Reisfeldherr",
+        "ein den Dachdeckern das Essen verwehrender Hausherr",
+        "ein bei den Maurern jeden Pfennig zählender Gutsherr",
+        "ein selbst trüben Reiswein einbehaltender Lagerherr",
+        "ein mittags bei Hunger wegsehender Obstgartenherr",
+        "ein Zimmerleute aushungernder Holzplatzherr",
+        "ein an Imbissen sparender Ziegelhaus-Herr",
+        "ein am Dreschtag leere Tabletts reichender Vogt",
+        "ein auf Baustellen keinen Tropfen Brühe reichender Adelsverwalter"
+      ],
+      "scene": {
+        "setup": "Obwohl die Arbeiter hart schwitzen, bellt {a} Befehle, ohne auch nur einen Bissen zu bringen, während alle Mägen laut knurren. Statt hässlichen Streit anzufangen, stechen in den Sand gezeichnete Reiskuchen und Nudeln samt Schmaus-Pantomime ins schlummernde Gewissen.",
+        "opts": [
+          {
+            "t": "Zeichne einen verlockenden Schicht-Reiskuchen auf ein Brett und tu mit der Mannschaft so, als würdet ihr herzhaft schlemmen",
+            "stat": "cra",
+            "ok": "Als die Arbeiter den Geschmack des gemalten Kuchens lobten, errötete der verlegene Herr, lachte und ließ echten Reiskuchen und Reis-Punsch bringen.",
+            "ko": "Ungeschickte Striche ließen den Kuchen wie gestapelte Ziegel aussehen, sodass der Herr nur ratlos die Augen zusammenkniff."
+          },
+          {
+            "t": "Scherze ganz nach Art von Kim Seondal, wer gemalte Kost esse, erledige die Arbeit eben auch gezeichnet",
+            "stat": "spe",
+            "ok": "Vom treffsicheren Witz sprachlos, schlug sich der Herr aufs Knie und befahl der Küche, Berge von Nudeln zu kochen.",
+            "ko": "Ein zu scharfer Tonfall ließ den Spruch angriffslustig klingen und kühlte die Stimmung kurz ab."
+          },
+          {
+            "t": "Halte dem Herrn höflich leere Essstäbchen hin und lade ihn ein, selbst vom Sandkuchen zu kosten",
+            "stat": "cha",
+            "ok": "Als er die leeren Stäbchen nahm, brach der Herr in Lachen aus, entschuldigte sich für seinen Geiz und tischte reichlich auf.",
+            "ko": "Der dickfellige Hausherr spielte dreist mit, schmatzte und lobte den Sandkuchen, was einen zweiten Trick nötig machte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cm25",
+      "m": "scene",
+      "title": "Acht-Provinzen-Dialektschau in {a}",
+      "ladder": [
+        "einer dörflichen Fährschenke für Reisende",
+        "einer Wanderer-Herberge am Postamt Samnye",
+        "einem Passgasthof auf dem Mungyeong Saejae",
+        "einem Händler-Gasthof im Hafen Ganggyeong",
+        "der Haupthalle eines Kräutermarkt-Gasthofs in Daegu",
+        "einer Fischhändler-Stube im Hafen Wonsan",
+        "einem Flussgasthof am Daedong in Pyeongyang",
+        "einem Vorsteher-Bankett im Songbang von Gaeseong",
+        "einem großen Maklergasthof vor Hanyangs Südtor",
+        "einer Dichterrunde der Königlichen Akademie"
+      ],
+      "scene": {
+        "setup": "Stilles Heimweh legt sich über die weit gereisten Gäste in {a}. Nahtlos in einem Atemzug zwischen den Dialekten von Gyeongsang, Jeolla, Chungcheong, Pyeongan und Hamgyeong zu wechseln, erweckt die heimischen Märkte zum Leben.",
+        "opts": [
+          {
+            "t": "Spiele fünf Provinzhändler nach, die gemeinsam in lupenreinem Regionaltonfall Suppenreis bestellen",
+            "stat": "spe",
+            "ok": "Der echte Heimatklang ließ die Reisenden begeistert jubeln und Reisegeld als Trinkgeld zuwerfen.",
+            "ko": "Mitten im Satz vom nördlichen Hamgyeong-Tonfall ins südliche Gyeongsang zu rutschen, sorgte für herzliche Sticheleien."
+          },
+          {
+            "t": "Errate die Heimat jedes Zuhörers allein an Gewandknoten und Endungen und lobe lokale Spezialitäten",
+            "stat": "int",
+            "ok": "Treffsicherer Blick und warmes Heimatlob schmolzen die Wehmut zu lebhaften Geschichten bis tief in die Nacht.",
+            "ko": "Einen Gelehrten aus Chungcheong versehentlich für einen Jeolla-Bürger zu halten, erforderte ein rasches Grinsen und einen Themenwechsel."
+          },
+          {
+            "t": "Reihe Volkslied-Refrains aus jeder Provinz aneinander, bis der ganze Raum mitklatscht und mitsingt",
+            "stat": "cha",
+            "ok": "Reisende aus acht Provinzen sangen wie ein einziger fröhlicher Chor und rührten den Wirt zu kostenlosen Mitternachtshappen.",
+            "ko": "Zu hoch angesetzt, brach beim Spitzenton die Stimme weg und mündete in ein herzliches Gelächter."
+          }
+        ]
+      }
+    }
+  ]
+}

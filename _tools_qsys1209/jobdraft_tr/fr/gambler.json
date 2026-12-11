@@ -1,0 +1,1018 @@
+{
+  "job": "gambler",
+  "name": "Maître du cercle de jeux",
+  "chapters": [
+    "Joueur de gonu de ruelle",
+    "Gardien du yut au pavillon",
+    "Hôte des nattes du débarcadère",
+    "Meneur de jeux du marché des cinq jours",
+    "Organisateur de Dano du bourg clos",
+    "Chef de l'arène d'adresse de la foire",
+    "Directeur des tournois festifs du comté",
+    "Maître des réjouissances des trois provinces",
+    "Intendant des jeux du pont Gwangtong",
+    "Grand maître des jeux des huit provinces"
+  ],
+  "templates": [
+    {
+      "id": "gm01",
+      "m": "scene",
+      "title": "Dérouler une natte neuve pour un match de yut par équipes à {a}",
+      "ladder": [
+        "l'ombre sous le zelkova du village",
+        "la clairière du puits du bas-bourg",
+        "la berge aux saules près du débarcadère",
+        "l'esplanade près du marché des cinq jours",
+        "la pelouse hors de la porte sud du bourg",
+        "la place d'assemblée devant la préfecture",
+        "la grève de sable des fêtes de Dano",
+        "la foire de Baekjung hors du camp provincial",
+        "la grande croisée du beffroi royal",
+        "la vaste esplanade du Nouvel An à Sungnyemun"
+      ],
+      "scene": {
+        "setup": "Dérouler une natte de paille neuve au milieu de {a} un matin de fête attire une nuée de curieux. Tandis que quatre bâtonnets de bouleau fusent dans les airs et que les acclamations redoublent, le maître du cercle doit mener la partie avec brio.",
+        "opts": [
+          {
+            "t": "Scander des appels rythmés à chaque lancer de yut ou de mo pour déchaîner les vivats",
+            "stat": "spe",
+            "ok": "Ces cris vibrants et pittoresques ont stoppé net les passants, aussitôt gagnés par la ferveur.",
+            "ko": "À trop forcer la voix, le décompte des cases s'est embrouillé, déclenchant des protestations des deux camps."
+          },
+          {
+            "t": "Équilibrer équipes et ordre de lancer pour maintenir le suspense jusqu'au dernier pion",
+            "stat": "tac",
+            "ok": "La victoire est restée incertaine jusqu'au tout dernier pion, déclenchant un tonnerre d'applaudissements.",
+            "ko": "Regrouper les vétérans dans un seul camp a causé une déroute à sens unique qui a vite refroidi l'ardeur."
+          },
+          {
+            "t": "Disposer coussins de paille et jarre de sikhye frais autour de la natte pour accueillir aînés et enfants",
+            "stat": "cha",
+            "ok": "Cette généreuse attention a changé l'arène en une fête joyeuse rassemblant tous les âges.",
+            "ko": "La foule se pressant vers la louche de sikhye a réduit l'espace de lancer à une portion congrue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm02",
+      "m": "scene",
+      "title": "Attirer {a} dans l'arène par un boniment enjoué",
+      "ladder": [
+        "les jeunes du village chargés d'une hotte",
+        "les ménagères revenant du ruisseau à laver",
+        "les voyageurs attendant le bac du fleuve",
+        "les clients du marché aux paniers tressés",
+        "les lettrés en halte sur la route des examens",
+        "les colporteurs venus en cortège d'ailleurs",
+        "les familles du bourg sorties fêter Dano",
+        "les gentilshommes oisifs venus de loin",
+        "les passants de la capitale aux Six Guildes",
+        "les foules en fête affluant à Hanyang"
+      ],
+      "scene": {
+        "setup": "Nattes et matériel sont en place, mais on n'observe que des coups d'œil curieux chez {a}, sans qu'aucun n'ose s'avancer. Il faut d'abord animer la place pour décider le premier volontaire et réunir la foule.",
+        "opts": [
+          {
+            "t": "Lancer boutades et devinettes pour provoquer les rires avant d'inviter un premier brave",
+            "stat": "spe",
+            "ok": "Pliés de rire, les badauds ont retroussé leurs manches et foulé la natte.",
+            "ko": "Une taquinerie trop effrontée a fait froncer les sourcils d'un digne passant, qui a pressé le pas."
+          },
+          {
+            "t": "Exécuter de beaux lancers de yut et des tirs parfaits au tuho pour piquer la curiosité et l'orgueil",
+            "stat": "cra",
+            "ok": "Des tirs réussis coup sur coup ont arraché des cris d'admiration et formé trois rangs de spectateurs.",
+            "ko": "Une flèche de démonstration a rebondi gauchement sur le col du vase, suscitant des rires gênés."
+          },
+          {
+            "t": "Offrir la première mise aux pionniers et distribuer du caramel d'orge pour lever les hésitations",
+            "stat": "biz",
+            "ok": "Ces douceurs ont aussitôt rempli la première manche et déclenché une longue file d'inscriptions.",
+            "ko": "Des resquilleurs ont empoché le caramel d'orge sans jouer, grignotant le fonds de départ."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm03",
+      "m": "scene",
+      "title": "Démasquer les tricheurs cachant {a} pour garder le jeu loyal",
+      "ladder": [
+        "des bâtonnets de yut en saule rabotés d'un côté",
+        "un pion de gonu enduit de résine de pin dessous",
+        "une lourde sapèque de laiton lestée de fer",
+        "une flèche de tuho à l'empennage tordu",
+        "un dé en bois pipé aux arêtes limées",
+        "une corde de cerf-volant enduite de verre pilé",
+        "un volant de jegi lesté de plomb au cœur",
+        "un pion de ssangnyuk en trop caché dans la manche",
+        "une baguette à compter aux encoches falsifiées",
+        "une flèche de tuho lestée d'aimant à la base"
+      ],
+      "scene": {
+        "setup": "Après une série de coups trop chanceux, un œil vif surprend un joueur glissant {a} sur la natte. Laisser la triche s'installer dans une arène populaire briserait la confiance du public.",
+        "opts": [
+          {
+            "t": "Repérer sur-le-champ le bruit suspect et le déséquilibre pour saisir une preuve irréfutable",
+            "stat": "int",
+            "ok": "Pris la main dans le sac, le tricheur a rougi et avoué sous les louanges saluant l'équité du maître.",
+            "ko": "L'accuser avant de tenir la preuve lui a permis d'escamoter l'objet dans sa manche, prolongeant la dispute."
+          },
+          {
+            "t": "Annoncer posément que chaque tour utilisera désormais du matériel neuf frappé du sceau officiel",
+            "stat": "tac",
+            "ok": "Couper court à la triche sans esclandre a préservé la propreté du tournoi jusqu'au dernier lancer.",
+            "ko": "Interrompre la partie pour justifier le changement de matériel aux joueurs intrigués a cassé le rythme."
+          },
+          {
+            "t": "Glisser une pique pleine d'humour plutôt que d'humilier pour que le coupable rende l'objet de lui-même",
+            "stat": "cha",
+            "ok": "Le public a ri de bon cœur, le fautif s'est incliné bien bas et la fête a continué de plus belle.",
+            "ko": "Une allusion trop douce a laissé l'effronté feindre l'ignorance et réclamer une manche de plus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm04",
+      "m": "scene",
+      "title": "Exposer {a} comme grand prix pour attirer les maîtres",
+      "ladder": [
+        "un panier de melons sucrés et de caramel d'orge",
+        "des sandales de paille neuves et une paire de poules",
+        "un boisseau comble de riz nouveau parfumé",
+        "trois rouleaux de fin chanvre d'Andong",
+        "un service complet en laiton d'Anseong",
+        "cinq sacs de riz blanc poli et lustré",
+        "un coffre laqué à la nacre de Tongyeong",
+        "dix rouleaux de soie chatoyante de Jinju",
+        "un robuste cheval de selle de Jeju",
+        "deux couteaux d'argent et un superbe bœuf jaune"
+      ],
+      "scene": {
+        "setup": "Sur la haute estrade trône la récompense du grand champion du marché, {a}. Faire connaître ces lots convoités attire les maîtres de loin, grossit la foule et ranime tout le négoce.",
+        "opts": [
+          {
+            "t": "S'allier aux guildes du marché pour la réclame en dosant avec précision droits d'entrée et mécénat",
+            "stat": "biz",
+            "ok": "La place noire de monde a dopé les ventes des échoppes tout en laissant un beau bénéfice au tournoi.",
+            "ko": "Le coût des lots a dépassé les prévisions, ne laissant qu'un maigre gain malgré la foule."
+          },
+          {
+            "t": "Draper l'estrade de soie pourpre et poser de grandes affiches jusqu'aux bourgs voisins",
+            "stat": "tac",
+            "ok": "Des champions renommés sont venus de comtés lointains à cette nouvelle, formant un tableau légendaire.",
+            "ko": "L'affichage tardif a empêché les maîtres éloignés de faire route à temps, à leur grand regret."
+          },
+          {
+            "t": "Répartir prix d'honneur et lots de mérite pour que presque chaque joueur rentre avec le sourire",
+            "stat": "cha",
+            "ok": "Rares étaient ceux qui partaient bredouilles ; même les éliminés sont restés applaudir jusqu'au bout.",
+            "ko": "À trop morceler les récompenses, le trophée du grand champion a paru un peu moins prestigieux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm05",
+      "m": "scene",
+      "title": "Trancher net une querelle de dé bancal sur le plateau entre {a}",
+      "ladder": [
+        "un aîné joueur de baduk et le précepteur local",
+        "le meunier et le forgeron du bourg",
+        "le chef des bateliers et un commis d'auberge",
+        "un médecin apothicaire et un libraire ambulant",
+        "le greffier du comté et un adjoint retraité",
+        "un élève de Seonggyungwan et un lettré local",
+        "un magnat du ginseng de Gaeseong et un drapier",
+        "un esthète fameux et un gentilhomme royal",
+        "un champion du Sud et un rival de l'Ouest",
+        "un ministre des Anciens et un maître national"
+      ],
+      "scene": {
+        "setup": "Lorsqu'un dé de bois reste de biais contre le rebord, {a} haussent le ton en réclamant chacun un score opposé. Arbitrer avec tact entre ces deux fiers compétiteurs préserve l'ambiance de l'arène.",
+        "opts": [
+          {
+            "t": "Citer les règles classiques du ssangnyuk déclarant nul tout dé incliné et ordonner un relancer",
+            "stat": "int",
+            "ok": "Fondée sur un précédent indiscutable, la sentence a aussitôt convaincu les deux camps.",
+            "ko": "Mêler des coutumes régionales a provoqué une objection et exigé de longues explications."
+          },
+          {
+            "t": "Louer la maîtrise des deux joueurs et proposer avec respect un nouveau lancer digne d'un vrai duel",
+            "stat": "spe",
+            "ok": "Leur dignité sauve, les deux rivaux ont ri de bon cœur et repris le gobelet à dés.",
+            "ko": "Une formule jugée un peu partiale a fait croiser les bras au joueur d'en face, vexé."
+          },
+          {
+            "t": "Ajuster une fine baguette de bois au rebord pour que chaque dé retombe à plat sur le plateau",
+            "stat": "cra",
+            "ok": "Grâce à ce rebord soigné, chaque lecture suivante est devenue limpide et incontestable.",
+            "ko": "Taillée trop bas, la bordure improvisée a laissé un dé lancé fort sauter hors du plateau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm06",
+      "m": "scene",
+      "title": "Mesurer la juste distance pour un tournoi de tuho dans {a}",
+      "ladder": [
+        "un pot à eau en terre cuite à col étroit",
+        "un pot en argile à deux anses",
+        "un trépied de trois tubes en bambou liés",
+        "un vase de lancer classique en bronze coulé",
+        "un vase en cuivre gravé de nuages à deux anses",
+        "un vase étroit de trois pouces devant un paravent",
+        "un vase en porcelaine blanche à col fin",
+        "un pot cible en bronze tintant à grelots",
+        "un vase à pruniers posé au-delà du bassin",
+        "un vase royal en laiton à doubles dragons"
+      ],
+      "scene": {
+        "setup": "Bien centré dans la cour devant le pavillon se dresse {a}, accompagné de douze flèches rouges et bleues pour une joute courtoise. Une préparation soignée évite les rebonds hors du col ou les querelles sur la ligne de lancer.",
+        "opts": [
+          {
+            "t": "Verser un lit régulier de haricots rouges au fond pour caler les flèches sans rebond",
+            "stat": "cra",
+            "ok": "Les flèches bien logées se sont plantées net dans un tintement clair, salué par les tireurs.",
+            "ko": "Trop rempli de haricots, le vase a laissé les tiges peu enfoncées basculer sur le rebord."
+          },
+          {
+            "t": "Fixer une ligne de bambou au sol pour que grands et petits lancent d'exactement la même distance",
+            "stat": "int",
+            "ok": "Ce repère précis a garanti la même portée à chacun, étouffant toute récrimination.",
+            "ko": "Tracer la ligne sans guetter les rafales a suscité des plaintes face à un vent contraire."
+          },
+          {
+            "t": "Faire résonner le tambour à chaque doublé parfait ou tir dans les anses pour rehausser l'élan courtois",
+            "stat": "cha",
+            "ok": "Les battements de tambour ont uni lettrés et habitants sous des applaudissements joyeux dans la cour en fête.",
+            "ko": "Lever la baguette trop tôt en pleine visée a fait tressaillir le poignet du lanceur."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm07",
+      "m": "scene",
+      "title": "Arbitrer un duel céleste de coupe-fil entre {a}",
+      "ladder": [
+        "des cerfs-volants de quartier en papier simple",
+        "des cerfs-volants à cible tracée à l'encre",
+        "des cerfs-volants demi-lune à jupe cramoisie",
+        "des cerfs-volants croissant peints de vagues bleues",
+        "des cerfs-volants boucliers tricolores en bambou tendu",
+        "des cerfs-volants de général à queue en pommes de pin",
+        "des grands cerfs-volants octogonaux aux yeux de tigre",
+        "des cerfs-volants chauve-souris à fil de soie glacé",
+        "des cerfs-volants boucliers doubles dragons en cinq soies",
+        "des grands cerfs-volants phénix d'un maître du fleuve"
+      ],
+      "scene": {
+        "setup": "Portés par les vives rafales d'hiver, les fils tendus retenant {a} se croisent dans le ciel et crissent avec rage. Devant la foule silencieuse sur la colline, couloirs de vent et sécurité exigent une main ferme.",
+        "opts": [
+          {
+            "t": "Signaler tôt les sautes de vent aux drapeaux et bien espacer les deux joueurs pour éviter tout emmêlement.",
+            "stat": "tac",
+            "ok": "L'espace généreux a permis aux deux pilotes de dérouler et tirer librement, offrant un duel aérien palpitant.",
+            "ko": "Un vent latéral soudain a fait plonger le fil tendu vers le premier rang, obligeant à reculer vite."
+          },
+          {
+            "t": "Passer les doigts nus sur les deux bobines avant l'envol pour traquer limaille de fer ou enduits interdits.",
+            "stat": "int",
+            "ok": "N'autoriser que l'amidon blanc pur sur soie véritable a laissé la seule maîtrise du dévidoir décider.",
+            "ko": "Avoir manqué un nœud fragile a laissé le fil rompre seul en pleine tension, imposant un nouvel envol."
+          },
+          {
+            "t": "Lancer un vœu chaleureux chassant le mauvais sort de l'an tandis que le cerf-volant coupé s'éloigne.",
+            "stat": "spe",
+            "ok": "Réconforté par ce vieux vœu porte-bonheur, même le perdant a souri et tapé l'épaule du vainqueur.",
+            "ko": "Couvrir d'éloges le vainqueur devant un perdant abattu a jeté un bref malaise sur la foule."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm08",
+      "m": "scene",
+      "title": "Déplacer vite le jeu sous {a} pendant l'averse",
+      "ladder": [
+        "le vaste hangar près du moulin à eau",
+        "le pavillon de chaume près de l'arbre du village",
+        "la galerie couverte de l'auberge du bac",
+        "l'auvent de coton devant la taverne à soupe",
+        "l'arche de pierre sous la tour de la porte sud",
+        "le grand dais de chanvre de la cour du conseil",
+        "la grande salle en bois près du relais officiel",
+        "l'étage du pavillon de plaisance du fleuve",
+        "le long portique en tuiles de la rue Pimatgol",
+        "le grand chapiteau de soie pentacolore du pont Gwangtong"
+      ],
+      "scene": {
+        "setup": "Alors que la finale débute, de lourds nuages crèvent en grosses gouttes, forçant à courir sous {a}. Si les tableaux trempés ou les plateaux mouillés gâchent la partie, l'ardeur retombe aussitôt.",
+        "opts": [
+          {
+            "t": "Rouler nattes et plateaux de bois d'un coup avec les aides pour filer au sec sous l'abri.",
+            "stat": "str",
+            "ok": "Une entraide éclair a mis chaque pièce à l'abri au sec, permettant de reprendre la finale aussitôt.",
+            "ko": "Courir dans la boue glissante a éclaboussé le coin d'une natte qu'il a fallu essuyer."
+          },
+          {
+            "t": "Noter la position exacte des pions sur une ardoise de bois avant de tout soulever sans erreur.",
+            "stat": "int",
+            "ok": "Reconstituer la partie à la pièce près a ébahi les deux finalistes dès la reprise du jeu.",
+            "ko": "Déplacer un seul galet a déclenché un débat entre les deux camps avant de pouvoir reprendre."
+          },
+          {
+            "t": "Plaisanter que même le ciel verse sa pluie pour voir le duel, gardant les spectateurs en haleine.",
+            "stat": "cha",
+            "ok": "Battre la mesure sur le rythme de l'averse a soudé un cercle d'encouragements encore plus vibrant.",
+            "ko": "Attendre sans rien faire sous le ciel gris a poussé la moitié de la foule à rentrer chez elle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm09",
+      "m": "scene",
+      "title": "Graver nettement {a} sur une large dalle pour jouer",
+      "ladder": [
+        "un plateau-puits à quatre points",
+        "une grille ronde en citrouille",
+        "un plateau champêtre à douze lignes",
+        "une grille-roue ouverte aux quatre coins",
+        "un plateau à doubles carrés imbriqués",
+        "une grille de maître à vingt-quatre points",
+        "un plateau stratégique en roue de charrette",
+        "une grille tactique aux huit portes",
+        "un grand plateau d'encerclement fortifié",
+        "une grille en pierre à trente-six nœuds"
+      ],
+      "scene": {
+        "setup": "Tracer au trait net {a} sur des bancs ombragés et des rochers de cour prépare l'arène aux galets noirs et blancs. Simple d'apparence mais impitoyable à la moindre erreur, ce jeu captive petits et grands.",
+        "opts": [
+          {
+            "t": "Creuser au ciseau des rainures régulières et les tasser de poudre de chaux blanche contre vent et pluie.",
+            "stat": "cra",
+            "ok": "Des lignes blanches aussi nettes qu'un plateau de baduk permettaient même au dernier rang de tout suivre.",
+            "ko": "Tracer à la chaux sans rainure a vite bavé sous les manches flottantes et a dû être refait."
+          },
+          {
+            "t": "Faire taire les souffleurs d'un trait d'esprit et régler les tours de jeu sur l'encens qui se consume.",
+            "stat": "tac",
+            "ok": "Couper court aux conseils indiscrets a maintenu un rythme vif dans ce duel d'esprit haletant.",
+            "ko": "Ne pas avoir su calmer les anciens bavards a fini par agacer un joueur au plus haut point."
+          },
+          {
+            "t": "Rejouer ensuite clairement la séquence décisive pour arracher aux curieux un soupir d'admiration.",
+            "stat": "int",
+            "ok": "Ces commentaires limpides ont tant captivé les novices qu'une foule de rivaux a assailli la partie suivante.",
+            "ko": "Débiter des variantes trop tortueuses a lassé les enfants spectateurs, qui ont fini par partir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm10",
+      "m": "scene",
+      "title": "Compter juste pendant {a} au rythme du gong en laiton",
+      "ladder": [
+        "l'endurance au jegi sur un pied",
+        "les jongles continus sans poser le pied",
+        "les frappes alternées des deux pieds",
+        "les talonnades de jegi derrière la cheville",
+        "les frappes hautes à hauteur de genou",
+        "le relais en cercle de jegi à trois",
+        "les échanges de jegi par-dessus corde",
+        "les volées arrière par-dessus l'épaule",
+        "le relais continu de cinq maîtres au jegi",
+        "le grand tournoi national des cent frappes"
+      ],
+      "scene": {
+        "setup": "Une sapèque de laiton ornée de plumes de faisan et de rubans fend l'air en pleine finale pour {a}. Les pieds fusent comme l'éclair : manquer un compte ou hésiter sur une touche au sol soulève aussitôt un tollé.",
+        "opts": [
+          {
+            "t": "Claquer une claquette de bambou toutes les dix frappes et poser une baguette dans la jarre devant tous.",
+            "stat": "int",
+            "ok": "Les claquements nets et les baguettes bien en vue ont permis de compter des centaines de coups sans litige.",
+            "ko": "Les cris de la foule ont couvert un chiffre, créant un doublon contesté par le juge adjoint."
+          },
+          {
+            "t": "Distribuer des jegis identiques fabriqués par l'arbitre, au poids de pièce et aux rubans rigoureux.",
+            "stat": "cra",
+            "ok": "Un vol et une prise au vent égaux ont laissé les meilleurs joueurs déployer leur brio.",
+            "ko": "Avoir découpé les rubans trop finement en a déchiré un en plein échange, stoppant le jeu."
+          },
+          {
+            "t": "Accélérer petit gong et tambour sablier à l'approche du record pour embraser toute la cour.",
+            "stat": "spe",
+            "ok": "Porté par ces percussions enfiévrées, le joueur a pulvérisé le record sous une ovation tonitruante.",
+            "ko": "Presser la cadence du tambour trop brusquement a coupé le souffle du joueur tout près du but."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm11",
+      "m": "scene",
+      "title": "Dérouler {a} pour un jeu d'ascension de cour",
+      "ladder": [
+        "un tableau de rangs tracé à l'encre sur papier",
+        "un plateau d'initiation aux charges de cour",
+        "un parchemin gravé sur bois des rangs d'examen",
+        "un tableau renforcé des huit gouverneurs",
+        "une carte peinte à la main des nobles de cour",
+        "un parchemin bordé de soie des six ministères",
+        "un grand tableau calligraphié de carrière",
+        "une charte graduée de l'Académie royale",
+        "un grand parchemin doré du Conseil d'État",
+        "un tableau royal hérité d'une lignée noble"
+      ],
+      "scene": {
+        "setup": "Dérouler largement {a} sur le plancher rassemble lettrés et jeunes élèves aux yeux brillants autour du tapis. Lancer le bâtonnet à cinq faces propulse les joueurs de la réussite aux examens jusqu'au Grand Conseiller, ou les précipite en disgrâce.",
+        "opts": [
+          {
+            "t": "Parcourir sans accroc les voies complexes d'avancement et de disgrâce sans consulter de notes.",
+            "stat": "int",
+            "ok": "Cette maîtrise aisée des rangs de cour a épaté même les vieux lettrés, mêlant étude et jeu.",
+            "ko": "Hésiter sur une case de mutation provinciale a forcé à feuilleter les fiches et cassé le rythme."
+          },
+          {
+            "t": "Mimer avec humour la démarche fière d'un haut ministre dès qu'un joueur décroche un grand rang.",
+            "stat": "spe",
+            "ok": "Quand un garçon promu Grand Conseiller a caressé une barbe fictive, les anciens ont ri aux larmes.",
+            "ko": "Trop railler un joueur tombé sur la case de révocation l'a fait se renfermer, tout penaud."
+          },
+          {
+            "t": "Offrir de fins pinceaux et bâtons d'encre au premier joueur atteignant une retraite honorable.",
+            "stat": "biz",
+            "ok": "Les précepteurs ont amené leurs élèves en foule, propageant l'engouement aux bourgs voisins.",
+            "ko": "Une fin de partie interminable s'est étirée jusqu'au soir, imposant deux co-champions ex æquo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm12",
+      "m": "scene",
+      "title": "Arbitrer les joutes du coq à cloche-pied dans le cercle pour {a}",
+      "ladder": [
+        "la division des jeunes chenapans du quartier",
+        "la poule des meilleurs élèves",
+        "l'équipe des jeunes porteurs du bac",
+        "la section des jeunes du marché aux grains",
+        "le duel entre le bas et le haut du village",
+        "la catégorie des colosses du festival Dano",
+        "la division des rapides coursiers de relais",
+        "le tournoi des champions invités du Sud",
+        "l'élite des cinq quartiers de la capitale",
+        "la finale des grands colosses des huit provinces"
+      ],
+      "scene": {
+        "setup": "Dans un large cercle de chaux blanche, les rivaux engagés dans {a} bondissent à cloche-pied en serrant une cheville à deux mains. Ces chocs et esquives du genou exigent des fautes sifflées net et des appuis sûrs.",
+        "opts": [
+          {
+            "t": "Repérer aussitôt cheville lâchée ou pied hors ligne tout en s'interposant pour amortir les chutes.",
+            "stat": "str",
+            "ok": "Rattraper net les lutteurs déséquilibrés a offert du grand spectacle sans la moindre éraflure.",
+            "ko": "S'interposer entre deux colosses emmêlés a envoyé les trois rouler ensemble dans la poussière."
+          },
+          {
+            "t": "Apparier les gabarits et jouer en deux manches gagnantes pour primer l'équilibre sur la force brute.",
+            "stat": "tac",
+            "ok": "Des poids plumes agiles esquivant des géants lancés à fond ont déchaîné des vagues d'acclamations.",
+            "ko": "Un duel en une manche sèche a éliminé tôt un favori sur une simple glissade."
+          },
+          {
+            "t": "Faire épousseter leurs épaules mutuellement et saluer avec chaleur dès la victoire proclamée.",
+            "stat": "cha",
+            "ok": "Même de farouches rivaux de villages se sont tapé l'épaule autour de bols de vin de riz trouble sans rancune.",
+            "ko": "Forcer deux rivaux encore échauffés à se serrer la main trop tôt a créé un silence gêné."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm13",
+      "m": "scene",
+      "title": "Tailler et huiler {a} jusqu'au poli parfait pour le lancer",
+      "ladder": [
+        "des petits bâtonnets de yut en lespédèze",
+        "des gros bâtons de yut en jujubier rouge",
+        "de lourds petits yut en bois de bouleau",
+        "des galets de rivière noirs et blancs assortis",
+        "des pions de trictrac tournés en buis",
+        "un plateau de trictrac résonant en paulownia",
+        "un bâtonnet de rang en bambou à cinq arêtes",
+        "des dés numérotés taillés dans la corne de bœuf",
+        "de grands bâtons de yut en bouleau centenaire huilés au camélia",
+        "un coffret de trictrac en palissandre incrusté de nacre"
+      ],
+      "scene": {
+        "setup": "Après d'innombrables jours de marché qui les ont arrondis et fendillés, il faut rectifier {a} sur l'établi. Sans un équilibre parfait qui ne favorise aucune face, les joueurs aguerris blâmeront les outils.",
+        "opts": [
+          {
+            "t": "Polir le grain à la prêle pour un toucher soyeux et passer une fine couche d'huile de perilla pour l'éclat et la souplesse",
+            "stat": "cra",
+            "ok": "En tombant sur la natte de paille avec un son clair, les pièces restaurées offraient une meilleure prise en main que du neuf.",
+            "ko": "Un plat raboté trop profondément a faussé les chances de retournement, obligeant à réapparier le jeu."
+          },
+          {
+            "t": "Tester l'équilibre sur la balance et faire flotter les pièces dans l'eau pour vérifier leur centre de gravité",
+            "stat": "int",
+            "ok": "Même après cent lancers d'essai, aucun biais n'est apparu, forçant aussitôt le respect des maîtres exigeants.",
+            "ko": "Avoir négligé un nœud dense caché dans le bois a obligé à resculpter un bâtonnet de zéro."
+          },
+          {
+            "t": "Marquer les jeux de rechange finis au fer du maître de l'arène pour les vendre en souvenir aux spectateurs",
+            "stat": "biz",
+            "ok": "Les badauds ravis de rejouer ces grands duels chez eux se les sont arrachés, laissant un joli bénéfice.",
+            "ko": "Vendre des jeux polis à la main bien en deçà du travail fourni a vidé l'étal à perte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm14",
+      "m": "scene",
+      "title": "Écarter discrètement {a} au cœur de la foule en liesse",
+      "ladder": [
+        "des chapardeurs volant les sucreries sans surveillance",
+        "des fauteurs de trouble faisant trébucher les badauds",
+        "des bavards attisant les querelles par de faux conseils",
+        "des coupe-bourses lorgnant les escarcelles à la ceinture",
+        "des chahuteurs hurlant de faux griefs pour troubler l'arène",
+        "des compères incitant le public à des paris clandestins",
+        "des rôdeurs nocturnes guettant les lots de prix",
+        "des bandes de brutes réclamant un tribut de territoire",
+        "d'agiles bandes de pickpockets opérant dans la cohue",
+        "des éclaireurs bandits convoitant le bœuf du grand tournoi"
+      ],
+      "scene": {
+        "setup": "Tandis que le public acclame un duel serré, {a} rôdent dans l'ombre des derniers rangs avec un regard fuyant. Couper court au grabuge sans gâcher la fête demande un sang-froid exemplaire.",
+        "opts": [
+          {
+            "t": "Poster des assistants costauds aux quatre coins et s'avancer d'un air imposant pour leur ouvrir la sortie",
+            "stat": "str",
+            "ok": "Intimidés par de larges épaules et un regard d'acier, les rôdeurs ont reculé sans bruit hors du marché.",
+            "ko": "En leur bloquant le passage d'un coup d'épaule ferme, on a fait se retourner les spectateurs du premier rang, surpris."
+          },
+          {
+            "t": "Glisser un avertissement malicieux sur les bourses à la ceinture dans le chant rythmé du commentateur",
+            "stat": "spe",
+            "ok": "Les badauds amusés ont resserré leur ceinture à pièces, forçant les rôdeurs déjoués à s'éclipser.",
+            "ko": "Lancer l'alerte aux pickpockets trop crûment a inquiété la foule, qui s'est dispersée peu à peu."
+          },
+          {
+            "t": "Convenir d'un signe de main avec les gardes du marché pour leur livrer les suspects sans un bruit",
+            "stat": "tac",
+            "ok": "Avant que quiconque ne s'en aperçoive, la patrouille les a embarqués, assurant la réputation sûre de l'arène.",
+            "ko": "Un signal mal interprété a fait siffler un garde, attirant tous les regards loin du plateau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm15",
+      "m": "scene",
+      "title": "Offrir un lot de consolation chaleureux à {a}",
+      "ladder": [
+        "un enfant battu d'un seul pion au gonu",
+        "un jeune valet de ferme ayant raté son dernier coup de pied",
+        "un précepteur du village trahi par un jet de yut malchanceux",
+        "un lettré de campagne à qui il a manqué une flèche au tuho",
+        "un charpentier voisin dont le fil de cerf-volant a cassé tard",
+        "un drapier pris au piège d'un verrou au trictrac",
+        "un colosse visiteur qui a glissé au seuil de la finale",
+        "un champion en titre dont la série de victoires s'achève",
+        "un maître du Yeongnam vaincu de justesse après un long voyage",
+        "un grand maître du pays battu d'un cheveu en finale"
+      ],
+      "scene": {
+        "setup": "Après avoir laissé filer une victoire presque acquise, {a} reste les épaules basses et l'orgueil meurtri. Veiller à ce que même les vaincus partent sous de chauds applaudissements fait revenir les rivaux avec le sourire à chaque marché.",
+        "opts": [
+          {
+            "t": "Offrir des confiseries à la citrouille et une bouteille d'alcool de riz tout en saluant le héros d'un duel d'anthologie",
+            "stat": "cha",
+            "ok": "Un tonnerre d'applaudissements encourageants lui a rendu un large sourire et l'envie de revenir au prochain tournoi.",
+            "ko": "Un présent de consolation trop modeste a poussé ce fier maître à décliner poliment et à s'en aller."
+          },
+          {
+            "t": "Prononcer un vibrant hommage saluant un digne rival qui a forgé un combat inoubliable",
+            "stat": "spe",
+            "ok": "Acclamé presque autant que le champion, le second a rayonné et chaleureusement enlacé le vainqueur.",
+            "ko": "Évoquer tout haut l'erreur décisive de la fin a ravivé sans le vouloir des regrets encore frais."
+          },
+          {
+            "t": "Réunir les finalistes malheureux pour un match de repêchage animé et une nouvelle chance de gloire",
+            "stat": "tac",
+            "ok": "Le repêchage a égalé la finale en intensité, tenant le public en haleine jusqu'au coucher du soleil.",
+            "ko": "Casé à la hâte en fin d'après-midi, le match supplémentaire a quelque peu brouillé l'ordre des duels."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm16",
+      "m": "scene",
+      "title": "Adapter des tableaux conviviaux pour accueillir {a}",
+      "ladder": [
+        "les jeunes débutants de l'école du village",
+        "les femmes du cercle de tissage du quartier",
+        "les aînés amateurs de jeu de go sous le pavillon",
+        "de jeunes campagnards découvrant la foire",
+        "des colporteurs nostalgiques loin des leurs",
+        "des coursiers du comté en rare jour de congé",
+        "des délégations amicales de deux bourgs voisins",
+        "des familles de marchands patentés en sortie",
+        "des lettrés âgés parcourant les huit provinces",
+        "des citadins des cinq quartiers en fête d'union"
+      ],
+      "scene": {
+        "setup": "En visite ensemble sur le champ de fête, {a} rêvent de se joindre à la partie mais n'osent pas face aux vétérans. Prévoir des épreuves accessibles où les novices prennent la vedette change les curieux en joueurs joyeux.",
+        "opts": [
+          {
+            "t": "Séparer novices, aînés et duos familiaux avec des distances de lancer et des règles adaptées",
+            "stat": "int",
+            "ok": "Opposés à des adversaires de même niveau, tous ont ri et acclamé cette vraie fête populaire.",
+            "ko": "Trop morceler les catégories a fait patienter les groupes suivants avec impatience."
+          },
+          {
+            "t": "Associer un maître aguerri et un novice en double mixte pour que les vétérans guident leur partenaire",
+            "stat": "tac",
+            "ok": "À chaque remontée guidée par un vétéran, de chauds applaudissements ont balayé toute la place.",
+            "ko": "Un maître trop compétitif a accaparé tous les lancers, laissant son partenaire novice regarder."
+          },
+          {
+            "t": "Décerner un prix d'harmonie au duo le plus enthousiaste quel que soit le score pour égayer la fête",
+            "stat": "cha",
+            "ok": "Gagnants et perdants ont dansé épaule contre épaule, unissant tout le bourg dans la joie.",
+            "ko": "Des murmures jugeant le verdict subjectif ont vite conduit à décerner deux prix ex æquo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm17",
+      "m": "scene",
+      "title": "Organiser des casse-tête en baguettes de bambou sur {a}",
+      "ladder": [
+        "l'énigme du triangle inversé en trois coups",
+        "le puzzle de la grille à cinq puits",
+        "l'alignement de neuf nombres totalisant quinze",
+        "le remplissage des cases vides d'un carré magique",
+        "l'inversion d'une formation d'oies en vol",
+        "l'équilibrage d'une suite hexagonale en tortue",
+        "l'énigme des huit trigrammes de la porte",
+        "le problème militaire des cent volailles",
+        "une énigme tirée des Neuf Chapitres",
+        "un grand défi d'algèbre céleste pour maîtres"
+      ],
+      "scene": {
+        "setup": "Trente baguettes de bambou laquées noir et rouge reposent sur une table basse, mettant au défi de résoudre {a} en premier. Tranchée uniquement par l'esprit et le calcul plutôt que par la force ou la chance, l'épreuve attire lettrés comme marchands avisés.",
+        "opts": [
+          {
+            "t": "Sélectionner d'authentiques classiques mathématiques qui éclairent l'esprit, classés par difficulté croissante",
+            "stat": "int",
+            "ok": "Chaque solution dévoilée arrachait des cris de joie, forgeant une arène prestigieuse dédiée à l'esprit.",
+            "ko": "Proposer une énigme admettant deux dispositions valides a déclenché une vérification fiévreuse des preuves."
+          },
+          {
+            "t": "Glisser une métaphore malicieuse en guise d'indice quand les joueurs peinent pour que nul n'abandonne",
+            "stat": "spe",
+            "ok": "Éclairé par l'indice, un jeune élève a disposé les baguettes en un éclair sous un tonnerre d'applaudissements.",
+            "ko": "Un indice oral trop limpide a fait crier la réponse à trois candidats à la fois, imposant une manche décisive."
+          },
+          {
+            "t": "Demander une pièce de bronze par essai tout en offrant livres reliés et encriers pour les réussites du premier coup",
+            "stat": "biz",
+            "ok": "Les files d'étudiants et de commis marchands ont assuré de beaux gains pour une modeste mise en lots.",
+            "ko": "Ouvrir sur une énigme impitoyable a effrayé les candidats et fait fuir les curieux hésitants."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm18",
+      "m": "scene",
+      "title": "Convaincre {a} de parrainer les prix de fête",
+      "ladder": [
+        "le généreux moulin du haut du village",
+        "le marchand de gâteaux de riz à la porte",
+        "un armateur portuaire commandant de grands caboteurs",
+        "un célèbre grossiste en draperie du bourg",
+        "un riche propriétaire terrien aux mille ballots",
+        "le maître de la guilde de laiton d'Anseong",
+        "la guilde des mareyeurs du port de Ganggyeong",
+        "le directeur principal d'un comptoir de Gaeseong",
+        "le conseil des Six Guildes de marchands patentés",
+        "la maison mère de la flotte du fleuve Han"
+      ],
+      "scene": {
+        "setup": "Pour organiser un généreux tournoi de fête, une visite courtoise vise à solliciter {a} pour les prix. Mettre en avant l'afflux commercial et l'harmonie civique convainc les bourses pragmatiques de s'ouvrir.",
+        "opts": [
+          {
+            "t": "Présenter les chiffres précis de fréquentation et de ventes des marchés passés pour prouver la rentabilité du don",
+            "stat": "biz",
+            "ok": "Convaincue par ces chiffres nets et l'intérêt mutuel, la maison a financé prix et auvents avec joie.",
+            "ko": "Exagérer les prévisions de vente a permis à un commis tatillon de réduire le soutien promis."
+          },
+          {
+            "t": "Promettre avec dignité d'honorer la générosité du mécène sur la grande bannière et le discours d'ouverture",
+            "stat": "spe",
+            "ok": "Ravi par la noble cause de partager la joie en ville, le mécène a promis un soutien annuel.",
+            "ko": "Glisser un argot de marché trop cru dans un salon officiel a laissé une impression négligée."
+          },
+          {
+            "t": "S'appuyer sur des années de gestion intègre et honnête du tournoi pour gagner la confiance des anciens",
+            "stat": "cha",
+            "ok": "Assurant qu'un hôte fiable n'avait nul besoin de longs discours, ils ont envoyé sacs de riz et cuiseurs.",
+            "ko": "Échanger trop longtemps des politesses a clos la visite avant de fixer la liste exacte des dons."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm19",
+      "m": "scene",
+      "title": "Faire retentir {a} au sommet de la finale pour enflammer l'arène",
+      "ladder": [
+        "des claquements de mains rythmés et des appels vocaux",
+        "un claquet en bambou et un petit tambourin",
+        "un rythme effréné de tambour-sablier",
+        "la cadence vive d'un petit gong de laiton",
+        "le quatuor de percussions d'une fanfare paysanne",
+        "un grand tambour tonitruant et un gong profond",
+        "la fanfare de hautbois et gongs d'une troupe errante",
+        "la danse du long ruban d'une troupe folklorique",
+        "le grand chœur à deux tambours d'acrobates royaux",
+        "une musique de chambre à six instruments et fanfare"
+      ],
+      "scene": {
+        "setup": "Victorieux d'âpres éliminatoires, les deux derniers maîtres s'affrontent avec {a}. Ponctuer les coups décisifs d'un rythme entraînant sans briser la concentration plonge tout le marché dans la fièvre de la fête.",
+        "opts": [
+          {
+            "t": "Garder un silence absolu pendant la réflexion, puis déchaîner un rythme tonitruant dès qu'un point tombe",
+            "stat": "tac",
+            "ok": "Ce contraste magistral entre calme et tonnerre a fait battre chaque cœur lors d'une finale mémorable.",
+            "ko": "Lancer un roulement en plein calcul a troublé la concentration d'un joueur à un instant critique."
+          },
+          {
+            "t": "Saisir soi-même la baguette au premier rang pour entraîner des centaines de spectateurs en un chant unanime",
+            "stat": "cha",
+            "ok": "Des centaines de spectateurs ont applaudi et scandé d'une seule voix, faisant vibrer tout le marché dans l'allégresse.",
+            "ko": "Emporté par le rythme du tambour, vous avez levé le drapeau officiel d'arbitrage avec un temps de retard."
+          },
+          {
+            "t": "Alterner les airs folkloriques des deux finalistes pour qu'aucun concurrent ne se sente étranger",
+            "stat": "spe",
+            "ok": "Ému d'entendre l'air de son pays si loin de chez lui, le finaliste visiteur a livré un match mémorable.",
+            "ko": "Jouer l'air d'une province nettement plus longtemps a fait grogner les partisans du camp adverse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm20",
+      "m": "scene",
+      "title": "Délimiter {a} à la corde pour garder les voies dégagées",
+      "ladder": [
+        "l'entrée de l'étroite ruelle près du puits",
+        "le gué du ruisseau au pont de branchages",
+        "le carrefour à trois voies des chars à bœufs",
+        "l'allée entre les étals de grains et de poissons",
+        "le bas-côté de la route des coursiers à cheval",
+        "l'accès des charrettes devant la porte fortifiée",
+        "le terrain vague près du quai des barges fiscales",
+        "la grande avenue devant la porte du camp provincial",
+        "l'artère animée face aux échoppes agréées",
+        "la tête bondée du pont de Gwangtong"
+      ],
+      "scene": {
+        "setup": "Entassés sur trois ou quatre rangs, les curieux envahissent {a} au point de bloquer charrettes et passants. Entraver la circulation du marché attire les gardes et la colère des marchands voisins.",
+        "opts": [
+          {
+            "t": "Planter des pieux reliés par une corde de paille tendue pour séparer public et charrettes, en asseyant les plus petits devant",
+            "stat": "tac",
+            "ok": "Asseoir le premier rang a dégagé la vue à l'arrière et libéré la voie des charrettes sous les applaudissements.",
+            "ko": "Des pieux plantés trop peu profond ont plié sous le poids du dernier rang, obligeant à les enfoncer davantage."
+          },
+          {
+            "t": "Soumettre d'avance un plan d'ordre aux commis du marché pour obtenir une zone officiellement autorisée",
+            "stat": "int",
+            "ok": "Impressionné par cette tenue exemplaire, le bureau du comté a parrainé une arène officielle à chaque fête.",
+            "ko": "Étendre la natte sur un simple accord oral a poussé un commis en patrouille à faire reculer la ligne d'un pas."
+          },
+          {
+            "t": "Guider la foule avec humour et tact pour laisser les entrées libres et faire profiter les échoppes voisines",
+            "stat": "cha",
+            "ok": "Les pas-de-porte dégagés et l'affluence en hausse, les boutiquiers ravis ont offert des boissons fraîches.",
+            "ko": "Des spectateurs enthousiastes n'ont pas entendu l'appel et ont bloqué un étal de poisson, exigeant de promptes excuses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm21",
+      "m": "scene",
+      "title": "Éclairer l'arène nocturne avec {a} pour lire chaque score",
+      "ladder": [
+        "de petits braseros de pin résineux en fagots",
+        "des lampes en terre cuite à huile de périlla",
+        "des lanternes carrées en papier hanji coupe-vent",
+        "des torches de bambou plantées aux quatre coins",
+        "des lampes basses à huile de ricin à double mèche",
+        "des guirlandes de soie bleu et rouge sur hauts mâts",
+        "de vifs braseros munis de réflecteurs en cuivre",
+        "des lanternes lotus pentacolores sur douze poteaux",
+        "de grandes lanternes peintes à bougies de cire",
+        "une rangée de cent lanternes claires comme le jour"
+      ],
+      "scene": {
+        "setup": "La première pleine lune monte, mais les duels acharnés s'étirent dans la nuit et exigent {a} autour des nattes. Aucune ombre ne doit masquer les tracés ni aucune étincelle atteindre la paille sèche.",
+        "opts": [
+          {
+            "t": "Placer les feux en hauteur aux quatre diagonales pour annuler les ombres des mains sur chaque marque",
+            "stat": "int",
+            "ok": "Une clarté sans ombre digne de midi a permis aux juges de lire sans doute les plus fins points des dés.",
+            "ko": "Grouper les lampes d'un seul côté a projeté de lourdes ombres en face, obligeant les juges à se pencher."
+          },
+          {
+            "t": "Poser jarres d'eau et sacs de sable humide sous chaque mât tout en fixant des capots coupe-vent contre les flammèches",
+            "stat": "cra",
+            "ok": "Les flammes sont restées calmes dans la brise nocturne, menant les matchs jusqu'au bout avec élégance et sûreté.",
+            "ko": "Oublier le plein d'huile a laissé une lampe vaciller avant un lancer décisif, exigeant une taille rapide de la mèche."
+          },
+          {
+            "t": "Organiser une démonstration nocturne sous la lune et les lanternes pour attirer les promeneurs du soir",
+            "stat": "biz",
+            "ok": "Charmée par la lueur chaude des lanternes, la foule a envahi la place pour un triomphe nocturne.",
+            "ko": "Les lourdes dépenses d'huile et de cire ont rogné les recettes malgré un spectacle éblouissant."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm22",
+      "m": "scene",
+      "title": "Apaiser {a} grâce à un défi amical de gâteaux de riz",
+      "ladder": [
+        "deux jeunes villageois piqués au vif",
+        "des bateliers rivaux misant l'honneur de leur bord",
+        "un marchand pressé de laver une série de défaites",
+        "des bandes de colporteurs défendant leur province",
+        "des challengers bruyants venus du comté voisin",
+        "de fougueux aspirants aux examens militaires",
+        "de jeunes commis têtus de maisons rivales",
+        "de célèbres braves du Sud en quête de gloire",
+        "des gentilshommes de la capitale au sang chaud",
+        "des champions des huit provinces avides de suprématie"
+      ],
+      "scene": {
+        "setup": "Après des duels serrés, la colère gagne {a}, au point de vouloir miser des biens sur la natte. Laisser un jeu populaire virer aux paris privés gâche la concorde et attire les sanctions.",
+        "opts": [
+          {
+            "t": "Poser en règle stricte que seuls l'adresse et l'esprit fraternel comptent, en tournant l'enjeu vers une tournée de gâteaux de riz",
+            "stat": "spe",
+            "ok": "Cette médiation ferme et claire a conquis la foule, et le vainqueur a distribué des gâteaux de riz sucrés à tous.",
+            "ko": "Un rappel à l'ordre trop sec a poussé un joueur à grommeler que le plaisir était gâché avant de partir."
+          },
+          {
+            "t": "Offrir une plaque d'honneur gravée et vingt bols de nouilles du marché pour canaliser la fierté",
+            "stat": "tac",
+            "ok": "Séduits par une plaque d'honneur plus précieuse que l'argent, les deux camps ont rivalisé avec loyauté.",
+            "ko": "Faute d'avoir prévenu l'échoppe de nouilles, il a fallu patienter le ventre creux le temps que l'eau bouille."
+          },
+          {
+            "t": "Annoncer une courte pause et servir du punch frais cannelle-kaki pour apaiser les esprits échauffés",
+            "stat": "cha",
+            "ok": "Siroter ce breuvage glacé a calmé les cœurs, et chacun a ri de sa propre fougue.",
+            "ko": "Même durant la pause, les clans rivaux ont échangé des piques, obligeant à séparer leurs gradins."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm23",
+      "m": "scene",
+      "title": "Hisser {a} sur un portique en bois pour afficher les rencontres",
+      "ladder": [
+        "une planche de bois tracée au fusain",
+        "un panneau de pin affichant huit noms",
+        "un tableau à l'encre noire à seize cases",
+        "un écriteau de scores tamponné de cercles rouges",
+        "un tableau d'équipes à cordons de soie bleu et rouge",
+        "un râtelier double en bois pour trente-deux maîtres",
+        "un panneau inter-comtés coiffé d'étendards locaux",
+        "un grand tableau gravé pour soixante-quatre lutteurs",
+        "un paravent opposant les cinq quartiers royaux",
+        "un grand tableau national de plus de cent maîtres"
+      ],
+      "scene": {
+        "setup": "Alors que des dizaines d'inscrits réclament leur tour, dresser {a} bien en vue rétablit l'ordre aussitôt. Suivre tirages et qualifications d'un coup d'œil met le grand tournoi hors de tout soupçon.",
+        "opts": [
+          {
+            "t": "Tirer les bâtonnets de bambou en public et monter la plaquette de chaque vainqueur d'un échelon",
+            "stat": "int",
+            "ok": "Un tirage transparent et des tracés limpides ont fait enchaîner des dizaines de duels comme sur des roulettes.",
+            "ko": "Oublier le village d'origine de deux homonymes a failli inverser leurs adversaires au second tour."
+          },
+          {
+            "t": "Tracer des caractères nets et des lignes vermillon tout en taillant de solides chevilles face au vent",
+            "stat": "cra",
+            "ok": "Imperturbable sous les rafales, le superbe tableau a attiré les passants curieux depuis la grande route.",
+            "ko": "Suspendre les plaquettes avant que l'encre sèche a taché les cordons de soie, obligeant à les nettoyer."
+          },
+          {
+            "t": "Inscrire surnoms pittoresques et techniques phares près des grands maîtres pour enflammer l'attente",
+            "stat": "biz",
+            "ok": "La rumeur d'affiches de rêve a doublé la foule et propagé la fièvre du tournoi dans toute la ville.",
+            "ko": "Un surnom trop pompeux a mis dans l'embarras un participant éliminé dès le premier tour."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm24",
+      "m": "scene",
+      "title": "Harmoniser {a} avant le début des épreuves",
+      "ladder": [
+        "la validité du recul au jeu de yut",
+        "l'empilement des pions pris sur un cinq",
+        "le droit de reprise sur les pièges au gonu",
+        "les points des flèches dans les anses du tuho",
+        "les fautes d'effleurement des doigts au jegi",
+        "la limite de pas au rembobinage des cerfs-volants",
+        "les règles de blocage final au ssangnyuk",
+        "le retour après révocation sur le plateau des rangs",
+        "la fusion des coutumes du Sud et du Centre",
+        "la charte unifiée des tournois des huit provinces"
+      ],
+      "scene": {
+        "setup": "Tandis que les maîtres affluent de comtés lointains, leurs usages locaux provoquent de vifs débats sur {a} avant le coup d'envoi. Une fois la partie lancée, toute querelle de règles devient ingérable; il faut sceller un accord net d'avance.",
+        "opts": [
+          {
+            "t": "Peser le pour et le contre des usages provinciaux pour proposer un compromis impartial sans avantager personne",
+            "stat": "int",
+            "ok": "Séduits par cette synthèse équilibrée, même les maîtres visiteurs ont approuvé et signé avec joie.",
+            "ko": "Omettre un cas rare a exigé une décision arbitrale sur le vif en plein tournoi."
+          },
+          {
+            "t": "Peindre le règlement convenu sur un grand avis et le lire à haute voix devant joueurs et public",
+            "stat": "spe",
+            "ok": "Avec toute la place pour témoin, pas une seule querelle de règles n'a terni les parties jusqu'au bout.",
+            "ko": "Le brouhaha du marché a couvert la lecture à l'arrière, suscitant des questions tardives sur les détails."
+          },
+          {
+            "t": "Appliquer les règles locales en éliminatoires et les usages visiteurs en exhibition pour honorer chaque région",
+            "stat": "cha",
+            "ok": "Touchés par ce respect mutuel, les voyageurs ont salué notre bourg comme le foyer des maîtres du royaume.",
+            "ko": "Changer de règlement entre les manches a embrouillé un juge adjoint jusqu'à l'intervention du maître de lice."
+          }
+        ]
+      }
+    },
+    {
+      "id": "gm25",
+      "m": "scene",
+      "title": "Organiser {a} en grande pompe en fin d'année et sacrer le vainqueur",
+      "ladder": [
+        "le tournoi de gonu de la première pleine lune au village",
+        "la finale de yut des troupes agricoles du printemps",
+        "le classique de tuho du Dano au débarcadère",
+        "la couronne de jegi du Baekjung au marché quinquennal",
+        "la coupe sur invitation de ssangnyuk de Chuseok",
+        "le défi de stratégie aux baguettes du Neuf-Neuf",
+        "les maîtres du cerf-volant au solstice d'hiver",
+        "le grand festival des arts populaires des trois provinces",
+        "le tournoi suprême du Nouvel An au beffroi royal",
+        "le tournoi suprême des arts populaires des huit provinces"
+      ],
+      "scene": {
+        "setup": "Réunissant les champions illustres de chaque saison, le rideau se lève enfin sur {a}. Orchestrer ce spectacle avec panache devant la foule et les notables grave à jamais votre renom de premier maître de lice de l'époque.",
+        "opts": [
+          {
+            "t": "Diriger percussions d'ouverture, tableaux, finales et remises de prix sans accroc sur toute la grand-place",
+            "stat": "tac",
+            "ok": "Des milliers de spectateurs ont suivi sans désordre un championnat vibrant, salué comme le plus beau des huit provinces.",
+            "ko": "Des prolongations haletantes ont dépassé le crépuscule, imposant une remise des prix hâtive aux torches."
+          },
+          {
+            "t": "Coiffer le champion d'un chapeau fleuri et lui remettre sa plaque, tout en partageant gâteaux de riz et soupe chaude",
+            "stat": "cha",
+            "ok": "Champions, rivaux et citadins se sont mêlés dans la joie, couronnant l'année en belle harmonie festive.",
+            "ko": "Une affluence bien plus grande que prévu a obligé les aides à cuire d'urgence d'autres fournées de gâteaux de riz."
+          },
+          {
+            "t": "Imprimer sur planches de bois des livrets relatant les grands duels et les noms des vainqueurs pour les foires du royaume",
+            "stat": "biz",
+            "ok": "Les livrets se sont arrachés sur les marchés et les mécènes de l'an prochain se sont déjà bousculés.",
+            "ko": "Un tirage trop modeste a laissé les amateurs venus d'ailleurs réclamer en vain d'autres exemplaires."
+          }
+        ]
+      }
+    }
+  ]
+}

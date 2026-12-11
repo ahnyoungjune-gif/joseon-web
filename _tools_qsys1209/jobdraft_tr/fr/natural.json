@@ -1,0 +1,1018 @@
+{
+  "job": "natural",
+  "name": "Naturaliste",
+  "chapters": [
+    "Ramasseur de cailloux",
+    "Apprenti arpenteur des monts",
+    "Évaluateur de minerai des marchés",
+    "Chroniqueur géographe de comté",
+    "Collecteur de roches des cimes",
+    "Explorateur des Huit Provinces",
+    "Météorologue de l'Observatoire royal",
+    "Inspecteur des mines du Trésor",
+    "Compilateur naturaliste de la Cour",
+    "Grand naturaliste de Joseon"
+  ],
+  "templates": [
+    {
+      "id": "na01",
+      "m": "scene",
+      "title": "Extraire des spécimens sur {a}",
+      "ladder": [
+        "un rebord de fer rouge près du ruisseau",
+        "une paroi de quartz à flanc de coteau",
+        "une paroi cuivreuse d'une vieille galerie",
+        "une veine de mica au fond d'un val",
+        "un filon de cinabre calcaire à Danyang",
+        "un affleurement de galène à Yeongwol",
+        "le filon d'argent de Dancheon",
+        "le gisement profond de cuivre de Gapsan",
+        "un filon d'or du Trésor au Gwanseo",
+        "un filon de jade pur sur mont scellé par le roi"
+      ],
+      "scene": {
+        "setup": "Un filon minéral insolite affleure sur {a}. Il faut en extraire un bloc intact au grain net pour vérifier sa provenance et la teneur du minerai.",
+        "opts": [
+          {
+            "t": "Observer les plans de clivage et régler avec précision l'angle du ciseau et du marteau",
+            "stat": "cra",
+            "ok": "Un bloc parfait aux faces lisses s'est détaché sans casse, et les porteurs l'ont enveloppé avec soin dans du papier de mûrier.",
+            "ko": "Le ciseau a dérapé et réduit le beau morceau en gravier, ne laissant que de maigres éclats dans le sac."
+          },
+          {
+            "t": "Étudier l'inclinaison et les bandes colorées des strates pour cibler le cœur le plus pur",
+            "stat": "int",
+            "ok": "En ciblant le cœur pur du filon, une rare pierre de référence a cédé dès le premier coup.",
+            "ko": "Trompé par un éclat trompeur, tailler la roche stérile n'a rempli le sac que de gravats inutiles."
+          },
+          {
+            "t": "Abattre une lourde masse en fer à deux mains pour fendre la roche externe tenace",
+            "stat": "str",
+            "ok": "La croûte dure s'est fendue net, révélant de vives grappes de cristaux intactes à l'intérieur.",
+            "ko": "Les coups bruts ont meurtri les poignets tandis que la paroi inflexible s'est à peine ébréchée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na02",
+      "m": "scene",
+      "title": "Examiner les fossiles sur {a}",
+      "ladder": [
+        "une pierre plate à coquillages au ruisseau",
+        "une dalle à fougères sur la crête du village",
+        "un rocher riverain à arêtes de poisson",
+        "une corniche à pommes de pin au sommet du col",
+        "une bande côtière à coquilles de buccins",
+        "une pierre noire du Taebaek à carapaces d'insectes",
+        "une paroi intérieure gorgée de palourdes anciennes",
+        "un escarpement du Yeongnam de bois pétrifié",
+        "une strate du Gwandong aux étranges bêtes marines",
+        "une falaise-paravent à fossiles destinée au roi"
+      ],
+      "scene": {
+        "setup": "On dit que des êtres anciens reposent pétrifiés sur {a}. Avant que vent et pluie ne les effacent, chaque contour et strate doit être consigné.",
+        "opts": [
+          {
+            "t": "Chasser la poussière au pinceau et scruter contours et jointures à la loupe de cristal",
+            "stat": "int",
+            "ok": "La preuve que ces hauts sommets gisaient jadis sous les mers a aussitôt rejoint le carnet.",
+            "ko": "Confondre l'érosion avec des empreintes a imposé une réécriture embarrassante des croquis."
+          },
+          {
+            "t": "Plaquer du papier fin humide et tamponner à l'encre de coton pour relever les fins reliefs",
+            "stat": "cra",
+            "ok": "Les moindres stries se sont imprimées net sur le papier, offrant une trace irréfutable.",
+            "ko": "L'encre qui bave et le papier déchiré ont brouillé le contour en une tache confuse."
+          },
+          {
+            "t": "Expliquer clairement la valeur savante aux curieux pressés d'emporter un éclat souvenir",
+            "stat": "spe",
+            "ok": "Convaincus, les villageois ont rangé leurs marteaux et tendu une corde de protection.",
+            "ko": "Le discours trop savant a fait ricaner les badauds, qui ont empoché des éclats en hâte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na03",
+      "m": "scene",
+      "title": "Relever les lignes de crête sur {a}",
+      "ladder": [
+        "un confluent à deux bras hors du village",
+        "un col bas entre deux comtés voisins",
+        "une crête triangulaire aux confins de trois comtés",
+        "un col de montagne séparant deux grands affluents",
+        "la haute crête du Sobaek entre nord et sud",
+        "l'arête du Charyeong entre bassins est et ouest",
+        "la grande dorsale séparant Yeongnam et Honam",
+        "un haut col du Gwandong entre mers d'Est et d'Ouest",
+        "les hauts plateaux nord de l'Amnok et du Duman",
+        "la crête suprême du Baekdu-daegan de Joseon"
+      ],
+      "scene": {
+        "setup": "Parcourir {a} à pied pour voir quelle vallée reçoit la pluie permet seul de corriger les vieux relevés. Rocs abrupts et fourrés masquent le tracé exact de la ligne de crête.",
+        "opts": [
+          {
+            "t": "Grimper tout en haut du piton rocheux pour embrasser d'en haut chaque crête ramifiée",
+            "stat": "str",
+            "ok": "Atteindre le sommet a dévoilé chaque artère montagneuse aussi nettement que les lignes de la main.",
+            "ko": "À bout de forces dans un éboulis raide, la ligne de partage est restée cachée derrière les rocs."
+          },
+          {
+            "t": "Croiser les relèvements à la boussole géomantique et les croquis en remontant les confluents",
+            "stat": "int",
+            "ok": "Deux crêtes mal tracées sur les anciennes cartes sont apparues, rectifiant la nouvelle feuille.",
+            "ko": "Une légère erreur de boussole a mené dans un ravin aveugle, loin de la vraie ligne de partage."
+          },
+          {
+            "t": "Offrir grain et pièces en abondance à un bûcheron et un chasseur aguerris pour guider l'ascension",
+            "stat": "biz",
+            "ok": "Satisfait de sa paie, le chasseur a révélé des raccourcis cachés et chaque source rocheuse.",
+            "ko": "Un marchandage mesquin a fait fuir les guides, imposant une marche pénible seul dans les ronces."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na04",
+      "m": "scene",
+      "title": "Analyser les eaux minérales dans {a}",
+      "ladder": [
+        "une source rocheuse ferreuse du ravin arrière",
+        "un puits tiède fumant dans le hameau du bas",
+        "une source froide à dépôt rouille sur le coteau",
+        "une source bouillonnante hors du bourg",
+        "la source chaude soufrée d'Onyang",
+        "le puits thermal saumâtre côtier de Dongnae",
+        "la source brûlante des monts de Pyeongsan",
+        "la source pétillante âcre du val de Chojeong",
+        "un évent thermal soufré bouillant sous le Baekdu",
+        "la Source thermale des cortèges royaux"
+      ],
+      "scene": {
+        "setup": "Une teinte étrange et une odeur vive observées dans {a} nourrissent la rumeur aux alentours. Chaleur de l'eau et dépôts minéraux doivent être testés pour les annales.",
+        "opts": [
+          {
+            "t": "Faire évaporer un bol de porcelaine blanche d'eau pour examiner la poudre cristalline résiduelle",
+            "stat": "int",
+            "ok": "Les croûtes blanches et jaunes ont révélé la proportion exacte de soufre et de fer dissous.",
+            "ko": "Des flammes vives ont noirci de suie la porcelaine, masquant la vraie teinte du dépôt minéral."
+          },
+          {
+            "t": "Racler au couteau de bambou les efflorescences des fentes humides dans des tubes à essai",
+            "stat": "cra",
+            "ok": "Les fragiles croûtes ont été prélevées intactes, servant d'étalon face aux sources lointaines.",
+            "ko": "Les doigts ont glissé et dispersé les flocons dans le bassin bouillonnant, laissant les tubes vides."
+          },
+          {
+            "t": "Gagner la confiance des commis et anciens gardiens pour connaître l'évolution du débit et des teintes",
+            "stat": "cha",
+            "ok": "Les anciens ont conté en détail débits résistant aux sécheresses et variations saisonnières.",
+            "ko": "Soupçonnant un complot pour saisir leur puits, les habitants méfiants sont restés muets."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na05",
+      "m": "scene",
+      "title": "Observer nuages et vents sur {a}",
+      "ladder": [
+        "la plaine du couchant devant le pavillon du village",
+        "un tertre aux saules dominant le bac fluvial",
+        "une terrasse de guet près du fanal du bourg",
+        "un poste côtier sur le cap au-dessus du port",
+        "le col du vent d'est de Jungnyeong",
+        "une tour de guet anti-typhon du port de Jeju",
+        "la terrasse en pierre Bugak de l'Observatoire",
+        "le poste de marée et de vent du détroit de Ganghwa",
+        "un bastion d'alerte aux bourrasques du Nord-Ouest",
+        "l'Autel céleste royal du rite pour la pluie"
+      ],
+      "scene": {
+        "setup": "Sur {a}, des nuages pommelés filent tandis que l'air s'alourdit d'humidité. Il faut consigner ces signes dans les registres des vents pour alerter fermes et ports avant la tempête.",
+        "opts": [
+          {
+            "t": "Comparer le battement du fanion et la dérive des nuages aux anciens registres météo",
+            "stat": "int",
+            "ok": "Déceler le déluge à temps a permis d'alerter magistrats et fermes avant les crues.",
+            "ko": "Prendre une averse passagère pour la mousson a faussé l'alerte et froissé la fierté savante."
+          },
+          {
+            "t": "Doubler l'amarrage des piquets et haubans pour stabiliser les instruments sous les rafales",
+            "stat": "tac",
+            "ok": "Les amarres renforcées ont maintenu le mât droit sous la pluie battante jusqu'au dernier relevé.",
+            "ko": "Des piquets lâches ont laissé une rafale briser le mât du fanion et tremper les feuillets."
+          },
+          {
+            "t": "Expliquer simplement les signes du ciel aux marins et paysans pour différer départs et moissons",
+            "stat": "spe",
+            "ok": "Des explications claires ont retenu les barques au port, épargnant la flotte de la houle nocturne.",
+            "ko": "Les discours confus sont restés vains et les barques parties au large ont essuyé la grosse mer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na06",
+      "m": "scene",
+      "title": "Estamper les veines rocheuses sur {a}",
+      "ladder": [
+        "une pierre stratifiée ondulée près du ruisseau",
+        "une dalle craquelée en écaille près des pins",
+        "un granit veiné de nuages derrière un temple",
+        "un roc moucheté de fleurs de prunier à Danyang",
+        "les parois plissées de Manmulsang au Geumgang",
+        "les strates horizontales sculptées de Haegeumgang",
+        "un précipice à cinq bandes colorées au Seorak",
+        "un bloc en écailles de dragon près de Yeongwol",
+        "une falaise blanc jade au Geumgang intérieur",
+        "une pierre d'apparat du Jardin royal arrière"
+      ],
+      "scene": {
+        "setup": "D'étonnantes bandes naturelles et volutes cristallines s'étendent sur {a}. Ces rocs ne tenant pas sur un chariot, estampages à l'encre et planches fines doivent fixer chaque trait.",
+        "opts": [
+          {
+            "t": "Humidifier du papier de mûrier épais sur le roc et tamponner des nuances d'encre dégradées",
+            "stat": "cra",
+            "ok": "Le grain profond et fin a surgi en vives nuances d'encre, créant une planche vraie comme la pierre.",
+            "ko": "Un tamponnage inégal a taché d'encre noire les fines veines et brouillé les volutes délicates."
+          },
+          {
+            "t": "Cerner d'abord la genèse de la roche et ne cadrer que la section la plus parlante à illustrer",
+            "stat": "int",
+            "ok": "Une seule feuille nette a saisi transitions de grain et strates avec tant d'éclat que les lettrés ont admiré.",
+            "ko": "Vouloir embrasser une trop vaste paroi a tronqué le motif central au bord du papier."
+          },
+          {
+            "t": "Arrimer un solide échafaudage en bois contre l'escarpement et bien s'y caler pour dessiner",
+            "stat": "str",
+            "ok": "Bien campé au-dessus du vide, votre pinceau ferme a tracé chaque fine fissure sans trembler.",
+            "ko": "Vos appuis instables sur la pente ont tordu vos traits et gâché feuille après feuille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na07",
+      "m": "scene",
+      "title": "Trier et classer {a}",
+      "ladder": [
+        "des coquilles de gastéropodes à motifs des vasières de l'Ouest",
+        "des palourdes brodées en éventail des sables de la mer du Sud",
+        "des buccins épineux d'une grève de galets du port",
+        "des coquilles d'ormeaux irisées des récifs de la mer de l'Est",
+        "d'étranges conques en trompette d'une plage insulaire",
+        "des valves de bénitiers nacrées des rapides de Wando",
+        "des branches de corail écarlate des côtes de Jeju",
+        "de rares coquilles de nautile échouées près d'Ulleung",
+        "de l'écaille et du corail blanc d'un navire dérivant du sud",
+        "le coffret marin des huit provinces de la Bibliothèque royale"
+      ],
+      "scene": {
+        "setup": "Plusieurs caisses contenant {a} s'empilent sous l'avant-toit, imprégnées de sel et d'odeur de poisson. Il faut trier chaque lignée selon le sens des spires et l'éclat dans des casiers en paulownia étiquetés.",
+        "opts": [
+          {
+            "t": "Dessaler à l'eau douce claire, brosser les résidus avec soin et sécher à l'ombre pour préserver l'éclat",
+            "stat": "cra",
+            "ok": "L'éclat nacré naturel et les fines épines sont restés intacts, faisant briller le coffret tel un écrin.",
+            "ko": "Un brossage trop vif a brisé de fragiles pointes du bord et abîmé la forme d'un spécimen précieux."
+          },
+          {
+            "t": "Classer méthodiquement familles et provenances côtières selon le sens des spires et l'ouverture",
+            "stat": "int",
+            "ok": "Des centaines de coquillages mêlés ont été rangés par mer et par forme avec un répertoire complet.",
+            "ko": "Séparer en deux entrées des coquilles jeunes et adultes d'une même espèce a embrouillé le catalogue."
+          },
+          {
+            "t": "Offrir du riz et du coton en quantité juste aux plongeuses et pêcheurs pour compléter les raretés",
+            "stat": "biz",
+            "ok": "Un troc généreux a convaincu les pêcheurs d'apporter de rares conques épineuses et du corail profond.",
+            "ko": "Des offres trop basses ont vexé les plongeuses chevronnées, qui ont refermé leurs sacs et sont parties."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na08",
+      "m": "scene",
+      "title": "Explorer les stalactites dans {a}",
+      "ladder": [
+        "une grotte rocheuse étroite et sombre du mont voisin",
+        "une caverne venteuse à chauves-souris dans une falaise fluviale",
+        "une grotte à chandelles de pierre au fond des collines du comté",
+        "une grotte glaciale aux courants d'air d'une gorge de Yeongwol",
+        "une caverne profonde de Danyang hérissée de stalagmites",
+        "une grande caverne de Samcheok traversée par un cours d'eau souterrain",
+        "une caverne à plusieurs niveaux sous une falaise de Pyeongchang",
+        "une haute caverne de pierre blanche à Yeongbyeon",
+        "une grotte inexplorée du Gwandong cachant une cascade souterraine",
+        "une grande caverne d'inspection royale de Joseon"
+      ],
+      "scene": {
+        "setup": "En entrant dans {a} à la lueur des torches, on découvre d'anciennes concrétions calcaires et de sombres galeries souterraines. Il faut relever le plan des salles et la nature des roches sur la boue glissante sans perdre la sortie.",
+        "opts": [
+          {
+            "t": "Tracer des repères à la chaux blanche et tendre une cordelette continue à chaque bifurcation pour assurer le retour et mesurer la longueur",
+            "stat": "tac",
+            "ok": "Parcourir les galeries labyrinthiques sans fausse route a permis d'établir la longueur totale et le nombre exact de salles.",
+            "ko": "L'humidité a effacé les marques à un carrefour, obligeant à tâtonner longtemps avant de sentir le courant d'air de la sortie."
+          },
+          {
+            "t": "Observer la teneur en calcaire des gouttes et les cernes des colonnes brisées pour en déduire la formation",
+            "stat": "int",
+            "ok": "Démontrer comment l'eau dissout puis dépose le calcaire a enrichi les traités de géographie d'un chapitre inédit.",
+            "ko": "La flamme vacillante des torches a fait passer des ombres pour des failles, faussant l'estimation des voûtes."
+          },
+          {
+            "t": "Porter torches et cordes de mesure sur des corniches étroites et glissantes jusqu'à la salle la plus reculée",
+            "stat": "str",
+            "ok": "Affronter la boue glaciale jusqu'au fond a révélé d'intacts massifs de fleurs minérales d'un blanc pur.",
+            "ko": "Un froid mordant et une chute sur la roche mouillée ont forcé à rebrousser chemin dès l'entrée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na09",
+      "m": "scene",
+      "title": "Corriger les tributs minéraux dans {a}",
+      "ladder": [
+        "un livret de tribut en fer d'un canton du bas",
+        "un rapport de tribut en chaux d'un district voisin",
+        "un vieil inventaire de pierres à aiguiser des archives du comté",
+        "un registre de tribut en argile blanche de préfecture",
+        "le rôle général des mines de la province du Chungcheong",
+        "les rôles de tribut en jade et pierre du Gyeongsang",
+        "le projet de révision des tributs montagnards du Gangwon",
+        "le grand livre national des taxes sur la pierre du ministère",
+        "le supplément des tributs de l'Aperçu géographique augmenté",
+        "l'exemplaire officiel du Répertoire national de la Bibliothèque royale"
+      ],
+      "scene": {
+        "setup": "Des mentions périmées dans {a} listent encore des mines épuisées depuis longtemps, exposant les bourgs à de dures réquisitions de pierres introuvables. Spécimens réels et enquêtes de terrain doivent corriger noms erronés et districts.",
+        "opts": [
+          {
+            "t": "Comparer les noms locaux des minéraux aux termes classiques de pharmacopée pour repérer les doublons",
+            "stat": "int",
+            "ok": "Démasquer trois pierres inscrites deux fois sous des noms populaires a mis fin d'un coup aux doubles taxes.",
+            "ko": "Des caractères classiques ressemblants ont fait fusionner par erreur deux minerais distincts sous un même titre."
+          },
+          {
+            "t": "Fendre de vrais échantillons de minerai devant des commis et fonctionnaires bornés pour obtenir la révision",
+            "stat": "spe",
+            "ok": "Les preuves minérales irréfutables et un exposé clair ont convaincu les fonctionnaires de rayer les mentions mortes.",
+            "ko": "Se laisser entraîner dans des querelles de tournures avec les commis a retardé les rectifications urgentes."
+          },
+          {
+            "t": "Interroger mineurs et marchands de minerai pour appuyer la révision sur la production et les prix réels",
+            "stat": "biz",
+            "ok": "Des chiffres commerciaux solides ont si bien étayé la requête que les instances supérieures l'ont approuvée sans réserve.",
+            "ko": "Croire les chiffres minorés de marchands craignant l'impôt a faussé les relevés par rapport au commerce réel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na10",
+      "m": "scene",
+      "title": "Compiler les recueils illustrés pour {a}",
+      "ladder": [
+        "un carnet de croquis de galets des collines du comté",
+        "un album de rochers étranges de trois comtés",
+        "un guide des sables et graviers du bassin du Hangang",
+        "un manuscrit minéral des monts de la région du Giho",
+        "un album des minerais polychromes des monts du Yeongnam",
+        "un catalogue des coquillages et roches du Gwandong",
+        "un traité des filons miniers de la frontière nord-ouest",
+        "un manuel illustré des pierres célèbres des huit provinces",
+        "le précis du Ciel et de la Terre de l'Observatoire royal",
+        "la Grande Encyclopédie de la nature de Joseon offerte au roi"
+      ],
+      "scene": {
+        "setup": "Des centaines de brouillons et d'esquisses pour {a} s'empilent sur le bureau, prêts à être reliés en un volume. L'uniformité des couleurs et des rubriques doit permettre aux futurs lettrés d'identifier chaque spécimen d'un coup d'œil.",
+        "opts": [
+          {
+            "t": "Normaliser chaque notice sous quatre rubriques fixes : provenance, teinte, dureté et usage pratique",
+            "stat": "int",
+            "ok": "Une organisation limpide a donné un ouvrage de référence où chaque lecteur trouve sans peine n'importe quel minéral.",
+            "ko": "Changer les règles de classement en cours de route a décalé les tables et imposé une fastidieuse renumérotation."
+          },
+          {
+            "t": "Broyer des pigments minéraux naturels dans de la colle de peau pour rendre le vrai lustre des cristaux sur chaque planche",
+            "stat": "cra",
+            "ok": "Les facettes translucides brillaient avec tant de réalisme sur le papier qu'on prenait les peintures pour de vraies pierres.",
+            "ko": "Un lavis opaque trop épais a masqué les fines lignes de clivage, obligeant à repeindre plusieurs planches."
+          },
+          {
+            "t": "Répartir clairement les tâches entre peintres et copistes tout en gardant le moral haut pour tenir le délai",
+            "stat": "cha",
+            "ok": "Une entente parfaite a livré des volumes reliés sans aucune coquille, bien avant la remise officielle.",
+            "ko": "Des querelles entre peintres et copistes ont mélangé l'ordre des planches par rapport aux feuillets de texte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na11",
+      "m": "scene",
+      "title": "Évaluer la plasticité et la teinte de l'argile dans {a}",
+      "ladder": [
+        "une fosse d'argile rouge près du ruisseau du village",
+        "un talus de lœss jaune derrière un four à jarres",
+        "une butte d'argile bleue collante près d'une tuilerie",
+        "des bancs de terre à porcelaine fine de la rivière Yeoju",
+        "des veines de kaolin blanc neige sur les collines d'Icheon",
+        "une colline d'argile blanche d'élite des fours royaux de Gwangju",
+        "la strate principale de kaolin neigeux des hauts de Goryeong",
+        "un filon sans défaut de terre à buncheong au pied de Hadong",
+        "la carrière spéciale de porcelaine blanche du Bureau des mets royaux",
+        "le gisement suprême de kaolin pur pour les vases rituels de la Couronne"
+      ],
+      "scene": {
+        "setup": "Les potiers demandent si la terre fraîchement extraite dans {a} convient aux beaux récipients et aux tuiles. Le moindre gravier ou grain de fer fend les pots ou tache l'émail au four, exigeant une expertise précise.",
+        "opts": [
+          {
+            "t": "Léviger l'argile dans l'eau pour décanter le sable gros et vérifier la teinte ferreuse du dépôt fin",
+            "stat": "int",
+            "ok": "Mesurer la part d'impuretés a révélé la veine exacte donnant une porcelaine blanche sans tache.",
+            "ko": "Juger trop vite la barbotine en suspension a fait classer à tort une couche ferreuse comme terre de choix."
+          },
+          {
+            "t": "Pétrir l'argile humide à la main pour sentir sa tenue, façonner des carreaux d'essai et les cuire à vif",
+            "stat": "cra",
+            "ok": "Les carreaux cuits ont tinté clair avec un doux éclat de jade, ravissant les maîtres potiers.",
+            "ko": "Une humidité inégale a fendu les carreaux en pleine cuisson, laissant le classement de la carrière incertain."
+          },
+          {
+            "t": "Négocier des droits d'extraction équitables entre les potiers et le propriétaire qui se disputent la glaisière",
+            "stat": "biz",
+            "ok": "Fixer des tarifs par paliers selon la qualité lavée a réconcilié les deux camps, qui ont aussitôt creusé.",
+            "ko": "Attiser la cupidité des deux partis a poussé le propriétaire à menacer de combler la fosse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na12",
+      "m": "scene",
+      "title": "Localiser une pierre céleste vers {a}",
+      "ladder": [
+        "une fosse roussie près d'un champ d'orge du village",
+        "un creux éventré dans les herbes argentées de la colline",
+        "des pierres calcinées et noircies sur un banc de sable",
+        "des pins éclatés au sud du chef-lieu du comté",
+        "un profond cratère de fer pierreux en pleine plaine",
+        "un ravin de Chungju éclairé par une boule de feu nocturne",
+        "une prairie de Seongju secouée par une chute tonnante",
+        "une zone d'impact céleste réservée à l'Observatoire royal",
+        "un immense cratère de fer météorique près d'un fort du nord",
+        "un site de chute d'étoile scellé par décret royal des Annales"
+      ],
+      "scene": {
+        "setup": "Une traînée de feu a fendu la nuit avant qu'un fracas de tonnerre ne retentisse vers {a}. Retrouver la pierre céleste enfouie intacte permettra d'étudier sa croûte noire fondue et son poids de fer.",
+        "opts": [
+          {
+            "t": "Recouper les visées des témoins avec le délai du bruit pour restreindre la zone de recherche",
+            "stat": "int",
+            "ok": "Trier les récits contradictoires a précisé la trajectoire et mis au jour du fer météorique noir sous l'humus.",
+            "ko": "Suivre les gestes affolés des villageois a envoyé l'équipe ratisser en vain la mauvaise crête."
+          },
+          {
+            "t": "Apaiser les habitants effrayés par un présage céleste grâce à une explication naturelle calme pour obtenir leur aide",
+            "stat": "cha",
+            "ok": "Des paroles rassurantes ont dissipé les rumeurs, et les villageois ont pris leurs houes pour aider aux fouilles.",
+            "ko": "Brusquer les témoins avec des questions sèches les a réduits au silence, vous laissant fouiller seul la vaste plaine."
+          },
+          {
+            "t": "Creuser une large tranchée autour de la masse de fer enfouie et la hisser avec de solides cordages",
+            "stat": "str",
+            "ok": "Deux fois plus lourde qu'une roche ordinaire, la pierre céleste noircie a été hissée intacte sur l'herbe.",
+            "ko": "Sous-estimer son poids mort vous a froissé les reins en attendant l'arrivée de porteurs en renfort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na13",
+      "m": "scene",
+      "title": "Mesurer la dérive magnétique de la boussole vers {a}",
+      "ladder": [
+        "un rebord de roche sombre sur la butte derrière le village",
+        "une embouchure de ruisseau à sable ferreux devant le mont de Fer",
+        "une zone rocheuse de col où tremblent les aiguilles géomantiques",
+        "une crête de rochers de magnétite à nu à Pocheon",
+        "une falaise noire au bord du fleuve à Andong attirant les outils de fer",
+        "un haut col magnétique à Cheollyeong au Gangwon",
+        "les vastes collines ferreuses de Jaeryeong au Hwanghae",
+        "le pic principal d'aimantite de Dancheon au Hamgyeong",
+        "les récifs de la mer de l'Ouest brouillant les boussoles",
+        "le grand pic d'aimantite étalon des cartes des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "En approchant {a}, les aiguilles des boussoles s'affolent et font perdre le nord aux voyageurs comme aux géomanciens. Il faut mesurer l'intensité et le rayon de cette force magnétique pour les inscrire clairement sur les cartes régionales.",
+        "opts": [
+          {
+            "t": "Repérer le vrai nord grâce à l'étoile Polaire ou aux ombres du soleil, puis noter la déviation de l'aiguille à intervalles réguliers",
+            "stat": "int",
+            "ok": "Un relevé précis des déviations a délimité le rayon magnétique exact et mis fin aux égarements.",
+            "ko": "Des nuages brumeux ont brouillé les ombres solaires, obligeant à reprendre chaque mesure d'angle depuis le début."
+          },
+          {
+            "t": "Passer une aiguille de fer sur les arêtes les plus attractives pour tailler nettement la magnétite pure",
+            "stat": "cra",
+            "ok": "Une magnétite naturelle puissante s'est détachée et a servi à aimanter de nouvelles aiguilles de boussole.",
+            "ko": "De lourds coups de masse ont ébranlé le bloc au point d'émousser sa force magnétique naturelle."
+          },
+          {
+            "t": "Dresser des bornes de pierre sur une crête extérieure hors d'atteinte magnétique pour guider les voyageurs",
+            "stat": "tac",
+            "ok": "Des bornes bien placées ont guidé les caravanes en sûreté jusque dans un épais brouillard de montagne.",
+            "ko": "Des bornes posées trop près du champ magnétique ont laissé les voyageurs à boussole tout aussi désorientés."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na14",
+      "m": "scene",
+      "title": "Tri des minerais de pigments : {a}",
+      "ladder": [
+        "des terres d'ocre jaune et rouge pour un sanctuaire rural",
+        "des blocs d'azurite bleue dans l'atelier d'un peintre local",
+        "de la malachite verte pour restaurer la salle d'un temple",
+        "du minerai de cinabre vif pour les boiseries du pavillon",
+        "des lots d'orpiment et de craie pour l'atelier provincial",
+        "de la pierre outremer de choix extraite des hauts sommets",
+        "de la malachite pure en tribut pour le Bureau royal de peinture",
+        "de l'oxyde de fer rouge choisi pour les toits des tombes royales",
+        "des minerais aux cinq couleurs pour la restauration du Gyeongbokgung",
+        "des pigments gemmes naturels destinés au portrait du Roi"
+      ],
+      "scene": {
+        "setup": "Des gravats ternes et des impuretés se mêlent dans {a}, menaçant de brouiller l'éclat des poutres du palais et des rouleaux de soie si on les broie ensemble. La pureté des cristaux et la trace de couleur doivent révéler les meilleurs blocs.",
+        "opts": [
+          {
+            "t": "Broyer finement le minerai au mortier puis décanter la poudre dans l'eau pour séparer les couches de couleur pure selon le grain",
+            "stat": "cra",
+            "ok": "Des strates de pigments éclatants et inaltérables se sont déposées, suscitant l'admiration des peintres de la cour.",
+            "ko": "Un broyage excessif de l'azurite a pâli son bleu profond et gâché sa valeur marchande."
+          },
+          {
+            "t": "Examiner les faces cristallines et la trace sur porcelaine brute pour écarter les faux minéraux trompeurs",
+            "stat": "int",
+            "ok": "Les résidus de cuivre oxydé ont été écartés aussitôt, ne laissant que le minerai pur pour l'entrepôt.",
+            "ko": "Prendre de la gangue trompeuse pour du minerai pur ne s'est vu qu'au broyage, quand le lot vira au gris terne."
+          },
+          {
+            "t": "Contrer les prix gonflés d'un courtier en citant le coût d'extraction et le taux d'impuretés mesuré",
+            "stat": "biz",
+            "ok": "Devant cette expertise précise, le marchand a baissé son tarif et fourni des pierres de choix dans le budget.",
+            "ko": "Le beau parleur a écoulé des sacs remplis à moitié de déchets rocheux au prix fort."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na15",
+      "m": "scene",
+      "title": "Relever les niveaux de pluie : {a}",
+      "ladder": [
+        "une pierre de gué graduée dans le ruisseau du village",
+        "un petit baquet pluvial dans la cour du relais local",
+        "une borne de crue en pierre sur la digue du bac",
+        "un pluviomètre sur socle de pierre dans la cour du magistrat",
+        "le socle principal du pluviomètre du gouverneur provincial",
+        "le pilier gradué en pierre du pont Supyogyo sur le Cheonggyecheon",
+        "une borne d'alerte aux crues du bac sur le Hangang",
+        "le socle étalon du pluviomètre de l'Observatoire royal",
+        "le réseau simultané de relevés des pluies des Huit Provinces",
+        "le registre royal des pluies et récoltes du royaume"
+      ],
+      "scene": {
+        "setup": "Sous une pluie battante, le niveau monte vite pour {a}. Des mesures exactes en pouces et en lignes avec la règle en laiton doivent être notées avant l'éclaircie pour fiabiliser alertes de crue et prévisions agricoles.",
+        "opts": [
+          {
+            "t": "Maintenir la règle en laiton bien d'aplomb et lire la hauteur exacte dès que les rides s'apaisent",
+            "stat": "int",
+            "ok": "Des chiffres sans erreur ont permis une comparaison nette avec les archives des crues passées.",
+            "ko": "Lire de biais les graduations éclaboussées par la pluie a fait noter un niveau supérieur à la réalité."
+          },
+          {
+            "t": "Attacher une corde de sécurité à un pilier solide avant d'affronter les rafales et le courant",
+            "stat": "tac",
+            "ok": "Un appui sûr a permis de relever l'échelle avec calme et précision au cœur du pire déluge.",
+            "ko": "Sortir à la hâte avec une simple cape de paille a provoqué une glissade qui fit tomber la règle à l'eau."
+          },
+          {
+            "t": "Transmettre des relevés clairs aux riverains inquiets pour organiser l'évacuation vers les hauteurs",
+            "stat": "cha",
+            "ok": "Des consignes posées ont évité la panique tandis que les familles montaient grains et bétail en lieu sûr.",
+            "ko": "Des cris affolés ont déclenché une bousculade qui a enchevêtré les charrettes sur l'embarcadère trempé."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na16",
+      "m": "scene",
+      "title": "Tester la finesse du grain : {a}",
+      "ladder": [
+        "des blocs de grès brut pour aiguiser les faucilles rurales",
+        "des pierres bleues de ruisseau pour ciseaux de menuisier",
+        "des dalles d'ardoise noire pour les écoliers du village",
+        "des dalles d'oseok noir de jais des vallées de Boryeong",
+        "des pierres à affûter fines et denses des gorges d'Andong",
+        "des pierres à encre piquetées d'argent des carrières de Nampo",
+        "des blocs d'encrier Dangye veinés de pourpre de la rivière Wiwon",
+        "des pierres d'affûtage d'élite de la côte de Jangsangot",
+        "de précieux blocs fleuris de Wiwon pour grands encriers",
+        "de la pierre suprême pour compte-gouttes et encrier souverains"
+      ],
+      "scene": {
+        "setup": "Dans ce lot fraîchement extrait, {a}, la pierre semble lisse en surface mais peut cacher des fissures capillaires ou des grains ferreux. Les tests doivent prouver que l'encre s'y broie avec velouté sans ébrécher ni lame ni bâton.",
+        "opts": [
+          {
+            "t": "Verser une goutte d'eau claire et frotter un bâton d'encre de pin pour juger de la finesse et de l'absorption",
+            "stat": "cra",
+            "ok": "Une encre douce comme du givre est montée sans grumeaux, obtenant aussitôt le sceau de première classe.",
+            "ko": "Un grain de quartz invisible a rayé à la fois le précieux bâton d'encre et la surface polie."
+          },
+          {
+            "t": "Tapoter les coins avec un maillet de bois pour déceler les fissures cachées au timbre métallique",
+            "stat": "int",
+            "ok": "Écarter tôt les blocs au son sourd a évité qu'ils ne se fendent coûteusement sur l'établi du tailleur.",
+            "ko": "Manquer une légère baisse de timbre a laissé passer une dalle fêlée dans le lot validé."
+          },
+          {
+            "t": "Fixer avec les tailleurs des tarifs stricts par qualité afin qu'aucun bloc d'élite ne parte ailleurs",
+            "stat": "biz",
+            "ok": "Des primes équitables ont incité les carriers à réserver leurs meilleurs blocs de veine profonde.",
+            "ko": "Des prix uniformes trop bas ont poussé les carriers à cacher la bonne pierre et livrer la croûte altérée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na17",
+      "m": "scene",
+      "title": "Relever les orgues de pierre : {a}",
+      "ladder": [
+        "des rochers noirs poreux et grêlés le long d'un ruisseau",
+        "les terrasses de lave figée de la plaine de Cheorwon",
+        "les colonnes hexagonales du méandre du Hantangang",
+        "les falaises en paravent de roche fissurée à Yeoncheon",
+        "les piliers Chongseok battus par les flots à Tongcheon",
+        "les falaises maritimes à orgues basaltiques de Daepo au Jeju",
+        "les hautes colonnes anguleuses des remparts marins d'Ulleung",
+        "les gorges de ponce noire et de basalte du plateau de Baekdu",
+        "les grands piliers de Saseonjeong et Chongseokjeong au Geumgang",
+        "le premier cap de colonnes du Recueil des sites des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Des colonnes de pierre hexagonales s'élèvent vers le ciel sur {a}, comme rabotées d'équerre par de grands charpentiers. Mesurer leurs angles et les propriétés de cette roche poreuse éclairera les lois de la nature.",
+        "opts": [
+          {
+            "t": "Tendre cordeaux et équerres pour tracer les coupes exactes et les proportions en hauteur",
+            "stat": "int",
+            "ok": "Prouver par les chiffres comment la roche refroidie se fend en hexagones devint le fleuron du traité.",
+            "ko": "Dessiner à l'œil d'en bas a faussé les proportions des colonnes loin de l'échelle réelle."
+          },
+          {
+            "t": "Grimper à la corde par les failles de la falaise pour examiner de près les sommets hexagonaux",
+            "stat": "str",
+            "ok": "Braver les bourrasques jusqu'au sommet a révélé un pavage hexagonal serré comme un rayon d'abeilles.",
+            "ko": "Le vertige du précipice a fait flancher les genoux sur une corniche, réduisant l'étude à une vue lointaine."
+          },
+          {
+            "t": "Plonger des éclats noirs poreux dans l'eau puis les chauffer sur la braise pour les comparer au granit",
+            "stat": "cra",
+            "ok": "Des essais clairs ont prouvé leur légèreté et leur résistance au feu, ouvrant des usages concrets.",
+            "ko": "Plonger brusquement le basalte rougi dans l'eau froide a fait éclater l'échantillon en esquilles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na18",
+      "m": "scene",
+      "title": "Examiner les cristaux de sel : {a}",
+      "ladder": [
+        "des fleurs de sel blanc au fond d'un chaudron côtier",
+        "des traînées de saumure séchée au soleil sur la vasière du port",
+        "les fours en terre de lessivage de saumure à Namyang",
+        "les salines à chaudrons de fer du rivage de Buan",
+        "les bassins de sel blanc hexagonal de la baie de Suncheon",
+        "les tas de sel égouttés de leur amertume sur la côte de Yeonggwang",
+        "les bassins d'évaporation marine de l'île de Gyodong",
+        "les vastes marais salants solaires de la côte du Gwanseo",
+        "le coffret comparatif des sels du ministère des Finances",
+        "l'écrin de sel blanc fleur de neige des cuisines royales"
+      ],
+      "scene": {
+        "setup": "Le sel issu de ce lieu, {a}, varie fortement par ses cristaux et son amertume selon le vent et la terre du bassin. L'étude des conditions de cristallisation et des facettes doit fixer les normes de qualité régionales.",
+        "opts": [
+          {
+            "t": "Éparpiller les grains sur une planche laquée de noir pour comparer facettes en gradins et limpidité",
+            "stat": "int",
+            "ok": "Distinguer les cristaux chargés d'amertume des fleurs de sel pures a établi des repères d'inspection nets.",
+            "ko": "L'air marin humide a aggloméré les cristaux avant qu'on ne puisse dessiner leurs arêtes vives."
+          },
+          {
+            "t": "Faire flotter graines de lotus ou tubes de bambou lestés pour mesurer la salinité sur des encoches égales",
+            "stat": "cra",
+            "ok": "Un simple flotteur à saumure a permis aux sauniers de chauffer les chaudrons à la concentration idéale.",
+            "ko": "Un lest décentré a fait basculer le flotteur de bambou, faussant l'échelle de salinité."
+          },
+          {
+            "t": "Partager thé et boules de riz avec les sauniers las tout en leur demandant avec respect l'effet du vent sur le grain",
+            "stat": "cha",
+            "ok": "Touchés par cette prévenance, les anciens sauniers ont livré leurs secrets reliant brise, feu et texture des cristaux.",
+            "ko": "Poser des questions brusques en pleine ébullition a valu un renvoi sec des équipes affairées."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na19",
+      "m": "scene",
+      "title": "Dessiner les failles exposées : {a}",
+      "ladder": [
+        "un talus de terre rouge raviné près d'un sentier",
+        "un escarpement à couches de gravier outre-ruisseau",
+        "une tranchée feuilletée au bord du col",
+        "une paroi fluviale aux strates rayées décalées",
+        "un versant de Mungyeong montrant des veines de houille noire",
+        "une paroi rocheuse plissée dans les gorges de Yeongwol",
+        "un grand escarpement du Taebaek superposant strates rouges et grises",
+        "une falaise côtière à cinq couleurs sculptée par les vagues au Gwanbuk",
+        "une immense falaise de faille décalée au sommet de la crête",
+        "la falaise étalon des strates du Relevé national du relief"
+      ],
+      "scene": {
+        "setup": "Les fortes pluies ont effondré un flanc sur {a}, mettant à nu des bancs rocheux longtemps enfouis. Avant que la terre meuble ne recouvre la coupe ou qu'un nouvel éboulement ne survienne, il faut en tracer l'ordre et l'inclinaison.",
+        "opts": [
+          {
+            "t": "Rester hors de portée des chutes de pierres et relever les proportions exactes au cadre quadrillé",
+            "stat": "tac",
+            "ok": "Rester à l'écart des éboulis instables a tout de même permis de dessiner chaque faille à l'échelle exacte.",
+            "ko": "S'approcher trop près de la paroi fraîche a déclenché une pluie de cailloux et une retraite précipitée."
+          },
+          {
+            "t": "Suivre de bas en haut les bancs durcis de gravier, de sable et de boue pour reconstituer les mouvements du sol",
+            "stat": "int",
+            "ok": "Expliquer avec clarté comment des strates planes se sont plissées et décalées sous une force immense a stupéfié les lettrés de la cour.",
+            "ko": "Lire à l'envers des strates renversées a embrouillé les notes chronologiques jusqu'à la contradiction."
+          },
+          {
+            "t": "Collecter des éclats de roche distincts couche par couche et composer une boîte à coupe miniature fidèle",
+            "stat": "cra",
+            "ok": "Un coffret en bois grand comme la main reproduisait l'immense falaise pour permettre aux lettrés de l'étudier en salle.",
+            "ko": "Jeter les éclats sans numéro dans un seul sac a irrémédiablement mélangé strates hautes et basses."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na20",
+      "m": "scene",
+      "title": "Expertiser les gemmes brutes : {a}",
+      "ladder": [
+        "des perles de cristal de roche limpide sur un étal de marché",
+        "des éclats d'améthyste pâle dans le baluchon d'un colporteur",
+        "des blocs de fluorine verte d'un notable de comté",
+        "des cristaux de quartz blanc à six faces de Gyeongju Namsan",
+        "des blocs de jade néphrite vert pâle des monts de Chuncheon",
+        "des cristaux limpides de béryl des mines de Dancheon",
+        "de l'ambre et de l'agate d'Occident rapportés via le Gwanseo",
+        "de précieux cristaux d'aigue-marine d'une boutique des Six Guildes",
+        "du jade tributaire jaune et bleu scellé au Trésor royal",
+        "du jade blanc suprême sans défaut destiné au Sceau royal"
+      ],
+      "scene": {
+        "setup": "Des faux en verre cuit et en pierre plombée teinte côtoient {a} dans les échanges. Sans rayer aucune facette, seules la dureté, la réfraction et la fraîcheur au toucher doivent démêler le vrai du faux.",
+        "opts": [
+          {
+            "t": "Exposer les pierres au soleil pour repérer bulles rondes ou voiles naturels et tester leur dureté au quartz",
+            "stat": "int",
+            "ok": "Repérer aussitôt les bulles sphériques dans le verre a écarté chaque habile contrefaçon sur l'étal.",
+            "ko": "Prendre des inclusions naturelles pour des bulles de verre a fait passer une vraie gemme pour fausse."
+          },
+          {
+            "t": "Démontrer aux marchands les signes qui distinguent pierre vraie et pâte de verre pour clore le bec de l'escroc",
+            "stat": "spe",
+            "ok": "Des preuves nettes ont fait fuir le tricheur rouge de honte sous les applaudissements des acheteurs.",
+            "ko": "Les sophismes rapides du colporteur ont troublé la foule et laissé le verdict en suspens."
+          },
+          {
+            "t": "Signaler les fines fissures internes des vraies pierres pour ramener des prix gonflés à leur juste valeur",
+            "stat": "biz",
+            "ok": "Une évaluation précise a conclu la vente à un prix juste qui a satisfait acheteur et vendeur.",
+            "ko": "Estimer la cote du marché trop généreusement a fait râler l'acheteur face à la dépense."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na21",
+      "m": "scene",
+      "title": "Étudier le microclimat de gel et brume : {a}",
+      "ladder": [
+        "une levée de champ encore glacée d'un vallon ombragé",
+        "une cuvette fluviale où stagne une lourde brume matinale",
+        "un ravin de versant nord fleuri de givre blanc",
+        "un creux d'éboulis à souffle glacial d'été dans les Sobaek",
+        "un pierrier des hauteurs de Miryang exhalant du froid en été",
+        "une cuvette à gelées précoces du plateau de Jinan",
+        "la crête de Daegwallyeong où s'accrochent les nuages de pluie",
+        "la plaine glaciale balayée par le blizzard du plateau de Gaema",
+        "les rives enneigées du lac Cheonji au sommet du Baekdu",
+        "la station microclimatique du calendrier agricole des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "À un col à peine des hameaux tempérés, ce site singulier, {a}, connaît gelées précoces d'automne ou glace d'été entre les rochers. Il faut cartographier cuvettes et couloirs de vent pour ajuster les calendriers agricoles.",
+        "opts": [
+          {
+            "t": "Cartographier les cuvettes environnantes et l'écoulement diurne et nocturne de l'air froid sur plans précis",
+            "stat": "int",
+            "ok": "Comprendre comment les courants glacés des éboulis rejoignent les cuvettes a corrigé les dates des semailles.",
+            "ko": "Des estimations d'altitude approximatives ont fait manquer la fissure rocheuse soufflant l'air glacial."
+          },
+          {
+            "t": "Braver le givre mordant de l'aube pour suivre température et brume de l'avant-jour jusqu'au zénith",
+            "stat": "str",
+            "ok": "Endurer l'onglée a permis de relever tout le cycle du givre naissant jusqu'au dégel matinal.",
+            "ko": "Se réfugier près du feu avant l'aube a fait manquer la chute thermique décisive d'avant le lever."
+          },
+          {
+            "t": "Rencontrer les anciens du village pour recueillir les signes annonçant premières gelées et brouillards",
+            "stat": "cha",
+            "ok": "Le savoir éprouvé des vieux laboureurs a comblé chaque lacune des relevés instrumentaux.",
+            "ko": "Poser des questions sèches sans saluer a rendu les anciens méfiants et muets."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na22",
+      "m": "scene",
+      "title": "Laver les sables minéraux lourds : {a}",
+      "ladder": [
+        "un remous scintillant de mica dans le ruisseau du village",
+        "un banc de graviers à grenats rouge sombre près du gué",
+        "un ruisseau de sable ferreux au confluent montagnard",
+        "une grève de graviers aurifères de la rivière Hongcheon",
+        "un méandre du ruisseau Geumseong riche en magnétite",
+        "les hauts-fonds de sable noir des rapides de Jeongseon",
+        "les seuils à graviers de quartz de la Soyanggang à Chuncheon",
+        "les lits alluviaux à gros grains d'or de Sunan en Pyeongan",
+        "les bancs fluviaux à sables lourds rares de Bukcheong en Hamgyeong",
+        "le poste national de collecte des placers du Trésor royal"
+      ],
+      "scene": {
+        "setup": "Partout où le courant ralentit devant {a}, de lourds grains minéraux arrachés aux cimes en amont se déposent sous le sable. Laver la batée révèle quels filons se cachent dans les hauteurs du bassin.",
+        "opts": [
+          {
+            "t": "Faire tournoyer la batée en bois dans le courant pour évacuer le sable léger et garder les dépôts denses",
+            "stat": "cra",
+            "ok": "Des croissants de poudre d'or jaune, de grenat rouge et de magnétite noire brillaient au fond du plat.",
+            "ko": "Incliner le bord trop brusquement a renvoyé les précieux grains lourds dans la rivière."
+          },
+          {
+            "t": "Examiner l'usure des arêtes sur les cristaux lavés pour estimer la distance du filon mère en amont",
+            "stat": "int",
+            "ok": "Des arêtes vives et intactes ont guidé droit vers un filon vierge à moins de cinq li en amont.",
+            "ko": "Suivre des grains émoussés venus de loin a fait fouiller en vain le versant le plus proche."
+          },
+          {
+            "t": "Entrer dans le courant glacé et pelleter sac après sac le lourd gravier des fissures du fond",
+            "stat": "str",
+            "ok": "Creuser au fond des failles rocheuses a livré de riches pépites absentes du sable de surface.",
+            "ko": "L'eau glacée a noué les mollets de crampes, forçant le retour à terre avec peu de sable."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na23",
+      "m": "scene",
+      "title": "Corriger les distances de montagne : {a}",
+      "ladder": [
+        "un sentier de versant entre le bas hameau et le marché",
+        "l'abord d'un bac sur le ruisseau entre deux comtés",
+        "un raidillon de la porte sud au tertre à signaux",
+        "une route de gorge escarpée reliant deux relais",
+        "le col abrupt traversant les trois portes de Joryeong",
+        "la route orientale aux quatre-vingt-dix-neuf lacets de Daegwallyeong",
+        "les bacs et hauts cols clés de la grande route de Samnam",
+        "les routes de poste côtières et fortins montagnards du Gwanbuk",
+        "le secteur de relevé des crêtes de la Grande Carte du Joseon",
+        "la ligne maîtresse des Huit Provinces visée par le roi"
+      ],
+      "scene": {
+        "setup": "Les vieux répertoires indiquent pour {a} des distances de plaine trop courtes, si bien que les lacets abrupts piègent les voyageurs la nuit. Cordeaux et viseurs doivent mesurer longueur réelle et dénivelé du col.",
+        "opts": [
+          {
+            "t": "Mesurer chaque lacet au cordeau étalonné et calculer l'azimut en ligne droite par triangulation",
+            "stat": "int",
+            "ok": "Noter distance sinueuse et tracé direct côte à côte a décuplé la précision des cartes.",
+            "ko": "Omettre la correction de pente a compté les côtes comme du plat et laissé des écarts."
+          },
+          {
+            "t": "Poster des aides sur deux sommets opposés échangeant des signaux à fanion pour dégager les lignes de visée",
+            "stat": "tac",
+            "ok": "Des visées ininterrompues de crête en crête ont fixé toute l'ossature du relief d'un seul jet.",
+            "ko": "Des signaux de fanion mal compris ont envoyé un aide sur le mauvais pic et faussé la ligne de base."
+          },
+          {
+            "t": "Charger les lourds instruments sur le dos pour parcourir à pied chaque lacet escarpé de bout en bout",
+            "stat": "str",
+            "ok": "User ses sandales de paille a révélé ravins cachés et sources absents des registres de bureau.",
+            "ko": "À bout de souffle à mi-col, le dernier tronçon fut estimé sur les dires d'un courrier de poste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na24",
+      "m": "scene",
+      "title": "Préserver les spécimens minéraux : {a}",
+      "ladder": [
+        "un panier de galets humides au coin d'un cabinet",
+        "un coffret de pierres locales moisi d'une école confucéenne",
+        "un coffre à minerais percé par la pluie au siège du comté",
+        "une caisse de minerai de cuivre vert-de-grisée du gouvernorat",
+        "les rayons de roches rares et fossiles du Sungkyunkwan",
+        "le caveau humide des minerais des Huit Provinces au Trésor",
+        "l'armoire aux météorites et aimants de l'Observatoire royal",
+        "un coffre de coquillages suintant le sel à la Bibliothèque interne",
+        "le caveau d'histoire naturelle d'Imunwon au Kyujanggak",
+        "la Grande Trésorerie d'histoire naturelle des Archives royales"
+      ],
+      "scene": {
+        "setup": "L'humidité de mousson qui gagne {a} fait fleurir une poudre blanche corrosive sur la pyrite et ramollit les étiquettes en papier de mûrier. Il faut isoler ces minerais réactifs et les emballer au sec avant qu'ils ne s'effritent.",
+        "opts": [
+          {
+            "t": "Isoler séparément minerais sulfureux sensibles et coquilles salées avec charbon grillé et sacs de chaux",
+            "stat": "int",
+            "ok": "La corrosion croisée cessa net et une sécheresse saine revint sur chaque rayon.",
+            "ko": "Poser la poche de chaux vive contre le papier a roussi les coins des boîtes sous la chaleur humide."
+          },
+          {
+            "t": "Brosser doucement les efflorescences et ranger les pierres en coffrets de paulownia scellés à la cire",
+            "stat": "cra",
+            "ok": "L'humidité extérieure resta bloquée hors des coffrets et des étiquettes indigo neuves remplacèrent les anciennes.",
+            "ko": "Emballer les pierres avant le séchage de la cire a collé les socles au bois."
+          },
+          {
+            "t": "Former les gardiens aux règles d'ouverture des volets par beau temps ou sous la pluie pour aérer le caveau",
+            "stat": "tac",
+            "ok": "L'aération réglée sur la météo s'ancra durablement, stoppant pour toujours les dégâts de mousson.",
+            "ko": "Ouvrir grand les volets par une aube brumeuse a gorgé chaque étagère de vapeur moite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "na25",
+      "m": "scene",
+      "title": "Mesurer l'érosion des marées : {a}",
+      "ladder": [
+        "des galets tachés par la marée dans une crique de la mer de l'Ouest",
+        "l'embouchure d'un chenal de marée des vasières de Ganghwa",
+        "des strates sapées par les vagues dans un port de la baie d'Asan",
+        "un récif battu par les grandes marées au large de Gunsan",
+        "les marques d'eau d'une grotte marine des îles de la mer du Sud",
+        "une falaise côtière d'Ulsan gravée par la houle de la mer de l'Est",
+        "les pitons côtiers de Baengnyeong creusés par de violents courants",
+        "les parois de tuf rainurées par les vagues à Yongmeori sur Jeju",
+        "les récifs repères de marée des voies maritimes du Sud-Ouest",
+        "le roc étalon des tables de marée des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Des encoches creusées par la marée et des bandes de balanes strient le pied rocheux devant {a}. Relever hautes et basses eaux selon les phases lunaires fiabilisera les guides côtiers.",
+        "opts": [
+          {
+            "t": "Noter hautes et basses mers extrêmes à la nouvelle lune, à la pleine lune et aux quartiers, des vives-eaux aux mortes-eaux",
+            "stat": "int",
+            "ok": "Relier phases lunaires et entailles rocheuses a établi des guides de navigation sûrs pour les navires.",
+            "ko": "Confondre les traces d'embruns de tempête avec la pleine mer a faussé à la hausse l'amplitude des marées."
+          },
+          {
+            "t": "Profiter de la basse mer pour descendre sur les vires d'algues glissantes et sonder la profondeur des encoches",
+            "stat": "tac",
+            "ok": "Chaque sillon bas et grain de roche fut mesuré sans risque avant le retour du flot.",
+            "ko": "Absorbé par l'examen, le retour du flot trempa ourlets et sandales dans une fuite précipitée."
+          },
+          {
+            "t": "Partager du vin de riz avec de vieux bateliers pour recueillir le savoir des courants saisonniers et récifs cachés",
+            "stat": "cha",
+            "ok": "Des barreurs chevronnés ont livré sans réserve horaires de marée ancestraux et relèvements d'écueils.",
+            "ko": "Intimidé par le franc-parler marin, le bavardage poli a manqué les vrais secrets des marées."
+          }
+        ]
+      }
+    }
+  ]
+}

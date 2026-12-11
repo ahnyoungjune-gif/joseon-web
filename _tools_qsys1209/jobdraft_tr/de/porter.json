@@ -1,0 +1,1018 @@
+{
+  "job": "porter",
+  "name": "Traggestell-Träger",
+  "chapters": [
+    "Gassen-Lastenträger",
+    "Markt-Rückenträger",
+    "Fähranleger-Verlader",
+    "Passweg-Fußträger",
+    "Hochzeitssänften-Träger",
+    "Poststation-Saumtreiber",
+    "Adels-Viersänftenträger",
+    "Flussspeicher-Steuerreisträger",
+    "Amtsstation-Frachtmeister",
+    "Oberster Frachtchef der acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "pt01",
+      "m": "scene",
+      "title": "Schultergurte für {a} austarieren",
+      "ladder": [
+        "ein altes Strohseil-Traggestell",
+        "ein leichtes Eschenzweig-Traggestell",
+        "ein Marktplatz-Korbtraggestell",
+        "ein Eichen-Traggestell vom Fährspeicher",
+        "ein Fernstrecken-Kiefern-Traggestell",
+        "ein Kurier-Ahorn-Traggestell der Poststation",
+        "ein Birken-Traggestell für Herrenhausdiener",
+        "ein schweres Steineichen-Traggestell vom Flussspeicher",
+        "ein Zelkoven-Traggestell für Provinztribute",
+        "ein Jujubenholz-Traggestell für Königsgüter"
+      ],
+      "scene": {
+        "setup": "Vor dem Aufbruch auf eine lange Strecke müssen beide Schultergurte für {a} nach dem Flicken eng an den Rücken angepasst werden. Schon eine leichte Neigung zu einer Seite belastet die Hüfte und lässt die Ladung bei jedem Schritt kippen.",
+        "opts": [
+          {
+            "t": "Gurtlängen nach Augenmaß und Fingerspitzengefühl an Rückenpolster und Schulterhöhe anpassen",
+            "stat": "cra",
+            "ok": "Beide Gurte schmiegten sich sauber an den Rücken und hielten selbst schwere Last ohne Wackeln stabil.",
+            "ko": "Ein leicht lockerer rechter Knoten drückte in die Schulter und sorgte unterwegs für dumpfen Schmerz."
+          },
+          {
+            "t": "Vorab einen schweren Stein aufladen und beim Abschreiten des Hofs den Schwerpunkt prüfen",
+            "stat": "int",
+            "ok": "Der ideale Punkt war sofort gefunden und verteilte die Last gleichmäßig auf Wirbelsäule und Hüfte.",
+            "ko": "Die Hof-Balance verschob sich bergauf unangenehm, sodass am Wegesrand beide Gurte neu gebunden wurden."
+          },
+          {
+            "t": "Gurte fest über die Schultermuskeln zurren und die Neigung mit kräftigem Stabeinsatz ausgleichen",
+            "stat": "str",
+            "ok": "Starke Rückenmuskeln hielten Gestell und Oberkörper selbst am steilsten Hang wie aus einem Guss.",
+            "ko": "Rohe Kraft scheuerte die Schulterhaut wund und hinterließ bis zum Abend rote Striemen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt02",
+      "m": "scene",
+      "title": "{a} über einen steilen Bergpass schleppen",
+      "ladder": [
+        "einen Sack Gerste aus dem Unterdorf",
+        "zwei Säcke Bergdorf-Buchweizen",
+        "drei Mal Kolbenhirse aus der Stadtmühle",
+        "zwei Ballen Grobsalz aus der Flussschenke",
+        "zwei Säcke frischen Reis aus dem Süden",
+        "drei Ballen Meersalz vom Küstenspeicher",
+        "vier Mal Vollkornreis vom Heeresdepot",
+        "drei Säcke Steuerreis des Tributamts",
+        "vier Säcke Rationen der Nordgarnison",
+        "fünf Mal Tributreis für die Hofküche"
+      ],
+      "scene": {
+        "setup": "Gewundene Bergkämme liegen voraus, und man muss {a} noch vor Sonnenuntergang sicher auf die andere Seite bringen. Endlose Anstiege schnüren den Atem ab, sodass ein gleichmäßiges Tempo über alles entscheidet.",
+        "opts": [
+          {
+            "t": "Beine und Hüfte fest anspannen und mit kurzen, sicheren Schritten bergauf drücken",
+            "stat": "str",
+            "ok": "Mit kraftvoll gespannten Waden trieb jeder schwere Schritt ohne Halt direkt über den Gipfel.",
+            "ko": "Zu viel Kraft am Anfang ließ auf halber Höhe an einem Felsabsatz beide Beine einknicken."
+          },
+          {
+            "t": "Im Zickzack die Steigung mildern und mit dem Wanderstab als Hebel den Atem einteilen",
+            "stat": "tac",
+            "ok": "Der schräge Anstieg schonte die Knie und hielt bis zum Kamm einen ruhigen Rhythmus.",
+            "ko": "Die langen Serpentinen zogen sich weiter als gedacht, sodass das Ziel erst in der Dämmerung erreicht wurde."
+          },
+          {
+            "t": "Mit den anderen Trägern kräftige Arbeitslieder anstimmen und den Schritt in einen Takt bringen",
+            "stat": "cha",
+            "ok": "Schwungvoller Wechselgesang vertrieb die Müdigkeit und trug die ganze Truppe zügig über den Pass.",
+            "ko": "Knapper Atem ließ mitten in der Strophe einen hohen Ton kippen und brachte unter verlegenem Lachen den Takt durcheinander."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt03",
+      "m": "scene",
+      "title": "Zerbrechliche Fracht: {a} ohne Stoß tragen",
+      "ladder": [
+        "einen kleinen Sojasoßenkrug vom Töpferstand",
+        "ein Bündel grober Wirtshaus-Schalen",
+        "rituelles Porzellangeschirr einer Kreisschule",
+        "eine blau-weiße Vase für ein reiches Anwesen",
+        "einen Weißporzellan-Krug fürs Amtsbankett",
+        "ein Seladon-Räuchergefäß für einen Tempelaltar",
+        "ein volles Ahnenritual-Geschirr fürs Stammhaus",
+        "reines Weißporzellan aus den Königsöfen",
+        "ein Paar Pflaumenvasen für eine Gesandtschaft",
+        "ein goldverziertes Weißporzellan-Gefäß des Hofes"
+      ],
+      "scene": {
+        "setup": "Schon ein leichter Stoß auf dem schmalen Schotterweg kann {a} hoch auf dem Gestell zerspringen lassen. Ein einziger Fehltritt würde einen Schaden anrichten, den kein Trägerlohn je ersetzen könnte.",
+        "opts": [
+          {
+            "t": "Jeden Zwischenraum dicht mit weichen Reisspelzen und trockenem Gras gegen Klirren ausstopfen",
+            "stat": "cra",
+            "ok": "Die dichte Polsterung schluckte jedes Rütteln und brachte die feine Glasur ohne Schramme ans Ziel.",
+            "ko": "Zu dünnes Gras an einer Ecke ließ das Porzellan bei jedem Schritt leise klirren und schnürte die Brust zu."
+          },
+          {
+            "t": "Die Knie leicht beugen und in kurzen Schritten dahingleiten, damit der Oberkörper ruhig bleibt",
+            "stat": "tac",
+            "ok": "So ruhig wie mit einer randvollen Wasserschale zu gehen, ließ den Auftraggeber staunen.",
+            "ko": "Beim Ausweichen vor losem Kies knickte der Knöchel leicht um, sodass kalter Schweiß ausbrach."
+          },
+          {
+            "t": "Die Verpackung vorab gemeinsam mit dem Eigentümer prüfen und klare Bruchklauseln festlegen",
+            "stat": "biz",
+            "ok": "Gründliche Vorab-Prüfung schuf tiefes Vertrauen und brachte ein Extra-Trinkgeld zum Grundlohn.",
+            "ko": "Langes Feilschen um die Bedingungen verzögerte den Aufbruch bis in die Dämmerung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt04",
+      "m": "scene",
+      "title": "{a} ruhig und im Gleichschritt tragen",
+      "ladder": [
+        "eine Bambussänfte für eine Dorfbraut",
+        "eine Hochzeitssänfte des Unterdorfs",
+        "einen rot verhangenen Tragsessel eines Amtsschreibers",
+        "eine bestickte Blumensänfte einer Kaufmannstochter",
+        "eine Glockensänfte der Landratsgattin",
+        "eine Vierersänfte der Klanmatrone",
+        "einen offenen Tragesessel einer Ministermutter",
+        "eine Doppelpferd-Sänfte des Gouverneurs",
+        "eine Vierer-Prunksänfte einer Ministergemahlin",
+        "eine zinnoberlackierte Königshochzeitssänfte"
+      ],
+      "scene": {
+        "setup": "Das Schultern der Tragestangen für {a} im Takt mit Vorder- und Hinterträgern markiert den Beginn eines weiten Weges. Schon die kleinste Abweichung im Schritt macht dem Fahrgast innen übel.",
+        "opts": [
+          {
+            "t": "Vorn und hinten versetzte kurze Schritte gehen, um jedes Auf und Ab auszugleichen",
+            "stat": "tac",
+            "ok": "Die wolkenweiche Fahrt brachte am Tor ein großzügiges Wegegeld ein.",
+            "ko": "Ein Stolpern an einer Steigung rüttelte heftig an den Vorhängen und erntete ein Zischen von innen."
+          },
+          {
+            "t": "Steine und Schlaglöcher voraus mit leisen, knappen Rufen früh an die Hinterleute melden",
+            "stat": "spe",
+            "ok": "Leise, genaue Hinweise führten sicher an jedem Loch vorbei, ohne schiefe Blicke zu wecken.",
+            "ko": "Zu lautes Rufen brachte einen scharfen Blick eines Begleiters ein, doch bitte zu schweigen."
+          },
+          {
+            "t": "Den Rücken kerzengerade halten, damit die Stangen waagerecht bleiben, selbst wenn die Gurte einschneiden",
+            "stat": "str",
+            "ok": "Selbst an steilen Hängen kippte nichts, was ringsum Lob für eiserne Ausdauer einbrachte.",
+            "ko": "Steif verspannte Schultern ließen bei Ankunft die Unterarme taub werden und hetzten das Absetzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt05",
+      "m": "scene",
+      "title": "{a} über eine schwankende Planke entladen",
+      "ladder": [
+        "Salzsäcke aus einem kleinen Flusskahn",
+        "Trockenfischballen von einem Hafenfischboot",
+        "Tonwarenbündel von einem Nebenfluss-Lastkahn",
+        "Baumwollballen von einem Namgang-Frachtboot",
+        "Salzfischkrüge an der Mapo-Fähre am Han",
+        "Reissäcke von einem Yeongsan-Steuerschiff",
+        "Tributpapier-Packen von einem Geum-Frachtschiff",
+        "Roheisentruhen von einem Ganghwa-Seetransporter",
+        "Steuergetreide vom großen Gyeonggang-Schiff",
+        "seltene Überseewaren von einer Yeseong-Handelsdschunke"
+      ],
+      "scene": {
+        "setup": "Eine einzelne schmale Planke verbindet die schwankende Bordwand mit dem schlammigen Ufer, um {a} an Land zu schaffen. Das nasse Holz glänzt rutschig unter den Füßen und biegt sich bei jeder Last scharf durch.",
+        "opts": [
+          {
+            "t": "Die Schritte auf das Zurückfedern der Planke abstimmen und leichtfüßig ans Ufer setzen",
+            "stat": "tac",
+            "ok": "Das Federn wie ein Sprungbrett zu nutzen, leerte den Laderaum schneller als jede andere Crew.",
+            "ko": "Ein falscher Rückstoß warf das Gleichgewicht zur Seite, gerade noch an der Reling abgefangen."
+          },
+          {
+            "t": "Erst groben Flusssand und Häcksel auf die nasse Planke streuen, um das Rutschen zu stoppen",
+            "stat": "int",
+            "ok": "Der frische Sand griff sauber unter den Sohlen und ließ jeden Träger sicher über das nasse Holz gehen.",
+            "ko": "Sand schurrte unter eiligen Sandalen rasch fort, sodass zwischendurch nachgestreut werden musste."
+          },
+          {
+            "t": "Bambus-Zählstäbe sauber zwischen Schiffer und Lagerschreiber wechseln, um die Stückzahl zu sichern",
+            "stat": "biz",
+            "ok": "Kein einziger Zählfehler sicherte den vollen Lohn in Kupferschnüren direkt am Kai.",
+            "ko": "Ein in den Fluss gefallener Zählstab zwang zum kompletten Nachzählen des ganzen Stapels."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt06",
+      "m": "scene",
+      "title": "{a} ohne Kratzer in die inneren Gemächer bringen",
+      "ladder": [
+        "einen Birken-Walkblock eines Brautpaars",
+        "ein Zelkoven-Lesepult eines Dorfschulmeisters",
+        "eine Urkundentruhe aus Schwarz-Kaki fürs Schlafgemach",
+        "eine Kleidertruhe mit Messingbeschlägen fürs Haupthaus",
+        "ein dreistufiges Bücherregal für die Schreiberstube",
+        "einen Strumpfschrank mit Rinderhorn-Intarsien",
+        "einen Blauglockenbaum-Sutra-Tisch fürs Studierzimmer",
+        "einen Perlmutt-Kleiderschrank für das Ministergemach",
+        "einen Intarsien-Garderobenschrank eines Königsverwandten",
+        "einen zinnoberroten Thronsessel der Königinwitwe"
+      ],
+      "scene": {
+        "setup": "Enge Zwischentore und hohe Holzschwellen erschweren den Weg, um {a} an den rechten Platz im Haus zu bringen. Schrammt auch nur eine Ecke an einem Pfosten, droht sofort scharfer Tadel.",
+        "opts": [
+          {
+            "t": "Alle vier Ecken vor dem Verschnüren dick mit Baumwolltüchern und Strohkissen polstern",
+            "stat": "cra",
+            "ok": "Selbst beim Streifen des engen Türrahmens blieb der Lack makellos, zur Freude der Hausherrin.",
+            "ko": "Klobige Eckknoten verengten den Durchgang noch weiter und erforderten dünnere Lappen."
+          },
+          {
+            "t": "Türbreite und Diagonalen vorab messen, um Kipp- und Drehwinkel genau zu planen",
+            "stat": "int",
+            "ok": "Ein enger Winkelgang wurde beim ersten Schwenk wie mit dem Winkelmaß sauber gemeistert.",
+            "ko": "Ein übersehener vorstehender Türring erzwang mitten in der Drehung einen Halt zum Nachkippen."
+          },
+          {
+            "t": "Dem Gegenüber klare Kommandos zu Höhe und Schrittrichtung zurufen",
+            "stat": "spe",
+            "ok": "Perfekt abgestimmtes Heben und Schreiten beförderte das schwere Stück mühelos auf die hohe Veranda.",
+            "ko": "Ein versehentlich verwechselter Zuruf für links und rechts ließ euch direkt vor der Schwelle stolpern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt07",
+      "m": "scene",
+      "title": "Auf gefrorenem Eisweg {a} tragen",
+      "ladder": [
+        "Bohnensäcke über eine vereiste Bach-Steinbrücke",
+        "Sojablock-Bündel durch eine schattige Gasse",
+        "Holzkohlesäcke einen frostglatten Hang hinab",
+        "Winterrettiche einen schneebedeckten Hang hinab",
+        "Tofubretter eine vereiste Festungsrampe hinab",
+        "Dörrkaki-Kisten über einen verschneiten Kamm",
+        "Kräuterbündel einen eisigen Poststationshügel hinauf",
+        "Tributfelle über den windigen Gwallyeong-Pass",
+        "Armee-Watteballen über den vereisten Cheollyeong",
+        "Tribut-Kabeljaubündel über den eisigen Daegwallyeong"
+      ],
+      "scene": {
+        "setup": "Festgetretener Schnee ist spiegelglatt gefroren, während du {a} schwer auf dem Tragegestell trägst. Ein Ausrutscher auf Glatteis riskiert Knochenbrüche ebenso wie ruinierte Fracht.",
+        "opts": [
+          {
+            "t": "Raue Hanfschnur und Rattan über Kreuz fest um Strohsandalen wickeln als Eisgriffe",
+            "stat": "cra",
+            "ok": "Das grobe Geflecht krallte sich tief ins harte Eis und gab selbst auf glatten Steigungen Halt wie trockener Boden.",
+            "ko": "Ein dicker Knoten drückte mitten unter dem Fußgewölbe, sodass du hinkend pausieren und neu wickeln musstest."
+          },
+          {
+            "t": "Eine scharfe Eisenspitze auf den Wanderstab stecken, um bei jedem Schritt Halt ins Eis zu schlagen",
+            "stat": "tac",
+            "ok": "Mit drei festen Stützpunkten ging es dank der Eisenspitze ohne jedes Wackeln den steilen Eishang hinab.",
+            "ko": "Hartes Blaueis ließ einen Stoß seitlich abprallen, und du wärst beinahe auf dem Hosenboden gelandet."
+          },
+          {
+            "t": "Kraft in Knie und Oberschenkel lenken und die ganzen Sohlen flach aufs Eis pressen",
+            "stat": "str",
+            "ok": "Mit festem Schwerpunkt hielten die kräftigen Beine das Gleichgewicht, und der Eisweg gelang ohne jeden Rutscher.",
+            "ko": "Das steife Gehen unter voller Anspannung bescherte dir pünktlich bei der Ankunft einen scharfen Wadenkrampf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt08",
+      "m": "scene",
+      "title": "Mit Tragestangen gemeinsam {a} stemmen",
+      "ladder": [
+        "einen unteren Mühlstein",
+        "ein neues Granit-Brunnenbecken",
+        "eine Granit-Absteigestele für das Akademietor",
+        "einen Treppenwangenstein für die Tempelhalle",
+        "eine Brückenpfeiler-Balkenplatte",
+        "einen schroffen Zierfelsen für einen Adelsgarten",
+        "einen steinernen Schildkrötensockel für ein Denkmal",
+        "einen Zinnenblock für die Festungsmauer",
+        "einen Grundstein für die Königsschrein-Haupthalle",
+        "eine massive Geistersitzplatte für ein Königsgrab"
+      ],
+      "scene": {
+        "setup": "Für einen einzelnen Rücken unbeweglich: Mehrere kräftige Schultern müssen {a} an dicken Eichenstangen und Seilen stemmen. Schwächelt auch nur ein Träger, drückt die Last alle anderen nieder.",
+        "opts": [
+          {
+            "t": "Trageseil-Knoten exakt nach Größe und Schulterhöhe jedes Trägers vor und zurück versetzen",
+            "stat": "int",
+            "ok": "Trotz unterschiedlicher Größe verteilte sich das Gewicht gleichmäßig, und die Truppe marschierte sauber los.",
+            "ko": "Weil die vordere Schlaufe zu kurz war, drückte bergauf noch mehr Gewicht auf die vorderen Schultern."
+          },
+          {
+            "t": "Einen kräftigen Trägerruf anstimmen, um Heben und Schritte in einen Takt zu bringen",
+            "stat": "cha",
+            "ok": "Der schallende Takt spornte die Mannschaft an und hob den gewaltigen Stein mit einem Ruck vom Boden.",
+            "ko": "Der Ruf kam einen halben Schlag zu schnell, sodass die hinteren Träger beim Standfassen strauchelten."
+          },
+          {
+            "t": "Die Schulter direkt unter den schwersten Mittelpunkt schieben und die Hauptlast stemmen",
+            "stat": "str",
+            "ok": "Wie ein Fels in der Brandung stabilisierte die feste Mitte die schwankende Reihe sofort wieder.",
+            "ko": "Zu viel Last in der Mitte hinterließ eine rot geschwollene Schulter, die kalt gekühlt werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt09",
+      "m": "scene",
+      "title": "Im plötzlichen Wolkenbruch {a} trocken halten",
+      "ladder": [
+        "zwei Ballen Markt-Baumwollstoff",
+        "Bündel getrockneter Engelwurz für eine Apotheke",
+        "Stapel Maulbeerpapier für Dorfschüler",
+        "Brautseiden-Bündel für eine Adels-Hochzeit",
+        "hundert Rollen Papiermühlen-Papier",
+        "Salpetersäcke für das Pulveramt",
+        "Bünde weißen Druckpapiers für die Hofdruckerei",
+        "Kisten mit feinem Ramie-Leinen fürs Finanzamt",
+        "Chronikentwurf-Kästen für das Staatsarchiv",
+        "seidenbezogene Staatsbrief-Kästen für Gesandte"
+      ],
+      "scene": {
+        "setup": "Schwarze Wolken brechen über der leeren Ebene auf, und peitschender Regen droht {a} auf deinem Rücken zu durchnässen. Weit und breit ist kein einziges Dach in Sicht.",
+        "opts": [
+          {
+            "t": "Perilla-Ölpapier und Schilf-Regenschutz fest schichten und Ablaufrinnen falten",
+            "stat": "cra",
+            "ok": "Die Tropfen perlten einfach vom Ölpapier ab und hielten die inneren Bündel knochentrocken.",
+            "ko": "Durch eine untere Falte sickerte Wasser ein und feuchtete die äußeren Hüllen an den Rändern an."
+          },
+          {
+            "t": "Schnell das Gelände prüfen und unter einen windgeschützten Felsüberhang oder dichten Baum sprinten",
+            "stat": "int",
+            "ok": "Eine rasch entdeckte, windgeschützte Felshöhle hielt die Fracht trocken, bis der Schauer vorüberzog.",
+            "ko": "Dicke Tropfen drangen durch das Blätterdach und durchnässten deine Kleidung, während du die Ladung schütztest."
+          },
+          {
+            "t": "Die eigene Jacke als Zusatzschutz überwerfen und im Laufschritt zum Wirtshausdach voraus sprinten",
+            "stat": "str",
+            "ok": "Von Kopf bis Fuß klatschnass wie eine gebadete Maus, doch mit trockener Fracht erntetest du hohes Lob.",
+            "ko": "Beim Sprint durch schlammige Furchen spritzte brauner Dreck hoch über die äußere Plane."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt10",
+      "m": "scene",
+      "title": "Durch reißende Stromschnellen {a} hinübertragen",
+      "ladder": [
+        "einen Sojapasten-Krug der Hütte jenseits des Bachs",
+        "Saatkartoffel-Säcke für entlegene Berghöfe",
+        "Kräutersud-Pakete einer Flussufer-Klinik",
+        "Gärhefe-Laibe für eine Schenke an der Furt",
+        "Hilfsgerste für ein überflutetes Unterdorf",
+        "Kurierbeutel für eine Station ohne Brücke",
+        "Amtsdepeschen-Truhen an der Seomjin-Furt",
+        "Nothilfe-Getreide an den Süd-Han-Schnellen",
+        "Pfeilspitzen-Kisten für ein Lager am Imjin",
+        "Signalpulver-Fässer für ein Yalu-Grenzfeuer"
+      ],
+      "scene": {
+        "setup": "Angeschwollene Fluten überspülen die Trittsteine hüfttief, während du {a} zu Fuß ans andere Ufer bringen musst. Glatte Flusskiesel rollen unter den Füßen in der reißenden Strömung weg.",
+        "opts": [
+          {
+            "t": "Das Flussbett mit einem langen Stab abtasten und schräg gegen die Strömung waten",
+            "stat": "tac",
+            "ok": "Um wirbelnde Strudel herum und über feste Kiesbänke gelangte die Fracht sicher ans Ufer.",
+            "ko": "Ein Tritt auf einen moosigen Stein ließ beide Knie kurz einknicken, doch du fingst dich wieder."
+          },
+          {
+            "t": "Das Gestell hoch über die Schultern ziehen und mit standfesten Beinen direkt hindurchwaten",
+            "stat": "str",
+            "ok": "Das tosende Wasser schlug vergebens gegen deine Hüfte, während weite Schritte die Furt meisterten, ohne einen Tropfen an die Fracht zu lassen.",
+            "ko": "Der Kampf direkt gegen die Strömung zehrte alle Kräfte auf, sodass du am Ufer nach Luft rangst."
+          },
+          {
+            "t": "Ein dickes Hanfseil von Ufer zu Ufer spannen und die Lasten per Menschenkette weiterreichen",
+            "stat": "cha",
+            "ok": "Sichere Hände reichten die Fracht ruhig am Seil entlang und bezwangen die Stromschnellen mühelos.",
+            "ko": "Das Tosen des Wassers verschluckte die Rufe, brachte die Seilzüge aus dem Takt und bremste die Überquerung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt11",
+      "m": "scene",
+      "title": "Im Fackelschein {a} über einen Nachtpass geleiten",
+      "ladder": [
+        "Restbündel der Hausierer nach Marktschluss",
+        "eine späte Hochzeits-Zeremoniekiste",
+        "Trockenginseng-Pakete für eine Kreisapotheke",
+        "Nacht-Seidenballen für ein Gasthauslager",
+        "Truhen mit Feinsilberbarren aus einer Bergstadt",
+        "eilige Nachtdepeschen eines Provinzamts",
+        "Messingmünz-Schnüre für das Schatzamt",
+        "nächtliche Waffenkisten für eine Garnison",
+        "versiegelte Schatztruhen der Geheimkammer",
+        "Hofchronik-Behälter für ein Bergarchiv"
+      ],
+      "scene": {
+        "setup": "Wolken schlucken selbst das Mondlicht über dem Pass, während du {a} noch vor Tagesanbruch dringend ans Ziel bringen musst. Im Dickicht rascheln wilde Tiere, und scharfe Felsstufen verschwinden im Dunkel.",
+        "opts": [
+          {
+            "t": "Kienfackeln vorn und hinten verteilen und mit klopfenden Stäben die Formation halten",
+            "stat": "tac",
+            "ok": "Das klare Holzklopfen leitete jeden Schritt wie ein Leuchtfeuer und führte die ganze Reihe ohne Nachzügler hinüber.",
+            "ko": "Eine Böe am Kamm löschte die vordere Fackel, sodass die Kolonne kurz zum Entfachen anhalten musste."
+          },
+          {
+            "t": "Sich an die Wegbiegungen und Felsmarken bei Tag erinnern und den Zug von vorn führen",
+            "stat": "int",
+            "ok": "Selbst in stockfinstrer Nacht führten dir vertraute Tritte den Zug sicher an Schlaglöchern vorbei bergab.",
+            "ko": "Zwei fast gleiche Weggabelungen sorgten für kurzes Zögern, bis die Finger einen eingekerbten Meilenstein ertasteten."
+          },
+          {
+            "t": "Mit ermutigenden Scherzen und Zuspruch den nervösen Trägern die Furcht vor der Nacht nehmen",
+            "stat": "cha",
+            "ok": "Gelockerte Schultern schöpften neue Kraft und brachten die Lieferung pünktlich zur Morgendämmerung ans Ziel.",
+            "ko": "Den jüngsten Träger nach einem Eulenruf zu beruhigen bremste das Tempo der Kolonne merklich."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt12",
+      "m": "scene",
+      "title": "Gegen Wundscheuern {a} flechten",
+      "ladder": [
+        "ein sonnengetrocknetes Reisstroh-Rückenpolster",
+        "ein weiches Rohrkolben-Innenkissen",
+        "eine doppelt geflochtene Binsen-Rückenlehne",
+        "ein hanfgeflicktes Strohpolster",
+        "ein gestepptes Ramie-Baumwoll-Rückenpolster",
+        "ein mit Buchweizenschalen gefülltes Steppkissen",
+        "ein dickes Rohbaumwoll-Stoffpolster",
+        "eine geschmeidige Hirschleder-Rückenstütze",
+        "ein belüftetes Bambus-Doppelstrohpolster",
+        "ein gestepptes Seidenpolster für Vorarbeiter"
+      ],
+      "scene": {
+        "setup": "Schweres Schleppen hat die Wirbelsäule wund und heiß gescheuert, sodass du {a} frisch unter das Gestell schnüren musst. Gestauter Schweiß oder harte Knoten reiben die Haut auf und kosten Tageslohn.",
+        "opts": [
+          {
+            "t": "Strohhalme glatt von harten Knoten kämmen und eine Hohlrille für die Wirbelsäule flechten",
+            "stat": "cra",
+            "ok": "Die freie Mitte schonte das Rückgrat, während weiche Seitenpolster jeden Schritt auf dem langen Weg angenehm machten.",
+            "ko": "Die zu flache Mittelrinne drückte unter schwerer Last auf die Wirbel und brachte die Steifheit zurück."
+          },
+          {
+            "t": "Luftkanäle zum schnellen Trocknen offen lassen und ausgekochten alten Stoff aufnähen",
+            "stat": "int",
+            "ok": "Die luftigen Schlitze hielten Hitzepickel selbst in glühender Mittagssonne fern.",
+            "ko": "Zu breite Luftschlitze dünnten das Polster aus, sodass eine weitere Strohlage nötig wurde."
+          },
+          {
+            "t": "Erfahrene Träger höflich nach Flechtkniffen fragen, die unter schwerer Last nicht plattdrücken",
+            "stat": "cha",
+            "ok": "Ein alter Vorarbeiter zeigte persönlich das feste Kettenflechten und gab ein Handwerk fürs Leben weiter.",
+            "ko": "Jeder Veteran schwor auf ein anderes Muster, sodass sich deine Versuche bis über den Mittag verzettelten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt13",
+      "m": "scene",
+      "title": "Einen Erdrutsch umgehen und {a} liefern",
+      "ladder": [
+        "Traggestelle mit Salzfisch für einen Bergmarkt",
+        "Säcke mit Eisenwerkzeug für ein Bergbaudorf",
+        "Opferreis-Säcke für einen Bergtempel",
+        "Salzsäcke für einen abgelegenen Kreis",
+        "Sojasaucen-Krüge für eine Bergfestung",
+        "Nothilfe-Hirse aus dem Kreisamt",
+        "Ersatzgeschirr-Kisten für eine Poststation",
+        "Wildginseng-Kästchen als Provinztribut",
+        "Luntengewehr-Bleikugeltruhen für ein Grenzlager",
+        "Hofküchen-Vorräte für eine königliche Reisepfalz"
+      ],
+      "scene": {
+        "setup": "Starker Regen hat die Hauptstraße mit Schlamm und Felsbrocken verschüttet, doch der Transport von {a} muss pünktlich ans Ziel. Umkehren würde einen riesigen Umweg bedeuten, also bleibt nur ein steiler Jägerpfad am Berghang.",
+        "opts": [
+          {
+            "t": "Regenrinnen und Gratlinien deuten, um einen sanften Wildpfad für beladene Tragen zu finden",
+            "stat": "int",
+            "ok": "Hirschspuren auf einem festen Kamm führten fast so schnell um den Erdrutsch herum wie die Hauptstraße.",
+            "ko": "Der Abstieg in eine Schlucht endete an einer Steilwand und zwang zu einem mühsamen Rückanstieg."
+          },
+          {
+            "t": "Dichte Kudzu-Ranken mit dem Stab teilen und Trittsteine für einen direkten Weg verkeilen",
+            "stat": "tac",
+            "ok": "Sichere Tritte durch das raue Dickicht leiteten den gesamten Zug dahinter wohlbehalten vorbei.",
+            "ko": "Dornengestrüpp zerriss Ärmel und zerkratzte die Schienbeine, sodass du humpelnd ans Ziel kamst."
+          },
+          {
+            "t": "Mit dem Boten des Auftraggebers Gefahrenzulage und einen fairen Aufschub aushandeln",
+            "stat": "biz",
+            "ok": "Klare Argumente brachten zusätzliche Gefahrenmünzen und reichlich Luft bei der Abgabe ein.",
+            "ko": "Die schroffe Weigerung beim Zeitplan erzwang einen schweißtreibenden Aufstieg ohne Pause."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt14",
+      "m": "scene",
+      "title": "Schwankende Reisigbrücke mit {a} überqueren",
+      "ladder": [
+        "dem Wäschebündel einer Bachwäscherin",
+        "Saatgutkörben für eine Hütte am anderen Ufer",
+        "Buchweizenmehl-Säcken für ein Bergdorf",
+        "Honigtopf-Bündeln aus einem tiefen Tal",
+        "Reisweinkrügen für eine Flussschenke",
+        "Dachziegelbündeln für einen Bergtempel",
+        "Steuerhanf-Ballen für ein Bezirkslager",
+        "Hufeisenkisten für eine Poststation",
+        "einer geschnitzten Holztafel für einen Pavillon",
+        "königlichem Hausrat für einen Thermalpalast"
+      ],
+      "scene": {
+        "setup": "Aus Kiefernzweigen und Stangen ohne Geländer geflochten, wippt die schmale Brücke bei jedem Schritt unter dir und {a} hoch auf dem Rücken. Tief darunter wirbeln tiefgrüne Stromschnellen.",
+        "opts": [
+          {
+            "t": "Blick vom reißenden Wasser lösen, den fernen Pfahl fixieren und gleichmäßig ausschreiten",
+            "stat": "tac",
+            "ok": "Ohne jeden Schwindel trafen deine Stiefel sicher die Mittelstämme bis ans Ufer.",
+            "ko": "Ein Blick hinab in die schäumenden Strudel löste Schwindel aus und erzwang eine Atempause."
+          },
+          {
+            "t": "Träger einzeln mit Abstand schicken, damit sich das Wippen der Brücke nicht aufschaukelt",
+            "stat": "int",
+            "ok": "Das halbe Schwanken brachte jeden schwer beladenen Träger sicher ans andere Ufer.",
+            "ko": "Ein ungeduldiger Hausierer betrat die Brücke zu früh und brachte die Stangen wild zum Bocken."
+          },
+          {
+            "t": "Die Last des erstarrten Neulings am Brückenkopf aufteilen und entschlossen vorangehen",
+            "stat": "str",
+            "ok": "Die doppelte Last sicher hinüberzutragen machte dem Neuling Mut, dir zu folgen.",
+            "ko": "Das doppelte Gewicht ließ die Stützen laut ächzen und trieb dir kalten Schweiß auf den Rücken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt15",
+      "m": "scene",
+      "title": "Auf stürmischem Grat {a} fest vertäuen",
+      "ladder": [
+        "einen Turm aus zwanzig leeren Bambuskörben",
+        "hohe Bündel aus Dachdecker-Silbergras",
+        "Rollen geflochtener Riedgrasmatten",
+        "Stapel von Bambushorden für Seidenraupen",
+        "zwei riesige Reiskrüge aus dem Töpferdorf",
+        "Schöpfsiebe und Trockenbretter der Papiermühle",
+        "Ballen getrockneten Küstentangs",
+        "ein großes Sonnendach für ein Bezirksbankett",
+        "gewebte Schilfsegel für ein Marinelager",
+        "bemalte Seidenbanner für einen Gesandtenempfang"
+      ],
+      "scene": {
+        "setup": "Hoch auf der Trage verzurrt, trifft der scharfe Gegenwind {a} genau am Kamm mit voller Wucht. Erfasst dich eine Böe frontal, kippt sie Last samt Träger wie ein gesetztes Segel nach hinten.",
+        "opts": [
+          {
+            "t": "Schräge Windschneisen in den Stapel binden und schweres Gewicht tief unten verankern",
+            "stat": "cra",
+            "ok": "Heftige Böen pfiffen harmlos durch die Schlitze, ohne deinen Stand zu erschüttern.",
+            "ko": "Ein oberer Eckknoten flatterte lose, sodass du hinter einem Felsen nachbinden musstest."
+          },
+          {
+            "t": "Tief in den Wind ducken und im Krebsgang seitlich über den ungeschützten Sattel gehen",
+            "stat": "tac",
+            "ok": "Die geringere Angriffsfläche brachte die Last hinüber, während andere Träger unten festsaßen.",
+            "ko": "Eine plötzliche Seitenböe zwang dich, den Stab beidhändig gegen das Rutschen einzustemmen."
+          },
+          {
+            "t": "Wolkenzug im Tal und Kiefernzweige beobachten, um in einer Windpause aufzubrechen",
+            "stat": "int",
+            "ok": "Die Flaute genau abzupassen brachte dich mühelos über den stürmischen Kamm.",
+            "ko": "Zu langes Warten bis zum Abendrot zwang danach zu einem strammen Marsch."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt16",
+      "m": "scene",
+      "title": "In engen Steingalerien {a} ohne Anstoß schwenken",
+      "ladder": [
+        "lange Kieferndielen für eine Hüttenveranda",
+        "einen hohen Bambusklapper-Kasten für den Hörsaal",
+        "einen Eichen-Schlagbalken für einen Tempelglockenturm",
+        "einen Ersatz-Dachsparren für einen Pavillon",
+        "einen sechsteiligen Wandschirmrahmen fürs Herrenzimmer",
+        "eine lange Opfertischplatte für einen Konfuziusschrein",
+        "einen Stützbalken für die Halle des Bezirksamts",
+        "einen achtteiligen Landschafts-Wandschirm für den Ahnenschrein",
+        "einen langen Tafelrahmen für die Sungkyunkwan-Halle",
+        "den Rahmen eines königlichen Fünf-Gipfel-Wandschirms"
+      ],
+      "scene": {
+        "setup": "Da das Stück weit über Kopfhöhe ragt, müsst ihr {a} zu zweit über verwinkelte Steintreppen unter niedrigen Galerietraufen hindurchtragen. Wer nur nach vorn blickt, rammt das hintere Ende gegen Säulen oder Dachziegel.",
+        "opts": [
+          {
+            "t": "Eckenmaß im Kopf abschätzen, die Spitze senken und das Hinterteil im richtigen Winkel anheben",
+            "stat": "int",
+            "ok": "Wie durch ein Nadelöhr ging es ohne einen Kratzer zwischen Traufen und Geländer hindurch.",
+            "ko": "Eine hängende Galerielaterne übersehen und abrupt gestoppt, um die Lampe erst abzuhängen."
+          },
+          {
+            "t": "Dem rückwärts gehenden Vorderträger Stufenzahl und Säulenabstand per Ruf und Handzeichen ansagen",
+            "stat": "spe",
+            "ok": "Wie mit Augen im Hinterkopf ging es blind die Stufen hinab und samtweich um die Kurve.",
+            "ko": "Eine falsch gezählte letzte Stufe ließ den Vorderträger beinahe ins Leere treten."
+          },
+          {
+            "t": "Beide Enden und Mittelkanten dick mit Riedgraspolstern gegen enge Mauerstreifer umwickeln",
+            "stat": "cra",
+            "ok": "Das Streifen einer engen Steinecke hinterließ dank der dicken Flechtpolster keine Spur.",
+            "ko": "Die dicke Umwicklung verfing sich am Treppengeländer und erzwang ein kurzes Zurücksetzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt17",
+      "m": "scene",
+      "title": "Die Trage mit {a} im Mittagsschatten aufrecht abstützen und verschnaufen",
+      "ladder": [
+        "Körben mit Gerstenreis für die Feldarbeit",
+        "drei gestapelten irdenen Dämpftöpfen",
+        "Pflugscharen und Hacken aus einer Schmiede",
+        "Tuchballen für einen Markthändler",
+        "Schnüren getrockneter Heringe vom Hafen",
+        "Pfingstrosen- und Süßholzsäcken vom Kräutermarkt",
+        "Roheisen-Barrenkisten aus einer Bergmine",
+        "Truhen mit Bezirks-Haushaltsregistern",
+        "Pfeilschaft-Bündeln für eine Garnison",
+        "versiegelten Hirschgeweih-Kisten für die Hofklinik"
+      ],
+      "scene": {
+        "setup": "In der glühenden Hundstagshitze geht dir mit {a} der Atem aus, sodass du am Kamm unter einem Schattenbaum rastest. Legst du die schwere Trage flach in den Staub, belastet das erneute Hochwuchten den Rücken doppelt.",
+        "opts": [
+          {
+            "t": "Gegabelten Wanderstab als Dreibein unter den Tragerahmen klemmen, um im Stehen die Schultern zu entlasten",
+            "stat": "tac",
+            "ok": "Ohne Abschnallen fühlten sich beide Schultern federleicht an, und neue Kraft strömte zurück.",
+            "ko": "Weicher Boden ließ die Stabspitze einsinken, sodass du die Last rasch mit der Schulter abfangen musstest."
+          },
+          {
+            "t": "Kühles Quellwasser im Schatten mit anderen Reisenden teilen und nach dem Weg vor euch fragen",
+            "stat": "cha",
+            "ok": "Ein entgegenkommender Händler bestätigte, dass die Bachbrücke vorn frisch repariert war.",
+            "ko": "Lebhaftes Geplauder dehnte die Pause aus und trieb den Nachmittagsabstieg zur Eile."
+          },
+          {
+            "t": "Sonnenschatten und Reststrecke abschätzen, um Wasserschlucke und Pausen klug einzuteilen",
+            "stat": "int",
+            "ok": "Nur die Kehle ohne schweren Magen zu benetzen trug dich unermüdlich über die letzten Grate.",
+            "ko": "Hastiges Hinunterstürzen des kalten Quellwassers bescherte bei jedem Schritt ein schweres Gluckern im Bauch."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt18",
+      "m": "scene",
+      "title": "{a} Lage für Lage stapeln, ohne die unteren Reihen zu zerdrücken",
+      "ladder": [
+        "Reisspelz-Säcke in einer Dorfmühle",
+        "Sojabohnenblock-Kisten im Schuppen einer Schenke",
+        "Chili-Säcke im Vorratsraum einer Herberge",
+        "Salzballen-Stapel in einem Hafenlager",
+        "Dörrkaki-Truhen in einer Tempelspeisekammer",
+        "Hilfshirse-Säcke in einem Bezirks-Kornspeicher",
+        "Steuerreis-Strohballen an einem Flussdepot",
+        "Baumwollstoff-Bündel im Nebengewölbe für Tribute",
+        "Eisenrüstungs-Kisten in einer Waffenkammer",
+        "königliche Tributtruhen in einer Palastschatzkammer"
+      ],
+      "scene": {
+        "setup": "Der Transport endet erst, wenn du {a} Stück für Stück bis hoch unter das Lagerdach aufgeschichtet hast. Nachlässiges Stapeln lässt die unteren Säcke platzen oder ganze Säulen einstürzen.",
+        "opts": [
+          {
+            "t": "Schwere Packstücke unten im Kreuzverband legen und obere Lagen leicht nach innen versetzen",
+            "stat": "cra",
+            "ok": "Gerade, verzahnte Lagen standen fest wie Festungsmauern und rangen dem Lagerverwalter hohes Lob ab.",
+            "ko": "Eine vorgewölbte Mittelreihe zwang dazu, drei obere Lagen wieder abzutragen und geradezurücken."
+          },
+          {
+            "t": "Früh benötigte Ware nahe der Tür vor den Langzeitvorräten einordnen und einen Gang freilassen",
+            "stat": "int",
+            "ok": "Die durchdachten Laufgänge erfreuten den Herbergswirt so sehr, dass er gleich den nächsten Auftrag zusagte.",
+            "ko": "Zu enges Packen in den hinteren Ecken verengte den Gang, sodass du dich beim letzten Stück seitwärts durchzwängen musstest."
+          },
+          {
+            "t": "Schwere Bündel beidhändig im flotten Takt über Kopf stemmen, um die obersten Lagen sauber zu schließen",
+            "stat": "str",
+            "ok": "Das leichte Hochreichen an einen Helfer auf der Leiter beendete das Stapeln weit vor der Dämmerung.",
+            "ko": "Bei der letzten Kiste ganz oben schwand die Armkraft, sodass ein Nachbar beim Einschieben half."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt19",
+      "m": "scene",
+      "title": "Ladelisten abgleichen und {a} vollständig übergeben",
+      "ladder": [
+        "Kommissions-Hanfbündel von Marktständen der Stadt",
+        "Salzfisch-Krüge aus der Obhut einer Fährherberge",
+        "Briefschatullen aus dem Haus eines Bezirksschreibers",
+        "Seidentruhen für lizenzierte Hauptstadtläden",
+        "Wildkräuter-Ballen von einem Heilkräutermarkt",
+        "versiegelte Amtsdokument-Pakete einer Poststation",
+        "versiegelte Steuerkorn-Säcke am Flusskornspeicher",
+        "Provinzspezialitäten-Truhen auf Amtsfahrt",
+        "Handelsginseng-Bündel für Dongnae Waegwan",
+        "Gesandtentribut-Waren am Grenztor von Uiju"
+      ],
+      "scene": {
+        "setup": "Am letzten Kontrollposten und Empfangstisch muss jedes einzelne Stück der Lieferung – {a} – mit den hölzernen Lademarken übereinstimmen. Zerbrochene Knotensiegel oder Fehlbestände kosten den Lohn und ziehen hohe Schadenersatzforderungen nach sich.",
+        "opts": [
+          {
+            "t": "Bei der Abfahrt notierte Knotenzeichen einzeln mit den Nummern der Holzmarken abgleichen",
+            "stat": "biz",
+            "ok": "Exakte Stückzahlen und unversehrte Siegel brachten sofort eine gestempelte Vollquittung ein.",
+            "ko": "Vom Regen verwischte Tusche auf einer Holzmarke erforderte die Prüfung der inneren Packzettel."
+          },
+          {
+            "t": "Einem kleinlichen Kontrollschreiber die Verzögerungen unterwegs höflich und klar erklären",
+            "stat": "spe",
+            "ok": "Klare, höfliche Antworten brachten ein anerkennendes Nicken und sofort den Passierschein-Stempel ein.",
+            "ko": "Der schroffe Ton verärgerte den Schreiber, der daraufhin mühsam die untersten Ballen auspacken ließ."
+          },
+          {
+            "t": "Trägerbündel vorab nach Markennummern aufreihen, um die Kontrollzeit drastisch zu verkürzen",
+            "stat": "int",
+            "ok": "Ordentliche Reihen beschleunigten das Zählen, sodass Abnahme und Lohn noch vor Sonnenuntergang erledigt waren.",
+            "ko": "Ein nachhinkender Kamerad kam verspätet an und verzögerte die Schlussabnahme des letzten Bündels."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt20",
+      "m": "scene",
+      "title": "Festgefahrene Lasten aufteilen, um {a} auf der Trage herauszubringen",
+      "ladder": [
+        "Kompostsäcke von einem Reisfeldkarren",
+        "Gerstensäcke von einem regenversunkenen Esel",
+        "Tonwarenbündel von einem Berg-Packochsen",
+        "Salzsäcke von einem Fährweg-Pony",
+        "Baumwollballen von einem Bachufer-Ochsenkarren",
+        "Heilkräutergarben von einem Hang-Postpferd",
+        "Steuerreissäcke von einem steckenden Hafenwagen",
+        "Tributtruhen von einem Poststraßen-Amtspferd",
+        "Heeresproviant-Säcke von einem Trosswagen im Morast",
+        "königliche Insignienkästen von einer Prunkkutsche"
+      ],
+      "scene": {
+        "setup": "Tiefer Schlamm nach starkem Regen hat Räder und Hufe rasch verschluckt, sodass man {a} eilig auf Rückentragen umladen muss. Jeder Schritt sinkt knöcheltief in den zähen Morast.",
+        "opts": [
+          {
+            "t": "Zuerst trockene Kiefernzweige und flache Steine als festen Trittpfad über den Sumpf legen",
+            "stat": "int",
+            "ok": "Der feste Trittweg überbrückte den Morast sauber und rettete jedes Bündel ohne einen Schlammspritzer am Saum.",
+            "ko": "Hastig verlegtes Reisig sank unter der Last tief ein und sorgte für zwei wacklige Fehltritte im Matsch."
+          },
+          {
+            "t": "Beide Füße tief in den Morast stemmen, schwere Lasten mit einem Ruck schultern und aufs Trockene stürmen",
+            "stat": "str",
+            "ok": "Bärenstarkes Schleppen entlastete den Wagen so rasch, dass sich auch die Räder aus der Spurrinne lösten.",
+            "ko": "Beim Herausziehen des Fußes riss der Schlamm eine Strohsandale ab, sodass der Sprint barfuß endete."
+          },
+          {
+            "t": "Aufgeregte Fuhrleute und Träger beruhigen und sauber in Abladeteams und Staffelläufer aufteilen",
+            "stat": "cha",
+            "ok": "Eingespielte Teamarbeit beendete das Chaos und brachte vor Einbruch der Dunkelheit jedes Bündel ins Trockene.",
+            "ko": "Der Streit um die leichteren Bündel kostete viel Überredung und eine heisere Stimme, bis alle mitzogen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt21",
+      "m": "scene",
+      "title": "Nässe aussperren und {a} sicher befördern",
+      "ladder": [
+        "die handkopierte Tausend-Zeichen-Fibel eines Lehrers",
+        "Holzdruck-Schriftenbände eines Kreisgelehrten",
+        "geerbte Stammbücher eines Hauptklans",
+        "seltene Klassiker eines Akademiearchivs",
+        "geheime Heilkunde-Traktate eines Arztes",
+        "Kreis-Haushaltsregister und Kataster",
+        "handkopierte Hofschriften fürs Gyujanggak",
+        "diplomatische Schreiben des Ritenministeriums",
+        "kollationierte Klassiker aus dem Hongmungwan",
+        "Königssiegel und Staatsprotokolle fürs Außenarchiv"
+      ],
+      "scene": {
+        "setup": "Neblige Schluchten und feuchte Flussufer liegen vor dir, während du {a} feuchtigkeitsempfindlich auf dem Rücken trägst. Selbst klammfeuchter Bergnebel ohne Regen wellt feine Papierseiten.",
+        "opts": [
+          {
+            "t": "Doppelt in gewachstes Maulbeerpapier in eine Paulownia-Kiste einschlagen und Fugen mit Kiefernharz versiegeln",
+            "stat": "cra",
+            "ok": "Selbst nach dem Gang durch dichten Flussnebel blieb jedes Blatt innen so glatt wie frisch getrocknetes Papier.",
+            "ko": "Eine gelöste Ecke des Kiefernharzes ließ leichte Feuchtigkeit in die äußere Hülle dringen."
+          },
+          {
+            "t": "Neblige Uferauen meiden und oben luftige, sonnengewärmte Kammwege wählen",
+            "stat": "int",
+            "ok": "Trockene Sonnengrate hielten die Nässe völlig fern und verkürzten obendrein den Weg.",
+            "ko": "Steile Sonnenhänge trieben starken Schweiß aus, was sorgsames Polstern gegen Rückennässe erforderte."
+          },
+          {
+            "t": "Den Empfänger-Schreiber Außenhüllen und unversehrte Harzsiegel direkt prüfen lassen, um Streit zu vermeiden",
+            "stat": "spe",
+            "ok": "Die makellose Übergabe beeindruckte den Schreiber so sehr, dass er künftige Büchertransporte fest buchte.",
+            "ko": "Ein pingeliger Schreiber verlangte vor dem Siegelbruch, erst den Straßenstaub vom Kasten zu wischen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt22",
+      "m": "scene",
+      "title": "Auf steilen Steinhängen {a} sicher talwärts tragen",
+      "ladder": [
+        "geerntete Kartoffelsäcke von einem Hangfeld",
+        "leere Weinkrüge aus einer Pass-Schenke",
+        "zwei behauene Trittsteine aus dem Steinbruch",
+        "Kisten mit Messing-Altargefäßen für einen Bergtempel",
+        "Körbe mit Glockenwurz von Hochland-Sammlern",
+        "Schrotteisen-Truhen aus einer Bergfestung",
+        "Säcke mit rohem Kupfererz aus einer Mine",
+        "ein ausgetauschtes Gusseisen-Becken vom Signalturm",
+        "ausgelüftete Archivtruhen auf dem Weg talwärts",
+        "rohe weiße Jadeblöcke für Königsgrab-Skulpturen"
+      ],
+      "scene": {
+        "setup": "Härter für die Knie als jeder Aufstieg: Während du {a} schulterst, schiebt das Gewicht auf dem steilen Geröllhang den Oberkörper gnadenlos vorwärts. Nimmt der Schritt erst Fahrt auf, hält nichts mehr einen Sturz auf.",
+        "opts": [
+          {
+            "t": "Oberkörper leicht auf die Fersen zurücklehnen und den Wanderstab vorn als Bremse aufsetzen",
+            "stat": "tac",
+            "ok": "Die Rücklage fing den Schub sauber ab und erlaubte ruhige Schritte über das lose Geröll.",
+            "ko": "Lose Kiesel rutschten unter der Ferse weg, sodass das ganze Gewicht zum Bremsen auf dem Stab lag."
+          },
+          {
+            "t": "Den Schub mit eisernen Schenkeln und Knien abfedern und jeden Schritt flach und sauber setzen",
+            "stat": "str",
+            "ok": "Unnachgiebige Kniekraft bremste den Schwung sofort ab und hielt die Haltung sauber bis in die Ebene.",
+            "ko": "Am Fuß des Pfades pochten die Knie und mussten auf einer Schenkenbank gründlich gerieben werden."
+          },
+          {
+            "t": "Die Fracht vorab tief auf dem unteren Tragebrett festzurren, um den Vorwärtsdrang zu mindern",
+            "stat": "cra",
+            "ok": "Der tiefere Schwerpunkt auf Hüfthöhe stoppte das Kippen nach vorn selbst am steilsten Hang.",
+            "ko": "Durch die zu tief sitzende Last stießen die Gestellbeine bei jedem Schritt gegen die Waden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt23",
+      "m": "scene",
+      "title": "Knoten um {a} vor einer langen Strecke steinhart zurren",
+      "ladder": [
+        "den Weiden-Kramkoffer eines Markthändlers",
+        "gusseiserne Kessel und Dämpfer eines Umzugs",
+        "gestapelte Trockensardellen-Säcke vom Hafen",
+        "eine Truhe mit Brautdecke und Nähkästchen",
+        "Fernhandels-Lederballen eines Gasthofs",
+        "den Bücher- und Reibsteinkasten eines Prüflings",
+        "Ramietuch-Bündel als Kreistribut",
+        "Langstrecken-Silbertruhen einer Poststation",
+        "Provinztribut-Kisten mit Abalonen und Seegurken",
+        "Geschenk-Seidentruhen einer Tausend-Li-Gesandtschaft"
+      ],
+      "scene": {
+        "setup": "Für den weiten Weg muss man {a} mit dickem Hanfseil fest aufs Gestell schnüren. Ständiges Wippen beim Gehen lockert schlampige Knoten Stück für Stück, bis die Fracht mitten auf der Straße liegt.",
+        "opts": [
+          {
+            "t": "Klassische, selbstanziehende Trägerschlingen knüpfen und mit einem Holzkeil festziehen",
+            "stat": "cra",
+            "ok": "Selbst am Ziel nach hundert Li blieb jedes Seil so straff gespannt wie eine Zithersaite.",
+            "ko": "Zu starkes Drehen am Keil ließ eine äußere Bambuskorb-Rippe bedrohlich knarzen."
+          },
+          {
+            "t": "Beide Stiefel gegen die Gestellbeine stemmen und das Seil mit voller Armkraft lückenlos anziehen",
+            "stat": "str",
+            "ok": "Fracht und Holzgestell verschmolzen zu einem festen Block und wackelten bei keinem Schritt.",
+            "ko": "Beim Ziehen mit voller Kraft riss ein ausgefranster Strohstrang und forderte ein neues Seil."
+          },
+          {
+            "t": "Zwischenstopp-Bündel über der Endfracht getrennt oben und unten verschnüren",
+            "stat": "biz",
+            "ok": "Das saubere Abladen der oberen Bündel unterwegs ließ die untere Verschnürung völlig unberührt.",
+            "ko": "Eine verwechselte Reihenfolge zwang dazu, unterwegs das Außennetz für ein vergrabenes Paket zu öffnen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt24",
+      "m": "scene",
+      "title": "Wenn {a} noch unerfahren ist: Schritt und Balance festigen",
+      "ladder": [
+        "ein zerzauster jüngster Gassen-Laufbursche",
+        "ein frischer Grünschnabel auf dem Markt",
+        "eine junge Aushilfe am Fähranleger",
+        "ein auswärtiger Neuling vor seinem ersten Bergpass",
+        "ein neuer Hinterträger in einer Sänftenriege",
+        "ein frisch eingestellter Poststall-Packhelfer",
+        "ein junger Vordermann an einer Edelmann-Sänfte",
+        "ein neuer Lastträger am Fluss-Kornspeicher",
+        "ein junger Truppenträger eines Poststation-Teams",
+        "ein frisch ernannter Unterführer eines Großzugs"
+      ],
+      "scene": {
+        "setup": "Kaum vor dem Tor, keucht und schwankt {a} bereits mit vor Eifer versteiften Schultern. Bleibt das unkorrigiert, droht eine Rückenverletzung und die ganze Kolonne fällt zurück.",
+        "opts": [
+          {
+            "t": "Geraden Rücken mit leicht eingezogener Hüfte vormachen, damit die Knie das Gewicht abfedern",
+            "stat": "tac",
+            "ok": "Die neue Haltung machte jeden Schritt sofort leichter und ließ den Neuling mühelos mithalten.",
+            "ko": "Trotz eifrigen Nickens blieben die Muskeln steif und brauchten über den ganzen Kamm Anleitung."
+          },
+          {
+            "t": "Lustige Anfängerpannen aus früheren Tagen erzählen, um verspannte Schultern mit Lachen zu lösen",
+            "stat": "cha",
+            "ok": "Das Lachen löste die Schultern, befreite den Atem und trug den Neuling sauber bis ins Ziel.",
+            "ko": "Die lockere Stimmung half, doch brauchte die grüne Technik an jeder Rast noch Riemenkorrekturen."
+          },
+          {
+            "t": "Riemenhöhe und Stablänge genau an Statur und Schrittweite des Neulings anpassen",
+            "stat": "cra",
+            "ok": "Mit passgenauer Ausrüstung leuchteten die Augen, und der Neuling schwang die Trage mühelos hoch.",
+            "ko": "Der etwas zu kurz gekürzte Stab zwang auf steilen Abfahrten zum Tausch der Stöcke."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pt25",
+      "m": "scene",
+      "title": "Als Truppführer Weg und Lohnanteile für {a} regeln",
+      "ladder": [
+        "eine Herbst-Reisgarben-Truppe des Unterdorfs",
+        "eine Fünftagemarkt-Frachtkolonne",
+        "einen Dreikahn-Fähr-Entladetrupp",
+        "einen Mitgift-Sänftenzug über den Bergpass",
+        "einen Fernumzugszug eines Adelshauses",
+        "eine große Kräutermarkt-Karawane",
+        "eine hundertköpfige Steuerkorn-Staffette",
+        "einen Provinz-Tributzug nach Hanyang",
+        "einen Tausend-Li-Grenzproviant-Nachschubzug",
+        "eine Hoftribut-Prozession aller acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Wer {a} vom Aufbruch bis zur Endabnahme führt, darf sich keinen Patzer erlauben. Schon geringe Unfairness bei Marschtempo oder Lohnanteil entfacht Murren in den Reihen.",
+        "opts": [
+          {
+            "t": "Klare Wechselreihenfolge und faire, nach Lastgewicht und Strecke gestaffelte Lohnsätze aushängen",
+            "stat": "biz",
+            "ok": "Die faire Abrechnung erstickte jeden Unmut und einte flotte Schritte, sodass die Frist unterboten wurde.",
+            "ko": "Der Tarifstreit zwischen sperrigen leichten Bündeln und kleinen schweren Truhen forderte geduldige Vermittlung."
+          },
+          {
+            "t": "Vorab an jedem Pass und jeder Fähre Schattenplätze und Suppenrasten für gleichmäßige Ausdauer auskundschaften",
+            "stat": "int",
+            "ok": "Rechtzeitiger Schatten und heiße Brühe erfrischten müde Beine punktgenau und brachten alle unverletzt ans Ziel.",
+            "ko": "Ein anderer Zug belegte die gewählte Schenke zuerst und erzwang einen Extramarsch bis zum nächsten Weiler."
+          },
+          {
+            "t": "Vor dem Aufbruch alle Träger versammeln, um Wegsicherheit und gegenseitigen Beistand zu geloben",
+            "stat": "spe",
+            "ok": "Das gewichtige Wort des Truppführers straffte die Disziplin und ließ den langen Zug wie einen Mann marschieren.",
+            "ko": "Die lange Abschiedsrede fraß kostbare kühle Morgenluft auf, bevor die Stiefel endlich loszogen."
+          }
+        ]
+      }
+    }
+  ]
+}

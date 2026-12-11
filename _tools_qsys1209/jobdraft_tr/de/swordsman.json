@@ -1,0 +1,1018 @@
+{
+  "job": "swordsman",
+  "name": "Schwertmystiker",
+  "chapters": [
+    "Klosterschüler im Bergtempel",
+    "Übender mit dem Holzschwert",
+    "Neuling der Geheimschritte",
+    "Bannkundiger Wanderer",
+    "Freigeist vom Marktplatz",
+    "Nebelspaltender Ritter",
+    "Meister der Sieben-Sterne-Klinge",
+    "Phantomgleicher Edler Rächer",
+    "Schwertweiser der acht Provinzen",
+    "Unvergleichlicher Himmelsmeister"
+  ],
+  "templates": [
+    {
+      "id": "sm01",
+      "m": "scene",
+      "title": "Sieben-Sterne-Kraft in die Klinge hauchen: {a}",
+      "ladder": [
+        "Stumpfes Holzschwert aus Birke",
+        "Alter Kurzdegen aus Schmiedeeisen",
+        "Gehärtetes Schutzschwert aus Stahl",
+        "Bläulich schimmerndes Bronzelangschwert",
+        "Gürtelklinge aus gefaltetem Feinstahl",
+        "Silbertauschierte zweischneidige Klinge",
+        "Bannschwert mit Meteoreisenkern",
+        "Goldverziertes Nordstern-Schwert",
+        "Geisterklinge mit Drachenschuppenmuster",
+        "Höchstes Schatzschwert mit Ursprungssymbol"
+      ],
+      "scene": {
+        "setup": "{a} — Unter funkelndem Sternenhimmel ruht die Waffe quer vor den Knien, bereit für geistige Kraft. Schon das kleinste Stocken im Atem lässt die gesammelte Weihekraft von der Klinge in die Luft zerstäuben.",
+        "opts": [
+          {
+            "t": "Zinnober auf die Fingerspitze nehmen und entlang der Maserung gerade Bannzeichen ziehen",
+            "stat": "cra",
+            "ok": "Rote Schrift glimmt sanft auf, während ein klarer Klang das Metall füllt und kühle Kraft das Handgelenk umhüllt.",
+            "ko": "Ein feines Zittern unterbricht den Strich auf dem Stahl, sodass das Pigment abgewischt und neu begonnen werden muss."
+          },
+          {
+            "t": "Stand des Großen Wagens und Kreislauf von Licht und Schatten berechnen, um Energie zu verdichten",
+            "stat": "int",
+            "ok": "Sternenlicht und tiefer Bauchatem verschmelzen, bis klare Klingenaura hell an der Spitze perlt.",
+            "ko": "Eine kleine Abweichung der Richtung lässt die Kraft abschweifen und erfordert stille Sammlung im Morgengrauen."
+          },
+          {
+            "t": "Aus der Körpermitte eine reine Bannformel anstimmen und den schlummernden Klingengeist sofort wecken",
+            "stat": "spe",
+            "ok": "Im Einklang mit dem klaren Gesang singt die Klinge hell auf und verströmt bläulichen Glanz.",
+            "ko": "Zu viel Druck in der Kehle bricht das Versmaß, sodass rückströmende Kraft nur raues Kratzen im Hals lässt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm02",
+      "m": "scene",
+      "title": "Angreifer im dichten Bannnebel festsetzen: {a}",
+      "ladder": [
+        "Taschendiebesbande vom Bergpass",
+        "Raufbolde einer abgelegenen Schenke",
+        "Frachtplünderer an der Fährstelle",
+        "Nächtliche Räuberbande am Berghang",
+        "Wegelagerer an der Reichsstraße",
+        "Auf Kornspeicher lauernde Söldnerrotte",
+        "Handelsschiffe überfallende Flusspiraten",
+        "Grenzdörfer bedrohende Reiterbande",
+        "Gegen den Signalturm schleichender Stoßtrupp",
+        "Das Passtor bedrängende feindliche Vorhut"
+      ],
+      "scene": {
+        "setup": "{a} — Mit gezogenen Waffen rückt die Meute heran, um Wehrlosen Gewalt anzutun. Um sie unblutig abzuwehren, muss ein Nebelbannfeld aufsteigen und ihre Schritte endlos im Kreis herumführen.",
+        "opts": [
+          {
+            "t": "Windrichtung und Gelände über acht Achsen berechnen, um Lebens- und Sperrtor exakt zu vertauschen",
+            "stat": "int",
+            "ok": "Dichter Nebel füllt die Senke, sodass die Angreifer denselben Baum umkreisen und erschöpft abziehen.",
+            "ko": "Ein spät erkannter Windwechsel verdünnt eine Ecke, die nur hastig gesetzte Bannzettel noch abdichten."
+          },
+          {
+            "t": "Mit der Schwertspitze Feldzeichen in die Erde ritzen und aus allen Richtungen Trugspuren senden",
+            "stat": "tac",
+            "ok": "Gleichzeitiges Klingensausen aus allen Himmelsrichtungen treibt die Kopflosen gegeneinander und in wilde Flucht.",
+            "ko": "Zu häufige Lockgeräusche verraten beinahe den Standort, sodass tiefes Ducken mit stillem Atem nötig wird."
+          },
+          {
+            "t": "Einen strengen Donnerruf durch den Nebel schicken, als hätten sie verfluchten Geisterboden betreten",
+            "stat": "spe",
+            "ok": "Allseitiges Echo bricht ihren Mut, sodass sie die Waffen senken und ohne Rückblick davonstürzen.",
+            "ko": "Böiger Wind zerstreut den Ruf, sodass erst ein per Klingenhieb gefällter Ast den Rückzug erzwingt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm03",
+      "m": "scene",
+      "title": "Waffen mit Papierkranich-Klingenhauch aus der Hand schlagen: {a}",
+      "ladder": [
+        "Keulenschwingende Gassenschläger",
+        "Mit der Sichel drohender übler Gutsverwalter",
+        "Eisenflegel schwingender Wucherer",
+        "Lanzen richtende grausame Haussöldner",
+        "Doppelmesser ziehender Marktbetrüger",
+        "Mit Säbeln drohende grobe Büttel",
+        "Streitkolben tragende Räuberanführer",
+        "Starke Kriegsbögen spannende Leibwächter",
+        "In Speerreihe stehende gepanzerte Gardisten",
+        "Schwer gerüsteter Vorhutmann von Aufrührern"
+      ],
+      "scene": {
+        "setup": "{a} — Voller Kampfgier versperrt das Gegenüber mit blankem Stahl drohend den Weg. Gefaltete Papierkraniche, getragen von feiner Klingenkraft, können die Griffhand lähmen, ohne Wunden zu schlagen.",
+        "opts": [
+          {
+            "t": "Sorgsam gefaltete Kranichflügel mit Klingenkraft laden und nur den Pulspunkt am Handgelenk streifen",
+            "stat": "cra",
+            "ok": "Weiße Papierkraniche flattern wie Falter heran, tippen die Handgelenke an und lassen alle Waffen zu Boden klirren.",
+            "ko": "Ungleichmäßige Kraft zerreißt das Papier im Flug, sodass die Schwertscheide direkt auf den Handrücken schlagen muss."
+          },
+          {
+            "t": "Alle Blicke an kreisende Papierkraniche fesseln und blitzschnell mit der Schwertscheide entwaffnen",
+            "stat": "tac",
+            "ok": "Während alle staunend nach oben schauen, fegt die Scheide wie ein Blitz durch die Reihen und löst jede Waffe.",
+            "ko": "Ein wachsamer Gegner springt rechtzeitig zurück und zwingt zu einer raschen Verfolgung durch die Gasse."
+          },
+          {
+            "t": "Gelassen lächeln und mit einem Handwink einen Kranichwirbel entfesseln, der jeden Kampfeswillen bricht",
+            "stat": "cha",
+            "ok": "Überwältigt von solch entrückter Haltung legt das Gegenüber die Waffen ab und bittet flach am Boden um Gnade.",
+            "ko": "Sorglose Ruhe lädt zu einem wilden Ausfall ein, der den Saum streift und raschen Rückschritt erzwingt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm04",
+      "m": "scene",
+      "title": "Dringende Botschaft per Raumverkürzungsschritt überbringen: {a}",
+      "ladder": [
+        "Kiesbedeckter Waldpfad am Hinterberg",
+        "Mit Ranken überwucherter Steilhang",
+        "Eisig umwehter felsiger Gebirgspass",
+        "Neunfach gewundener schroffer Höhenweg",
+        "Wolkenverhangener schwindelerregender Klippensteig",
+        "Sturmgepeitschter steiler Abgrundgipfel",
+        "Tiefe Schluchten querender Berg Cheollyeong",
+        "Selbst Adler abweisender Pass Macheonryeong",
+        "Natürliche Felsenfeste des Taebaek-Kamms",
+        "Acht Provinzen verbindender Daegwallyeong-Rücken"
+      ],
+      "scene": {
+        "setup": "{a} — Mit einem dringenden Geheimbrief an der Brust muss der Bergzug in einem einzigen Lauf überwunden werden. Da gewöhnlicher Schritt zu spät käme, bündelt die Raumverkürzungskunst volle Kraft in den Fußspitzen.",
+        "opts": [
+          {
+            "t": "Beinkraft und innere Energie voll aufbieten, um direkt über Felsen und Wipfel davonzuschnellen",
+            "stat": "str",
+            "ok": "Windspaltende Sprünge überwinden das schroffe Gelände und bringen den Brief sicher vor Sonnenuntergang ans Ziel.",
+            "ko": "Übertriebener Krafteinsatz verhärtet die Waden, sodass kurzes Verschnaufen unterwegs das Tempo bremst."
+          },
+          {
+            "t": "Gebirgsadern und tragende Aufwinde lesen, um über Abkürzungen die Schrittzahl zu halbieren",
+            "stat": "int",
+            "ok": "Rückenwind entlang der Kämme trägt fast schwerelos voran und überquert den Pass ohne Kräfteverlust.",
+            "ko": "Ein vermeintlicher Abkürzungsgrat bricht am Abgrund ab und erzwingt einen mühsamen Umweg."
+          },
+          {
+            "t": "Leichtfuß-Bannzettel sauber um die Knöchel binden und mit der Scheidenspitze den Sprungtakt halten",
+            "stat": "cra",
+            "ok": "Federleicht streifen die Zehen kaum den Stein und tragen geschmeidig bis ans Ziel.",
+            "ko": "Morgentau löst eine Zettelecke ab, bringt den Sprungtakt durcheinander und treibt kalten Schweiß auf die Stirn."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm05",
+      "m": "scene",
+      "title": "Belagerungsring durch Trugbild-Schwerttanz verwirren: {a}",
+      "ladder": [
+        "Rundum versperrter schäbiger Hinterhof",
+        "Umzäuntes einsames Lehmhaus",
+        "Von Fackeln umstellte Fährherberge",
+        "Abgeriegelte Marktgassen-Kreuzung",
+        "Mehrfach umzingelte Berghütte",
+        "Verschlossener Außenhof des Bezirksamts",
+        "Von Soldaten besetzte Flusssperre",
+        "Unter Pfeilbeschuss liegender Torplatz",
+        "Von Reiterei bewachter Poststationshof",
+        "Dreifach gesichertes Wachlager der Hauptstadt"
+      ],
+      "scene": {
+        "setup": "{a} — Zu Unrecht Eingeschlossene sitzen ohne Fluchtweg in der Falle. Steigen aus Bannrauch mehrere Trugbilder auf und verschmelzen mit blendendem Schwerttanz, verlieren sämtliche Wächter sofort den Überblick.",
+        "opts": [
+          {
+            "t": "Im Osten prachtvollen Doppelgänger-Schwerttanz entfachen und die Gefangenen über den Westen hinausführen",
+            "stat": "tac",
+            "ok": "Während die Wächter blindlings den Trugbildern nachjagen, entkommen alle Eingeschlossenen unversehrt.",
+            "ko": "Nur die Hälfte folgt dem Trugbild, sodass der Weg an den übrigen Posten mit der Klinge erkämpft werden muss."
+          },
+          {
+            "t": "Klingenblitze und Bannfunken exakt überlagern, bis echte Gestalt und Trugbild ununterscheidbar sind",
+            "stat": "cra",
+            "ok": "Sieben Trugbilder führen dieselbe Schwertform aus und lassen den Belagerungsring benommen zurückweichen.",
+            "ko": "Seitenwind treibt den Rauch schräg, enthüllt kurz den echten Schatten und erzwingt knappes Ausweichen."
+          },
+          {
+            "t": "Gelassen ein klassisches Lied anstimmen und tanzend die Klinge führen, um den Mut der Wächter zu brechen",
+            "stat": "cha",
+            "ok": "Eingeschüchtert von solcher Seelenruhe wagt niemand den Angriff, während alle ruhig ins Freie schreiten.",
+            "ko": "Ein geworfener Stein unterbricht den Gesang und macht einen eiligen Rückzug hinter Rauchschwaden nötig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm06",
+      "m": "scene",
+      "title": "Nächtliche Flugschwert-Kunst unter den Sternen verfeinern: {a}",
+      "ladder": [
+        "Flache Felsplatte hinter dem Bergtempel",
+        "Winddurchwehter Kiefernhain am Hügel",
+        "Mondbeschienenes Bachufer im Tal",
+        "Taubenetzte Lichtung im Bambuswald",
+        "Wolkenfreier Ausblick auf halber Berghöhe",
+        "Gischtumspültes tiefes Wasserfallbecken",
+        "Schroffe Felsnadel am Klippenrand",
+        "Himmelsnaher einsamer Hochgipfel",
+        "Sternenaltar über dem weiten Wolkenmeer",
+        "Himmelsberührendes Ufer des Kratersees am Baekdu"
+      ],
+      "scene": {
+        "setup": "{a} — In stiller Nacht beginnt die Übung, das Schwert frei in der Luft schweben zu lassen und allein durch den Atem zu lenken. Sternenachse und Bauchmitte müssen haargenau stimmen, damit der Stahl ruhig den Himmel teilt.",
+        "opts": [
+          {
+            "t": "Den Lauf der Sternbilder klar im Geist nachzeichnen und die Energiebahn schnurgerade führen",
+            "stat": "int",
+            "ok": "Sternenglanz füllt das schwebende Schwert, das wie eine Sternschnuppe jedem Fingerwink geschmeidig folgt.",
+            "ko": "Ein abschweifender Gedanke bricht die Bahn, sodass die Klinge herabfällt und im Boden stecken bleibt."
+          },
+          {
+            "t": "Mit feinen Zweifinger-Zeichen selbst das kleinste Zittern an der schwebenden Spitze beherrschen",
+            "stat": "cra",
+            "ok": "Solch feine Führung geht in die Finger über, dass ein fallendes Blatt in der Luft halbiert wird.",
+            "ko": "Einseitiges Achten auf die Finger macht den Bauchatem flach und lässt die Klinge unruhig schlingern."
+          },
+          {
+            "t": "Aus fest verwurzeltem Unterkörper und tiefer Innenkraft schwere Klingenaura nach oben stemmen",
+            "stat": "str",
+            "ok": "Satte Innenkraft trägt den Stahl, sodass die Klinge selbst im scharfen Nachtwind völlig reglos ruht.",
+            "ko": "Bloßes Kraftdrücken verhärtet die Schultern und verhindert geschmeidige Kreisübergänge."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm07",
+      "m": "scene",
+      "title": "Falschen Geisterspuk als Betrug entlarven: {a}",
+      "ladder": [
+        "Verrufene Geisterruine am Dorfrand",
+        "Friedhofsweg voll irrlichternder blauer Flammen",
+        "Nächtlich klagende alte Wassermühle",
+        "Wanderer betörender Passschrein",
+        "Wegen Spukgerüchten gesperrte alte Grube",
+        "Herrenloses Fährwrack voll Geistergeschrei",
+        "Von düsterem Gerede umwobener Ortsschrein",
+        "Unheimlicher Dämpfe bezichtigtes Bergkloster",
+        "Von seltsamen Schatten gestreifter Nebenpalastgarten",
+        "Das Volk beunruhigende Grabwächterhalle"
+      ],
+      "scene": {
+        "setup": "{a} — Unheimliche Vorfälle versetzen die Bevölkerung in Angst und lassen jeden den Ort meiden. Vertreibt ein Bannzettel den Trugrauch und kappt ein Klingenhieb verborgene Schnüre, kommen die Drahtzieher ans Licht.",
+        "opts": [
+          {
+            "t": "Phosphorspuren und Schnurführungen gründlich zurückverfolgen, um das Machwerk offenzulegen",
+            "stat": "int",
+            "ok": "Die Geisterlichter entpuppen sich als Öldochte und Spiegel, und die versteckten Betrüger werden gefasst.",
+            "ko": "Jagd auf bloße Schatten übersieht den Bodendraht, sodass der Rädelsführer durch die Hintertür entkommt."
+          },
+          {
+            "t": "Einen Bannzettel gegen den Betäubungsrauch schleudern und Schnüre samt Gerät in einem Hieb kappen",
+            "stat": "str",
+            "ok": "Ein einziger Klingenstrahl spaltet Masken und Rollen entzwei und legt den Schwindel vor allen offen.",
+            "ko": "Überschießende Kraft zertrümmert auch umliegendes Gerät und erschwert das Zusammensuchen der Beweise."
+          },
+          {
+            "t": "Vor versammelter Menge den Taschenspielertrick selbst vorführen und die Angstgerüchte beenden",
+            "stat": "spe",
+            "ok": "Klare Vorführung bringt das Lachen zurück, sodass die Menschen den Weg wieder unbesorgt nutzen.",
+            "ko": "Lange Erklärungen lassen Zweifler zögern, bis erst der vorgeführte Täter letzte Bedenken räumt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm08",
+      "m": "scene",
+      "title": "Unrechtmäßig erpresstes Gut spurlos zurückholen: {a}",
+      "ladder": [
+        "Geheime Dachkammertruhe des Wucherers",
+        "Erdgewölbe unterm Kuhstall des üblen Verwalters",
+        "Eisenkiste im Hinterzimmer des unehrlichen Zunftmeisters",
+        "Wandschrank in der Stube des gierigen Schreibers",
+        "Kellergewölbe des Bauern auspressenden Grundherrn",
+        "Geheimkammer im Innenhof des korrupten Landrats",
+        "Steinkammer im Landhaus des bestechlichen Gouverneurs",
+        "Schwarzgeldkammer des Steuertuch unterschlagenden Generals",
+        "Gartenverlies des Ämter verkaufenden Machthabers",
+        "Schwer gesicherter Schatzkeller des Staatskassenräubers"
+      ],
+      "scene": {
+        "setup": "{a} — Hinter mehrfachen Schlössern lagert unrechtmäßiges Gut, das aus dem Schweiß einfacher Leute gepresst wurde. Mit Tarnzettel und lautlosem Klingenschnitt durch den Riegel soll die Beute an die Armen zurückkehren.",
+        "opts": [
+          {
+            "t": "Fadendünne Klingenkraft durchs Schlüsselloch leiten und den Eisenriegel ohne jedes Klicken trennen",
+            "stat": "cra",
+            "ok": "Lautlos springt das Schloss auf, das Unrechtsgut verschwindet und nur ein Kiefernzapfen bleibt zurück.",
+            "ko": "Der dicke Riegel braucht zwei Impulse, deren feines Klirren zu raschem Abtauchen in den Schatten zwingt."
+          },
+          {
+            "t": "Schwarze Bücher und rechtmäßigen Besitz rasch trennen, um exakt nur geraubtes Gut mitzunehmen",
+            "stat": "biz",
+            "ok": "Genauer Abgleich von Geheimliste und Quittungen bringt jedes abgepresste Stück gerecht an die Opfer zurück.",
+            "ko": "Eiliges Prüfen im Halbdunkel übersieht ein einzelnes Bündel auf dem untersten Brett."
+          },
+          {
+            "t": "Draußen Irrlicht-Bannzettel aufsteigen lassen, die Wachen weglocken und in Ruhe die Säcke hinaustragen",
+            "stat": "tac",
+            "ok": "Während die Posten blauen Flammen am Hofrand nachjagen, gelingt spurlos der Sprung über die Mauer.",
+            "ko": "Das Locklicht erlischt zu früh, sodass nur rasches Abrollen übers Ziegeldach der Streife entgeht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm09",
+      "m": "scene",
+      "title": "Hinterhalt in finsterer Nacht mit Feuerzeichen erhellen: {a}",
+      "ladder": [
+        "Schilfbewachsene Biegung am Uferdamm",
+        "Von Silbergras gesäumter Nachtweg zur Fähre",
+        "Moosige Steinmauergasse der Tempelruine",
+        "Tief beschattete Engstelle der Bergschlucht",
+        "Von alten Kiefern überwölbter Passhals",
+        "Felsüberschatteter Holzsteg über der Klamm",
+        "Verwilderter Zugangsweg zum alten Signalturm",
+        "Überfallgefährdete Waldschlucht an der Grenze",
+        "Von Spähern durchsetzter Festungsgrabenweg",
+        "Von Dolchattentätern belauerter Weg zum Reisepalast"
+      ],
+      "scene": {
+        "setup": "{a} — In stockfinsterer Nacht lauert Mordlust am Weg, bereit, arglose Schritte in Fallen zu reißen. Zeichnet die Schwertspitze ein Feuerzeichen in die Luft, enthüllt greller Schein sofort Verstecke und Stolperdrähte.",
+        "opts": [
+          {
+            "t": "Kraft in der Schwertspitze sammeln, ein Feuerzeichen in die Luft ziehen und hellen Schein hochschießen",
+            "stat": "cra",
+            "ok": "Taghelles Licht flutet das Gebüsch und legt lauernde Angreifer samt gespannten Schnüren offen dar.",
+            "ko": "Feuchter Nachtnebel dämpft den Funken, sodass nur die nächste Schlinge vor den Füßen sichtbar wird."
+          },
+          {
+            "t": "Zuerst prüfen, wo Windhauch und Grillenzirpen verstummen, und genau dieses Versteck anleuchten",
+            "stat": "int",
+            "ok": "Genau über der stillen Stelle bricht Licht los und treibt die geblendeten Angreifer schreiend hervor.",
+            "ko": "Windrauschen trübt das Urteil, beleuchtet erst einen leeren Felsen und warnt die Feinde vor."
+          },
+          {
+            "t": "Feuerzeichen zünden und gleichzeitig scharfen Klingensturm entfesseln, um jeden Kampfesmut zu brechen",
+            "stat": "tac",
+            "ok": "Greller Blitz samt heulendem Schwertwind sprengt den verstörten Hinterhalt kampflos in alle Winde.",
+            "ko": "Ein Satz noch vor dem Lichtblitz lässt den Gewandsaum beinahe am Bodennetz hängen bleiben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm10",
+      "m": "scene",
+      "title": "Fesseln Gefangener aus der Ferne mit Kiefernnadeln kappen: {a}",
+      "ladder": [
+        "Zu Unrecht gefesselter junger Holzfäller",
+        "Wegen Schulden festgehaltener Pächtervater",
+        "An den Räuberpfahl gebundener Kräutersammler",
+        "Im Fährschuppen verschnürter Hausierer",
+        "Von Grobianen festgehaltener Markthändler",
+        "Im Privatkerker eingesperrte Ortsgelehrte",
+        "Im Piratenrumpf gefesselte Fährleute",
+        "An Feindpfähle gereihte Gefangene",
+        "Von Verschwörern festgesetzte Meldereiter",
+        "Von Haussöldnern verschleppte treue Sippe"
+      ],
+      "scene": {
+        "setup": "{a} — Mit dicken Seilen verschnürt und streng bewacht, können sich die Gefangenen keinen Zoll rühren. Fliegen mit Klingenkraft geladene grüne Kiefernnadeln heran, trennen sie aus der Distanz lautlos jede Fessel.",
+        "opts": [
+          {
+            "t": "Kiefernnadeln zwischen den Fingern gleichmäßig laden und exakt die Mitte jedes Knotens treffen",
+            "stat": "cra",
+            "ok": "Lautlos schneiden grüne Nadeln dicke Hanfknoten entzwei, ohne einen einzigen Kragen zu ritzen.",
+            "ko": "Ein Windstoß lenkt eine Nadel leicht ab und macht sofort einen zweiten Wurf nötig."
+          },
+          {
+            "t": "Den Blickwechsel der Posten abpassen und Nadelhieb samt Rauchzettel gleichzeitig werfen",
+            "stat": "tac",
+            "ok": "Dichter Rauch steigt genau beim Fallen der Seile auf und bringt alle unbemerkt ins Freie.",
+            "ko": "Etwas zu früher Rauch weckt Geschrei der Wachen und erzwingt den Ausbruch im Laufschritt."
+          },
+          {
+            "t": "Offen vortreten, alle Stricke mit einer Klingenwelle kappen und die Wachen donnernd zurückweisen",
+            "stat": "str",
+            "ok": "Ein eisiger Klingenbogen sprengt sämtliche Seile, und überwältigende Wucht lässt die Posten zurückweichen.",
+            "ko": "Aufgeschreckte Wächter schlagen die Glocke und zwingen zu abwehrenden Hieben auf dem Rückzug."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm11",
+      "m": "scene",
+      "title": "Reißendes Gewässer im Wassergleitschritt überqueren: {a}",
+      "ladder": [
+        "Überfluteter Dorfbach mit versunkenen Trittsteinen",
+        "Wirbelnde Untiefe im engen Bergtal",
+        "Vom Regen geschwollener gelber Nebenfluss",
+        "Sturmgepeitschte Fährstelle mit vertäuten Booten",
+        "Tobende Stromschnelle in der Felsschlucht",
+        "Nebelverhangenes Morgenufer des Taedong-Flusses",
+        "Eisschollen führender nördlicher Grenzstrom",
+        "Wellengepeitschte Meeresrinne unter Steilklippen",
+        "Schiffslose Meerenge voll wilder Gezeitenströmung",
+        "Sturmaufgewühlte Wasserstraße vor der Südküste"
+      ],
+      "scene": {
+        "setup": "{a} — Ohne Brücke oder Boot muss das breite Hindernis unverzüglich überwunden werden. Dienen Schwertscheide und Bambuszweig als schwimmende Tritte, trägt leichte Innenkraft wie eine Schwalbe über die Flut.",
+        "opts": [
+          {
+            "t": "Mit entleertem Atem die schwimmende Scheide nur leicht antippen und über die Wellen gleiten",
+            "stat": "cra",
+            "ok": "Leicht wie ein Weidenblatt erreicht der Fuß trocken und in einem Zug das andere Ufer.",
+            "ko": "Kurzes Verkrampfen der Zehen nässt den Strumpfrand, doch samt Scheide gelingt der Sprung an Land."
+          },
+          {
+            "t": "Strömungslinien und Treibholz genau lesen, um jeden Trittpunkt im Voraus zu berechnen",
+            "stat": "int",
+            "ok": "Treibende Äste und Wellenrückstoß sparen innere Kraft und tragen mühelos ans Gegenüber.",
+            "ko": "Eine übersehene Gegenströmung dreht den Leib einmal im Kreis, ehe das Gleichgewicht zurückkehrt."
+          },
+          {
+            "t": "Mit mächtiger Bauchkraft und weiten Sätzen in wenigen Abstößen übers Wasser schnellen",
+            "stat": "str",
+            "ok": "Nur runde Wellenringe bleiben zurück, während kranichgleiche Sprünge direkt den Gegenhang erreichen.",
+            "ko": "Am letzten Uferrand fehlt eine Schrittlänge, sodass hoch aufspritzende Gischt die Landung begleitet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm12",
+      "m": "scene",
+      "title": "Verfolger mit dem Acht-Tore-Bannfeld aufhalten: {a}",
+      "ladder": [
+        "Dichter Bambuspfad am Fuß des Berges",
+        "Steingesätes trockenes Bachbett",
+        "Kiefernbestandener Passhals vor der Stadtmauer",
+        "Felsengesäumter Eingang zur Steinschlucht",
+        "Verzweigter Pfad im uralten Hochwald",
+        "Schmaler Felsspalt zwischen steilen Wänden",
+        "Steintordurchgang quer durchs Nebeltal",
+        "Eingestürzter Mauerweg der alten Bergfeste",
+        "Engpass hinter einem Zug Flüchtender",
+        "Von feindlichen Reitern bedrängter Schluchteingang"
+      ],
+      "scene": {
+        "setup": "{a} — Während Wehrlose fliehen, soll ein Acht-Tore-Bannfeld die nachsetzende Meute binden. Nach den acht Richtungen eingeschlagene Scheiden und Bannpfähle rauben jedem Eindringling sofort den Orientierungssinn.",
+        "opts": [
+          {
+            "t": "Geländeschatten und Acht-Zeichen-Achsen fein verzahnen, um ein natürliches Labyrinth zu weben",
+            "stat": "int",
+            "ok": "Dicht vor dem Ausgang irren die Verfolger im Kreis umher und verschaffen den Flüchtenden weiten Vorsprung.",
+            "ko": "Eilige Winkelrechnung lässt eine Ecke locker, die jedoch zusätzliche Bannzettel rechtzeitig schließen."
+          },
+          {
+            "t": "Im Inneren falsche Fußspuren und Schwerthiebe setzen, die tief in raue Sackgassen locken",
+            "stat": "tac",
+            "ok": "Überzeugende Klingenspuren führen die Jäger in schroffe Winkel, wo sie völlig erschöpft aufgeben.",
+            "ko": "Ein erfahrener Späher schöpft Verdacht, sodass ein direkter Klingenwindstoß ihm die Sicht nehmen muss."
+          },
+          {
+            "t": "Straffe Kraftfäden zwischen die Bannpfähle spannen, die bei Berührung Staubwirbel aufreißen",
+            "stat": "cra",
+            "ok": "Jeder gestreifte Pfahl schleudert Erdwirbel hoch, sodass niemand mehr einen Schritt vorwärts wagt.",
+            "ko": "Ein lockerer Knoten hebt nur schwachen Wind, doch der zweite Innenring fängt die Meute sicher ab."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm13",
+      "m": "scene",
+      "title": "Blendwerk falscher Zauberer mit Bannbrecher-Klinge sprengen: {a}",
+      "ladder": [
+        "Gaukel-Bannbrett einer Wahrsagerbude",
+        "Korn erpressender falscher Berggeist-Altar",
+        "Rauchverhangenes Zelt eines Trugzauberers",
+        "Einfache Bürger täuschende Zauberhalle",
+        "Falsche Prophezeiungen streuender Geheimschrein",
+        "Habe abpressender Trugbild-Pavillon",
+        "Den Landrat betörendes Sektenbethaus",
+        "Geist vernebelnder Giftrauch-Bannkreis",
+        "Von Mächtigen gedeckter Schwarzzauber-Schrein",
+        "Die Hauptstadt aufwiegelnder Umsturz-Zauberaltar"
+      ],
+      "scene": {
+        "setup": "{a} — Bleibt das Trugwerk skrupelloser Scharlatane bestehen, verlieren zahllose Menschen Hab und Gut. Nur ein gezielter Hieb durch das verborgene Herzstück des Aufbaus zerreißt den faulen Zauber auf einen Schlag.",
+        "opts": [
+          {
+            "t": "Betäubungsrauch und Spiegelwinkel durchschauen, um exakt das tragende Kernstück aufzuspüren",
+            "stat": "int",
+            "ok": "Räuchergefäß und Magnetwerk hinter buntem Tand werden erkannt und mit der Klingenspitze zerschmettert.",
+            "ko": "Mehrfache Attrappen blenden kurz das Auge und kosten Schweiß, bis der wahre Kern gefunden ist."
+          },
+          {
+            "t": "Reine Geisteskraft voll in die Klinge leiten und den Trugvorhang frontal mit einem Hieb spalten",
+            "stat": "str",
+            "ok": "Frostheller Klingenblitz teilt den dichten Rauch und wirft den Scharlatan rücklings auf den Boden.",
+            "ko": "Hartes Eisengerät prellt das Handgelenk, doch der rasche Zweithieb schlägt das Gestell entzwei."
+          },
+          {
+            "t": "Vor allen Leuten jeden Kniff des Gauklers scharf benennen, bis er beschämt das Feld räumt",
+            "stat": "spe",
+            "ok": "Klare, strenge Worte wecken die Benommenen auf, die den Betrüger empört umringen und verjagen.",
+            "ko": "Dreiste Ausreden ziehen den Streit hin, bis ein Klingenschnitt Trickgerät aus dem Ärmel purzeln lässt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm14",
+      "m": "scene",
+      "title": "Im Schattenschritt ein Warnschreiben anheften: {a}",
+      "ladder": [
+        "Stube des Standgeld erpressenden Bandenchefs",
+        "Innenraum des Waagen fälschenden Reishändlers",
+        "Empfangshalle des Pacht verdoppelnden Gutsherrn",
+        "Amtsstube des bestechlichen Gerichtsschreibers",
+        "Quartierhalle des Fronarbeiter quälenden Aufsehers",
+        "Bewachtes Schlafgemach des raffgierigen Landrats",
+        "Nebenhauspfeiler des doppelt ummauerten Machthabers",
+        "Speerbewachtes Feldzelt des Lagerkommandanten",
+        "Von Streifen umgebene Haupthalle des Günstlings",
+        "Streng bewachter Türpfosten im Arbeitszimmer des Kanzlers"
+      ],
+      "scene": {
+        "setup": "{a} — Lautlos gilt es durch dichte Wachen zu schlüpfen und eine Mahnschrift gegen üble Untaten zurückzulassen. Verbirgt Schattentarnung den Atem und heftet der Stahl das Blatt ins Holz, gefriert dem Übeltäter das Mark.",
+        "opts": [
+          {
+            "t": "Den Schritttakt der Wachen abpassen und von Schatten zu Schatten auf lautlosen Sohlen gleiten",
+            "stat": "tac",
+            "ok": "Selbst dicht vorbeigehende Posten merken nichts, als der Warnbrief steckt und der Nachtwind die Spur tilgt.",
+            "ko": "Ein trockener Zweig im Hof zwingt dazu, reglos mit angehaltenem Atem unterm Dachbalken zu verharren."
+          },
+          {
+            "t": "Geräuschlos eine Wurfklinge senden, die Warnbrief und Bannzettel mitten ins Kopfholz treibt",
+            "stat": "cra",
+            "ok": "Nicht einmal die Kerzenflamme flackert, und am Morgen gibt der leichenblasse Sünder sein Unrecht auf.",
+            "ko": "Harte Holzmaserung lässt die Spitze flach sitzen, sodass sie aus der Nähe von Hand nachgedrückt wird."
+          },
+          {
+            "t": "Alle Vergehen in strenger, würdevoller Sprache auflisten, um Gewissen und Furcht zugleich zu treffen",
+            "stat": "spe",
+            "ok": "Die schneidende Mahnschrift macht als Gerücht die Runde und zwingt ohne Rachegedanken zur Rückgabe.",
+            "ko": "Gehobene Ausdrucksweise gibt zunächst Rätsel auf, doch wachsende Angst erzwingt bald Zurückhaltung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm15",
+      "m": "scene",
+      "title": "Flammenwand mit Wirbelwind-Schwerthieb teilen: {a}",
+      "ladder": [
+        "Funkengetroffener Strohspeicher am Dorfrand",
+        "Qualmender Brennholzschuppen in der Hintergasse",
+        "Flammenumhüllte Tuchbudenreihe am Markt",
+        "Funkenübersäter Trockenfischplatz an der Fähre",
+        "Sturmangefachter Kohlenmeiler am Berghang",
+        "Feuerumtobtes Aktenhaus des Bezirksamts",
+        "Brennender Stallflügel der Poststation",
+        "Von Waldbrand bedrohter Vorhof des alten Klosters",
+        "Waffenwerkstatt nahe dem städtischen Pulverlager",
+        "Loderndes Vorratslager am Rand des Königspalasts"
+      ],
+      "scene": {
+        "setup": "{a} — Glühende Hitze schlägt nach allen Seiten hoch und schneidet Eingeschlossenen jeden Ausweg ab. Nur Windbannzettel und ein mächtiger Wirbel-Schwertsturm können die beißende Feuerwand teilen und Rettung bringen.",
+        "opts": [
+          {
+            "t": "Die gesamte Innenkraft in die Klinge legen und mit riesigem Schwertwirbel die Feuerfront spalten",
+            "stat": "str",
+            "ok": "Wie geteilte Fluten weichen die Flammen nach links und rechts, sodass alle unversehrt herauslaufen.",
+            "ko": "Gluthitze raubt kurz den Atem und lässt den Wirbel schwanken, doch zusammengebissene Zähne halten die Gasse offen."
+          },
+          {
+            "t": "Luftzug und Fluchtweg rasch erfassen und Windzettel in Kette zünden, um einen Schutzgang zu bilden",
+            "stat": "tac",
+            "ok": "Bannwinde treiben beißenden Ruß steil himmelwärts und führen jeden ohne Brandwunde ins Freie.",
+            "ko": "Plötzlicher Gegenwind im Tal zwingt dazu, per Klingenhieb eine Seitenmauer als Umweg einzureißen."
+          },
+          {
+            "t": "Kopflose Menschen mit ruhiger, kräftiger Stimme anleiten und geordnet nach draußen führen",
+            "stat": "cha",
+            "ok": "Gefasst legen alle nasse Tücher vors Gesicht und schreiten sicher durch die freigehaltene Schneise.",
+            "ko": "Gedränge Verängstigter erfordert Funkenabwehr am Schluss der Reihe und versengt leicht den Ärmelsaum."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm16",
+      "m": "scene",
+      "title": "Hartnäckige Häscher mit Strohpuppen und Klingenfinten abschütteln: {a}",
+      "ladder": [
+        "Prügel schwingende private Häscher",
+        "Spürhunde führende Kopfgeldjäger",
+        "Auf Belohnung lauernde Straßenschläger",
+        "Von korruptem Beamten ausgesandte Nachtspitzel",
+        "Edle Rächer jagende Guts-Leibwächter",
+        "Fackeltragende Häschertruppe der Garnison",
+        "Steckbriefe haltende Streifensoldaten",
+        "Bergpfade sperrender Suchtrupp eines Machthabers",
+        "Geheimer Festnahmetrupp samt gedungenen Klingen",
+        "Alle Reichswege sperrende Sondergerichts-Büttel"
+      ],
+      "scene": {
+        "setup": "{a} — Zähe Verfolger hängen dicht an den Fersen und müssen fehlgeleitet werden, damit Gefährten entkommen. Mit Kraft belebte Strohpuppen samt seitlichen Klingenfinten locken die gesamte Meute auf falsche Fährte.",
+        "opts": [
+          {
+            "t": "Mehrere Strohpuppen kunstvoll flechten, sodass selbst ihre Schritte täuschend echt zum Gegenpass eilen",
+            "stat": "cra",
+            "ok": "Vom lebensechten Lauf getäuscht stürmt der Trupp auf den falschen Berg, während die Gefährten verschwinden.",
+            "ko": "Ein feuchter Bannzettel lässt eine Puppe hinken, sodass ein Klingenschlag Zweifler ablenken muss."
+          },
+          {
+            "t": "An jeder Gabelung Strohköder vorschicken und Nachzüglern vor die Füße schlagen, um die Reihe zu sprengen",
+            "stat": "tac",
+            "ok": "Ratlos in drei Gruppen zersplittert jagt die Meute bis zum Morgengrauen bloßen Schatten nach.",
+            "ko": "Unerwartet enge Reihen erfordern kurzes Zeigen der eigenen Gestalt, ehe Rauch den Rückzug deckt."
+          },
+          {
+            "t": "Auf hohem Fels mit wehendem Mantel laut auflachen, alle Blicke binden und im Wolkenschritt entschwinden",
+            "stat": "cha",
+            "ok": "Gebannt starren die Verfolger zur leeren Felsspitze hinauf, während jede Spur im Wind verweht.",
+            "ko": "Ein geworfenes Fangseil stört das Lachen, muss gekappt werden und kostet einige zusätzliche Sprünge."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm17",
+      "m": "scene",
+      "title": "Übermütige Unterdrücker mit Tuschbild-Schwertkunst lehren: {a}",
+      "ladder": [
+        "In der Suppenküche randalierender Trunkenbold",
+        "Hausiererstände umwerfende Marktgauner",
+        "Fährlohn abpressende Vorarbeiter am Hafen",
+        "Wegezoll erpressende Schluchtbanditen",
+        "Bauerngrund raubende skrupellose Landherren",
+        "Unter Tributvorwand plündernde üble Amtsschreiber",
+        "Mit Waffen prahlende Knechte eines Machthabers",
+        "Postpferde gewaltsam fordernde hochmütige Offiziere",
+        "Durch Hauptstadtstraßen stolzierende Adelssöldner",
+        "Im Namen einer Gesandtschaft wütende Wachoffiziere"
+      ],
+      "scene": {
+        "setup": "{a} — Schamlos tritt die Bande einfache Leute mit Füßen und verdient einen unvergesslichen Denkzettel. Springen mit Kraft belebte Tuschetiere von der Bildrolle mitten in scharfe Schwertformen, ergreifen die Prahler panisch die Flucht.",
+        "opts": [
+          {
+            "t": "Tuschetiger und Falken lebendig auf die Rolle malen und per Geisteskraft frei in die Luft rufen",
+            "stat": "cra",
+            "ok": "Brüllend springt der Tuschetiger neben blitzendem Stahl hervor und lässt die Großmäuler in die Knie sinken.",
+            "ko": "Noch feuchte Tusche verwischt leicht die Kontur, doch scharfe Klingenaura jagt ihnen dennoch Schauer ein."
+          },
+          {
+            "t": "Während das Trugbild alle Blicke fesselt, mit spitzer Spottrede jede Untat öffentlich bloßstellen",
+            "stat": "spe",
+            "ok": "Schallendes Gelächter der Menge treibt den Übeltätern Schamröte ins Gesicht und jagt sie unter Schwüren fort.",
+            "ko": "Gedemütigter Stolz verleitet zu plumpem Ansturm, den ein paar Schläge mit dem Klingenrücken beenden."
+          },
+          {
+            "t": "Im Zusammenspiel mit den Tuschetieren per Klingenwind umliegenden Stein glatt spalten und Macht zeigen",
+            "stat": "str",
+            "ok": "Berührungslos wird der Rand eines Steinmörsers glatt abgetrennt, worauf alle kreidebleich niederknien.",
+            "ko": "Der gewaltige Kampfschrei erschreckt auch Zuschauer, sodass ein paar Kupfermünzen als Trost bleiben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm18",
+      "m": "scene",
+      "title": "Versperrten Weg mit Donnerbann-Schwerthieb freiräumen: {a}",
+      "ladder": [
+        "Herabgerollter runder Felsblock am Passweg",
+        "Vom Sturm quer über den Pfad gestürzter Altbaum",
+        "Durch Erdrutsch abgegangene Gesteinsbank im Bergtal",
+        "Bergleute einschließender Felsbrocken im Stollen",
+        "Vom Hochwasser vors Schleusentor gepresster Holzstoß",
+        "Den Fähranleger sperrender Granitabbruch der Klippe",
+        "Die Höhenstraße unterbrechender gewaltiger Steinschlag",
+        "Schwere Eisenholzbarrikade vor dem Festungstor",
+        "Den Signalturmweg begrabender mächtiger Blausteinblock",
+        "Die Heeresnachschubroute sperrender Schluchtfelsen"
+      ],
+      "scene": {
+        "setup": "{a} — Unverrückbar versperrt die Masse den Durchgang und lässt Reisende ratlos auf der Stelle treten. Ein um die Klinge gewickelter Donnerbann samt Hieb entlang der Maserung spaltet selbst härtesten Fels entzwei.",
+        "opts": [
+          {
+            "t": "Donnerbann-Wucht und gesamte Körperkraft in der Klingenspitze bündeln und frontal niederschlagen",
+            "stat": "str",
+            "ok": "Mit ohrenbetäubendem Donnerschlag bricht das Hindernis auseinander und gibt die Straße weit frei.",
+            "ko": "Heftiger Rückstoß betäubt den Unterarm, doch der entschlossene Zweithieb treibt den Spalt ganz auf."
+          },
+          {
+            "t": "Zuerst den feinsten Haarriss im Gefüge aufspüren und wie mit einem Keil kraftsparend spalten",
+            "stat": "int",
+            "ok": "Exakt in den Riss getriebene Donnerkraft teilt den Block glatt, ohne einen einzigen Splitter zu schleudern.",
+            "ko": "Ein oberflächlicher Riss endet auf halber Tiefe und macht neues Ansetzen an einer Seitenader nötig."
+          },
+          {
+            "t": "Mehrere Donnerzettel in gleichem Abstand anbringen und per Kettenimpuls gleichzeitig zünden",
+            "stat": "cra",
+            "ok": "Blaue Blitze zucken der Reihe nach auf und zerlegen den Block in handliche Stücke zum Wegräumen.",
+            "ko": "Der äußerste Zettel zündet verspätet, sodass die letzte Ecke direkt mit dem Stahl abgeschlagen wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm19",
+      "m": "scene",
+      "title": "Giftigen Dunst mit Klarwind-Schwerttanz vertreiben: {a}",
+      "ladder": [
+        "Fauliges Sumpfland hinter dem Dorf",
+        "Stechend nach Schwefel dampfendes Quellental",
+        "Feuchtes schimmeliges altes Kellergewölbe",
+        "Wanderer betäubende Sumpfschlucht im Süden",
+        "Von Giftkräutern überwucherter tiefer Bergkessel",
+        "Von Seuchenhauch umwehter Brunnenplatz im Notlager",
+        "Schwarzen Erddampf speiender alter Stollenmund",
+        "In Giftnebel gehülltes flaches Küstenmoor",
+        "Von Zauberrauch vergifteter Innenhof der Bergfeste",
+        "Mit Betäubungsrauch gefüllter Garten am Reisepalast"
+      ],
+      "scene": {
+        "setup": "{a} — Schädliche Schwaden stehen dicht in der Senke und rauben jedem Nahenden mit Schwindel die Sinne. Geöffnete Geisterkürbisflasche und weite Schwertbögen müssen die Luft durchwirbeln und frischen Durchzug schaffen.",
+        "opts": [
+          {
+            "t": "Den Atem fest verschließen und mit wuchtigem Großschwerttanz den trägen Dunst hoch in den Himmel treiben",
+            "stat": "str",
+            "ok": "Mächtige Klingenwirbel fegen den gelben Nebel fort und lassen frischen Kiefernduft ins Tal strömen.",
+            "ko": "Angehaltener Atem beim Schwingen engt die Brust ein und erfordert kurzes Zurücktreten samt Kräuterpille."
+          },
+          {
+            "t": "Geländehöhe und Windrinnen berechnen, um Reinigungszettel und Klarwind genau an Engstellen freizusetzen",
+            "stat": "int",
+            "ok": "Schon geringer Krafteinsatz weckt natürlichen Durchzug, der selbst tiefste Winkel restlos reinwäscht.",
+            "ko": "Tiefe Schluchtwände bremsen den Abzug unten, sodass zwei weitere Klingenschwünge nachhelfen müssen."
+          },
+          {
+            "t": "Reinigungszeichen fein in den Flaschenhals ritzen, damit sich klarer Windnebel gleichmäßig verteilt",
+            "stat": "cra",
+            "ok": "Taufrischer Geistnebel sinkt ringsum nieder und bringt gesunde Farbe auf blasse Gesichter zurück.",
+            "ko": "Zu rasches Öffnen des Stöpsels treibt den Hauch einseitig fort, sodass der Rest zu Fuß verteilt wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm20",
+      "m": "scene",
+      "title": "Nächtlichen Eindringling mit Mondlicht-Klingenschein aufspüren: {a}",
+      "ladder": [
+        "Kornsackgefüllter Dachvorsprung des Dorfspeichers",
+        "Schriftenhalle auf dem Dach der Kreisakademie",
+        "Silberverwahrte Hauptmauer der Handelsherberge",
+        "Geheimboten-Nebenhaus der Poststation",
+        "Kriegsschriften-Wandelgang der Provinzrüstkammer",
+        "Wachturm am Proviantspeicher der Bergfestung",
+        "Staatsbriefe hütender Hinterhof des Gesandtenhauses",
+        "Mit Geheimkarten behängtes Hauptzelt am Grenzlager",
+        "Reichsannalen schützender Lüftungspavillon im Gebirge",
+        "Königssiegel hütender Steinmauerweg am Palastschlafhof"
+      ],
+      "scene": {
+        "setup": "{a} — Meldung über verdächtige Schritte im Dunkeln versetzt die gesamte Wache in höchste Anspannung. Bricht die blank polierte, kraftgeladene Klinge das Mondlicht, findet kein kauernder Schatten mehr Versteck.",
+        "opts": [
+          {
+            "t": "Die blanke Klinge wie einen Wasserspiegel richten und jeden toten Winkel mit Silberlicht abtasten",
+            "stat": "cra",
+            "ok": "Silberner Klingenschein trifft das Gebälk und schreckt einen schwarz vermummten Späher offen auf.",
+            "ko": "Ziehende Wolken dämpfen kurz den Mond, sodass leises Ärmelrascheln die Richtung neu weisen muss."
+          },
+          {
+            "t": "Absichtlich gegenüber eine Lücke als Köder öffnen und den Fluchtweg mit Mondblitz und Fesselbann decken",
+            "stat": "tac",
+            "ok": "In vermeintlicher Sicherheit hervorkriechend, verfängt sich der Eindringling geblendet in Bannschnüren.",
+            "ko": "Ein misstrauischer Schleicher verharrt still, bis ein Klingenschlag aufs Dachziegelwerk ihn heraustreibt."
+          },
+          {
+            "t": "Bewegungslinie und feine Spuren ruhig deuten, um exakt das eine Versteck gezielt anzuleuchten",
+            "stat": "int",
+            "ok": "Abgestreifter Tau weist den Weg, und der Lichtstrahl trifft geradewegs auf den kauernden Spion.",
+            "ko": "Kreuzende Katzenspuren täuschen beim ersten Strahl, doch ein rascher Schwenk entlarvt den Nachbarschatten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm21",
+      "m": "scene",
+      "title": "Abgeschnittene mit Bannseil-Flugklinge aus der Not retten: {a}",
+      "ladder": [
+        "Moosglatter Felsabsatz am Hinterberg",
+        "Eingestürzte tiefe Erdgrube im Bergtal",
+        "Abgerissenes Bohlenende der Hängebrücke",
+        "Mitten im Wildwasser eingeschlossene Sandbankklippe",
+        "Trittloser Felsvorsprung auf halber Steilwand",
+        "Steinbruchklippe mit gerissenen Zugseilen",
+        "Durch Lawine abgeschnittener Messerkamm am Schneeberg",
+        "Brandungsumtobter einsamer Küstenfelsen",
+        "Gegenüberliegendes Graben-Ufer mit verbrannter Brücke",
+        "Schwindelerregende Steinterrasse über tiefem Abgrund"
+      ],
+      "scene": {
+        "setup": "{a} — Ohne eigenen Ausweg harren Eingeschlossene in höchster Gefahr auf rasche Rettung. Werden reißfeste Seidenschnur und Ankerbann am Schwertgriff befestigt und per Wurfklinge tief in den Fels getrieben, steht sofort ein Rettungsseil.",
+        "opts": [
+          {
+            "t": "Per gelenktem Flugschwertwurf exakt eine feste Felsspalte gegenüber treffen und tief verankern",
+            "stat": "cra",
+            "ok": "Haargenau sitzt der Stahl im harten Stein, der Ankerbann greift und spannt ein felsenfestes Rettungsseil.",
+            "ko": "Der erste Wurf trifft mürbes Deckgestein, wird eingeholt und daneben sicher in festen Granit gesetzt."
+          },
+          {
+            "t": "Das Gewicht aller Überquerenden mit voller Innenkraft und eisernen Armen bis zum Letzten halten",
+            "stat": "str",
+            "ok": "Unerschütterliche Arme halten das Seil straff, bis selbst Alte und Kinder sicher herübergezogen sind.",
+            "ko": "Beim letzten Geretteten brennen aufgescheuerte Handflächen, doch der Griff lässt keinen Fingerbreit nach."
+          },
+          {
+            "t": "Vor Angst Erstarrten mit ruhiger, verlässlicher Stimme genau erklären, wie sie das Seil greifen sollen",
+            "stat": "cha",
+            "ok": "Warmherziger Zuspruch weckt frischen Mut, sodass alle ruhig atmend das Seil fassen und sicher ankommen.",
+            "ko": "Ein Blick in die Tiefe lässt jemanden erstarren, der persönlich im Leichtschritt übers Seil geholt wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm22",
+      "m": "scene",
+      "title": "Nachtlager mit Fünf-Elemente-Schwertkreis absichern: {a}",
+      "ladder": [
+        "Am Abend entfachtes Lagerfeuer von Bergwanderern",
+        "Rastplatz der Hausierer mit abgelegten Bündeln",
+        "Tief im Wald gelegene Laubhütte der Kräutersammler",
+        "Regenschutz bietender Hof einer Tempelruine",
+        "Hügellichtung mit Zelten von Hochwasseropfern",
+        "Passhöhe als Nachtrast der Steuerkornwagen",
+        "Versteckte Bergzuflucht kriegsflüchtiger Familien",
+        "Grenzzeltlager einer Gesandtschaft mit Geheimbrief",
+        "Versorgungszeltdorf für Verwundete vor dem Heerlager",
+        "Außenring der königlichen Bergraststätte"
+      ],
+      "scene": {
+        "setup": "{a} — Bei sinkender Dunkelheit gilt es, Raubtiere und Diebe zuverlässig vom Lager fernzuhalten. Fünf nach den Elementen in den Boden gesteckte Banndolche knüpfen einen Schutzring, der bei fremdem Zutritt hell erklingt.",
+        "opts": [
+          {
+            "t": "In aufbauender Elementfolge Abstand und Tiefe aller fünf Dolche exakt ausmessen und verbinden",
+            "stat": "int",
+            "ok": "Ein lückenloser Geistschleier umspannt das Lager und lässt herumschleichende Schatten von selbst weichen.",
+            "ko": "Unebener Boden verschiebt Wasser- und Feuerpunkt leicht und macht ein Nachrichten in der Dunkelheit nötig."
+          },
+          {
+            "t": "An jeden Dolch Bronzeglocke und Spürzettel hängen, damit schon leisestes Treten hellen Stahlklang weckt",
+            "stat": "cra",
+            "ok": "Ein im Morgengrauen heranschleichender Dieb fährt beim klaren Klingenklang hoch und flieht mit leeren Händen.",
+            "ko": "Windbewegtes Laub streift einmal eine Glocke zum Fehlalarm und lässt Schlafende kurz blinzeln."
+          },
+          {
+            "t": "Äußere Zugänge vorab abgehen und doppelte Fallenzettel auslegen, um jedes Annähern früh zu sperren",
+            "stat": "tac",
+            "ok": "Doppelter Außenschutz hält jede Störung fern und schenkt allen im Ring ungestörten, tiefen Schlaf.",
+            "ko": "Weite Außenrunde durchnässt das Gewand mit Tau und mündet in stille Feuerwache neben der Glut."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm23",
+      "m": "scene",
+      "title": "Großspurigem Streithahn elegant nur den Gürtel kappen: {a}",
+      "ladder": [
+        "Betrunken mit Fäusten prahlender Marktschläger",
+        "Den Ringplatz störender örtlicher Kraftprotz",
+        "Passanten mit Holzschwert schreckender Grobian",
+        "Übungshallenschilder zerschlagender Wanderkämpfer",
+        "Händler drangsalierender prahlerischer Söldnerführer",
+        "Den Kreisprüfungsplatz aufmischender stolzer Adelskrieger",
+        "Bestochener parteiischer Kampflehrer des Bezirksamts",
+        "Bürger verachtender säbelrasselnder Grenzoffizier",
+        "Sich als Unbesiegbaren rühmender Leibwächterchef",
+        "Heimische Kampfkunst schmähender fremder Gesandtschaftsoffizier"
+      ],
+      "scene": {
+        "setup": "{a} — Vor aller Augen prahlt das Gegenüber mit Gewalt und sucht hochmütig Streit. Bleibt das Schwert in der Scheide und kappt ein mit Kraft geschnipptes Bambusblatt allein den Hosenbund, ist jeder Hochmut unblutig gebrochen.",
+        "opts": [
+          {
+            "t": "Ein grünes Bambusblatt mit dem Finger schnippen und ohne Hautkontakt messerscharf den Gürtelknoten trennen",
+            "stat": "cra",
+            "ok": "Mit leisem Zischen reißt der Bund, der Prahler hält hastig die Hose fest und erntet schallendes Gelächter.",
+            "ko": "Hastiges Wegdrehen lässt zuerst nur den Ärmelzipfel fallen, ehe ein zweites Blatt den Gürtel kappt."
+          },
+          {
+            "t": "Den Bambusfaltfächer schwingen und mit lässigem Lächeln samt spitzem Scherz die Fassung des Gegners brechen",
+            "stat": "cha",
+            "ok": "Aus der Ruhe gebracht schlägt der Herausforderer mehrmals ins Leere, sinkt auf die Knie und gibt auf.",
+            "ko": "Vom Scherz gereizt stürmt das Gegenüber blindlings los und stolpert nach leichtem Seitenschritt zu Boden."
+          },
+          {
+            "t": "Den wütenden Ansturm im runden Kreisschritt weich ableiten, bis der Gegner über die eigenen Füße fällt",
+            "stat": "tac",
+            "ok": "Fäuste und Klinge schneiden nur Luft, ehe der Angreifer mit offenem Gürtel kläglich im Hof landet.",
+            "ko": "Zu knapper Schwung bringt ihn erst nur ins Taumeln, sodass ein sanfter Scheidenstoß nachhelfen muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm24",
+      "m": "scene",
+      "title": "Tobendes Tier mit Beruhigungsbann und Scheide besänftigen: {a}",
+      "ladder": [
+        "Losgerissener Zugochse vom Marktkarren",
+        "Durch gebrochenen Zaun gestürmtes Wildhunderudel",
+        "Von Pfeil gestreifte wütende Wildsau am Berghang",
+        "Vom Donner aufgeschrecktes durchgehendes Postpferd",
+        "Ausgehungert ins Dorf ziehendes Rothunderudel",
+        "Von Schlinge gestreifter brüllender Kragenbär",
+        "Kräutersammler bedrohender Felsenleopard",
+        "Auf Kälber lauernder Luchs vom Berg Baekdu",
+        "Den Bergpfad sperrender riesiger Braunbär",
+        "Den ganzen Kreis in Angst haltender Königstiger"
+      ],
+      "scene": {
+        "setup": "{a} — In plötzlicher Raserei tobt das Tier umher und treibt alle Umstehenden in panische Flucht. Ein beruhigender Duftbann vor den Augen samt sanftem Scheidendruck auf den Nackenpunkt stillt die Wut ohne jede Wunde.",
+        "opts": [
+          {
+            "t": "Einen Duft-Beruhigungszettel dicht vor der Schnauze entfachen und mit der Scheide den Nackenpunkt treffen",
+            "stat": "cra",
+            "ok": "Milder Kräuterduft und sanfte Kraft beruhigen das Keuchen, bis das Tier friedlich umkehrt.",
+            "ko": "Wildes Aufbäumen lässt den ersten Stoß verfehlen, doch weitere Bannzettel dämpfen rasch die Raserei."
+          },
+          {
+            "t": "Den Ansturm frontal mit einem Energieschild abfangen und den Weg zu den Fliehenden versperren",
+            "stat": "str",
+            "ok": "An der unbeweglichen Schwertscheide prallt jeder Satz ab, bis das Tier beeindruckt zurückweicht.",
+            "ko": "Der harte Aufprall schiebt zwei Schritte zurück, doch der gehaltene Platz bewahrt alle vor Schaden."
+          },
+          {
+            "t": "Tiefe, friedvolle Klangwellen auf innerer Kraft aussenden, um das verschreckte Wesen zu besänftigen",
+            "stat": "spe",
+            "ok": "Wie ferner Tempelglockenklang löst der Ruf die Scheu, und lautlos verschwindet das Tier im Bergwald.",
+            "ko": "Schrille Schreie ringsum stören die Klangwelle, sodass erst die Menge zurücktreten muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sm25",
+      "m": "scene",
+      "title": "Mit Wolkenschritt und Flugschwert neuen Lebensmut wecken: {a}",
+      "ladder": [
+        "Unter Dürresorgen seufzender Dorfbrunnenplatz",
+        "Unter Steuerdruck bedrückter Fischerkai",
+        "Vom Missernteschatten getrübter Fünftagemarkt",
+        "Weiter Fährplatz voll erschöpfter Fronarbeiter",
+        "Unter Beamtenwillkür verstummte Amtskreuzung",
+        "Von Kriegsgerüchten aufgewühlte Marktgasse unterm Burgberg",
+        "Hungerspeisung erwartender Platz vor dem Provinzamt",
+        "Über unrechte Urteile klagender Platz vorm Passtor",
+        "Durch Machthaberzüge blockierte Glockenturmstraße",
+        "Dicht gedrängte Ministerienstraße vor dem Palasttor"
+      ],
+      "scene": {
+        "setup": "{a} — Schwere Sorgen drücken die Schultern der Menschen nieder, und jedes Lachen ist verstummt. Ein Sprung wie auf Wolken samt fünffarbigen Bannzetteln und schwebendem Schwerttanz soll bedrückte Herzen befreien und neuen Mut entfachen.",
+        "opts": [
+          {
+            "t": "Mit wehendem Gewand emporsteigen und mit Flugschwert-Reigen sowie Blütenregen-Bann alle Herzen gewinnen",
+            "stat": "cha",
+            "ok": "Schwebender Stahl und bunte Papierblüten am Himmel wecken donnernden Jubel und neue Lebenskraft.",
+            "ko": "Kräftiger Wind treibt die Blüten schräg, doch herzhaftes Lachen und ein Luftsalto ernten reichen Beifall."
+          },
+          {
+            "t": "Fünffarbige Bannzettel und Flugschwertbahnen haargenau verweben, um Segenszeichen an den Himmel zu schreiben",
+            "stat": "cra",
+            "ok": "Klar am Himmel leuchtende Friedenszeichen entlocken Jung und Alt Staunen und hoffnungsvolle Wünsche.",
+            "ko": "Beim letzten Strich verglüht ein Zettel früh, doch ein heller Klingenbogen vollendet sauber das Zeichen."
+          },
+          {
+            "t": "Zum Abschluss der Flugschwertschau kräftige Trostworte sprechen und Unrecht offen beim Namen nennen",
+            "stat": "spe",
+            "ok": "Befreiende Worte lösen angestauten Kummer, rühren viele zu Tränen und ernten stürmischen Applaus.",
+            "ko": "Zusehende Amtsdiener rücken argwöhnisch näher, was zu knappem Schlussgruß und elegantem Wolkensprung führt."
+          }
+        ]
+      }
+    }
+  ]
+}

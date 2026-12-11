@@ -1,0 +1,1018 @@
+{
+  "job": "shop",
+  "name": "Lojista",
+  "chapters": [
+    "Ajudante de Tendinha de Beco",
+    "Feirante de Esteira na Rua",
+    "Dono de Armarinho da Vila",
+    "Mercador de Grãos da Feira",
+    "Comerciante de Tecidos da Avenida",
+    "Mestre Papeleiro Intramuros",
+    "Mercador Licenciado da Avenida Real",
+    "Mestre da Casa de Sedas das Guildas",
+    "Grão-Mestre do Mercado da Capital",
+    "Magnata Atacadista das Oito Províncias"
+  ],
+  "templates": [
+    {
+      "id": "sh01",
+      "m": "scene",
+      "title": "Abrir a loja cedo e arrumar o balcão: {a}",
+      "ladder": [
+        "sandálias de palha e esteiras de junco",
+        "tigelas de porcelana e colheres de latão",
+        "carretéis coloridos e dedais bordados",
+        "arroz novo brilhante e feijão-azuqui vermelho",
+        "algodão macio e cânhamo fino de Andong",
+        "rami de Hansan e seda pura de Namyang",
+        "papel branco de amoreira e folhas florais tingidas",
+        "pincéis de pelo fino e barra de tinta de Haeju",
+        "seda carmesim e tecidos nupciais com folha de ouro",
+        "porcelana branca real e rolos de seda do ocidente"
+      ],
+      "scene": {
+        "setup": "Ao soar o sino da alvorada, retiram-se os taipais de madeira para expor o destaque da banca — {a} — em fileiras bem alinhadas. Cores e alturas devem combinar com harmonia para fazer parar quem cruza a praça do mercado.",
+        "opts": [
+          {
+            "t": "Colocar as peças de cor mais viva na fileira da frente, onde bate o sol oblíquo da manhã",
+            "stat": "tac",
+            "ok": "A luz matinal sob o beiral realçou o brilho de cada peça e atraiu compradores logo na abertura.",
+            "ko": "Ao meio-dia o sol forte bateu direto nas peças, exigindo pressa para armar o toldo e recuar tudo."
+          },
+          {
+            "t": "Limpar cada grão de poeira com pano seco e alinhar tudo rigorosamente por tamanho",
+            "stat": "cra",
+            "ok": "Impressionado com o asseio impecável, o mordomo de uma casa nobre elogiou o zelo e fez grande encomenda.",
+            "ko": "Tanta preocupação com o alinhamento fez perder a primeira leva apressada de fregueses matinais."
+          },
+          {
+            "t": "Deixar os itens de uso diário ao alcance da mão na borda externa e receber a todos com sorriso franco",
+            "stat": "cha",
+            "ok": "Tocando os produtos à vontade na soleira, os fregueses simpatizaram com a acolhida e abriram a bolsa.",
+            "ko": "Empilhar itens demais na beirada prendeu na barra da roupa de um passante e derrubou várias peças."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh02",
+      "m": "scene",
+      "title": "Garantir peso e medida justos para firmar confiança: {a}",
+      "ladder": [
+        "rasoura de madeira para medida de cevada",
+        "concha de meia medida para gergelim",
+        "caixa de madeira de medida cheia para sal marinho",
+        "balança de travessão para peixe seco",
+        "régua de bambu para pano de algodão",
+        "balança fina de estribo para ervas medicinais",
+        "vara de latão para medir largura de seda",
+        "balança de pratos para lingotes de prata",
+        "medida oficial selada pela magistratura para arroz fiscal",
+        "peso-padrão de bronze das Seis Grandes Guildas"
+      ],
+      "scene": {
+        "setup": "Mais valioso que o lucro imediato é o crédito conquistado, por isso o lojista empunha o instrumento à vista do freguês: {a}. Só cresce de geração em geração a casa que mantém medida e peso exatos sem truques.",
+        "opts": [
+          {
+            "t": "Mostrar o equilíbrio exato na altura dos olhos do comprador e acrescentar um punhado extra de cortesia",
+            "stat": "cha",
+            "ok": "Peso honesto somado à sobra generosa espalhou fama de loja bondosa por todo o quarteirão.",
+            "ko": "Dar sobra farta a cada comprador deixou a margem de ganho bem apertada no fechamento das contas."
+          },
+          {
+            "t": "Conferir e calibrar toda manhã com o padrão oficial da repartição contra umidade ou desgaste",
+            "stat": "cra",
+            "ok": "Um fiscal do mercado apareceu de surpresa, não achou erro algum e concedeu menção de honra.",
+            "ko": "A madeira ressecou e encolheu de leve sem aviso, obrigando a pesar tudo de novo para um cliente exigente."
+          },
+          {
+            "t": "Explicar com calma que o peso exato compensa mais que o preço baixo de bancas vizinhas que furtam na medida",
+            "stat": "biz",
+            "ok": "Quem conferiu o peso em casa comprovou a verdade e passou a comprar somente em nossa loja.",
+            "ko": "A comparação soou como maledicência contra o vizinho e fez um freguês cauteloso recuar calado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh03",
+      "m": "scene",
+      "title": "Abastecer o armazém antes da grande festa sazonal: {a}",
+      "ladder": [
+        "nozes firmes para o festival da primeira lua cheia",
+        "feixes de íris cheirosa para lavar cabelos no Dano",
+        "farinha de trigo fina para oferendas de verão",
+        "fermento de vinho de arroz para festejo dos lavradores",
+        "jujubas novas e castanhas para a mesa de outono",
+        "feijão-azuqui vermelho novo para o mingau do solstício",
+        "polvo seco selecionado para presentes de fim de ciclo",
+        "seda listrada colorida para trajes festivos de Ano-Novo",
+        "maços de papel grosso para provas dos exames reais",
+        "rolos de seda azul e vermelha para bodas da corte"
+      ],
+      "scene": {
+        "setup": "Com a grande celebração batendo à porta, logo faltará nas bancas o artigo mais disputado pela população: {a}. Soltar capital cedo para garantir estoque farto antes da alta dos preços é o segredo para liderar as vendas.",
+        "opts": [
+          {
+            "t": "Conferir os livros de vendas anteriores para calcular a demanda exata e o preço justo de compra",
+            "stat": "biz",
+            "ok": "Na véspera da festa vendeu-se até o último fardo, esvaziando o depósito e enchendo a arca de moedas.",
+            "ko": "Subestimar a quebra da safra fez o estoque acabar cedo demais, antes do pico da procura."
+          },
+          {
+            "t": "Despachar mensageiro a cavalo antes das lojas rivais para arrematar a melhor remessa direto na origem",
+            "stat": "spe",
+            "ok": "Enquanto as bancas concorrentes voltavam de mãos vazias, nossa loja lotou com artigos de primeira linha.",
+            "ko": "Comprar com tanta antecedência exigiu gasto extra com vigias de armazém até abrir a temporada."
+          },
+          {
+            "t": "Liberar lotes regulares a cada manhã do pico festivo para evitar queda brusca na cotação",
+            "stat": "tac",
+            "ok": "Até quem chegou por último encontrou mercadoria a preço justo, rendendo ótimo lucro e boa fama.",
+            "ko": "Segurar remessas no depósito gerou boato de açambarcamento e discussão com fregueses impacientes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh04",
+      "m": "scene",
+      "title": "Fechar à luz do candeeiro as contas de fiado: {a}",
+      "ladder": [
+        "conta atrasada de lenha da casa de sopas do beco",
+        "saldo pendente de linhas da oficina de costura vizinha",
+        "caderno mensal de pincéis e tinta do mestre-escola",
+        "conta de sacas de carvão da tenda do ferreiro",
+        "rol de peixe seco da cozinheira do casarão de telha",
+        "débito de soja e forragem da estrebaria do posto real",
+        "registro de artigos rituais da academia confuciana",
+        "restante devido pela seda nupcial da família do escrivão",
+        "balanço sazonal de entregas da quinta de um grão-senhor",
+        "livro-mestre de fornecimento oficial da guilda do papel"
+      ],
+      "scene": {
+        "setup": "Na noite de encerramento das contas, levanta-se o pavio da lamparina para conferir no ábaco cada lançamento: {a}. Cobrar valores devidos e corrigir diferenças mantém o capital livre para repor mercadorias.",
+        "opts": [
+          {
+            "t": "Cruzar comprovantes e contas do ábaco três vezes seguidas sem deixar escapar uma única moeda",
+            "stat": "int",
+            "ok": "Descobrir um lançamento trocado pelo ajudante salvou a casa de um prejuízo injusto de boas moedas.",
+            "ko": "Mergulhar nos números até o cantar do galo deixou o lojista cabeceando de sono atrás do balcão cedo."
+          },
+          {
+            "t": "Conceder folga no vencimento a parceiros apertados e aceitar parte da quitação em mercadoria útil",
+            "stat": "biz",
+            "ok": "Aliviado pelo fôlego, o comerciante parceiro prometeu entregar toda a encomenda seguinte à nossa loja.",
+            "ko": "Receber pagamento em produtos exigiu trabalho extra na praça da feira para convertê-los em moeda viva."
+          },
+          {
+            "t": "Enviar carta manuscrita cortês em vez de mandar recado por caixeiro às famílias nobres ciosas da honra",
+            "stat": "cha",
+            "ok": "Agradado pela delicadeza do cumprimento, o mordomo mandou logo cedo uma carga inteira de moedas.",
+            "ko": "Escrever de modo sutil demais fez parecer que não havia pressa e atrasou a chegada do pagamento."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh05",
+      "m": "scene",
+      "title": "Vencer o pregão dos ambulantes com qualidade superior: {a}",
+      "ladder": [
+        "óleo límpido de perila para candeeiros",
+        "arroz aromático e graúdo das várzeas de Icheon",
+        "colheres firmes de madeira de bétula para arroz",
+        "algodão de trama fechada que não desfia",
+        "rami cru alvejado em lixívia de cinzas",
+        "papel branco de caligrafia que não borra a tinta",
+        "tecido tingido em anil firme que não desbota",
+        "lula seca de Yeongdeok curada sem cheiro forte",
+        "seda pura que conserva o viço após lavagens",
+        "pedra de tinta roxa de Haeju com selo de garantia"
+      ],
+      "scene": {
+        "setup": "Vendedores de passagem empilham quinquilharias baratas na calçada aos gritos e deixam a fachada da loja fixa às moscas. Exibir o valor real do nosso carro-chefe — {a} — trará de volta a clientela de bom olho.",
+        "opts": [
+          {
+            "t": "Pôr lado a lado uma amostra barata de rua e nosso artigo fino para mostrar a diferença num relance",
+            "stat": "tac",
+            "ok": "Sentindo a textura nas mãos, os compradores viram que o barato sai caro e escolheram nossa peça.",
+            "ko": "Irritado com a comparação, o ambulante veio tirar satisfação bem na porta e causou alvoroço."
+          },
+          {
+            "t": "Entregar uma tabuleta carimbada pela loja garantindo troca imediata se surgir qualquer defeito",
+            "stat": "biz",
+            "ok": "A segurança de comprar numa casa firme, diferente de ambulantes fugazes, fez as vendas dispararem.",
+            "ko": "Talhar e carimbar as tabuletas de garantia consumiu material extra e reduziu um pouco a margem unitária."
+          },
+          {
+            "t": "Servir chá quente na sala interna e perguntar pela família para criar um recanto acolhedor aos fiéis",
+            "stat": "cha",
+            "ok": "Preferindo o salão tranquilo de madeira à rua barulhenta, senhoras abastadas compraram fardos inteiros.",
+            "ko": "Alguns curiosos tomaram o chá de cortesia, bateram papo animado e saíram sem levar nada."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh06",
+      "m": "scene",
+      "title": "Ensinar boas maneiras de balcão ao jovem aprendiz perante: {a}",
+      "ladder": [
+        "dona de casa da vizinhança cruzando a soleira",
+        "pequeno servo cumprindo recado apressado",
+        "viajante idoso de ouvido duro",
+        "andarilho entrando ensopado pela chuva",
+        "mascate provinciano vergado sob carga pesada",
+        "jovem letrado exigente da escola local",
+        "ecônoma de mansão nobre escolhendo enxoval",
+        "mercador estrangeiro do entreposto com intérprete",
+        "inspetor disfarçado da repartição do mercado",
+        "eunuco do palácio conferindo remessas da corte"
+      ],
+      "scene": {
+        "setup": "Recém-chegado e ainda desajeitado, o caixeiro novato perde a compostura no balcão diante de um freguês: {a}. Como o atendente é o espelho do próprio dono, cumpre orientar sua postura com firmeza e calma.",
+        "opts": [
+          {
+            "t": "Demonstrar como juntar as mãos e curvar-se com respeito sem julgar a veste do comprador",
+            "stat": "cha",
+            "ok": "Ver o rapaz tratar com deferência até o recado de uma criança rendeu elogios dos mais velhos do bairro.",
+            "ko": "Nervoso demais ao curvar-se, o garoto bateu a testa na quina do balcão e arrancou risadas gerais."
+          },
+          {
+            "t": "Treinar localização das prateleiras e preços por qualidade em perguntas rápidas como cantiga rimada",
+            "stat": "int",
+            "ok": "Logo o rapaz afiado buscava qualquer artigo pedido sem hesitar nem errar o preço.",
+            "ko": "Com tantas categorias na cabeça, no começo ele trocou preços de primeira e segunda linha."
+          },
+          {
+            "t": "Fazê-lo repetir cem vezes nas pausas a contagem de cordões de moedas e a amarração de trouxas",
+            "stat": "cra",
+            "ok": "Com mãos ágeis, atendeu a multidão em dia de feira sem deixar ninguém esperando na fila.",
+            "ko": "Os cordões e panos de treino puíram tanto que foi preciso torcer barbante novo ao anoitecer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh07",
+      "m": "scene",
+      "title": "Proteger o depósito contra ratos e traças para salvar: {a}",
+      "ladder": [
+        "sacas de juta cheias de cevada nova",
+        "fieiras suspensas de lula seca",
+        "potes de barro com caquis secos e jujubas",
+        "arcas empilhadas de papel branco de amoreira",
+        "blocos de soja fermentada e sacos de grãos",
+        "rolos de rami cru guardados nas prateleiras",
+        "baús de paulownia com sedas multicores",
+        "caixas delicadas de cola animal e barras de tinta",
+        "tecido carmesim nupcial bordado a fio de ouro",
+        "fardo fechado de ginseng seco de primeira qualidade"
+      ],
+      "scene": {
+        "setup": "Do fundo escuro da despensa traseira subiram ruídos furtivos e cheiro úmido de terra fresca. Se marcas de dentes ou bolor estragarem a reserva guardada — {a} — todo o esforço da estação vira pó.",
+        "opts": [
+          {
+            "t": "Armar estrados ripados longe do chão e vedar cada fresta da parede com cacos de telha e argamassa de cal",
+            "stat": "cra",
+            "ok": "Sem sobrar brecha nem para agulha e com ar circulando livre, o estoque atravessou as chuvas intacto.",
+            "ko": "Guardar os fardos antes da cal secar manchou de pó branco os panos da camada de baixo."
+          },
+          {
+            "t": "Pendurar saquinhos de pimenta-do-mato, artemísia seca e hortelã nas estantes e criar um gato malhado ágil",
+            "stat": "int",
+            "ok": "O aroma forte espantou os insetos e o gato ligeiro pôs fim aos ratos noturnos de uma vez.",
+            "ko": "O cheiro intenso de artemísia ameaçou impregnar as peças e obrigou a escancarar todas as frestas."
+          },
+          {
+            "t": "Carregar os baús pesados para o pátio ensolarado junto com os ajudantes em manhãs de céu limpo",
+            "stat": "str",
+            "ok": "Braços fortes levaram dezenas de arcas ao sol e varreram todo vestígio de mofo e umidade.",
+            "ko": "Erguer caixas pesadas em sequência deixou as costas doloridas e pediu um banco atrás do balcão."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh08",
+      "m": "scene",
+      "title": "Resolver reclamação de devolução e conquistar cliente fiel: {a}",
+      "ladder": [
+        "tigela de porcelana dita lascada na borda",
+        "meia peça de algodão acusada de ter furo",
+        "maço de alga marinha seca tachado de murcho",
+        "par de meias acolchoadas reclamado como curto",
+        "papel de encadernação acusado de espalhar tinta",
+        "pano rosa-claro de saia dito desbotado",
+        "bolsa de seda para moedas com costura aberta",
+        "caixa de incenso de sândalo dita sem perfume",
+        "tampa de pedra de tinta em jade com risco fino",
+        "barra cerimonial com folha de ouro descolada"
+      ],
+      "scene": {
+        "setup": "Trazendo de volta uma compra recente, um freguês exaltado exige reembolso no meio do balcão: {a}. Com curiosos cercando a porta, reagir mal mancha o nome da casa, mas ceder cegamente atrai aproveitadores.",
+        "opts": [
+          {
+            "t": "Convidar para um chá quente na sala lateral e examinar com calma o selo de saída e a origem da avaria",
+            "stat": "int",
+            "ok": "Ao mostrar com cortesia que a marca veio da batida caseira da roupa, o cliente corou e pagou só o reparo.",
+            "ko": "Apontar a culpa com clareza excessiva deixou o comprador tão sem graça que nunca mais voltou."
+          },
+          {
+            "t": "Pedir desculpas pelo transtorno com sorriso franco antes de discutir culpa e trocar por peça nova na hora",
+            "stat": "cha",
+            "ok": "Comovido pela largueza do gesto, o comprador desfez a zanga e levou mais dois pacotes extras.",
+            "ko": "Ouvindo a fama de troca fácil, um esperto apareceu logo depois tentando trocar artigo velho e gasto."
+          },
+          {
+            "t": "Propor troca por artigo de categoria superior mediante pequeno acréscimo em vez de devolver moedas",
+            "stat": "biz",
+            "ok": "Preservar o brio do freguês enquanto aumentava a venda deixou ambos os lados plenamente satisfeitos.",
+            "ko": "Avesso a gastar mais uma moeda sequer, o comprador econômico insistiu até levar peça do mesmo nível."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh09",
+      "m": "scene",
+      "title": "Cumprir sem falha contrato de tributo oficial: {a}",
+      "ladder": [
+        "papel de janela para reforma da sede distrital",
+        "tiras de carne seca para ritos da academia local",
+        "papel grosso de registro para o arquivo provincial",
+        "algodão azul resistente para fardas da guarnição real",
+        "castanhas amarelas e pinhões para banquetes da corte",
+        "papel fino acetinado para exames da Academia Real",
+        "esteiras florais de junco para recepção de embaixadores",
+        "túnicas de seda vermelha para músicos do instituto real",
+        "rolos de seda branca para alfaiataria do guarda-roupa real",
+        "peças de seda suprema para o tesouro interno do palácio"
+      ],
+      "scene": {
+        "setup": "Aprovada na rigorosa seleção de fornecedores oficiais, a loja firmou compromisso de entregar no prazo a remessa exigida: {a}. Errar uma polegada ou atrasar custa castigo severo, mas cumprir tudo rende farta paga em arroz fiscal.",
+        "opts": [
+          {
+            "t": "Usar régua e balança idênticas ao padrão oficial e revisar peça por peça com os ajudantes antes de lacrar",
+            "stat": "cra",
+            "ok": "Sem achar um único defeito na vistoria, o escrivão do fisco carimbou aprovação de grau máximo.",
+            "ko": "Um nó do barbante diferia do protocolo oficial e obrigou a refazer todas as amarras diante do portão."
+          },
+          {
+            "t": "Dividir a carga em dois comboios adiantados para prevenir atrasos por temporal ou eixo quebrado",
+            "stat": "tac",
+            "ok": "Um aguaceiro repentino atrasou rivais, mas nossa entrega chegou seca e pontual, ganhando confiança exclusiva.",
+            "ko": "Chegar cedo demais obrigou a alugar o pátio de uma estalagem para vigiar as caixas até abrir o depósito."
+          },
+          {
+            "t": "Alinhar o pagamento na origem com a data de liquidação do arroz fiscal para reduzir juros de giro",
+            "stat": "biz",
+            "ok": "Vender o arroz recebido na alta dos grãos rendeu ganho ainda maior que a própria margem da entrega.",
+            "ko": "Um atraso no repasse oficial forçou empréstimo curto que comeu pequena fatia do lucro."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh10",
+      "m": "scene",
+      "title": "Pendurar sob o beiral insígnia visível de longe: {a}",
+      "ladder": [
+        "peneira trançada de palha anunciando loja de grãos",
+        "pequeno moinho de gergelim marcando prensa de óleo",
+        "corvina esculpida em madeira para banca de peixe seco",
+        "sandália gigante de palha na porta da sapataria",
+        "borlas de papel de cinco cores na ponta da papelaria",
+        "grande pincel de bambu na coluna da loja de escrita",
+        "faixas de pano azul e vermelho sob o toldo de tecidos",
+        "cabaça vermelha no batente da botica de ervas",
+        "gongo redondo reluzente na fachada de utensílios de latão",
+        "placa de zelkova com letras douradas nas Seis Guildas"
+      ],
+      "scene": {
+        "setup": "Numa rua interminável de telhados idênticos, erguer um marco próprio — {a} — permite que até visitantes de primeira viagem achem nossa porta na hora. Mesmo quem não lê letras reconhece o sinal lá do cruzamento.",
+        "opts": [
+          {
+            "t": "Aplicar três mãos de óleo de perila e laca contra chuva e prender tudo num forte gancho de ferro",
+            "stat": "cra",
+            "ok": "Reluzindo ainda mais vivo ao sol depois da chuva, o sinal atraiu todos os olhares desde a entrada do beco.",
+            "ko": "Pendurar a peça antes da laca secar por completo fez pólen trazido pelo vento grudar na superfície."
+          },
+          {
+            "t": "Calcular a altura do olhar e o ângulo da multidão que entra pelo portão da muralha ao fixar o suporte",
+            "stat": "tac",
+            "ok": "Livre dos toldos vizinhos e visível a cem passos, o emblema trouxe notável aumento de viajantes.",
+            "ko": "Fixar o suporte baixo demais quase raspou em carros de boi carregados e exigiu erguê-lo de novo."
+          },
+          {
+            "t": "Contratar calígrafo famoso e mestre carpinteiro e distribuir bolinhos de arroz pela rua na estreia",
+            "stat": "cha",
+            "ok": "A beleza da placa nova somada à fartura dos bolinhos tornou nossa loja o assunto de toda a feira.",
+            "ko": "Juntou-se multidão enorme na porta, embora muita gente só tenha pegado o bolinho e olhado a vitrine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh11",
+      "m": "scene",
+      "title": "Vistoriar equipamento contra incêndio nas galerias do mercado: {a}",
+      "ladder": [
+        "tampa grossa de ferro fundido sobre o braseiro do quintal",
+        "grande talha de barro cheia de água da chuva no canto",
+        "sacos de juta cheios de areia seca sob o beiral",
+        "vassouras compridas de bambu para abafar fagulhas",
+        "parede espessa de barro amarelo junto aos tonéis de óleo",
+        "muro divisório de pedra com o casarão vizinho",
+        "ganchos pesados de ferro para ronda noturna contra fogo",
+        "balde e corda firme do poço comunitário da quadra",
+        "porta de ferro e vedação de cal do depósito de sedas",
+        "cordão do sino de alarme ligando toda a galeria comercial"
+      ],
+      "scene": {
+        "setup": "Onde os beirais do mercado encostam uns nos outros, uma única lamparina virada reduz dezenas de lojas a cinzas. Antes que soprem os ventos secos de inverno, revisar com rigor cada defesa — {a} — corta o mal pela raiz.",
+        "opts": [
+          {
+            "t": "Criar lista noturna de conferência com os ajudantes antes de fechar para achar água congelada ou peças gastas",
+            "stat": "int",
+            "ok": "Quando fagulhas voaram da chaminé vizinha na calada, o equipamento pronto apagou tudo na hora.",
+            "ko": "Itens detalhados demais tentaram ajudantes cansados a marcar tudo no automático até serem flagrados."
+          },
+          {
+            "t": "Carregar pessoalmente potes de água e sacos de terra para abastecer cada passagem de acesso rápido",
+            "stat": "str",
+            "ok": "Vendo defesa tão sólida, investidores cautelosos ganharam confiança e confiaram novos lotes à casa.",
+            "ko": "Empilhar sacos demais no corredor fez compradores tropeçarem durante o movimento diurno."
+          },
+          {
+            "t": "Convencer os lojistas vizinhos dos dois lados a montar escala conjunta de vigília e salvamento",
+            "stat": "cha",
+            "ok": "Com toda a rua unida na prevenção, não subiu um único fio de fumaça suspeita na estação inteira.",
+            "ko": "Um vizinho preguiçoso fugiu do turno noturno e obrigou a cobrir uma ronda extra no lugar dele."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh12",
+      "m": "scene",
+      "title": "Reduzir custo de atacado negociando direto na origem: {a}",
+      "ladder": [
+        "louça cotidiana de porcelana dos fornos de Yeoju",
+        "esteiras florais de junco das fazendas de Ganghwa",
+        "algodão tingido em anil das tinturarias de Naju",
+        "cânhamo cru fino das aldeias tecelãs de Andong",
+        "fardos de papel branco novo dos campos de Wonju",
+        "alga nova e laminária seca das enseadas de Wando",
+        "baixela ritual laqueada das oficinas de Namwon",
+        "pentes finos e cestos de bambu de Damyang",
+        "gaze de seda ondulada dos teares de Jinju",
+        "brocado importado de primeira vindo direto da fronteira"
+      ],
+      "scene": {
+        "setup": "Passar por vários atravessadores e atacadistas encarece a compra e espreme o ganho da loja. Reunir-se direto com o mestre produtor para adquirir toda a produção — {a} — elimina comissões intermediárias.",
+        "opts": [
+          {
+            "t": "Garantir compras firmes na entressafra e adiantamento de três décimos para dar segurança ao artesão",
+            "stat": "biz",
+            "ok": "Livres de preocupação com vendas, os mestres forneceram o melhor lote dois décimos abaixo do mercado.",
+            "ko": "Imobilizar capital no sinal deixou pouca reserva quando surgiu outra oferta urgente de ocasião."
+          },
+          {
+            "t": "Demonstrar domínio sobre matéria-prima e etapas do ofício para valorizar o orgulho do mestre e criar confiança",
+            "stat": "int",
+            "ok": "Feliz por achar mercador que entende do ofício, o artesão abriu até peças raras de sua reserva pessoal.",
+            "ko": "Entrar fundo demais nos segredos da oficina soou como intromissão e fechou o semblante do mestre."
+          },
+          {
+            "t": "Entregar o frete à guilda tradicional de tropeiros para evitar atrito com os corretores da rota",
+            "stat": "tac",
+            "ok": "Dividir o ganho do transporte evitou conflitos na estrada e baixou o custo de compra com limpeza.",
+            "ko": "Pagar frete generoso aos tropeiros reduziu um pouco a economia total que se esperava alcançar."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh13",
+      "m": "scene",
+      "title": "Melhorar a frente enlameada da loja para atrair fregueses: {a}",
+      "ladder": [
+        "capacho grosso de palha trançada na soleira",
+        "canaleta de drenagem sob a ponta do beiral",
+        "fileira alinhada de lajes largas de granito",
+        "toldo trançado de junco contra o sol a pino",
+        "pátio varrido e borrifado contra poeira seca",
+        "banco largo de zelkova para apoiar fardos",
+        "passadeira de casca de arroz contra escorregão no gelo",
+        "marcos de pedra junto ao muro para atar montarias",
+        "pátio calçado de pedra para parada de palanquins",
+        "galeria coberta contínua na rua das Seis Guildas"
+      ],
+      "scene": {
+        "setup": "Quando chuva ou neve vira a rua num lamaçal, clientes de sapatos de seda evitam até chegar perto da porta. Aprontar antes da loja vizinha uma melhoria externa — {a} — abre caminho limpo e convidativo.",
+        "opts": [
+          {
+            "t": "Medir com precisão o caimento do solo e o escoamento para compactar um piso firme sem poças",
+            "stat": "cra",
+            "ok": "Mesmo logo após um aguaceiro ninguém sujou o calçado de barro, atraindo fregueses bem-vestidos.",
+            "ko": "Inclinar demais a valeta lateral desviou água para a frente do vizinho de baixo e exigiu desculpas."
+          },
+          {
+            "t": "Arregaçar as mangas na alvorada com os ajudantes para carregar pedras e madeira antes de abrir a feira",
+            "stat": "str",
+            "ok": "Ver a entrada renovada já na abertura matinal deixou os comerciantes de toda a rua admirados.",
+            "ko": "Gastar tanta força ao amanhecer deixou braços e pernas pesados no atendimento da tarde."
+          },
+          {
+            "t": "Deixar a frente ampla e aberta para passantes se abrigarem da chuva ou do sol forte com simpatia",
+            "stat": "cha",
+            "ok": "Viajantes gratos pelo abrigo contra a chuva acabaram levando pacotes de mercadoria antes de seguir.",
+            "ko": "Gente demais descansando à sombra encobriu o balcão e obrigou compradores apressados a pedir passagem."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh14",
+      "m": "scene",
+      "title": "Identificar moeda falsa e proteger a arca da loja: {a}",
+      "ladder": [
+        "moedas finas de cobre com borda áspera",
+        "moedas falsas pesadas de chumbo e som surdo",
+        "fieiras de moedas mal cunhadas de furo torto",
+        "moedas gastas barradas de argila para fingir peso",
+        "moedas de alto valor com banho metálico descascando",
+        "lingotes de prata ocos recheados de ferro",
+        "letras promissórias de fora com selo borrado",
+        "retalhos de prata abaixo do peso oficial",
+        "vales falsificados imitando carimbo da repartição",
+        "blocos de prata impura vindos de trato clandestino"
+      ],
+      "scene": {
+        "setup": "Boatos de moedas clandestinas circulando na praça deixam cada pagamento sob tensão. Aceitar por descuido no meio da correria dinheiro viciado — {a} — transforma lucro suado em perda imediata.",
+        "opts": [
+          {
+            "t": "Deixar a moeda tilintar sobre laje de pedra para julgar num instante a limpidez do som e o relevo das letras",
+            "stat": "int",
+            "ok": "Separar sete peças falsas escondidas num maço grande evitou um prejuízo amargo na hora.",
+            "ko": "Excesso de zelo rejeitou moedas antigas legítimas apenas gastas e gerou discussão no balcão."
+          },
+          {
+            "t": "Poupar o constrangimento do freguês sugerindo com polidez que outra banca possa tê-lo enganado no troco",
+            "stat": "cha",
+            "ok": "Grato por ter sua honra preservada, um fidalgo distraído virou freguês leal da casa.",
+            "ko": "Um trapaceiro de passagem confundiu a cortesia com fraqueza e tentou teimar aos gritos."
+          },
+          {
+            "t": "Estabelecer regra clara aceitando em grandes negócios apenas letras da guilda ou prata de peso aferido",
+            "stat": "biz",
+            "ok": "Cortar pela raiz o risco de falsificação e poupar contagem de moedas agilizou as grandes vendas.",
+            "ko": "Um fazendeiro rico trazendo apenas cordões de cobre acabou comprando na loja concorrente em frente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh15",
+      "m": "scene",
+      "title": "Embalar e atar com esmero conforme a ocasião do cliente: {a}",
+      "ladder": [
+        "tranças de palha acolchoadas para ovos não racharem",
+        "embrulho de folha de lótus isolando cheiro de peixe seco",
+        "pacote de papel oleado protegendo livros encadernados",
+        "caixa vermelha de papel artesanal guardando meias nupciais",
+        "pano azul de algodão para presente de letrado",
+        "alça firme de cipó trançado para carne de festa",
+        "estojo de paulownia ajustado para pincéis e tinta nobre",
+        "trouxa de seda bordada para dádivas de família fidalga",
+        "arca de madeira lacrada com cera para envio distante",
+        "cofre de seda vermelhão com nó duplo para tributo real"
+      ],
+      "scene": {
+        "setup": "Mesmo artigos de igual preço despertam alegria bem distinta conforme o acabamento com que deixam a loja. Indagar com tato a finalidade da compra permite entregar a encomenda impecável: {a}.",
+        "opts": [
+          {
+            "t": "Vincular cada canto sem ruga e dar nó floral que aguenta estrada longa mas desata com leveza",
+            "stat": "cra",
+            "ok": "Reconhecendo casa de prestígio só pelo primor do embrulho, a família presenteada mandou buscar mais.",
+            "ko": "Caprichar num laço intrincado demais deixou um comprador apressado batendo o pé de impaciência."
+          },
+          {
+            "t": "Dispensar custo de embalagem nas compras caseiras e elevar o requinte nas encomendas de presente",
+            "stat": "biz",
+            "ok": "Agradar tanto o povo econômico quanto os nobres zelosos da etiqueta elevou a receita sem desperdício.",
+            "ko": "Julgar pela roupa simples e sugerir pacote comum para um presente fidalgo exigiu troca rápida por seda."
+          },
+          {
+            "t": "Incluir na dobra interna um bilhete curto de bons votos e uma folha perfumada de íris",
+            "stat": "cha",
+            "ok": "Ao abrir o pacote em casa e sentir o aroma suave, os clientes encantados tornaram-se assíduos.",
+            "ko": "Um comprador sensível a perfumes torceu o nariz, ensinando a perguntar sempre antes de pôr a folha."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh16",
+      "m": "scene",
+      "title": "Mediar encargos públicos e regras na assembleia da guilda: {a}",
+      "ladder": [
+        "rateio da varrição do beco e soldo do vigia noturno",
+        "isenção de taxa para idosos de pequenas esteiras",
+        "escala de trabalhadores para reparo da avenida real",
+        "cota dos toldos de recepção à comitiva estrangeira",
+        "pacto proibindo guerra predatória de descontos",
+        "avaliação de ingresso de loja vizinha recém-aberta",
+        "doação conjunta de arroz de socorro aos pobres",
+        "limites da fiscalização de ambulantes e convivência justa",
+        "escala de suprimentos para o cerimonial funerário real",
+        "sucessão do grão-mestre das Seis Guildas e auditoria do cofre"
+      ],
+      "scene": {
+        "setup": "Na reunião ordinária da irmandade mercantil que reparte tributos e serviços oficiais, entra em debate a pauta: {a}. Se casas grandes e tendas miúdas puxarem a brasa só para si, a ordem de todo o mercado estremece.",
+        "opts": [
+          {
+            "t": "Apresentar tabela justa de rateio proporcional à largura da loja e ao faturamento recente",
+            "stat": "biz",
+            "ok": "As grandes casas ganharam honra e as pequenas ganharam fôlego, aprovando a proposta por unanimidade.",
+            "ko": "Dois donos manhosos tentaram declarar vendas menores e provocaram discussão acalorada sobre os livros."
+          },
+          {
+            "t": "Oferecer nossa loja primeiro para assumir uma cota extra de encargo duro e inspirar concessões",
+            "stat": "cha",
+            "ok": "Envergonhados diante do exemplo generoso, os demais mestres abriram a bolsa e encerraram tudo em paz.",
+            "ko": "Nosso prestígio subiu alto na guilda, embora as despesas operacionais da loja tenham pesado mais."
+          },
+          {
+            "t": "Invocar estatutos da repartição do mercado e registros antigos para negociar antes a redução da exigência oficial",
+            "stat": "int",
+            "ok": "Diante de argumentos legais sólidos, a magistratura reduziu a cota e aliviou todas as lojas da rua.",
+            "ko": "Vasculhar documentos antigos madrugada adentro obrigou a deixar o balcão por conta do caixeiro-chefe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh17",
+      "m": "scene",
+      "title": "Reaproveitar estoque encalhado com engenho para recuperar capital: {a}",
+      "ladder": [
+        "retalhos de algodão com bordas desfiadas",
+        "leques de bambu sobrados após o calor",
+        "pequenos pratinhos de latão levemente amassados",
+        "cadernos de papel colorido com tom esmaecido",
+        "sapatos de couro masculinos sem par completo",
+        "pedaços quebrados de alga laminária seca",
+        "rolos de seda com estampa fora de moda",
+        "pratos avulsos de madeira ritual sem jogo inteiro",
+        "cortes de bolsas de seda com cordão solto",
+        "sobras recortadas de esteiras florais de junco"
+      ],
+      "scene": {
+        "setup": "Num canto das prateleiras do fundo acumula-se mercadoria parada — {a} — ocupando espaço vital para novidades da estação. Jogar fora dá pena, mas liquidar a preço vil rebaixa o conceito da loja.",
+        "opts": [
+          {
+            "t": "Chamar costureiras hábeis e artesãos para transformar sobras em miudezas úteis ou pacotes para caldo",
+            "stat": "cra",
+            "ok": "Retalhos viraram dedais, panos de retalhos e kits culinários que esgotaram num piscar de olhos.",
+            "ko": "A mão de obra do conserto custou mais que o previsto e mal cobriu o custo, valendo só pelo espaço livre."
+          },
+          {
+            "t": "Oferecer as peças como brinde caprichado aos grandes clientes que levam artigos nobres de alta margem",
+            "stat": "biz",
+            "ok": "A simpatia do brinde dobrou a saída das peças principais e limpou o estoque antigo sem deixar rastro.",
+            "ko": "Caçadores de pechincha insistiram em comprar só os brindes avulsos e deram trabalho para convencer."
+          },
+          {
+            "t": "Repassar o lote inteiro a preço de custo aos mascates que percorrem feiras rurais do interior",
+            "stat": "tac",
+            "ok": "O que saíra de moda na capital fez sucesso nas vilas rurais e devolveu bom capital à vista.",
+            "ko": "Ceder o lote fiado aos mascates adiou a entrada efetiva das moedas até a volta da rota."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh18",
+      "m": "scene",
+      "title": "Comprovar origem e trama diante de mordomo exigente: {a}",
+      "ladder": [
+        "rami finíssimo de Hansan com trama ondulada",
+        "papel encorpado de Jeonju de fibra longa de amoreira",
+        "tinta de fuligem de pinho perfumada de Haeju",
+        "ginseng seco rubro e viçoso de Geumsan",
+        "pente fino de bambu de inverno de Damyang",
+        "pedra de tinta nuvem-branca de Nampo de veio fechado",
+        "chá verde silvestre torrado nove vezes no tacho",
+        "caixa de jade amarelo reluzente de Chuncheon",
+        "baixela de latão sob medida de Anseong de som cristalino",
+        "brocado supremo de nuvens vindo dos teares de Suzhou"
+      ],
+      "scene": {
+        "setup": "Acostumado às raridades de todas as províncias, o mordomo de uma casa ilustre senta-se ao balcão para pôr à prova nossa peça: {a}. Resposta vaga traz vexame, mas conhecimento profundo conquista o fornecimento de todo o clã.",
+        "opts": [
+          {
+            "t": "Erguer contra o sol e demonstrar ponto por ponto a densidade dos fios, o brilho regional e o aroma sutil",
+            "stat": "int",
+            "ok": "Admirado com perícia digna de mestre artesão, o mordomo fechou na hora contrato contínuo de provisão.",
+            "ko": "Alongar-se demais em termos técnicos entediou o mordomo e exigiu resumir depressa o essencial."
+          },
+          {
+            "t": "Colocar uma peça mediana ao lado para que a ponta dos dedos dele comprove a diferença inconfundível",
+            "stat": "tac",
+            "ok": "O toque falou mais que cem discursos: o mordomo assentiu e pagou o valor pedido sem regatear.",
+            "ko": "Como nossa linha mediana também era bem-feita, o mordomo econômico acabou levando a opção mais barata."
+          },
+          {
+            "t": "Apresentar certificado com o nome do mestre produtor da região e o histórico de fabricação da peça",
+            "stat": "biz",
+            "ok": "Elogiando a procedência transparente, ele encomendou mais dois conjuntos para presentes de seu senhor.",
+            "ko": "Ao ouvir o nome do artesão, o mordomo astuto quase cogitou mandar servo comprar direto na fonte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh19",
+      "m": "scene",
+      "title": "Reinvestir lucros da arca na ampliação da loja: {a}",
+      "ladder": [
+        "conserto das telhas gotejantes do beiral",
+        "janela basculante alta para clarear o balcão escuro",
+        "amplo salão de madeira para descanso dos clientes",
+        "armazém traseiro calçado de pedra contra umidade",
+        "claraboia e toldo claro para realçar cores da seda",
+        "portas duplas maciças de zelkova contra arrombadores",
+        "compra do terreno baldio vizinho para ampliação",
+        "bois e cavalos próprios dedicados ao frete da casa",
+        "depósito próprio junto ao cais de descarga fluvial",
+        "grande empório de esquina com sobrado de dois pisos"
+      ],
+      "scene": {
+        "setup": "As moedas poupadas com zelo encheram a arca, e vale mais aplicá-las numa obra sólida — {a} — do que deixá-las paradas. É preciso reger carpinteiros e madeiramento com tino sem secar o capital de giro.",
+        "opts": [
+          {
+            "t": "Calcular no ábaco o custo da obra frente ao ganho de clientela e estoque antes de liberar cada moeda",
+            "stat": "biz",
+            "ok": "O salto nas vendas após a reforma pagou rápido todo o gasto da construção e ainda deixou sobra.",
+            "ko": "Orçar no limite esbarrou na alta da madeira e obrigou a abrir um pouco o cofre de emergência."
+          },
+          {
+            "t": "Conferir medidas dos encaixes e veios da madeira lado a lado com o mestre carpinteiro",
+            "stat": "cra",
+            "ok": "Pilares e espigas encaixaram com perfeição milimétrica, erguendo prédio firme para atravessar gerações.",
+            "ko": "Supervisionar a obra coberto de serragem deixou o atendimento dos clientes fiéis só com os caixeiros."
+          },
+          {
+            "t": "Concentrar operários dia e noite num período calmo de baixa procura para fechar a porta o mínimo possível",
+            "stat": "tac",
+            "ok": "Reabrir de cara nova antes da grande temporada lotou o salão de fregueses curiosos.",
+            "ko": "Apressar o acabamento deixou cheiro forte de verniz e obrigou a manter janelas abertas na reabertura."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh20",
+      "m": "scene",
+      "title": "Reforçar trancas e vigília noturna contra ladrões: {a}",
+      "ladder": [
+        "pesada tranca de carvalho nos taipais de madeira",
+        "cerca fechada de espinheiros sobre o muro dos fundos",
+        "cadeado de ferro em forma de carpa na arca de moedas",
+        "grades densas de ferro forjado nas frestas de ventilação",
+        "quarto de plantão para revezamento noturno dos caixeiros",
+        "caminho de cascalho fino que estala sob passos no pátio",
+        "rota iluminada com ceia quente servida aos rondas",
+        "cofre pesado de ferro com fechadura de chave dupla",
+        "cordão de sinetas de alarme interligando cinco lojas",
+        "esquadrão armado particular contratado pela galeria"
+      ],
+      "scene": {
+        "setup": "Correu notícia de mercadorias finas e arcas cheias na loja, multiplicando vultos suspeitos rondando o muro à noite. Reforçar já a proteção — {a} — garante que nenhum gatuno ouse testar nossas portas.",
+        "opts": [
+          {
+            "t": "Lubrificar linguetas e trincos e instalar um gancho interno oculto que só abre por dentro",
+            "stat": "cra",
+            "ok": "Um ladrão tentou cutucar o cadeado com arame na calada, esbarrou na trava oculta e fugiu de mãos abanando.",
+            "ko": "O gancho secreto ficou justo demais e exigiu força até do próprio dono para abrir pela manhã."
+          },
+          {
+            "t": "Acender lanterna na porta no horário da patrulha policial e servir sopa quente aos guardas da ronda",
+            "stat": "cha",
+            "ok": "Gratos pela hospitalidade, os patrulheiros passaram três vezes diante da loja e afastaram qualquer sombra.",
+            "ko": "Conversar com os guardas durante a ceia tardia deixou as pálpebras pesadas no balcão à tarde."
+          },
+          {
+            "t": "Esconder o grosso da prata em potes secretos sob o assoalho e deixar só trocados de isca no cofre visível",
+            "stat": "tac",
+            "ok": "Com o capital principal a salvo de qualquer revés, os grandes negócios seguiram com plena tranquilidade.",
+            "ko": "Espalhar reservas em quatro esconderijos obrigou a levantar tábuas duas vezes diante de compra urgente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh21",
+      "m": "scene",
+      "title": "Repartir mantimentos na escassez e honrar o nome da loja: {a}",
+      "ladder": [
+        "quirera limpa de arroz recolhida no fundo das tulhas",
+        "torta nutritiva de gergelim saída da prensa de óleo",
+        "polpa morna de soja recém-tirada do tacho de tofu",
+        "mingau quente de folhas secas cozido na porta em manhã fria",
+        "sobras macias de algodão para agasalhar crianças pobres",
+        "aparas limpas de papel para meninos pobres da escola",
+        "retalhos de ervas medicinais para infusão de idosos enfermos",
+        "esteiras grossas de palha para cobrir casebres batidos de chuva",
+        "cevada de socorro emprestada sem juros na entressafra",
+        "cem sacas de arroz branco doadas ao posto oficial de auxílio"
+      ],
+      "scene": {
+        "setup": "Seca e geada deixaram famílias famintas rondando o beiral com olhar comprido para o balcão. Seguindo o preceito antigo de que riqueza estagnada apodrece, chegou o momento de partilhar com largueza: {a}.",
+        "opts": [
+          {
+            "t": "Entregar sacos discretamente na penumbra da alvorada ou do crepúsculo para poupar o brio de quem recebe",
+            "stat": "cha",
+            "ok": "Comovidos pelo respeito à sua dignidade, os moradores viraram escudo fiel ao redor da nossa casa.",
+            "ko": "Ajudar sem alarde fez a repartição local pensar de início que nossa loja não colaborara no socorro."
+          },
+          {
+            "t": "Confiar varrição do pátio e pequenos serviços de embrulho para pagar o grão como salário honrado",
+            "stat": "biz",
+            "ok": "Os vizinhos levaram comida de cabeça erguida e a loja ganhou braços extras na correria.",
+            "ko": "Inventar pequenas tarefas para todos tomou atenção dos caixeiros para ensinar cada serviço."
+          },
+          {
+            "t": "Convencer moradores ricos e outros mestres da rua a formar fundo comunitário de auxílio mútuo",
+            "stat": "tac",
+            "ok": "Reunindo dez vezes mais grãos do que uma casa sozinha, ninguém no bairro tombou de fome no frio.",
+            "ko": "Dobrar o lojista avarento da porta ao lado exigiu visitas repetidas e longa argumentação."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh22",
+      "m": "scene",
+      "title": "Barrar abuso de servos poderosos que exigem a preço vil: {a}",
+      "ladder": [
+        "grande corvina seca reservada para mesa ancestral",
+        "cinco esteiras florais de junco para pátio de banquete",
+        "cortinas de seda para adornar palanquim de dama nobre",
+        "incensário antigo de bronze destinado a salão de visitas",
+        "peles firmes de gato-do-mato para jornada de caça",
+        "dez potes de mel silvestre de rochedo para hóspedes",
+        "biombo bordado para bodas de clã influente",
+        "rami fino marcado por agente de casa palaciana",
+        "taças de vidro ocidental para festim de ministro",
+        "seda de padrão real cobiçada por lacaio de parente régio"
+      ],
+      "scene": {
+        "setup": "Escorados no nome de uma família poderosa, lacaios sentam-se no alpendre da loja, atiram trocados irrisórios e exigem levar à força a peça: {a}. Reagir no braço leva à prisão, mas ceder leva à ruína.",
+        "opts": [
+          {
+            "t": "Mostrar com cortesia a credencial oficial declarando que o lote já está lacrado como tributo do palácio",
+            "stat": "tac",
+            "ok": "Temendo mexer em remessa destinada à corte real, os valentões recuaram de mansinho.",
+            "ko": "Eles cismaram em conferir o registro e obrigaram a buscar certidão assinada na repartição fiscal."
+          },
+          {
+            "t": "Tocar o gongo da guilda para reunir dezenas de mercadores na porta e pressioná-los sob olhar público",
+            "stat": "cha",
+            "ok": "Ouvindo o murmúrio da multidão, os servos pagaram o preço cheio para não manchar a honra do amo.",
+            "ko": "O tumulto atraiu guardas da fiscalização do mercado e paralisou as vendas até a rua acalmar."
+          },
+          {
+            "t": "Enviar bilhete discreto a um letrado íntegro da casa daquele senhor denunciando o abuso dos criados",
+            "stat": "int",
+            "ok": "Furioso com a desonra, o fidalgo castigou os servos insolentes e mandou pagar o valor integral.",
+            "ko": "Até o bilhete chegar às mãos certas, foi preciso esconder as peças no fundo do depósito."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh23",
+      "m": "scene",
+      "title": "Separar encomenda pedida por carta e despachar pela tropa: {a}",
+      "ladder": [
+        "papel de cartilha para alunos de escola rural",
+        "óleo puro de perila para cozinha de mosteiro da serra",
+        "pincéis finos de pelo macio para letrado retirado",
+        "gaze firme para barrete oficial de escrivão distrital",
+        "seda macia de acolchoado para senhor do litoral",
+        "incenso de sândalo branco para ritos de academia",
+        "arcas nupciais azul e vermelha para solar do sul",
+        "coletes forrados de pele para oficiais de fronteira",
+        "pendentes da moda da capital para esposa de governador",
+        "conjunto completo de escrita para ministro no exílio"
+      ],
+      "scene": {
+        "setup": "De terras distantes chega por mensageiro uma letra de câmbio com carta encomendando na pura confiança: {a}. Quando o freguês compra sem ver de perto, a remessa enviada precisa ser ainda mais impecável que a do balcão.",
+        "opts": [
+          {
+            "t": "Escolher exemplares sem mácula e juntar relação carimbada pela casa atestando grau e quantidade",
+            "stat": "cra",
+            "ok": "Encantado com qualidade acima do esperado, o cliente do interior mandou pilha de pedidos dos parentes.",
+            "ko": "Revirar o armazém atrás da peça perfeita fez perder a saída da primeira caravana de cavalos."
+          },
+          {
+            "t": "Fazer embalagem tripla impermeável com casca de arroz e papel oleado contra chuva e solavancos de sela",
+            "stat": "int",
+            "ok": "Mesmo cruzando léguas debaixo de aguaceiro, o pacote chegou enxuto como recém-saído da vitrine.",
+            "ko": "O volume reforçado ficou tão grande que o tropeiro cobrou frete equivalente a dois fardos."
+          },
+          {
+            "t": "Firmar contrato exclusivo com chefe tropeiro veloz e confiável com cláusula de indenização por avaria",
+            "stat": "biz",
+            "ok": "Frete reduzido e entrega pontual abriram nova fonte lucrativa de vendas por carta pelas províncias.",
+            "ko": "Esperar juntar nossa carga a um comboio maior atrasou a partida e pediu carta extra de cortesia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh24",
+      "m": "scene",
+      "title": "Unir capital com sócios para inaugurar negócio e fixar cotas: {a}",
+      "ladder": [
+        "pequena banca de sal na passagem da balsa",
+        "filial de grãos operando junto ao portão da muralha",
+        "livraria na entrada do bairro dos letrados",
+        "atacado costeiro de secagem e venda de pescado",
+        "casa especializada em fios coloridos para enxoval",
+        "empório atacadista na rua da feira de ervas medicinais",
+        "loja exclusiva de latão aliada a mestres fundidores",
+        "entreposto de ginseng de Gaeseong ligado às casas de Songdo",
+        "grande armazém cerealista no mercado externo do Portão Sul",
+        "rede integrada de dez lojas licenciadas nas oito províncias"
+      ],
+      "scene": {
+        "setup": "Para conquistar praça grande demais para um bolso só, investidores e gestor unem forças para abrir novo ponto: {a}. Definir na largada regras cristalinas de partilha entre capital e suor preserva a amizade.",
+        "opts": [
+          {
+            "t": "Registrar em duas vias idênticas de contrato partido a cota do capital investido e a cota da gestão diária",
+            "stat": "biz",
+            "ok": "No balanço bastava abrir o livro para ver a parte exata de cada um, prosperando sem uma única briga.",
+            "ko": "Debater a cláusula de divisão de perdas em safra ruim fez o sócio hesitar e adiou a abertura."
+          },
+          {
+            "t": "Reunir todos os sócios na abertura de cada ciclo para expor sem reservas os livros e o depósito",
+            "stat": "cha",
+            "ok": "Tocadas pela transparência absoluta, as famílias investidoras dobraram o capital confiado à casa.",
+            "ko": "Um investidor leigo no comércio questionou cada gasto miúdo de barbante e chá, testando a paciência."
+          },
+          {
+            "t": "Separar com nitidez faixas de produto e limites de clientela para matriz e filial não disputarem o mesmo freguês",
+            "stat": "tac",
+            "ok": "Indicando compradores uma à outra como duas asas, ambas as lojas viram o faturamento subir junto.",
+            "ko": "Clientes moradores da divisa ficaram em dúvida sobre qual porta procurar e pediram placa orientadora."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sh25",
+      "m": "scene",
+      "title": "Transmitir ao sucessor o legado e a ética mercantil: {a}",
+      "ladder": [
+        "ábaco de bambu polido pelo uso e tinteiro antigo",
+        "livro encadernado em seda com os clientes históricos",
+        "balança-padrão de bronze da família sem margem de erro",
+        "pactos de fornecimento selados por mestres das oito províncias",
+        "placa de bétula entalhada com o lema Crédito Acima de Tudo",
+        "livro reservado de contas das grandes casas nobres",
+        "arca dourada de reserva para salvar a loja em crises",
+        "credencial oficial referendada pelos anciãos da guilda",
+        "chave antiga de ferro do portão principal da casa-mãe",
+        "placa caligrafada pelo rei honrando a primeira casa comercial"
+      ],
+      "scene": {
+        "setup": "Erguida desde os tempos de simples caixeiro através de tormentas e secas, a viga mestra da loja passa agora às mãos firmes de quem vai sucedê-lo. Entregar essa herança — {a} — leva junto uma filosofia de comércio mais preciosa que ouro.",
+        "opts": [
+          {
+            "t": "Ensinar a máxima dos grandes mercadores de conquistar pessoas antes de lucros, contando a história de cada freguês",
+            "stat": "cha",
+            "ok": "Gravando a lição com olhos marejados, a nova liderança elevou a casa a prestígio ainda mais respeitado.",
+            "ko": "As lembranças estenderam-se madrugada adentro até a jovem liderança lutar para conter o bocejo."
+          },
+          {
+            "t": "Resumir em três regras de ferro os segredos de caixa que salvaram a loja em fomes e crises monetárias",
+            "stat": "int",
+            "ok": "Quando sobreveio grave carestia mais tarde, seguir o manual herdado manteve a casa firme sem abalo.",
+            "ko": "Frisar cautela com tanto rigor deixou quem assumiu receoso de testar mercadorias novas no começo."
+          },
+          {
+            "t": "Recolher-se ao quarto dos fundos apenas observando e deixar que conduza sozinho todas as pechinchas e contas",
+            "stat": "tac",
+            "ok": "Afiando o tino na prática viva do balcão, o novo comando conquistou pleno respeito dos fornecedores.",
+            "ko": "Assistir calado a um pequeno prejuízo nas primeiras negociações fez suar frio atrás do biombo."
+          }
+        ]
+      }
+    }
+  ]
+}

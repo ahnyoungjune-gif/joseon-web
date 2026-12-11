@@ -1,0 +1,120 @@
+/* ==== kpop1207.js (12/07, 설계1; 감시 결정 26번): K-POP 공연 + 미래 춤 유머 이벤트 ====
+   ① K-POP 테크(문화 `cul_7_3` 「K-POP|한류」)를 익힌 뒤, 고을 장터 건물에 「공연」 행동이 생긴다. 리듬 미니게임(Minigame1207.sequence: 안무 순서 맞히기) 점수로
+      민심·명성·한류(G.p.hallyu1207)가 오른다. 하루 소비(day:1)·하루 1회 보상 상한 상수. 건너뛰기(null)면 능력치로 자동 점수.
+   ② 시간여행자 「미래 춤 가르치기」 유머 이벤트: 공연 때 일정 확률로 구경꾼 반응 대사(「저게 무슨 굿이오?」 류)가 뜬다. 18개 언어.
+   ③ 천하제일 춤 대회는 설계5 의 대회 틀이 부르도록 window.KPOP1207.contest(c) 를 열어 둔다(점수 0~1 을 Promise 로).
+   체험판 제외(window.DEMO.years<=2). 웹 2D 는 아이콘(이모지)로 먼저 — 그림이 필요하면 그림요청_1207.md 표.
+   game.js(또는 game_xx.js 묶음)·memo1123.js·minigame1207.js 뒤에 불러야 한다. 모든 숫자는 상수. */
+(function () {
+  'use strict';
+  const isDemo = () => !!(window.DEMO && window.DEMO.years <= 2);
+  if (isDemo()) return;
+  const MG = () => window.Minigame1207;
+  // ---------- 상수 ----------
+  const TECH_ID = 'cul_7_3';               // 문화 · K-POP|한류 (techs.js: cul_8_0 한류·문화침투가 이 다음)
+  const SEQ_SECONDS = 20, STEPS_MIN = 4, STEPS_MAX = 7;   // 안무 순서 길이(숙련도로 늘어남)·제한 시간
+  const COOLDOWN_DAYS = 1;                 // 같은 고을 공연은 하루에 한 번만 보상
+  const REWARD_MIND = 6, REWARD_FAME = 2, REWARD_HALLYU = 3, REWARD_TIP = 40;   // 만점 보상(민심·명성·한류·행하 냥)
+  const FAIL_SCORE = 0.25, AUTO_BASE = 0.35, AUTO_RAND = 0.35;                // 이보다 낮으면 실패, 건너뛰기 자동 점수
+  const HUMOR_CHANCE = 0.4;                // 공연 때 구경꾼 반응 대사가 뜰 확률
+  const STAMINA_COST = 12;
+  const STEP_ICONS = ['⬅️ 왼쪽 스텝', '➡️ 오른쪽 스텝', '⬆️ 손 위로', '⬇️ 무릎 굽히기', '🔄 한 바퀴', '👆 손가락 포인트', '🤸 웨이브'];
+  const LANGS = ['ko', 'en', 'ja', 'zh-CN', 'zh-TW', 'es', 'pt', 'de', 'fr', 'ru', 'vi', 'id', 'tr', 'pl', 'it', 'uk', 'th', 'ar'];
+  // 글 — 순서: ko|en|ja|zh-CN|zh-TW|es|pt|de|fr|ru|vi|id|tr|pl|it|uk|th|ar
+  const D = {
+    btn: '공연 (K-POP)|Perform (K-POP)|公演（K-POP）|演出（K-POP）|演出（K-POP）|Actuar (K-POP)|Apresentar (K-POP)|Auftritt (K-POP)|Spectacle (K-POP)|Выступление (K-POP)|Biểu diễn (K-POP)|Pentas (K-POP)|Gösteri (K-POP)|Występ (K-POP)|Esibizione (K-POP)|Виступ (K-POP)|แสดง (K-POP)|عرض (K-POP)',
+    title: '미래 춤 공연|Dance from the future|未来のダンス公演|未来舞蹈表演|未來舞蹈表演|Baile del futuro|Dança do futuro|Tanz aus der Zukunft|Danse du futur|Танец из будущего|Điệu nhảy từ tương lai|Tarian dari masa depan|Gelecekten dans|Taniec z przyszłości|Ballo dal futuro|Танець із майбутнього|การเต้นจากอนาคต|رقصة من المستقبل',
+    ins: '안무 순서대로 동작을 눌러라 — 틀리면 감점|Tap the moves in choreography order — mistakes cost points|振り付けの順に動きを押せ。間違えると減点|按编舞顺序点动作，错了扣分|按編舞順序點動作，錯了扣分|Pulsa los pasos en el orden de la coreografía; los fallos restan|Toque os passos na ordem da coreografia; erros custam pontos|Tippe die Schritte in Choreografie-Reihenfolge — Fehler kosten Punkte|Appuyez sur les pas dans l\'ordre de la chorégraphie — les erreurs coûtent|Нажимайте движения по порядку хореографии — ошибки снижают счёт|Bấm các động tác theo thứ tự vũ đạo — sai sẽ bị trừ điểm|Tekan gerakan sesuai urutan koreografi — salah dikurangi poin|Hareketlere koreografi sırasıyla bas — hata puan kırar|Naciskaj ruchy w kolejności choreografii — błędy kosztują punkty|Tocca i passi nell\'ordine della coreografia — gli errori tolgono punti|Натискайте рухи за порядком хореографії — помилки знімають бали|กดท่าตามลำดับท่าเต้น — ผิดจะถูกหักคะแนน|اضغط الحركات بترتيب الرقصة — الأخطاء تخصم نقاطًا',
+    hall: '한류 {n}|Hallyu {n}|韓流 {n}|韩流 {n}|韓流 {n}|Hallyu {n}|Hallyu {n}|Hallyu {n}|Hallyu {n}|Халлю {n}|Hallyu {n}|Hallyu {n}|Hallyu {n}|Hallyu {n}|Hallyu {n}|Халлю {n}|ฮันรยู {n}|هاليو {n}',
+    ok: '공연 성공! 민심 +{m} · 명성 +{f} · 한류 +{h} · 행하 {t}냥|Great show! Morale +{m} · Fame +{f} · Hallyu +{h} · tips {t} nyang|大成功！民心+{m}・名声+{f}・韓流+{h}・祝儀{t}両|演出成功！民心+{m}・名声+{f}・韩流+{h}・赏钱{t}两|演出成功！民心+{m}・名聲+{f}・韓流+{h}・賞錢{t}兩|¡Gran espectáculo! Ánimo +{m} · Fama +{f} · Hallyu +{h} · propinas {t}|Grande show! Moral +{m} · Fama +{f} · Hallyu +{h} · gorjetas {t}|Tolle Show! Stimmung +{m} · Ruhm +{f} · Hallyu +{h} · Trinkgeld {t}|Super spectacle ! Moral +{m} · Gloire +{f} · Hallyu +{h} · pourboires {t}|Отличное шоу! Дух +{m} · Слава +{f} · Халлю +{h} · чаевые {t}|Diễn tuyệt! Dân tâm +{m} · Danh +{f} · Hallyu +{h} · tiền thưởng {t}|Pentas sukses! Moral +{m} · Nama +{f} · Hallyu +{h} · tip {t}|Harika gösteri! Moral +{m} · Şöhret +{f} · Hallyu +{h} · bahşiş {t}|Świetny występ! Morale +{m} · Sława +{f} · Hallyu +{h} · napiwki {t}|Che spettacolo! Morale +{m} · Fama +{f} · Hallyu +{h} · mance {t}|Чудовий виступ! Дух +{m} · Слава +{f} · Халлю +{h} · чайові {t}|การแสดงยอดเยี่ยม! ขวัญ +{m} · ชื่อเสียง +{f} · ฮันรยู +{h} · เงินรางวัล {t}|عرض رائع! المعنويات +{m} · الشهرة +{f} · هاليو +{h} · بقشيش {t}',
+    flop: '구경꾼들이 고개를 갸웃거리며 흩어졌다.|The crowd tilted their heads and wandered off.|見物人は首をかしげて散っていった。|围观的人歪着头散开了。|圍觀的人歪著頭散開了。|El público ladeó la cabeza y se dispersó.|A plateia inclinou a cabeça e se dispersou.|Die Zuschauer neigten die Köpfe und gingen.|La foule a penché la tête et s\'est dispersée.|Зрители наклонили головы и разошлись.|Người xem nghiêng đầu rồi tản đi.|Penonton memiringkan kepala lalu bubar.|İzleyiciler kafalarını yana yatırıp dağıldı.|Widzowie przechylili głowy i rozeszli się.|Gli spettatori inclinarono la testa e si dispersero.|Глядачі нахилили голови й розійшлись.|ผู้ชมเอียงคอแล้วแยกย้ายกันไป|مال الجمهور رؤوسهم وتفرقوا.',
+    again: '오늘은 이 고을에서 이미 공연했다.|You already performed in this town today.|今日はこの町でもう公演した。|今天已在本镇演出过。|今天已在本鎮演出過。|Hoy ya actuaste en este pueblo.|Hoje você já se apresentou nesta cidade.|Heute hast du hier schon aufgetreten.|Vous vous êtes déjà produit ici aujourd\'hui.|Сегодня вы здесь уже выступали.|Hôm nay bạn đã biểu diễn ở đây rồi.|Hari ini kamu sudah pentas di kota ini.|Bugün bu kasabada zaten sahne aldın.|Dziś już występowałeś w tym mieście.|Oggi ti sei già esibito qui.|Сьогодні ви тут уже виступали.|วันนี้คุณแสดงที่เมืองนี้แล้ว|لقد قدمت عرضًا في هذه البلدة اليوم.',
+    h1: '「저게 무슨 굿이오? 귀신이 들렸나?」|"What kind of shaman rite is that? Is he possessed?"|「あれは何の巫儀じゃ？ 憑かれておるのか？」|“那是什么跳大神？中邪了吗？”|「那是什麼跳大神？中邪了嗎？」|«¿Qué clase de rito chamánico es ese? ¿Está poseído?»|«Que ritual de xamã é esse? Está possuído?»|„Was für ein Schamanenritual ist das? Ist er besessen?“|« C\'est quel rite de chaman ? Il est possédé ? »|«Что это за шаманский обряд? Он одержим?»|“Đó là lễ cúng gì vậy? Bị ma nhập sao?”|“Ritual dukun apa itu? Apa dia kerasukan?”|“Bu nasıl bir şaman ayini? Ona cin mi girdi?”|„Co to za szamański obrzęd? Opętany czy co?”|«Che rito sciamanico è mai questo? È posseduto?»|«Що це за шаманський обряд? Він одержимий?»|“นั่นพิธีหมอผีอะไรกัน? ผีเข้าหรือเปล่า?”|«أي طقس شامانيّ هذا؟ هل هو ممسوس؟»',
+    h2: '「허허, 팔다리가 제멋대로구먼. 그래도 흥이 나는 것이 묘하오.」|"Heh, limbs flailing every which way — yet oddly catchy."|「ほほう、手足がてんでばらばら。それでも不思議と興が乗るのう。」|“哈哈，手脚乱舞，却莫名上头。”|「哈哈，手腳亂舞，卻莫名上頭。」|«Je, brazos y piernas sueltos… y aun así pega.»|«Ora, braços e pernas soltos… e mesmo assim contagia.»|„Hehe, Arme und Beine wild — und doch ansteckend.“|« Hé, bras et jambes dans tous les sens… mais ça entraîne. »|«Ха, руки-ноги ходуном — а ведь заразительно.»|“Hê, chân tay múa loạn xạ mà lạ thay lại cuốn.”|“Hehe, tangan kaki ke mana-mana, tapi anehnya asyik.”|“Heh, kollar bacaklar savruluyor ama garip biçimde sarıyor.”|„Hehe, ręce i nogi na wszystkie strony, a jednak wciąga.”|«Eh, braccia e gambe ovunque… eppure contagia.»|«Хе, руки-ноги ходором — а заразливо ж.»|“เฮอะ แขนขาสะบัดไปมา แต่แปลกที่ติดหู”|«هه، أطراف تتخبط… ومع ذلك لها جاذبية غريبة.»',
+    h3: '「어허, 임금님 앞에서도 저리 추실 수 있겠소? 나도 좀 가르쳐 주시오!」|"Could you dance like that before the King? Teach me too!"|「御前でもあのように舞えまするか？ わしにも教えてくだされ！」|“在国王面前也敢这么跳吗？也教教我！”|「在國王面前也敢這麼跳嗎？也教教我！」|«¿Bailaría así ante el rey? ¡Enséñeme también!»|«Dançaria assim diante do rei? Ensine-me também!»|„Würden Sie so vor dem König tanzen? Bringen Sie’s mir bei!“|« Oseriez-vous danser ainsi devant le roi ? Apprenez-moi ! »|«Осмелитесь так плясать перед королём? Научите и меня!»|“Dám nhảy thế trước vua không? Dạy tôi với!”|“Berani menari begitu di depan raja? Ajari aku juga!”|“Kralın önünde de böyle oynar mısınız? Bana da öğretin!”|„Czy tak zatańczyłbyś przed królem? Naucz i mnie!”|«Ballereste così davanti al re? Insegnami anche a me!»|«Чи насмілитесь так танцювати перед королем? Навчіть і мене!»|“กล้าเต้นแบบนี้ต่อหน้าพระราชาไหม? สอนข้าบ้าง!”|«هل ترقص هكذا أمام الملك؟ علّمني أيضًا!»'
+  };
+  const lang = () => { try { return (window.M23 && window.M23.LG) || (MG() && MG().lang && MG().lang()) || 'ko'; } catch (e) { return 'ko'; } };
+  const idx = () => Math.max(0, LANGS.indexOf(lang()));
+  const L = (k, o) => { const a = String(D[k] || k).split('|'); let s = a[idx()] || a[1] || a[0]; if (o) for (const x in o) s = s.split('{' + x + '}').join(o[x]); return s; };
+
+  // ---------- 규칙 ----------
+  const has = () => { try { return !!(G && G.p && G.p.techs && (G.p.techs.includes(TECH_ID) || G.p.techs.some(t => /K-?POP/i.test((window.TECH && window.TECH[t] && window.TECH[t].n) || ''))) ); } catch (e) { return false; } };
+  const clamp01 = v => Math.max(0, Math.min(1, v));
+  const stat = k => { try { return +(G.p.st[k] || 0); } catch (e) { return 0; } };
+  const dayKey = () => { const p = G.p || {}; return [G.y, G.m, G.d, p.days].join('|'); };
+  function steps(n) { const a = []; for (let i = 0; i < n; i++) a.push(STEP_ICONS[Math.floor(Math.random() * STEP_ICONS.length)] + ' ' + (i + 1)); return a; }
+  /** 리듬 한 판. 점수 0~1 (건너뛰기·미니게임 없음이면 능력치로 자동 점수). */
+  async function playRound(c, label) {
+    const m = MG(); const skill = clamp01((stat('cha') + stat('spe')) / 200); const n = Math.round(STEPS_MIN + (STEPS_MAX - STEPS_MIN) * skill);
+    let sc = null;
+    if (m && m.session && m.sequence) {
+      const s = m.session({ title: label || L('title'), opp: 'crowd' });
+      if (s) { sc = await m.sequence(s, { label: L('title'), ins: L('ins'), steps: steps(n), seconds: SEQ_SECONDS }); try { s.close(); } catch (e) { } }
+    }
+    if (sc === null) sc = clamp01(AUTO_BASE * (0.5 + skill) + Math.random() * AUTO_RAND);   // 건너뛰기: 능력치 + 운
+    return clamp01(sc);
+  }
+  async function perform(c) {
+    if (!G || !G.p || !c) return;
+    const hk = G.p.kpop1207 && G.p.kpop1207.key === dayKey() ? G.p.kpop1207 : (G.p.kpop1207 = { key: dayKey(), towns: {} });
+    if (hk.towns[c.id]) { if (typeof say === 'function') await say(L('again')); return; }
+    fireDance(c, 'group');   // 3D 인물들이 같이 춤(동작 파일 있을 때만)
+    const sc = await playRound(c);
+    const win = sc >= FAIL_SCORE; hk.towns[c.id] = 1;
+    if (Math.random() < HUMOR_CHANCE && typeof say === 'function') await say([L('h1'), L('h2'), L('h3')][Math.floor(Math.random() * 3)]);   // 미래 춤 유머: 구경꾼 반응
+    if (win) {
+      const m = Math.round(REWARD_MIND * sc), f = Math.round(REWARD_FAME * sc), h = Math.max(1, Math.round(REWARD_HALLYU * sc)), t = Math.round(REWARD_TIP * sc);
+      try { c.mind = Math.min(100, (c.mind || 0) + m); } catch (e) { } try { G.p.fame += f; } catch (e) { } try { G.p.money += t; } catch (e) { }
+      G.p.hallyu1207 = (G.p.hallyu1207 || 0) + h;
+      const msg = L('ok', { m, f, h, t }); if (G.news) G.news.push(msg); if (typeof toast === 'function') toast(msg);
+    } else if (typeof say === 'function') await say(L('flop'));
+    try { if (typeof refresh === 'function') refresh(); } catch (e) { }
+    try { if (typeof spend === 'function') await spend(COOLDOWN_DAYS, STAMINA_COST); } catch (e) { }
+  }
+  // ---------- 설치: 장터 건물 행동에 「공연」 ----------
+  function install() {
+    if (typeof bActions !== 'function' || bActions.__kpop1207) return !!(bActions && bActions.__kpop1207);
+    const _ba = bActions;
+    const wrapped = function (id, c) {
+      const A = _ba.apply(this, arguments) || [];
+      try { if (id === 'market' && has() && !A.some(a => a && a.__kpop1207)) A.push({ l: '🎤 ' + L('btn'), fn: () => perform(c), day: 1, __kpop1207: true }); } catch (e) { }
+      return A;
+    };
+    wrapped.__kpop1207 = true; bActions = wrapped; return true;
+  }
+  install(); document.addEventListener('DOMContentLoaded', install);
+  // ---------- 3D 춤 연결(동작 파일 있으면): 공연·잔치·춤 대회 때 3D 인물들이 춤춘다 ----------
+  // 동작 파일(kimodo 생성 → FBX/GLB, 30초)은 GPU 줄 맨 뒤에 생긴다. 파일 목록을 window.DANCE_CLIPS1207 = { group:'anim/dance1207/group.glb', solo:'…', comic:'…' } 로 두면
+  // 공연이 시작될 때 'kpop-dance' 이벤트를 쏘고, 3D 장면(설계4 town3d 등)이 그 이벤트를 받아 인물에게 틀면 된다. 없으면 아무 일도 안 한다(2D 만).
+  const DANCE_SEC = 30, DANCE_KINDS = ['group', 'solo', 'comic'];
+  // 몸(뼈대)별 춤 파일: web = models/c_*.js 공용 18뼈(11종 같은 휴식 자세), mixamo_m/mixamo_f = herof_* 리그 남/여. 기본(DANCE_CLIPS1207)은 웹 3D 몸용
+  if (!window.DANCE_CLIPS1207) window.DANCE_CLIPS1207 = { group: 'anim/dance1207/web_group.glb', solo: 'anim/dance1207/web_solo.glb', comic: 'anim/dance1207/web_comic.glb' };
+  if (!window.DANCE_CLIPS1207_RIGS) window.DANCE_CLIPS1207_RIGS = { web: window.DANCE_CLIPS1207, mixamo_m: { group: 'anim/dance1207/group.glb', solo: 'anim/dance1207/solo.glb', comic: 'anim/dance1207/comic.glb' }, mixamo_f: { group: 'anim/dance1207/group_f.glb', solo: 'anim/dance1207/solo_f.glb', comic: 'anim/dance1207/comic_f.glb' } };
+  function fireDance(c, kind) { try { const d = danceAvail(); if (!d) return false; const k = d[kind] ? kind : DANCE_KINDS.find(x => d[x]); window.dispatchEvent(new CustomEvent('kpop-dance', { detail: { clip: d[k], kind: k, seconds: DANCE_SEC, town: c && c.id } })); return true; } catch (e) { return false; } }
+  const clips = () => window.DANCE_CLIPS1207 || null;
+  /** 이 종류의 3D 동작 파일이 목록에 있나 (없으면 2D 만) */
+  function danceAvail(kind) { try { const c = clips(); return !!(c && typeof c === 'object' && c[kind]); } catch (e) { return false; } }
+  /** 공연이 시작될 때 'kpop-dance' 이벤트를 쏜다(동작 파일 없으면 아무 일도 안 함). c = 공연 정보(없으면 null) */
+  function fireDance(c, kind) {
+    try {
+      if (!DANCE_KINDS.includes(kind) || !danceAvail(kind)) return false;
+      const town = (c && (c.town || c.id)) || (typeof G !== 'undefined' && G && G.p ? G.p.city : null);
+      window.dispatchEvent(new CustomEvent('kpop-dance', { detail: { clip: clips()[kind], kind, seconds: DANCE_SEC, town } }));
+      return true;
+    } catch (e) { return false; }
+  }
+  // ---------- 천하제일 춤 대회(설계5 contest1207.js, 종류 id 'dance') 용 판 ----------
+  // 부름: window.Kpop1207.round(s, 판번호) — s = Minigame1207 session(대회 쪽이 연 창), 판번호 0부터(상대 등급 0~3). 반환 = 0~1 점수 Promise (null = 건너뛰기 → 대회가 자동 판정).
+  // 상대 등급이 오를수록 안무가 길고 시간이 짧다. 이겨야 할 점수는 대회 쪽이 정한다(0.30/0.42/0.54/0.66).
+  const ROUND_STEPS_BASE = 4, ROUND_STEPS_PER_GRADE = 1, ROUND_SEC_BASE = 20, ROUND_SEC_PER_GRADE = 2, ROUND_MIN_SEC = 10;   // 판번호별 난이도(상수)
+  async function contestRound(s, roundNo) {
+    const m = MG(); if (!s || !m || !m.sequence) return null;
+    const g = Math.max(0, Math.min(3, roundNo | 0));
+    const n = ROUND_STEPS_BASE + ROUND_STEPS_PER_GRADE * g, sec = Math.max(ROUND_MIN_SEC, ROUND_SEC_BASE - ROUND_SEC_PER_GRADE * g);
+    fireDance(null, g % 2 ? 'solo' : 'group');                                   // 동작 파일이 있으면 3D 인물도 같이 춤춤
+    const sc = await m.sequence(s, { label: L('title'), ins: L('ins'), steps: steps(n), seconds: sec });
+    return sc === null || sc === undefined ? null : clamp01(sc);
+  }
+  window.Kpop1207 = { round: contestRound };
+  window.KPOP1207 = { perform, fireDance, danceAvail, DANCE_SEC, contest: c => playRound(c, L('title')), has, L, TECH_ID, version: 1 };
+})();

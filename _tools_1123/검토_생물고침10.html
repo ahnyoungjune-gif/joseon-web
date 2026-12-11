@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>생물 고침 검수</title><style>
+body{background:#1b1612;color:#eee;font:14px "Malgun Gothic";margin:0}header{position:sticky;top:0;background:#2a211a;padding:10px 16px;z-index:9;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#g{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:14px;padding:14px}.c{background:#2a211a;border-radius:8px;padding:10px}
+.c.ok{outline:3px solid #4a8}.c.fix{outline:3px solid #d64}.h{display:flex;justify-content:space-between}.n{color:#fc8;margin-top:4px}video{width:100%;margin-top:6px;background:#000}
+textarea{width:100%;height:40px;background:#1b1612;color:#eee;border:1px solid #554}button{background:#443;color:#eee;border:0;padding:5px 12px;margin:6px 6px 6px 0;border-radius:4px;cursor:pointer}#copy{background:#a63}
+.w{color:#aaa}</style>
+<header><b>생물 20초 고침 검수 · 3편</b><span id="st"></span><button id="copy">메모 전부 복사</button><span class="w"></span></header><div id="g"><div class="c" id="spvid20_brownbear_v426"><div class="h"><b>1. brownbear</b><span>23.3초</span></div><div class="n">창문 없는 새 그림으로 다시 (새 그림3)</div>
+<video src="검토용/brownbear.mp4?v=1796200426" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_koreanfir_v427"><div class="h"><b>2. koreanfir</b><span>23.3초</span></div><div class="n">창문 없는 새 그림으로 다시, 동물·유리판 안 나오게 (새 그림3)</div>
+<video src="검토용/koreanfir.mp4?v=1796200427" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div><div class="c" id="spvid20_jejucherry_v426"><div class="h"><b>3. jejucherry</b><span>23.3초</span></div><div class="n">창문 없는 새 그림으로 다시 (새 그림3)</div>
+<video src="검토용/jejucherry.mp4?v=1796200426" controls preload="metadata"></video>
+<div class="b"><button data-v="ok">통과</button><button data-v="fix">고침</button></div><textarea placeholder="고칠 점"></textarea></div></div>
+<script>
+const KEY='review_sp20fix_1202';let S={};try{S=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+function paint(){let ok=0,fx=0;document.querySelectorAll('.c').forEach(c=>{const s=S[c.id]||{};c.classList.toggle('ok',s.v==='ok');c.classList.toggle('fix',s.v==='fix');if(s.v==='ok')ok++;if(s.v==='fix')fx++;const t=c.querySelector('textarea');if(document.activeElement!==t)t.value=s.m||''});
+ document.getElementById('st').textContent=`통과 ${ok} · 고침 ${fx} · 남음 ${document.querySelectorAll('.c').length-ok-fx}`}
+document.querySelectorAll('.c').forEach(c=>{c.querySelectorAll('button').forEach(b=>b.onclick=()=>{S[c.id]={...(S[c.id]||{}),v:b.dataset.v};save();paint()});
+ c.querySelector('textarea').oninput=e=>{S[c.id]={...(S[c.id]||{}),m:e.target.value};if(e.target.value&&!S[c.id].v)S[c.id].v='fix';save();paint()};
+ c.querySelector('video').onplay=e=>{e.target.muted=false;e.target.volume=1}});
+document.getElementById('copy').onclick=()=>{const t=Object.entries(S).filter(([k,s])=>s.v||s.m).map(([k,s])=>`[${k}] ${s.v==='ok'?'통과':'고침'} ${s.m||''}`).join('\n')||'(없음)';
+ const b=document.getElementById('copy');navigator.clipboard.writeText(t).then(()=>{b.textContent='복사됨 - 채팅에 붙여 주세요'},()=>{b.textContent='복사 안 됨'})};paint();</script>

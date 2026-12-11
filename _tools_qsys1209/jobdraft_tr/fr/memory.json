@@ -1,0 +1,1018 @@
+{
+  "job": "memory",
+  "name": "Maître de la mémoire totale",
+  "chapters": [
+    "Prodige récitateur du village",
+    "Mémorisateur des comptes du marché",
+    "Scribe mémoire du commis local",
+    "Restaurateur des registres des Six Guildes",
+    "Physionomiste de la maréchaussée",
+    "Chroniqueur du Bureau des interprètes",
+    "Récitateur des classiques de l'Académie",
+    "Érudit des précédents de la Justice",
+    "Gardien des brouillons des Annales",
+    "Mémoire sans pareille devant le trône"
+  ],
+  "templates": [
+    {
+      "id": "me01",
+      "m": "scene",
+      "title": "Archives en cendres : réciter {a}",
+      "ladder": [
+        "le carnet de cotisation en riz du bas-village",
+        "le registre de crédit du marchand de riz",
+        "le rôle des foyers des trois hameaux du comté",
+        "le cadastre des terres des archives du district",
+        "le livre des prêts de grain de la préfecture",
+        "le registre d'étoffe militaire du Chungcheong",
+        "le recensement des Cinq Quartiers de Hanseong",
+        "le registre du riz fiscal du Samnam au Tribut",
+        "le registre foncier national du ministère des Finances",
+        "l'original de généalogie royale de la Bibliothèque de Ganghwa"
+      ],
+      "scene": {
+        "setup": "Un incendie a réduit en cendres {a}, laissant officiers et habitants sous le choc. Chaque colonne, nom et chiffre mémorisé lors d'un examen antérieur doit être restitué sans la moindre erreur.",
+        "opts": [
+          {
+            "t": "Tourner les pages mentales depuis le premier feuillet, en dictant ligne par ligne et colonne par colonne",
+            "stat": "int",
+            "ok": "Les listes denses et les chiffres revinrent sans une faute, concordant au trait près avec les doubles rescapés.",
+            "ko": "Omettre une ligne au milieu décala tous les chiffres d'une case, forçant à tout reprendre depuis la page une."
+          },
+          {
+            "t": "Répartir les sections entre quatre scribes au pinceau écrivant en parallèle pour hâter la copie",
+            "stat": "tac",
+            "ok": "Ce partage net permit de relier un épais volume tout neuf avant le coucher du soleil.",
+            "ko": "Débordés par la cadence, les scribes confondirent la numérotation et brouillèrent l'ordre des feuillets."
+          },
+          {
+            "t": "Apaiser les habitants inquiets pour leurs biens et recueillir leurs reçus papier pour recoupement",
+            "stat": "cha",
+            "ok": "Le tumulte apaisé, les billets personnels concordaient si bien avec les chiffres dictés que nul ne protesta.",
+            "ko": "Des clameurs hostiles brisèrent la concentration sur la fin, effaçant les dix dernières lignes de mémoire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me02",
+      "m": "scene",
+      "title": "Combler les lacunes dans {a}",
+      "ladder": [
+        "un abécédaire des Mille Caractères usé d'école de village",
+        "une édition du Petit Apprentissage rongée des souris",
+        "une anthologie littéraire familiale de lettrés",
+        "un recueil effrité de Zhu Xi d'une bibliothèque d'académie",
+        "un soutra Avatamsaka taché par la pluie d'un temple",
+        "un commentaire abîmé du Livre des Rites à Sungkyunkwan",
+        "un rare tome néoconfucéen Song conservé au Hongmungwan",
+        "l'unique exemplaire de l'Histoire des Trois Royaumes à l'Imprimerie",
+        "un fascicule abîmé des Annales d'un règne passé au Chunchugwan",
+        "un codex classique unique visé par le roi au Kyujanggak"
+      ],
+      "scene": {
+        "setup": "Les vers et l'humidité ont criblé de trous {a} en plein dans des passages décisifs. Les mots exacts et le nombre de caractères retenus d'une lecture intacte antérieure doivent combler chaque vide.",
+        "opts": [
+          {
+            "t": "S'appuyer sur la cadence des rimes et les citations voisines pour retrouver mot pour mot les lignes perdues",
+            "stat": "int",
+            "ok": "Même le compte de dix-sept caractères par colonne gravée tomba juste, stupéfiant les vieux lettrés.",
+            "ko": "Glisser une particule quasi synonyme faussa d'un caractère le compte exact de la colonne."
+          },
+          {
+            "t": "Rapiécer les trous avec du papier mûrier de même grain et tracer les caractères dans la graphie gravée d'origine",
+            "stat": "cra",
+            "ok": "Les pièces réparées se fondirent dans le vieux papier, rendant au classique sa dignité sans tache.",
+            "ko": "L'encre humide bava sur le papier fin, brouillant les traits jusqu'à la pose d'un nouveau doublage."
+          },
+          {
+            "t": "Réciter à voix haute les sources parallèles et variantes d'édition pour trancher les débats des étudiants",
+            "stat": "spe",
+            "ok": "La récitation aisée des passages concordants arracha des hochements de tête respectueux aux lettrés rivaux.",
+            "ko": "De vives interruptions en plein débat brouillèrent les idées et firent confondre deux fascicules de glose."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me03",
+      "m": "scene",
+      "title": "Repérer les suspects parmi {a}",
+      "ladder": [
+        "les voyageurs attablés à l'auberge du marché",
+        "les colporteurs montant sur le dernier bac",
+        "les passants de l'aube franchissant la porte sud",
+        "les marchands forains parcourant les rues de Songdo",
+        "la foule quittant Sungnyemun avant le couvre-feu",
+        "les inconnus rôdant de nuit sous la garde de Gauche",
+        "les suites d'ambassade traversant l'Amnok à Uiju",
+        "les interprètes et marchands passant le poste de Dongnae",
+        "des milliers de badauds le long du cortège royal",
+        "tous les officiers entrant par Geumhomun à la relève"
+      ],
+      "scene": {
+        "setup": "Un avis urgent signale qu'un voleur de biens d'État a changé d'habits et s'est fondu parmi {a}. Regard, démarche et cicatrices retenus sur des centaines de visages doivent désigner le coupable.",
+        "opts": [
+          {
+            "t": "Ignorer les habits échangés pour retrouver la forme des lobes et une légère boiterie",
+            "stat": "int",
+            "ok": "Malgré chapeau et manteau changés, une fine cicatrice au sourcil gauche trahit le voleur sur-le-champ.",
+            "ko": "Obsédé par une robe bleue entrevue plus tôt, on laissa filer le voleur fraîchement rhabillé."
+          },
+          {
+            "t": "Dicter les proportions exactes du visage au peintre pour dresser un portrait-robot fidèle",
+            "stat": "cra",
+            "ok": "Le coup de pinceau fidèle comme un miroir fit affluer les avis des tavernes dès l'affichage.",
+            "ko": "Une mâchoire mal décrite fit arrêter à tort un innocent passant fort ressemblant."
+          },
+          {
+            "t": "Déployer les gardes en trois cordons échelonnés en bouclant d'abord les ruelles étroites",
+            "stat": "tac",
+            "ok": "Coupé des ruelles arrière, le voleur affolé se jeta droit dans le barrage frontal.",
+            "ko": "Massés d'un seul côté, les gardes laissèrent un mur libre par où le fuyard s'échappa."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me04",
+      "m": "scene",
+      "title": "Démasquer la fraude dans {a}",
+      "ladder": [
+        "les tailles de crédit d'une taverne de village",
+        "le cahier de poisson séché d'un courtier du port",
+        "le livre de chanvre et coton d'un drapier",
+        "le registre d'avances de la guilde de Ganggyeong",
+        "les comptes de ginseng des marchands de Songdo",
+        "le grand livre de fourniture cotonnière de Jongno",
+        "les rouleaux de change d'argent du marché d'Uiju",
+        "le registre maritime du Bureau du Service égal",
+        "le livre occulte d'un fournisseur du Tribut",
+        "le grand audit national du transport des grains"
+      ],
+      "scene": {
+        "setup": "En surface, les totaux concordent dans {a}, mais riz et argent détournés laissent une trace nette. Prix unitaires et intérêts épars doivent s'additionner de tête pour déceler les lignes truquées.",
+        "opts": [
+          {
+            "t": "Recouper de tête des centaines de débits et crédits sans boulier pour repérer les écarts gonflés",
+            "stat": "int",
+            "ok": "Débusquer trois cents nyang d'argent dilués en frais de port glaça toute la salle aux comptes.",
+            "ko": "Confondre le taux de change cuivre-argent sur une page faussa toute la vérification."
+          },
+          {
+            "t": "Citer les cours exacts d'époque et tarifs de charroi pour acculer les commis sur leurs prix enflés",
+            "stat": "biz",
+            "ok": "Énoncer sans hésiter le prix exact du riz de la saison força le commis à livrer le livre secret.",
+            "ko": "Des excuses habiles sur la cherté de disette obligèrent à chercher d'autres preuves papier."
+          },
+          {
+            "t": "Égrener sans pause dates et quantités détournées devant les doyens de guilde pour arracher l'aveu",
+            "stat": "spe",
+            "ok": "L'acte d'accusation implacable fit plier le comptable véreux, qui rendit les clés du grenier.",
+            "ko": "Une voix tremblante et des dates mêlées permirent à l'accusé de crier à la calomnie."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me05",
+      "m": "scene",
+      "title": "Reconstituer mot pour mot {a}",
+      "ladder": [
+        "une querelle d'irrigation entre voisins de rizières",
+        "des pourparlers secrets entre magistrats voisins",
+        "un règlement de litige funéraire au comté",
+        "les pourparlers commerciaux avec l'émissaire à Dongnae",
+        "les négociations d'ouverture du marché frontalier d'Uiju",
+        "les entretiens protocolaires des envoyés au Taepyeonggwan",
+        "une réunion secrète de rapatriement aux Interprètes",
+        "un conseil de guerre secret aux Affaires frontalières",
+        "des tractations sur les termes d'une lettre d'État",
+        "une audience royale ultraconfidentielle avec des envoyés"
+      ],
+      "scene": {
+        "setup": "Ni pinceau ni papier n'étaient admis pendant {a}, forçant à tout retenir d'oreille et d'esprit. Dès l'ajournement, un procès-verbal intégral doit être rédigé sans rien omettre.",
+        "opts": [
+          {
+            "t": "Loger tours de parole, inflexions et chiffres dans des pièces mentales avant de rédiger dans l'ordre",
+            "stat": "int",
+            "ok": "Même les clauses furtives et nuances subtiles revinrent intactes, stupéfiant les hauts ministres.",
+            "ko": "Deux répliques semblables se brouillèrent, mêlant quel camp avait cédé en premier."
+          },
+          {
+            "t": "Livrer aussitôt un rapport oral rendant la fougue et l'intonation de chaque envoyé",
+            "stat": "spe",
+            "ok": "Le récit vivant recréa si bien la salle que les ministres arrêtèrent sur-le-champ leur riposte.",
+            "ko": "Débiter les phrases à bout de souffle embrouilla le propos et attira force questions des ministres."
+          },
+          {
+            "t": "Consigner la porte d'un pavillon calme pour calligraphier le relevé net tant que le souvenir brille",
+            "stat": "tac",
+            "ok": "Rédiger sans interruption avant les bavardages livra un registre secret d'État sans faille.",
+            "ko": "Des commis bavards retardèrent assez l'entrée pour estomper les formules d'ouverture."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me06",
+      "m": "scene",
+      "title": "Rejouer chaque pierre posée durant {a}",
+      "ladder": [
+        "une partie de baduk pariée au pavillon du village",
+        "un défi de maître renommé au salon du marché",
+        "une partie silencieuse entre magistrat et maître errant",
+        "un tournoi de banquet des champions du Samnam",
+        "un duel d'honneur des maîtres au Beffroi de Hanyang",
+        "un tournoi sur invitation au manoir du Prince royal",
+        "un choc entre maîtres de Joseon et étrangers à l'ambassade",
+        "une partie d'archives des lettrés du Kyujanggak",
+        "la grande finale des Huit Provinces au Jardin royal",
+        "le recueil royal des dix parties de maître"
+      ],
+      "scene": {
+        "setup": "Juste après une fin haletante durant {a}, une manche maladroite balaya le plateau avant le relevé. Chaque pierre noire et blanche, des coins d'ouverture à la fin de partie, doit revenir dans l'ordre.",
+        "opts": [
+          {
+            "t": "Suivre le flux des coins jusqu'au combat central, posant chaque pierre sans accroc dès le premier coup",
+            "stat": "int",
+            "ok": "Même les prises et reprises complexes de ko retrouvèrent leur ordre exact sans qu'il manque une pierre.",
+            "ko": "Intervertir deux menaces de ko en milieu de partie fit pencher la tête aux deux joueurs."
+          },
+          {
+            "t": "Commenter avec brio les coups décisifs pour captiver les amateurs durant la relecture de la partie",
+            "stat": "cha",
+            "ok": "Le récit animé tira un sourire au maître vaincu, qui confia même ses variantes secrètes.",
+            "ko": "Appuyer sans ménagement sur l'amère bévue du perdant le fit partir furieux à grands pas."
+          },
+          {
+            "t": "Tracer à l'encre des ronds noirs et blancs numérotés sur la grille à dix-neuf lignes pour les archives",
+            "stat": "cra",
+            "ok": "Des diagrammes numérotés nets et lisibles devinrent un précieux manuel pour les jeunes apprentis.",
+            "ko": "Entasser de minuscules chiffres aux intersections étroites étala l'encre fraîche sur les prises de ko."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me07",
+      "m": "scene",
+      "title": "Relier les rouleaux de lignée épars : {a}",
+      "ladder": [
+        "le registre sur trois générations d'une famille montagnarde",
+        "des feuillets claniques partagés entre deux hameaux voisins",
+        "l'ébauche généalogique d'une lignée de notables de canton",
+        "les branches déchirées par la guerre d'une maison noble du Samnam",
+        "le brouillon commun des branches aînée et cadette d'un grand clan d'Andong",
+        "le grand registre sur quinze générations d'un clan lettré du Giho",
+        "la généalogie d'une famille loyaliste honorée par le ministère des Rites",
+        "le registre général des descendants du Bureau des Mérites fondateurs",
+        "le rôle des parents royaux et des familles d'alliés du Bureau de la Parenté",
+        "le grand recueil révisé de la lignée royale du Bureau généalogique"
+      ],
+      "scene": {
+        "setup": "Éparpillés par la guerre et les exodes, les feuillets déchirés concernant {a} gisent rassemblés, caractères de génération et dates pêle-mêle. Des milliers de noms sociaux, charges et mariages doivent se ramifier clairement en un seul arbre mental.",
+        "opts": [
+          {
+            "t": "Croiser les cycles des Cinq Éléments des noms de génération avec les mentions de gendres sur les stèles pour combler les lacunes",
+            "stat": "int",
+            "ok": "Identifier l'ancêtre exact où deux branches brouillées depuis longtemps se séparèrent a guéri une vieille querelle.",
+            "ko": "Confondre deux ancêtres portant le même prénom a décalé toute une génération vers le bas."
+          },
+          {
+            "t": "Réciter d'anciens textes funéraires tirés de recueils vénérables pour apaiser les héritiers qui se disputent le rang",
+            "stat": "cha",
+            "ok": "Émus par les mots fraternels des aïeux, les anciens ajustèrent leurs robes et scellèrent le rouleau commun.",
+            "ko": "Réciter sans filtre un passage évoquant une vieille faute d'une branche mit la salle en tumulte."
+          },
+          {
+            "t": "Tracer des dizaines de lignées ramifiées sur de larges rouleaux en tableaux étagés nets et tirés au cordeau",
+            "stat": "cra",
+            "ok": "Des milliers de noms s'alignèrent en colonnes nettes, offrant des feuillets prêts pour la gravure sur bois.",
+            "ko": "Donner une colonne trop étroite à une branche prolifique fit chevaucher les noms et obligea à recoller du papier."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me08",
+      "m": "scene",
+      "title": "Retrouver le parcours de mémoire : {a}",
+      "ladder": [
+        "un sentier de broussailles couvert de rosée nocturne sur la colline",
+        "un passage marécageux envahi de roseaux dans le delta",
+        "les galeries enchevêtrées d'une mine abandonnée aux bandits",
+        "un col escarpé enseveli sous la neige dans le Taebaek",
+        "des passages secrets hors des poternes de Namhansanseong",
+        "les passes récifales noyées de brume entre les îles du Dadohae",
+        "une crête militaire nocturne reliant les douze portes de Bukhansanseong",
+        "un vieux sentier de fanaux envahi par les broussailles au Gwanbuk",
+        "un détour escarpé secret pour la fuite royale en temps de guerre",
+        "le réseau complet des portes du palais et des égouts souterrains"
+      ],
+      "scene": {
+        "setup": "Le noir absolu et un brouillard aveuglant piègent le groupe à mi-chemin dans {a}. Des repères rocheux et le compte des pas retenus lors d'un unique passage doivent guider chacun vers la sortie.",
+        "opts": [
+          {
+            "t": "Comparer l'angle des virages, le nombre de marches sous les pieds et le bruit du ruisseau à la carte mentale",
+            "stat": "int",
+            "ok": "Suivre un étroit sentier longeant le vide ramena tout le groupe sain et sauf à terrain découvert.",
+            "ko": "Confondre le deuxième virage avec le troisième mena droit devant une paroi rocheuse sans issue."
+          },
+          {
+            "t": "Relier les tailles par une solide corde pour éviter les égarements tout en comptant les pas en tête avec calme",
+            "stat": "tac",
+            "ok": "Avancer en file soudée permit de franchir les dangers par le chemin le plus court.",
+            "ko": "Presser le pas trop vite coupa la file dans la brume, forçant à s'appeler avec angoisse."
+          },
+          {
+            "t": "Charger les sacs des compagnons effrayés et ouvrir la voie en tête à travers les fourrés",
+            "stat": "str",
+            "ok": "Une force constante à ouvrir la marche redonna courage aux voyageurs épuisés jusqu'au col.",
+            "ko": "Porter deux lourds sacs dans une pente raide brûla les poumons et ralentit toute la colonne."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me09",
+      "m": "scene",
+      "title": "Citer les textes de loi mot pour mot : {a}",
+      "ladder": [
+        "une audience de village sur la limite d'un fossé",
+        "un procès de marché sur une reconnaissance de dette falsifiée",
+        "une fausse accusation de vol de bétail au tribunal du comté",
+        "un litige devant le magistrat pour les biens saisis d'une veuve",
+        "une querelle séculaire de limites funéraires à la préfecture",
+        "un appel au gouverneur en tournée contre une servitude abusive",
+        "un procès pour double hypothèque de maison à la cour de Hanseong",
+        "un procès complexe d'héritage au Bureau des Statuts",
+        "une révision pour meurtre imputé à tort au ministère de la Justice",
+        "un haut tribunal royal saisi par appel du tambour devant le trône"
+      ],
+      "scene": {
+        "setup": "Durant {a}, un rival influent déforme la loi pour acculer un modeste sujet. D'anciens arrêts et des articles du Grand Code doivent retentir de mémoire, mot pour mot, afin de déjouer la manœuvre.",
+        "opts": [
+          {
+            "t": "Réciter à la lettre les articles du Grand Code ainsi que les dates et fascicules des édits royaux pour briser les sophismes",
+            "stat": "int",
+            "ok": "Quand les registres d'archives confirmèrent chaque syllabe, le magistrat frappa la table et donna gain de cause.",
+            "ko": "Citer une clause abrogée offrit une brèche aux greffiers adverses, exigeant de longs efforts pour la colmater."
+          },
+          {
+            "t": "Prononcer une plaidoirie claire et ferme reliant les faits de l'affaire aux jugements célèbres d'anciens magistrats",
+            "stat": "spe",
+            "ok": "Une logique implacable suscita l'admiration dans la cour et fit basculer le verdict.",
+            "ko": "Accumuler un jargon juridique obscur dérouta le plaignant et les témoins, cassant l'élan."
+          },
+          {
+            "t": "Rassurer doucement le plaignant tremblant pour qu'il livre un témoignage calme et précis",
+            "stat": "cha",
+            "ok": "Rasséréné, le témoin exposa des faits nets qui s'emboîtèrent parfaitement avec les articles cités.",
+            "ko": "Poser des questions trop sèches glaça le plaignant effrayé et le fit bafouiller."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me10",
+      "m": "scene",
+      "title": "Citer l'histoire à brûle-pourpoint : {a}",
+      "ladder": [
+        "une leçon de début de mois à l'école confucéenne du comté",
+        "une joute orale d'examen littéraire de district",
+        "un colloque saisonnier de lettrés à l'académie",
+        "une assemblée savante réunie par le gouverneur de province",
+        "une séance de critique des essais du Grand Maître de Sungkyunkwan",
+        "le séminaire d'histoire de la salle d'étude du prince héritier",
+        "une joute nocturne de lecture royale au Hongmungwan",
+        "un conseil de hauts ministres sur les précédents politiques",
+        "une lecture royale de midi devant le roi et ses conseillers",
+        "l'examen royal d'État dans la salle du trône de Geunjeongjeon"
+      ],
+      "scene": {
+        "setup": "Durant {a}, une question soudaine demande si d'anciennes dynasties ou des règnes passés ont affronté la même crise. Sans aucun moyen d'ouvrir un livre, dates, édits et dénouements doivent surgir tout droit des annales mémorisées.",
+        "opts": [
+          {
+            "t": "Citer l'année de règne, le mois lunaire, le décret royal et ses conséquences comme une chronique vivante",
+            "stat": "int",
+            "ok": "Les dates sexagésimales et les noms des conseillers tombèrent sans faute, salués comme un modèle pour l'État.",
+            "ko": "Mêler deux décrets de secours contre la famine issus de règnes distincts valut une aimable rectification d'un ministre."
+          },
+          {
+            "t": "Relier les vieilles chroniques aux réalités présentes dans une prose digne et claire qui trace la voie",
+            "stat": "spe",
+            "ok": "Un conseil limpide tiré des leçons du passé décida l'ancien qui présidait à l'adopter aussitôt.",
+            "ko": "Déclamer de longs passages classiques coupa le souffle au moment de proposer des mesures concrètes."
+          },
+          {
+            "t": "Répondre aux piques des lettrés rivaux avec une courtoisie sereine qui ménage leur honneur tout en convainquant",
+            "stat": "cha",
+            "ok": "Une attitude modeste alliée à une mémoire sans faille rallia jusqu'aux plus vifs critiques.",
+            "ko": "Étaler son savoir avec hauteur crispa toute la salle et enlisa les débats."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me11",
+      "m": "scene",
+      "title": "Reconstituer un écrit entrevu : {a}",
+      "ladder": [
+        "un billet suspect sur la table d'une taverne de marché",
+        "un mot codé échangé entre colporteurs tapageurs",
+        "la lettre de passe-droit d'un notable local à un greffier",
+        "le billet d'intérêt caché d'un usurier illégal",
+        "un manifeste de contrebande brûlé sur une barque",
+        "le brouillon d'un prête-plume aux examens",
+        "un rapport secret qu'un espion frontalier tenta d'avaler",
+        "la lettre de pot-de-vin déchirée d'un magistrat corrompu",
+        "un manifeste séditieux jeté dans un brasero",
+        "une dépêche diplomatique secrète cousue dans la robe d'un envoyé"
+      ],
+      "scene": {
+        "setup": "Juste à l'irruption des gardes, un coupable a jeté {a} sur des braises vives, mais un bref regard a saisi la feuille ouverte avant les flammes. Interlignes, boucles cursives et marques secrètes doivent revenir intacts.",
+        "opts": [
+          {
+            "t": "Relire de mémoire la disposition en colonnes et les traits cursifs au pinceau, caractère après caractère",
+            "stat": "int",
+            "ok": "Les dates, la liste des complices et les mots de code ressurgirent des cendres comme une preuve décisive.",
+            "ko": "Une cursive hâtive sur les deux dernières lignes fit confondre le nom d'un complice avec un signe voisin."
+          },
+          {
+            "t": "Reproduire à l'identique les angles ébréchés du sceau et les paraphes avec le texte",
+            "stat": "cra",
+            "ok": "Les crochets exacts du paraphe concordaient tellement avec l'écriture du suspect que ses dénégations s'effondrèrent.",
+            "ko": "Un pinceau trop raide rata le délié naturel de la signature, laissant aux avocats matière à chicaner."
+          },
+          {
+            "t": "Murmurer les premiers mots et le code final devant le coupable suffisant pour briser son sang-froid",
+            "stat": "tac",
+            "ok": "Entendre ces mots crus réduits en cendres fit blêmir le coupable, qui dénonça tous ses complices.",
+            "ko": "Hasarder d'abord une phrase incertaine alerta le suspect, qui se mura dans le silence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me12",
+      "m": "scene",
+      "title": "Suivre les comptes d'entrepôt à vue : {a}",
+      "ladder": [
+        "vingt sacs de riz brut au grenier du village",
+        "cent balles de sel au hangar du courtier du bac",
+        "trois cents sacs de grain de secours à l'entrepôt communal",
+        "des files de sacs de riz fiscal déchargés des barges à Mapo",
+        "des centaines de ballots de ginseng trié dans un entrepôt de Songdo",
+        "mille rouleaux de chanvre et de coton tributaires au dépôt annexe",
+        "des milliers de sacs de riz militaire au Grenier des Armées",
+        "tout le stock de riz des soldes de Gwangheungchang",
+        "les coffres scellés de soieries et d'herbes de Jeyonggam",
+        "le grand inventaire du Trésor de Hojo et Naesusa"
+      ],
+      "scene": {
+        "setup": "Avant la pluie qui menace, les porteurs entrent et sortent sans répit avec {a}, trop vite pour les scribes. Les marques au fer des cantons et le décompte à l'œil nu doivent révéler toute charge manquante.",
+        "opts": [
+          {
+            "t": "Classer les marques au fer par canton en cases mentales, ajoutant les entrées et retranchant les sorties au vol",
+            "stat": "int",
+            "ok": "Sitôt le déchargement fini, trois sacs marqués de Chungju détournés par une ruelle furent signalés sur-le-champ.",
+            "ko": "Deux files se croisant firent compter deux fois des marques voisines, faussant le total d'un ballot."
+          },
+          {
+            "t": "Canaliser les porteurs en file indienne à la porte au rythme des appels pour tenir l'ordre sans jetons",
+            "stat": "tac",
+            "ok": "Le va-et-vient confus de la cour s'ordonna en une file nette, achevant le rangement sans erreur de sac.",
+            "ko": "Engouffrer tout le monde par une porte étroite fit cogner les hottes et éventra un sac de grain."
+          },
+          {
+            "t": "Égrener de mémoire poids d'origine et séries de marques pour empêcher un courtier rusé de gonfler ses frais",
+            "stat": "biz",
+            "ok": "Énoncer comptes exacts et tarifs par qualité sans ouvrir un registre contraignit le courtier à payer juste.",
+            "ko": "Marchander le tarif de charroi devant fit manquer un porteur à l'arrière glissant un sac vide dans le tas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me13",
+      "m": "scene",
+      "title": "Restaurer l'inscription usée : {a}",
+      "ladder": [
+        "un monument de piété filiale érodé à l'entrée du village",
+        "une borne de crue moussue près d'un vieux bac",
+        "une stèle de reconstruction usée devant un temple de montagne",
+        "une stèle de fortification rongée par la pluie près d'une porte",
+        "la stèle funéraire fissurée d'un maître dans la cour d'une académie",
+        "le monument criblé d'impacts d'un martyr sur une crête de bataille",
+        "une stèle du Goryeo polie par le vent dans les ruines de Gaeseong",
+        "un monument de bornage moussu à la frontière nord",
+        "une pierre de repère érodée sur l'allée d'un tombeau royal",
+        "une stèle des Mérites fondateurs conservée au pavillon de Jongmyo"
+      ],
+      "scene": {
+        "setup": "Le vent et la pluie ont tellement lissé {a} que les estampages à sec reviennent à moitié blancs. Les recueils épigraphiques lus dans votre jeunesse doivent s'imbriquer aux faibles sillons restants pour restituer toute l'inscription.",
+        "opts": [
+          {
+            "t": "Suivre les sillons gravés du bout des doigts en comparant distiques parallèles et rimes d'anciens brouillons littéraires",
+            "stat": "int",
+            "ok": "Quarante-huit caractères illisibles relatant hauts faits et titres de règne apparurent limpides, sans l'ombre d'un doute.",
+            "ko": "Prendre une fissure de gel naturelle pour un trait de pinceau faussa un caractère du titre de règne."
+          },
+          {
+            "t": "Raser la pierre avec la torche pour projeter des micro-ombres avant de tamponner un estampage léger",
+            "stat": "cra",
+            "ok": "Les traits peu profonds, invisibles de face, jaillirent en ombres nettes, confirmant chaque phrase retenue.",
+            "ko": "Récurer la mousse trop rudement avec une brosse dure effrita les fragiles arêtes de pierre restantes."
+          },
+          {
+            "t": "Déclamer l'inscription retrouvée et sa noble histoire devant greffiers et lettrés pour obtenir sa sauvegarde",
+            "stat": "spe",
+            "ok": "La récitation vibrante émut les habitants, qui réunirent aussitôt des fonds pour bâtir un pavillon protecteur.",
+            "ko": "Égrener d'arides détails textuels d'une voix monotone fit bâiller et fuir l'auditoire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me14",
+      "m": "scene",
+      "title": "Transcrire les vers échangés durant {a}",
+      "ladder": [
+        "une rencontre printanière d'écoliers au pavillon du village",
+        "un banquet poétique de lettrés au bord de l'eau pour Dano",
+        "un cercle nocturne de poètes errants dans un temple",
+        "un concours poétique des lettrés du Samnam au pavillon",
+        "une assemblée poétique fleurie à Pirundae, Hanyang",
+        "une joute de cent étudiants près du pont de Sungkyunkwan",
+        "une promenade en barque sur le Hangang des lettrés du Hodang",
+        "un échange de vers à Taepyeonggwan avec de savants envoyés",
+        "une grande joute de poèmes-réponses royaux au Kyujanggak",
+        "le banquet royal de Gyeonghoeru en cent strophes liées"
+      ],
+      "scene": {
+        "setup": "Durant {a}, portés par l'entrain, des dizaines de poètes se sont renvoyé des vers à voix haute sans toucher un pinceau. On vous presse désormais de réunir chaque poème sur un seul rouleau, dans l'ordre exact des auteurs et des rimes.",
+        "opts": [
+          {
+            "t": "Prendre les places et les tournées de coupes comme repères pour tracer chaque strophe de la première à la dernière",
+            "stat": "int",
+            "ok": "Près de cent quatrains et huitains réguliers prirent place au rouleau à la syllabe près, sous un tonnerre d'applaudissements.",
+            "ko": "Lors de la deuxième tournée, les distiques de deux lettrés partageant la même rime furent intervertis."
+          },
+          {
+            "t": "Déclamer toute la suite à haute voix en imitant la cadence de chaque poète pour enflammer le banquet",
+            "stat": "cha",
+            "ok": "Entendre leurs propres vers si bien déclamés ravit les lettrés, qui couvrirent le prodige de présents.",
+            "ko": "Enjoliver la mélodie sous l'effet du vin fit froncer les sourcils à un grave ancien pour ses vers solennels."
+          },
+          {
+            "t": "Calligraphier en cursive nette le nom d'auteur et les vers de chacun sur papier fin pour former un album",
+            "stat": "cra",
+            "ok": "Mémoire infaillible et belle plume s'unirent avant l'extinction des lanternes en un recueil mémorable.",
+            "ko": "La hâte sur le dernier feuillet fit tomber une tache d'encre sur le papier de soie, gâchant une feuille précieuse."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me15",
+      "m": "scene",
+      "title": "Identifier sceaux et micro-défauts sur {a}",
+      "ladder": [
+        "une pierre à encre aux pruniers d'un maître d'école",
+        "un bol en céladon mêlé aux curiosités du marché",
+        "un rouleau de paysage volé dans le cabinet d'un noble",
+        "un rouleau de bambou à l'encre disputé à Insadong",
+        "un brevet royal ancestral disparu d'une grande lignée",
+        "un coffret à sutras nacré du Goryeo acquis à Songdo",
+        "un album ancien suspecté d'échange au Bureau de peinture",
+        "un rouleau de voyage onirique disputé chez un ministre",
+        "un sceau royal de jade retrouvé au ministère des Rites",
+        "un précieux rouleau de calligraphie royale du Kyujanggak"
+      ],
+      "scene": {
+        "setup": "Deux habiles répliques côtoient {a}, si fidèles que le légitime propriétaire hésite lui-même. La trame de soie et de minuscules ébréchures du sceau notées lors d'un examen antérieur doivent trahir les faux.",
+        "opts": [
+          {
+            "t": "Comparer les minuscules éclats du bord du sceau et les vieilles taches de fibres à votre souvenir précis",
+            "stat": "int",
+            "ok": "Repérer une fine entaille en haut à gauche du sceau, omise par le faussaire, désigna aussitôt le vrai trésor.",
+            "ko": "Prendre une éraflure récente de transport pour un défaut ancien faillit vous faire désigner une copie."
+          },
+          {
+            "t": "Détailler l'ordre des traits et l'origine du papier de doublage devant témoins pour briser le faussaire",
+            "stat": "spe",
+            "ok": "Entendre réciter sans peine les couches de montage et les coups de pinceau fit baisser la tête au coupable.",
+            "ko": "Abuser d'un jargon d'expert laissa les badauds agités et à demi sceptiques."
+          },
+          {
+            "t": "Citer l'état exact et les ventes passées pour empêcher un receleur de brader la pièce retrouvée",
+            "stat": "biz",
+            "ok": "Énoncer la provenance et la vraie valeur évita au propriétaire de céder un bien ancestral pour une bouchée de pain.",
+            "ko": "Estimer les prix au jugé permit au marchand rusé d'embrouiller les calculs de restitution."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me16",
+      "m": "scene",
+      "title": "Réussir la récitation dos tourné pendant {a}",
+      "ladder": [
+        "un contrôle oral du Manuel en quatre caractères au village",
+        "une récitation des Entretiens à l'école confucéenne",
+        "un oral provincial sur les commentaires de Mencius",
+        "l'examen mensuel du Juste Milieu à Sungkyunkwan",
+        "un examen avancé des Quatre Livres et leurs gloses",
+        "une récitation complète des Odes et Documents au concours",
+        "un examen des soixante-quatre hexagrammes du Livre des Mutations",
+        "un oral ardu de la Chronique de Zuo au ministère des Rites",
+        "l'épreuve royale tirée au sort des Cinq Classiques à Chundangdae",
+        "le grand oral final des Classiques devant le Souverain"
+      ],
+      "scene": {
+        "setup": "Dos tourné aux sévères examinateurs durant {a}, le tube de bambou livre la fiche la plus ardue. Texte principal, gloses serrées sur deux colonnes et sens profond doivent jaillir d'une seule traite.",
+        "opts": [
+          {
+            "t": "Déplier la page mentale depuis le caractère en haut à droite pour réciter texte et gloses sans rien omettre",
+            "stat": "int",
+            "ok": "Texte et fines gloses Cheng-Zhu coulèrent de source, vous valant la mention maximale à l'unanimité.",
+            "ko": "Le texte fut sans faute, mais inverser deux lignes de glose en bas fit baisser votre note d'un rang."
+          },
+          {
+            "t": "Scander les pauses d'une voix claire et posée avant d'exposer le sens philosophique fondamental",
+            "stat": "spe",
+            "ok": "Diction nette et exposé limpide arrachèrent au sévère Grand Maître une tape d'éloge sur le genou.",
+            "ko": "Le trac coupa votre souffle, fêlant votre voix et vous valant l'ordre de reprendre le passage."
+          },
+          {
+            "t": "Ancrer le souffle au bas-ventre dans le froid glacial pour garder posture droite et esprit acéré",
+            "stat": "str",
+            "ok": "Une endurance sans faille maintint votre port droit jusqu'à l'ultime question tirée au sort.",
+            "ko": "Ventre vide et genoux glacés depuis l'aube causèrent un vertige qui rompit le rythme de récitation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me17",
+      "m": "scene",
+      "title": "Relever les contradictions dans {a}",
+      "ladder": [
+        "les excuses de trois voisins pour un vol de poule",
+        "les quatre récits opposés d'un vol à la tire au marché",
+        "les accusations mutuelles des bateliers sur une cargaison perdue",
+        "les dépositions des veilleurs de nuit après un cambriolage",
+        "les alibis des suspects d'un feu de forêt au bailliage",
+        "les aveux concertés de faux-monnayeurs à la Prévôté",
+        "les faux rapports d'équipage d'une barge fiscale coulée",
+        "les centaines de pages d'interrogatoires de dix grands suspects",
+        "les procès-verbaux discordants d'une enquête du Censorat",
+        "les alibis rusés de hauts prisonniers devant le Tribunal d'État"
+      ],
+      "scene": {
+        "setup": "Les suspects ont manifestement répété leurs récits avant {a}, si bien que tout concorde en surface. Mais confronter de mémoire des milliers de paroles révèle de fines failles.",
+        "opts": [
+          {
+            "t": "Croiser les dires initiaux sur la lune et le couvre-feu avec des détails glissés plus tard sur leurs pas",
+            "stat": "int",
+            "ok": "Rappeler que cette nuit de nouvelle lune était noire d'encre brisa d'un coup l'alibi du clair de lune.",
+            "ko": "Pourchasser des lapsus mineurs laissa passer une faille flagrante dans leur chronologie."
+          },
+          {
+            "t": "Brouiller soudain l'ordre des questions et citer mot pour mot un complice voisin pour ébranler leurs nerfs",
+            "stat": "tac",
+            "ok": "Persuadé que son comparse avait tout avoué, le meneur lâcha où le butin était enterré.",
+            "ko": "Laisser percer le bluff arracha un rictus glacé au bandit endurci, qui se mura plus encore."
+          },
+          {
+            "t": "Sans toucher au dossier, répéter mot pour mot les anciens propos d'un détenu d'un ton implacable",
+            "stat": "spe",
+            "ok": "Entendre ses tics de langage répétés à l'identique terrifia le suspect, qui passa aux aveux complets.",
+            "ko": "Un ton trop emporté brouilla l'ordre des questions et émoussa le contre-interrogatoire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me18",
+      "m": "scene",
+      "title": "Compléter le centre déchiré sur {a}",
+      "ladder": [
+        "un croquis de drainage pour le barrage du village",
+        "un schéma de charpente du grenier cantonal",
+        "un plan de réfection des parapets et bastions",
+        "un relevé d'amarrage du pont de bateaux du Hangang",
+        "une carte de défense de la poudrière de montagne",
+        "un plan d'ossature du pavillon d'hôtes provincial",
+        "des épures de grue à poulies pour Suwon Hwaseong",
+        "des planches de charpente de navires-tortues de la Marine",
+        "un plan directeur de consoles et piliers pour le Palais",
+        "une carte secrète des cols des huit provinces du Conseil"
+      ],
+      "scene": {
+        "setup": "L'humidité et les rats ont déchiré en plein centre {a}, bloquant les maîtres bâtisseurs à mi-chantier. Les échelles, portées et légendes mémorisées d'après l'original intact doivent combler le vide.",
+        "opts": [
+          {
+            "t": "Recalculer les repères de bordure et portées de piliers pour caler sans écart la charpente mémorisée",
+            "stat": "int",
+            "ok": "Traits interrompus et cotes rejoignirent net les quatre bords, arrachant des vivats aux maîtres charpentiers.",
+            "ko": "Estimer l'échelle d'une case trop juste décala le couloir central et obligea à tout retracer."
+          },
+          {
+            "t": "Tracer épaisseurs de trait et notes à l'encre rouge sur papier raccord dans la main du dessinateur royal",
+            "stat": "cra",
+            "ok": "Des tracés sans couture masquèrent la déchirure, rendant un plan directeur complet et utilisable.",
+            "ko": "Une règle qui glissa étala l'encre noire sur les fines cotes tracées en dessous."
+          },
+          {
+            "t": "Visualiser l'ossature en trois dimensions pour guider maçons et charpentiers étape par étape sur place",
+            "stat": "tac",
+            "ok": "Un enchaînement limpide garda les équipes efficaces jusqu'à un achèvement solide dans les temps.",
+            "ko": "Inverser deux étapes de pose obligea les porteurs à hisser deux fois de lourds blocs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me19",
+      "m": "scene",
+      "title": "Démasquer {a} à la voix et au timbre",
+      "ladder": [
+        "un escroc au bonneteau déguisé au marché",
+        "un serf fugitif en chapeau de jonc à l'auberge du bac",
+        "un bandit du canton voisin caché au marché nocturne",
+        "un contrebandier glissé parmi des colporteurs",
+        "un fugitif recherché en beaux habits dans la capitale",
+        "un rôdeur à la voix étouffée dans une ruelle surveillée",
+        "un espion déguisé en marchand au marché de Dongnae",
+        "un agent étranger grimé en courrier royal à Uiju",
+        "un meneur de fraude aux examens près des grilles",
+        "un instigateur de libelles mêlé aux pétitionnaires du palais"
+      ],
+      "scene": {
+        "setup": "Affublé de faux favoris et d'habits neufs, {a} se fond aisément dans la foule animée. Une finale montante singulière et un tic de souffle entendus jadis doivent trahir l'imposteur.",
+        "opts": [
+          {
+            "t": "Fermer les yeux pour filtrer le vacarme et comparer consonnes rauques et finales montantes à vos souvenirs",
+            "stat": "int",
+            "ok": "Une exclamation spontanée trahit exactement l'intonation mémorisée sous un dialecte feint.",
+            "ko": "Confondre un colporteur enrhumé avec le suspect provoqua un vain tumulte dans la rue."
+          },
+          {
+            "t": "Engager la conversation sur le pays natal ou les prix pour laisser échapper l'accent naturel",
+            "stat": "cha",
+            "ok": "Détendu par un échange chaleureux, le suspect trahit son accent natal au moment où les gardes approchaient.",
+            "ko": "Un regard méfiant alerta la cible, qui ne répondit plus que par des hochements de tête et des gestes."
+          },
+          {
+            "t": "Boucler sans bruit les deux bouts d'une ruelle sous le vent, puis tester son identité par un court échange codé",
+            "stat": "tac",
+            "ok": "Démasqué, le coupable prit la fuite droit dans les cordes tendues au fond de l'impasse bloquée.",
+            "ko": "En l'interpellant avant la fermeture de l'allée, on ne vit plus que son dos disparaître dans la foule."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me20",
+      "m": "scene",
+      "title": "Restaurer les partitions mensurales : {a}",
+      "ladder": [
+        "un chant alterné villageois de repiquage du riz en voie d'oubli",
+        "une ballade locale connue d'une seule vieille courtisane",
+        "un chant solennel de temple transmis uniquement de bouche à oreille",
+        "une mélodie solo secrète d'un vieux maître de geomungo",
+        "un air oublié de danse du sabre d'un pavillon local",
+        "un mouvement d'hymne rituel disparu du sanctuaire confucéen",
+        "une partition d'ensemble brûlée de l'Institut royal de musique",
+        "une grande suite d'origine Tang perdue après la guerre",
+        "un relevé de notes fines perdu de la musique rituelle du Jongmyo",
+        "une partition originale de banquet royal de l'époque de Sejong"
+      ],
+      "scene": {
+        "setup": "Sans dernier maître vivant ni feuillet écrit, {a} risque de disparaître. Il faut retrouver les hauteurs de notes et les battements de tambour sablier entendus une seule fois jadis pour remplir les cases de la notation en grille.",
+        "opts": [
+          {
+            "t": "Rejouer en tête les douze hauteurs de ton et subdivisions rythmiques pour encrer chaque case de la grille dans l'ordre",
+            "stat": "int",
+            "ok": "Soupirs et ornements vibrés revinrent intacts sur le papier, émouvant aux larmes les vieux musiciens de cour.",
+            "ko": "Allonger d'un demi-temps un changement de mesure au milieu décala les accents du tambour."
+          },
+          {
+            "t": "Chanter mélodie et syllabes rythmiques devant les musiciens en guidant leurs doigts sur cordes et trous",
+            "stat": "spe",
+            "ok": "Un phrasé vocal vivant permit aux maîtres de cithare et de flûte de retrouver l'ancienne grâce à l'unisson.",
+            "ko": "Une note aiguë brisée poussa le flûtiste à doigter un ton trop bas."
+          },
+          {
+            "t": "Tracer proprement points de temps rouges et caractères noirs sur papier de mûrier pour relier le recueil d'archives",
+            "stat": "cra",
+            "ok": "Des recueils impeccablement réglés entrèrent aux archives de l'Institut royal de musique comme manuels de référence.",
+            "ko": "Des lignes de grille tordues serrèrent les notes basses contre les repères voisins, gênant la lecture."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me21",
+      "m": "scene",
+      "title": "Déchiffrer les signaux codés : {a}",
+      "ladder": [
+        "les marques d'argot des chefs colporteurs",
+        "les signaux à fanions colorés des bateliers du port",
+        "les codes à claquettes des veilleurs de forteresse",
+        "les sceaux urgents des coursiers de relais",
+        "les tables de signaux à lanternes de la flotte du Sud",
+        "les listes mensuelles de mots de passe des Cinq Garnisons",
+        "les tables de feux et fumées des tours de guet du Nord-Ouest",
+        "les codes de pavillons et tambours du quartier général naval",
+        "les chiffres par décalage secrets du ministère de la Guerre",
+        "les registres d'urgence de relève de la Garde royale"
+      ],
+      "scene": {
+        "setup": "Des signaux urgents arrivent à minuit alors que les recueils sont sous clé ou effacés par la pluie. Des centaines de règles tournantes régissant {a} doivent ressurgir de mémoire pour décoder le message.",
+        "opts": [
+          {
+            "t": "Calculer de tête les décalages selon le cycle sexagésimal et la période solaire pour décrypter le message aussitôt",
+            "stat": "int",
+            "ok": "Le décodage immédiat transmit sans délai les alertes frontalières et évita le désastre.",
+            "ko": "Compter un mois intercalaire sur la table d'une année ordinaire produisit d'abord un texte brouillé."
+          },
+          {
+            "t": "Exiger un double mot de passe à la porte avant d'ouvrir pour démasquer d'éventuels leurres ennemis",
+            "stat": "tac",
+            "ok": "Surprendre un rôdeur récitant l'ancien mot de passe du mois dernier fit échouer un raid nocturne à la porte.",
+            "ko": "Un interrogatoire trop rigide retint un messager allié dehors et valut un blâme du commandant."
+          },
+          {
+            "t": "Faire répéter aux sentinelles fébriles des mots d'ordre nets et précis pour éviter toute hésitation",
+            "stat": "spe",
+            "ok": "Des réponses unanimes maintinrent une discipline sans faille sur les remparts jusqu'à l'aube.",
+            "ko": "Débiter trop vite des mots de passe presque homophones fit hisser le mauvais pavillon aux sentinelles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me22",
+      "m": "scene",
+      "title": "Inspecter sans registre des lots de {a}",
+      "ladder": [
+        "vingt ballots d'herbes séchées d'un apothicaire",
+        "lots d'éventails du Dano et nattes de bambou du district",
+        "paquets d'ormeaux et holothuries séchés du port",
+        "kakis séchés et miel de châtaignier de fin d'année",
+        "cent variétés d'herbes locales pour le Dispensaire public",
+        "poissons et fruits du jour pour les Cuisines royales",
+        "rouleaux de soie et ramie pour le Bureau des atours royaux",
+        "trois cents simples rares scellés pour la Clinique royale",
+        "tributs régionaux réunis pour les grands rites ministériels",
+        "grands présents du Nouvel An des gouverneurs des Huit Provinces"
+      ],
+      "scene": {
+        "setup": "Des cargaisons de {a} emplissent la cour quand une rafale emporte le bordereau dans la boue. Les listes par district, qualités et poids en catties aperçus une fois doivent guider l'appel oral.",
+        "opts": [
+          {
+            "t": "Énoncer les articles, qualités et poids exacts de chaque district dans l'ordre géographique face aux ballots",
+            "stat": "int",
+            "ok": "Sur plus de trois cents articles, deux coffres déclassés et un ballot incomplet furent repérés aussitôt.",
+            "ko": "Inverser les comptes de deux districts voisins obligea à recoller toutes les étiquettes de scellés."
+          },
+          {
+            "t": "Citer la qualité de l'an dernier et les prix du marché pour forcer un fournisseur rusé à remplacer les lots médiocres",
+            "stat": "biz",
+            "ok": "Rappeler le poids et l'éclat exacts de la livraison passée laissa le marchand sans voix et l'obligea à livrer le premier choix.",
+            "ko": "Exiger pour une maigre récolte le calibre des années d'abondance souleva des murmures dans la cour."
+          },
+          {
+            "t": "Saluer d'abord le mérite des commis et porteurs fourbus tout en alignant les files d'inspection",
+            "stat": "cha",
+            "ok": "Ces paroles bienveillantes détendirent les commis, qui signalèrent d'eux-mêmes les colis abîmés.",
+            "ko": "Aboyer des ordres hautains braqua les commis provinciaux et bloqua toute la file."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me23",
+      "m": "scene",
+      "title": "Reclasser les blocs mêlés : {a}",
+      "ladder": [
+        "des carreaux de bois du Classique des mille caractères",
+        "vingt planches déliées du Classique de la piété filiale",
+        "des planches renversées du Soutra du Cœur en atelier",
+        "des centaines de planches d'anthologie déplacées par la crue",
+        "des casses de caractères en bois d'un manuel agricole",
+        "des planches mêlées des Cinq Classiques à Sungkyunkwan",
+        "des caractères mobiles en bronze Gabinja dispersés",
+        "des tablettes d'index du Tripitaka en tri à Haeinsa",
+        "des dizaines de milliers de caractères des Annales au Chunchugwan",
+        "les casses maîtresses Jeongyuja d'édition royale au Kyujanggak"
+      ],
+      "scene": {
+        "setup": "L'effondrement d'une étagère a répandu {a} sur le sol, mêlant tomes et clés. Sans temps pour consulter un dictionnaire avant le tirage, il faut tout replacer de mémoire.",
+        "opts": [
+          {
+            "t": "Retrouver de tête traits des clés, tables de rimes et premiers signes de page pour trier au toucher",
+            "stat": "int",
+            "ok": "Des milliers de blocs et caractères retrouvèrent leur encoche sans aucune erreur, stupéfiant les graveurs.",
+            "ko": "Confondre deux casiers de caractères presque jumeaux laissa deux coquilles sur l'épreuve."
+          },
+          {
+            "t": "Lire d'un coup d'œil les caractères inversés et caler les plombs à niveau dans la cire d'abeille",
+            "stat": "cra",
+            "ok": "Lire les signes à l'envers sans effort donna des formes impeccables et des feuillets nets sans bavure.",
+            "ko": "Poser un caractère inversé tête en bas obligea à desserrer et refaire toute la forme."
+          },
+          {
+            "t": "Hisser à deux bras les lourdes piles de planches de chêne et bouleau sur les hauts rayons d'un seul élan",
+            "stat": "str",
+            "ok": "Des bras infatigables rangèrent des centaines de lourdes planches en hauteur, libérant le sol en avance.",
+            "ko": "Porter une pile trop haute épuisa les bras et faillit cogner une pierre d'angle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me24",
+      "m": "scene",
+      "title": "Retracer l'agencement altéré dans {a}",
+      "ladder": [
+        "un coffre d'une chambre latérale vide chez le voisin",
+        "une arrière-salle d'auberge quittée par un voyageur",
+        "un cabinet en désordre après la mutation du magistrat",
+        "le grenier d'un pavillon cambriolé chez un riche marchand",
+        "une cache sous le maître-autel d'un temple incendié",
+        "les tiroirs sous plancher d'un vieux relais fermé",
+        "la bibliothèque d'un puissant ministre perquisitionnée",
+        "une chambre de relais frontalier occupée par un émissaire étranger",
+        "un réduit scellé du sanctuaire ancestral d'un manoir noble",
+        "une chambre royale balayée après un cortège funèbre au palais"
+      ],
+      "scene": {
+        "setup": "Après le rangement soigné d'un intrus en fuite, rien dans {a} ne semble avoir bougé au premier regard. Pourtant l'angle des paravents, l'ordre des livres et la place des porte-pinceaux retenus jadis trahissent les recoins touchés.",
+        "opts": [
+          {
+            "t": "Superposer l'image gardée en mémoire à la pièce actuelle pour repérer un livre inversé et un pot à pinceaux déplacé",
+            "stat": "int",
+            "ok": "Repérer deux tomes inversés au troisième rayon mena droit à une double cloison cachant des papiers secrets.",
+            "ko": "S'attarder sur un vase déplacé pendant le ménage fit manquer une latte forcée tout près."
+          },
+          {
+            "t": "Reconstituer à rebours les pas de l'intrus depuis le seuil avant que personne ne piétine les traces",
+            "stat": "tac",
+            "ok": "Préserver une faible trace de cendre au coin d'une table fournit une preuve matérielle irréfutable.",
+            "ko": "Avancer tout droit au milieu de la pièce effaça une faible empreinte de boue sous vos propres sandales."
+          },
+          {
+            "t": "Évoquer doucement le chandelier déplacé devant le serviteur effrayé pour le faire parler",
+            "stat": "cha",
+            "ok": "Impressionné par votre clairvoyance et votre douceur, le serviteur décrivit fidèlement le visiteur nocturne.",
+            "ko": "Accuser durement le serviteur tremblant déclencha larmes et mutisme, rompant la piste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "me25",
+      "m": "scene",
+      "title": "Citer sur-le-champ les chiffres sur {a}",
+      "ladder": [
+        "les foyers et puits de trois cantons voisins",
+        "les jours de marché et distances de douze foires locales",
+        "les rizières imposables et retenues d'eau des villages",
+        "les chevaux de poste et effectifs de coursiers d'une préfecture",
+        "les réserves de grain de quarante districts du Chungcheong",
+        "les distances fluviales des soixante-et-onze greniers du Yeongnam",
+        "les remparts et vivres des forts frontaliers du Gwanseo",
+        "les effectifs navals et terrestres du Conseil de défense",
+        "les impôts fonciers des trois cent trente districts",
+        "le grand état royal du recensement, des taxes et de la défense"
+      ],
+      "scene": {
+        "setup": "En conseil d'urgence, sans le temps d'ouvrir les archives, des questions fusent sur {a}. Les chiffres de dizaines de registres doivent jaillir sans erreur.",
+        "opts": [
+          {
+            "t": "Tirer chaque donnée d'un casier mental classé par province et district jusqu'au dernier chiffre",
+            "stat": "int",
+            "ok": "Quand les commis apportèrent les grands livres, chaque dernier chiffre coïncidait au mot près sous les exclamations.",
+            "ko": "Confondre ancien et nouveau bilan sur un chiffre des dizaines causa une légère erreur."
+          },
+          {
+            "t": "Ajouter d'une voix ferme des comparaisons annuelles avec les districts voisins",
+            "stat": "spe",
+            "ok": "Éclairer les hausses et baisses derrière les chiffres mena le conseil à une décision rapide.",
+            "ko": "Égrener les chiffres bruts trop vite sema les greffiers et força à répéter."
+          },
+          {
+            "t": "Compenser de tête excédents et manques entre districts pour proposer l'échange au moindre coût de transport",
+            "stat": "biz",
+            "ok": "Jumeler deux districts voisins pour un échange direct évita les longs charrois et économisa de grosses sommes.",
+            "ko": "Équilibrer seulement les chiffres oublia un col escarpé qui rendit le charroi très coûteux."
+          }
+        ]
+      }
+    }
+  ]
+}

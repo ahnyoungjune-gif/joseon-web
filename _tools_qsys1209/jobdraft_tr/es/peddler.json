@@ -1,0 +1,1018 @@
+{
+  "job": "peddler",
+  "name": "Buhonero de hatillo",
+  "chapters": [
+    "Recadero de circuito mercantil",
+    "Mercero ambulante novato",
+    "Porteador de feria quinquenal",
+    "Buhonero de tierras remotas",
+    "Mercader de ruta por Tres Provincias",
+    "Subjefe de posada gremial local",
+    "Oficial gremial de mercado distrital",
+    "Jefe de filial gremial provincial",
+    "Jefe gremial de las Ocho Provincias",
+    "Gran Jefe de la Oficina de Buhoneros"
+  ],
+  "templates": [
+    {
+      "id": "pd01",
+      "m": "scene",
+      "title": "Sujetar {a} al sombrero de bambú para mostrar rango gremial",
+      "ladder": [
+        "un mechón pequeño de algodón fresco",
+        "un capullo de algodón con flor silvestre",
+        "un pompón de algodón con hilo azul",
+        "un copo de algodón con nudo carmesí",
+        "un broche de algodón y seda pentacolor",
+        "un emblema blanco del gremio Dongnae",
+        "un brote de seda y algodón de Jeonju",
+        "un fleco de algodón y placa de Pyeongyang",
+        "un blasón de algodón e hilo áureo de Ocho Provincias",
+        "un ramillete de algodón otorgado por el inspector real"
+      ],
+      "scene": {
+        "setup": "Antes de pisar un lejano camino comercial, hay que prender {a} con pulcritud a cada lado del sombrero de bambú trenzado. Tanto compañeros de ruta como guardias de los pasos reconocen este emblema como prueba de pertenencia legal al gremio.",
+        "opts": [
+          {
+            "t": "Cose firme el nudo interior con hilo fino de cáñamo para que lluvia y ráfagas no lo suelten",
+            "stat": "cra",
+            "ok": "Ni los vendavales de la cresta movieron el emblema, ganándose cordiales asentimientos de cada compañero al pasar.",
+            "ko": "Una puntada floja dejó torcer el mechón en plena marcha y un buhonero veterano reprochó el descuido."
+          },
+          {
+            "t": "Cuadra ambos lados según la estricta etiqueta de la posada y avanza con serena dignidad",
+            "stat": "cha",
+            "ok": "El porte impecable inspiró confianza inmediata y convenció a un posadero desconocido de ceder un cuarto superior.",
+            "ko": "Tanto empeño en la simetría tensó demasiado el barboquejo y dejó ambas sienes palpitando por el camino."
+          },
+          {
+            "t": "Alinea la inclinación del nudo con precisión al código secreto gremial de condado y cargo",
+            "stat": "int",
+            "ok": "Los guardias de otra provincia reconocieron la clave al instante y dieron paso libre a la carga.",
+            "ko": "Fijar izquierda y derecha al revés provocó un duro interrogatorio de un inspector del distrito vecino."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd02",
+      "m": "scene",
+      "title": "Extender {a} junto al pozo de una aldea serrana para atraer miradas",
+      "ladder": [
+        "paquetes de agujas envueltos en algodón",
+        "madejas de hilo de colores en carretes de bambú",
+        "peines finos de madera de abedul",
+        "frascos de aceite capilar de camelia",
+        "polveras blancas de flor de dondiego",
+        "espejitos de mano con nácar",
+        "horquillas plateadas de flor de ciruelo",
+        "carretes bermellón de cuerno de Namwon",
+        "bolsitas de seda bordadas con grullas",
+        "colgantes ornamentales de taller provincial"
+      ],
+      "scene": {
+        "setup": "Junto al pozo de una remota aldea serrana lejos de los mercados, despliegas {a} con orden sobre un paño de tela. Las aldeanas reunidas con mazos de lavar y cántaros de agua se acercan con miradas curiosas.",
+        "opts": [
+          {
+            "t": "Comparte animadas noticias de otros pueblos mientras pones con suavidad los géneros en sus manos",
+            "stat": "cha",
+            "ok": "Sonoras risas corrieron junto al pozo y se desataron delantales para pagar con monedas de cobre y grano medido.",
+            "ko": "La charla fue animada, pero pocas bolsas se abrieron y al caer la tarde hubo que cargar el fardo de vuelta."
+          },
+          {
+            "t": "Orienta el paño de muestra hacia la luz clara del sol para que brillen los colores y el fino acabado",
+            "stat": "tac",
+            "ok": "El brillo lustroso cautivó al instante a las recién casadas y formó una fila entusiasta de compradoras.",
+            "ko": "Una ráfaga seca arrojó polvo sobre las superficies pulidas y obligó a limpiarlas aprisa con la manga."
+          },
+          {
+            "t": "Acepta sésamo y huevos frescos a buen tipo de trueque de hogares escasos de monedas de cobre",
+            "stat": "biz",
+            "ok": "El trueque prendió en la aldea sin monedas y llenó un pesado saco de grano antes de partir.",
+            "ko": "Valorar de más los huevos truequeados dejó en el pueblo un margen apenas justo para cubrir el costo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd03",
+      "m": "scene",
+      "title": "Comerciar {a} entre puertos y aldeas serranas para lucrar",
+      "ladder": [
+        "alga wakame seca y soja de altura",
+        "tinajas de salazón de anchoa y cebada nueva",
+        "sal marina gruesa hervida y cáñamo crudo",
+        "abadejo seco y miel de risco de Jirisan",
+        "corvina seca trenzada y jengibre de Andong",
+        "mejillones secos y ramio fino de Hansan",
+        "huevas saladas de mújol y ginseng de Punggi",
+        "pepinos de mar secos y ginseng silvestre de Ganggye",
+        "langostinos secos y pieles de cibelina del norte",
+        "abulón seco palaciego y jade blanco en bruto"
+      ],
+      "scene": {
+        "setup": "Subir la captura costera por empinados puertos de montaña trae un animado trueque de {a} en la plaza de una aldea interior. Cada comarca valora lo que produce la otra y promete buenas ganancias si el cambio acierta.",
+        "opts": [
+          {
+            "t": "Sopesa con cuidado las cosechas recientes del interior y las capturas costeras para fijar el cambio exacto",
+            "stat": "biz",
+            "ok": "El trato justo contentó a ambas partes y dejó a buen recaudo un jugoso margen de ganancia.",
+            "ko": "Desconocer la caída del precio del grano en el interior mermó mucho las ganancias en la siguiente feria."
+          },
+          {
+            "t": "Revisa cada fardo a mano para aceptar solo género de primera, bien curado al mar y madurado al sol",
+            "stat": "int",
+            "ok": "Sin una sola cáscara vana mezclada, la mercancía selecta logró monedas extra en la próxima parada.",
+            "ko": "El envoltorio vistoso ocultaba género inferior por dentro y arrancó un hondo suspiro al deshacerlo."
+          },
+          {
+            "t": "Aprieta el paso por puertos empinados con la carga completa para adelantar a rivales hacia el valle",
+            "stat": "spe",
+            "ok": "Llegar al umbral de la aldea antes que cualquier rival aseguró las mejores condiciones en exclusiva.",
+            "ko": "La carrera sin aliento dejó el pecho jadeante y entorpeció el regateo al reunirse los aldeanos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd04",
+      "m": "scene",
+      "title": "Entregar {a} a parientes natales por la ruta del mercado",
+      "ladder": [
+        "una carta de saludo de una hija casada",
+        "una nota arrugada de un minero a su hogar",
+        "una sarta de monedas anudada de un peón",
+        "una carta de llegada segura de un erudito viajero",
+        "una misiva de regreso a salvo de un marinero",
+        "una sentida nota de un soldado de guarnición",
+        "una esquela de un escribano de posta a su madre",
+        "una sentida epístola familiar de un letrado exiliado",
+        "una carta de encargos de un comandante a su familia",
+        "una carta familiar lacrada de un intérprete enviado"
+      ],
+      "scene": {
+        "setup": "Confiando en la red de rutas de los buhoneros por las ocho provincias, alguien lejos de casa te confió {a} para entregar. Guardada a salvo de la lluvia dentro del chaleco, debe llegar intacta a un apartado patio familiar.",
+        "opts": [
+          {
+            "t": "Envuelve el paquete dos veces en papel aceitado y cóselo firme dentro del bolsillo interior",
+            "stat": "cra",
+            "ok": "Pese a chubascos y rachas del río, no se arrugó ni una esquina antes de llegar limpia a manos familiares.",
+            "ko": "El sudor caló levemente el doblez y emborronó apenas los trazos de pincel exteriores."
+          },
+          {
+            "t": "Pregunta a los mayores en cada cruce por el linaje local y las placas del portón para dar con la casa",
+            "stat": "int",
+            "ok": "Rastrear incluso una mudanza sin aviso a otro callejón permitió entregar el recado antes del ocaso.",
+            "ko": "Confundir la casa de unos primos del mismo apellido desvió los pasos por callejuelas equivocadas."
+          },
+          {
+            "t": "Lee cada línea en voz alta con calidez para padres iletrados y cuéntales del buen ánimo de su hijo",
+            "stat": "cha",
+            "ok": "Enjugándose lágrimas de gratitud, los ancianos ofrecieron arroz con cebada humeante y monedas de viaje.",
+            "ko": "La voz seca y vacilante asustó a los mayores, que temieron malas noticias antes de aclararse el mensaje."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd05",
+      "m": "scene",
+      "title": "Entonar {a} a la entrada del mercado de cinco días para atraer público",
+      "ladder": [
+        "una cantinela rítmica al son de tijeras de melcocha",
+        "una copla de juglar errante enumerando mercancías",
+        "una llamada de regateo con palmadas de mercado",
+        "una canción de buhonero al compás de la baqueta",
+        "una tonada pregón de cantor sureño",
+        "una balada ingeniosa sobre joyas de ocho provincias",
+        "una melodía festiva gremial con tambor de cintura",
+        "una balada magistral que congrega multitudes",
+        "una gran loa de mercado que detiene a los transeúntes",
+        "el himno insignia gremial que resuena en mercados capitalinos"
+      ],
+      "scene": {
+        "setup": "Una estera de paja yace tendida en un rincón bullicioso del mercado, pero los clientes siguen yéndose a puestos rivales. Aclarar la garganta para entonar {a} debe atraer hacia aquí los pasos curiosos.",
+        "opts": [
+          {
+            "t": "Proyecta una voz profunda desde el diafragma para que el pregón cruce nítido toda la plaza",
+            "stat": "str",
+            "ok": "Las notas resonantes atrajeron curiosos hasta de los puestos de arroz lejanos para rodear la estera.",
+            "ko": "Forzar demasiado la garganta dejó la voz ronca a los dos versos y solo salieron toses secas."
+          },
+          {
+            "t": "Mezcla el habla local con sátira pícara de manías cotidianas hasta hacer reír a carcajadas",
+            "stat": "cha",
+            "ok": "Entre aplausos y risotadas, los compradores encantados abrieron sus bolsas sin reparo junto a la estera.",
+            "ko": "Una broma se pasó de osada y un letrado severo chasqueó la lengua antes de alejarse."
+          },
+          {
+            "t": "Colócate a favor del viento en el acceso al embarcadero por donde más gente entra al mercado",
+            "stat": "tac",
+            "ok": "Viajar en la brisa por la calle mayor convirtió la estera en el punto más concurrido del mercado.",
+            "ko": "El martilleo de una herrería contigua tapó la letra y dejó escaso público."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd06",
+      "m": "scene",
+      "title": "Conservar sin humedad {a} en una taberna serrana azotada por la lluvia",
+      "ladder": [
+        "atados de papel de morera dentro del chaleco",
+        "una bolsa de cuero con musgo yesquero seco",
+        "pacas de pescado seco curado en sal",
+        "retazos de seda teñida para bordar",
+        "sacos de red con hierbas medicinales secas",
+        "lotes de abanicos plegables de bambú encolados",
+        "estuches finos de pinceles y barras de tinta",
+        "cajas de cintas nupciales con pan de plata",
+        "cajas de resonancia de paulonia para cítara",
+        "grandes balas de papel de algodón blanco superior"
+      ],
+      "scene": {
+        "setup": "Cortinas de lluvia torrencial obligan a refugiarse bajo una humilde taberna en lo alto del puerto, pero una espesa humedad impregna el porche de tierra. Si el agua cala en {a} para el mercado de mañana, su valor se desploma.",
+        "opts": [
+          {
+            "t": "Pide a la posadera un estante alto sobre el fogón de la cocina para alejar los fardos del frío del suelo",
+            "stat": "tac",
+            "ok": "El calor suave del hogar ahuyentó toda humedad y mantuvo cada bulto crujiente hasta el alba.",
+            "ko": "Dejar una esquina demasiado cerca del tiro chamuscó de amarillo opaco el envoltorio exterior."
+          },
+          {
+            "t": "Envuelve firme la carga en capas de papel aceitado con cera y paja seca de arroz bajo cordel anudado",
+            "stat": "cra",
+            "ok": "Ni la bruma del alba ni el goteo del alero calaron un solo pliegue, conservando sequedad intacta.",
+            "ko": "Una costura mal doblada en la esquina dejó entrar la bruma nocturna y humedeció un borde exterior."
+          },
+          {
+            "t": "Invita rondas de licor de arroz a los huéspedes del cuarto estrecho para ganar un rincón seco sobre el suelo caldeado",
+            "stat": "cha",
+            "ok": "Los viajeros alegres hicieron sitio gustosos y cedieron el rincón más cálido y seco para el valioso fardo.",
+            "ko": "Se gastaron monedas en vino y un durmiente ebrio acabó pateando el fardo sin parar en la oscuridad."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd07",
+      "m": "scene",
+      "title": "Trasladar {a} entre comarcas para aprovechar la diferencia de precios",
+      "ladder": [
+        "harina de trigo sarraceno para una aldea con mala cosecha",
+        "raíces de cálamo antes del festival de Dano",
+        "hilo de algodón para aldeas en época de telar",
+        "camarón salado para pueblos próximos al kimchi",
+        "pinceles de marta para aldeas letradas antes de los exámenes",
+        "manojos de incienso para un rito oficial de lluvia",
+        "cuencos de madera tallada para distritos con bodas de otoño",
+        "rosarios de cuentas junto a templos en pleno arce otoñal",
+        "ristras de caqui seco para ferias de Año Nuevo en la capital",
+        "píldoras calmantes en la ruta de un enviado imperial"
+      ],
+      "scene": {
+        "setup": "Mercancías baratas y abundantes en el mercado del valle bajo alcanzan precios regios tras el paso de montaña. Llevar {a} a tiempo promete triplicar o cuadruplicar la ganancia habitual.",
+        "opts": [
+          {
+            "t": "Calcular hacia atrás desde ferias vecinas y picos estacionales para comprar en el momento exacto",
+            "stat": "biz",
+            "ok": "Desempacar justo en la mañana de mayor escasez permitió vender cada pieza de la estera al precio pedido.",
+            "ko": "Llegar un ciclo de mercado después que los rivales obligó a liquidar la carga a tarifas corrientes."
+          },
+          {
+            "t": "Avanzar rápido por atajos húmedos de rocío en la cresta para llegar al toque de apertura",
+            "stat": "spe",
+            "ok": "Alcanzar los cobertizos del mercado antes de disiparse la bruma aseguró el mejor puesto de esquina.",
+            "ko": "Un traspié en el sendero oscuro obligó a un rodeo que tardó más que el camino real."
+          },
+          {
+            "t": "Mostrar cobre al contado al reunir lotes dispersos del valle para rebajar aún más el costo",
+            "stat": "tac",
+            "ok": "El bajo costo de compra permitió vender algo más barato que el pueblo y aún embolsar buena ganancia.",
+            "ko": "Regatear con tacañería ofendió al productor y dejó la carga de la espalda medio vacía."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd08",
+      "m": "scene",
+      "title": "Reunir fondos del gremio para cuidar a {a} en el patio de la posada",
+      "ladder": [
+        "un compañero novato con un esguince de tobillo",
+        "un compañero primerizo tiritando de fiebre",
+        "un viejo cargador desplomado en un granero",
+        "un camarada de ruta serrana picado por bichos venenosos",
+        "una buhonera de mercería postrada por el aire helado",
+        "un colega congelado de regreso de las rutas del norte",
+        "un subjefe vecino herido al repeler bandidos",
+        "un veterano jefe de sección rendido por el exceso de labor",
+        "deudos desamparados tras una ola de peste",
+        "un anciano del gremio agotado tras toda una vida en los caminos"
+      ],
+      "scene": {
+        "setup": "Obligados por la ley del gremio a tratar como familia a los compañeros de ruta, un aviso circular reúne a todos en el patio al caer la tarde. Contar la situación de {a} en posadas lejanas debe juntar monedas para medicina y gachas.",
+        "opts": [
+          {
+            "t": "Vaciar primero la bolsa propia en el cuenco mientras se apela de corazón a la hermandad",
+            "stat": "cha",
+            "ok": "Las palabras sinceras humedecieron ojos en el patio y reunieron monedas de sobra para medicinas y víveres.",
+            "ko": "Un discurso demasiado vehemente hizo que buhoneros con bolsas vacías retrocedieran incómodos al fondo."
+          },
+          {
+            "t": "Fijar cuotas justas según las ventas, equilibrando a grandes mercaderes y aprendices sin fondos",
+            "stat": "biz",
+            "ok": "Las cuotas equitativas no causaron quejas y cuadraron con limpieza el libro de socorro del gremio.",
+            "ko": "Discutir los tramos de aporte desató disputas menores que turbaron la solemnidad de la reunión."
+          },
+          {
+            "t": "Correr directo por las boticas del pueblo para conseguir sobres de hierbas a crédito del gremio",
+            "stat": "spe",
+            "ok": "La cocción humeante llegó al lecho antes de acabar el recuento y sacó al enfermo del peligro.",
+            "ko": "Correr por callejones cerrados retrasó hasta el alba el hallazgo de una botica abierta."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd09",
+      "m": "scene",
+      "title": "Lograr permiso del gremio para montar puesto en {a}",
+      "ladder": [
+        "una pequeña plaza de mercado matinal al pie del monte",
+        "un rincón del mercado ribereño de medio día",
+        "el acceso al mercado de cinco días tras la muralla",
+        "el pasillo central del mercado en la posta del cruce",
+        "un patio de abastos militares ante la guarnición",
+        "una bulliciosa hilera de puestos en la capital provincial",
+        "un recinto ferial fronterizo en puerto limítrofe",
+        "un patio de comercio de ginseng intramuros en Gaeseong",
+        "el mercado mayorista de pescado Chilpae en Hanyang",
+        "un sitio clave del Gran Mercado Baeogae en Hanyang"
+      ],
+      "scene": {
+        "setup": "Adentrarse en tierra extraña para abrir fardos en {a} atrae miradas recelosas de los puesteros locales. Ganarse una buena acogida exige rendir respeto formal del gremio al supervisor del mercado.",
+        "opts": [
+          {
+            "t": "Sostener el sombrero de bambú al pecho y saludar a los mayores con jerga gremial y venias",
+            "stat": "int",
+            "ok": "Encantado por la cortesía tradicional, el anciano local palmeó su rodilla y cedió un sitio soleado.",
+            "ko": "Titubear en una frase de la jerga despertó sospechas de vagabundo y valió un rincón polvoriento."
+          },
+          {
+            "t": "Prometer vender solo rarezas foráneas que jamás compitan con los géneros de los puesteros locales",
+            "stat": "tac",
+            "ok": "Atraer clientela nueva sin tocar el sustento local ganó vítores por toda la hilera de puestos.",
+            "ko": "La mitad del fardo coincidía con mercancía local y tuvo que quedarse atada en el envoltorio."
+          },
+          {
+            "t": "Servir vino de arroz natal y bocados en bandeja para agasajar con largueza a los jefes locales",
+            "stat": "cha",
+            "ok": "Las copas compartidas hicieron hermanos de extraños y aseguraron buen puesto para la próxima feria.",
+            "ko": "Los brindis animosos sellaron la amistad, aunque el gasto de agasajo dejó escaso margen el primer día."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd10",
+      "m": "scene",
+      "title": "Cruzar {a} en formación cerrada contra fieras y bandidos",
+      "ladder": [
+        "el Paso del Zorro cubierto de juncos plateados",
+        "la Cresta del Olmo envuelta en niebla",
+        "el Paso de la Bellota rondado por jabalíes",
+        "el Paso del Abedul con rumores de bandidos",
+        "el Paso de las Nueve Curvas de riscos cortados",
+        "la Cresta Hangyeryeong de aullidos de lobo",
+        "el Paso nevado de Daegwallyeong en la cordillera",
+        "la Garganta Chupungnyeong acechada por salteadores",
+        "el Paso Mungyeong Saejae con huellas de tigre",
+        "el norteño paso Macheonnyeong rondado por jinetes"
+      ],
+      "scene": {
+        "setup": "Una veintena de buhoneros se reúne al pie del escarpado {a}, donde viajar solo arriesga carga y vida. Antes de caer la luz, hay que cerrar filas y empuñar varas de fresno para franquear la cumbre.",
+        "opts": [
+          {
+            "t": "Apostar cargadores recios delante y detrás tocando gongs y platillos para marchar con brío",
+            "stat": "tac",
+            "ok": "Las filas prietas y el bronce resonante mantuvieron a las sombras en el bosque sin un solo asalto.",
+            "ko": "Los mayores lentos se rezagaron tras la vanguardia ágil y obligaron a parar a media ladera."
+          },
+          {
+            "t": "Empuñar un grueso cayado de fresno a dos manos al frente para abrir paso entre la maleza",
+            "stat": "str",
+            "ok": "El firme empuje de vanguardia disipó el miedo atrás y llevó a toda la columna ágilmente por la cima.",
+            "ko": "Apartar troncos caídos agotó las piernas y dejó las rodillas temblando durante el descenso."
+          },
+          {
+            "t": "Interpretar cantos de aves asustadas y ramas rotas para elegir un sendero libre de emboscadas",
+            "stat": "int",
+            "ok": "Detectar a tiempo las trampas de cuerda desvió al grupo a salvo por una vieja senda de cazadores.",
+            "ko": "Un rodeo excesivo por crestas altas se alargó hasta la noche y exigió encender antorchas de pino."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd11",
+      "m": "scene",
+      "title": "Golpear {a} para detectar fisuras antes de cargar",
+      "ladder": [
+        "pequeñas vaporeras de barro con esmalte de ceniza",
+        "ollas de barro rojo para tisanas",
+        "tinajas barrigudas de loza para salmuera",
+        "cazuelas y ollas rústicas de barro",
+        "calderos de hierro fundido con sus tapas",
+        "jarras de vino de arroz gris azulado",
+        "cuencos lustrosos de latón martillado",
+        "grandes tinajas de salsa de soja para patios señoriales",
+        "cajas apilables de porcelana para dulces",
+        "enormes calderos de hierro para cocina de templo"
+      ],
+      "scene": {
+        "setup": "Recién salidos de horno y fundición, los lotes de {a} requieren un toque cuidadoso de nudillo antes de atarlos al cargador. Una sola grieta oculta estallará en pedazos con los baches del camino.",
+        "opts": [
+          {
+            "t": "Contener el aliento y golpear suave cada borde para distinguir el tañido claro del sonido sordo",
+            "stat": "int",
+            "ok": "Detectar fallas apenas apagadas al instante permitió cambiar cada pieza dañada en el propio horno.",
+            "ko": "El bullicio ocultó un sonido sordo y una vasija agrietada se partió en mitad del paso."
+          },
+          {
+            "t": "Encajar almohadillas de paja y manojos de pino entre cada pieza para evitar roces",
+            "stat": "cra",
+            "ok": "Incluso treinta li de sendas pedregosas dejaron cada borde intacto sin una sola mella.",
+            "ko": "El relleno escaso de pino en la base dejó chocar dos bordes y raspó su esmalte."
+          },
+          {
+            "t": "Reclamar con firmeza al maestro alfarero por colar piezas falladas y exigir una vasija extra",
+            "stat": "biz",
+            "ok": "Apenado ante la vista aguda, el dueño reempacó piezas selectas y añadió un cuenco gratis.",
+            "ko": "Insistir con demasiado ardor desató una riña ruidosa que consumió las mejores horas de marcha."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd12",
+      "m": "scene",
+      "title": "Empacar {a} de alto valor en poco bulto para ganar más",
+      "ladder": [
+        "retazos de tela teñida y dedales bordados",
+        "hilos de seda y estuches de bambú para agujas",
+        "horquillas de plata y estuches con anillos de jade",
+        "saquitos de almizcle y pinzas de latón",
+        "cuentas de perla y cucharillas de jadeíta",
+        "cinabrio bermellón y papel amarillo de talismán",
+        "prendedores de coral y botones de ámbar",
+        "cuentas de vidrio occidentales y plumas de pavo real",
+        "incienso de borneol y anillos gemelos de oro puro",
+        "espejos de plata de Waegwan y peines de carey"
+      ],
+      "scene": {
+        "setup": "En circuitos de cien li, artículos compactos y valiosos como {a} superan a bultos baratos para aligerar el paso. Cada bandeja dividida del cofre de paulonia debe encajar al ras sin desperdiciar espacio.",
+        "opts": [
+          {
+            "t": "Ordenar las piezas por ganancia según peso para repartir el capital entre las bandejas",
+            "stat": "biz",
+            "ok": "El peso del fardo cayó a la mitad mientras la ganancia neta de la ruta se duplicó limpiamente.",
+            "ko": "Cargar solo artículos de lujo frenó el giro de monedas en mercados rurales modestos."
+          },
+          {
+            "t": "Armar separadores acolchados de seda para que los adornos finos no se rayen entre sí",
+            "stat": "cra",
+            "ok": "Al abrir la tapa brillaba como un joyero y arrancó suspiros de asombro a las damas nobles.",
+            "ko": "El relleno de seda demasiado grueso quitó espacio y obligó a dejar fuera varias piezas."
+          },
+          {
+            "t": "Averiguar rumores de banquetes y bodas en la ruta para empacar solo artículos de venta segura",
+            "stat": "int",
+            "ok": "Cada familia comprometida halló los adornos exactos que buscaba y vació la caja al instante.",
+            "ko": "Confiar en rumores falsos llevó modas ajenas a la costumbre local que volvieron sin vender."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd13",
+      "m": "scene",
+      "title": "Cambiar cargas pesadas de monedas de {a} por libranzas mercantiles",
+      "ladder": [
+        "dos sartas de cobre de ventas de cebada",
+        "manojos de monedas Sangpyeong Tongbo de la ruta",
+        "sacos de cobres por pescado seco en el puerto",
+        "una faja pesada con lo cobrado por veinte fardos de cáñamo",
+        "cinco sartas pagadas por lotes de hierbas medicinales",
+        "arcas de madera con cobre de giras por el sur",
+        "cien nyang por la venta de ginseng de Gaeseong",
+        "un carro de monedas por suministros provinciales",
+        "mil nyang de capital conjunto invertido del gremio",
+        "la gran liquidación de una gira por ocho provincias"
+      ],
+      "scene": {
+        "setup": "Las buenas ventas hacen que el peso de {a} tire de la cintura con dolor y atraiga miradas de bandidos en pasos solitarios. Visitar a un gran corredor de confianza cambia el pesado cobre por un pagaré cobrable en la siguiente sucursal.",
+        "opts": [
+          {
+            "t": "Compara con cuidado comisiones y reservas de efectivo locales para tratar con el corredor más sólido",
+            "stat": "biz",
+            "ok": "Las bajas comisiones y el pago inmediato en moneda nueva multiplicaron tu capital sin tropiezos.",
+            "ko": "Elegir un corredor pequeño y barato te obligó a esperar en el pueblo hasta reunir efectivo."
+          },
+          {
+            "t": "Verifica línea a línea las dos mitades del sello partido y los trazos cifrados del pagaré rasgado",
+            "stat": "int",
+            "ok": "Las contraseñas infalsificables te dieron total calma para dormir a pierna suelta en cada posada.",
+            "ko": "Doblar el vale antes de secarse la tinta corrió el sello y complicó su comprobación en destino."
+          },
+          {
+            "t": "Oculta el pagaré real bajo la planta del calcetín y lleva una bolsa falsa al cinto ante salteadores",
+            "stat": "tac",
+            "ok": "Un ratero de taberna solo robó la bolsa señuelo del cinto, dejando intactas tus ganancias.",
+            "ko": "Esconder tanto el vale desató una búsqueda frenética en el embarcadero para recordar en qué calcetín iba."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd14",
+      "m": "scene",
+      "title": "Cazar rumores de mercado sobre {a} en la sala del corredor al cierre",
+      "ladder": [
+        "la cosecha primaveral de hierbas en cantones vecinos",
+        "la cosecha de capullos de seda al otro lado del río",
+        "la captura costera de corvina amarilla en la orilla",
+        "la recolecta de hierbas medicinales en claros altos",
+        "los avisos de sequía y lluvia en las llanuras del sur",
+        "la llegada de pieles por la frontera norte",
+        "el comercio de cobre en Dongnae Waegwan",
+        "los precios de seda Qing en la puerta de Uiju",
+        "los envíos en barco de wakame y mandarinas de Jeju",
+        "las cuotas cambiantes de compra del Buró de Tributos"
+      ],
+      "scene": {
+        "setup": "Al caer la tarde, buhoneros de las ocho provincias se reúnen bajo los faroles de la taberna inclinando tazones de vino turbio de arroz. Extraer datos fiables sobre {a} entre charlas sueltas decide el éxito o la pérdida en la ruta.",
+        "opts": [
+          {
+            "t": "Haz circular un plato generoso de bocados salados para soltar la lengua de un veterano viajero",
+            "stat": "cha",
+            "ok": "Animado por el buen trato, el veterano te susurró una escasez regional aún sin anunciar.",
+            "ko": "Servir rondas con tanto entusiasmo embotó tu memoria y al alba habías olvidado cada dato."
+          },
+          {
+            "t": "Contrasta fanfarronadas con cosechas reales para filtrar bulos y hallar la tendencia cierta",
+            "stat": "int",
+            "ok": "Mientras los rivales seguían falsos rumores, ir en dirección opuesta te dio ventas sin rival.",
+            "ko": "Demasiado escepticismo te hizo descartar un dato real y perder la mejor ocasión de compra."
+          },
+          {
+            "t": "Oculta tus propios planes de ruta mientras sondeas qué mercancía llevan tus competidores",
+            "stat": "tac",
+            "ok": "Saber qué cargaban tus rivales te permitió virar a tiempo hacia una plaza poco concurrida.",
+            "ko": "Tu silencio reservado pareció sospechoso y enfrió la conversación alrededor de la estera."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd15",
+      "m": "scene",
+      "title": "Fiar {a} a un cliente habitual de la sierra hasta el próximo mercado",
+      "ladder": [
+        "un carrete de hilo para una viuda apurada por coser",
+        "retazos de tela listada para la chaqueta del primer año",
+        "un peine de azufaifo para peinar a una madre anciana",
+        "un paquete de raíz de regaliz para un padre enfermo",
+        "una polvera para el ajuar de una futura novia",
+        "un mango de azada de repuesto en plena escarda",
+        "tela de cáñamo para sudario en un hogar en duelo",
+        "manojos de wakame seco para el caldo de una recién parida",
+        "tres pares de sandalias de paja para el examen de un erudito",
+        "una medida de sal para una aldea serrana en escasez"
+      ],
+      "scene": {
+        "setup": "Un cliente fiel de la sierra al que visitas cada estación duda por no tener cobre encima y admite que necesita con urgencia {a}. Cumplir tu palabra gana un cliente de por vida, pero fiar sin tino puede atar tu capital.",
+        "opts": [
+          {
+            "t": "Evalúa con justicia la laboriosidad del hogar y fija un pago claro en grano tras la cosecha otoñal",
+            "stat": "biz",
+            "ok": "Al volver en la cosecha recibiste colmadas medidas de alubias y sésamo por encima del precio.",
+            "ko": "Sobreestimar la cosecha dejó la mitad del saldo primaveral sin cobrar tras la nieve invernal."
+          },
+          {
+            "t": "Salva el orgullo del dueño con una sonrisa franca y entrega el encargo sin trabas por buena voluntad",
+            "stat": "cha",
+            "ok": "Los elogios agradecidos corrieron por el valle y te ganaron diez nuevos hogares fijos en la ruta.",
+            "ko": "Omitir apuntes escritos por cortesía dejó luego a ambas partes dudando de la suma exacta."
+          },
+          {
+            "t": "Talla muescas iguales de artículo y fecha en dos mitades de bambú para que cada parte guarde una",
+            "stat": "cra",
+            "ok": "Las muescas de bambú cuadraron las cuentas sin tinta ni margen de error, evitando toda disputa.",
+            "ko": "Tallar las muescas con prisa torció el corte e hizo que las dos mitades encajaran algo torcidas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd16",
+      "m": "scene",
+      "title": "Pedir pasaje en {a} cuando la crecida frena el transbordador",
+      "ladder": [
+        "un esquife de juncos de pescador",
+        "una balsa de troncos de leñador",
+        "un bote auxiliar remolcado junto a una barcaza de sal",
+        "una barca de pesca de antes del alba",
+        "un rincón en la barca de correo del magistrado",
+        "una barca de madera con arroz de limosna",
+        "un bote de abasto tras un barco de grano tributario",
+        "una barcaza de broza compartida por colegas del gremio",
+        "una barca de proa férrea rompiendo hielo del Daedong",
+        "la amplia cubierta de un mercante en Mapo"
+      ],
+      "scene": {
+        "setup": "La corriente brava mantiene amarrado el transbordador público, pero perder el mercado de mañana al otro lado arruinaría toda la gira. Al buscar por la orilla hallas {a} soltando amarras, tu única ocasión para rogar pasaje.",
+        "opts": [
+          {
+            "t": "Ofrece un peine fino de abedul y aceite capilar de tu fardo en lugar de monedas de pasaje",
+            "stat": "cha",
+            "ok": "Indiferente a las monedas, el barquero sonrió al ver un regalo para su esposa y te hizo sitio en proa.",
+            "ko": "Ofrecer aceite femenino a un barquero viudo causó un incómodo apuro buscando tabaco a cambio."
+          },
+          {
+            "t": "Evalúa la línea de flotación y la corriente, prometiendo centrar el fardo para equilibrar la nave",
+            "stat": "int",
+            "ok": "Tu buen ojo fluvial convenció al barquero y cruzaste con tu fardo sin retrasos ni percances.",
+            "ko": "Buen cálculo de la corriente, pero al embarcar una bota se hundió hasta la rodilla en el fango."
+          },
+          {
+            "t": "Arremángate y ofrece brazos firmes con la pértiga y el remo para compartir el esfuerzo",
+            "stat": "str",
+            "ok": "Tu fuerza de cargador llevó la barca al banco de arena opuesto mucho más rápido que un solo remero.",
+            "ko": "Tu pértiga torpe salpicó agua sobre la borda y te ganó agrios refunfuños del timonel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd17",
+      "m": "scene",
+      "title": "Sancionar ante la logia a {a} por estafar a compradores",
+      "ladder": [
+        "un novato pillado aguando aceite de sésamo",
+        "un buhonero ocultando pescado pasado bajo el fresco",
+        "un vendedor rebajando aceite de camelia con manteca",
+        "un chalanero vendiendo latón pulido como oro",
+        "un salinero limando peso a las pesas de balanza",
+        "un herbolario mezclando raíces mohosas en fardos",
+        "un pañero tiesando seda gastada con mucho almidón",
+        "un subjefe codicioso invadiendo la ruta ajena",
+        "un estafador errante con insignia falsificada",
+        "un oficial corrupto metiendo mano al fondo gremial"
+      ],
+      "scene": {
+        "setup": "Sorprendido manchando la reputación vital del gremio, {a} comparece ante la asamblea abierta de la logia. Si los vecinos engañados no ven justicia ni firme disciplina, todas las plazas del condado podrían cerrarse.",
+        "opts": [
+          {
+            "t": "Lee en voz alta los viejos estatutos, retira la insignia del sombrero y exige restitución total",
+            "stat": "int",
+            "ok": "El fallo imparcial ganó gran respeto del mercado hacia el honor y control propio del gremio.",
+            "ko": "Debatir artículos retrasó el reembolso a los afectados y atrajo miradas frías en la puerta del mercado."
+          },
+          {
+            "t": "Visita en persona a los afectados con honda reverencia y repón lo estafado con fondos del gremio",
+            "stat": "cha",
+            "ok": "Los clientes conmovidos alabaron la integridad gremial y juraron comprar solo a miembros con insignia.",
+            "ko": "Los compradores perdonaron el agravio, aunque el fuerte gasto desató quejas en la siguiente junta."
+          },
+          {
+            "t": "Sitúa equipos rotativos de inspección en cada entrada del mercado para cortar futuros engaños",
+            "stat": "tac",
+            "ok": "Las inspecciones sorpresa erradicaron mercancía mala y elevaron las ventas en todo el condado.",
+            "ko": "Tantos registros molestaron a compañeros honestos, que se quejaron de demoras innecesarias."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd18",
+      "m": "scene",
+      "title": "Remendar y atar {a} en un camino lleno de ampollas",
+      "ladder": [
+        "sandalias gastadas de paja de arroz floja",
+        "sandalias acolchadas de paja y enea tejida",
+        "sandalias de corteza de cáñamo bien trenzado",
+        "vendas de algodón que ciñen las pantorrillas",
+        "sandalias de marcha con suela de cuero vacuno",
+        "raquetas de vid de kudzu para laderas heladas",
+        "zuecos altos de madera para lodazales",
+        "sandalias de junco tupido para senderos pedregosos",
+        "botas invernales con forro de piel contra heladas",
+        "sandalias finas de cáñamo con punta de seda"
+      ],
+      "scene": {
+        "setup": "Recorrer caminos de cien li deja los talones en carne viva, e incluso el par de repuesto de {a} al cinto lleva los cordones flojos. Descansar bajo un pabellón del camino brinda una pausa para curar ampollas y ajustar punteras.",
+        "opts": [
+          {
+            "t": "Drena las ampollas con hilo de algodón limpio y reteje las tiras ajustadas a la forma del pie",
+            "stat": "cra",
+            "ok": "El calce como un guante hizo que los treinta li restantes por la cresta parecieran volar.",
+            "ko": "Apretar demasiado la puntera entumeció los dedos y obligó a parar otra vez a desatar."
+          },
+          {
+            "t": "Aprieta los dientes ante el dolor y cambia el paso para llegar al patio de la posada antes del ocaso",
+            "stat": "str",
+            "ok": "Tus piernas férreas alcanzaron la posada antes de anochecer, donde agua tibia con sal calmó el dolor.",
+            "ko": "Forzar los talones irritados ahondó las ampollas y te hizo salir cojeando tarde al alba."
+          },
+          {
+            "t": "Aplica cataplasma de hojas de sauce de ribera en el empeine y dosifica los descansos por igual",
+            "stat": "tac",
+            "ok": "La hinchazón bajó por completo y llegaste a la plaza del mercado justo con la campana inicial.",
+            "ko": "La sombra fresca del pabellón te venció en una siesta hasta que el sol alto forzó el trote."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd19",
+      "m": "scene",
+      "title": "Presentar con gracia una selección de {a} en un patio noble interior",
+      "ladder": [
+        "fajas bordadas del primer año para un joven heredero",
+        "horquillas de flor de ciruelo para una recién casada",
+        "sortijas lisas de jade blanco para la matrona mayor",
+        "lentes de carey para lectura de una dama viuda",
+        "goteros de porcelana floral para estudio de doncella",
+        "colgantes de ámbar para la señorita del pabellón",
+        "ribetes en pan de oro para túnica de dama ministerial",
+        "coronillas nupciales esmaltadas para casa de ministro",
+        "adornos capilares de jade para damas de la princesa",
+        "dagas de plata con fénix gemelos aptas para la corte"
+      ],
+      "scene": {
+        "setup": "Llamado tras la puerta interior de una mansión noble vedada a forasteros, un surtido de {a} reposa tendido ante la galería con celosía de bambú. Una palabra tosca conlleva expulsión inmediata, pero el gusto refinado gana una gran mecenas.",
+        "opts": [
+          {
+            "t": "Mantén la vista baja hacia las tablas y explica con serena elegancia los motivos propicios",
+            "stat": "cha",
+            "ok": "Tus modales impecables y palabras finas cautivaron a la matrona, que encargó ajuares completos.",
+            "ko": "Los nervios apagaron tanto tu voz que la ama de llaves tras la celosía preguntó tres veces."
+          },
+          {
+            "t": "Ajusta de antemano las piezas a la sobriedad o boato familiar y a la edad de quien las lucirá",
+            "stat": "int",
+            "ok": "Elegir obras maestras sobrias, acordes al orgullo austero de la familia, ganó la confianza duradera de la señora.",
+            "ko": "Mostrar primero adornos llamativos valió un reproche por derroche antes de abrir los fardos más sencillos."
+          },
+          {
+            "t": "Dejar el regateo aparte y fiar las mejores piezas a prueba para que el apego nazca solo",
+            "stat": "biz",
+            "ok": "Al volver el día acordado, pagaron el precio completo más una generosa propina para el té.",
+            "ko": "Al quedar a prueba, un niño curioso enredó las borlas de seda y hubo que alisarlas con sumo cuidado."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd20",
+      "m": "scene",
+      "title": "Auxiliar tras caer en el paso a {a} y enviar aviso del gremio",
+      "ladder": [
+        "un viajero anónimo lejos de su hogar",
+        "un anciano exhausto tendido en un paso serrano",
+        "un cargador vecino aferrado solo a su placa gremial",
+        "un artista errante abatido por la fiebre",
+        "un herbolario caído por una ladera empinada",
+        "un mensajero de posta varado en sendas nevadas",
+        "un mercero forastero despojado de sus fardos",
+        "un mercader veterano desplomado en la trastienda de una posada",
+        "una familia exhausta que huye de saqueadores costeros",
+        "un correo inconsciente con un pliego sellado en el jubón"
+      ],
+      "scene": {
+        "setup": "En un recodo solitario del paso yace {a}, sin fuerzas ni movimiento junto a la huella. Fiel al credo del gremio de no dejar atrás a caídos ni enfermos, hay que prestar auxilio primero mientras vuela un aviso sellado a sus parientes.",
+        "opts": [
+          {
+            "t": "Disolver harina de grano y píldoras tónicas en agua, y cubrir los hombros helados con tu propio chaleco",
+            "stat": "cra",
+            "ok": "Los cuidados atentos devolvieron el color a las mejillas pálidas hasta que abrió los ojos.",
+            "ko": "Dar el agua demasiado rápido provocó tos y obligó a bajarlo a cuestas hasta la posada más cercana."
+          },
+          {
+            "t": "Leer las marcas de su placa y enviar circulares de relevo por el gremio con compañeros que parten",
+            "stat": "int",
+            "ok": "La familia llegó sin aliento desde cien li de distancia, inclinándose entre lágrimas de gratitud al gremio.",
+            "ko": "Los trazos gastados de la tablilla desviaron el primer aviso hacia una cabecera comarcal equivocada."
+          },
+          {
+            "t": "Aplazar la feria y cargar al enfermo treinta li a cuestas directo a la botica y al magistrado del pueblo",
+            "stat": "str",
+            "ok": "Cargar con el fardo y el paciente salvó una vida y valió una mención oficial del magistrado.",
+            "ko": "Salvar una vida supuso perder la apertura del mercado y ajustar los fondos para el siguiente tramo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd21",
+      "m": "scene",
+      "title": "Presentar cédulas reales del gremio para frenar {a}",
+      "ladder": [
+        "tasas abusivas de estera en medio día de feria",
+        "monedas extra arbitrarias exigidas en el barcaje",
+        "recargos de puesto inflados por escribanos locales",
+        "pagos de protección exigidos por matones callejeros",
+        "derechos de amarre inflados por escribas del puerto",
+        "sobornos de registro forzados por guardias de puerta",
+        "dobles peajes de carga impuestos por agentes provinciales",
+        "peajes de paso serrano exigidos por bandas rivales",
+        "exacciones de mercado privado cobradas por un capataz",
+        "tributos varios sin registro inventados por un magistrado"
+      ],
+      "scene": {
+        "setup": "Unos hombres bloquean la entrada del mercado exigiendo {a} sin respaldo en ningún código y amenazan cada fardo que llega. Ceder con mansedumbre despojará de monedas sufridas a cada compañero humilde que camina detrás.",
+        "opts": [
+          {
+            "t": "Recitar al pie de la letra las cédulas reales y cláusulas fiscales para exhibir la extorsión ilegal",
+            "stat": "int",
+            "ok": "Ante el sello real oficial, escribanos y matones enmudecieron y se apartaron del paso.",
+            "ko": "Los matones iletrados ignoraron las leyes escritas hasta que se llamó al escribano judicial de la comarca."
+          },
+          {
+            "t": "Tocar la señal del gong pequeño amenazando con un boicot unido de cada buhonero en la plaza",
+            "stat": "tac",
+            "ok": "Temiendo una feria muerta, los oficiales locales acudieron de prisa y anularon el cobro ilegal en el acto.",
+            "ko": "Un largo pulso en el portón dejó inquietos a los pequeños buhoneros que viven al día."
+          },
+          {
+            "t": "Apartar al cabecilla para salvarle la cara en público y zanjar el paso con unas monedas simbólicas para té",
+            "stat": "biz",
+            "ok": "Evitar riñas feas por unos cobres salvó la mejor hora de venta matinal para todos.",
+            "ko": "Ceder monedas una vez dejó palmas codiciosas asomando de nuevo en la siguiente feria."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd22",
+      "m": "scene",
+      "title": "Probar en vivo {a} ante curiosos del mercado para demostrar calidad",
+      "ladder": [
+        "yesqueros de pedernal de chispa viva",
+        "tijeras de hierro que cortan algodón de un tajo",
+        "peines de azufaifo que desenredan sin tirones",
+        "pastillas de jabón de ceniza contra grasa rebelde",
+        "piedras azules de afilar para hoces melladas",
+        "bálsamo de cera de abeja para nudillos agrietados",
+        "saquitos de menta fuerte que ahuyentan ratones",
+        "papel aceitado de perilla que repele el agua",
+        "faroles plegables de papel para sendas oscuras",
+        "catalejos occidentales para otear crestas lejanas"
+      ],
+      "scene": {
+        "setup": "Brazos cruzados en duda ante géneros forasteros, la gente rodea el puesto esperando ver a prueba {a}. Una demostración limpia volverá las miradas recelosas en manos tendidas con monedas.",
+        "opts": [
+          {
+            "t": "Mover las manos con soltura para lograr una prueba al instante que arranque asombro en el corro",
+            "stat": "cra",
+            "ok": "Los compradores, atónitos al primer intento, se abalanzaron con sartas de cobres antes de que se agotara.",
+            "ko": "Las manos sudadas resbalaron al primer intento y enfriaron algo el ánimo aunque el segundo salió bien."
+          },
+          {
+            "t": "Invitar al anciano más escéptico de la aldea a pasar al frente y probar la pieza en persona",
+            "stat": "cha",
+            "ok": "Cuando el exigente anciano asintió y elogió su eficacia en voz alta, la confianza prendió en toda la plaza.",
+            "ko": "Un voluntario torpe erró el agarre y exigió guiarle las manos de prisa para salvar la prueba."
+          },
+          {
+            "t": "Prometer cambio gratuito en este mismo puesto la próxima feria si algo falla al usarlo",
+            "stat": "biz",
+            "ok": "Con la firme garantía de un buhonero habitual, las vecinas compraron de a dos y tres piezas para el barrio.",
+            "ko": "Un comprador maltrató la herramienta por descuido y la devolvió doblada para arreglo gratuito."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd23",
+      "m": "scene",
+      "title": "Recorrer aldeas productoras antes de la gran feria para reunir {a}",
+      "ladder": [
+        "brotes de angélica y helechos serranos de primavera",
+        "savia de laca cruda de los valles de Namwon",
+        "hebras finas de ramio de pleno verano",
+        "ginseng fresco de Geumsan de séptima luna",
+        "caquis secos sin semilla de Cheongdo de otoño",
+        "raíz de angélica y cnidio para ferias de hierbas",
+        "cáscara seca de mandarina de Jeju de solsticio",
+        "papel blanco de morera de Jeonju de duodécima luna",
+        "piñones y nueces de Jeongseon de primera luna llena",
+        "hierbas silvestres medicinales de Ganggye de primavera"
+      ],
+      "scene": {
+        "setup": "Con antelación a la gran feria regional que atrae mercaderes de todo el país, las sendas llevan de granja en choza reuniendo pequeños lotes de {a}. Asegurar género selecto antes de que los mayoristas barran los valles forja la fortuna del buhonero.",
+        "opts": [
+          {
+            "t": "Recorrer doce aldeas del valle del alba al ocaso recogiendo hasta cestas modestas de cada hogar",
+            "stat": "spe",
+            "ok": "Espigar aldeas remotas sin grandes tratantes colmó hasta el borde un recio armazón de carga.",
+            "ko": "Reunir lotes mínimos de chozas dispersas complicó igualar la calidad al clasificar el género."
+          },
+          {
+            "t": "Llevar sal y agujas que toda granja precisa para mezclar trueque y moneda a buen precio de origen",
+            "stat": "biz",
+            "ok": "Al ahorrarles la caminata al pueblo, los labradores agradecidos sacaron su mejor género maduro.",
+            "ko": "Quedarse pronto sin sal ni agujas obligó a pagar altos precios íntegros en cobres en las aldeas altas."
+          },
+          {
+            "t": "Calibrar sequedad y aroma al tacto y olfato para que nada se eche a perder en rutas lejanas",
+            "stat": "int",
+            "ok": "Al abrirlo en la gran feria, su aroma y color sin par lograron pujas extra de los mayoristas.",
+            "ko": "Mezclar un lote poco seco dejó manchas de moho que exigieron secado de urgencia al sol en ruta."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd24",
+      "m": "scene",
+      "title": "Llevar en secreto durante la guerra por la red de buhoneros {a}",
+      "ladder": [
+        "croquis de atajos para una guarnición serrana",
+        "despachos de abasto de flechas al campamento vecino",
+        "avistamientos de movimientos de exploradores enemigos",
+        "copias de una proclama para el ejército leal",
+        "claves de señales de humo para almenaras apagadas",
+        "coordenadas de valles ocultos con grano militar",
+        "fardos de hierbas medicinales para una plaza sitiada",
+        "una súplica urgente de auxilio del gobernador",
+        "órdenes selladas de batalla del Comandante Supremo",
+        "memoriales sobre el sentir popular para la corte"
+      ],
+      "scene": {
+        "setup": "Con las postas oficiales cortadas por la guerra, la corte confía al gremio de buhoneros, conocedor de cada atajo en ocho provincias, la entrega de {a}. Disfrazado de simple vendedor errante, el correo debe burlar piquetes enemigos hasta líneas amigas.",
+        "opts": [
+          {
+            "t": "Repartir pliegos entre las tiras del sombrero de bambú y las suelas de paja fingiendo ser un buhonero ingenuo",
+            "stat": "tac",
+            "ok": "Los centinelas enemigos solo hurgaron baratijas y dejaron pasar ileso al humilde vendedor.",
+            "ko": "Cruzar la mirada con un centinela de forma torpe costó la mitad de la mercería decomisada antes de seguir."
+          },
+          {
+            "t": "Correr sin descanso por trochas sin mapa y pasos nocturnos para llegar antes del plazo militar",
+            "stat": "spe",
+            "ok": "Llegar al cuartel con gran adelanto dio margen a las tropas amigas para tender primero una emboscada.",
+            "ko": "Bajar a la carrera barrancos pedregosos de noche magulló una rodilla y obligó a apoyarse en un bastón."
+          },
+          {
+            "t": "Intercambiar coplas cifradas de mercado con los jefes locales en cada relevo para entregar sin pausa",
+            "stat": "int",
+            "ok": "Compañeros apostados en cientos de li actuaron como un solo cuerpo, superando a jinetes de posta.",
+            "ko": "Un puesto de relevo quedó vacío entre refugiados, obligando a correr a solas dos tramos extra."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pd25",
+      "m": "scene",
+      "title": "Forjar acuerdo gremial sobre {a} en la Gran Asamblea de las Ocho Provincias",
+      "ladder": [
+        "el solapamiento de ferias cada cinco días en tres villas",
+        "el reparto de rutas entre la sierra y la costa",
+        "la entrega de insignias de sombrero a los iniciados",
+        "la apertura de ferias de auxilio en comarcas golpeadas",
+        "la designación de posadas comunes para norte y sur",
+        "la adopción de sellos partidos antifalsificación",
+        "la formación de escoltas armadas en pasos peligrosos",
+        "el fijado de tablas justas de trueque regional",
+        "la creación de un fondo de retiro para ancianos",
+        "la proclamación de una Gran Carta nacional de buhoneros"
+      ],
+      "scene": {
+        "setup": "Los delegados provinciales llenan la gran sala de asamblea mientras buhoneros de fardo y cargadores de armazón chocan con dureza por {a}. Guiar a ambos bandos a un consenso sensato sin desairar a ninguna sección consolidará la unidad del gremio.",
+        "opts": [
+          {
+            "t": "Apelar a la hermandad jurada entre portadores de fardo y de armazón en un mismo camino para ceder juntos",
+            "stat": "cha",
+            "ok": "El llamado sincero acalló las voces airadas y logró firmas unánimes en la nueva carta.",
+            "ko": "Insistir en la hermandad sobre los detalles dejó calladamente insatisfechos a delegados de comarcas menores."
+          },
+          {
+            "t": "Abrir registros de distancias, población y ventas estacionales para probar ganancias parejas con cifras",
+            "stat": "biz",
+            "ok": "Cifras rotativas irrefutables mostraron lucro claro para ambos lados y lograron pronto acuerdo.",
+            "ko": "Los números exactos impresionaron a los delegados, aunque ancianos conservadores recelaron al apartarse del uso."
+          },
+          {
+            "t": "Proponer una prueba hasta la asamblea de otoño compensando con fondos del gremio a cualquier comarca con pérdidas",
+            "stat": "tac",
+            "ok": "Amortiguar el riesgo rompió el estancamiento al instante y sacó adelante la moción sin roces.",
+            "ko": "Pulir los detalles de la cláusula de prueba mantuvo los pinceles rasgando estatutos hasta muy entrada la noche."
+          }
+        ]
+      }
+    }
+  ]
+}

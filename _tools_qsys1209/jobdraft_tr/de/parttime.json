@@ -1,0 +1,1018 @@
+{
+  "job": "parttime",
+  "name": "Tagelöhner",
+  "chapters": [
+    "Aushilfe in der Nachbarschaft",
+    "Feldhelfer auf dem Acker",
+    "Handlanger am Markttag",
+    "Miethelfer im Festsaal",
+    "Lohnarbeiter am Fährgasthof",
+    "Erntehelfer auf dem Gutshof",
+    "Küchengehilfe der Brauerei",
+    "Ersatzmann beim Amtsfronbau",
+    "Vorarbeitergehilfe der Hauptstadt",
+    "Meister-Tagelöhner der acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "pa01",
+      "m": "scene",
+      "title": "Reispflanzen im Takt der Richtschnur: {a}",
+      "ladder": [
+        "Kleines Reisfeld der Witwe am Hinterhaus",
+        "Drei Terrassenfelder im Unterdorf",
+        "Kiesiges Wehrfeld am Bachufer",
+        "Breites Trockenreisfeld des Großbauern",
+        "Fünf Bewässerungsfelder der Kreisschule",
+        "Fruchtbares Ebenenfeld des Stammhauses",
+        "Zehn Garnisonsfelder der Poststation",
+        "Zwanzig Stiftungsfelder der Gelehrtenakademie",
+        "Dreißig Amtsfelder der Kreisverwaltung",
+        "Fünfzig Hofgüter der königlichen Schatzkammer"
+      ],
+      "scene": {
+        "setup": "{a} — Vor Sonnenuntergang müssen alle jungen Setzlinge in das geflutete Feld gesteckt sein, um den vollen Lohn zu erhalten. Tief gebückt im Schlamm weicht die Reihe Schritt für Schritt gleichmäßig an der Schnur zurück.",
+        "opts": [
+          {
+            "t": "Auf die Rufe an der Richtschnur achten und mit Daumen und Zeigefinger je drei Halme gleich tief setzen",
+            "stat": "cra",
+            "ok": "Die Reihen standen schnurgerade, sodass der Gutsherr zur Abendrast eine Schale Reiswein extra einschenkte.",
+            "ko": "Im flachen Schlamm trieben zwei Büschel wieder auf, weshalb ich zurückwaten und sie neu einpflanzen musste."
+          },
+          {
+            "t": "Schmerzenden Rücken und Waden fest anspannen und die Lücken des langsamen Nachbarn gleich mitfüllen",
+            "stat": "str",
+            "ok": "Mit der Kraft für zwei war das ganze Becken vor der Dämmerung bepflanzt und brachte ein gutes Aufgeld ein.",
+            "ko": "Bei tiefer Sonne wurde das Kreuz steif, sodass ich kurz auf den Felddamm steigen und den Rücken klopfen musste."
+          },
+          {
+            "t": "Ein kräftiges Pflanzlied anstimmen, um frischen Schwung in die müden Hände der Helferreihe zu bringen",
+            "stat": "cha",
+            "ok": "Im Takt der Melodie flogen die Finger von selbst, und das Feld war überraschend früh fertig bestellt.",
+            "ko": "Ich trieb den Takt zu hastig voran und erntete von den Frauen der hinteren Reihe Beschwerden über Atemnot."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa02",
+      "m": "scene",
+      "title": "Scharfe Sichel führen und Garben binden: {a}",
+      "ladder": [
+        "Schmaler Spelzgerstenacker am Berghang",
+        "Gelbes Nacktgerstenfeld am Dorfeingang",
+        "Drei sandige Weizenfurchen am Flussufer",
+        "Weites Grüngerstenfeld des reichen Hofes",
+        "Kolbenhirseacker für den Gemeindespeicher",
+        "Frühreifes Herbstreisfeld der Sippenältesten",
+        "Großes Spätreisfeld für den Heeresproviant",
+        "Goldenes Klebreisfeld für den Provinztribut",
+        "Weite Reisfelder der obersten Steuerbehörde",
+        "Königliches Zeremonialfeld mit frischem Hofkorn"
+      ],
+      "scene": {
+        "setup": "{a} — Bevor die Regenfront hereinbricht, müssen die reifen Halme geschnitten und aufrecht zu festen Strohgarben gebunden werden. Die Mittagssonne brennt heiß herab, während scharfe Grannen im Nacken stechen.",
+        "opts": [
+          {
+            "t": "Die Sichelklinge kühl am Wetzstein schärfen und die Halme aus dem Handgelenk mit einem Zug fällen",
+            "stat": "tac",
+            "ok": "Mit hellem Rauschen sanken die Halme ohne ein verlorenes Korn und standen bald als saubere Garben in Reih und Glied.",
+            "ko": "Ein übersehener Kiesel schlug eine Kerbe in die Spitze, sodass ich den Wetzstein erneut ansetzen musste."
+          },
+          {
+            "t": "Armvolle Halme raffen und kreuzweise straff schnüren, damit keine Ähre den feuchten Boden berührt",
+            "stat": "cra",
+            "ok": "Die Garben standen sturmfest auf dem Acker, und der Vorarbeiter vergab sofort auch den nächsten Auftrag.",
+            "ko": "Sprödes Bindestroh riss an mehreren Bündeln entzwei, sodass ich die losen Halme nochmals zusammenschnüren musste."
+          },
+          {
+            "t": "Trotz brütender Hitze jede Furche ohne Rast von Anfang bis Ende durchziehen und das Soll übertreffen",
+            "stat": "str",
+            "ok": "Fünf gemähte Furchen statt drei brachten zusätzlich zum Lohn noch ein volles Maß Getreide ein.",
+            "ko": "Brennender Schweiß lief in die Augen und zwang zu einer kurzen Wäsche mit kaltem Wasser im Schatten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa03",
+      "m": "scene",
+      "title": "Pfähle einschlagen und Sonnensegel spannen: {a}",
+      "ladder": [
+        "Hanf-Sonnendach zur Kinderfeier des Nachbarn",
+        "Einfaches Baumwolltuch zum Altersfest im Dorf",
+        "Großes Hochzeitszelt eines reichen Stadthauses",
+        "Leinenzelt im Vorhof der Kreisschule",
+        "Regenschutzplane für die Ahnenfeier des Stammhauses",
+        "Großes Amtshofzelt zum Empfang des neuen Landrats",
+        "Starkes Segeltuch vor der Lehrhalle der Akademie",
+        "Verlängertes Hallendach für das Seniorenmahl der Provinz",
+        "Dreifaches Schattendach über den Prüfersitzen beim Staatsexamen",
+        "Rot-weißes Prunkzelt zum Gesandtenempfang am Stadttor"
+      ],
+      "scene": {
+        "setup": "{a} — Noch ehe die Gäste eintreffen, muss das Tuch hoch auf Stangen gehoben und an allen vier Ecken straff abgespannt werden. Hängt das Dach im Wind durch oder löst sich ein Pflock, versinkt das Fest im Chaos.",
+        "opts": [
+          {
+            "t": "Eichenpfähle mit dem schweren Holzschlägel schräg und tief in den Boden treiben, damit sie dem Seilzug trotzen",
+            "stat": "str",
+            "ok": "Selbst kräftige Böen rührten keinen einzigen Pflock, und kühler Schatten lag sicher über dem Festplatz.",
+            "ko": "Ein flacher Stein im Erdreich blockierte eine Spitze, sodass ich daneben schwitzend neu graben musste."
+          },
+          {
+            "t": "Sonnenlauf und Regenablauf berechnen, um die Höhe der Mittelstange im idealen Gefälle auszurichten",
+            "stat": "int",
+            "ok": "Die steile Sonne blieb ausgesperrt, während frische Luft darunter herzog und die Ehrengäste voll des Lobes waren.",
+            "ko": "Eine Ecke geriet etwas zu niedrig, sodass hochgewachsene Gäste beim Eintreten den Kopf einziehen mussten."
+          },
+          {
+            "t": "Den Leuten an den Seilen klare Zugkommandos zurufen und alle vier Ecken gleichzeitig aufrichten",
+            "stat": "spe",
+            "ok": "Ohne jede Falte stieg das straffe Zeltdach auf Anhieb empor, wofür der Verwalter reichlich Imbiss ausgab.",
+            "ko": "Die linke Seite zog zu früh an, wodurch die Stange schief kippte und neu ausgerichtet werden musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa04",
+      "m": "scene",
+      "title": "Speisetische sicher durch das Gästegewühl tragen: {a}",
+      "ladder": [
+        "Kleiner Nudeltisch bei einer schlichten Hochzeit",
+        "Tafel mit Schweinefleisch und Reiswein beim Dorffest",
+        "Runder Sieben-Speisen-Tisch zum Jubiläum im Gutshaus",
+        "Festtafel zur bestandenen Staatsprüfung beim Gelehrten",
+        "Feuertopf-Tischchen für den Ältestenrat der Gemeinde",
+        "Neun-Beilagen-Tafel für hohe Gäste des Stammhauses",
+        "Üppiger Banketttisch in der Amtshalle des Landrats",
+        "Große Schmortopftafel für Gesandte in der Provinzresidenz",
+        "Königliche Ehrentafel für Prüflinge der Reichsakademie",
+        "Hofbanketttafel für verdiente greise Staatsminister"
+      ],
+      "scene": {
+        "setup": "{a} — Auf Veranda und Hof sitzen die Gäste dicht an dicht, während frisch angerichtete Gänge heiß aus der Küche kommen müssen. Randvolle Suppenschalen stehen auf den Brettern, und Kinder wuseln zwischen den Beinen umher.",
+        "opts": [
+          {
+            "t": "Den Tischboden breit mit beiden Händen stützen und Stöße weich aus den Knien im Gleitschritt abfedern",
+            "stat": "tac",
+            "ok": "Kein einziger Tropfen Brühe ging in den engen Gassen verloren, und die Oberköchin lobte mich überschwänglich.",
+            "ko": "An einer hohen Türschwelle schwappte das Sojaschälchen leicht, sodass ich die Decke rasch trocken tupfen musste."
+          },
+          {
+            "t": "Bediente Plätze und leere Weinkrüge auf einen Blick einprägen und den gesamten Hof lückenlos versorgen",
+            "stat": "int",
+            "ok": "Heiße Suppe und das Abräumen liefen wie am Schnürchen, noch ehe ein Gast rufen musste.",
+            "ko": "Zwei Plätze im hintersten Herrenzimmer übersah ich kurz und handelte mir eine Mahnung des Verwalters ein."
+          },
+          {
+            "t": "Mit höflichem Gruß und freundlichem Lächeln um Durchlass bitten und jede Tafel behutsam absetzen",
+            "stat": "cha",
+            "ok": "Das gewinnende Auftreten erfreute einen Ehrengast so sehr, dass er mir ein paar Kupfermünzen zusteckte.",
+            "ko": "Ein angeheiterter Gast hielt mich plaudernd am Ärmel fest und verzögerte meinen Rückweg in die Küche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa05",
+      "m": "scene",
+      "title": "Berge von Geschirr am Hofbrunnen blitzblank scheuern: {a}",
+      "ladder": [
+        "Zwanzig Irdenware-Suppentöpfe der Marktgarküche",
+        "Ein Korb Messinggeschirr nach einer Ahnenfeier",
+        "Stapelweise Porzellanschalen nach einer Gutshochzeit",
+        "Holzschalen und Essgefäße aus der Klosterküche",
+        "Messingne Opfergefäße nach dem Ritus der Kreisschule",
+        "Weinkrüge und Trinkschalen einer großen Marktschenke",
+        "Fettverkrustete Schmorpfannen vom Sippenfeiertag",
+        "Hunderte blau-weiße Gedecke nach dem Amtsbankett",
+        "Silberbesteck und weißes Porzellan der Provinztafel",
+        "Messinggeschirr und Schüsseln nach einem Palastfest"
+      ],
+      "scene": {
+        "setup": "{a} — Nach dem großen Gelage türmt sich am Brunnen verkrustetes Geschirr auf und wartet auf flinke Hände. Schlägt auch nur ein Rand an oder bleibt Fischgeruch haften, wird sofort der Lohn gekürzt.",
+        "opts": [
+          {
+            "t": "Warmes Reiswaschwasser und feine Strohasche nutzen, um Fett sanft ohne Kratzer von der Glasur zu lösen",
+            "stat": "cra",
+            "ok": "Jede Schale glänzte quietschsauber, sodass die Küchenmeisterin begeistert einen Zuschlag zahlte.",
+            "ko": "Auf einigen Platten saß erstarrter Talg so fest, dass frisches heißes Wasser für einen zweiten Durchgang nötig war."
+          },
+          {
+            "t": "Einweichzuber, Waschbottich und Klarspülwanne der Reihe nach aufstellen und alles nach Gefäßart sortieren",
+            "stat": "int",
+            "ok": "Kein Rand schlug an den anderen, und die Arbeit floss so zügig dahin, dass ich weit vor den anderen fertig war.",
+            "ko": "Zu viele Bottiche engten den Brunnenplatz ein und brachten mich den Wasserträgern in die Quere."
+          },
+          {
+            "t": "Beide Ärmel trotz eiskalten Brunnenwassers hochkrempeln und den gesamten Stapel unermüdlich abarbeiten",
+            "stat": "str",
+            "ok": "Vor Sonnenuntergang stand die letzte Schale umgedreht auf dem Trockengestell und brachte vollen Lohn ein.",
+            "ko": "Klamme Fingerspitzen ließen zwei Messingschalen abrutschen, die scheppernd über die Steinplatte rollten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa06",
+      "m": "scene",
+      "title": "Frisches Reisstrohdach vor dem Winterfrost flechten: {a}",
+      "ladder": [
+        "Verwitterter Küchenanbau einer abgelegenen Hütte",
+        "Drei-Kammer-Wohndach eines betagten Dorfbewohners",
+        "Stall- und Schuppendach der Wegesschenke",
+        "Strohdach der Nudelstube am Marktweg",
+        "Herrenhaus- und Speicherdach eines Großbauern",
+        "Fünf Gästehütten der Pferdestation am Postweg",
+        "Schutzdach über dem Getreidespeicher der Gemeinde",
+        "Zehn strohgedeckte Unterkünfte in der Bergfestung",
+        "Behelfsdächer der Notunterkünfte des Hilfsamtes",
+        "Schmuckes Wächterhaus am königlichen Grabmal"
+      ],
+      "scene": {
+        "setup": "{a} — Vor Schnee und Winterregen gilt es hinaufzusteigen, morsches Altstroh abzutragen und dicht geflochtene Strohbahnen samt Firstkappe aufzulegen. Das steile Gefälle ist rutschig und dichter Staub wirbelt auf.",
+        "opts": [
+          {
+            "t": "Die Halmenden von der Traufe aufwärts sauber für den Regenablauf schichten und fest an die Sparren schnüren",
+            "stat": "cra",
+            "ok": "Wie ein goldenes neues Gewand zog sich die gerade Traufe hin und wurde als schneesicher gelobt.",
+            "ko": "Eine Nahtstelle lag etwas zu dünn übereinander, sodass ich vom First aus ein Zusatzbündel einschieben musste."
+          },
+          {
+            "t": "Zwischen Hofhelfern unten und Dachdeckern oben das Zuwerfen der Strohrollen per Zuruf genau abstimmen",
+            "stat": "spe",
+            "ok": "Ohne unnötiges Leitersteigen flogen die Rollen nach oben, und vor Sonnenuntergang saß der First.",
+            "ko": "Ein zu früh hochgeworfenes Bündel traf meine Schulter und hüllte mich auf dem Dach in eine Spreuwolke."
+          },
+          {
+            "t": "Mit Zehen und Knien sicher am Steilhang abstützen und schwere Strohrollen in einem Schwung ausrollen",
+            "stat": "tac",
+            "ok": "Katzenleicht balancierte ich über den Firstbalken und meisterte selbst heikle Überhänge mühelos.",
+            "ko": "Auf faulem Altstroh rutschte mir der Fuß weg, sodass ich mich erschrocken am Eckpfosten festklammern musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa07",
+      "m": "scene",
+      "title": "Marktstand im Morgengrauen aufbauen und Waren ordnen: {a}",
+      "ladder": [
+        "Flickschmiedeplatz mit Blasebalg an der Gassenecke",
+        "Strohmatte des Getreidehändlers auf dem Landmarkt",
+        "Holzpritsche für Trockenfisch in der Kreisstadt",
+        "Tuch- und Kurzwarenbude der Hafenherberge",
+        "Auslagetisch für Messinggeschirr auf dem Großmarkt",
+        "Großhandelstisch für Kräuterbündel auf der Arzneimesse",
+        "Umschlaghof eines Kornkontors am Hauptstadtfluss",
+        "Papierstand der lizenzierten Läden am Glockenturm",
+        "Großes Trockenfischlager auf dem Chilpae-Markt",
+        "Sammelkontor für Waren aller Provinzen in Songdo"
+      ],
+      "scene": {
+        "setup": "{a} — Beim ersten Zustrom der Händler im Morgengrauen muss der Platz gefegt und das Durcheinander an Ballen nach Größe und Güte gestapelt werden. Wer trödelt, verpasst das beste Morgengeschäft.",
+        "opts": [
+          {
+            "t": "Herkunftsstempel und Güte auf den Säcken sofort erkennen und gefragte Stücke ganz vorn platzieren",
+            "stat": "biz",
+            "ok": "Die übersichtliche Auslage trieb den Morgenumsatz hoch und brachte mir Reisbrühe samt Prämie ein.",
+            "ko": "Erst- und Zweitware lagen an einer Ecke vertauscht, sodass der Händler beim Preisrufen hastig umräumen musste."
+          },
+          {
+            "t": "Schwere Strohmatten und Holzpritschen im Alleingang schleppen und das Standgerüst vor allen anderen stellen",
+            "stat": "str",
+            "ok": "Als die Nachbarläden erst öffneten, stand alles bereit und sicherte uns die ersten Großkäufer.",
+            "ko": "In der Eile saß ein Pritschenbein locker und wackelte gefährlich, sobald die ersten Ballen drauflagen."
+          },
+          {
+            "t": "Nachbarhändler herzlich begrüßen und schmale Durchgänge sowie Sonnendachgrenzen gütlich abstimmen",
+            "stat": "cha",
+            "ok": "Ohne jeden Platzstreit blieben die Gänge frei, und bis zum Marktschluss herrschte beste Stimmung.",
+            "ko": "Eine ungefragt verrückte Nachbarkiste sorgte für Unmut, bis ich mich entschuldigte und sie zurückstellte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa08",
+      "m": "scene",
+      "title": "Winterkohl im frostigen Hof einsalzen und waschen: {a}",
+      "ladder": [
+        "Wintervorrat an Chinakohl des alten Nachbarpaares",
+        "Zwanzig feste Kohlköpfe beim Dorflehrer",
+        "Hundert Rettiche und Kohlköpfe für die Wegesschenke",
+        "Zweihundert gelbe Herz-Kohlköpfe im reichen Herrenhaus",
+        "Bergkohl für die Winterklausur der Klostergemeinde",
+        "Dreihundert goldene Kohlköpfe der großen Stammfamilie",
+        "Vierhundert Winterkohlköpfe für die Akademieküche",
+        "Fünfhundert große Kohlköpfe der Armenspeisung im Amt",
+        "Tausend Kohlköpfe als Winterproviant der Garnison",
+        "Erlesener weißstieliger Kohl für die königliche Hofküche"
+      ],
+      "scene": {
+        "setup": "{a} — In schneidender Frühwinterkälte müssen Berge von Kohl gespalten, in Salzlake geschmeidig eingelegt und mehrfach in eiskaltem Brunnenwasser gespült werden. Die Finger schmerzen vor Frost und der Rücken brennt.",
+        "opts": [
+          {
+            "t": "Zwischen dicke Strünke reichlich Grobsalz streuen und die zarten Außenblätter nur leicht mit Lake benetzen",
+            "stat": "cra",
+            "ok": "Kein einziger Kopf brach roh oder geriet versalzen, sondern welkte knackig und gleichmäßig an.",
+            "ko": "Die unterste Lage lag zu tief in der Lake, weshalb die Blattspitzen etwas zu salzig schmeckten."
+          },
+          {
+            "t": "Einlegefolge und Wendeordnung mit Kohle an jedem Bottich vermerken, damit alle Chargen gleich reifen",
+            "stat": "int",
+            "ok": "Hunderte Köpfe gerieten gleichmäßig mild, sodass die Köchinnen beim Einkneten der Würzpaste jubelten.",
+            "ko": "Drei Bottiche waren gleichzeitig zum Wenden fällig und brachten mich kurzzeitig arg ins Schwitzen."
+          },
+          {
+            "t": "Volle Lakezuber und Abtropfkörbe kräftig hochwuchten, um den Frauen in der Küche den Rücken zu schonen",
+            "stat": "str",
+            "ok": "Für das unermüdliche Tragen aller Bottiche gab es höchstes Lob und eine volle Schüssel frisches Kimchi.",
+            "ko": "Beim hastigen Anheben eines nassen Korbes schwappte eiskalte Salzlake direkt über meine Hosenbeine."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa09",
+      "m": "scene",
+      "title": "Tiefe Erdgruben ausheben und Vorratskrüge waagerecht eingraben: {a}",
+      "ladder": [
+        "Kleiner Rettich-Kimchi-Krug eines schlichten Hauses",
+        "Mittelgroßer Würfelrettich-Topf der Gassen-Nudelstube",
+        "Drei große Winter-Kimchi-Krüge hinter dem Bauernhof",
+        "Großer Kohlkrug auf der Terrasse der Schenke",
+        "Zehn Wintervorratskrüge der Klosterküche",
+        "Geheimer Familien-Kimchikrug im Garten des Stammhauses",
+        "Opferspeisen-Einlegekrüge der Kreisschule",
+        "Zwanzig große Winterkrüge im Wohnbereich des Landrats",
+        "Reihen schwerer Tonkrüge im Proviantlager des Heeres",
+        "Weißporzellan-Einlegekrüge der königlichen Hofkammer"
+      ],
+      "scene": {
+        "setup": "{a} — Damit die Erdkühle im Winter gleichmäßig wirkt, muss sonniger Boden schulterhoch ausgehoben und jeder Krug bis auf zwei Fingerbreit unterm Rand versenkt werden. Schon ein einziger Stein darunter sprengt den Ton bei strengem Frost.",
+        "opts": [
+          {
+            "t": "Alle Kiesel restlos vom Grubenboden lesen, feinen Sand streuen und den Krugrand exakt ins Lot setzen",
+            "stat": "cra",
+            "ok": "Jeder Krug saß schnurgerade im Boden, der Strohdeckel schloss dicht und der Geschmack blieb bis zum Frühling frisch.",
+            "ko": "Auf einer Seite war die Erde zu locker gestampft, sodass der Krug leicht kippte und neu gebettet werden musste."
+          },
+          {
+            "t": "Gefrorene Kruste und zähen Lehm mit Spitzhacke und Spaten kraftvoll durchbrechen und vor der Dämmerung fertig werden",
+            "stat": "str",
+            "ok": "Der harte Lehmboden war vor Sonnenuntergang sauber ausgehoben und brachte einen stattlichen Lohn ein.",
+            "ko": "Tief unten kreuzte eine dicke Baumwurzel den Schacht, deren Durchhacken die Unterarme schwer ermüdete."
+          },
+          {
+            "t": "Einen sonnigen, gut entwässerten Platz abseits der Dachtraufe vorschlagen, bevor der erste Spatenstich fällt",
+            "stat": "int",
+            "ok": "Die Wahl eines trockenen Platzes ohne Schmelzwassergefahr gewann das volle Vertrauen der Hausherrin.",
+            "ko": "Die Hausherren bestanden eigensinnig auf den alten Gruben, sodass mein kluger Rat ungehört verhallte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa10",
+      "m": "scene",
+      "title": "Strohlehmmörtel geschmeidig treten und Mauerrisse verputzen: {a}",
+      "ladder": [
+        "Durchlöcherte Lehmmauer hinter einer Dorfhütte",
+        "Regenausgewaschene Erdwand neben der Dorfschule",
+        "Rissige Trennmauer am Gesindehaus eines Gutshofes",
+        "Stein-Lehm-Mauer neben dem Eingangstor des Tempels",
+        "Ziegelgedeckte Erdmauer rund um die Kreisschule",
+        "Hohe Brandschutzmauer hinter dem Ahnenschrein",
+        "Lange Außenmauer des Pferdehofs der Poststation",
+        "Weiß gekalkte Amtsmauer vor der Halle des Landrats",
+        "Schützende Lehmwehr rund um das Wohnviertel der Festungsstadt",
+        "Lehmunterbau der verzierten Blumenmauer im Nebenpalast"
+      ],
+      "scene": {
+        "setup": "{a} — Unter dem vom Starkregen zerfurchten Mauerwerk muss Häckselstroh barfuß in gelben Lehm getreten und zügig zum Maurer hinaufgereicht werden. Zu dünner Brei läuft ab, zu trockener reißt sofort.",
+        "opts": [
+          {
+            "t": "Gelblehm, Sand, Häckselstroh und Wasser mit dem Gefühl der Fußsohlen zu zähem, haftendem Mörtel kneten",
+            "stat": "cra",
+            "ok": "Der geschmeidige Lehm haftete satt an der Kelle und trocknete ohne einen einzigen Haarriss aus.",
+            "ko": "Eine Schöpfkelle Wasser zu viel machte den Brei flüssig, sodass trockener Lehm nachgeschüttet werden musste."
+          },
+          {
+            "t": "Schwere Lehmkübel ohne Pause die Leiter hinauftragen, damit die Kelle des Maurers keinen Moment ruht",
+            "stat": "str",
+            "ok": "Dank unermüdlicher Zulieferung wurde die Ausbesserung weit vor der Frist fertig und brachte Sonderlohn.",
+            "ko": "Beim Schultern eines vollen Kübels schwappte nasser Schlamm über meinen Rücken und verdarb das Gewand."
+          },
+          {
+            "t": "Das Murren des strengen Altmeisters freundlich weglächeln und umsichtig schon vorab sein Werkzeug säubern",
+            "stat": "cha",
+            "ok": "Der alte Meister fand Gefallen an mir, verriet mir Kniffe der Kellenführung und spendierte abends Reiswein.",
+            "ko": "Ich wusch die Kelle zu früh ab und kassierte einen Anpfiff, weil noch eine Ecke nachzuputzen war."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa11",
+      "m": "scene",
+      "title": "Wassertrage mit zwei Krügen schultern und Behälter randvoll füllen: {a}",
+      "ladder": [
+        "Gästewasserkrug im Teehaus auf der Passhöhe",
+        "Großer Bohnen-Einweichbottich der Tofuküche",
+        "Küchenwasserkrug der Suppenstube am Markt",
+        "Waschwassertonne der Internatsschüler der Dorfschule",
+        "Großer Badebottich eines Bergklosters",
+        "Reinwassergefäß für das Opferfest der Kreisschule",
+        "Küchenkrug der Gelehrtenakademie zur Vorlesungszeit",
+        "Trinkwasserzuber für Prüflinge auf dem Provinzplatz",
+        "Gemeinschaftsbecken im Gelehrtenviertel der Reichsakademie",
+        "Quellwasserkrug am königlichen Prüfungsplatz im Palasthof"
+      ],
+      "scene": {
+        "setup": "{a} — Ab dem Morgengrauen gilt es, am tiefen Ziehbrunnen klares Wasser zu schöpfen und das Gefäß bis zum Rand zu füllen. Bei jedem Schritt schwappen beide Eimer an der Schultertrage und zerren am Gleichgewicht.",
+        "opts": [
+          {
+            "t": "Je eine saubere Kürbiskelle oben auf das Wasser legen, um das Schwappen bei raschem Schritt zu dämpfen",
+            "stat": "int",
+            "ok": "Selbst im flinken Trab ging kein Tropfen über, sodass sieben Gänge statt zehn völlig ausreichten.",
+            "ko": "Eine Kelle kippte schräg um und ließ eiskaltes Wasser über meinen Fußrücken platschen."
+          },
+          {
+            "t": "Kniefederung und Schulterhöhe vollkommen ruhig halten und selbst feuchte Steinstufen erschütterungsfrei meistern",
+            "stat": "tac",
+            "ok": "Der Tragbalken ruhte still wie eine Waage, worüber die Frauen am Brunnen nur staunend den Kopf schüttelten.",
+            "ko": "Auf der nassen Brunnenplatte glitt mein Fuß einmal aus, sodass ein halber Eimer verschüttet wurde."
+          },
+          {
+            "t": "Das Brunnenradseil mit kräftigen Armen ohne Unterlass hochziehen und Dutzende Eimer hintereinander fördern",
+            "stat": "str",
+            "ok": "Noch vor dem Frühstückstisch waren alle Krüge randvoll gefüllt und brachten einen schweren Lohnbeutel ein.",
+            "ko": "Das raue Seil scheuerte die Handflächen wund, sodass ich Stoffstreifen darumwickeln musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa12",
+      "m": "scene",
+      "title": "Mit langem Reisigbesen im Morgengrauen makellos kehren: {a}",
+      "ladder": [
+        "Vorhof der kleinen Kräuterapotheke in der Gasse",
+        "Innenhof der städtischen Handelsherberge",
+        "Weitläufiger Außenhof am Herrenhaus eines Reichen",
+        "Mit Ginkgoblättern bedeckter Vorplatz der Tempelhalle",
+        "Weißer Sandhof vor der Lehrhalle der Kreisschule",
+        "Gepflasterter Steinweg hinauf zum Sippenahnenschrein",
+        "Vorhof zwischen Lehrhalle und Wohnflügeln der Akademie",
+        "Großer Amtshof vom Außentor bis zur Magistratshalle",
+        "Breiter Prüfungsplatz an der Halle der Reichsakademie",
+        "Prachtstraße der Sechs Ministerien vor dem Königsgeleit"
+      ],
+      "scene": {
+        "setup": "{a} — Noch ehe die ersten Tore öffnen, müssen Laub und Staub aus jedem Winkel restlos zusammengekehrt werden. Das Gelände ist weitläufig, und jeder Windstoß droht fertige Laubhaufen wieder zu verwehen.",
+        "opts": [
+          {
+            "t": "Mit dem Wind im Rücken aus einer Ecke heraus fächerförmig kehren, damit kein Staub aufwirbelt",
+            "stat": "int",
+            "ok": "Kein einziges Blatt flog zurück, und feine Besenspuren im weißen Sand stellten die Ältesten hochzufrieden.",
+            "ko": "Ein plötzlicher Wirbelwind aus der Seitengasse riss den halben Laubhaufen wieder auseinander."
+          },
+          {
+            "t": "Trockenen Erdboden vorab leicht mit Wasser besprengen und den langen Besen in breiten, ruhigen Bögen führen",
+            "stat": "cra",
+            "ok": "Ohne jede Staubwolke lag der Hof frisch wie nach einem Schauer da und brachte raschen Morgenlohn.",
+            "ko": "Auf einer zu nass besprengten Stelle klebte Erde an den Reisigspitzen und musste ständig abgeklopft werden."
+          },
+          {
+            "t": "Den schweren Reisigbesen aus Armen und Hüfte rastlos schwingen und die Fläche vor Sonnenaufgang räumen",
+            "stat": "str",
+            "ok": "Was sonst drei Männer kehren, bewältigte ich allein bis zum Morgenrot und erhielt warme Reisbrühe dazu.",
+            "ko": "Unter kräftigem Druck löste sich die Besenschnur, sodass Zweige herausfielen und neu gebunden werden mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa13",
+      "m": "scene",
+      "title": "Herdfeuer schüren und beim Hochbetrieb am Markttag aushelfen: {a}",
+      "ladder": [
+        "Küche einer kleinen Bretterschenke an der Fähre",
+        "Suppenküche auf dem ländlichen Regionalmarkt",
+        "Anrichtekammer der Reisweinstube auf der Passhöhe",
+        "Große Rinderkopfsuppen-Küche in der Kreisstadt",
+        "Kesselraum der Seemanns-Rinderbrühenstube am Hafen",
+        "Herbergs- und Garküche gegenüber der Poststation",
+        "Großes Stammgasthaus der Kaufleute am Kräutermarkt",
+        "Flusshändler-Schenke an der Anlegestelle von Mapo",
+        "Berühmtes Suppenhaus an der Kreuzung am Glockenturm",
+        "Große Festküche für Bankette der Gesandtschaftsdolmetscher"
+      ],
+      "scene": {
+        "setup": "{a} — Im Gedränge hungriger Marktbesucher gilt es zugleich die Kesselfeuer zu hüten, Gemüse zu putzen und dampfende Tontöpfe hinauszutragen. Beißender Rauch zieht umher und von überall schallen ungeduldige Rufe.",
+        "opts": [
+          {
+            "t": "Unter dem Brühekessel milde Glut halten und unter dem Reiskessel kräftiges Scheitholz genau dosieren",
+            "stat": "cra",
+            "ok": "Die Brühe zog kräftig durch und der Reis gelang körnig locker, sodass die Wirtin mich gleich wieder anwarb.",
+            "ko": "Feuchte Kiefernzweige füllten die Küche mit scharfem Qualm und trieben mir beim Fächeln Tränen in die Augen."
+          },
+          {
+            "t": "Rettich und Lauch schon vor dem Zuruf waschen und griffbereit neben das Hackbrett der Köchin legen",
+            "stat": "tac",
+            "ok": "Zutaten lagen parat, ehe der Ruf verklang, und lösten jeden Stau in der engen Küche sofort auf.",
+            "ko": "In der Hast blieb etwas Erde an den Lauchwurzeln, wofür mich die Köchin nochmals zum Spülzuber schickte."
+          },
+          {
+            "t": "Ungeduldige Gäste mit schlagfertigem Humor vertrösten und ihnen dampfende Kraftbrühe ankündigen",
+            "stat": "spe",
+            "ok": "Die murrenden Händler lachten herzlich auf und bestellten vorab noch Reiswein, was den Umsatz hob.",
+            "ko": "Nach meinem flotten Versprechen zog der Reis doch langsamer durch, sodass ich verlegen Kimchi nachreichte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa14",
+      "m": "scene",
+      "title": "Dreschflegel auf der Tenne schwingen und Korn ausschlagen: {a}",
+      "ladder": [
+        "Buchweizenbündel eines Brandrodungsbauern am Berg",
+        "Sojabohnengarben aus dem Garten im Unterdorf",
+        "Frostgereifte Adzukibohnen eines Feldhofes",
+        "Eingebrachte Gerstenähren hinter dem Großbauernhof",
+        "Kolben- und Rispenhirse auf dem Dorfplatz",
+        "Geerntete Perillabündel vom Acker der Kreisschule",
+        "Hoch aufgeschichtete Herbstreisgarben des Stammhauses",
+        "Weizengarben vom Vorratshaufen der Poststation",
+        "Mung- und Sojabohnen für den Gemeindespeicher",
+        "Klebreisgarben eines Großguts für das Steueramt"
+      ],
+      "scene": {
+        "setup": "{a} — Auf breiten Strohmatten liegen trockene Garben ausgebreitet, während zwei Reihen gegenüberstehen und mit Dreschflegeln das Korn ausschlagen. Gerät jemand aus dem Takt, verheddern sich die Flegelköpfe mitten in der Luft.",
+        "opts": [
+          {
+            "t": "Im Gegentakt zum Gegenüber über Kopf kreisen und aus dem Handgelenk gezielt nur die Ährenspitzen treffen",
+            "stat": "tac",
+            "ok": "Bis auf die leeren Hülsen sprang jedes Korn sauber heraus, ohne dass sich ein Flegel berührte.",
+            "ko": "Ein zu hoher Schwung verfing sich in der Luft mit der Schnur des Nachbarn und stoppte kurz die Reihe."
+          },
+          {
+            "t": "Bis zur Abendröte aus Schultern und Hüfte gleichmäßig wuchtige Schläge ohne Nachlassen niedergehen lassen",
+            "stat": "str",
+            "ok": "Zehn volle Matten waren sauber ausgedroschen und gerecht, was zwei volle Maß frisches Korn einbrachte.",
+            "ko": "Aufgeplatzte Blasen an den Handflächen brannten scharf und mussten mit Baumwolltuch umwickelt werden."
+          },
+          {
+            "t": "Nach dem Dreschen mit der Worfschaufel Spreu und Staub im Wind verblasen und nur reines Korn auslesen",
+            "stat": "cra",
+            "ok": "Steinfreies, makelloses Korn entlockte dem Hausherrn ein breites Lachen samt einer Runde Reiswein.",
+            "ko": "Ein zu hoher Wurf in eine Böe verwehte einige Hände voll schwerer Körner über den Mattenrand."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa15",
+      "m": "scene",
+      "title": "Erntegut auf Hofmatten sonnen und vor dem Regenschauer bergen: {a}",
+      "ladder": [
+        "Frische rote Chilischoten unter der Hüttentraufe",
+        "Geschnittene Herbstrettichstreifen bei der Großmutter",
+        "Fein gehobelte Heilwurzeln beim Kräutersammler",
+        "Kürbisstreifen für die Vorratskammer der Schenke",
+        "Frisch gedroschener Reis auf dem Hof des Großbauern",
+        "Angetrocknete Sardellen und Garnelen am Fischerplatz",
+        "Shiitake-Pilze und Adlerfarn für den Klosterwinter",
+        "Tragantwurzeln und Bocksdornbeeren für den Kräutermarkt",
+        "Lagergerste vor dem Hilfsspeicher der Kreisverwaltung",
+        "Geschnittener Ginseng und Brustbeeren für die Hofapotheke"
+      ],
+      "scene": {
+        "setup": "{a} — Auf sonnigen Strohmatten liegt das Trockengut dünn verteilt zum regelmäßigen Wenden, als im Westen schwarze Regenwolken aufziehen. Fällt auch nur ein Schauer darauf, droht Schimmel die ganze Ernte zu verderben.",
+        "opts": [
+          {
+            "t": "Mit dem Holzrechen Furchen ziehen und unablässig wenden, damit auch die Restfeuchte im Inneren entweicht",
+            "stat": "cra",
+            "ok": "Leuchtende Farbe und raschelnde Trockenheit begeisterten den Hausherrn mit Aussicht auf Spitzenpreise.",
+            "ko": "Am schattigen Außenrand wurde seltener gewendet, sodass eine kleine Ecke noch leicht klamm blieb."
+          },
+          {
+            "t": "Regenduft im Wind und tief fliegende Schwalben früh deuten und alles vor dem ersten Tropfen einholen",
+            "stat": "int",
+            "ok": "Kaum lag die letzte Matte unterm Vordach, prasselte Wolkenbruch nieder und alle atmeten erleichtert auf.",
+            "ko": "Ich hielt die Wolke für harmlos, bis die ersten Tropfen fielen und das ganze Haus barfuß hinausrennen musste."
+          },
+          {
+            "t": "Alle vier Mattenecken mit einem Griff einrollen, schultern und im Laufschritt in den Schuppen tragen",
+            "stat": "tac",
+            "ok": "Über zehn volle Matten verschwanden blitzschnell im Trockenen, ohne dass ein einziges Stück herausfiel.",
+            "ko": "In der Hast klaffte ein Zipfel auf und verstreute eine Handvoll Trockengut über die Verandakante."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa16",
+      "m": "scene",
+      "title": "Ausgekochte Wäsche am klaren Bach mit dem Waschholz klopfen: {a}",
+      "ladder": [
+        "Altes Baumwolllaken eines alleinstehenden Witwers",
+        "Berg benutzter Kissenbezüge aus der Gästeherberge",
+        "Tintenbefleckte Übermäntel der Dorfschüler",
+        "Winterliche Steppdeckenbezüge eines reichen Hauses",
+        "Graue Mönchsgewänder und Roben aus dem Bergtempel",
+        "Seidenmatratzen und Polsterbezüge einer Brautfamilie",
+        "Hanf-Moskitonetze und Vorhänge der Poststation",
+        "Weiße Trauer- und Opfergewänder nach dem Sippenritus",
+        "Hundert Leinen-Bettzeugsätze aus der Reichsakademie",
+        "Feine Ramie-Gewänder aus dem königlichen Kleideramt"
+      ],
+      "scene": {
+        "setup": "{a} — Tief in Aschenlauge ausgekochte Bündel liegen schwer auf flachen Ufersteinen, um mit dem Waschholz von altem Schmutz befreit zu werden. Nasses Tuch wiegt bleischwer, doch feines Gewebe reißt bei zu harten Schlägen.",
+        "opts": [
+          {
+            "t": "Die Schlagkraft genau an Stoffdicke und Fadenlauf anpassen und mehrfach in der klaren Strömung spülen",
+            "stat": "cra",
+            "ok": "Kein einziger Faden nahm Schaden, und in der Sonne glänzte das blendend weiße Tuch wie reine Seide.",
+            "ko": "An einer Naht schlug ich zu kräftig zu, sodass ein Faden aufsprang und mit der Nadel geflickt werden musste."
+          },
+          {
+            "t": "Schwere, vollgesogene Tücher mit beiden Händen eisern auswringen und das Wasser in einem Zug herauspressen",
+            "stat": "str",
+            "ok": "Dank kräftigem Griff hing die Wäsche so gut ausgewrungen auf der Leine, dass sie vor Abend trocken war.",
+            "ko": "Vom festen Wringen schmerzten bald die Handgelenke, sodass ich die letzten Stücke mit den Füßen austrat."
+          },
+          {
+            "t": "Die eingesessenen Wäscherinnen freundlich grüßen und ihre schweren Körbe heben, um einen guten Platz zu teilen",
+            "stat": "cha",
+            "ok": "Die Frauen überließen mir gern den besten flachen Stein stromaufwärts und verrieten Mittel gegen Flecken.",
+            "ko": "Weiter flussabwärts trieb Laugenwasser von oben herab, sodass ich auf klares Spülwasser warten musste."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa17",
+      "m": "scene",
+      "title": "Gedämpftes Korn im Brauhof abkühlen und mit Brauhefe vermengen: {a}",
+      "ladder": [
+        "Gedämpfte Gerste für Trübwein der Dorfschenke",
+        "Klebreisansatz für süßen Festtrunk im Banketthaus",
+        "Gedämpfter Normalreis für Klarwein der Stadtbrauerei",
+        "Zweitmaische-Reis für den Opfertrunk am Fischerhafen",
+        "Mit Kiefernnadeln gedämpfter Klebreis für Klostertrunk",
+        "Gedämpfter Grundreis für den Festwein des Stammhauses",
+        "Hundert-Blüten-Dampfreis für das Trinkritual der Kreisschule",
+        "Birnenblüten-Gärreis für Bankette der Provinzverwaltung",
+        "Fünfstufiger Heilwein-Ansatz einer berühmten Hauptstadtbrauerei",
+        "Erlesener Dampfreis für duftenden königlichen Hofwein"
+      ],
+      "scene": {
+        "setup": "{a} — Frisch aus dem dampfenden Tondämpfer geschüttet, muss die heiße Masse auf Bambusmatten gleichmäßig abkühlen und dann mit zerstoßener Hefe in Krüge geknetet werden. Restwärme lässt den Sud kippen, unsaubere Hände verderben das Aroma.",
+        "opts": [
+          {
+            "t": "Die Arme bis zum Ellbogen mit Salzwasser waschen und die Hefe einarbeiten, ohne die Körner zu zerdrücken",
+            "stat": "cra",
+            "ok": "Jedes einzelne Reiskorn trug ein feines Hefekleid, wofür der Braumeister mein Geschick in höchsten Tönen lobte.",
+            "ko": "Zu kräftiges Kneten drückte den Reis teigig zusammen und trug mir einen Tadel wegen schwerer Maische ein."
+          },
+          {
+            "t": "Mit dem Handrücken dreimal die Wärme prüfen und genau bei lauwarmer Hauttemperatur mit dem Mischen beginnen",
+            "stat": "int",
+            "ok": "Die ideale Temperatur weckte die Hefe perfekt, sodass bald würziger Gärduft die ganze Kammer erfüllte.",
+            "ko": "Im Schatten kühlte der Rand schneller ab als in der Sonne, was mühsames Nachmischen erforderte."
+          },
+          {
+            "t": "Heiße Dämpfer und schwere Gärkrüge allein wuchten und die Decken im beheizten Gärraum lückenlos abdichten",
+            "stat": "str",
+            "ok": "Den riesigen Dämpfer, an dem sonst zwei Männer ächzten, kippte ich allein und entlastete den ganzen Hof.",
+            "ko": "Ich griff unbedacht mit bloßer Hand an den heißen Topfgriff und musste die Finger sofort in kaltes Wasser tauchen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa18",
+      "m": "scene",
+      "title": "Im eisigen Bergbach Papierfasern waschen und Stippen auslesen: {a}",
+      "ladder": [
+        "Grobe weiße Maulbeerrinde einer kleinen Bergmühle",
+        "Weichgekochter Maulbeerbast aus der Dorfwerkstatt",
+        "Laugengewaschene Fasern für Übungspapier der Dorfschule",
+        "Weiße Jungrinde für Türbespannung eines Gutshauses",
+        "Erlesener Faserstoff für den Sutrendruck im Kloster",
+        "Dicker Weißbast für geöltes Fußbodenpapier der Provinz",
+        "Zäher Eibisch-Faserbrei für amtliche Urkunden",
+        "Reinweiße Maulbeerfaser für Bücher des Hofdruckamtes",
+        "Feiner Deckblatt-Rohstoff für das Finanzministerium",
+        "Makelloser königlicher Weißbast für diplomatische Staatsschreiben"
+      ],
+      "scene": {
+        "setup": "{a} — Im fließenden Bach vor der Papierwerkstatt liegen Faserbündel im eiskalten Wasser, aus denen schwarze Rindenreste und Astknoten einzeln mit den Fingerspitzen gezupft werden müssen. Die Kälte beißt und erfordert höchste Sehschärfe.",
+        "opts": [
+          {
+            "t": "Die Fasern dünn gegen das helle Strömungslicht auffächern und selbst nadelkleine schwarze Punkte herauszupfen",
+            "stat": "cra",
+            "ok": "Der Rohstoff geriet makellos weiß wie Jade, und der Papiermeister freute sich auf feinste Bögen.",
+            "ko": "Vor Kälte steife Finger übersahen ein paar Rindenpunkte, die später am Schöpfsieb nachgelesen werden mussten."
+          },
+          {
+            "t": "Den gewaschenen Bast auf eine Steinplatte legen und mit dem Holzschlägel gleichmäßig weichklopfen",
+            "stat": "str",
+            "ok": "Flockig weiche Fasern verteilten sich im Schöpfbecken sofort gleichmäßig wie leichte Wolken.",
+            "ko": "Einseitige Schläge ließen nasse Faserklumpen zur Seite spritzen, die erneut im Bach gespült werden mussten."
+          },
+          {
+            "t": "Abgewandt vom blendenden Wasserlicht Platz nehmen und unbearbeitete sowie fertige Bündel streng nach Körben trennen",
+            "stat": "int",
+            "ok": "Ohne Blendung stachen dunkle Stippen sofort ins Auge, sodass mein Soll doppelt so rasch erfüllt war.",
+            "ko": "Ein fertiger Korb stand zu dicht an der Strömung, sodass beinahe eine Handvoll Fasern davongeschwemmt wäre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa19",
+      "m": "scene",
+      "title": "Rettichgrün im Windzug unter der Traufe zum Trocknen auffädeln: {a}",
+      "ladder": [
+        "Rettichblätter für Wintersuppe einer Berghütte",
+        "Jungrettichgrün aus dem Gemüsebeet im Unterdorf",
+        "Grüne Außenblätter für Katersuppe der Wegesschenke",
+        "Berge von Rettichlaub nach dem großen Hof-Einsalzen",
+        "Äußere Kohlblätter für Gemüsesuppe der Klosterklausur",
+        "Trockengrün für Getreidebrei der amtlichen Armenküche",
+        "Rettichlaub als Beifutter im Stall der Poststation",
+        "Zartes Spätrettichgrün für Neujahrsgerichte des Stammhauses",
+        "Getrocknete Gemüsegarben als Notvorrat der Bergfestung",
+        "Erlesene grüne Rettichstängel für die Frühjahrstafel des Hofes"
+      ],
+      "scene": {
+        "setup": "{a} — Nach der Herbsternte stapelt sich frisches Grün im Hof und muss kreuzweise in dünne Strohschnüre geflochten an luftige Stangen gehängt werden. Zu dicht gebunden fault das Innere, in praller Sonne vergilbt das Blatt.",
+        "opts": [
+          {
+            "t": "Die Stängelenden zwischen zwei Strohstränge drehen und je zwei Fingerbreit Luftspalt für den Wind lassen",
+            "stat": "cra",
+            "ok": "Sattgrün und würzig duftend trockneten die Schnüre heran, wofür die Großmutter des Hauses mich lobte.",
+            "ko": "Zu eng gesetzte Stängel ließen in der Mitte kaum Luft durch und mussten auf eine Zusatzschnur verteilt werden."
+          },
+          {
+            "t": "Schattige Traufenhöhen im Norden und Osten wählen, wo frischer Talwind ohne grelle Sonne durchzieht",
+            "stat": "int",
+            "ok": "Geschützt vor Schnee und grellem Licht trocknete das Grün in der Winterkälte zart und kräftig grün.",
+            "ko": "Eine zu tief gehängte Stange streifte Vorbeigehende am Kopf und musste höher umgesetzt werden."
+          },
+          {
+            "t": "Saftschwere lange Grüngirlanden im Alleingang die Leiter hinauftragen und sicher in die Wandhaken hängen",
+            "stat": "str",
+            "ok": "Von der Haustraufe bis zur Scheunenwand hingen vor der Dämmerung Dutzende Reihen ordentlich aufgereiht.",
+            "ko": "Eine überlange Schnur hing in der Mitte schwer durch und brauchte einen zusätzlichen Stütznagel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa20",
+      "m": "scene",
+      "title": "Ölsaaten in der duftenden Ölmühle rösten und auspressen: {a}",
+      "ladder": [
+        "Ein halbes Maß Perillasaat für Opfergaben im Dorf",
+        "Ein volles Maß Sesam für den Reiskuchenstand am Markt",
+        "Frischer Erntesesam für Speisen einer Gutshochzeit",
+        "Rizinussamen für Altarlampen des Bergklosters",
+        "Gelbe Rapssaat für Pfannkuchen der Wegesschenke",
+        "Zwei Maß weißer Sesam für Honiggebäck des Stammhauses",
+        "Kameliensamen für duftendes Haaröl edler Damen",
+        "Verlesener schwarzer Sesam für Salben der Kräuterapotheke",
+        "Bergpfeffer- und Perillasaat als Lampenöltribut ans Amt",
+        "Fünf Maß Spitzensesam für die königliche Vorratskammer"
+      ],
+      "scene": {
+        "setup": "{a} — Vor den Feiertagen herrscht Hochbetrieb in der Mühle: Im heißen Kessel muss die Saat rastlos gerührt und danach der Eichenkeil der schweren Holzpresse mit dem Schlägel eingetrieben werden. Gluthitze trifft auf knochenharte Arbeit.",
+        "opts": [
+          {
+            "t": "Auf das pralle Aufspringen, Knistern und die Farbe achten und den Kessel kurz vor dem Anbrennen vom Feuer ziehen",
+            "stat": "cra",
+            "ok": "Ohne jede Bitterkeit floss klares, goldgelbes Öl heraus, sodass der Müller begeistert auf sein Knie schlug.",
+            "ko": "Ein kurzer unachtsamer Moment röstete den Kesselboden etwas dunkler und färbte das Öl kräftiger ein."
+          },
+          {
+            "t": "Den schweren Holzschlägel hoch über den Kopf schwingen und den Eichenkeil für den letzten Tropfen eintreiben",
+            "stat": "str",
+            "ok": "Bei jedem dröhnenden Schlag schoss das Öl in Strömen hervor und ergab eine halbe Flasche mehr als üblich.",
+            "ko": "Ein leicht verkanteter Schlag ließ den Stiel hart prellen, sodass beide Handflächen dumpf kribbelten."
+          },
+          {
+            "t": "Wartende Kundensäcke mit Namensschildern versehen und auch den Presskuchen sauber verpacken",
+            "stat": "biz",
+            "ok": "Kein einziger Sack wurde vertauscht, und dankbare Kunden teilten freundlich frischen Reiskuchen mit mir.",
+            "ko": "Zwei fast gleiche Hanfsäcke sorgten kurz für Verwirrung, bis die Schnurfarbe den Besitzer klärte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa21",
+      "m": "scene",
+      "title": "Mit dem Dreimann-Zugspaten alten Grabenmudde ausheben: {a}",
+      "ladder": [
+        "Verstopfter schmaler Zulaufgraben der unteren Felder",
+        "Überlaufender Abwassergraben neben dem Dorfbrunnen",
+        "Versandete Wasserrinne am Fuß des Bergackers",
+        "Seitenarm vom gemeinsamen Feldwehr in der Ebene",
+        "Langer Bewässerungsgraben vor zehn Feldern des Großbauern",
+        "Bachkanal entlang der Stiftungsfelder der Kreisschule",
+        "Dürre-Speichergraben der Garnisonsfelder am Postweg",
+        "Verschlammter Schleusengraben hinter dem Kreisdeich",
+        "Verflachte Bootsrinne an der Anlegestelle des Kornspeichers",
+        "Großer Hauptkanal zum Bewässerungsbecken von Suwon"
+      ],
+      "scene": {
+        "setup": "{a} — Vor der Frühjahrsbewässerung muss der mit Schlamm und Kraut zugesetzte Graben mit dem Zweiseil-Spaten geräumt und der Damm erhöht werden. Der Mann am Stiel und beide Seilzieher müssen auf den Bruchteil genau harmonieren.",
+        "opts": [
+          {
+            "t": "Genau in dem Moment, da das Blatt tief einsticht, mit beiden Seilen im selben Takt ziehen und hochwerfen",
+            "stat": "tac",
+            "ok": "Drei Mann arbeiteten wie ein Körper und verwandelten die Schlammpfütze rasch in eine gerade Rinne.",
+            "ko": "Das rechte Seil zog einen halben Schlag zu spät und spritzte schwarzen Schlamm auf die Hose des Nachbarn."
+          },
+          {
+            "t": "Den kraftraubenden Mittelstiel selbst führen und schweren nassen Morast ohne Pause abstechen",
+            "stat": "str",
+            "ok": "Selbst steiniger Grund flog mühelos auf den Damm, und die Dorfältesten sahen ihre Wassersorgen beendet.",
+            "ko": "Ein verborgener Felsbrocken im Schlamm fing den Stich hart ab und fuhr schmerzhaft in Schulter und Ellbogen."
+          },
+          {
+            "t": "Das Gefälle von stromauf nach stromab nach Augenmaß abgleichen, damit nirgends stehendes Wasser bleibt",
+            "stat": "int",
+            "ok": "Kaum öffnete sich das Schütz einen Spalt, floss klares Wasser ungehindert bis zum hintersten Reisfeld.",
+            "ko": "Ein Mittelstück geriet etwas zu tief, sodass sich dort anfangs trübes Wasser in einer Senke sammelte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa22",
+      "m": "scene",
+      "title": "Reiskuchenteig im Wechselschlag auf dem Holzblock zäh schlagen: {a}",
+      "ladder": [
+        "Hirse-Bohnen-Teig zur Feier eines Neugeborenen",
+        "Weißer Reisteig für das Hausgeist-Opfer im Dorf",
+        "Gedämpfter Klebreis für Bohnenpulver-Kuchen am Markt",
+        "Brautgaben-Kuchenreis für eine Hochzeit im reichen Haus",
+        "Reisteig für Stempelkuchen zum Tempelfest im Frühjahr",
+        "Riesiger Dämpfer Neujahrskuchenreis im Stammhaus",
+        "Süßer Kugelkuchen-Teig zur Feier einer bestandenen Prüfung",
+        "Fingerhutkuchen und Klebreis für das Seniorenfest im Amt",
+        "Sieben-Schätze-Teig als saisonaler Tribut der Provinz",
+        "Mehrschichtiger Festkuchen für Hofbankette des Palastes"
+      ],
+      "scene": {
+        "setup": "{a} — Dampfend heiß auf den dicken Schlagblock gekippt, muss der Reis mit Holzschlägeln im Wechsel geschlagen werden, ehe er auskühlt. Ein falscher Takt gegenüber dem Teigwender dazwischen führt zu schweren Verletzungen.",
+        "opts": [
+          {
+            "t": "Exakt in der Lücke, wenn die nass benetzte Hand des Wenders zurückweicht, senkrecht die Blockmitte treffen",
+            "stat": "tac",
+            "ok": "Im Trommeltakt entstand aus den Körnern ein seidenweicher, herrlich zäher Teig ohne jedes ganze Korn.",
+            "ko": "Ein leicht schräger Treffer ließ klebrigen Teig am Schlägelkopf haften, der mühsam abgelöst werden musste."
+          },
+          {
+            "t": "Den schweren Birkenholzschlägel beidhändig hochreißen und hunderte wuchtige Schläge ohne Kraftverlust setzen",
+            "stat": "str",
+            "ok": "Noch heiß fertiggeschlagen entwickelte der Kuchen einen unvergleichlich elastischen Biss.",
+            "ko": "Beim fünften Dämpfer wurden die Unterarme schwer, sodass ein Kollege die letzte Lage übernahm."
+          },
+          {
+            "t": "Zuschauenden Dorfkindern und Helfern frisch gezupfte, bestäubte Häppchen reichen und Feststimmung wecken",
+            "stat": "cha",
+            "ok": "Fröhliches Lachen erfüllte den Hof, und der Hausherr gab mir zum Abschied ein großes Kuchenpaket mit.",
+            "ko": "Neugierige Kinder drängten zu dicht an den Schlagblock und mussten geduldig auf Abstand gebracht werden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa23",
+      "m": "scene",
+      "title": "Fischstände nach Marktschluss scheuern und mit Eisstroh abdecken: {a}",
+      "ladder": [
+        "Drei Fischstände in der Gasse am Fischerhafen",
+        "Salzmakrelen-Theke auf dem Markt der Kreisstadt",
+        "Süßwasserbecken und Hackblöcke der Fährherberge",
+        "Reihen von Salzfischfässern am Trockenplatz der Küste",
+        "Umberfisch- und Heringsgassen auf dem großen Fischmarkt",
+        "Lagerboden des Garnelenpasten-Großhandels in Mapo",
+        "Breite Zerlegepritschen auf dem Chilpae-Fischmarkt",
+        "Trocken- und Frischfischhallen an der Glockenstraße",
+        "Zwischenlager für Fischlieferungen an die Hofküche",
+        "Großes Militärlager für gesalzenen Heeresfisch"
+      ],
+      "scene": {
+        "setup": "{a} — In der Abenddämmerung nach Marktschluss müssen Schuppen und Blutspuren kräftig abgeschrubbt und übrige Fischkisten unter Reishülsen und Stroh kühl verpackt werden. Nachlässiges Putzen lockt im Dunkeln Streuner und Fliegen an.",
+        "opts": [
+          {
+            "t": "Hackbretter und Bodenritzen mit Salzwasser und Beifußrauch ausbürsten, um Geruch und Ungeziefer zu tilgen",
+            "stat": "cra",
+            "ok": "Vom Fischgeruch blieb keine Spur zurück, sodass der Kontorherr mich sofort als feste Kraft vormerkte.",
+            "ko": "Ein paar feine Schuppen in einer Holzritze übersah ich zunächst und musste einen Eimer Wasser nachgießen."
+          },
+          {
+            "t": "Übrige Fischkisten auf Eisstücke betten und dick mit trockenen Reishülsen und Strohmatten isolieren",
+            "stat": "int",
+            "ok": "Bis zum Morgengrauen war kaum die Hälfte des Eises geschmolzen, und jeder Fisch blieb klaräugig frisch.",
+            "ko": "Reishülsen verstopften ein Ablaufloch, sodass sich unten im Kasten etwas Schmelzwasser sammelte."
+          },
+          {
+            "t": "Eimer um Eimer heranschleppen und den breiten Boden mit hartem Bambusbesen in einem Zug sauber fegen",
+            "stat": "str",
+            "ok": "Vor Einbruch der Dunkelheit glänzte selbst die Abflussrinne, was heiße Brühe und guten Lohn einbrachte.",
+            "ko": "Auf glitschigen Schuppen rutschte mir der Fuß weg und tränkte Hosensaum und Strümpfe in Spülwasser."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa24",
+      "m": "scene",
+      "title": "Eisblöcke bei strengem Winterfrost mit Reishülsen einlagern: {a}",
+      "ladder": [
+        "Kleine unterirdische Eisgrube eines Hafen-Fischkontors",
+        "Privater Sommereiskeller eines reichen Stadthauses",
+        "Steinernes Eishaus hinter der Amtshalle des Landrats",
+        "Unterirdische Eiskammer zur Kühlung auf dem Kräutermarkt",
+        "Felshöhle hinterm Berg für Sommeropfer des Stammhauses",
+        "Großes Provinzeishaus für Bankette fremder Gesandter",
+        "Gemeinschafts-Eisgewölbe der Fischhändler von Mapo",
+        "Erste Steinkammer des Ost-Eishauses für Staatsriten",
+        "Riesiges Steingewölbe des West-Eishauses der Hauptstadt",
+        "Reine Palast-Eiskammer für die königliche Tafel"
+      ],
+      "scene": {
+        "setup": "{a} — Kantig aus dem gefrorenen Fluss gesägte Eisblöcke müssen tief ins dunkle Gewölbe geschoben und lückenlos mit trockenen Reishülsen und Stroh abgedichtet werden. Der Atem gefriert weiß und die Zehen werden klamm.",
+        "opts": [
+          {
+            "t": "Zwischen alle Eisblöcke dicht Reishülsen und Hanfstängel stopfen, damit keine Flächen zusammenfrieren",
+            "stat": "cra",
+            "ok": "Luftdicht verpackt hielt die Dämmung so perfekt, dass festes Eis bis in die Hochsommerhitze gesichert war.",
+            "ko": "In einer Mauerecke saß zu wenig Spreu, sodass ein zusätzliches Strohbündel fest nachgestopft werden musste."
+          },
+          {
+            "t": "Glatte schwere Eisquader mit der Hakenstange heranziehen und mühelos bis auf die oberste Lage wuchten",
+            "stat": "str",
+            "ok": "Zweimann-Blöcke setzte ich zügig auf Kante und erhielt vom Aufseher den höchsten Winterlohn.",
+            "ko": "Die Hakenspitze glitt an einer glatten Eiskante ab und hätte mich beinahe auf den Boden gesetzt."
+          },
+          {
+            "t": "Auf rutschigen Bohlen klare Kommandos mit Vorder- und Hintermann abstimmen, damit kein Block zersplittert",
+            "stat": "spe",
+            "ok": "Klare Rufe leiteten jeden Handgriff im dunklen Gewölbe, sodass die Einlagerung ohne Verletzung gelang.",
+            "ko": "Das Echo im Steingewölbe überlagerte zwei Rufe und ließ den Hintermann auf der Rampe kurz stocken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pa25",
+      "m": "scene",
+      "title": "Alte Bücher unter klarer Herbstsonne abstauben und lüften: {a}",
+      "ladder": [
+        "Alte Büchertruhe in der Schreibstube des Dorflehrers",
+        "Schriftensammlung im Herrenzimmer eines alten Gelehrten",
+        "Betagter Kräuterbuchschrank einer Heilkundigen-Stube",
+        "Druckplattenhalle und Sutrenregale eines Bergklosters",
+        "Urkunden- und Erlasstruhen der Sippe im Stammhaus",
+        "Klassikerarchiv im Bibliotheksbau der Kreisschule",
+        "Tausendbändiges Holzdruckregal einer Privatakademie",
+        "Alte Haushaltsregister im Archiv der Kreisverwaltung",
+        "Zehntausendbändiger Bücherspeicher der Reichsakademie",
+        "Außenarchiv-Pavillon der Königlichen Reichsannalen"
+      ],
+      "scene": {
+        "setup": "{a} — An einem klaren Herbsttag nach der Regenzeit öffnen sich die Tore, um feuchte, vom Bücherwurm bedrohte Bände einzeln auf Hofpritschen im Wind zu lüften. Brüchiges Papier reißt bei grobem Griff sofort und die Ordnung darf nicht wanken.",
+        "opts": [
+          {
+            "t": "Mit weichem Federwedel behutsam Staub von Rücken und Seiten streichen und im schattigen Windzug auslegen",
+            "stat": "cra",
+            "ok": "Kein einziges morsches Blatt riss ein, der Modergeruch verflog und der Aufsichtsgelehrte spendete großes Lob.",
+            "ko": "Beim raschen Umblättern knickte eine dünne Innenecke um und musste vorsichtig mit dem Falzbein geglättet werden."
+          },
+          {
+            "t": "Regalfach und Bandnummer auf Holztäfelchen vermerken, damit hunderte Bücher fehlerfrei an ihren Platz kehren",
+            "stat": "int",
+            "ok": "Beim Einräumen zur Dämmerung stimmte das Verzeichnis aufs Haar, was mir den Ruf eines belesenen Helfers einbrachte.",
+            "ko": "Ober- und Unterband standen einmal vertauscht nebeneinander, was bei der Endkontrolle rasch behoben wurde."
+          },
+          {
+            "t": "Frische Kräutersäckchen gegen Bücherwürmer zwischen die Bände legen und den Anweisungen höflich folgen",
+            "stat": "cha",
+            "ok": "Meine umsichtige Art beeindruckte den Archivherrn so sehr, dass er mich für den nächsten Herbst fest vormerkte.",
+            "ko": "Der kräftige Duft der Kräutersäckchen reizte zum Niesen, sodass ich mich rasch abwenden musste."
+          }
+        ]
+      }
+    }
+  ]
+}

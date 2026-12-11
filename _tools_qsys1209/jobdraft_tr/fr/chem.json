@@ -1,0 +1,1018 @@
+{
+  "job": "chem",
+  "name": "Artisan chimiste",
+  "chapters": [
+    "Chauffeur du chaudron à lessive",
+    "Préleveur du hangar à salpêtre",
+    "Mélangeur de teinturerie",
+    "Fabricant de glaçure de four",
+    "Raffineur de district",
+    "Artisan poudrier d'État",
+    "Maître salpêtrier de l'Arsenal royal",
+    "Coloriste des fours royaux",
+    "Maître formuliste du Trésor royal",
+    "Maître alchimiste des Huit Provinces"
+  ],
+  "templates": [
+    {
+      "id": "ch01",
+      "m": "scene",
+      "title": "Cristalliser le salpêtre de {a}",
+      "ladder": [
+        "la vieille terre sous une grange",
+        "la terre fumée d'un coin d'étable",
+        "la terre humide d'une écurie du marché",
+        "la terre cendrée d'une écurie de relais",
+        "l'humus prélevé sous le grenier du district",
+        "la terre au pied des murs du fort montagnard",
+        "la terre sédimentaire d'un entrepôt portuaire",
+        "la terre vieillie de la poudrière de Ganghwa",
+        "la terre affinée du dépôt de la Garde de la capitale",
+        "la terre nitrée choisie de l'Arsenal royal"
+      ],
+      "scene": {
+        "setup": "Il faut lessiver le nitre imprégné dans {a} et le faire réduire en cristaux purs. Si les flammes du chaudron rugissent trop fort lors de la réduction du jus filtré, des sels impurs se lient aussitôt au lot.",
+        "opts": [
+          {
+            "t": "Tester la salinité et la densité du jus pour ajuster avec précision la lessive de cendres",
+            "stat": "int",
+            "ok": "L'écume se dissipe nettement, laissant des aiguilles cristallines blanc givre emplir les bols de refroidissement.",
+            "ko": "Un excès de lessive précipite au fond des sels amers mélangés au lieu de nitre pur."
+          },
+          {
+            "t": "Maintenir un feu de bois régulier tout en écumant sans relâche la mousse à la louche en bois",
+            "stat": "cra",
+            "ok": "La flamme constante évite au fond de brûler et produit de limpides cristaux en aiguilles.",
+            "ko": "Un instant d'inattention laisse surchauffer le pot, souillant les cristaux de résidus roussis."
+          },
+          {
+            "t": "Soulever sans cesse les lourdes cuves de lessivage pour effectuer trois filtrations complètes",
+            "stat": "str",
+            "ok": "Le limon trouble est entièrement filtré, formant des pains cristallins d'une finesse et densité rares.",
+            "ko": "Le dos endolori, vous pressez le dernier transvasement et du fin limon trouble la liqueur claire."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch02",
+      "m": "scene",
+      "title": "Tester les dosages de poudre pour {a}",
+      "ladder": [
+        "la poudre d'alarme anti-bêtes",
+        "l'amorce d'exercice pour mousquet à mèche",
+        "les charges d'essai d'un canon moyen en bronze",
+        "les charges fumigènes nocturnes des tours à feu",
+        "la poudre d'éclatement des bombes-tonnerre navales",
+        "les charges d'obus volants de défense de forteresse",
+        "les charges propulsives de flèches-fusées frontalières",
+        "les charges de tir des traits du canon Grand-Général",
+        "la poudre à salve de char lance-flèches pour revue royale",
+        "la poudre d'artillerie du grand défilé royal"
+      ],
+      "scene": {
+        "setup": "Préparer {a} exige de calibrer de nouvelles proportions de salpêtre, de soufre et de charbon de saule. Le moindre écart d'humidité ou de grain réduit la poussée à de faibles étincelles ou fait éclater le fût.",
+        "opts": [
+          {
+            "t": "Peser avec soin les trois ingrédients sur des balances de précision pour calculer la combustion",
+            "stat": "int",
+            "ok": "Chaque grain s'enflamme d'un coup sans scories, délivrant exactement la puissance explosive voulue.",
+            "ko": "Trop de charbon étouffe l'essai dans une fumée noire tandis que la flamme s'éteint mollement."
+          },
+          {
+            "t": "Humidifier légèrement le mortier en pierre pour broyer des grains uniformes sans étincelle",
+            "stat": "cra",
+            "ok": "Des grains fins comme du millet se forment net et propagent la flamme sans hésiter le long de la mèche.",
+            "ko": "Des grains irréguliers brûlent par à-coups et étouffent l'étincelle à mi-parcours."
+          },
+          {
+            "t": "Vérifier le sens du vent et les distances de sécurité du champ de tir avant l'allumage",
+            "stat": "tac",
+            "ok": "À l'abri du vent contraire, la mèche brûle droit et achève l'essai de tir sans défaut.",
+            "ko": "Une rafale rabat la fumée sur l'estrade, gâchant la mesure tandis que volent les seaux d'eau."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch03",
+      "m": "scene",
+      "title": "Corriger la couleur de cuisson sur {a}",
+      "ladder": [
+        "la barbotine gris cendre de bols rustiques",
+        "la glaçure brun fer de coupelles à huile",
+        "la glaçure feldspath claire de porcelaine rituelle",
+        "la glaçure céladon jade de compte-gouttes lettrés",
+        "la glaçure cinabre rouge cuivre d'encensoirs",
+        "la glaçure bleu cobalt de flacons du district",
+        "la glaçure buncheong brossée de tribut royal",
+        "la glaçure blanc neige de vases du Sanctuaire royal",
+        "la glaçure cobalt profond de vaisselle royale",
+        "la glaçure jade-martin des jarres dragons nuptiales"
+      ],
+      "scene": {
+        "setup": "À chaque cuisson, {a} sort du four marbrée ou terne, exigeant un diagnostic profond. Des traces de fer dans la poudre minérale et l'oxygène instable du four ont altéré la teinte visée.",
+        "opts": [
+          {
+            "t": "Badigeonner des tessons d'essai et cuire par paires sous flamme réductrice ou oxydante",
+            "stat": "int",
+            "ok": "Identifier l'excès de tirage d'air comme coupable restaure la profondeur translucide du lot.",
+            "ko": "Des repères de tessons mélangés vous empêchent de savoir quel mélange a donné la bonne teinte."
+          },
+          {
+            "t": "Léviger la poudre minérale en cuve jusqu'à ce que les lourds grains de fer décantent",
+            "stat": "cra",
+            "ok": "La barbotine pure coule lisse et cuit en une surface miroir sans la moindre tache sombre.",
+            "ko": "Puiser trop tôt laisse de sombres mouchetures ferreuses cuire sur les parois finies."
+          },
+          {
+            "t": "Colmater les regards du four d'argile humide à l'instant clé pour inverser la chimie du feu",
+            "stat": "tac",
+            "ok": "Couper le tirage à point nommé baigne chaque pièce d'une teinte profonde et lustrée.",
+            "ko": "Colmater trop tard laisse les pièces mi-bleues, mi-tachées d'un jaune boueux."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch04",
+      "m": "scene",
+      "title": "Fermenter les bains d'indigo dans {a}",
+      "ladder": [
+        "une petite jarre à serviettes de coton",
+        "une jarre d'indigo villageoise pour jupes",
+        "une cuve de ruelle pour manteaux de lettrés",
+        "un bac de mercerie pour rouleaux bleu marine",
+        "une grande cuve pour uniformes de commis",
+        "une jarre de temple montagnard pour robes monastiques",
+        "une vaste cuve d'indigo pour uniformes navals",
+        "un bassin à soie pour tenues d'émissaires",
+        "une cuve d'affinage bleu nuit pour robes de cour",
+        "une jarre d'indigo royale pour parures d'État"
+      ],
+      "scene": {
+        "setup": "Dans {a}, le pigment d'indigo mêlé à la chaux d'huître et à la lessive de cendres doit former une riche fleur de mousse. Une chaleur ou alcalinité fausse tue l'écume et laisse l'étoffe pâle.",
+        "opts": [
+          {
+            "t": "Évaluer l'alcalinité du bain au toucher et à l'odeur avant d'ajouter lessive et lie de riz",
+            "stat": "int",
+            "ok": "Une mousse violette lustrée couronne la cuve, offrant un bleu marine profond à chaque rouleau.",
+            "ko": "Trop de lessive rend le bain âcre, ronge la trame du tissu et en affadit la teinte."
+          },
+          {
+            "t": "Râteler doucement le fond à profondeur constante sans fouetter l'air en surface",
+            "stat": "cra",
+            "ok": "Préservé de l'air trop tôt, le colorant réduit vire au bleu vif dès que le soleil touche le tissu.",
+            "ko": "Un brassage brusque incorpore l'air trop tôt et fige le pigment épuisé hors du bain."
+          },
+          {
+            "t": "Tasser balle de riz et paillassons autour du bord pour garder la chaleur la nuit",
+            "stat": "str",
+            "ok": "La chaleur constante tient jusqu'au matin, éveillant une vive fermentation dans tout le bain.",
+            "ko": "Les courants d'air glacés de l'aube refroidissent la jarre et figent le bain dans une odeur aigre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch05",
+      "m": "scene",
+      "title": "Stopper le dégorgement du mordant sur {a}",
+      "ladder": [
+        "des mouchoirs de soie teints en jaune sophora",
+        "des tissus nuptiaux teints en rouge sappan",
+        "du drap de manteau teinté gris noix de galle",
+        "de la toile de reliure dorée au gardénia",
+        "des soieries nobles teintes pourpre grémil",
+        "de la soie de dot teinte carmin au carthame",
+        "des tuniques militaires vermillon de garance",
+        "de la soie votive dorée au curcuma",
+        "l'étoffe d'insignes officiels du Garde-Robe royal",
+        "le damas cramoisi des atours rituels de la Reine"
+      ],
+      "scene": {
+        "setup": "Lors du fixage sur {a}, des taches s'étendent et le pigment file dans l'eau de lavage. Dosez alun, liqueur de fer ou vinaigre de schisandra selon la trame et le colorant.",
+        "opts": [
+          {
+            "t": "Tremper des chutes dans l'eau d'alun puis la liqueur de fer pour comparer teinte et tenue",
+            "stat": "int",
+            "ok": "Le juste dosage du mordant acide fixe l'éclat des couleurs même sous un rinçage vigoureux.",
+            "ko": "Trop de liqueur de fer noie le pigment fragile, ternissant le tissu en rouge brunâtre."
+          },
+          {
+            "t": "Déplier le tissu sans faux plis dans le bain tiède et le pétrir d'une lisière à l'autre",
+            "stat": "cra",
+            "ok": "Le mordant pénètre chaque fil sans amas, laissant une couleur uniforme d'un bout à l'autre.",
+            "ko": "Les plis bloquent le mordant, laissant des traînées pâles sur les rouleaux secs."
+          },
+          {
+            "t": "Négocier un délai avec le commanditaire pour sécher à l'ombre et doubler le bain",
+            "stat": "biz",
+            "ok": "Le double mordançage posé pare la soie d'un lustre profond, valant éloges et prime d'argent.",
+            "ko": "Exposer trop vite les rouleaux au plein soleil fane la teinte et vous coûte une reteinte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch06",
+      "m": "scene",
+      "title": "Équilibrer l'alliage pour {a}",
+      "ladder": [
+        "le laiton en fusion des couverts de cuisine",
+        "l'alliage de maillechort des chandeliers",
+        "le bronze forgé à clochettes de temple",
+        "les lingots de laiton dense des poids de marché",
+        "le bronze de précision des sceaux de district",
+        "le laiton sonore des gongs et cymbales",
+        "le bronze robuste des pierriers navals",
+        "le bronze d'imprimerie du Bureau des Caractères",
+        "le bronze harmonique des cloches royales",
+        "le bronze d'artillerie des grands canons royaux"
+      ],
+      "scene": {
+        "setup": "Avant de couler {a}, il faut arrêter les parts exactes de cuivre pur, d'étain et de zinc. Trop peu d'étain donne un métal mou, mais un excès le brise comme faïence au premier coup de marteau.",
+        "opts": [
+          {
+            "t": "Examiner le grain de cassure et l'éclat des boutons refroidis pour déduire le ratio étain-cuivre",
+            "stat": "int",
+            "ok": "Un éclat or-argent révèle l'équilibre parfait, alliant ténacité et franche élasticité.",
+            "ko": "Omettre le zinc volatilisé par la flamme crible la pièce moulée de microbulles."
+          },
+          {
+            "t": "Couvrir le bain de charbon pilé dans le creuset contre l'oxydation tout en écumant les scories",
+            "stat": "cra",
+            "ok": "Le métal en fusion, pur comme un miroir, coule fluide dans les moindres recoins du moule.",
+            "ko": "La peau d'oxyde se replie dans la coulée, creusant de vilaines piqûres après refroidissement."
+          },
+          {
+            "t": "Actionner les soufflets avec fougue pour atteindre la chaleur où les métaux fusionnent d'un bloc",
+            "stat": "str",
+            "ok": "La chaleur intense du foyer fond les métaux à points de fusion variés en un alliage parfaitement homogène.",
+            "ko": "Le souffle faiblissant du soufflet laisse le cuivre à peine fondu s'agglutiner au fond du creuset."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch07",
+      "m": "scene",
+      "title": "Déceler les toxines sur l'argent dans {a}",
+      "ladder": [
+        "l'eau suspecte du puits d'une gargote du marché",
+        "la lie déposée au fond d'une jarre d'auberge",
+        "une décoction de champignons d'une cuisine de temple",
+        "un pot de miel d'un plateau de riche manoir",
+        "le bouillon d'accompagnement d'un relais d'émissaires",
+        "les bols de gruau des détenus de la prison provinciale",
+        "la pâte de soja avariée d'un navire de tribut",
+        "le vin de fruits servi au banquet du district",
+        "le bouillon de fruits de mer séchés livré au palais",
+        "les échantillons de bouillon de la Cuisine royale"
+      ],
+      "scene": {
+        "setup": "Un ordre urgent exige d'analyser {a} pour y détecter de l'arsenic ou du soufre toxique. Le noircissement de l'argent seul ne distingue pas le soufre bénin d'un œuf ou d'une herbe de l'arsenic blanc mortel.",
+        "opts": [
+          {
+            "t": "Alterner lames d'argent polies et vinaigre de prune acide pour distinguer sulfure et dépôt d'arsenic",
+            "stat": "int",
+            "ok": "Distinguer le soufre de fermentation inoffensif de l'arsenic mortel innocente un cuisinier accusé à tort.",
+            "ko": "Inverser l'ordre des réactifs trouble le virage de couleur et oblige à multiplier les tests."
+          },
+          {
+            "t": "Évaporer l'échantillon à sec, placer le résidu sur des braises et guetter la fumée blanche à odeur d'ail",
+            "stat": "cra",
+            "ok": "L'odeur d'ail typique émanant d'une trace de poudre blanche confirme le poison sans le moindre doute.",
+            "ko": "Des braises trop vives carbonisent d'un coup l'échantillon, masquant aussi bien l'odeur que les cendres."
+          },
+          {
+            "t": "Écarter les curieux et apposer d'emblée un scellé inviolable sur chaque récipient",
+            "stat": "tac",
+            "ok": "La rigueur de la chaîne des scellés ne laisse aucune prise à la contestation des résultats.",
+            "ko": "Dans la cohue, les bols sans étiquette se mêlent et l'origine de la réaction devient floue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch08",
+      "m": "scene",
+      "title": "Raffiner la laque par évaporation : {a}",
+      "ladder": [
+        "la sève brute imperméable pour sabots de pluie",
+        "la laque ambrée claire pour plateaux de table",
+        "la laque brute collée pour ligatures de flèches",
+        "la laque noire de base pour miroirs de nacre",
+        "l'apprêt de laque clair sous dorure d'autel",
+        "la résine dorée de dendropanax pour coffres du district",
+        "la laque étanche de coque pour navires de guerre",
+        "la laque fine anti-insectes des coffres d'annales",
+        "le mélange vermillon pour palanquins du Sanctuaire ancestral",
+        "la laque lustrée suprême pour coffrets des sceaux royaux"
+      ],
+      "scene": {
+        "setup": "L'excès d'eau dans {a} doit s'évaporer doucement tandis qu'on incorpore poudre de fer ou huile pour ajuster l'éclat et le séchage. Surchauffer tue la sève active et l'empêche à jamais de durcir.",
+        "opts": [
+          {
+            "t": "Mesurer soleil et humidité pour doser l'évaporation dans de larges cuves de bois peu profondes",
+            "stat": "int",
+            "ok": "L'eau s'évapore au degré exact, livrant une laque ambrée limpide au lustre profond.",
+            "ko": "Un séchage excessif forme une peau poisseuse qui rend tout coup de pinceau net presque impossible."
+          },
+          {
+            "t": "Tordre la laque brute dans des sacs de chanvre serrés pour retenir la moindre poussière d'écorce",
+            "stat": "cra",
+            "ok": "Débarrassées de toute impureté, les couches sèchent aussi lisses et polies que du bronze.",
+            "ko": "La trame de chanvre cède et libère de fines peluches directement dans la laque filtrée."
+          },
+          {
+            "t": "Braver les vapeurs urticantes pour brasser sans relâche le bain de fond en comble à la palette",
+            "stat": "str",
+            "ok": "Un brassage régulier et sans relâche donne une viscosité uniforme de la surface jusqu'au fond.",
+            "ko": "Laisser reposer ses bras endoloris laisse une croûte figer en surface, gâchant la moitié du bain."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch09",
+      "m": "scene",
+      "title": "Mijoter la colle animale à bonne viscosité : {a}",
+      "ladder": [
+        "la colle de poisson pour papier de fenêtre en mûrier",
+        "la colle de peau de bœuf pour menuiserie de coffres",
+        "la colle de vessie de maigre pour âme en bambou d'arc",
+        "le liant liquide clair pour pigments d'avant-toit",
+        "la colle de bois de cerf pour bâtons d'encre au pin",
+        "l'apprêt fluide et clair pour rouleaux de soie",
+        "la colle forte de peau pour armures de l'Arsenal royal",
+        "l'apprêt blanc raffiné pour portraits du Bureau royal",
+        "la colle inodore d'archive pour livres rares royaux",
+        "la colle secrète liant le vermillon du sceau d'État"
+      ],
+      "scene": {
+        "setup": "Préparer {a} exige de tremper peaux et vessies natatoires dans l'eau de chaux pour les dégraisser, puis de les fondre au bain-marie. Bouillir à feu vif ruine l'adhérence et dégage une odeur infecte.",
+        "opts": [
+          {
+            "t": "Calculer le bain de chaux et la dose d'alun pour précipiter proprement les protéines impures",
+            "stat": "int",
+            "ok": "La graisse jaune disparaît tout à fait, laissant une colle cristalline à la prise redoutable.",
+            "ko": "Un excès d'alun caille le bain en grumeaux spongieux dépourvus de tout pouvoir adhésif."
+          },
+          {
+            "t": "Contrôler du bout des doigts la chaleur du bain-marie autour du pot pour réduire la colle sans hâte",
+            "stat": "cra",
+            "ok": "Épaissie sans déborder, la colle prend en une gelée ferme et souple dès qu'elle refroidit.",
+            "ko": "Les bouillons du bain débordent dans le pot et diluent trop la colle pour qu'elle prenne."
+          },
+          {
+            "t": "Négocier avec bouchers et poissonniers pour obtenir des peaux et vessies fraîches et maigres",
+            "stat": "biz",
+            "ok": "Obtenir des chutes fraîches à bas prix chasse toute mauvaise odeur et double le rendement.",
+            "ko": "Des rognures rances glissées dans les sacs laissent un relent de moisi qu'aucun raffinage n'efface."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch10",
+      "m": "scene",
+      "title": "Saponifier huiles et lessive de cendre : {a}",
+      "ladder": [
+        "des pains de saindoux pour laver les torchons",
+        "des boules de farine de soja pour les bains",
+        "des pains dégraissants pour blanchir le coton écru",
+        "des savons faciaux au noyau d'abricot pour courtisanes",
+        "des savons au camélia pour les ablutions du temple",
+        "des boules de lavage au haricot mungo pour dames nobles",
+        "des pains décreusant la soie pour la Garde-robe royale",
+        "des boulettes à l'orchidée pour les logis d'émissaires",
+        "des savons soufrés pour les médecins de la Clinique royale",
+        "des boulettes royales au santal offertes au palais"
+      ],
+      "scene": {
+        "setup": "Fabriquer {a} exige de faire réagir graisses fondues et huiles végétales avec une lessive de cendre concentrée. Un excès d'alcali irrite la peau, tandis qu'une graisse résiduelle rancit et coupe la mousse.",
+        "opts": [
+          {
+            "t": "Faire flotter un œuf frais pour jauger la lessive et neutraliser exactement l'huile dosée",
+            "stat": "int",
+            "ok": "Plus aucune trace d'alcali caustique : ces pains lisses donnent une mousse généreuse et douce.",
+            "ko": "Une lessive trop faible laisse l'huile surnager et fait retomber le mélange en bouillie molle."
+          },
+          {
+            "t": "Verser de la saumure dans la cuve pour relarguer le savon pur au-dessus des lies sombres",
+            "stat": "cra",
+            "ok": "La liqueur de cendre trouble retombe au fond tandis qu'un savon blanc et ferme affleure net.",
+            "ko": "Verser la saumure trop vite éparpille de fins grumeaux de savon et complique l'écumage."
+          },
+          {
+            "t": "Remuer sans relâche jusqu'à la trace pour lier graisse et lessive en une émulsion homogène",
+            "stat": "str",
+            "ok": "Un brassage acharné donne des pains denses et sans bulles qui durcissent fermes et lisses.",
+            "ko": "S'arrêter à mi-parcours pour reposer ses bras laisse l'huile et la lessive se dissocier en deux couches."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch11",
+      "m": "scene",
+      "title": "Distiller des huiles essentielles : {a}",
+      "ladder": [
+        "l'eau pure de rosée de boutons de chrysanthème sauvage",
+        "le distillat frais et aromatique de feuilles de menthe",
+        "l'huile résineuse d'aiguilles de pin fraîches",
+        "la rosée délicate de fleurs de prunier printanières",
+        "l'extrait d'acore distillé pour les cheveux à Dano",
+        "l'huile essentielle vive d'écorce de cédrat",
+        "l'eau parfumée au santal pour les offrandes du temple",
+        "l'essence concentrée de girofle pour sachets de ceinture",
+        "la brume de rose vaporisée aux banquets des émissaires",
+        "l'essence distillée de bois d'agar destinée au trône"
+      ],
+      "scene": {
+        "setup": "Extraire {a} exige de placer les plantes dans un alambic d'argile coiffé d'eau froide pour condenser la vapeur. Un feu trop vif brûle le mélange et y mêle une fumée âcre, tandis qu'une eau tiédie laisse fuir le précieux arôme.",
+        "opts": [
+          {
+            "t": "Rehausser la grille au-dessus de l'eau bouillante pour que seule la vapeur pure traverse les plantes",
+            "stat": "int",
+            "ok": "Aucune odeur d'herbe bouillie ne souille le récipient ; une huile pure et intense flotte sur l'eau claire.",
+            "ko": "L'eau en ébullition déborde sur la grille et éclabousse le flacon d'un jus trouble."
+          },
+          {
+            "t": "Luter les joints de l'alambic à la pâte de blé et renouveler vite l'eau froide du condenseur",
+            "stat": "cra",
+            "ok": "Pas un filet de vapeur ne s'échappe : une huile dorée se condense goutte à goutte en fioles.",
+            "ko": "La pâte fendillée laisse fuser la vapeur parfumée par le joint, ne donnant que quelques gouttes."
+          },
+          {
+            "t": "Mandater des cueilleurs montagnards pour n'acheter que des pétales récoltés à la rosée de l'aube",
+            "stat": "biz",
+            "ok": "Des plantes fraîches de rosée, gorgées de parfum, donnent une huile riche même en petite quantité.",
+            "ko": "Des herbes flétries à midi glissées dans les sacs ne distillent qu'un arôme fade malgré le soin du feu."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch12",
+      "m": "scene",
+      "title": "Récolter la suie de lampe pour {a}",
+      "ladder": [
+        "des bâtons d'encre au pin résineux d'école",
+        "des pains d'encre à l'huile de périlla pour commis",
+        "l'encre à reflet bleu de sésame pour vers d'académie",
+        "l'encre durable de suie de pin pour registres locaux",
+        "l'encre fine d'huile de camélia pour copier les sutras",
+        "des bâtons d'encre de tung pour dégradés au lavis",
+        "l'encre indélébile de choix du Secrétariat royal",
+        "l'encre ultrafine de suie pour brouillons des Annales",
+        "l'encre à lustre violet de la Bibliothèque royale",
+        "l'encre suprême au parfum de dragon réservée au pinceau du roi"
+      ],
+      "scene": {
+        "setup": "Récolter une suie soyeuse pour {a} dépend de l'écart exact entre la mèche et le dôme d'argile. Trop de tirage réduit tout en cendre pâle ; trop peu dépose des grumeaux de goudron poisseux.",
+        "opts": [
+          {
+            "t": "Régler l'ouverture d'aération sur la teinte de la flamme pour ne capter que la suie la plus légère",
+            "stat": "int",
+            "ok": "La suie microfine et soyeuse se broie sans effort sur la pierre, révélant un reflet bleuté prisé.",
+            "ko": "Des évents trop pincés piègent de l'huile imbrûlée dans la suie et font baver l'encre finale."
+          },
+          {
+            "t": "Balayer doucement l'intérieur des dômes à la plume d'oiseau et tamiser la suie par grades stricts",
+            "stat": "cra",
+            "ok": "Sans grain rugueux, le carbone velouté se pétrit avec la colle tiède comme une pâte de riz souple.",
+            "ko": "Un brossage trop appuyé racle la croûte carbonisée des dômes directement dans la poudre fine."
+          },
+          {
+            "t": "Moucher sans relâche des dizaines de mèches dans la chambre enfumée pour garder la flamme égale",
+            "stat": "str",
+            "ok": "Les flammes brûlent à hauteur constante jusqu'au bout, emplissant chaque jarre de suie de premier choix.",
+            "ko": "Sortir prendre l'air laisse les mèches négligées grandir et semer de la cendre grossière."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch13",
+      "m": "scene",
+      "title": "Doser la lessive de blanchiment du papier de mûrier : {a}",
+      "ladder": [
+        "l'écorce brute pour fenêtres à croisillons",
+        "l'écorce interne solide pour registres du marché",
+        "le papier d'impression régulier pour abécédaires de village",
+        "l'écorce robuste pour papier d'éventails pliants",
+        "le papier blanc neige pour peintres de la cour",
+        "les feuilles d'archive raffinées pour dépêches locales",
+        "papier d'emballage blanc neige pour présents d'émissaires",
+        "papier choisi pour les livres du Bureau des caractères mobiles",
+        "papier d'archive durable pour les Annales véridiques",
+        "papier blanc royal pour édits et lettres d'État"
+      ],
+      "scene": {
+        "setup": "Faire bouillir {a} dans une lessive de paille de sarrasin ou de tiges de fèves retire la sève jaune et les gommes d'écorce. Un alcali trop fort dissout les fibres jusqu'à déchirer les feuilles humides, tandis qu'une lessive faible laisse des taches jaunes.",
+        "opts": [
+          {
+            "t": "Équilibrer cendre de sarrasin et chaux éteinte pour ôter les gommes sans fragiliser les fibres",
+            "stat": "int",
+            "ok": "Les longues fibres ressortent souples, solides et blanchies comme neige sans dommage chimique.",
+            "ko": "La chaux trop forte rend les fibres de mûrier cassantes et déchire la feuille sur le tamis de bambou."
+          },
+          {
+            "t": "Tremper l'écorce bouillie dans l'eau claire du ruisseau jusqu'à rincer toute lessive au blanchiment solaire",
+            "stat": "cra",
+            "ok": "Un rinçage complet au ruisseau élimine toute lessive résiduelle, assurant des feuilles blanches qui ne jauniront jamais.",
+            "ko": "Un rinçage insuffisant laisse de l'alcali, formant des halos bruns sur les bords secs des feuilles."
+          },
+          {
+            "t": "Battre les lourds faisceaux d'écorce humide sur pierre plate au maillet de bois jusqu'à défaire chaque nœud",
+            "stat": "str",
+            "ok": "Battues aussi douces que du duvet sans aucun amas, les fibres forment des feuilles nettes et tendues.",
+            "ko": "Les coups irréguliers laissent de gros nœuds de fibres bosseler le papier fini."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch14",
+      "m": "scene",
+      "title": "Trier par lévigation les grains de pigment pour {a}",
+      "ladder": [
+        "poudre de vert-de-gris pour portails de sanctuaire",
+        "terre d'ocre rouge pour masques de danseurs",
+        "minerai bleu d'azurite pour enseignes d'académie",
+        "poudre de malachite verte pour avant-toits de temple",
+        "blanc de coquille calcinée pour paravents nobles",
+        "poudre de minium vermillon pour blasons de bannières",
+        "rouge de cinabre mercuriel pour robes monastiques",
+        "vert de malachite brut pour paysages du Bureau royal",
+        "hématite choisie et lapis-lazuli pour toits du palais",
+        "couleurs minérales pures pour le portrait du Roi"
+      ],
+      "scene": {
+        "setup": "Préparer {a} exige de broyer la roche brute puis de la léviger dans l'eau pour séparer grains fins et gros. Une poudre trop fine devient pâle et crayeuse, tandis que des grains trop gros refusent la colle et s'écaillent.",
+        "opts": [
+          {
+            "t": "Régler hauteur d'eau et temps de dépôt dans trois bols pour séparer les nuances claire, moyenne et profonde",
+            "stat": "int",
+            "ok": "Le fond dense et foncé se sépare net de la fine poudre claire en surface, révélant toute la profondeur chromatique.",
+            "ko": "Bousculer les cuves en plein dépôt remélange aussitôt gros grains et fine poudre flottante."
+          },
+          {
+            "t": "Asperger les plaques de cuivre de vinaigre et racler finement au couteau de bambou les cristaux de vert-de-gris",
+            "stat": "cra",
+            "ok": "Des cristaux bleu-vert purs s'amassent proprement sans la moindre écaille sombre de cuivre.",
+            "ko": "Enfoncer la lame trop profondément racle des copeaux de cuivre brut qui ternissent le pigment."
+          },
+          {
+            "t": "Présenter les nuanciers gradués aux maîtres peintres pour tarifer chaque finesse selon l'usage",
+            "stat": "cha",
+            "ok": "Éblouis par l'éclat des échantillons, les maîtres peintres achètent toute votre récolte, du gros grain au plus fin.",
+            "ko": "Des explications trop brèves font passer les gros grains intenses pour des défauts et poussent les peintres à marchander."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch15",
+      "m": "scene",
+      "title": "Neutraliser patine et tartre au vinaigre sur {a}",
+      "ladder": [
+        "une bassine en laiton verdie d'une taverne",
+        "des tuyaux de cuivre entartrés de thermes",
+        "des chaînes de fer rongées par le sel d'un quai",
+        "des louches en cuivre tachées de lessive d'atelier",
+        "des encensoirs de bronze noircis d'un vieux temple",
+        "des casques de fer rouillés d'une armurerie locale",
+        "des plaques de cuivre encrées du Bureau d'édition",
+        "des socles de pluviomètre en bronze de l'Observatoire",
+        "des cloches de bronze ternies de l'Institut musical",
+        "des vases en laiton oxydés du Sanctuaire ancestral"
+      ],
+      "scene": {
+        "setup": "La croûte alcaline et le vert-de-gris fixés sur {a} doivent se dissoudre sans attaquer le métal sain. Laisser trop longtemps le bain de schisandra ou le vinaigre de prune ronge le métal nu une fois le tartre parti.",
+        "opts": [
+          {
+            "t": "Diluer le vinaigre de prune selon l'épaisseur de la croûte et retirer la pièce dès que l'effervescence cesse",
+            "stat": "int",
+            "ok": "La croûte de corrosion se dissout net, révélant dessous l'éclat intact du métal d'origine.",
+            "ko": "L'acide trop fort traverse l'oxyde vert et pique grossièrement les fines gravures."
+          },
+          {
+            "t": "Neutraliser aussitôt l'acide dans une eau cendrée douce, sécher à fond et lustrer d'une fine couche d'huile",
+            "stat": "cra",
+            "ok": "L'acide résiduel est totalement neutralisé, empêchant toute nouvelle fleur d'oxyde vert de réapparaître.",
+            "ko": "Négliger le rinçage alcalin laisse l'acide résiduel faire éclore une fleur vert pâle au séchage."
+          },
+          {
+            "t": "Expliquer clairement aux gardiens d'entrepôt le rinçage neutralisant et l'entretien au chiffon huilé",
+            "stat": "cha",
+            "ok": "Comprenant la chimie du procédé, les gardiens conservent un métal étincelant sur chaque étagère du dépôt.",
+            "ko": "Distraits, les commis empilent les pièces encore humides, attirant aussitôt la rouille."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch16",
+      "m": "scene",
+      "title": "Blanchir et tremper la cire d'abeille pour {a}",
+      "ladder": [
+        "cire jaune brute filtrée de ruches sauvages",
+        "chandelles de cire peu fumantes pour salles d'étude",
+        "cire blanche de couture pour lisser le fil de soie",
+        "mélange cire-résine de pin étanchant l'armure de cuir",
+        "cire jaune raffinée claire pour lampes d'autel",
+        "cire à cacheter vermillon dure pour dépêches locales",
+        "cire de calage sans retrait pour caractères métalliques",
+        "cire blanche pure pour onguents de la Clinique royale",
+        "cierges parfumés sans fumée pour banquets d'émissaires",
+        "cire royale blanc neige scellant les protocoles du palais"
+      ],
+      "scene": {
+        "setup": "Raffiner {a} fait fondre résidus de ruche et miel sur eau bouillante avant de râper de fins rubans blanchis au soleil et à la rosée. Les impuretés dégagent une fumée noire, et une mauvaise dureté s'affaisse en été ou fend en hiver.",
+        "opts": [
+          {
+            "t": "Calculer les parts saisonnières de résine de pin et d'huile végétale dans la cire pour obtenir la fermeté idéale",
+            "stat": "int",
+            "ok": "La cire finie ne fend pas sous le gel mordant et ne ramollit pas sous la chaleur estivale.",
+            "ko": "Un excès de résine rend les pains refroidis cassants et produit une suie noire collante à la combustion."
+          },
+          {
+            "t": "Écumer la cire fondue sur l'eau froide en pétales fins et les retourner souvent sous le plein soleil",
+            "stat": "cra",
+            "ok": "La teinte jaune et l'odeur de ruche disparaissent, laissant des paillettes de cire blanc de jade translucides.",
+            "ko": "Couler des plaques épaisses ne blanchit que la croûte externe et piège les résidus jaunes de miel dedans."
+          },
+          {
+            "t": "Traiter directement avec les apiculteurs des monts du Gangwon pour des rayons purs de première récolte",
+            "stat": "biz",
+            "ok": "Des rayons bruts sans poudre de pierre ni suif augmentent nettement le rendement en cire raffinée.",
+            "ko": "Un intermédiaire alourdit les rayons au suif de bœuf, faisant déborder les marmites d'écume."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch17",
+      "m": "scene",
+      "title": "Sublimer le soufre brut à haute pureté pour {a}",
+      "ladder": [
+        "poudre de soufre d'allumage pour l'âtre",
+        "soufre terreux brut raclé près de sources chaudes",
+        "pains de soufre fumigène contre parasites de verger",
+        "poudre de soufre raffinée pour tours de guet",
+        "cristaux de soufre pur pour mèches de mine",
+        "poudre de soufre purifiée du comptoir de Waegwan",
+        "soufre de roche sec stocké en forteresse",
+        "soufre finement moulu pour lumières de canons navals",
+        "fleur de soufre ultra-pure pour poudre de mousquet",
+        "soufre raffiné premier choix pour armes de l'Arsenal"
+      ],
+      "scene": {
+        "setup": "Débarrasser {a} des graviers et de l'arsenic exige de chauffer le minerai brut en pots de fonte pour condenser sa vapeur en fleurs jaunes sous des chapiteaux froids. Toute fuite d'air allume des flammes bleues et brûle la charge en fumées suffocantes.",
+        "opts": [
+          {
+            "t": "Brider les évents du fourneau pour maintenir la chaleur dans la plage calme de vaporisation du soufre",
+            "stat": "int",
+            "ok": "Sans s'enflammer, une vapeur jaune calme monte tapisser les dômes d'une épaisse fleur de soufre pure et vive.",
+            "ko": "Trop peu chauffés, les pots ne vaporisent pas la charge et cuisent une scorie sombre et poisseuse au fond."
+          },
+          {
+            "t": "Sceller les joints entre pot et dôme à l'argile réfractaire salée pour bloquer tout air extérieur",
+            "stat": "cra",
+            "ok": "Pas un filet de fumée âcre ne s'échappe, laissant le gravier au fond et du soufre sublimé pur au sommet.",
+            "ko": "L'argile fissurée aspire l'air, projetant des flammes bleues jusqu'à ce que le sable étouffe le pot."
+          },
+          {
+            "t": "Disposer les postes au vent avec linges mouillés et baquets d'eau de chaux contre les fumées âcres",
+            "stat": "tac",
+            "ok": "Un agencement sûr achève sans heurt le raffinage en gros sans qu'un seul ouvrier ne tousse.",
+            "ko": "Un vent tournant rabat les fumées sur la cour, dispersant l'équipe tandis que les foyers meurent."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch18",
+      "m": "scene",
+      "title": "Formuler les bains de trempe d'acier pour {a}",
+      "ladder": [
+        "auges d'eau froide trempant faucilles et houes",
+        "cuves de saumure durcissant burins et marteaux",
+        "bacs d'huile de périlla gardant l'élasticité des lances",
+        "bains de barbotine prévenant les fissures des rabots",
+        "cuves de lessive durcissant clous de fers à cheval",
+        "auges d'eau huilée affinant le fil des sabres",
+        "bains de trempe en série pour pointes de flèches",
+        "bains d'huile chaude antirouille pour crampons de coque",
+        "liqueur de trempe secrète pour armures de l'Arsenal",
+        "bains doubles refroidissant les lames royales d'apparat"
+      ],
+      "scene": {
+        "setup": "La chaleur et la composition de {a} règlent la vitesse de refroidissement de l'acier incandescent, décidant dureté contre ténacité. L'eau froide pure le rend dur mais cassant et fissuré, tandis que l'huile pure garde le ressort au prix d'un tranchant mou.",
+        "opts": [
+          {
+            "t": "Accorder l'éclat orange crépuscule de l'acier à la teneur en sel et huile du bain pour régler le refroidissement",
+            "stat": "int",
+            "ok": "Les tranchants durcissent vifs comme le gel tandis que l'âme reste souple comme du bambou vert.",
+            "ko": "L'eau trop salée saisit l'acier rouge trop brutalement, fendant le lingot d'un craquement net."
+          },
+          {
+            "t": "Enduire le dos de la lame d'une pâte d'argile et charbon pour freiner son refroidissement derrière le fil",
+            "stat": "cra",
+            "ok": "Une ligne de trempe ondulée nette se forme sur le fil, tranchant le fer sans s'ébrécher.",
+            "ko": "L'argile humide se détache en plein plongeon, voilant la lame sous un refroidissement inégal."
+          },
+          {
+            "t": "Enchaîner d'un rythme vif avec les forgerons d'un bref bain d'eau droit dans l'huile tiède",
+            "stat": "spe",
+            "ok": "Un rythme parfait marie le mordant de la trempe à l'eau et la souplesse de l'huile en une lame d'exception.",
+            "ko": "Hésiter d'un battement entre les cuves laisse l'acier refroidir trop bas, imposant une nouvelle chauffe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch19",
+      "m": "scene",
+      "title": "Composer le mortier de chaux et colle de riz pour {a}",
+      "ladder": [
+        "pâte de chaux colmatant les margelles de puits",
+        "enduit de chaux dur bouchant les trous des greniers",
+        "mortier de chaux immergé liant les piles de pont",
+        "mortier tenace de parapet pour remparts de forteresse",
+        "enduit de chaux blanche étanchant les socles de sanctuaires",
+        "ciment chaux-argile rouge bravant les vagues des jetées",
+        "couches de chaux isolantes pour glacières royales",
+        "enduit de chaux anti-humidité pour salles d'archives",
+        "mortier funéraire haute résistance pour caveaux royaux",
+        "mortier de chaux royal pour terrasses du palais"
+      ],
+      "scene": {
+        "setup": "Préparer {a} mêle chaux vive fraîchement éteinte, sable fin et terre jaune à la colle de riz gluant et au bouillon d'algues. Des grumeaux non éteints font éclater les murs après prise, et trop de colle de riz crée des fissures en carapace de tortue.",
+        "opts": [
+          {
+            "t": "Durcir des briques d'essai avec divers dosages de chaux, terre, sable et colle de riz pour vérifier le retrait",
+            "stat": "int",
+            "ok": "Le mortier pris durcit comme le roc sans la moindre fissure, repoussant chaque goutte de pluie.",
+            "ko": "Trop de colle de riz sèche la croûte externe trop vite, tissant un réseau de fines craquelures."
+          },
+          {
+            "t": "Asperger peu à peu la chaux vive pour dissiper la chaleur, puis tamiser fin pour retenir les cailloux non éteints",
+            "stat": "cra",
+            "ok": "La chaux éteinte aussi fine que de la farine s'étale avec douceur, sans cloque tardive sur les murs.",
+            "ko": "Des grains non éteints se glissent dans le mortier et criblent l'enduit sec de petits cratères."
+          },
+          {
+            "t": "Rassembler l'équipe près des fosses fumantes pour pétrir le bouillon d'algues avant la prise",
+            "stat": "cha",
+            "ok": "L'équipe bien coordonnée répartit le mucilage d'algues partout, portant l'adhérence au sommet.",
+            "ko": "Faute de coordination, un coin durcit trop vite et gaspille la moitié du mortier gâché."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch20",
+      "m": "scene",
+      "title": "Préparer les bains de tannage pour {a}",
+      "ladder": [
+        "un cuir de vache solide pour sangles de hotte",
+        "la peau de mouton souple des soufflets de forge",
+        "le cuir de cheval étanche des selles de relais",
+        "la peau de chevreuil anti-humidité pour poires à poudre",
+        "le cuir de cerf rigide des carquois d'officiers",
+        "les peaux de taureau tendues des tambours royaux",
+        "la peau de porc anti-sel des bottes de marine",
+        "le cuir léger doublant les brigandines militaires",
+        "le cuir blanc lustré des harnais d'ambassade",
+        "le cuir d'exception de la selle royale"
+      ],
+      "scene": {
+        "setup": "Apprêter {a} demande d'ôter poils et graisse à l'eau de chaux, puis d'immerger le tout dans du tanin d'écorce de chêne ou une saumure d'alun pour le rendre souple et imputrescible. Tout résidu de chaux au contact du tanin raidit le grain comme une planche.",
+        "opts": [
+          {
+            "t": "Neutraliser la chaux dans un bain de son fermenté puis augmenter peu à peu la force du tanin",
+            "stat": "int",
+            "ok": "Le tanin imprègne la peau jusqu'au cœur, donnant un cuir imputrescible et souple comme la soie.",
+            "ko": "Plonger les peaux d'emblée dans un tanin fort durcit la surface mais laisse le cœur cru."
+          },
+          {
+            "t": "Masser les peaux tannées d'huile de périlla émulsionnée puis les fumer pour les imperméabiliser",
+            "stat": "cra",
+            "ok": "Le cuir fini repousse pluie et sueur tout en gardant sa souplesse même sous des rafales glaciales.",
+            "ko": "L'huile accumulée et la fumée brûlante crispent les bords du cuir en plis rigides."
+          },
+          {
+            "t": "Tendre les lourdes peaux humides sur cadres et passer le couteau rond sans relâche dans le grain",
+            "stat": "str",
+            "ok": "Les nerfs tenaces se détendent partout, donnant une épaisseur uniforme et un bel élan au cuir.",
+            "ko": "Un raclage trop brutal déchire les flancs fins et fait chuter la valeur du cuir."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch21",
+      "m": "scene",
+      "title": "Rétablir la fermentation acétique : {a}",
+      "ladder": [
+        "les jarres de makgeolli tourné d'une taverne",
+        "le vinaigre clair de schizandre du teinturier",
+        "le fort vinaigre d'orge décapant les laitons",
+        "le vinaigre de riz brun au pin des conserves du temple",
+        "le vinaigre de prune acide oxydant le vert-de-gris",
+        "le vieux vinaigre de grain des herbes du district",
+        "le vinaigre d'agrumes antiscorbut de la marine",
+        "le vinaigre blanc pur lavant les soies royales",
+        "le vinaigre raffiné très acide des remèdes minéraux",
+        "le vinaigre aromatique destiné aux mets du palais"
+      ],
+      "scene": {
+        "setup": "Dans {a}, l'alcool cesse de s'aigrir franchement, couvre d'étranges moisissures ou perd son acidité. Aération, chaleur et force du moût sont essentielles pour qu'une mère de vinaigre prospère.",
+        "opts": [
+          {
+            "t": "Jauger alcool et acidité au goût et au densimètre avant d'ajouter vin tiède et mère active",
+            "stat": "int",
+            "ok": "Un fin voile blanc de mère couvre la jarre et dégage une acidité vive qui pique le nez.",
+            "ko": "Verser un alcool distillé trop fort tue la culture acétique et stoppe net la fermentation."
+          },
+          {
+            "t": "Couvrir les jarres de chanvre aéré contre les mouches et écumer les impuretés de surface",
+            "stat": "cra",
+            "ok": "Un vinaigre limpide et parfumé mûrit sans faux goût, prisé des ateliers comme des cuisines.",
+            "ko": "Le chanvre mal serré laisse entrer les drosophiles qui troublent et gâtent toute la jarre."
+          },
+          {
+            "t": "Racheter à bas prix les restes de lies aux brasseries locales pour produire de l'acide en gros",
+            "stat": "biz",
+            "ok": "Valoriser ces moûts produit un vinaigre fort rentable qui approvisionne tous les teinturiers.",
+            "ko": "Des moûts déjà pourris mêlés aux livraisons dégagent une odeur fétide sans acide exploitable."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch22",
+      "m": "scene",
+      "title": "Tester la fusion de fondant verrier pour {a}",
+      "ladder": [
+        "des tessons à glaçure saline pour jarres",
+        "des tuiles à glaçure verte au plomb basse cuisson",
+        "des perles de verre clair imitant le cristal",
+        "de fines vitres pare-vent pour lampes à huile",
+        "des plaques d'émail cloisonné pour peintres de cour",
+        "d'épais carreaux éclairant les poudrières locales",
+        "de la fritte d'émail pentacolore pour présents",
+        "des verres plats protégeant l'Observatoire",
+        "des perles façon jadéite pour tenues de cour",
+        "des sphères limpides ornant le palanquin royal"
+      ],
+      "scene": {
+        "setup": "Cuire {a} mêle du quartz blanc broyé à du minium ou de la potasse pour abaisser la fusion en creuset. Trop peu de fondant laisse des grains opaques; trop de fondant coule liquide ou piège l'écume.",
+        "opts": [
+          {
+            "t": "Varier quartz, salpêtre et minium en creusets numérotés en notant chaleur et limpidité",
+            "stat": "int",
+            "ok": "Vous trouvez le dosage idéal qui fond sans bulles et brille comme du cristal de roche.",
+            "ko": "Le fer oublié dans la cendre de bois teinte le verre clair d'un vert bouteille sombre."
+          },
+          {
+            "t": "Chauffer le quartz blanc et le tremper à l'eau froide pour le broyer puis tamiser très fin",
+            "stat": "cra",
+            "ok": "La poudre de quartz soyeuse fond uniformément en verre pur sans nœuds même à feu modéré.",
+            "ko": "De gros grains de quartz restent piégés en cailloux blancs et fissurent les vitres refroidies."
+          },
+          {
+            "t": "Réduire les braises du four de recuit par paliers porte verrouillée pour dissiper les tensions",
+            "stat": "tac",
+            "ok": "Le refroidissement lent sans contrainte donne un verre solide résistant aux petits coups.",
+            "ko": "Un apprenti pressé entrouvre le four trop tôt, brisant le verre brûlant au premier courant d'air."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch23",
+      "m": "scene",
+      "title": "Formuler fumées et flammes de signal pour {a}",
+      "ladder": [
+        "des charges à fumée blanche perçant la brume côtière",
+        "des boules de fumée noire au pin des fortins",
+        "de la poudre bleu-vert au cuivre des patrouilles",
+        "des tubes à flamme jaune sodique des relais",
+        "des fusées cramoisies au salpêtre des frontières",
+        "des pots fumigènes anti-orage des montagnes",
+        "des signaux pentacolores guidant les vaisseaux",
+        "des fusées éclairantes guidant les tirs de nuit",
+        "des bombes fumigènes denses des feux de Namsan",
+        "des artifices colorés pour revues militaires royales"
+      ],
+      "scene": {
+        "setup": "Composer {a} exige de hautes colonnes de fumée tenant face au vent et des flammes vives lisibles dans la nuit. Humidité ou mauvaise température plaquent la fumée au sol et délavent les couleurs en blanc pâle.",
+        "opts": [
+          {
+            "t": "Associer vert-de-gris, sel et sels nitreux à des oxydants dosés pour des flammes distinctes",
+            "stat": "int",
+            "ok": "Des flammes bleu-vert et cramoisi intense montent droit dans la nuit, fondant un code clair.",
+            "ko": "L'épaisse fumée de soufre masque le cœur de la flamme et brouille les couleurs au loin."
+          },
+          {
+            "t": "Envelopper les charges de cire d'abeille et papier huilé pour qu'elles partent même sous la mousson",
+            "stat": "cra",
+            "ok": "Même dans le brouillard humide, les mèches prennent aussitôt et dressent de hauts panaches.",
+            "ko": "Une cire trop épaisse étouffe la mèche avant qu'elle n'allume la charge principale."
+          },
+          {
+            "t": "Former les guetteurs à régler les évents des pots selon les sautes de vent et l'humidité",
+            "stat": "cha",
+            "ok": "Maîtrisant vite le tirage, les guetteurs transmettent sans rupture même dans les bourrasques.",
+            "ko": "Un guetteur confus ferme tous les évents et étouffe la charge en plein signal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch24",
+      "m": "scene",
+      "title": "Fumiger contre insectes et moisissures pour {a}",
+      "ladder": [
+        "l'extrait de poivre protégeant les livres d'école",
+        "la cendre soufrée protégeant les planches de soutras",
+        "les cristaux de camphre des réserves de soieries",
+        "l'huile de poix et colophane des coques de navires",
+        "les jarres de chaux vive séchant les registres",
+        "la teinture de phellodendron des rouleaux peints",
+        "la lotion alun-sophora des empennages de flèches",
+        "l'encens clos assainissant la Bibliothèque royale",
+        "le conservateur naturel des annales d'Odaesan",
+        "l'encens sain protégeant les sceaux du Sanctuaire"
+      ],
+      "scene": {
+        "setup": "Traiter {a} doit éliminer lépismes et moisissures sans ternir encre, soies ou bois peint. Une fumée de soufre négligente décolore calligraphies et étoffes, tandis que l'humidité tache les pièces.",
+        "opts": [
+          {
+            "t": "Mêler écorce amère de phellodendron et vapeur de camphre pour chasser les nuisibles sans décolorer",
+            "stat": "int",
+            "ok": "Encre et soie peinte restent éclatantes tandis que vers et moisissures disparaissent tout à fait.",
+            "ko": "Une acidité mal dosée manque de décolorer en jaune les couvertures de soie bleue."
+          },
+          {
+            "t": "Distiller à la vapeur le camphrier en cristaux purs dosés dans des sachets de papier mûrier",
+            "stat": "cra",
+            "ok": "Aucune tache d'huile ne marque les rayons et la douce vapeur de camphre gagne chaque recoin.",
+            "ko": "L'huile de camphre brute traverse les sachets et laisse des auréoles grasses sur les ouvrages."
+          },
+          {
+            "t": "Calfeutrer les fenêtres au papier et guider les courants d'air jusqu'aux moindres chevrons",
+            "stat": "tac",
+            "ok": "Même une faible dose emplit les joints des hauts plafonds et met fin aux dégâts d'insectes.",
+            "ko": "Une aération mal pensée piège la fumée dans un coin et laisse les autres rayons intacts."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch25",
+      "m": "scene",
+      "title": "Compiler des manuels de formules pour {a}",
+      "ladder": [
+        "un carnet de dosage de lessive d'atelier",
+        "un registre de glaçures minérales de potier",
+        "un manuel de colle et laque de bazar",
+        "un mémoire local d'alliages et trempe du bronze",
+        "un guide provincial d'extraction du salpêtre",
+        "un précis naval de laque et fusées de signal",
+        "les normes d'alliage et d'encre d'imprimerie",
+        "un recueil illustré de teintures de la Cour",
+        "un manuel précis de poudre de l'Arsenal royal",
+        "le Grand Recueil des arts chimiques des provinces"
+      ],
+      "scene": {
+        "setup": "Rédiger {a} exige de convertir tours de main, repères de chauffe et signes d'échec en poids exacts reproductibles par tous. Les maîtres vétérans protègent leur métier derrière des réponses évasives.",
+        "opts": [
+          {
+            "t": "Reproduire les recettes orales en creuset sur balance précise pour fixer des poids exacts",
+            "stat": "int",
+            "ok": "Les poignées floues deviennent des mesures nettes et repères clairs, réduisant aussitôt les ratés.",
+            "ko": "Omettre la pureté variable des minerais locaux fait échouer les ateliers d'autres provinces."
+          },
+          {
+            "t": "Peindre des nuanciers minéraux fidèles et croquis de cristaux près de chaque étape pour l'atelier",
+            "stat": "cra",
+            "ok": "Même les fondeurs illettrés repèrent l'instant exact de raffinage grâce aux dessins de flammes.",
+            "ko": "Une colle défectueuse assombrit les nuanciers au stockage et fausse les teintes témoins."
+          },
+          {
+            "t": "Promettre aux maîtres d'inscrire leur nom et un honneur officiel dans l'ouvrage pour les convaincre",
+            "stat": "cha",
+            "ok": "Touchés par cet honneur durable, les anciens livrent sans réserve leurs secrets de maîtrise du feu.",
+            "ko": "Presser les maîtres trop brutalement crée du ressentiment et laisse une étape clé hors du livre."
+          }
+        ]
+      }
+    }
+  ]
+}

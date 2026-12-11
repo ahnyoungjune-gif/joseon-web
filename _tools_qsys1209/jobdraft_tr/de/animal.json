@@ -1,0 +1,1018 @@
+{
+  "job": "animal",
+  "name": "Viehzucht-Gelehrter",
+  "chapters": [
+    "Kuhstall-Fütterungslehrling",
+    "Dorf-Viehpfleger",
+    "Vieh- und Pferdeschätzer am Markt",
+    "Kreis-Viehzuchtlehrer",
+    "Ländlicher Zuchtveredler",
+    "Stellvertretender Weideaufseher",
+    "Futtermeister des Gestüts Ganghwa",
+    "Doktor des königlichen Viehamts",
+    "Pferdegelehrter des Hofmarstalls",
+    "Großmeister der Acht-Provinzen-Viehzucht"
+  ],
+  "templates": [
+    {
+      "id": "an01",
+      "m": "scene",
+      "title": "Zuchtpferd-Blutlinien abstimmen: {a}",
+      "ladder": [
+        "ein kleiner Mietstall am Berghang",
+        "der Stall der Fährträger",
+        "die Stadt-Poststationskoppel",
+        "der Zuchthof des Garnisonskommandanten",
+        "das Küstenweideland von Namyang",
+        "die Garnisonsweide Suwon Hwaseong",
+        "das Staatsgestüt Ganghwa Jingangsan",
+        "die Bergpferd-Station Jeju Jeongui",
+        "die königliche Weide Hanyang Salgoji",
+        "die Zuchtkoppel des Inneren Hofmarstalls"
+      ],
+      "scene": {
+        "setup": "{a} steht vor der neuen Zuchtsaison: Stuten und Hengste müssen passend gepaart werden. Knochenbau und Ausdauer früherer Generationen sind genau zu prüfen, um Inzucht zu meiden und kräftige Fohlen zu ziehen.",
+        "opts": [
+          {
+            "t": "Alte Zuchtregister und Mutterlinien abgleichen, um ein unverwandtes Paar zu wählen",
+            "stat": "int",
+            "ok": "Die Paarung bester Tiere aus klar getrennten Blutlinien brachte im nächsten Frühjahr ein geradbeiniges, robustes Fohlen.",
+            "ko": "Ein Lesefehler bei einem alten Muttereintrag im abgenutzten Register zwang dazu, die gesamte Paarungsfolge neu aufzustellen."
+          },
+          {
+            "t": "Einen kompakten Hengst mit tiefer Lungenkraft mit einer starkknochigen Stute paaren",
+            "stat": "tac",
+            "ok": "Die Stärken beider Elterntiere vererbten sich und begründeten eine edle Linie, geschätzt für Ausdauer und kräftigen Knochenbau.",
+            "ko": "Zwei feurige Tiere in einem Pferch lösten wildes Ausschlagen aus, bis Knechte herbeieilten und sie trennten."
+          },
+          {
+            "t": "Auf reine Größe fixierte Stallknechte überzeugen, gelehrten Zuchtregeln zu folgen",
+            "stat": "cha",
+            "ok": "Als die Knechte den Sinn begriffen und den Plan strikt einhielten, stieg die Fohlenrate stark an.",
+            "ko": "Sture Stallburschen missachteten die Anweisungen und ließen in mehreren Pferchen wahllose Paarungen zu."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an02",
+      "m": "scene",
+      "title": "Zugochsen-Futter mischen: {a}",
+      "ladder": [
+        "eine einsame Strohhütte im Hintertal",
+        "ein Pachthof am Bachufer",
+        "der Gemeinde-Ochsenstall im Unterdorf",
+        "der Viehstand am Markttor",
+        "ein großes Gut in der Pungsan-Ebene",
+        "die Gemeinschaftsställe der Gimje-Ebene",
+        "der Garnisons-Wirtschaftshof des Kreises",
+        "das Korngut des Finanzministeriums",
+        "der Rinderhof des königlichen Viehamts",
+        "die Ochsenstation am Königlichen Pflugaltar"
+      ],
+      "scene": {
+        "setup": "Diesmal braucht {a} Hilfe: Vor dem Frühlingspflügen sind die Zugochsen kraftlos und rühren ihr Futter kaum an. Trockenes Reisstroh allein gibt ihnen ohne eine rechte Mischung aus gekochten Bohnenschoten und Kleie keine Kraft zurück.",
+        "opts": [
+          {
+            "t": "Reisstroh, gekochte Bohnenschoten und Salzlake exakt nach dem Tierbuch abmessen",
+            "stat": "int",
+            "ok": "Lebhaftes Wiederkäuen kehrte zurück und glänzende Muskeln bildeten sich, sodass die Ochsen schwere Pflüge mühelos zogen.",
+            "ko": "Viel zu viele Bohnen verlangsamten die Verdauung, sodass es dünnen Brei geben musste, bis sich ihre Mägen beruhigten."
+          },
+          {
+            "t": "Alte Reste aus dem Trog kratzen, Stroh fein hacken und dampfend heiß garen",
+            "stat": "cra",
+            "ok": "Vom würzigen Dampf angelockt, vergruben die matten Ochsen ihre Mäuler im Trog und leckten ihn blitzblank.",
+            "ko": "Grob gehacktes Stroh und unachtsames Schüren versengten den Boden des Eisenkessels."
+          },
+          {
+            "t": "Übrige Reiskleie und Tofutrester günstig bei nahen Mühlen und Tofuküchen sammeln",
+            "stat": "biz",
+            "ok": "Dauerhaft nahrhaftes Futter zu geringen Kosten zu sichern, erfreute die Gutsverwalter sehr.",
+            "ko": "Zu viel feuchter Trester während einer Wärmeperiode ließ die Hälfte der Ladung sauer werden und verderben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an03",
+      "m": "scene",
+      "title": "Bruthennen pflegen: {a}",
+      "ladder": [
+        "ein Strohnest am Reisigzaun",
+        "der Hinterhofstall einer Bergwitwe",
+        "der hintere Hühnerverschlag der Schänke",
+        "der Geflügelhof eines reichen Bauern",
+        "ein Zuchthennenhof in der Stadt Anseong",
+        "der Tribut-Geflügelstall des Amts Chungju",
+        "der Küchengeflügelhof der Provinz Gyeonggi",
+        "das Geflügeldepot der Hofküchenbehörde",
+        "der Geflügelhof der Königlichen Schatzkammer",
+        "das Opfergeflügelhaus der Königstafel"
+      ],
+      "scene": {
+        "setup": "Auf dem Plan steht {a}: Die Nester sollen Frühlingsküken ausbrüten, doch kühle Nachtluft droht das Gelege zu verkühlen und zu verderben. Behutsame Wärme und sanftes Wenden sind nötig, um die Schlupfrate zu heben, ohne die Hennen zu erschrecken.",
+        "opts": [
+          {
+            "t": "Jedes Ei im Dunkeln vor eine Öllampe halten und nur befruchtete mit feinen Äderchen behalten",
+            "stat": "int",
+            "ok": "Das frühe Aussortieren tauber Eier verteilte die Wärme gleichmäßig, und gelbe Küken schlüpften alle zugleich.",
+            "ko": "Zu langes Durchleuchten in der kalten Luft schwächte das Leben in den Schalen."
+          },
+          {
+            "t": "Dicke, trockene Rohrkolben und weiches Stroh um den Rand flechten, um Nachtkälte abzuhalten",
+            "stat": "cra",
+            "ok": "Gemütliche, trockene Nester hielten die Glucken ruhig auf ihren Gelegen und brachten eine erstklassige Brut.",
+            "ko": "Zu fest gestopftes Stroh blockierte die Luftschlitze und machte das Nestinnere feucht."
+          },
+          {
+            "t": "Futtertröge und Wasserschalen mit Abstand aufstellen, damit die Glucken nicht um Plätze streiten",
+            "stat": "tac",
+            "ok": "Die Hennen fraßen friedlich der Reihe nach und kehrten ohne eine einzige zerbrochene Schale zu ihren Nestern zurück.",
+            "ko": "Zu weit entfernte Futtertröge ließen die Gelege auskühlen, ehe die Glucken zurückkehrten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an04",
+      "m": "scene",
+      "title": "Bienenschwarm einfangen: {a}",
+      "ladder": [
+        "eine Felsspalte hinter der Buschkleehecke",
+        "das Dachgesims einer Brandrodungshütte",
+        "der Hintergarten einer Bergklause",
+        "die Hütte eines Kräutersammlers am Jirisan",
+        "ein Imkerhof in einem tiefen Tal bei Inje",
+        "die Tribut-Imkerei der Provinz Gangwon",
+        "der staatliche Bienenwachshof von Yangyang",
+        "die Heilhonig-Imkerei der Hofklinik",
+        "der Bienenhain des Königlichen Obstgartens",
+        "die Geheim-Bienenstöcke der Hofapotheke"
+      ],
+      "scene": {
+        "setup": "Schauplatz ist {a}: Eine neue Königin schlüpft und eine dunkle Traube aus Arbeitsbienen klammert sich abflugbereit an einen Ast. Zieht das Volk nicht rasch in einen frischen Klotzstock um, verschwindet der ganze Schwarm in den Bergen.",
+        "opts": [
+          {
+            "t": "Geschmolzenes, duftendes Bienenwachs in einen hohlen Stamm reiben, um den Schwarm anzulocken",
+            "stat": "cra",
+            "ok": "Spurbienen nahmen den warmen Wachsduft auf und führten die Traube ruhig in ihr neues Heim.",
+            "ko": "Verbrannter Ruß verdarb das geschmolzene Wachs und trieb die zögerlichen Bienen sofort wieder hinaus."
+          },
+          {
+            "t": "Den Schwarm mit mildem Beifußrauch beruhigen und zuerst die Königin sicher keschern",
+            "stat": "tac",
+            "ok": "Kaum saß die Königin im Korb, folgten ihr tausende Arbeitsbienen im Zug und füllten den Stock.",
+            "ko": "Zu starke Rauchstöße zerstreuten den Schwarm in alle Richtungen, sodass das halbe Volk verloren ging."
+          },
+          {
+            "t": "Die schwere Schwarmtraube ruhig vom hohen Ast herablassen und in kühlen Schatten tragen",
+            "stat": "str",
+            "ok": "Ruhige Arme senkten den beladenen Ast sanft herab und sicherten ohne einen einzigen Stich ein volles Volk.",
+            "ko": "Ein Fehltritt erschütterte den Ast und reizte den Schwarm, was auf dem eiligen Rückzug schmerzhafte Stiche einbrachte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an05",
+      "m": "scene",
+      "title": "Bienenstöcke einwintern: {a}",
+      "ladder": [
+        "eine Lehmhütte am Kiefernwald",
+        "der Hinterhof einer Talköhlerei",
+        "der Sonnenhang eines Ältesten in Cheongseokgol",
+        "der Gemeinschafts-Bienenhof von Danyang",
+        "ein Honighof auf dem Bergpass von Pyeongchang",
+        "die Riten-Imkerei der Konfuziusschule Hongcheon",
+        "die Tributhonig-Station des Kreises Yeongdong",
+        "die Hochland-Imkerei des Volksheilamts",
+        "die Gelbwachs-Imkerei des Königlichen Ahnenschreins",
+        "die Klarhonig-Kammer für den Palasttribut"
+      ],
+      "scene": {
+        "setup": "Gefährdet ist {a}: Eisiger Nordwind fegt heran und droht die überwinternden Bienenvölker erfrieren oder verhungern zu lassen. Luftlöcher müssen frei bleiben, während Frost abgehalten wird und genug Honig bis zum Frühling bleibt.",
+        "opts": [
+          {
+            "t": "Jeden Stamm dick mit Reisstroh umwickeln und das Flugloch gegen Feldmäuse verengen",
+            "stat": "cra",
+            "ok": "Behagliche Wärme hielt auch heftigen Schneestürmen stand und führte im Vorfrühling zu kraftvollen ersten Ausflügen.",
+            "ko": "Zu dicht am Eingang gestopftes Stroh staute die Feuchtigkeit im Inneren und ließ Schimmel sprießen."
+          },
+          {
+            "t": "Jeden Stock anheben, Vorräte prüfen und leichten Völkern geknetete Malzsirup-Kuchen einschieben",
+            "stat": "int",
+            "ok": "Das genaue Auffüllen knapper Vorräte rettete jedes einzelne Volk vor dem Winterhungertod.",
+            "ko": "Wässriger Malzsirup tropfte über die Waben und verklebte mehreren Bienen die Flügel."
+          },
+          {
+            "t": "Die Stöcke geschützt vor Talböen an einer sonnigen Südmauer aufreihen",
+            "stat": "tac",
+            "ok": "Die Sonne an der Mauer senkte den Winterverbrauch und beschleunigte die Frühlingsbrut.",
+            "ko": "Ein plötzlicher Umzug an einem milden Mittag ließ heimkehrende Sammlerinnen am alten Platz erfrieren."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an06",
+      "m": "scene",
+      "title": "Nasse Stallböden trocknen: {a}",
+      "ladder": [
+        "ein Bretterverschlag am Schlammweg",
+        "ein Gehöft an der Reisigbrücke der Furt",
+        "der Gemeindeviehstall im Zelkovendorf",
+        "ein Rinder- und Pferdehof in der Naju-Ebene",
+        "ein Weideweiler vor der Mauer von Sangju",
+        "der Provinz-Postpferdehof von Jeonju",
+        "der Schlachtross-Pferch des Heerlagers Chungcheong",
+        "die Kavallerieställe des Ausbildungsamts",
+        "die Hauptställe des königlichen Viehamts",
+        "das große Pferdehaus des Äußeren Hofmarstalls"
+      ],
+      "scene": {
+        "setup": "Durchweicht ist {a}: Anhaltender Monsunregen sickert unter den Traufen herein und verwandelt den Stallboden in fauligen Schlamm. Bleibt das unbehandelt, folgen weiche Hufe und Seuchen, wenn die Nässe nicht rasch weicht.",
+        "opts": [
+          {
+            "t": "Durchnässten Mist ausschaufeln und draußen vor dem Zaun einen tiefen Abzugsgraben ziehen",
+            "stat": "str",
+            "ok": "Stehendes Regenwasser floss rasch durch den neuen Graben ab und legte in den Ställen trockenen, festen Boden frei.",
+            "ko": "Ein falsches Grabengefälle ließ bei einem Wolkenbruch schlammiges Wasser zurück in den Stall schwappen."
+          },
+          {
+            "t": "Trockene Herdasche und Branntkalkpulver gleichmäßig verstreuen, um Nässe und Gestank zu vertreiben",
+            "stat": "int",
+            "ok": "Nässe und Maden verschwanden zugleich, Hufkrankheiten blieben aus und die Tiere ruhten behaglich.",
+            "ko": "Klumpiger Branntkalk verätzte empfindliche Sohlen, bis eilig frisches Stroh darübergeschichtet wurde."
+          },
+          {
+            "t": "Erschöpfte Helfer anspornen, Schilfmatten für Durchzug aufzurollen und trockene Reisspelzen auszubreiten",
+            "stat": "cha",
+            "ok": "Durch rechtzeitigen Einstreuwechsel der eingespielten Helfer blieb bis zum Ende der Regenzeit jedes Tier gesund.",
+            "ko": "Da die Matten während einer plötzlichen Nachtböe eingerollt blieben, wurden die äußeren Stände erneut durchnässt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an07",
+      "m": "scene",
+      "title": "Rinderpest-Verdacht isolieren: {a}",
+      "ladder": [
+        "Brandrodungsdorf hinter dem Pass",
+        "Brunnendorf an der Weggabelung",
+        "Rastdorf der Wanderhändler-Ställe",
+        "Viehsammelplatz an der Fähre von Yeoju",
+        "Rinderhof des großen Marktes von Pyeongtaek",
+        "Provinz-Weidedorf in Hwanghae",
+        "Grenz-Quarantänepferche von Uiju",
+        "Östliche Staatsweiden von Gyeonggi",
+        "Äußerer Posten der Fünf Hauptstadtbezirke",
+        "Viehseuchen-Hauptquartier der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "Einsatzort: {a}. Ein Ochse mit blutunterlaufenen Augen sabbert und verweigert das Futter. Greift diese schlimme Seuche um sich, brechen die Nachbarhöfe zusammen, wenn das kranke Tier nicht sofort von der gesunden Herde getrennt wird.",
+        "opts": [
+          {
+            "t": "Das kranke Tier sofort in eine einsame Hütte windabwärts bringen und Tröge sowie Wasserläufe strikt trennen",
+            "stat": "tac",
+            "ok": "Die blitzschnelle Isolierung stoppte die Seuche sofort und bewahrte jedes übrige Tier der Herde vor Ansteckung.",
+            "ko": "Weil die Isolierhütte bachaufwärts stand, brach hektisches Treiben aus, um den unteren Bachlauf abzusperren."
+          },
+          {
+            "t": "Die Ställe gemäß königlichen Tierheilschriften innen und außen mit Kalmus- und Beifußrauch ausräuchern",
+            "stat": "int",
+            "ok": "Scharfer Heilrauch vertrieb die schlechte Luft aus jedem Winkel, und das Fieber des isolierten Ochsen sank.",
+            "ko": "Hastiges Mischen der Kräuter füllte den Stall mit beißendem Ruß, sodass selbst gesunde Rinder husteten."
+          },
+          {
+            "t": "Besitzer, die ihr Vieh verstecken wollen, mit Ansteckungsrisiken und Überlebenschancen durch Quarantäne beruhigen",
+            "stat": "spe",
+            "ok": "Die Besitzer stellten jeden Viehtrieb freiwillig ein, bewachten die Tore und bewahrten den ganzen Bezirk vor dem Ruin.",
+            "ko": "Ein verängstigter Bauer trieb seinen Ochsen nach Einbruch der Dunkelheit ins Nachbardorf, was eine erschöpfende Verfolgung erzwang."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an08",
+      "m": "scene",
+      "title": "Wärme in der Raupenkammer: {a}",
+      "ladder": [
+        "Lehmhütte am Maulbeerbeet",
+        "Webkammer der Nachbarin",
+        "Seidenraupen-Bauernhof in Cheongju",
+        "Gemeinschafts-Raupenhalle am Fluss Yeongcheon",
+        "Seidenbau-Schulungsraum des Bezirks Miryang",
+        "Präfektur-Raupenhaus von Andong",
+        "Provinz-Seidenbauzentrum von Gyeongsang",
+        "Östliche Staats-Raupenhalle von Hanyang",
+        "Westliche königliche Tribut-Raupenhalle",
+        "Seidenbau-Pavillon der Königin im Changdeokgung-Innengarten"
+      ],
+      "scene": {
+        "setup": "Schauplatz: {a}. Taunasse Maulbeerblätter und kühle Nachtluft lassen die jungen Seidenraupen vor ihrem Futter zusammenkauern. Werden Nässe und Kälte nicht rasch gebändigt, rafft die Schlaffsucht die Horden dahin.",
+        "opts": [
+          {
+            "t": "Gemäß den Seidenbau-Schriften rauchfreie Weißkohle-Becken in allen vier Ecken aufstellen",
+            "stat": "int",
+            "ok": "Sanfte, gleichmäßige Wärme erfüllte den Raum, und rasch erklang wieder das Rascheln fressender Seidenraupen.",
+            "ko": "Unreife Holzkohle verströmte beißende Dämpfe, sodass die Läden zum Notlüften aufgerissen werden mussten."
+          },
+          {
+            "t": "Morgentau von jedem Blatt mit sauberem Baumwolltuch abwischen, bevor es kleingeschnitten auf die Horden kommt",
+            "stat": "cra",
+            "ok": "Mit zarten, trockenen Blättern genährt, häutete sich die Brut gleichmäßig groß und ohne jede Spur von Krankheit.",
+            "ko": "Träges Abtrocknen ließ die Blätter für die oberen Gestelle welken, was eine neue Ernte im Hain nötig machte."
+          },
+          {
+            "t": "Erschöpfte Raupenpflegerinnen in Schichten abwechseln und eigene Glutwächter abstellen",
+            "stat": "cha",
+            "ok": "Wache Helferinnen hielten die Glut selbst in der beißenden Morgenkälte zuverlässig im Blick.",
+            "ko": "Eine verpatzte Schichtübergabe ließ vor Tagesanbruch ein Becken erlöschen und bremste das Wachstum an jener Wand."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an09",
+      "m": "scene",
+      "title": "Kokon-Gestelle aufstellen: {a}",
+      "ladder": [
+        "Maulbeer-Kate am Berghang",
+        "Innenhof-Seitenkammer in der Steingasse",
+        "Seidenweberei-Haushalt in Namwon",
+        "Seidenbau-Zunfthaus vor den Mauern von Jinju",
+        "Seidendorf Hamchang bei Sangju",
+        "Tribut-Raupenstation der Provinz Jeolla",
+        "Staatliches Rohseiden-Depot von Pjöngjang",
+        "Seidenfadenhaus des Hofgewandungsamts",
+        "Zeremonielle Seidenhalle der Königin",
+        "Seideninstitut für königliche Ahnengewänder"
+      ],
+      "scene": {
+        "setup": "Schauplatz: {a}. Reife Seidenraupen schimmern nach der letzten Häutung durchscheinend und heben die Köpfe auf der Suche nach Spinnplätzen. Ohne rechtzeitige Reisiggestelle verstricken sich Paare zu wertlosen Doppelkokons.",
+        "opts": [
+          {
+            "t": "Luftige Gestelle aus trockenen Kiefernzweigen und Gerstenstroh in sauberen Abständen flechten",
+            "stat": "cra",
+            "ok": "Prall weiße Einzelkokons bildeten sich in jeder Nische und versprachen Seidengarn erster Güte.",
+            "ko": "Zu eng gebundene Zweige ließen Nachbarn ihre Fäden verheddern, was zu viele Doppelkokons ergab."
+          },
+          {
+            "t": "Feste, schlank taillierte Spitzenkokons früh markieren, um sie als Zuchtfalter für das nächste Frühjahr zu sichern",
+            "stat": "int",
+            "ok": "Ausgewogene männliche und weibliche Falter edler Seidenlinie schlüpften und sicherten die nächste Brut.",
+            "ko": "Die Auswahl rein nach der äußeren Form ließ Männchen und Weibchen zur Paarung zeitversetzt schlüpfen."
+          },
+          {
+            "t": "Papier-Fensterläden für gleichmäßigen Schatten herablassen, damit sich die Raupen nicht an einem Lichtfleck drängen",
+            "stat": "tac",
+            "ok": "Im ruhigen Halbdunkel verteilten sich die Seidenraupen gleichmäßig auf den Gestellen und spannen makellose Kokons.",
+            "ko": "Durch einen Spalt dringendes Sonnenlicht lockte die Raupen in eine Ecke, bis sich jene Zweige schwer durchbogen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an10",
+      "m": "scene",
+      "title": "Ferkel absetzen: {a}",
+      "ladder": [
+        "Erdhütte am Hinterhang",
+        "Untere Kate neben der Wassermühle",
+        "Schweinestall in einer Seitengasse von Gokseong",
+        "Schweinekoben im Bambusdorf Damyang",
+        "Zuchtschweinehof in der Ebene von Haenam",
+        "Schwarzschwein-Gehege in der Festungsstadt Jeju",
+        "Schweinekoppeln des Garnisonsguts Suwon",
+        "Ritualfleisch-Depot der Königlichen Hofküche",
+        "Opfer-Schwarzschweinhof des Hofviehamts",
+        "Opferschwein-Gehege für das Große Ahnenritual"
+      ],
+      "scene": {
+        "setup": "Schauplatz: {a}. Frisch abgesetzte Ferkel rufen nach ihrer Sau und magern durch Durchfall ab. Grobes Rohfutter schadet den empfindlichen Mägen, daher sind sofort bekömmlicher warmer Brei und trockene Einstreu nötig.",
+        "opts": [
+          {
+            "t": "Geröstetes Gerstenmehl und Tofutrester zu lauwarmem Brei köcheln und in kleinen, häufigen Portionen füttern",
+            "stat": "int",
+            "ok": "Der Durchfall hörte ganz auf, der ganze Wurf legte kräftig zu und wuchs ohne einen einzigen Verlust heran.",
+            "ko": "Zu viel Brei auf einmal ließ Reste im Trog auskühlen und sauer werden, was die Bauchschmerzen verlängerte."
+          },
+          {
+            "t": "Feuchte Erde ausheben und dick trockene Reisspelzen sowie Laub auslegen, um die Bodenkälte abzuhalten",
+            "stat": "str",
+            "ok": "Tief in die Spelzen-Einstreu gekuschelt schlief der Wurf warm und fand schnell zu munterer Kraft zurück.",
+            "ko": "Halbfeuchtes Laub in der Einstreu machte den Boden bis zum Morgen klamm und erzwang einen Neuaufbau."
+          },
+          {
+            "t": "Warmen Treber günstig aus einem Wirtshaus zukaufen, um den Appetit anzuregen und Futterkosten zu senken",
+            "stat": "biz",
+            "ok": "Der süße Duft sorgte für eifriges Gedränge am Trog und halbierte die Futterausgaben des Hofes.",
+            "ko": "Weil der starke Branntweinrest nicht ausgewaschen wurde, taumelten die Ferkel benommen durch den Koben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an11",
+      "m": "scene",
+      "title": "Schafvliese pflegen: {a}",
+      "ladder": [
+        "Grasgehöft am Hügelhang",
+        "Schäferhütte am Bakseok-Pass",
+        "Wiesenweidehof von Cheorwon",
+        "Berg-Wollgehöft in Hoeyang",
+        "Vertragsschäferei der Gaeseong-Händler",
+        "Nördliche Schafstation der Provinz Hamgyeong",
+        "Grenzhandels-Zuchtschäferei von Gyeongwon",
+        "Filzwollweide des Hofgewandungsamts",
+        "Hofschäferei des Königlichen Viehamts",
+        "Kronvlies-Gehege des Königlichen Marstalls"
+      ],
+      "scene": {
+        "setup": "Schauplatz: {a}. Kletten und getrockneter Schlamm verfilzen die Rücken der Herde, während sich Hautmilben rasch ausbreiten. Vor der Frühjahrsschur müssen Verfilzungen und Parasiten behutsam entfernt werden, um feinste Wolle zu gewinnen.",
+        "opts": [
+          {
+            "t": "Verfilzte Kletten vorsichtig mit breitem Bambuskamm und stumpfer Schere lösen, Schnitte mit Öl salben",
+            "stat": "cra",
+            "ok": "Wolkenweiches Vlies kam vom Hals bis zur Kruppe makellos zum Vorschein und erntete hohes Lob der Wollprüfer.",
+            "ko": "Ungeduldiges Kämmen zwang dazu, ganze verfilzte Büschel abzuschneiden, was kahle Stellen hinterließ."
+          },
+          {
+            "t": "Hautmilben mit einem Sud aus Schnurbaum- und Stemona-Wurzeln abwaschen, um das Scheuern an Zäunen zu stoppen",
+            "stat": "int",
+            "ok": "Ohne den Juckreiz hörten die Schafe auf, sich an Zäunen zu scheuern, und bekamen glänzende, dichte Vliese.",
+            "ko": "Kalte Böen trafen die nassen Felle vor dem Trocknen, sodass zitternde Mutterschafe ans Feuer geholt werden mussten."
+          },
+          {
+            "t": "Die Weidewege aus klettenreichen Senken auf Hügel mit kurzem, zartem Gras verlegen",
+            "stat": "tac",
+            "ok": "Sauberes Hanggras hielt Unkraut aus der Wolle, sparte Pflegearbeit und machte den Tritt der Herde leichter.",
+            "ko": "Eine zu wasserferne Weideroute erzwang mittags einen hastigen Rücktrieb für die durstige Herde."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an12",
+      "m": "scene",
+      "title": "Pferdehufe ausrichten: {a}",
+      "ladder": [
+        "Schmiedehof neben der Steinbrücke",
+        "Kurierposten an der Samnam-Heerstraße",
+        "Anbindehof der Poststation Mungyeong Saejae",
+        "Postpferd-Station der Dalcheon-Fähre in Chungju",
+        "Staffettenställe am Daedongmun-Tor von Pjöngjang",
+        "Reiterkoppel des Königlichen Gardekommandos",
+        "Streitrosshof des Hauptstadt-Verteidigungskommandos",
+        "Zentrales Kurierdepot des Kriegsministeriums",
+        "Außenkoppel der Königspferde im Hofmarstall",
+        "Direktorat der Begleitpferde für Königsumzüge"
+      ],
+      "scene": {
+        "setup": "Schauplatz: {a}. Nach harten Ritten über groben Schotter lahmen die Reittiere auf schief abgenutzten Hufen. Bleiben sie schief, überdehnen und reißen die Beinsehnen, wenn das Horn nicht exakt plan beschnitten wird.",
+        "opts": [
+          {
+            "t": "Überwachsenes Horn mit dem Hufmesser plan schneiden und festsitzenden Kies sauber aus den Strahlfurchen lösen",
+            "stat": "cra",
+            "ok": "Klare, gleichmäßige Hufschläge hallten über den Hof, als der lahmende Gang sich sofort begradigte.",
+            "ko": "Ein Hauch zu tiefes Ausschneiden hinterließ empfindliche Sohlen, die Ruhe auf weichem Sand brauchten."
+          },
+          {
+            "t": "Gewichtsverteilung an Hufspuren im Sand ablesen und Eisen mit abgestimmter Dicke von vorn nach hinten aufnageln",
+            "stat": "int",
+            "ok": "Die Belastung wich von den Sehnen und gab den Tieren einen ruhigen, langstreckentauglichen Schritt zurück.",
+            "ko": "Ein falsch eingeschätzter Nagellochwinkel hieß, das Eisen abzunehmen und ein neues zu schmieden."
+          },
+          {
+            "t": "Das Bein des ausschlagenden Schlachtrosses fest zwischen die Schenkel klemmen und sicher zu Ende schneiden",
+            "stat": "str",
+            "ok": "Die ruhige, unbeirrbare Haltung besänftigte den wilden Hengst und brachte den Beschlag sicher ans Ziel.",
+            "ko": "Ein plötzliches Ausschlagen warf den Hufschmied rücklings in den Staub, sodass zwei Helfer zusätzlich zupacken mussten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an13",
+      "m": "scene",
+      "title": "Giftiges Weideunkraut roden: {a}",
+      "ladder": [
+        "Alter Hügel am Dorfeingang",
+        "Schilfebene jenseits des Bachs",
+        "Hügelige Küstenwiesen von Seosan",
+        "Buschland-Weidestrich bei Taean",
+        "Weideland am Fuß des Cheomchalsan auf Jindo",
+        "Staatsgrasland von Dundeok auf Geoje",
+        "der Staatswiese auf Ganghwa Gyodongdo",
+        "der Hallasan-Hangweide auf Jeju",
+        "der Hwayangjeong-Weide östlich von Hanyang",
+        "dem Zentralweide-Reservat der Zehn Staatsgüter"
+      ],
+      "scene": {
+        "setup": "Auf {a} sprießt Frühlingsgras, doch giftiger Hahnenfuß und Feuerkolben mischen sich darunter. Bevor die Gatter öffnen, müssen die Giftwurzeln heraus und gute Futtergräser gesät werden.",
+        "opts": [
+          {
+            "t": "Junge Blattformen mit Kräuterbüchern abgleichen und rote Pflöcke an jedes Giftbeet setzen",
+            "stat": "int",
+            "ok": "Selbst versteckte Gifttriebe wurden entdeckt, sodass es keine einzige Frühlingsvergiftung gab.",
+            "ko": "Ähnlich blättrige Bergkräuter wurden verwechselt, was einen Haufen gutes Futter kostete."
+          },
+          {
+            "t": "Giftige Wurzelstöcke tief mit der Hacke ausgraben, verbrennen und Klee sowie Süßgras säen",
+            "stat": "str",
+            "ok": "Wo die Giftwurzeln schwanden, spross dichtes, zartes Futtergras zu einer satten grünen Wiese.",
+            "ko": "Abgeschlagene Stängel ließen Knollen im Boden, sodass nach dem Regen neue Giftsprossen wuchsen."
+          },
+          {
+            "t": "Die Weide in drei Koppeln teilen und von den gesäuberten Flächen aus reihum beweiden",
+            "stat": "tac",
+            "ok": "Dank der Ruhezeit wuchs das Gras nach und reichte bis zum Herbstfrost satt für alle Tiere.",
+            "ko": "Zu weit gesetzte Grenzpfähle ließen hungrige Rinder auf eine ungeräumte Koppel drängen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an14",
+      "m": "scene",
+      "title": "Schwere Kalbsgeburt in {a}",
+      "ladder": [
+        "einem Lehmwand-Kuhstall am Gassenende",
+        "der Hinterscheune des Weidenbrunnen-Hauses",
+        "einem Rinderzüchter der Yesan-Ebene",
+        "dem Zuchtrinderhof am Markt von Hongseong",
+        "einem Hanu-Hof im Jujubental von Boeun",
+        "der Edelrinderzucht im Bergland Hoengseong",
+        "dem staatlichen Zuchtbullendepot Anseong",
+        "dem Provinz-Rinderzuchtzentrum Gyeonggi",
+        "der Opferrinderzucht des Königlichen Viehamts",
+        "der Zeremonialochsen-Zucht des Königsfelds"
+      ],
+      "scene": {
+        "setup": "In {a} droht eine Kuh nach langen Wehen zu entkräften, da die Vorderbeine des Kalbes im Geburtskanal verquer liegen. Ruhige, geübte Hände müssen es richten, um Mutter und Kalb zu retten.",
+        "opts": [
+          {
+            "t": "Hände mit warmer Lake und Sesamöl einreiben, das geknickte Bein sanft strecken und das Kalb führen",
+            "stat": "cra",
+            "ok": "Kaum war das eingeklemmte Bein frei, glitt ein kräftiges Kalb mit lautem Muhen heraus.",
+            "ko": "Die glitschigen Fesseln rutschten immer wieder ab, was schweißtreibende Geduld verlangte."
+          },
+          {
+            "t": "Wehen und Atem überwachen und lauwarmen Sud aus Engelwurz und Herzgespann verabreichen",
+            "stat": "int",
+            "ok": "Mit frischer Kraft presste die Kuh aus eigener Stärke und stieß auch die Nachgeburt sauber aus.",
+            "ko": "Träge Herdfeuer verzögerten den Sud, bis der Kuh fast die letzte Kraft schwand."
+          },
+          {
+            "t": "Hektische Helfer von den Seilen fortweisen und geordnet heißes Wasser samt Stroh bereitstellen",
+            "stat": "cha",
+            "ok": "Als die Unruhe wich, griffen alle Hände sicher ineinander und die Kuh kalbte in Ruhe.",
+            "ko": "Laut rufende Zuschauer scheuchten die Kuh auf und erschwerten das Ruhighalten enorm."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an15",
+      "m": "scene",
+      "title": "Erschöpftes Ross pflegen bei {a}",
+      "ladder": [
+        "einer Pass-Raststätte für Botenläufer",
+        "der Kurier-Relaisstation Cheongseokgyo",
+        "dem Postpferde-Rastplatz Cheonan-Kreuzung",
+        "dem Eilpferde-Gehege der Provinz Wonju",
+        "den Gesandten-Ställen an der Uiju-Straße",
+        "den Eskortenställen des Nebenpalasts Suwon",
+        "dem Kavallerie-Stützpunkt der Fünf Kommandos",
+        "dem Eilross-Depot des Königlichen Botenamts",
+        "der Lazarettstation des Inneren Marstalls",
+        "dem Pflegepavillon für des Königs Leibross"
+      ],
+      "scene": {
+        "setup": "Bei {a} trifft ein fernher gejagtes Ross dampfend und keuchend ein. Kaltes Wasser oder Stillstehen vor dem Abkühlen ruiniert Lunge und Läufe gleichermaßen.",
+        "opts": [
+          {
+            "t": "Sattelgurt lockern, eine Strohmatte auflegen und das Tier langsam über den Hof führen",
+            "stat": "tac",
+            "ok": "Das ruhige Schrittgehen glättete den Atem, sodass am Morgen jede Steifheit verflogen war.",
+            "ko": "Zugiger Schatten kühlte den Schweiß zu rasch ab, sodass der Weg schnell in den warmen Stall führte."
+          },
+          {
+            "t": "Lauwarmen, leicht gesalzenen Gerstenkleie-Schleim statt Kaltwasser reichen, um Säfte zu ersetzen",
+            "stat": "int",
+            "ok": "Durst und Hunger legten sich ohne jede Kolik, und wacher Glanz kehrte in die Augen zurück.",
+            "ko": "Noch zu heißer Trank ließ das durstige Ross ungeduldig am Trog scharren, bis er abkühlte."
+          },
+          {
+            "t": "Schweiß mit trockener Strohbürste abreiben und kühle Gelblehm-Umschläge auf die heißen Röhrbeine legen",
+            "stat": "cra",
+            "ok": "Hitze und Schwellung wichen rasch aus den Sehnen und beeindruckten selbst erfahrene Rossärzte.",
+            "ko": "Zu dünner Lehmbrei rutschte von den Beinen, bis feste Baumwollbinden ihn hielten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an16",
+      "m": "scene",
+      "title": "Wasservogel-Nester ordnen bei {a}",
+      "ladder": [
+        "einer kleinen Hütte am Wasserfenchel-Beet",
+        "einem Hof im Weidendörfchen am Teich",
+        "einer Entenfarm an der Mangyeong-Mündung",
+        "dem Geflügelhof am Hafen Ganggyeong",
+        "dem Geflügelhof am Upo-Sumpf in Changnyeong",
+        "dem Tributgeflügel-Hof am See von Goyang",
+        "der Heuschrecken-Entenstation Namyang",
+        "dem Tributenten-Depot des Hofküchenamts",
+        "dem Teichgeflügel-Gehege der Hofkammer",
+        "dem Ziervogelteich im Palast-Hintergarten"
+      ],
+      "scene": {
+        "setup": "Enten und Gänse bei {a} legen ihre Eier wahllos ins Ufergestrüpp, wo Wiesel und Schlamm sie verderben. Gemütliche Nistkästen und feste Heimkehrzeiten müssen den Verlust stoppen.",
+        "opts": [
+          {
+            "t": "Unterteilte Schilf-und-Spreu-Nester auf trockenem Hügel flechten und glatte weiße Locksteine hineinlegen",
+            "stat": "cra",
+            "ok": "Die Legevögel nahmen die Nester mit Locksteinen sofort an und verdoppelten die saubere Tagesernte.",
+            "ko": "Zu niedrige Trennwände ließen Nachbarvögel hinüberklettern und einige Eier zerdrücken."
+          },
+          {
+            "t": "Gatter bis nach dem morgendlichen Legen schließen, damit die Schar erst danach ans Wasser zieht",
+            "stat": "tac",
+            "ok": "Als das Legen im Stall Gewohnheit war, musste niemand mehr im schlammigen Schilf suchen.",
+            "ko": "Ungeduldige Vögel lärmten anfangs am Tor, bis die Auslasszeit behutsam angepasst war."
+          },
+          {
+            "t": "Mit Nachbarfeldern vereinbaren, dass Enten Schnecken und Käfer fressen, um Futter zu sparen",
+            "stat": "biz",
+            "ok": "Fette Schnecken brachten hartschalige Eier und ersparten den Bauern mühsames Jäten.",
+            "ko": "Zu früh auf junge Reisfelder gelassen, zertraten die Enten zarte Triebe und ernteten Tadel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an17",
+      "m": "scene",
+      "title": "Salz- und Wassertröge pflegen bei {a}",
+      "ladder": [
+        "einer einsamen Hirtenhütte am Hang",
+        "dem Gemeinschaftstrog am Rotlehmweg",
+        "dem Viehrastplatz am Yeongdong-Pass",
+        "der Hochland-Gemeinschaftsweide Jangheung",
+        "dem Großvieh-Hof im Binnenland Hapcheon",
+        "dem Viehplatz an der Fähre Mokgye in Chungju",
+        "dem Streitross-Futterdepot der Provinz Hamheung",
+        "der Kavallerie-Tränke Jinmuyeong auf Ganghwa",
+        "der Zentraltränke Salgoji des Marstalls",
+        "der Zentralfutterhalle des Staatsgestüts"
+      ],
+      "scene": {
+        "setup": "In der Hitze bei {a} bekommen Pferde und Rinder stumpfes Fell, verlieren den Appetit und lecken Lehmwände ab. Schweiß raubte ihnen Salz, während in den Trögen grünes Moos wuchert.",
+        "opts": [
+          {
+            "t": "Geröstetes Meersalz mit rotem Lehm zu harten Steinen kneten und unter Dächern aufhängen",
+            "stat": "int",
+            "ok": "Sobald die Tiere nach Bedarf Salz leckten, verschwand das seltsame Wändeknabbern völlig.",
+            "ko": "Ungeschützt aufgehängte Salzsteine schmolzen im Platzregen und mussten unters Vordach."
+          },
+          {
+            "t": "Vermooste Steintröge mit grobem Sand schrubben und frisches Quellwasser per Bambusrohr zuleiten",
+            "stat": "str",
+            "ok": "Kühles, klares Wasser plätscherte stetig, ließ die Herde tief trinken und brachte neuen Schwung.",
+            "ko": "Lockere Bambusstöße leckten unterwegs, bis Kiefernharz und Hanftuch sie dicht abdichteten."
+          },
+          {
+            "t": "Bruchsalz minderer Güte günstig in Mengen von Küstensalinen kaufen und das Lager füllen",
+            "stat": "biz",
+            "ok": "Für den Tisch zu grobes Salz bekam dem Vieh prächtig und senkte die Futterkosten enorm.",
+            "ko": "Direkt auf Erde gestapelte Säcke zogen Salzlake, sodass Holzplanken daruntergelegt wurden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an18",
+      "m": "scene",
+      "title": "Satteldruck vorbeugen bei {a}",
+      "ladder": [
+        "dem Hinterhof einer Herberge für Hausierer",
+        "dem Rastplatz einer Salzkarawane am Wegesrand",
+        "dem Packtier-Unterstand am Bergpfad Bongpyeong",
+        "dem Kornfuhr-Stall am Flusshafen Andong",
+        "dem Entladehof der Songdo-Händler in Gaeseong",
+        "dem Handelskonvoi-Hof am Waegwan in Dongnae",
+        "der Steuerreis-Packstation des Tributamts",
+        "dem Pulvermaultier-Depot des Zeughauses",
+        "den Gesandtengepäck-Ställen des Dolmetscheramts",
+        "dem Staatspackhof des Finanzministeriums"
+      ],
+      "scene": {
+        "setup": "Bei {a} haben schwere Lasten Packeseln und Maultieren die Rücken unter Holzgestellen wundgescheuert. Ohne rasche Salbe und neue Polsterung kommt der Transport bald zum Erliegen.",
+        "opts": [
+          {
+            "t": "Rohrkolben-Flaum und Baumwolle zu dicken Polstern mit freier Rückgratrinne steppen",
+            "stat": "cra",
+            "ok": "Ohne jeden Druck auf der wunden Stelle heilte neue Haut selbst über steile Pässe sauber zu.",
+            "ko": "Zu lockere Brustgurte ließen die Polster bergab verrutschen, bis das Zaumzeug nachgezogen wurde."
+          },
+          {
+            "t": "Wunde Stellen mit klarer Lake spülen und Korkbaumrinden-Salbe in Perillaöl kühlend auftragen",
+            "stat": "int",
+            "ok": "Das Nässen trocknete sofort ab, Fliegen blieben fern und die Wunden schlossen sich rasch.",
+            "ko": "Zu dünne Salbe rieb sich im Staubwind ab, weshalb lockeres Baumwolltuch darüber gebunden wurde."
+          },
+          {
+            "t": "Linke und rechte Tragkörbe per Waage angleichen und Lasten je nach Körperbau begrenzen",
+            "stat": "tac",
+            "ok": "Ausgewogene Lasten beschleunigten sogar das Marschtempo und beendeten Zusammenbrüche.",
+            "ko": "Ein gieriger Träger schmuggelte ein Extrabündel auf eine Seite, bis die Schieflage aufflog."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an19",
+      "m": "scene",
+      "title": "Winterheu trocknen und stapeln bei {a}",
+      "ladder": [
+        "einer Berghütte an der Silbergras-Fläche",
+        "einer Mähwiese auf der Fluss-Sandbank",
+        "einem Futterernte-Hof in der Paju-Ebene",
+        "einem Futterspeicher am Gebirgsfuß Pocheon",
+        "dem Gemeinschafts-Heuboden der Poststation Icheon",
+        "der Kavallerie-Futterscheune des Amts Yangju",
+        "dem Nord-Heuspeicher des Heerlagers Pyeongan",
+        "dem Winterfutter-Depot der Königsgarde",
+        "dem Leibross-Heuspeicher des Marstalls",
+        "dem Vierjahreszeiten-Futterlager des Zentralgestüts"
+      ],
+      "scene": {
+        "setup": "Das bei {a} gemähte Winterfutter droht zu erhitzen und zu schimmeln, wenn die Stängel innen feucht bleiben. Verdorbenes Heu löst schwere Koliken aus, daher braucht es Luftgestelle und Trocknungsregeln.",
+        "opts": [
+          {
+            "t": "Stammbohlen über feuchter Erde anlegen und Heu um einen hohlen Bambus-Luftschacht stapeln",
+            "stat": "cra",
+            "ok": "Frische Brisen erreichten selbst den Kern des Schobers und bewahrten den grünen Heuduft bis zum Frühling.",
+            "ko": "Eine locker gebundene Strohhaube ließ Herbstregen ein, sodass die Außenschicht abgetragen wurde."
+          },
+          {
+            "t": "Halbtrockene Halme vor dem Blattbruch abpassen und jede Schicht dünn mit Salz bestreuen",
+            "stat": "int",
+            "ok": "Schimmel blieb fern und eine würzige Note zog ein, sodass das Vieh jeden letzten Halm restlos auffraß.",
+            "ko": "Zu starkes Trocknen in der prallen Mittagssonne ließ nährstoffreiche Blätter zerbröseln und schmälerte den Ertrag."
+          },
+          {
+            "t": "Vor den dunklen Sturmwolken alle Helfer zusammentrommeln, Schwaden wenden und Schilfplanen festzurren",
+            "stat": "cha",
+            "ok": "Kurz vor dem Wolkenbruch wurde auch die letzte Garbe verstaut und die gesamte Ernte blieb trocken.",
+            "ko": "In der Eile landeten ein paar feuchte Bodengarben im Lager und mussten am nächsten Morgen neu gestapelt trocknen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an20",
+      "m": "scene",
+      "title": "Erstmilch für neugeborene Kälber: {a}",
+      "ladder": [
+        "Kleiner Kuhstall hinter dem Reisigtor",
+        "Nebengebäude-Stall beim Jujubenhaus",
+        "Bergdorf-Zuchthof in Cheongyang",
+        "Rinderhof am Geumgang in Gongju",
+        "Landrinder-Zuchtgut im Kreis Sunchang",
+        "Edelrinder-Gestüt am Sobaeksan in Yeongju",
+        "Staatliche Zuchtstation Ost-Gyeongsang",
+        "Zuchtstall des Tributamts-Landguts",
+        "Jungtierpflege des Königlichen Viehamts",
+        "Zuchtstation der Königlichen Pflugochsen-Linie"
+      ],
+      "scene": {
+        "setup": "{a}: Ein frisch geborenes Kalb zittert auf wackligen Beinen und schafft es nicht aufzustehen, um bei der Mutter Erstmilch zu trinken. Ohne diese nahrhafte Biestmilch ist das Neugeborene tödlichen Krankheiten schutzlos ausgeliefert.",
+        "opts": [
+          {
+            "t": "Fell mit sauberem Stroh trocken reiben und handgemolkene Erstmilch behutsam durch Baumwolltuch einflößen",
+            "stat": "cra",
+            "ok": "Die warme Erstmilch weckte rasch neue Kräfte, und bald stand das Kalb fest auf allen vier Beinen bei der Mutter.",
+            "ko": "Zu hastiges Einflößen ließ das Kalb prusten und husten, sodass ihm sanft der Rücken geklopft werden musste."
+          },
+          {
+            "t": "Den Nabel gegen Entzündungen mit Kalmussud betupfen und der Kuh warme Algen-Bohnen-Brühe für den Milchfluss geben",
+            "stat": "int",
+            "ok": "Der Nabel blieb entzündungsfrei und das Euter füllte sich reichlich, sodass beide sicher über den Berg kamen.",
+            "ko": "Die Algenbrühe war zu salzig geraten, weshalb die Kuh nur klares Wasser trank, bis ein milderer Sud gekocht war."
+          },
+          {
+            "t": "Brust und Bauch mit beiden Armen stützen, um das zitternde Kalb zu halten, bis es selbstständig trinkt",
+            "stat": "str",
+            "ok": "Das geduldige Stützen zahlte sich aus, denn das Kalb lernte sofort, kräftig selbst zu saugen.",
+            "ko": "Eine scheue Erstlingskuh wich nervös zur Seite, bis ruhiges Streicheln am Hals sie besänftigte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an21",
+      "m": "scene",
+      "title": "Auslese erstklassiger Zuchtschweine: {a}",
+      "ladder": [
+        "Hinterhof-Koben beim Kaki-Haus",
+        "Schweinekoben im Unterdorf am Wolkenpass",
+        "Bergbauernhof für Landschweine in Muju",
+        "Hochland-Zuchtschweinehof in Jangsu",
+        "Zuchtvieh-Händler am Markt von Gimcheon",
+        "Schweinezuchtstation vor der Stadtmauer Jeonjus",
+        "Staatlicher Schweinehof der Präfektur Ganghwa",
+        "Tribut-Zuchtschweinedepot der Königlichen Hofküche",
+        "Eber-Auslesezentrum des Königlichen Viehamts",
+        "Zuchtstandard-Amt der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "{a}: Mehrere herangewachsene Würfe müssen nun in Mastschweine und künftige Zuchttiere sortiert werden. Zitzenzahl und Säugeverhalten der Mütter werden genau geprüft, um den jährlichen Ertrag zu steigern.",
+        "opts": [
+          {
+            "t": "Wurfgröße, Überlebensrate, Zitzenabstand und Rückenlänge im Register abgleichen und nur Spitzenpaare behalten",
+            "stat": "int",
+            "ok": "Durch die Auslese bewährter Blutlinien fielen kräftige Würfe mit jeweils über zehn gesunden Ferkeln.",
+            "ko": "Schlamm rieb die Markierungsbänder an den Ohren ab, sodass jede Sau mühsam über ihr Fellmuster abgeglichen werden musste."
+          },
+          {
+            "t": "Sanfte, fürsorgliche Säugelinien in getrennten Buchten unterbringen, um verfrühte Paarungen zu verhindern",
+            "stat": "tac",
+            "ok": "Das Abwarten bis zur vollen Reife verhinderte fortan, dass Sauen neugeborene Ferkel erdrückten.",
+            "ko": "Ein locker verriegelter Zaun ließ einen Jungeber nachts hinüberspringen und erzwang eilige Reparaturen."
+          },
+          {
+            "t": "Pfleger überzeugen, die größten Tiere nicht sofort zu verkaufen, weil gute Zuchttiere nächstes Jahr doppelten Ertrag bringen",
+            "stat": "spe",
+            "ok": "Mit Blick auf den langfristigen Gewinn statt schneller Münzen hegten die Pfleger die Zuchttiere voller Stolz.",
+            "ko": "Ein klammer Helfer trieb einen Preiseber voreilig zum Markt und löste einen schnellen Rückkaufslauf aus."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an22",
+      "m": "scene",
+      "title": "Heilkräuter für Schwarzziegen: {a}",
+      "ladder": [
+        "Steinmauer-Kate am Felsfuß",
+        "Berghof über der Heilquelle",
+        "Ziegenhof beim Kräutermarkt Geumsan",
+        "Kräuterweide am Bakdaljae in Jecheon",
+        "Heilziegenhof Deoksangol in Sancheong",
+        "Zuchthof hinter dem Kräutermarkt Daegu",
+        "Heilvieh-Gestüt der Provinz Chungcheong",
+        "Heilziegenstation des Volksarzthauses",
+        "Tributziegen-Weide der Königlichen Hofklinik",
+        "Sondergehege der Königlichen Hofapotheke"
+      ],
+      "scene": {
+        "setup": "{a}: In engen, flachen Pferchen wachsen den Schwarzziegen die Klauen zu lang, sie stochern lustlos im Futter und magern ab. Klettertrieb und Heilkräuterstängel müssen gezielt zusammenwirken.",
+        "opts": [
+          {
+            "t": "Stabilen Buschklee-Zaun den Felshang hinauf erweitern und gekerbte Baumstämme als Klettergerüst aufstellen",
+            "stat": "cra",
+            "ok": "Das muntere Springen über Felsen und Stämme nutzte die Klauen natürlich ab und weckte riesigen Appetit.",
+            "ko": "Eine zu nah am Zaun platzierte Stammrampe ließ einen flinken Bock hinübersetzen und löste eine Hangjagd aus."
+          },
+          {
+            "t": "Getrocknete Tragantstängel und Maulbeerzweige aus Kräuterläden untermischen, um Kraft zu stärken und Geruch zu mildern",
+            "stat": "int",
+            "ok": "Tiefschwarzes Fell glänzte seidig, und die starke Heilkraft der Tiere sprach sich bis in die Nachbarorte herum.",
+            "ko": "Zu viele bittere Wurzeln ließen die Herde abdrehen, bis süße Maulbeerblätter die Mischung ausglichen."
+          },
+          {
+            "t": "Gut verrotteten Ziegendung mit nahen Kräuterhändlern gegen Schnittreste und Blattabfälle tauschen",
+            "stat": "biz",
+            "ok": "Karrenladungen bester Kräuterreste trafen ohne eine einzige Münze ein und nutzten beiden Seiten.",
+            "ko": "Ungetrocknete Monsun-Blatthaufen schimmelten schnell, sodass die halbe Ladung auf dem Kompost landete."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an23",
+      "m": "scene",
+      "title": "Geblähtem Vieh helfen: {a}",
+      "ladder": [
+        "Ochsenhof am Reisfelddamm",
+        "Neblige Uferwiese im Morgengrauen",
+        "Viehgehöft an der Anseongcheon-Fähre",
+        "Rinder- und Pferdehof der Eumseong-Ebene",
+        "Postpferde-Rastkoppel in der Jincheon-Ebene",
+        "Garnisons-Ochsenstall des Amtes Gwangju",
+        "Kavallerie-Futterhof des Heerlagers Jeolla",
+        "Anbindeplatz der Getreideochsen des Finanzamts",
+        "Ostweide-Klinik des Königlichen Marstalls",
+        "Krondienst-Krankenstall des Inneren Marstalls"
+      ],
+      "scene": {
+        "setup": "{a}: Nach hastigem Fressen taunasser junger Bohnenblätter schnappt ein Tier nach Luft, die linke Flanke ist trommelhart aufgebläht. Entweicht das angestaute Bauchgas nicht rasch, droht der Erstickungstod.",
+        "opts": [
+          {
+            "t": "Einen glatten Weidenstock als Knebel zum Zungenregen ins Maul legen und die Flanke kräftig mit Stroh abreiben",
+            "stat": "cra",
+            "ok": "Laute Rülpser folgten Schlag auf Schlag, und die straff gespannte Flanke fiel gefahrlos wieder ein.",
+            "ko": "Ein zu dünner Zweig brach zwischen den Backenzähnen, sodass rasch ein dicker frischer Ast eingebunden wurde."
+          },
+          {
+            "t": "Lauwarmes Sesamöl mit Knoblauchsaft und Essig nach Tierarzneibuch einflößen, um den Schaum im Magen zu brechen",
+            "stat": "int",
+            "ok": "Der schaumige Blähbauch sank mit tiefem Grummeln ab, und bald kehrte ruhiger Atem zurück.",
+            "ko": "Scharfer Essig ließ das Tier den Kopf werfen und spucken, bis ein Bambusrohr den Trank sicher leitete."
+          },
+          {
+            "t": "Vorderbeine bergauf am Hang stellen, um die Lunge zu entlasten, und den Weg zum Bohnenfeld sofort sperren",
+            "stat": "tac",
+            "ok": "Die Entlastung der Brust verhinderte das Ersticken und bewahrte den Rest der Herde vor derselben Blähsucht.",
+            "ko": "Auf rutschigem Hangschlamm glitten die Hufe ab, bis Holzkeile und trockenes Stroh Halt gaben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an24",
+      "m": "scene",
+      "title": "Kräuterbad gegen Frühlingsräude: {a}",
+      "ladder": [
+        "Weidenschatten am Bachufer",
+        "Hinterhof am Steinbrunnen",
+        "Gehöft im Thermalquell-Tal von Asan",
+        "Rinder- und Pferdehof in Dongnae Onjeong-ri",
+        "Viehhof an den Warmquellen von Suanbo",
+        "Provinz-Pferdeamt Haeju",
+        "Waschpferche der Jingang-Weide auf Ganghwa",
+        "Schlachtross-Pflegestelle der Hauptstadtwache",
+        "Opfertier-Reinigungsstation des Königlichen Viehamts",
+        "Pflegehalle für Königliche Reittiere im Marstall"
+      ],
+      "scene": {
+        "setup": "{a}: Während die Tiere ihr Winterfell verlieren, breiten sich kreisrunder Hautpilz und Räude rasch aus, und jeder Stallpfosten wird wund gescheuert. Heilbäder bei Sonnenschein und gründliches Schrubben der Ställe müssen die Plage stoppen.",
+        "opts": [
+          {
+            "t": "Schwefelpulver, Kalmus und Schnurbaumwurzel im Kessel zu einem hautverträglichen Heilsud einkochen",
+            "stat": "int",
+            "ok": "Schon ein einziges Kräuterbad spülte Milben und Hautpilz fort, sodass seidiges neues Fell gleichmäßig nachwuchs.",
+            "ko": "Etwas zu stark geratener Schwefelsud rötete die Haut und erforderte ein zusätzliches Abspülen mit warmem Wasser."
+          },
+          {
+            "t": "Widerspenstige Tiere einzeln festhalten und gegen den Strich bürsten, bis der Sud unter jede Kruste dringt",
+            "stat": "str",
+            "ok": "Trotz aller Spritzer über zwanzig Tiere gründlich geschrubbt und den hartnäckigen Juckreiz restlos beseitigt.",
+            "ko": "Ein heftiges Schütteln stieß den Waschzuber um, sodass die Helfer rasch neuen Sud vom Kessel holen mussten."
+          },
+          {
+            "t": "Kochende Holzaschelauge über gescheuerte Pfosten und in Trogritzen gießen, um versteckte Milbeneier abzutöten",
+            "stat": "cra",
+            "ok": "Da jede Ritze von verborgenen Eiern befreit war, blieb bis ins nächste Frühjahr jeder Rückfall aus.",
+            "ko": "Laugenreste in einem Trog machten vor der Abendfütterung ein gründliches Nachschrubben mit klarem Wasser nötig."
+          }
+        ]
+      }
+    },
+    {
+      "id": "an25",
+      "m": "scene",
+      "title": "Viehzucht-Wissen weitergeben: {a}",
+      "ladder": [
+        "Schattenplatz unter dem Dorfpavillon-Baum",
+        "Lampenschein der Nachbarschaftsstube",
+        "Markttag-Viehzuchtrunde in Yecheon",
+        "Lehrsaal der Hirtengilde in Naju",
+        "Viehzuchtschule des Agraramts Suwon",
+        "Weideaufseher-Schule der Provinz Jeolla",
+        "Pferdezucht-Lehrsaal der Drei Kreise Jejus",
+        "Hörsaal der Schüler des Königlichen Viehamts",
+        "Reichsakademie der Aufseher des Königlichen Marstalls",
+        "Halle des Tierzucht-Kompendiums der Acht Provinzen"
+      ],
+      "scene": {
+        "setup": "{a}: Tierhalter haben sich versammelt, doch Fütterung und Zucht nach bloßem Bauchgefühl kosten jeden Winter viele Tiere. Klassisches Tierheilwissen und sorgfältiges Buchführen müssen in klaren Worten vermittelt werden.",
+        "opts": [
+          {
+            "t": "Jahreszeitliche Futterrationen und Krankheitszeichen in eingängige Volksreime fassen, die jeder behalten kann",
+            "stat": "spe",
+            "ok": "Selbst des Lesens unkundige Hirtenjungen summten die Verse und erkannten frühe Krankheitszeichen treffsicher.",
+            "ko": "Steife Gelehrtenbegriffe ließen die Zuhörer wegnicken, bis schlichte Worte sie wieder wachrüttelten."
+          },
+          {
+            "t": "Einheitliche Registerbögen mit einfachen Zeichnungen und Feldern für Paarungen, Geburten und Futtermischungen verteilen",
+            "stat": "int",
+            "ok": "Kaum hatte sich ordentliches Buchführen durchgesetzt, sanken Inzucht und Geburtsunfälle um mehr als die Hälfte.",
+            "ko": "Zu kleinteilige Spalten führten dazu, dass vielbeschäftigte Halter im Stall etliche Felder leer ließen."
+          },
+          {
+            "t": "Zuerst den Erfahrungen alter Hirten Respekt zollen, bevor man zeigt, wie neue Methoden das Überleben sichern",
+            "stat": "cha",
+            "ok": "Durch den gezeigten Respekt gewonnen, lobten die weißbärtigen Ältesten die neuen Wege und zogen die Jungen mit.",
+            "ko": "Schroffe Kritik an alten Bräuchen ließ die Mienen zu Beginn erstarren, bis Tee und Gebäck die Stimmung lockerten."
+          }
+        ]
+      }
+    }
+  ]
+}

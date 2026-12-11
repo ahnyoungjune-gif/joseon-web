@@ -1,0 +1,1018 @@
+{
+  "job": "barowner",
+  "name": "Tenancier de taverne",
+  "chapters": [
+    "Vendeur de cruches au bac",
+    "Buvette de chaume champêtre",
+    "Taverne de chaume au carrefour",
+    "Taverne à soupe du marché",
+    "Auberge-écurie du relais",
+    "Grande taverne du prétoire",
+    "Auberge-brasserie du comté",
+    "Auberge marchande à toit de tuiles",
+    "Grande taverne aux portes de la capitale",
+    "Brasserie maîtresse des huit provinces"
+  ],
+  "templates": [
+    {
+      "id": "bo01",
+      "m": "scene",
+      "title": "Fouler le levain de blé pour brasser {a}",
+      "ladder": [
+        "le vin trouble d'orge rustique",
+        "le breuvage rustique de petit millet",
+        "la cervoise épaisse de millet commun",
+        "le vin de sorgho aux grains flottants",
+        "le vin de riz flottant au maïs doux",
+        "le vin aux cent fleurs de riz nouveau",
+        "le vin de riz gluant triple brassé",
+        "la liqueur claire aux aiguilles de pin",
+        "le vin doux parfumé au chrysanthème",
+        "le vin printanier aux feuilles de lotus"
+      ],
+      "scene": {
+        "setup": "Alors que revient la saison pour brasser {a}, la pâte de blé grossièrement moulue a été enveloppée de toile de chanvre et foulée fermement au pied. Tandis que la fraîcheur nocturne s'installe, chaleur et humidité doivent rester équilibrées dans le cellier afin que la fleur dorée du levain mûrisse à cœur.",
+        "opts": [
+          {
+            "t": "Couvrir les galettes de gerbes de paille et les retourner souvent pour diffuser la chaleur",
+            "stat": "cra",
+            "ok": "Les fleurs dorées ont éclos jusqu'au cœur, emplissant l'appentis d'un arôme de noisette.",
+            "ko": "Retournées trop tard, les croûtes ont séché sur un cœur humide, forçant à refaire la moitié du lot."
+          },
+          {
+            "t": "Calfeutrer les fentes de la porte et entretenir les braises pour garder une douce chaleur",
+            "stat": "int",
+            "ok": "Chaleur et humidité se sont accordées à merveille, donnant un levain de premier choix sans fausse note.",
+            "ko": "Un brasero trop vif a fait tourner les bords du bas, ne laissant utilisables que les galettes du milieu."
+          },
+          {
+            "t": "Se relayer au foulage avec des aides robustes pour former des pains denses et réguliers",
+            "stat": "str",
+            "ok": "Tassés sans bulle d'air, les pains ont pris sans fissure et promettent une saveur profonde.",
+            "ko": "Une pression inégale a durci les bords comme pierre et ralenti la fermentation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo02",
+      "m": "scene",
+      "title": "Servir le riz au bouillon de bœuf chaud pour {a} affamés",
+      "ladder": [
+        "les radeliers du bac",
+        "les herboristes des montagnes",
+        "les porteurs de sel à hotte",
+        "les groupes de colporteurs",
+        "les coursiers du relais",
+        "les jeunes lettrés en route",
+        "les commis inspecteurs du district",
+        "les bateliers des barges d'impôt",
+        "les gardes du tribut du Sud",
+        "les cortèges d'émissaires frontaliers"
+      ],
+      "scene": {
+        "setup": "Le ventre creux après une longue marche, {a} remplissent tous les bancs de la cour. Le riche bouillon à la moelle touche le fond du chaudron de fonte : il faut vite régler le feu et partager la viande.",
+        "opts": [
+          {
+            "t": "Arroser plusieurs fois le riz de bouillon brûlant en bol de terre et garnir chacun de bœuf et légumes",
+            "stat": "cra",
+            "ok": "Le bouillon brûlant a imprégné chaque grain, ravissant les clients qui ont raclé leur bol.",
+            "ko": "Faute d'avoir assez réchauffé le riz, la soupe est restée tiède et a fait grommeler la tablée."
+          },
+          {
+            "t": "Verser la jarre de bouillon en réserve et ranimer les bûches pour obtenir un vif frémissement",
+            "stat": "tac",
+            "ok": "Le bouillon corsé a coulé sans relâche, rassasiant même les derniers venus sur les bancs.",
+            "ko": "Les flammes trop vives ont roussi le fond du chaudron, obligeant à rectifier vite le sel."
+          },
+          {
+            "t": "Servir d'abord du kimchi croquant de radis et ciboulette pour ouvrir l'appétit avant les bols",
+            "stat": "cha",
+            "ok": "Les éloges sur le kimchi croquant ont gardé la salle joyeuse malgré l'affluence.",
+            "ko": "Les accompagnements ont vite disparu tandis que la soupe tardait, faisant cogner les cuillères."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo03",
+      "m": "scene",
+      "title": "Refroidir {a} en plein été avant que le moût tourne",
+      "ladder": [
+        "le petit pot vernissé sous l'auvent",
+        "la jarre à bec du coin cuisine",
+        "le pot ventru à l'ombre de l'arrière-cour",
+        "la jarre à deux anses près du comptoir",
+        "la cuve bleu cendre contre le mur de pierre",
+        "la grande jarre de terre dans la remise",
+        "la grande cuve de la cour de brasserie",
+        "la jarre enfouie de la remise en tuiles",
+        "la grande jarre du cellier principal",
+        "la jarre en porcelaine blanche du tribut royal"
+      ],
+      "scene": {
+        "setup": "Sous une canicule écrasante, l'écume bouillonne avec furie dans {a} où fermente le moût. Exposé à la chaleur de midi, le doux breuvage tournerait au vinaigre et gâcherait toute la cuvée de saison.",
+        "opts": [
+          {
+            "t": "Enrouler d'épaisses nattes de chanvre trempées d'eau de puits glacée autour du flanc de la jarre",
+            "stat": "cra",
+            "ok": "L'eau évaporée a chassé la chaleur, préservant la fraîcheur et toute la douceur parfumée.",
+            "ko": "Ayant vu trop tard que la toile avait séché, une légère pointe aigre a touché la surface."
+          },
+          {
+            "t": "Repérer le courant d'air pour tendre des stores de bambou et étaler un épais lit de sable frais",
+            "stat": "int",
+            "ok": "L'ombre et la fraîcheur du sol ont apaisé la mousse bouillonnante en une douce fermentation.",
+            "ko": "Un store mal orienté a laissé le soleil d'après-midi frapper la jarre, causant une belle frayeur."
+          },
+          {
+            "t": "Installer des leviers en bois avec des aides robustes pour enfouir la jarre en fosse fraîche",
+            "stat": "str",
+            "ok": "Logé dans la terre fraîche, le breuvage a gardé son goût vif et neuf tout au long de l'été.",
+            "ko": "Secouer le lourd récipient durant le transport a remué la lie et troublé le liquide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo04",
+      "m": "scene",
+      "title": "Attribuer des chambres sèches par nuit d'orage pour {a}",
+      "ladder": [
+        "un vieux colporteur des marchés",
+        "un frère et une sœur funambules",
+        "des marchands de lin à baluchons",
+        "des candidats aux examens en route",
+        "des muletiers aux bêtes trempées",
+        "la famille d'un petit greffier muté",
+        "des commis du Trésor royal en mission",
+        "le cortège en palanquin d'un riche notable",
+        "la suite d'un inspecteur secret royal",
+        "un envoyé des Rites et son escorte"
+      ],
+      "scene": {
+        "setup": "Sous une averse nocturne noir d'encre, des coups pressants retentissent au portail : il faut mettre {a} à l'abri du déluge. Les voyageurs précédents occupent déjà presque tous les lits ; répartir les couchages et sécher les robes trempées demande du jugement.",
+        "opts": [
+          {
+            "t": "Prier poliment les premiers hôtes de partager leur chambre en servant du thé chaud au gingembre",
+            "stat": "spe",
+            "ok": "Les paroles courtoises ont convaincu les hôtes, offrant à tous une nuit chaude et cordiale.",
+            "ko": "Réunir deux ronfleurs tonitruants dans la même chambre a tenu tout le voisinage éveillé."
+          },
+          {
+            "t": "Installer paravents, nattes épaisses et braseros dans la grande salle en abri douillet",
+            "stat": "tac",
+            "ok": "Bien au chaud derrière les paravents, habits secs à l'aube, les voyageurs ont payé généreusement.",
+            "ko": "Des courants d'air glacés avant l'aube ont traversé le papier déchiré, exigeant d'autres couvertures."
+          },
+          {
+            "t": "Céder les chambres de maître et latérales en négociant net un tarif privilégié",
+            "stat": "biz",
+            "ok": "Ravis des soins attentifs, les hôtes ont réglé le plein tarif et un copieux déjeuner.",
+            "ko": "Annoncer d'emblée un tarif élevé a attiré des regards froids et forcé un rabais gênant."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo05",
+      "m": "scene",
+      "title": "Préparer fourrage et auges à l'écurie pour {a}",
+      "ladder": [
+        "un petit âne de bât boiteux",
+        "un poney de montagne chargé de ballots",
+        "un mulet brun chargé de poteries",
+        "une jument pie de colporteurs",
+        "un cheval de poste express",
+        "le cheval pommelé de Jeju d'un officier",
+        "trois chevaux blancs de cortège officiel",
+        "cinq alezans de tête d'une grande caravane",
+        "le destrier cuirassé d'un messager royal",
+        "des coursiers du Nord escortant un émissaire"
+      ],
+      "scene": {
+        "setup": "Après un col escarpé, les palefreniers attachent {a} aux poteaux de l'écurie tandis que des souffles rauques fument dans l'air. Raviver leurs forces pendant que leurs maîtres se reposent assure un départ serein à l'aube et grandit la renommée de l'écurie.",
+        "opts": [
+          {
+            "t": "Mijoter fèves bouillies et paille hachée en pâtée tiède et remplir chaque auge d'eau claire",
+            "stat": "cra",
+            "ok": "Dévorant la pâtée fumante avec appétit, les bêtes ont retrouvé robe lustrée et entrain.",
+            "ko": "Des fèves trop peu cuites ont alourdi une monture, obligeant à lui masser le ventre tard."
+          },
+          {
+            "t": "Brosser sabots boueux et dos en sueur au bouchon de paille pour éviter les blessures de selle",
+            "stat": "str",
+            "ok": "Ôter les cailloux des sabots a bluffé les cavaliers, qui ont promis de devenir des habitués.",
+            "ko": "Une ruade nerveuse a renversé un seau d'eau, forçant à étaler une litière fraîche."
+          },
+          {
+            "t": "Séparer les bêtes gloutonnes des montures épuisées par des cloisons pour éviter toute dispute",
+            "stat": "int",
+            "ok": "Le calme a régné dans l'écurie sans un ébrouement, laissant dormir jusqu'aux palefreniers.",
+            "ko": "Un licol mal noué a laissé deux voisines tendre le cou et se disputer la pâtée."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo06",
+      "m": "scene",
+      "title": "Recouvrer avec tact l'ardoise que doit {a}",
+      "ladder": [
+        "un jeune bûcheron d'outre-rivière",
+        "un vieux tresseur de sandales du ruisseau",
+        "un courtier vantard du marché aux poissons",
+        "le meunier du bas-village",
+        "un garde célibataire de la porte",
+        "un lettré oisif près de l'école",
+        "un hôte de la maison du greffier",
+        "un intendant soyeux des Six Guildes",
+        "un jeune officier de la garnison capitale",
+        "le majordome d'un puissant ministre"
+      ],
+      "scene": {
+        "setup": "Ouvrir le livre de crédit avant le bilan mensuel révèle une lourde ardoise impayée pour {a}. Il faudra du tact pour récupérer chaque pièce de bronze sans froisser la fierté d'un habitué.",
+        "opts": [
+          {
+            "t": "Offrir une coupe de vin clair tout frais et glisser un rappel discret à l'abri des oreilles",
+            "stat": "spe",
+            "ok": "Reconnaissant d'avoir gardé la face en public, l'habitué a vidé sa bourse jusqu'au dernier sou.",
+            "ko": "Avalant joyeusement la coupe offerte, il a promis de payer au prochain marché et s'est esquivé."
+          },
+          {
+            "t": "Proposer un accord pratique : régler moitié en biens utiles ou en corvées de cour si l'argent manque",
+            "stat": "biz",
+            "ok": "Encaisser objets pratiques et pièces de bronze a effacé net une vieille ligne du grand livre.",
+            "ko": "Surestimer les biens troqués face aux prix du marché a laissé notre compte un peu court."
+          },
+          {
+            "t": "S'asseoir près de lui avec un sourire chaleureux et prendre des nouvelles jusqu'à éveiller sa conscience",
+            "stat": "cha",
+            "ok": "Touché par tant de chaleur humaine, le client penaud sortit une liasse de pièces et paya en riant.",
+            "ko": "À écouter patiemment ses interminables malheurs, vous n'avez pas osé réclamer votre dû."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo07",
+      "m": "scene",
+      "title": "Réconcilier {a} autour d'un verre",
+      "ladder": [
+        "un valet du haut-bourg et un bouvier du bas-bourg",
+        "un vendeur de jarres et un rétameur de fonte",
+        "un batelier et un portefaix du quai",
+        "un colporteur de tissus et un courtier en herbes",
+        "un greffier local et un chef de relais postal",
+        "un candidat recalé et un maître d'école rural",
+        "un marchand étranger et un grossiste local",
+        "un diplômé militaire et un sergent de la prévôté",
+        "un négociant du Yeongnam et un marchand de Gaeseong",
+        "un garde des Trois Garnisons et un officier d'escorte"
+      ],
+      "scene": {
+        "setup": "Après plusieurs tournées, des mots vifs éclatent à table entre {a}. Si les poings partent, la vaisselle volera en éclats et les clients paisibles fuiront.",
+        "opts": [
+          {
+            "t": "Poser un plat fumant de porc tranché entre eux, offert par la maison, et remplir les deux coupes",
+            "stat": "cha",
+            "ok": "La viande généreuse et l'humour chaleureux ont fondu la tension en sourires gênés et verres trinqués.",
+            "ko": "Le plat gratuit fut dévoré sans qu'aucun cède, obligeant à séparer leurs tables dans la cour."
+          },
+          {
+            "t": "Porter des toasts espiègles louant à parts égales leurs pays et métiers pour flatter les deux orgueils",
+            "stat": "spe",
+            "ok": "Des éclats de rire ont gagné toute la salle, dissipant l'aigreur comme neige au soleil.",
+            "ko": "Sembler favoriser l'un des deux a involontairement ravivé la dispute."
+          },
+          {
+            "t": "Glisser discrètement un large banc de bois entre leurs tables pour les éloigner et servir de l'eau fraîche",
+            "stat": "tac",
+            "ok": "Avaler de l'eau glacée calma les esprits, et tous deux posèrent leur coupe, confus.",
+            "ko": "Déplacer la table fit verser un flacon sur un ourlet, déclenchant une course aux torchons."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo08",
+      "m": "scene",
+      "title": "Tirer profit des rumeurs de taverne sur {a}",
+      "ladder": [
+        "un bac bloqué dans les rapides",
+        "la flambée de l'orge dans le comté voisin",
+        "des bandits aperçus au col escarpé",
+        "la rareté du sel marin au port du sud",
+        "un nouveau bailli réduisant les corvées",
+        "l'ouverture d'un examen d'État d'automne",
+        "des navires de tribut partis en avance",
+        "la flambée du grain aux marchés de Hanyang",
+        "l'ouverture des postes de négoce frontaliers",
+        "le tracé arrêté du cortège funèbre royal"
+      ],
+      "scene": {
+        "setup": "Autour des tables de la taverne, les voyageurs évoquent à mi-voix {a}. Au carrefour des routes, démêler le vrai des hâbleries rapporte gros pour vos provisions et l'accueil.",
+        "opts": [
+          {
+            "t": "Recouper les récits de divers colporteurs pour séparer les vantardises des faits solides",
+            "stat": "int",
+            "ok": "Cerner la vérité permit d'acheter les denrées tôt et de bien conseiller les voyageurs.",
+            "ko": "Croire naïvement une rumeur exagérée encombra le cellier de mauvaises provisions."
+          },
+          {
+            "t": "Offrir un petit plat au voyageur bavard pour lui soutirer doucement le fond de l'histoire",
+            "stat": "cha",
+            "ok": "Détendu par l'accueil, le passant révéla des détails de route encore inconnus en ville.",
+            "ko": "Trop de coupes transformèrent son récit en divagations sans aucun fait utile."
+          },
+          {
+            "t": "Traiter vite avec les courtiers du marché pour réserver garnitures et grains de brassage",
+            "stat": "biz",
+            "ok": "Les achats rapides remplirent la réserve avant la hausse des prix, assurant une belle marge.",
+            "ko": "Un paiement précipité croisa un afflux soudain de stocks, couvrant à peine les frais."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo09",
+      "m": "scene",
+      "title": "Plonger la passoire tressée dans {a} pour le premier vin clair",
+      "ladder": [
+        "la jarre de levain au millet près du foyer",
+        "la jarre au son de blé sous le porche en terre",
+        "la cuve double-brassée sous la paille du hangar",
+        "la jarre de riz doux sur le sol chauffé",
+        "la cuve au vieux ferment du cellier de pierre",
+        "la grande jarre triple-brassée derrière la salle",
+        "la cuve vieillie cent jours à l'ombre du garde-manger",
+        "la jarre d'alcool estival parfumé au pin",
+        "la jarre laquée infusée aux herbes odorantes",
+        "la cuve printanière de fleur de poirier vieillie un an"
+      ],
+      "scene": {
+        "setup": "Le bouillonnement s'apaise et un parfum doux s'échappe sous le couvercle qui ferme {a}. Enfoncer droit au centre une passoire en tiges tressées permet de tirer un élixir ambré sans la moindre lie.",
+        "opts": [
+          {
+            "t": "Sonder le dépôt du fond au toucher en tournant lentement la passoire bien droite au centre",
+            "stat": "cra",
+            "ok": "Un vin clair doré affleura comme un miroir dans la nasse, emplissant cruche après cruche.",
+            "ko": "Un léger écart de la verticale laissa filtrer de la lie fine, obligeant à laisser décanter."
+          },
+          {
+            "t": "Juger l'arôme et la teinte patiemment jusqu'au sommet de maturation avant d'ôter le couvercle",
+            "stat": "int",
+            "ok": "Douceur et profondeur s'unissaient à merveille, valant des éloges à chaque gorgée goûtée.",
+            "ko": "Découvrir la cuve un peu trop tôt laissa en bouche une note finale encore verte."
+          },
+          {
+            "t": "Mettre le clair du dessus en calebasses pour les nobles et vendre le fond en bière rustique",
+            "stat": "biz",
+            "ok": "Des tarifs nuancés ravirent lettrés et portefaix, faisant grimper nettement la recette.",
+            "ko": "Une erreur sur le compte des calebasses priva les tables nobles d'une jarre de vin clair."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo10",
+      "m": "scene",
+      "title": "Faire grésiller {a} par temps de pluie pour attirer les passants",
+      "ladder": [
+        "des galettes de sarrasin au chou chinois",
+        "des galettes plates de farine d'orge",
+        "des galettes de pommes de terre râpées",
+        "des galettes de haricots mungo",
+        "des galettes aux fougères sauvages",
+        "des galettes charnues aux huîtres et cive",
+        "des galettes au lard et kimchi affiné",
+        "des filets de colin panés et dorés",
+        "de fines tranches de bœuf saisies en pâte",
+        "des galettes shiitakés et pignons"
+      ],
+      "scene": {
+        "setup": "Alors qu'une bruine d'automne ralentit les pas sur la route, la lourde plaque de fonte chauffe dehors pour saisir {a}. Dès que le grésillement et l'odeur d'huile chaude gagnent la ruelle, les voyageurs transis accourent.",
+        "opts": [
+          {
+            "t": "Maintenir une flamme égale sous la fonte et retourner chaque galette d'un coup sec pour dorer les bords",
+            "stat": "cra",
+            "ok": "Croustillantes dehors et tendres dedans, les galettes ont rempli chaque banc de clients affamés.",
+            "ko": "Verser la pâte avant que l'huile soit chaude l'a fait coller et se déchirer mollement."
+          },
+          {
+            "t": "Tendre aux passants une bouchée brûlante en dégustation avec une invitation joyeuse à entrer",
+            "stat": "spe",
+            "ok": "Séduits par une bouchée savoureuse, les passants trempés entrèrent commander pot après pot.",
+            "ko": "Beaucoup de marcheurs pressés gobèrent la part gratuite et repartirent sous la pluie."
+          },
+          {
+            "t": "Associer une pleine mesure de vin trouble et un plat garni en menu copieux de jour de pluie",
+            "stat": "biz",
+            "ok": "Des comptes simples et des parts généreuses firent grimper la recette comme un jour de marché.",
+            "ko": "Une bassine de pâte trop juste obligea à stopper les menus malgré une forte demande."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo11",
+      "m": "scene",
+      "title": "Colmater les conduits enfumés sous {a}",
+      "ladder": [
+        "la chambrette de passage près du porche",
+        "la chambre étroite au-dessus de la cuisine",
+        "la chambre en torchis au bout de la cour",
+        "le dortoir des porteurs dans l'arrière-cour",
+        "le logis des palefreniers face à l'écurie",
+        "la chambre chauffée des marchands après la porte",
+        "la chambre paisible des lettrés à l'est",
+        "la grande salle sud de l'aile tuilée",
+        "la suite d'honneur du pavillon externe",
+        "la suite du jardin avec vue sur le pavillon"
+      ],
+      "scene": {
+        "setup": "Allumer le premier feu contre les gelées fait filtrer une fumée âcre sous le papier huilé qui recouvre {a}. Sans colmater conduits et dalles avant la nuit, nul hôte ne pourra y dormir.",
+        "opts": [
+          {
+            "t": "Soulever le papier huilé, suivre la suie jusqu'aux fissures et les tasser d'argile salée",
+            "stat": "cra",
+            "ok": "Pas un filet de fumée ne filtra tandis qu'une douce chaleur gagnait toute la pièce.",
+            "ko": "Une argile trop liquide se fendilla au séchage, exigeant une seconde couche."
+          },
+          {
+            "t": "Curer la cendre amassée dans la fosse du conduit pour libérer le tirage de la fumée",
+            "stat": "int",
+            "ok": "Le conduit bien dégagé, peu de bois suffit à rendre le sol de pierre brûlant.",
+            "ko": "Abaisser le chapeau sans guetter le vent rabattit des bouffées de fumée dedans."
+          },
+          {
+            "t": "Soulever à la main la lourde dalle affaissée et caler des pierres neuves dessous",
+            "stat": "str",
+            "ok": "Le sol remis à niveau offrit aux hôtes un sommeil profond sans le moindre mal de dos.",
+            "ko": "Reposer la dalle ébrécha un coin, imposant la quête urgente d'une pierre de rechange."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo12",
+      "m": "scene",
+      "title": "Hisser {a} au crépuscule pour guider les voyageurs de nuit",
+      "ladder": [
+        "une vieille passoire en paille servant d'enseigne",
+        "un rideau d'osier lié au bambou pour le vin",
+        "une haute perche ornée d'un ruban cramoisi",
+        "une lanterne carrée en papier huilé",
+        "une bannière bleue de taverne flottant au vent",
+        "une enseigne en bois calligraphiée à l'encre",
+        "deux lanternes drapées de soie bleue et rouge",
+        "une clochette de cuivre et sa lampe sous l'auvent",
+        "un fanion de soie à cinq couleurs près du portail",
+        "un grand porte-lanterne en laiton au carrefour"
+      ],
+      "scene": {
+        "setup": "Quand le soleil plonge derrière la crête et que le crépuscule assombrit le chemin, hisser {a} signale de loin un abri chaleureux. Un repère clair guide sans encombre les voyageurs épuisés vers notre porte.",
+        "opts": [
+          {
+            "t": "Fixer le signal au sommet de la plus haute perche d'auvent pour qu'on le voie des crêtes et carrefours",
+            "stat": "tac",
+            "ok": "En apercevant ce repère de loin, les voyageurs las exultèrent comme devant une source.",
+            "ko": "De fortes rafales nocturnes tordirent les liens, obligeant à grimper pour les redresser."
+          },
+          {
+            "t": "Tailler généreusement la mèche et essuyer le cadre pour diffuser une lueur douce et accueillante",
+            "stat": "cra",
+            "ok": "Ce soin manifeste brilla assez pour convaincre même les cortèges nobles d'entrer dans la cour.",
+            "ko": "Tirer trop haut la mèche noircit le papier huilé de suie, exigeant un nettoyage en soirée."
+          },
+          {
+            "t": "Poser une natte de paille et une jarre d'eau d'orge sous l'enseigne pour retenir les assoiffés",
+            "stat": "biz",
+            "ok": "Les marcheurs venus boire une louche d'eau humèrent le bouillon et restèrent dîner.",
+            "ko": "Bien des passants avalèrent le thé d'orge frais et filèrent sans dépenser un sou."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo13",
+      "m": "scene",
+      "title": "Emballer de solides vivres de route avec {a} pour l'aube",
+      "ladder": [
+        "des boulettes d'orge salées",
+        "des boulettes de riz gluant à la pâte de soja",
+        "des gâteaux de riz enrobés de soja grillé",
+        "du riz en feuille de lotus et légumes marinés",
+        "une décoction chaude de riz à la cannelle",
+        "du bœuf séché et des soufflés au sirop de malt",
+        "liqueur claire aux feuilles de bambou en tube scellé",
+        "riz sucré et friandises croquantes en papier huilé",
+        "flacons d'argent de vin médicinal au ginseng",
+        "gourde d'alcool fin et coffrets de viande séchée"
+      ],
+      "scene": {
+        "setup": "Prêts à franchir un col escarpé dès le chant du coq, les hôtes demandent des provisions de route : {a}. Garder ces vivres frais, étanches et nourrissants en chemin forge notre réputation dans les huit provinces.",
+        "opts": [
+          {
+            "t": "Envelopper serré dans des feuilles de bambou et du papier huilé contre l'humidité, puis ficeler ferme au chanvre",
+            "stat": "cra",
+            "ok": "Défait au sommet du col à midi, le paquet était aussi frais et net qu'en sortant de la cuisine.",
+            "ko": "Un nœud lâche a laissé le baluchon glisser de guingois dans le sac d'un voyageur."
+          },
+          {
+            "t": "Glisser des accompagnements salés contre la soif et fixer un tarif juste pour de généreuses portions",
+            "stat": "biz",
+            "ok": "Touchée par ces rations attentionnées, une caravane marchande a versé des arrhes pour son retour.",
+            "ko": "Des paquets trop chargés ont valu quelques remarques polies sur le poids lors d'une rude montée."
+          },
+          {
+            "t": "Raccompagner les hôtes au portail en leur indiquant les passages rudes et les sources à venir",
+            "stat": "cha",
+            "ok": "Émus par cet au revoir chaleureux et ces conseils, les voyageurs ont loué partout la bonté de l'auberge.",
+            "ko": "Des indications données dans la torpeur de l'aube ont embrouillé un croisement, exigeant une course pour rectifier."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo14",
+      "m": "scene",
+      "title": "Veiller toute la nuit sur {a} à l'entrepôt",
+      "ladder": [
+        "la hotte d'un colporteur de poteries",
+        "vingt rouleaux de toile de coton emballés",
+        "des ballots ficelés de poisson séché",
+        "des coffres en bois emplis de vaisselle en laiton",
+        "un chargement de chaudrons en fonte d'Anseong",
+        "des sacs scellés de ginseng séché de Geumsan",
+        "les bourses de comptes d'une caravane de Gaeseong",
+        "deux charges de palanquin de soie de Jinju",
+        "des caisses de tribut scellées par le magistrat",
+        "des coffrets d'argenterie de tribut royal"
+      ],
+      "scene": {
+        "setup": "Épuisés, des marchands de passage confient {a} à l'entrepôt avant de se coucher, quand des pas suspects frôlent le mur extérieur tard dans la nuit. Perdre ne serait-ce qu'un fil ruinerait une réputation durement bâtie.",
+        "opts": [
+          {
+            "t": "Fermer deux cadenas de fer et monter la garde à tour de rôle avec un chien détaché",
+            "stat": "tac",
+            "ok": "Intimidé par cette vigilance sans faille, le rôdeur a fui sans être vu, valant une belle prime à l'aube.",
+            "ko": "L'assoupissement près de l'aube, rompu par l'aboiement du chien, a déclenché une ronde précipitée."
+          },
+          {
+            "t": "Vérifier comptes et sceaux de cire avec chaque propriétaire à l'entrée et partager les jetons de bois",
+            "stat": "int",
+            "ok": "Ce pointage rigoureux a permis de rendre chaque ballot au jour levé sans l'ombre d'un malentendu.",
+            "ko": "Des marques de ballots trop semblables ont causé un joyeux remue-ménage matinal pour retrouver les maîtres."
+          },
+          {
+            "t": "Patrouiller dans la cour d'un pas assuré, gourdin de chêne en main, pour dissuader les ombres",
+            "stat": "str",
+            "ok": "Les pas lourds et l'assurance ferme ont fait détaler la silhouette qui rôdait derrière le mur.",
+            "ko": "Prendre l'ombre du tas de bois pour un voleur et frapper à grand bruit a réveillé les dormeurs."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo15",
+      "m": "scene",
+      "title": "Puiser {a} avant l'aube pour parfaire le brassin",
+      "ladder": [
+        "de l'eau de source rocheuse hors du bourg",
+        "de l'eau minérale des pins de la colline",
+        "de l'eau du puits en pierre du jardin",
+        "de l'eau de l'aube du vallon du temple",
+        "de l'eau filtrée sur gravier au bord du fleuve",
+        "de l'eau fraîche de source au versant nord",
+        "de l'eau cristalline sur socle de granit",
+        "de l'eau froide du val aux chênes en montagne",
+        "de l'eau matinale du célèbre ruisseau de Jade",
+        "de l'eau douce d'ermitage digne du puits royal"
+      ],
+      "scene": {
+        "setup": "Bon grain et ferment ne valent rien si une eau terne gâche la cuve, ce qui pousse à partir avant l'aube puiser {a}. Remplir les jarres d'une première eau glacée, sans feuilles ni poussière, donne à la liqueur une belle profondeur.",
+        "opts": [
+          {
+            "t": "Équilibrer les seaux au fléau sur le sentier de crête sans en renverser une goutte",
+            "stat": "str",
+            "ok": "L'eau claire perlée de rosée a empli chaque jarre, ravivant nettement l'éclat du moût.",
+            "ko": "Un faux pas sur une racine du versant a renversé un demi-seau, doublant la corvée."
+          },
+          {
+            "t": "Écumer la surface à la louche de calebasse puis filtrer encore à travers une fine toile de chanvre",
+            "stat": "cra",
+            "ok": "Brasser avec une eau cristalline a donné un alcool renommé, sans aucune lourdeur en bouche.",
+            "ko": "Une toile neuve non bouillie a laissé un léger apprêt troubler le seau, obligeant à filtrer encore."
+          },
+          {
+            "t": "Éviter les matins troubles après la pluie et goûter poids et douceur de l'eau pour choisir l'aube idéale",
+            "stat": "int",
+            "ok": "Choisir le matin où l'eau était la plus douce et dense a doublé l'arôme durant la fermentation.",
+            "ko": "Ignorant que l'averse nocturne avait brouillé la veine, le trajet s'est achevé seaux vides."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo16",
+      "m": "scene",
+      "title": "Raisonner {a} vers la sortie avant que la vaisselle ne casse",
+      "ladder": [
+        "un vagabond éméché après un bol de vin trouble",
+        "des vauriens du marché venus à la fermeture",
+        "des lutteurs amers après une défaite au bras de fer",
+        "un rude muletier venu d'ailleurs",
+        "une brute du marché faisant sa loi",
+        "un lettré amer recalé à l'examen",
+        "un ancien commis porté sur les esclandres",
+        "un officier de garnison tâtant son sabre",
+        "un voyou se disant valet d'un grand seigneur",
+        "un intendant arrogant d'un puissant domaine"
+      ],
+      "scene": {
+        "setup": "Sous l'effet de l'alcool, des éclats de voix fusent du côté de {a}, frappant la table basse pour réclamer plus fort. En venir aux mains ruinerait la salle, mais ignorer ce vacarme ferait fuir les paisibles dîneurs.",
+        "opts": [
+          {
+            "t": "Flatter l'orgueil blessé tout en servant de l'eau miellée fraîche jusqu'au portail",
+            "stat": "spe",
+            "ok": "Apaisé par ces égards, le buveur tapageur a ri de bon cœur, laissé un pourboire et pris le chemin du retour.",
+            "ko": "Prenant la douceur pour de la faiblesse, le client turbulent a campé sur ses bottes et réclamé une autre table."
+          },
+          {
+            "t": "Saisir le poignet qui s'abat d'une poigne calme et ferme, bloquant le coup sans un cri",
+            "stat": "str",
+            "ok": "Surpris par cette force d'étau inattendue, le fâcheux a rengainé sa morgue et reculé sans bruit.",
+            "ko": "L'orgueil piqué a provoqué une bousculade, renversant un plateau et fêlant deux bols en terre."
+          },
+          {
+            "t": "Glisser d'un air anodin que le guet de nuit longe la grand-rue pour inciter le trouble à partir",
+            "stat": "tac",
+            "ok": "Dégrisé à l'idée de la patrouille, le perturbateur s'est redressé et s'est éclipsé.",
+            "ko": "Jeter un œil dehors sur une rue déserte a déclenché de bruyants grognements devant ce bluff grossier."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo17",
+      "m": "scene",
+      "title": "Mijoter {a} en un breuvage matinal revigorant",
+      "ladder": [
+        "la lie filtrée d'une bière d'orge rustique",
+        "le moût pressé d'un vin trouble de millet",
+        "le dépôt d'une jarre de son de blé fermenté",
+        "le marc tamisé de liqueur de sorgho",
+        "la lie épaisse autour du filtre à double brassin",
+        "le moût onctueux de riz gluant du vin trouble",
+        "la lie parfumée aux herbes d'un triple brassin",
+        "le sédiment parfumé de liqueur d'aiguilles de pin",
+        "le marc sucré du breuvage miel et châtaigne",
+        "la lie fine du grand cru vieilli cent jours"
+      ],
+      "scene": {
+        "setup": "Même une fois le dessus clair tiré, {a} au fond de la cuve garde une riche saveur. Mijoter le tout doucement avec gingembre, cannelle et jujubes en fait un précieux tonique qui chasse le froid matinal.",
+        "opts": [
+          {
+            "t": "Remuer le fond du chaudron sans relâche à feu doux pour évaporer l'alcool en un breuvage doux et lisse",
+            "stat": "cra",
+            "ok": "Ce breuvage matinal soyeux à la cannelle a attiré de longues files de lève-tôt devant la salle.",
+            "ko": "Détourner le regard un instant a laissé le fond attacher, ne sauvant que les louches du dessus."
+          },
+          {
+            "t": "Servir une tasse fumante avec le riz au bouillon de bœuf comme formule matinale signature",
+            "stat": "biz",
+            "ok": "Transformer ces lies en un duo prisé a doublé les ventes du matin.",
+            "ko": "Un tarif trop bas pour ce duo a multiplié le travail en cuisine pour un maigre gain."
+          },
+          {
+            "t": "Mettre de côté les lies restantes pour fermenter un vinaigre de grain parfumé pour les nouilles froides d'été",
+            "stat": "int",
+            "ok": "Cette économie avisée n'a pas gâché un grain et a fourni un précieux vinaigre vieilli toute l'année.",
+            "ko": "Un couvercle mal fermé sur la jarre de vinaigre a laissé des ferments errants déséquilibrer l'acidité."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo18",
+      "m": "scene",
+      "title": "Améliorer le tirage pour {a} avant le grand marché",
+      "ladder": [
+        "le foyer de terre et pierre à une bouche",
+        "le petit brasero mural suspendu dans le coin",
+        "le fourneau à bouillon à deux bouches",
+        "le four à vapeur pour le riz à brasser",
+        "le réchaud d'appoint près de la salle",
+        "le foyer à trois chaudrons pour soupe de riz",
+        "la rangée de foyers chauffant six chambres",
+        "le foyer de distillerie sous l'alambic à soju",
+        "le grand foyer intérieur à huit bouches",
+        "le fourneau principal au chaudron de cent parts"
+      ],
+      "scene": {
+        "setup": "En inspectant {a} avant la grande foire imminente, on découvre d'épais dépôts de suie et de l'argile friable autour des bords. Des flammes faibles en pleine cohue bloqueraient cuisson du riz et bouillons.",
+        "opts": [
+          {
+            "t": "Soulever les chaudrons et remodeler la gorge du foyer pour que les flammes lèchent le fond avec moins de bois",
+            "stat": "cra",
+            "ok": "Un tirage vif a maintenu les bouillons à gros bouillons et le riz ferme durant toute l'affluence du marché.",
+            "ko": "Trop rétrécir l'évent a refoulé la fumée en cuisine jusqu'à ce qu'on l'élargisse."
+          },
+          {
+            "t": "Fendre et empiler proprement sous l'avant-toit du chêne bien sec et du petit bois de pin résineux par taille",
+            "stat": "str",
+            "ok": "Le chêne sec a brûlé fort et stable sans étincelles, portant la cuisine sans peine au pic d'affluence.",
+            "ko": "Des bûches vertes et humides mêlées au tas ont sifflé et empli la cour d'une fumée âcre."
+          },
+          {
+            "t": "Séparer les marmites à vapeur des chaudrons à mijoter selon l'ordre de chauffe pour éviter les croisements",
+            "stat": "tac",
+            "ok": "Une circulation fluide en cuisine a fait partir des dizaines de plateaux sans aucun retard.",
+            "ko": "Croiser l'allée du bois et celle du bouillon chaud a failli causer une collision en plein coup de feu."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo19",
+      "m": "scene",
+      "title": "Échanger de menus travaux contre un repas chaud avec {a}",
+      "ladder": [
+        "un jeune errant doué pour tresser des sandales",
+        "un jeune lettré sans le sou à la belle calligraphie",
+        "un jeune montagnard offrant de fendre du bois",
+        "un rétameur itinérant offrant de réparer les pots",
+        "un soldat démobilisé rentrant chez lui",
+        "un colporteur dévalisé par des tire-laine",
+        "un marin de barge à grains jeté à la côte",
+        "un cueilleur montagnard tendant un paquet d'herbes",
+        "un vieux lettré proposant de peindre une enseigne",
+        "un noble déchu offrant un rouleau de soie en gage"
+      ],
+      "scene": {
+        "setup": "Bourse vide, {a} hésite dans un coin de la cour, offrant un labeur honnête ou son savoir-faire contre le souper. Éconduire un malheureux semble sans cœur, mais tout offrir brouille les comptes.",
+        "opts": [
+          {
+            "t": "Servir d'abord un bol chaud de soupe au riz pour lui rendre des forces, puis confier une tâche juste dans la cour",
+            "stat": "cha",
+            "ok": "Ému aux larmes une fois rassasié, le voyageur a abattu deux fois la valeur de son repas avant de saluer et partir.",
+            "ko": "Une fois repu, il a prétexté un mal de dos, donné deux coups de balai mous et repris la route."
+          },
+          {
+            "t": "Évaluer justement son talent ou l'objet proposé pour conclure un troc équitable sans perte",
+            "stat": "biz",
+            "ok": "Un travail utile contre un bon repas chaud mérité : l'auberge comme le voyageur y trouvèrent leur compte, la tête haute.",
+            "ko": "Surestimer un bibelot encombrant par pitié laissa un objet inutile prendre la poussière dans l'entrepôt."
+          },
+          {
+            "t": "Scruter calmement son regard et son récit pour distinguer la vraie détresse des profiteurs avant d'offrir le gîte",
+            "stat": "int",
+            "ok": "N'aider que les âmes sincères noua des liens durables avec un hôte revenu prospère pour rendre cette bonté.",
+            "ko": "Des questions trop méfiantes blessèrent la fierté du voyageur affamé, qui repartit le ventre vide."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo20",
+      "m": "scene",
+      "title": "Répondre avec sagesse aux questions posées par {a}",
+      "ladder": [
+        "un ancien du canton en tournée dans le village",
+        "un percepteur du marché relevant les taxes d'étal",
+        "un messager du bureau cantonal en mission",
+        "une patrouille de garnison traquant des fuyards",
+        "un sergent aguerri du bureau judiciaire",
+        "un greffier de relais contrôlant les laissez-passer",
+        "un officier du camp provincial en inspection",
+        "un lieutenant de la prévôté de gauche en filature",
+        "un commis d'inspecteur secret royal incognito",
+        "un huissier du Tribunal d'État muni d'un mandat"
+      ],
+      "scene": {
+        "setup": "Depuis le banc extérieur, {a} pose d'un œil vif des questions sur les inconnus suspects passés récemment. Parler à la légère attirerait des ennuis inutiles ou ferait fuir les clients innocents hors de la cour.",
+        "opts": [
+          {
+            "t": "Servir un bol frais d'alcool trouble et ne relater calmement que les faits avérés, sans supposition",
+            "stat": "spe",
+            "ok": "Des réponses nettes, sans rumeur ni dissimulation, valurent des remerciements officiels et un départ serein.",
+            "ko": "Ajouter de vagues ragots mal mémorisés attira un interrogatoire incessant."
+          },
+          {
+            "t": "Croiser avec soin le registre des hôtes et les nouvelles de la route pour fournir l'exact indice requis",
+            "stat": "int",
+            "ok": "Frappé par cette mémoire précise, l'officier fit de l'auberge un relais fiable et veilla sur elle.",
+            "ko": "Une tache d'encre sur le registre faillit lancer l'enquête sur une fausse piste."
+          },
+          {
+            "t": "Conduire d'abord le groupe sans bruit dans un salon retiré pour ne pas inquiéter les clients",
+            "stat": "tac",
+            "ok": "Cette discrétion acheva l'interrogatoire sans nuire à la gaieté de la salle.",
+            "ko": "Tant de mystère fit tendre le cou aux clients curieux, qui chuchotèrent de plus belle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo21",
+      "m": "scene",
+      "title": "Purifier {a} à la fumée de paille de riz",
+      "ladder": [
+        "une petite jarre ordinaire de l'étal de poterie",
+        "une jarre neuve vernissée à l'argile rouge",
+        "une jarre à glaçure sombre cuite au bois de pin",
+        "une cruche ronde à levain de deux boisseaux",
+        "une jarre de fermentation moyenne à glaçure de cendre",
+        "une cuve sur mesure à deux anses de Namwon",
+        "une grande jarre de terre venue de Yeoju par bateau",
+        "une jarre à paroi épaisse pour vieillir sous terre",
+        "une cuve en porcelaine blanche de four royal",
+        "une jarre maîtresse de brasserie de mille livres"
+      ],
+      "scene": {
+        "setup": "Pour accroître la capacité de brassage, on vient d'apporter {a} tout juste hors du four dans la cour. Il faut en chasser toute odeur d'argile crue et tout microbe par un enfumage complet à la paille de riz sèche, puis traquer les moindres fissures avant d'y verser le levain.",
+        "opts": [
+          {
+            "t": "Retourner la jarre au-dessus de paille de riz rougeoyante pour en enfumer l'intérieur avant de rincer à l'eau claire",
+            "stat": "cra",
+            "ok": "Toute odeur de terre disparut, offrant dès la première cuvée un goût pur et profond.",
+            "ko": "Des flammes trop vives incrustèrent le bord de suie noire, exigeant un récurage énergique."
+          },
+          {
+            "t": "Remplir le récipient d'eau toute la nuit et scruter la panse pouce par pouce pour repérer tout suintement",
+            "stat": "int",
+            "ok": "Repérer tôt une fuite minuscule permit d'échanger sans frais la pièce défectueuse chez le potier.",
+            "ko": "Oublier de vérifier le fond fit découvrir une fuite lente une fois le levain versé."
+          },
+          {
+            "t": "Unir deux paires de bras solides pour rouler la lourde panse sans heurt sur un socle de pierre ensoleillé",
+            "stat": "str",
+            "ok": "Séchée au soleil sans une rayure et bien calée sur la pierre, elle trôna fièrement au cellier.",
+            "ko": "Heurter le bord d'une pierre en la posant fit sauter un éclat d'émail sur le bas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo22",
+      "m": "scene",
+      "title": "Tester la maturité des grains avant d'acheter {a} pour brasser",
+      "ladder": [
+        "deux sacs d'orge nouvelle des coteaux",
+        "trois balles de millet gluant des monts",
+        "du sorgho rouge des berges sablonneuses",
+        "cinq balles de millet proso gluant des prés",
+        "dix balles de riz précoce du Sud",
+        "vingt balles de riz gluant des plaines fertiles",
+        "trente balles de riz d'Icheon digne du tribut",
+        "du riz blanc d'élite des vasières de Ganghwa",
+        "du riz blanc neige de Mangyeong du Honam",
+        "du grain nouveau royal d'élite du Sud"
+      ],
+      "scene": {
+        "setup": "À la saison des moissons, des marchands de grains poussent leurs charrettes dans la cour pour proposer en gros {a}. Acheter à la seule apparence des grains humides ou flétris gâche le goût de l'alcool, même avec le meilleur ferment.",
+        "opts": [
+          {
+            "t": "Enfoncer une sonde de bambou au cœur des sacs et croquer les grains sous les molaires pour tester leur sécheresse",
+            "stat": "int",
+            "ok": "Démasquer aussitôt le grain humide caché au milieu des sacs assura des grains pleins et séchés au soleil.",
+            "ko": "Juger seulement sur les poignées du dessus fit manquer la bale brisée mêlée au fond des sacs."
+          },
+          {
+            "t": "Payer comptant d'avance pour le lot entier afin d'obtenir un tarif bien inférieur au marché",
+            "stat": "biz",
+            "ok": "Les paysans empochèrent de belles sommes et nos coffres se remplirent à bon prix pour toute l'année.",
+            "ko": "Une offre trop mesquine fit perdre le meilleur lot au profit d'une brasserie rivale plus rapide."
+          },
+          {
+            "t": "Régaler les paysans d'alcool trouble et de soupe chaude au riz pour réserver la primeur de l'automne prochain",
+            "stat": "cha",
+            "ok": "Conquis par cet accueil chaleureux, les paysans promirent de livrer ici en premier leur plus belle récolte.",
+            "ko": "Les coupes coulèrent à flots, mais se fier à la parole donnée laissa la prochaine récolte sans écrit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo23",
+      "m": "scene",
+      "title": "Sortir braseros et châtaignes grillées pour {a}",
+      "ladder": [
+        "un marchand de sel bloqué devant les rapides glacés",
+        "un porteur à hotte arrêté au pied du col",
+        "une mère et sa fille de campagne bloquées par la neige",
+        "des marchands isolés après la clôture du marché",
+        "des muletiers du Nord déchargés de leurs bêtes",
+        "des lettrés du Yeongnam en route vers une académie",
+        "des courriers provinciaux porteurs de dépêches d'hiver",
+        "des notables locaux bloqués vers la capitale",
+        "des gardes du Palais royal escortant un convoi",
+        "des interprètes officiels suivant la mission d'hiver"
+      ],
+      "scene": {
+        "setup": "La neige tombée jusqu'à la taille ferme le col de montagne, forçant {a} à rester à l'abri dans l'inquiétude. Changer ce froid morose en chaleur réconfortante transforme la tempête en un lien durable.",
+        "opts": [
+          {
+            "t": "Griller châtaignes dodues et patates douces sur la braise tout en contant des récits au coin du feu",
+            "stat": "cha",
+            "ok": "Le doux parfum des châtaignes et les rires chassèrent l'angoisse, fidélisant ces hôtes bloqués.",
+            "ko": "Une châtaigne non entaillée éclata sur les braises, réveillant en sursaut un voyageur assoupi."
+          },
+          {
+            "t": "Compter avec soin les réserves de grain pour rationner bouillie et soupe chaude jusqu'à l'ouverture du col",
+            "stat": "tac",
+            "ok": "Malgré la neige incessante, nul ne manqua de repas chaud, valant de vifs éloges sur la gestion.",
+            "ko": "Servir trop d'accompagnements le premier soir ne laissa ensuite que kimchi et feuilles séchées."
+          },
+          {
+            "t": "Rejoindre les jeunes du village avec des pelles en bois pour ouvrir avant tous un passage jusqu'au col",
+            "stat": "str",
+            "ok": "Dégager le sentier en premier valut de profonds saluts reconnaissants des voyageurs pressés.",
+            "ko": "Une lourde glissade sur la glace cachée en pelletant valut un cataplasme d'herbes sur la hanche."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo24",
+      "m": "scene",
+      "title": "Coordonner les tâches de grand rush avec {a}",
+      "ladder": [
+        "le jeune porteur d'eau logé sur place",
+        "la cuisinière veillant sur l'âtre",
+        "le vif garçon servant le vin",
+        "la vieille cuisinière servant la soupe",
+        "le vieux palefrenier gardant l'écurie",
+        "le jeune commis comptant au boulier",
+        "l'aide-brasseuse préparant le levain",
+        "la gouvernante veillant sur l'annexe",
+        "l'intendant du cellier gérant les cuves",
+        "la maîtresse d'auberge menant vingt aides"
+      ],
+      "scene": {
+        "setup": "Lors de la plus grande foire de l'année, la foule s'amasse dès l'aube et {a} ne peut tout suivre sans aide. Des postes clairs et des trajets ordonnés gardent la vaisselle intacte et les tables actives.",
+        "opts": [
+          {
+            "t": "Séparer nettement le dressage, le débarrassage et l'encaissement pour éviter toute collision",
+            "stat": "tac",
+            "ok": "Un travail d'équipe réglé fit tourner les tables vite, signant des recettes record sans perdre aucun client.",
+            "ko": "Des consignes confuses firent asseoir des arrivants devant un plateau non débarrassé."
+          },
+          {
+            "t": "Distribuer une boisson fraîche de céréales grillées et de vifs encouragements en plein coup de feu",
+            "stat": "cha",
+            "ok": "Ragaillardis, les aides s'affairèrent comme chez eux dans les rires jusqu'au crépuscule.",
+            "ko": "Ne miser que sur les louanges laissa passer une erreur de commande sur un plateau."
+          },
+          {
+            "t": "Partager équitablement des primes selon la belle recette du jour une fois les volets clos",
+            "stat": "biz",
+            "ok": "De généreuses récompenses soudèrent l'équipe, qui prépara d'elle-même la foire suivante.",
+            "ko": "Un léger écart dans les primes fit bouder un aide avant que tout s'apaise en privé."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bo25",
+      "m": "scene",
+      "title": "Livrer des cuves entières d'alcool secret maison à {a}",
+      "ladder": [
+        "une fête paysanne de fin de sarclage",
+        "un grand banquet de noces d'une maison voisine",
+        "un banquet d'investiture de chef colporteur",
+        "un banquet printanier de poésie d'école locale",
+        "un festin d'accueil du nouveau magistrat",
+        "un grand festin de longévité pour un centenaire",
+        "une fête de retour d'un lauréat des examens d'État",
+        "un banquet d'éloges du gouverneur en tournée",
+        "un banquet du Conseil des Anciens de la capitale",
+        "une réception du ministère des Rites pour envoyés étrangers"
+      ],
+      "scene": {
+        "setup": "En quête d'un alcool suprême pour {a}, les hôtes confient à notre brasserie une prestigieuse commande en gros. Préserver chaque nuance d'arôme et de limpidité, du charroi jusqu'au débouchage au banquet, forgera une renommée sans égale.",
+        "opts": [
+          {
+            "t": "Sceller les jarres au papier huilé et à l'argile tout en garnissant le char de coussins de paille",
+            "stat": "cra",
+            "ok": "Briser le sceau d'argile dans la salle libéra un riche arôme qui arracha des murmures admiratifs.",
+            "ko": "Les ornières du col troublèrent la lie du fond, obligeant à laisser reposer avant de servir."
+          },
+          {
+            "t": "Présenter avec éloquence les accords de mets et l'histoire du brassage pour sublimer chaque coupe",
+            "stat": "spe",
+            "ok": "Séduits par ces propos raffinés, les nobles hôtes demandèrent le nom de la brasserie et des livraisons régulières.",
+            "ko": "Un discours un peu long au banquet officiel fit patienter l'hôte d'honneur, coupe en main."
+          },
+          {
+            "t": "Associer vin clair pour les tables d'honneur et alcool trouble pour la suite dans un contrat équilibré",
+            "stat": "biz",
+            "ok": "Seigneurs et suivants burent à satiété avec joie, offrant à la maison beau profit et renommée nationale.",
+            "ko": "Sous-estimer le nombre de convives obligea à rouler en hâte des fûts de réserve en plein banquet."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "job": "fighter",
+  "name": "Kraftkämpfer",
+  "chapters": [
+    "Dorfbursche am Hebestein",
+    "Marktplatz-Gürtelringer",
+    "Kraftmensch vom Hafen",
+    "Anführer des Kreis-Ringplatzes",
+    "Vorhutrecke der Handelsgilde",
+    "Meister der Grubenarena",
+    "Hauptstadtsieger zum Sommerfest",
+    "Sturmrecke der Grenzmark",
+    "Vorhutkrieger des Heerlagers",
+    "Unbesiegter Großrecke der acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "fg01",
+      "m": "scene",
+      "title": "Am Ringergurt um den Preisstier kämpfen: {a}",
+      "ladder": [
+        "Dreschplatz hinter dem Unterdorf",
+        "Zelkovenschatten zum Stadtfest",
+        "Flussufer zum Sommerfest in Gangneung",
+        "Nakdong-Ufer zum Erntefest in Andong",
+        "Frühsommertreffen am Nam-Fluss in Jinju",
+        "Sandplatz am Taedong-Fluss in Pjöngjang",
+        "Großer Erntefestring auf der Ebene Salgoji",
+        "Erntedankfest vor dem Stadttor Paldalmun",
+        "Gemeinsames Auswahlturnier der Südprovinzen",
+        "Königlicher Großring der fünf Heerlager"
+      ],
+      "scene": {
+        "setup": "{a} — Unter dröhnenden Gongs dicht gedrängter Massen werden rote und blaue Stoffgurte fest um Hüfte und Schenkel geschnürt. Während am Rand ein mächtiger Preisstier brüllt, knien beide Gegner Schulter an Schulter im Sand.",
+        "opts": [
+          {
+            "t": "Sofort beim Pfiff den Gegner mit roher Urkraft über den Bauch wuchten und niederwerfen",
+            "stat": "str",
+            "ok": "Der hünenhafte Gegner dreht sich halb in der Luft und schlägt in einer Staubwolke mit dem Rücken auf.",
+            "ko": "Voreiliges Heben aus bloßer Kraft lässt ein eingehaktes Bein bremsen und kippt den Stand nach hinten."
+          },
+          {
+            "t": "Zug am Beingurt antäuschen und die Hüfte genau gegen die Stützrichtung des Gegners eindrehen",
+            "stat": "tac",
+            "ok": "Die eigene Gegenwehr wird umgekehrt, sodass der schwere Gegner haltlos in den Sand rollt.",
+            "ko": "Die flache Finte greift nicht, und das Gegenüber zieht zuerst den Hüftgurt eng an sich."
+          },
+          {
+            "t": "Mit donnerndem Gebrüll und mächtiger Gestalt den Jubel der Menge wecken und den Gegner einschüchtern",
+            "stat": "cha",
+            "ok": "Ohrenbetäubende Anfeuerung lässt die Schultern des Gegners zucken und drängt ihn sofort zurück.",
+            "ko": "Eigene Erregung im Jubel macht den Atem hastig und zehrt schon zu Beginn kräftig an der Ausdauer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg02",
+      "m": "scene",
+      "title": "Schweren Prüfstein vor dem Dorfplatz stemmen: {a}",
+      "ladder": [
+        "Runder Findling vom Bachufer",
+        "Flacher Prüfstein für Jungmänner",
+        "Hundert-Pfund-Stein zur Lohnbemessung",
+        "Großer Mühlstein für drei Männer",
+        "Moosbewachsener Reckenfels am Dorfeingang",
+        "Als Schiffsanker dienender Granitblock am Kai",
+        "Eisenerzbrocken vor dem Stollenmund",
+        "Langer Stützquader für das Stadttor",
+        "Dreihundert-Pfund-Fels für die Kraftprüfung",
+        "Sagenumwobener Tausend-Pfund-Feldherrenfels"
+      ],
+      "scene": {
+        "setup": "{a} — Halb in der Erde versunken ruht der gewaltige Brocken inmitten eines Rings kräftiger Männer. Kiefernharzpulver und trockene Erde reiben über beide Handflächen, ehe die Arme tief unter den Sockel greifen.",
+        "opts": [
+          {
+            "t": "Schenkel- und Rückenmuskeln schlagartig zünden und die Last über die Knie bis vor die Brust ziehen",
+            "stat": "str",
+            "ok": "Auf geschwollenen Adern beider Arme steigt das Riesengewicht empor und entfesselt lauten Jubel.",
+            "ko": "Bis auf Kniehöhe reicht die Kraft, doch das Kreuz streckt sich nicht und der Brocken fällt dumpf herab."
+          },
+          {
+            "t": "Mit den Fingerspitzen zuerst Kerben an der Unterseite ertasten, um rutschfesten Griffwinkel zu sichern",
+            "stat": "cra",
+            "ok": "Der optimale Griffpunkt sitzt sofort und hebt die Last ohne Kraftverlust bis auf die Schulter.",
+            "ko": "Scharfe Kanten schürfen die Handflächen auf, bis der Griff aufgeht und der Fels neben den Fuß rollt."
+          },
+          {
+            "t": "Eingeatmete Luft tief im Unterbauch stauen und im Dreiertakt Schwung vom Boden aufnehmen",
+            "stat": "int",
+            "ok": "Der fein genutzte Rückfederschwung beim Abheben richtet das Kreuz erstaunlich mühelos auf.",
+            "ko": "Ein verfehlter Schwungtakt lässt am schwersten Punkt den Atem entweichen und raubt die Kraft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg03",
+      "m": "scene",
+      "title": "Mit schwerer Last auf den Schultern steil bergauf steigen: {a}",
+      "ladder": [
+        "Bündel aus nassem Eichenbrennholz",
+        "Zwei Tragkörbe voll schwerem Lehm",
+        "Dicker frisch geschlagener Kiefernstamm",
+        "Zwei Strohsäcke voll grobem Meersalz",
+        "Wassergefüllter großer Eichenzuber",
+        "Tragegestell voll Roheisen aus der Schmiede",
+        "Vierkantquader für den Festungsbau",
+        "Armdicker Säulenstamm aus Zelkovenholz",
+        "Bronzenes Geschützrohr für die Stellung",
+        "Riesiger Hauptfirstbalken für den Neubau"
+      ],
+      "scene": {
+        "setup": "{a} — Unter der rückenbeugenden Bürde auf beiden Schultern beginnt der Aufstieg zum steilen Passkamm. Der Atem brennt im Hals und die Waden glühen, doch nur pausenloser Marsch zum Gipfel schmiedet echte Reckenbeine.",
+        "opts": [
+          {
+            "t": "Mit den Zehen fest in den Erdboden krallen und stiergleich schweigend bis zum Gipfel durchziehen",
+            "stat": "str",
+            "ok": "Dicke Schweißtropfen strömen herab, doch ohne jede Rast stehen beide Füße stolz auf dem Kamm.",
+            "ko": "An einer Felsstufe auf halber Höhe geben die Beine nach und zwingen schwer atmend auf die Knie."
+          },
+          {
+            "t": "Steile Hänge im Zickzack nehmen und Schrittlänge sowie Ein- und Ausatmen streng gleichmäßig halten",
+            "stat": "tac",
+            "ok": "Klug eingeteilte Kraft lässt bis zum Schluss Reserven in den Beinen und trägt sicher nach oben.",
+            "ko": "Weite Kehren verlängern den Weg beträchtlich und verdoppeln den drückenden Schmerz auf den Schultern."
+          },
+          {
+            "t": "Dicke Strohpolster und Stoffgurte unterlegen, damit sich der Druck gleichmäßig über den Rücken verteilt",
+            "stat": "cra",
+            "ok": "Einseitiges Ziehen verschwindet, und das geschonte Kreuz trägt die Last ruhig bis ans Ziel.",
+            "ko": "Unterwegs lockert sich ein Knoten, sodass die Fracht abrutscht und am Felsen neu verzurrt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg04",
+      "m": "scene",
+      "title": "Im rauen Freikampfring eine Siegesserie erkämpfen: {a}",
+      "ladder": [
+        "Freifläche der Schauerleute von Mapo",
+        "Uferplatz der Schiffer von Jemulpo",
+        "Lagerfeuerring der Flößer von Yeongwol",
+        "Zeltplatz an der Goldmine von Suan",
+        "Herbergshof von Ganggyeong",
+        "Reckengrube am Silberbergwerk von Dancheon",
+        "Kampfring vor dem Hafentor von Busanpo",
+        "Raufplatz an der Pferdestation von Uiju",
+        "Grenzarena der sechs Nordgarnisonen",
+        "Großarena der Acht-Provinzen-Recken"
+      ],
+      "scene": {
+        "setup": "{a} — Zwischen Fackelschein und Gebrüll sind die ersten Herausforderer besiegt, und der nächste Gegner tritt vor. Berühmte Kraftprotze springen nacheinander in den Ring, um Ausdauer und Mut bis zum Äußersten zu prüfen.",
+        "opts": [
+          {
+            "t": "Gar nicht erst auf Zermürbung setzen, sondern mit Rumpfstoß und Hüftwurf sofort entscheiden",
+            "stat": "str",
+            "ok": "Überwältigende Urkraft wirft einen Gegner nach dem anderen nieder, bis niemand mehr vortritt.",
+            "ko": "Ständige Frontalstöße lassen Schultern und Rippen pochen, sodass im Schlusskampf die Luft knapp wird."
+          },
+          {
+            "t": "Zwischen den Gängen tief durchatmen und je nach Körperbau des Gegners zwischen Griff und Stoß wechseln",
+            "stat": "tac",
+            "ok": "Riesen werden gefegt und Flinke in Ecken gedrängt, was sparsam Sieg um Sieg einbringt.",
+            "ko": "Übertriebenes Kräfteschonen drängt in die Defensive und führt zu zähem Gerangel im Staub."
+          },
+          {
+            "t": "Mit dem gastgebenden Herbergswirt vorab Wettanteil und Serienprämie verbindlich aushandeln",
+            "stat": "biz",
+            "ok": "Zum Ruhm der Siegesserie gesellen sich praller Münzbeutel und Ortswaren bis auf den letzten Heller.",
+            "ko": "Bloßes Vertrauen aufs mündliche Wort kostet die Hälfte des Preisgelds durch dreiste Platzgebühren."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg05",
+      "m": "scene",
+      "title": "An der Spitze des Frachtzugs Räuberbanden trotzen: {a}",
+      "ladder": [
+        "Nebelverhangene Kehre am Bakdaljae-Pass",
+        "Dicht bewaldeter Hang des Charyeong-Rückens",
+        "Felsige Schlucht am Gebirgspass Saejae",
+        "Berüchtigter Saumpfad über den Chupungnyeong",
+        "Steiler Klippenweg am Pass Daegwallyeong",
+        "Von Raubtieren durchstreifter Kamm des Jungnyeong",
+        "Auf Silbertransporte lauernde Cheollyeong-Klamm",
+        "Von Reiterbanden belauerter Bergpfad am Fluss",
+        "Rauer Nordgrat über den Macheollyeong",
+        "Grenzgesandten-Engpass am Cheongseongnyeong"
+      ],
+      "scene": {
+        "setup": "{a} — Ganz vorn vor schwer beladenen Frachtwagen geht es durch die enge Wegstelle. Aus dem Dickicht beider Seiten gellen verdächtige Pfiffe, ehe Bergräuber mit Keulen und Äxten die Straße versperren.",
+        "opts": [
+          {
+            "t": "Einen dicken Baumstamm am Wegrand packen, herumschwingen und zuerst den Anführer fortschleudern",
+            "stat": "str",
+            "ok": "Als ein hüftdicker Stamm die Luft zerteilt, stieben die entsetzten Räuber samt Waffen auseinander.",
+            "ko": "Der unhandliche Stamm öffnet nach weitem Schwung eine Lücke, sodass ein geworfener Stein den Arm trifft."
+          },
+          {
+            "t": "Mit donnerndem Kampfschrei die ganze Schlucht erschüttern und den Räubern das Blut gefrieren lassen",
+            "stat": "spe",
+            "ok": "Bergerschütternde Wucht und grimmige Erscheinung treiben die Handlanger rückwärts in die Büsche.",
+            "ko": "Brüllen allein vertreibt ausgehungerte Räuber nicht, sodass Fäuste den Durchgang freikämpfen müssen."
+          },
+          {
+            "t": "Die Träger hinter Felsen schicken und mitten in der Engstelle stehen, um Gegner einzeln zu empfangen",
+            "stat": "tac",
+            "ok": "Ihrer Überzahl beraubt und nacheinander geworfen, fliehen die Räuber mit blauen Flecken bergauf.",
+            "ko": "Ein vom oberen Hang herabrollender Stamm wird spät bemerkt und bringt die Vorhut kurz ins Wanken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg06",
+      "m": "scene",
+      "title": "Im tiefen Reiterstand gewaltigem Ansturm standhalten: {a}",
+      "ladder": [
+        "Von Wolkenbruch gepeitschte flache Furt",
+        "Brusttiefe reißende Flussstromschnelle",
+        "Von steigender Flut umtobter Küstenfels",
+        "Eiskalter Wasserfallstrahl in der Bergschlucht",
+        "Von zwei Männern geschobener Holzbalken",
+        "Sandsturmumwirbelte Düne an der Küste",
+        "Durch Schneeschmelze angeschwollener Wildbach",
+        "Nach vier Seiten ziehendes Seilgespann",
+        "Von Sturmflut getroffene Molenspitze",
+        "Senkrechte Wassersäule des Neun-Drachen-Falls"
+      ],
+      "scene": {
+        "setup": "{a} — Mitten in der alles mitreißenden Gewalt stehen die Füße schulterbreit im tiefen Reiterstand. Keine Sohle darf weichen, um felsenharte Nehmerkraft und eiserne Hüftstärke aufzubauen.",
+        "opts": [
+          {
+            "t": "Alle zehn Zehen fest in den Grund krallen, die Zähne zusammenbeißen und frontal dagegenhalten",
+            "stat": "str",
+            "ok": "Dem gewaltigen Druck mit jedem Muskel trotzend, wurzeln die Beine fest wie ein uralter Baum.",
+            "ko": "Zitternde Waden geben schließlich nach, bis ein Fuß wegrutscht und der Stand im Schwall endet."
+          },
+          {
+            "t": "Im Moment des stärksten Anpralls scharf ausatmen und die Knie leicht senken, um Druck abzuleiten",
+            "stat": "tac",
+            "ok": "Statt starr gegenzudrücken, sinkt das Gewicht nach unten und trotzt der Wucht mit halber Kraft.",
+            "ko": "Zu tief gebeugte Knie verlagern den Schwerpunkt nach hinten und enden unsanft auf dem Gesäß."
+          },
+          {
+            "t": "Takt und Stärke der Stöße genau abzählen und die Schulter schräg stellen, um Widerstand zu mindern",
+            "stat": "int",
+            "ok": "Verkleinerte Trefferfläche und ruhiger Atem sichern bis in die Dämmerung reglosen Stand.",
+            "ko": "Seitliches Eindrehen fängt eine unerwartete Querströmung ein und bringt die Hüfte ins Taumeln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg07",
+      "m": "scene",
+      "title": "Dichten Einkesselungsring mit vollem Körpereinsatz sprengen: {a}",
+      "ladder": [
+        "Gassensperre fremder Viertelschläger",
+        "Marktzoll erpressende Budengauner",
+        "Wegen Fährgeld streitende Hafenraufbolde",
+        "Einen Bergpfad bewachende Räuberhandlanger",
+        "Schlechte Verlierer nach einem Ringkampf",
+        "Bewaffnete Posten vor einem Schmugglerlager",
+        "Hünenhafte Leibwächter eines Räuberhauptmanns",
+        "Plündernde Reiterbande im Grenzdorf",
+        "Schildtrupp in geschlossener Übungsformation",
+        "Kette aus zehn Recken im Gruppenwettkampf"
+      ],
+      "scene": {
+        "setup": "{a} — Von allen vier Seiten lückenlos umstellt, zieht sich der Ring immer enger zusammen und schnürt die Luft ab. Da Stillstand Erschöpfung bedeutet, muss ein stiergleicher Ansturm das schwächste Glied zerschmettern.",
+        "opts": [
+          {
+            "t": "Kopf und Flanken mit beiden Armen decken und per Schulterramme zwei Vordermänner umwerfen",
+            "stat": "str",
+            "ok": "Mit krachendem Aufprall bricht die Front auf, und der eingeschüchterte Rest wagt keine Verfolgung.",
+            "ko": "Vorn gelingt der Durchbruch, doch ein am Bein klammernder Angreifer zerreißt noch den Gewandsaum."
+          },
+          {
+            "t": "Den vordersten Mann hochheben und quer in die Nebenreihe schleudern, um die Linie umzukegeln",
+            "stat": "tac",
+            "ok": "Drei bis vier Mann stürzen wie Brennholz übereinander und öffnen eine breite freie Gasse.",
+            "ko": "Der Gepackte klammert sich verzweifelt am Gürtel fest und verzieht den Wurfwinkel zur Seite."
+          },
+          {
+            "t": "Geradewegs auf den Anführer zeigen und donnernd verlangen, dass er allein Mann gegen Mann vortritt",
+            "stat": "spe",
+            "ok": "In seiner Ehre gepackt winkt der Anführer die Meute zurück und verliert rasch im Zweikampf.",
+            "ko": "Ehrloses Gesindel schert sich um keine Herausforderung und stürzt sich noch vor Rufende gemeinsam vor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg08",
+      "m": "scene",
+      "title": "Tief im Schlamm versunkenes Gefährt mit der Schulter befreien: {a}",
+      "ladder": [
+        "Mit Mist beladener Einradkarren",
+        "Hoch mit Brennholz gestapelter Ochsenkarren",
+        "Hausiererwagen mit zehn Säcken Reis",
+        "Mit Dachziegeln beladener Amtswagen",
+        "Handelsfuhrwerk mit sechs schweren Salzkrügen",
+        "Zweispänniger Karren mit Gusseisenkessel",
+        "Schwerer Transportwagen für eine Tempelglocke",
+        "Achträdriger Schwerkarren mit Tributsteinwerk",
+        "Rüstwagen voll Geschützen und Eisenkugeln",
+        "Riesenfuhrwerk für einen Palast-Grundstein"
+      ],
+      "scene": {
+        "setup": "{a} — Im regendurchweichten Lehmloch stecken die Räder bis zur Achse fest und rühren sich keinen Fingerbreit. Selbst Hebelstangen der Arbeiter versagen, sodass alle hoffnungsvoll auf den breiten Rücken des Recken blicken.",
+        "opts": [
+          {
+            "t": "Die Schulter tief unter die Hinterachse schieben und mit lautem Brüllen das ganze Gefährt herausheben",
+            "stat": "str",
+            "ok": "Schmatzend reißt der zähe Schlamm auf, und der schwere Wagen hebt sich auf festen Boden.",
+            "ko": "Glitschiger Lehm lässt die Füße wegrutschen und bespritzt Brust und Kinn mit Schlammwasser."
+          },
+          {
+            "t": "Zuerst flache Steine und Bretter keilförmig unter die Räder treiben und alle im Takt schieben lassen",
+            "stat": "int",
+            "ok": "Frische Bodenhaftung und vereinte Schubkraft lassen das Gefährt erstaunlich leicht freikommen.",
+            "ko": "Ein untergelegtes Brett bricht unter der Last entzwei, sodass neue Steine herangeschafft werden müssen."
+          },
+          {
+            "t": "Mit kräftiger Stimme vorn an den Zugseilen ein Arbeitslied anstimmen und müde Helfer mitreißen",
+            "stat": "spe",
+            "ok": "Der mitreißende Ruf vereint jeden Atemzug zu einem Ruck und macht die Straße sofort frei.",
+            "ko": "Der Ruf schallt gewaltig, doch die hintere Reihe verpasst den Takt und zersplittert die Kraft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg09",
+      "m": "scene",
+      "title": "Standfesten Hünen mit entscheidendem Meisterwurf fällen: {a}",
+      "ladder": [
+        "Überraschender Kniestoß von vorn",
+        "Tief eingehakter Innenbeinwurf",
+        "Weit fegender Außenbeinhaken",
+        "Hüftziehender Bauchschwung",
+        "Hoch aushebender Hebe-Bauchwurf",
+        "Gedrehter Niederreißgriff",
+        "Über die Schulter gezogener Nackenwickel",
+        "Knöchelschöpfender Sichelhaken",
+        "Drehender Gegenwurf in der Luft",
+        "Beidfüßig aushebender Großmeister-Bauchwurf"
+      ],
+      "scene": {
+        "setup": "{a} — Breitbeinig wie ein Felsmassiv trotzt der riesige Gegner jedem gewöhnlichen Schieben. Mit diesem entscheidenden Spezialwurf muss der Koloss in einem einzigen Schwung vom Boden gehoben werden.",
+        "opts": [
+          {
+            "t": "Tief unter die Gürtellinie tauchen und mit explosiver Kraft aus Kreuz und Rücken nach hinten ausheben",
+            "stat": "str",
+            "ok": "Der haushohe Leib schwebt frei durch die Luft und schlägt bodenerschütternd zum klaren Sieg auf.",
+            "ko": "Das Gegenüber senkt sein ganzes Gewicht bleischwer ab und belastet das Kreuz ohne Abheben."
+          },
+          {
+            "t": "Zweimal links und rechts rütteln, das Gewicht auf einen Fuß zwingen und blitzschnell ansetzen",
+            "stat": "tac",
+            "ok": "Auf einem Bein erwischt, kann der Hüne seine Masse nicht mehr halten und stürzt krachend.",
+            "ko": "Beim Rütteln ahnt der Gegner den Plan, weicht rückwärts aus und lockert nur den Gurtgriff."
+          },
+          {
+            "t": "Handgelenk und Gurtgriff scharf eindrehen, damit der Gegner sein Kreuz nicht mehr aufrichten kann",
+            "stat": "cra",
+            "ok": "Jeder Gegenkraft beraubt folgt der schwere Körper mühelos in einen bilderbuchreifen Wurf.",
+            "ko": "Schweißnasses Leinen rutscht um Fingerbreite durch die Faust und bremst die letzte Drehung."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg10",
+      "m": "scene",
+      "title": "Ausgebrochenes Tier mit bloßen Händen aufhalten: {a}",
+      "ladder": [
+        "Losgerissenes junges Stierkalb",
+        "Vom Joch befreiter wütender Ackerochse",
+        "Aus dem Stall ausgebrochenes wildes Packmaultier",
+        "Von der Leine gerissener großer Preisochse",
+        "Aufgeschreckter schwarzer Hafenstier",
+        "Massiger Zugwasserbüffel vor dem Karren",
+        "Aus der Koppel ausgebrochenes wildes Ross",
+        "Zäune einrennender Leitstier",
+        "Wildes Nordpferd frisch vom Grenzmarkt",
+        "Aus der Schlinge gerissener riesiger Bergkeiler"
+      ],
+      "scene": {
+        "setup": "{a} — Durch plötzlichen Lärm aufgeschreckt, rast das Tier mit rollenden Augen mitten auf die belebte Straße zu. Während Passanten schreiend auseinanderstieben, müssen bloße Hände den Lauf stoppen und Unheil abwenden.",
+        "opts": [
+          {
+            "t": "Seitlich nebenher sprinten, Nacken und Hornansatz mit beiden Händen packen und die Fersen eingraben",
+            "stat": "str",
+            "ok": "Zwei tiefe Furchen ziehend zwingt rohe Kraft den Kopf herum und bringt den Ansturm zum Stehen.",
+            "ko": "Die ungestüme Wucht wirft einmal kopfüber in den Staub, ehe das schleifende Seil gepackt wird."
+          },
+          {
+            "t": "Die Front meiden, das Tier gegen eine Sackgassenmauer lenken und beim Abbremsen niederdrücken",
+            "stat": "tac",
+            "ok": "Vor der Mauer stutzend lässt sich das Tier besteigen und mühelos wieder an Nasenring und Seil legen.",
+            "ko": "Ein im Weg stehender Verkaufsstand muss erst beiseitegeräumt werden und verzögert die Jagd."
+          },
+          {
+            "t": "Den schnaubenden Nacken mit breiter Hand klopfen und mit tiefer, ruhiger Stimme besänftigen",
+            "stat": "cha",
+            "ok": "Unter festem, ruhigem Griff weicht die Wut aus dem Blick, bis das Tier friedlich schnaubend anhält.",
+            "ko": "Blinde Panik überhört jedes Zureden, und hochsteigende Vorderläufe erzwingen rasches Zurückweichen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg11",
+      "m": "scene",
+      "title": "An vorderster Spitze das Hauptseil beim Tauziehen halten: {a}",
+      "ladder": [
+        "Dorfduell diesseits und jenseits des Reisfelddamms",
+        "Neujahrs-Tauziehen über den Dorfgraben",
+        "Hundert-Mann-Wettkampf zwischen Ost- und Westviertel",
+        "Uferwettstreit zwischen Fährleuten und Bauern",
+        "Großes Frühlings-Erntetauziehen von Gijisi",
+        "Doppelstrang-Tauziehen der Kreisstadt Yeongsan",
+        "Gemeinsames Festtreffen der Kampfwagen-Bünde",
+        "Recken-Tauziehen der drei Südprovinzen",
+        "Truppenwettkampf zur Stärkung der fünf Heerlager",
+        "Zehntausend-Mann-Tauziehen der Provinzen"
+      ],
+      "scene": {
+        "setup": "{a} — Baumstammdick geflochten ächzt das gespannte Reisstrohseil, während der vorderste Ankerplatz besetzt wird. Wird der Spitzenrecke auch nur einen Schritt gezogen, bricht der Schwung hunderter Hinterleute ein.",
+        "opts": [
+          {
+            "t": "Ein dickes Nebenseil um die Hüfte schlingen, weit zurücklehnen und die Fersen tief in den Boden graben",
+            "stat": "str",
+            "ok": "Felsenfestes Halten und halbe Schrittgewinne entfachen die ganze Reihe zu einem siegreichen Zug.",
+            "ko": "Aufgeriebene Handflächen halten tapfer dagegen, doch ein kurzes Nachlassen hinten kostet einen halben Schritt."
+          },
+          {
+            "t": "Im Takt der Trommel donnernde Zugrufe brüllen, um die Kraft hunderter Arme auf einen Schlag zu bündeln",
+            "stat": "spe",
+            "ok": "Erderschütternde Rufe vereinen alle zu einem Ruck, der die Gegenseite reihenweise herüberzieht.",
+            "ko": "Schrillende Gongs übertönen die Stimme, sodass der Takt das hintere Seilende nicht erreicht."
+          },
+          {
+            "t": "Abwarten, bis die Gegenseite nach vollem Krafteinsatz Luft holt, und dreimal kurz hintereinander reißen",
+            "stat": "tac",
+            "ok": "Drei scharfe Rucke in die Atempause werfen die überraschten Gegner reihenweise auf das Gesäß.",
+            "ko": "Geduldiges Abwarten lässt die Gegenseite zuerst einen überraschenden Ruck ansetzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg12",
+      "m": "scene",
+      "title": "Nach schwerem Kampf bei kräftiger Kost neue Energie tanken: {a}",
+      "ladder": [
+        "Gerstenreis mit Bohnenpastensuppe und Rettichkraut",
+        "Kesselreis mit Rinderbrühe in der Schenke",
+        "Weich gekochter Schweinerückeneintopf mit Kohlblättern",
+        "Rinderkopffleisch mit dicker Markknochenbrühe",
+        "Kräftiger Schiffertopf mit ganzem Kraken",
+        "Großer Krug weißer Rinderknie- und Klauenbrühe",
+        "Drei Landhühner geschmort mit Tragantwurzel",
+        "Von Kaufleuten gestiftetes Spanferkel vom Holzkohlegrill",
+        "Festlicher Rinderrippentopf samt Ginseng-Honig",
+        "Vom Hof verliehenes feines Rindertatar mit Hirschhornsud"
+      ],
+      "scene": {
+        "setup": "{a} — Nach kräftezehrendem Ringen dampft auf dem Tisch ein reich gedecktes Mahl. Für den Leib eines Recken ist kräftige Stärkung erschöpfter Muskeln ebenso wichtig wie Geschick im Sand.",
+        "opts": [
+          {
+            "t": "Jede Schüssel bis auf den Boden leeren und müde Muskeln mit heißer Lebenskraft füllen",
+            "stat": "str",
+            "ok": "Kräftige Kost strömt durch den Leib, löst schwere Schultern und weckt sofort Lust auf die nächste Runde.",
+            "ko": "Allzu hastiges Schlingen drückt schwer im Magen, sodass der volle Bauch geklopft werden muss."
+          },
+          {
+            "t": "Verschwitzte Kameraden und besiegte Gegner gleichermaßen an den Tisch rufen und großzügig teilen",
+            "stat": "cha",
+            "ok": "Warmherzige Freigebigkeit macht den gestrigen Rivalen zum treuen Wahlbruder beim gemeinsamen Becher.",
+            "ko": "Unerwartet viele Mitesser drängen sich um die Tafel, sodass die eigene Portion merklich schrumpft."
+          },
+          {
+            "t": "Mit Metzger und Wirtin feste Abnahme vereinbaren, um fürs Training günstig kräftige Fleischbrühe zu sichern",
+            "stat": "biz",
+            "ok": "Holzhacken und guter Ruf drücken den Kostpreis und sichern zu jeder Mahlzeit volle Schüsseln.",
+            "ko": "Aufgeschobene Anschreiberechnungen bringen Schelte der Wirtin ein und leeren den Münzbeutel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg13",
+      "m": "scene",
+      "title": "Einstürzendes Bauwerk abstützen und Fluchtweg offenhalten: {a}",
+      "ladder": [
+        "Vom Sturm geneigter Eckpfeiler des Kuhstalls",
+        "In einer Bö gebrochene Hauptstange des Sonnendachs",
+        "Angerissener Tragbalken im alten Schuppen",
+        "Vom Hang abrutschende hölzerne Erdstützwand",
+        "Nachgebender Stützstempel am Stolleneingang",
+        "Vom Hochwasser verzogene Planke des Fährstegs",
+        "Kippender Türpfosten einer brennenden Herberge",
+        "Abrutschendes Steingerüst an der Baustelle",
+        "Verbogenes Eisentor an der Festungsschleuse",
+        "Sinkender riesiger Querbalken beim Hallenumbau"
+      ],
+      "scene": {
+        "setup": "{a} — Mit berstendem Krachen senkt sich das schwere Gefüge direkt über eingeschlossenen Menschen herab. Jemand muss sich mit bloßem Leib darunterstemmen und die Last halten, bis alle ins Freie gelangt sind.",
+        "opts": [
+          {
+            "t": "Mit beiden Schultern und dem Rücken frontal dagegenhalten und aus voller Schenkelkraft den Spalt stützen",
+            "stat": "str",
+            "ok": "Mit eisern zusammengebissenen Zähnen hält der Rücken stand, bis jeder Eingeschlossene unverletzt entkommt.",
+            "ko": "Alle werden gerettet, doch beim letzten Wegrollen zur Seite schürft die Schulter schmerzhaft auf."
+          },
+          {
+            "t": "Rasch den günstigsten Hebelpunkt erkennen und einen dicken Vierkantbalken daneben als Stütze verkeilen",
+            "stat": "int",
+            "ok": "Die klug gesetzte Notstütze sichert im Alleingang einen stabilen Durchgang nach draußen.",
+            "ko": "Das untergekeilte Holz rutscht schräg weg, sodass wieder die bloße Schulter alles abfangen muss."
+          },
+          {
+            "t": "Vor Schreck erstarrten Menschen mit ruhiger, lauter Stimme geordnet die Fluchtrichtung weisen",
+            "stat": "spe",
+            "ok": "Kopflose Menge folgt dem klaren Ruf ohne Gedränge ins Freie und beendet die Rettung im Nu.",
+            "ko": "Die erdrückende Last presst die Luft ab, sodass heisere Stimme durch Handzeichen ergänzt werden muss."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg14",
+      "m": "scene",
+      "title": "Mit schwerem Schlägel Pfähle in einem Zug einschlagen: {a}",
+      "ladder": [
+        "Wassersperrpfahl aus Eiche am Reisfelddamm",
+        "Dicker Vertäupfosten am Bootsanleger",
+        "Grenzpfahl aus festem Zelkovenholz",
+        "Stützstamm für den Steg über den Bach",
+        "Wellenbrecherpfahl aus Kastanie an der Mole",
+        "Birkenholzstütze auf der Stollensohle",
+        "Dreilagiger Hochwasserpfahl zur Deichstärkung",
+        "Reiterabwehr-Palisadenstamm vor dem Stadttor",
+        "Mächtiger Uferankerpfahl für eine Schiffsbrücke",
+        "Armdicker Eisenholzpfahl der Grenzverteidigung"
+      ],
+      "scene": {
+        "setup": "{a} — Selbst unter zwei abwechselnd schlagenden Männern sinkt der Stamm kaum ein, als beide Hände den dreißig Pfund schweren Schlägel fassen. Jeder weite Überkopfschwung stählt die explosive Ganzkörperkraft.",
+        "opts": [
+          {
+            "t": "Hüftschwung und Rückenkraft voll hineinlegen und den Pfahl mit jedem Hieb eine Spanne tief treiben",
+            "stat": "str",
+            "ok": "Mit donnerndem Schlag sitzt das Holz nach wenigen Hieben kerzengerade tief im harten Erdreich.",
+            "ko": "Überschüssige Wucht bricht den Stiel dicht unterm Kopf und erzwingt das Holen eines Ersatzschlägels."
+          },
+          {
+            "t": "Die Handgelenkbahn genau ausrichten, damit der Schlägel lotrecht die Mitte der Krone trifft",
+            "stat": "cra",
+            "ok": "Ohne Absplittern oder Kippen gleitet der Pfahl wie mit dem Lot gemessen senkrecht in den Boden.",
+            "ko": "Ein schräger Randtreffer spaltet den Holzkopf und jagt prellendes Kribbeln durch beide Hände."
+          },
+          {
+            "t": "Kieslagen und Bodenhärte am Klang erkennen, erst leicht ansetzen und dann kraftvoll nachtreiben",
+            "stat": "int",
+            "ok": "Verborgene Steine im Erdreich werden klug umgangen und der Pfahl sitzt unverrückbar fest.",
+            "ko": "Blindes Draufschlagen auf Fels im Untergrund kostet Schweiß, ehe der Pfahl daneben neu gesetzt wird."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg15",
+      "m": "scene",
+      "title": "Eiserne Griffkraft durch festes Auswringen stählen: {a}",
+      "ladder": [
+        "Durchnässte dicke Rohbaumwollbahn",
+        "Schlammgetränktes grobes Hanfbündel",
+        "Frisch geflochtenes dickes Reisstrohseil",
+        "In Salzlake getränkter Hanfstrang",
+        "Geschälte Ranken frischer Pfeilwurz",
+        "Dreilagig gerolltes nasses Rohleder",
+        "Gespaltene und gebündelte grüne Bambuslatten",
+        "Mit Öl bestrichener glatter Birkenstab",
+        "Dicke Eisenkette für die Reckenprüfung",
+        "Siebenlagiger Rindslederriemen mit Eisenringen"
+      ],
+      "scene": {
+        "setup": "{a} — Wer Ringergurt oder Kragen einmal packt und nie wieder loslassen will, braucht Fäuste wie Eisenzangen. Beide Hände fassen die Enden und wringen gegenläufig, bis kein einziger Tropfen Nässe oder Saft mehr bleibt.",
+        "opts": [
+          {
+            "t": "Bis die Unterarmsehnen wie Schiffstaue hervortreten von Daumen bis kleinem Finger mit aller Macht drehen",
+            "stat": "str",
+            "ok": "Knirschend winden sich die zähen Fasern trocken und verleihen den Fäusten furchterregende Klammerkraft.",
+            "ko": "Übermäßiges Wringen löst einen Krampf im Unterarm aus, sodass sich die Finger kaum öffnen lassen."
+          },
+          {
+            "t": "Hornhaut und Fingergelenke gleichmäßig anlegen, um Drehkraft ohne Blasenbildung zu übertragen",
+            "stat": "cra",
+            "ok": "Sauberer Kraftschluss schont die Haut und steigert die Halteausdauer der Hände spürbar.",
+            "ko": "Zu flaches Greifen mit den Fingerspitzen rutscht ab und schürft die Handinnenfläche rot auf."
+          },
+          {
+            "t": "Haltetakte und Ruhepausen genau abzählen, um rechten und linken Arm gleichmäßig zu kräftigen",
+            "stat": "int",
+            "ok": "Rechte und linke Griffstärke wachsen auf gleiche Höhe und lassen in keinem Griffwechsel Schwäche zu.",
+            "ko": "Bloßes Abspulen der Wiederholungen lässt zum Schluss die Griffkraft auf halbe Stärke sinken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg16",
+      "m": "scene",
+      "title": "Reviergehabe im offenen Kräftemessen Mann gegen Mann klären: {a}",
+      "ladder": [
+        "Anführer der Schläger vom Nachbarmarkt",
+        "Großer Vorarbeiter vom Verladeplatz",
+        "Gefürchteter Schifferrecke vom Salzhafen",
+        "Ehemaliger Holzfällerriese aus dem Bergwald",
+        "Faustbanden-Recke der Bergbausiedlung",
+        "Wegezoll fordernder Kämpfer vor Songdo",
+        "Mächtiger Aufseher der Grenz-Pferdestation",
+        "Mit ungeschlagener Serie prahlender Grubensieger",
+        "Angereister Spitzenringer aus einer fremden Provinz",
+        "Weithin bekannter Koloss aus dem Grenzland"
+      ],
+      "scene": {
+        "setup": "{a} — Im neu betretenen Ort presst der Platzhirsch Händlern Standgeld ab und versperrt mit verschränkten Armen den Weg. Statt eine Massenschlägerei mit Handlangern anzuzetteln, klärt ein einziges ehrliches Kräftemessen die Rangordnung.",
+        "opts": [
+          {
+            "t": "Hand in Hand verschränken und das Gegenüber im frontalen Kraftdrücken drei Schritte weit fortschieben",
+            "stat": "str",
+            "ok": "In seiner stolzesten Stärke klar geschlagen erkennt der Gegner die Niederlage an und räumt den Weg.",
+            "ko": "Ebenbürtige Muskelkraft lässt beide wie angewurzelt im Boden stehen und treibt nur Ströme von Schweiß."
+          },
+          {
+            "t": "Vor allen Handlangern Mannesehre und Wort verpfänden lassen, damit später keine Ausrede bleibt",
+            "stat": "spe",
+            "ok": "Unter dutzenden Zeugen gebunden schwört der Verlierer ehrlich, keinen Händler mehr zu bedrängen.",
+            "ko": "Zu schroffer Ton verletzt den Stolz des Gegners und beschwört beinahe ein wüstes Handgemenge herauf."
+          },
+          {
+            "t": "Nach dem Sieg dem Gefallenen aufhelfen, eine Schale Reistrunk reichen und ihn zum Helfer vor Ort gewinnen",
+            "stat": "cha",
+            "ok": "Von Kraft und Großmut gleichermaßen beeindruckt hilft der einstige Gegner fortan bei Wegen und Trägern.",
+            "ko": "Wortlos leert das Gegenüber die Schale und dreht sich um, sodass ein Rest Groll zurückbleibt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg17",
+      "m": "scene",
+      "title": "Beim Vollmondfest an der Spitze die Gegenreihe zurückdrängen: {a}",
+      "ladder": [
+        "Fackelschieben am Bachufer",
+        "Brücken-Drängelwettkampf der Kreisstadt",
+        "Strohgestell-Stoß von Nord und Süd",
+        "Strohmatten-Ringen auf dem großen Dorfplatz",
+        "Schlaufenkopf-Seilstoßen zum Sommerfest",
+        "Holzwagen-Gestellkampf zwischen Ost- und Westteil",
+        "Vollmond-Sturmwettkampf vor dem Daedong-Tor",
+        "Gemeinsames Holzochsen-Schieben der Südprovinzen",
+        "Bürger-und-Garnisons-Kampf in Hwaseong",
+        "Gesamtschau der Recken aller Provinzen am Mokmyeok"
+      ],
+      "scene": {
+        "setup": "{a} — Während Trommeln und Gongs für reiche Ernte dröhnen, wird der oberste Spitzenplatz erklommen. Im Wogen hunderter verschränkter Männer muss die Vorhut wie ein eiserner Keil in die Gegenreihe schneiden.",
+        "opts": [
+          {
+            "t": "Den gegnerischen Spitzenmann frontal mit dem Schulterschutz rammen und dessen Vorderreihe niederdrücken",
+            "stat": "str",
+            "ok": "Mit krachendem Stoß bricht die vordere Linie weg, und die eigene Woge erobert im Nu den Platz.",
+            "ko": "Die Wucht des Aufpralls wirft beide Spitzen zugleich zurück und erzwingt neues Sammeln."
+          },
+          {
+            "t": "Von oben erkennen, wohin die Gegenmenge kippt, und den Keil gezielt in die offene Flanke lenken",
+            "stat": "tac",
+            "ok": "Kluge Führung in die ungedeckte Seite spaltet den Gegner entzwei und pflanzt das Siegesbanner auf.",
+            "ko": "Zu jäher Richtungswechsel verheddert die nachfolgenden Träger und lässt den Zug auf der Stelle kreisen."
+          },
+          {
+            "t": "Hoch oben beide Arme heben und mit feurigem Schlachtruf den ganzen Ort zu einer Stimme vereinen",
+            "stat": "cha",
+            "ok": "Alte wie Kinder feuern aus vollem Hals an, bis das ganze Dorf einen rauschenden Triumph feiert.",
+            "ko": "Übermütiges Armeschwenken bringt das Trittbrett ins Wanken und zwingt zum hastigen Griff ans Seil."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg18",
+      "m": "scene",
+      "title": "Festsitzende schwere Sperre mit ganzer Körperkraft aufschieben: {a}",
+      "ladder": [
+        "Verrosteter Hintertorriegel des Bergklosters",
+        "Dicke doppelte Zelkoventür des Speichers",
+        "Von Strömung gepresste Schleusenplatte am Stausee",
+        "Schwere Bohlenwand der Fährschleuse",
+        "Sperrstamm vor dem Eingang der Bergfeste",
+        "Verzogener eisenbeschlagener Torflügel der Stadtmauer",
+        "In den Angeln festgefressene Steintür des Pulverlagers",
+        "Schweres Eisentor am Geheimdurchlass",
+        "Großes Flutschleusentor am Hafenbecken",
+        "Riesiger eisenbeschlagener Torflügel von Sungnyemun"
+      ],
+      "scene": {
+        "setup": "{a} — Unter dickem Rost und gewaltigem Druck rührt sich das Hindernis selbst unter mehreren Helfern keinen Zoll. Da der Durchgang eilig geöffnet oder geschlossen werden muss, zählt jetzt stiergleiche Ganzkörperkraft.",
+        "opts": [
+          {
+            "t": "Schulter und Rücken dicht anpressen und mit berstender Beinkraft Zoll um Zoll voranschieben",
+            "stat": "str",
+            "ok": "Mit tiefem Ächzen öffnet sich der starre Spalt und gibt endlich den gesamten Weg frei.",
+            "ko": "Auf halbem Weg geht der Atem aus, sodass Ablösung einspringen und den Spalt sichern muss."
+          },
+          {
+            "t": "Zuerst eingeklemmte Steinsplitter aus Angel und Rille lösen und Öl oder Seifenwasser eingießen",
+            "stat": "int",
+            "ok": "Nach Beseitigung der Klemmstelle gleitet die schwere Masse schon mit halbem Kraftaufwand auf.",
+            "ko": "Verschüttetes Öl macht die Bodenplatten rutschig, sodass erst trockener Sand gestreut werden muss."
+          },
+          {
+            "t": "Eine feste Eichenstange schräg unter den Bodenspalt setzen und mit vollem Körpergewicht anheben",
+            "stat": "cra",
+            "ok": "Das leichte Anheben der Achse löst die verkantete Schwelle und lässt den Flügel leicht schwingen.",
+            "ko": "Ein zu flacher Hebelwinkel zerdrückt nur die Holzspitze, ohne die Angel merklich anzuheben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg19",
+      "m": "scene",
+      "title": "Schmerzende Muskeln nach dem Kampf in tiefer Wärme lösen: {a}",
+      "ladder": [
+        "Mit Brennholz geheizter warmer Steinboden",
+        "Lehmschwitzstube voll Beifußrauch",
+        "Mit Kiefernnadeln ausgelegte Holzkohlensauna",
+        "In Kräuterdampf gehüllter Badezuber aus Baumstamm",
+        "Dampfendes Thermalbecken von Onyang",
+        "Heiße Schwefelheilquelle von Dongnae",
+        "Sonnenwarme Meersand-Schwitzgrube am Strand",
+        "Heiße Steinplattensauna an der Heilquelle",
+        "Warmbad der Militär-Knochensetzer",
+        "Königliche Heilquellenkammer am Reisepalast"
+      ],
+      "scene": {
+        "setup": "{a} — Nach zahllosen Würfen und Stößen sitzen blaue Flecken und steinharte Muskelknoten auf Rücken und Schultern. Im dichten heißen Dampf soll tiefe Erschöpfung weichen und jede gereizte Sehne Ruhe finden.",
+        "opts": [
+          {
+            "t": "Heißen Dampf aushalten, bis der Schweiß in Strömen rinnt, und verhärtete Hüften sowie Schenkel kneten",
+            "stat": "str",
+            "ok": "Tiefe Kälte und Blutstau weichen mit dem Schweiß und lassen den Leib federleicht zurück.",
+            "ko": "Übertriebenes Durchhalten löst Schwindel aus und zwingt zu kaltem Wasser an frischer Luft."
+          },
+          {
+            "t": "Verschobene Schulter- und Hüftgelenke nach Knochensetzerart behutsam ziehen und wieder einrenken",
+            "stat": "cra",
+            "ok": "Mit befreiendem Knacken lösen sich blockierte Gelenke, sodass Arme und Beine frei kreisen.",
+            "ko": "Unvorsichtiges Drehen der Lende erschreckt den harten Muskel und zwingt zu flachem Ruhen."
+          },
+          {
+            "t": "Wärmeschübe und kaltes Abkühlen klug abwechseln, damit frische Prellungen nicht anschwellen",
+            "stat": "int",
+            "ok": "Geschwollene Stellen klingen sauber ab und erlauben am nächsten Morgen frische Rückkehr auf den Platz.",
+            "ko": "Heißer Dampf direkt auf eine frische Beule lässt die Schwellung erst recht stärker hervortreten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg20",
+      "m": "scene",
+      "title": "Auf der Schenkenbank spontane Kraftprobe annehmen: {a}",
+      "ladder": [
+        "Einzelrunde Armdrücken mit rechts",
+        "Ausdauer-Armdrücken mit dem linken Arm",
+        "Schienbein-Drücken im Beinringen",
+        "Handgelenkbrechen am Brennholzscheit",
+        "Sitzendes Hüftziehen mit umgelegtem Seil",
+        "Einhändiges Halten eines vollen Weinkrugs",
+        "Waagerechtes Schlägelhalten am Stielende",
+        "Schulterschieben über die gezogene Kreidelinie",
+        "Herausdrehen eines dicken Holzstabs",
+        "Gegenziehen mit dem Ochsenjoch im Nacken"
+      ],
+      "scene": {
+        "setup": "{a} — Auf dem weiten Hof vor der Marktschenke fordert ein kräftiger Fremder spontan zum Kräftemessen heraus. Da Schaulustige sofort dicht gedrängt im Kreis stehen, gilt es ohne Zurückweichen wahre Reckenstärke zu zeigen.",
+        "opts": [
+          {
+            "t": "Sofort beim Startzeichen ohne einen Fingerbreit Nachgeben mit roher Armkraft niederdrücken",
+            "stat": "str",
+            "ok": "Ächzende Planken künden von überwältigender Kraft, die sofortigen Sieg und lautes Staunen bringt.",
+            "ko": "Voller Einsatz zu Beginn mündet gegen zähe Gegenwehr in ein kräftezehrendes Ausdauerduell."
+          },
+          {
+            "t": "Anfangs nur locker gegenhalten, bis der Herausforderer rot anläuft, und dann mühelos umlegen",
+            "stat": "tac",
+            "ok": "Den selbst erschöpften Gegner lächelnd umzukippen beweist gelassene Überlegenheit.",
+            "ko": "Scheinbares Nachgeben erlaubt einen jähen Drehgriff des Gegners und drängt in ungünstigen Winkel."
+          },
+          {
+            "t": "Einen Zuber Reistrunk für alle Zuschauer auf den Sieg wetten, um Ruhm und Sympathie zugleich zu ernten",
+            "stat": "cha",
+            "ok": "Packender Sieg samt freiem Umtrunk lässt auf dem ganzen Markt Loblieder auf den Recken erklingen.",
+            "ko": "Allzu viele durstige Zuschauer strömen herbei, sodass die Zeche den Wettgewinn übersteigt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg21",
+      "m": "scene",
+      "title": "In schwerer Rüstung über den ganzen Exerzierplatz sprinten: {a}",
+      "ladder": [
+        "Mit Sand gefüllte schwere Baumwollweste",
+        "Dicker mehrlagiger Rohlederpanzer",
+        "Bleibeschwerte Schienbeinbinden",
+        "Eisenbeschlagener Nietplattenrock",
+        "Dicht geflochtenes eisernes Kettenhemd",
+        "Doppelt umgeschnallte schwere Fußtruppenschilde",
+        "Eiserner Schuppenpanzer der Reiterei",
+        "Schwerpanzer samt Hundert-Pfund-Sandsack",
+        "Eisenhelm und voller Harnisch der Sturmtruppe",
+        "Dreilagiger Eisenharnisch für die Reckenprüfung"
+      ],
+      "scene": {
+        "setup": "{a} — Unter einer Last, in der gewöhnliche Soldaten kaum aufrecht stehen können, wartet der Fuß an der Startlinie auf die Trommel. Ein Vorhutrecke muss selbst in schwerem Eisen schnell wie der Wind feindliche Reihen brechen.",
+        "opts": [
+          {
+            "t": "Mit bodenerschütternden Schritten Staub aufwirbeln und vom Start bis zum Ziel voll durchziehen",
+            "stat": "str",
+            "ok": "Klirrendes Eisen erreicht als Erstes die Zielfahne und lässt den Prüfungsleiter sprachlos staunen.",
+            "ko": "Kurz vor der Ziellinie werden die Beine bleischwer und geraten auf den letzten Schritten ins Stolpern."
+          },
+          {
+            "t": "Die Riemen eng an den Rumpf schnüren, das Schaukeln tilgen und tief gebeugt gleichen Schritt halten",
+            "stat": "cra",
+            "ok": "Ohne Kraftverlust durch schwingendes Gewicht gelingt der Lauf gleichmäßig bis über die Linie.",
+            "ko": "Zu eng geschnürte Brustriemen schnüren im Lauf die Luft ab und müssen hastig gelockert werden."
+          },
+          {
+            "t": "Auf der ersten Hälfte im Windschatten Atem sparen und auf der Zielgeraden explosiv vorbeiziehen",
+            "stat": "tac",
+            "ok": "Ermüdete Konkurrenten werden im Schlussspurt überholt und das Siegestäfelchen sicher errungen.",
+            "ko": "Zu großer Abstand am Anfang lässt trotz starkem Schlussspurt eine halbe Schrittlänge fehlen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg22",
+      "m": "scene",
+      "title": "Unfairen Gegner trotz schmutziger Tricks aufrecht besiegen: {a}",
+      "ladder": [
+        "Heimliches Sandwerfen gegen die Augen",
+        "Verstohlenes Lockern des Gurtknotens",
+        "Verdeckter Tritt auf den Fußrücken",
+        "In den Ärmel geschobene Kupfermünzenrolle",
+        "Mit Öl glatt eingeriebene Schultern",
+        "Bestellte Spötter am Ringrand zur Ablenkung",
+        "Fingerbiegen samt verstecktem Kopfstoß",
+        "Bleistück im Strumpfschaft beim Zutreten",
+        "Ausschütteln eines kalkbestäubten Schweißtuchs",
+        "Abdrängen gegen scharfe Pfeilerkanten"
+      ],
+      "scene": {
+        "setup": "{a} — Da im ehrlichen Kräftemessen keine Aussicht besteht, greift das Gegenüber verstohlen zu faulen Listen. Statt wütend auf gleiches Niveau zu sinken, muss überwältigende aufrechte Kraft die Feigheit bloßstellen.",
+        "opts": [
+          {
+            "t": "Kleinkarierte Kniffe ignorieren, mit beiden Armen die Hüfte umfassen und den Gegner wuchtig niederlegen",
+            "stat": "str",
+            "ok": "Jeder faule Trick zerstäubt unter einem mächtigen Wurf, und die Ränge jubeln begeistert auf.",
+            "ko": "Geblendete Augen und rutschiger Griff lassen den ersten Umarmungsversuch ins Leere greifen."
+          },
+          {
+            "t": "Das foulende Handgelenk auf frischer Tat packen und hoch vor Schiedsrichter und Menge emporhalten",
+            "stat": "spe",
+            "ok": "Offen überführt wird der Betrüger unter lautem Pfeifen schamrot vom Platz gejagt.",
+            "ko": "Das Gegenüber schüttelt die Spur blitzschnell ab, mimt Unschuld und zieht Gezänk in die Länge."
+          },
+          {
+            "t": "Die hinterlistige Bewegung früh lesen, einen halben Schritt weichen und den Stolpernden umstoßen",
+            "stat": "tac",
+            "ok": "Über die eigene List strauchelnd landet der Gegner mit der Nase im Sand und erntet Gelächter.",
+            "ko": "Übermäßiges Achten auf faule Griffe kostet gegen einen geraden Stoß einen Schritt nach hinten."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg23",
+      "m": "scene",
+      "title": "Vor ratlosen Arbeitern am Zugseil vorangehen und schleppen: {a}",
+      "ladder": [
+        "Vor dem Sturm an Land zu ziehendes Fischerboot",
+        "Neuer Wächterpfahl für den Dorfeingang",
+        "Schwerer Steinmörser für das Mühlenhaus",
+        "Zwanzig Fuß langes Fährboot zur Ausbesserung",
+        "Riesiger Eichenpressbalken für die Ölmühle",
+        "Absteigestein vor dem Amtshof des Landrats",
+        "Tausend-Pfund-Bronzeglocke für die Haupthalle",
+        "Im Watt festsitzender Großanker eines Kriegsschiffs",
+        "Große Beschwerdetrommel für den Torturm",
+        "Seelentafel-Monolith auf dem Weg zum Königsgrab"
+      ],
+      "scene": {
+        "setup": "{a} — Obwohl dutzende Männer an den Tauen hängen, bewegt sich die gewaltige Masse an der Hangkante keinen Fingerbreit. Jetzt gilt es, die vorderste Seilschlaufe über die Brust zu legen und alle Kräfte anzuführen.",
+        "opts": [
+          {
+            "t": "Das volle Körpergewicht nach vorn werfen, bis das Seil in die Schulter schneidet, und das Trägheitsmoment brechen",
+            "stat": "str",
+            "ok": "Sobald der schwerste erste Ruck gelingt, erfasst Schwung die ganze Seilreihe und zieht die Last hinauf.",
+            "ko": "Zu heftiges Einzelreißen sprengt den vordersten Knoten, wirft aufs Gesäß und erzwingt neues Flechten."
+          },
+          {
+            "t": "Runde Baumstämme in gleichem Abstand als Rollen unterlegen lassen, um den Zugwiderstand zu halbieren",
+            "stat": "int",
+            "ok": "Wie auf Schienen rollt das Gewicht dahin und erreicht schon mit halber Mühe sicher den Zielplatz.",
+            "ko": "Eine schief eingelegte Rolle zieht die Fracht seitwärts weg und erfordert mühsames Geraderichten."
+          },
+          {
+            "t": "Mit dem Bauaufseher kräftige Brotzeit samt Reistrunk und guten Lohn aushandeln, um den Eifer zu wecken",
+            "stat": "biz",
+            "ok": "Aussicht auf reichlich Stärkung und fairen Lohn beflügelt alle, sodass die Arbeit vor Abend steht.",
+            "ko": "Aufgeschobene Lohnrede endet nach getaner Arbeit mit knapper Kasse und bloßem Mindestsatz."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg24",
+      "m": "scene",
+      "title": "Ungestümem Kraftprotz tiefen Schwerpunkt beibringen: {a}",
+      "ladder": [
+        "Großgewachsener Sohn des Dorfschmieds",
+        "Reissäcke tragender jüngster Müllergehilfe",
+        "Am Ring lauernder kräftiger Holzfäller",
+        "Kälber schulternder Junggeselle aus dem Bergdorf",
+        "Kräftiger jüngster Träger vom Verladeplatz",
+        "Vor seinem ersten Turnier stehender Bursche",
+        "Frisch angeworbener Hüne der Wachmannschaft",
+        "Ins Heerlager berufener Landriese",
+        "Kleiner Tiger genannter Herausforderer aus der Fremde",
+        "Als Nachfolger auserkorener Meisterschüler"
+      ],
+      "scene": {
+        "setup": "{a} — Trotz prächtigem Knochenbau und starken Armen steht der Bursche kerzengerade mit hoher Hüfte und purzelt bei jedem Ansturm. Er muss begreifen, dass wahre Urkraft aus Fußsohlen, Knien und tiefer Hüfte entspringt.",
+        "opts": [
+          {
+            "t": "Mit nur zwei eingehakten Fingern den hohen Stand kippen und den Wert tiefer Wurzeln vorführen",
+            "stat": "tac",
+            "ok": "Verblüfft über die Wirkungslosigkeit bloßer Armkraft übt der Schüler fortan fleißig den Reiterstand.",
+            "ko": "Gekränkter Stolz lässt ihn erst recht steif mit den Armen stürmen und kostet weitere Würfe in den Sand."
+          },
+          {
+            "t": "Selbst den Ringergurt fassen und Hüfthöhe sowie Kniebeuge unmittelbar Leib an Leib erspüren lassen",
+            "stat": "str",
+            "ok": "Nach dutzenden Würfen und Gegenhalten sinkt die Hüfte tief und verleiht echte Reckenwürde.",
+            "ko": "Beiderseitiger Ehrgeiz entbrennt, sodass beide bis zum Abend über und über voller Sand ringen."
+          },
+          {
+            "t": "Statt rauer Schelte den prächtigen Körperbau loben und Mut zu geduldigem Reifentraining zusprechen",
+            "stat": "cha",
+            "ok": "Aufrichtige Ermutigung weckt festen Glanz in den Augen und unermüdlichen Fleiß beim Training.",
+            "ko": "Frühes Lob macht übermütig und verleitet zum vorzeitigen Kraftprahlen vor Dorffreunden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fg25",
+      "m": "scene",
+      "title": "Mit errungenem Siegespreis feierlich durch die Straßen ziehen: {a}",
+      "ladder": [
+        "Krug voll Reistrunk und gepökelte Schweinekeule",
+        "Zwei Ballen Baumwolltuch und neue Eisengabel",
+        "Blumengeschmückter Karren mit drei Säcken Reis",
+        "Mit rotem Tuch behängtes junges Stierkalb",
+        "Mit Blumenkranz geschmückter gelber Ochse",
+        "Silberverzierte Siegerplakette der Kreisstadt",
+        "Mit Seidensattel geschmückter kräftiger Großhornstier",
+        "Blau-rote Seidenbänder des Gouverneurs",
+        "Vom Feldherrn überreichter Kampfmantel aus Tigerfell",
+        "Königliche Hutblumen und Großsiegerstier mit Goldglocke"
+      ],
+      "scene": {
+        "setup": "{a} — Nach dem Sieg über sämtliche Spitzengegner ruht endlich die höchste Auszeichnung in den Händen. Unter Trommel- und Gongklängen der Spielleute zieht der Festzug stolz über die Hauptstraße der Stadt.",
+        "opts": [
+          {
+            "t": "Alten und Kindern am Straßenrand freundlich zuwinken, Segenswünsche tauschen und die Festfreude teilen",
+            "stat": "cha",
+            "ok": "Bescheidenes, warmes Auftreten gewinnt alle Herzen, und die ganze Stadt besingt den Namen des Siegers.",
+            "ko": "Jedes einzelne Händeschütteln bremst den Zug zum Schneckentempo, bis die Sonne ganz versinkt."
+          },
+          {
+            "t": "Unterwegs schweren Preis oder Sänftenstangen hochstemmen und brausenden Jubel der Menge entfachen",
+            "stat": "str",
+            "ok": "Die gewaltige Kraftprobe lässt die ganze Straße erbeben und bleibt als unvergessliches Schauspiel.",
+            "ko": "Vom Endkampf müde Arme zittern leicht, was rasches Absetzen und herzhaftes Lachen überspielt."
+          },
+          {
+            "t": "Einen Teil des Preises vor Ort zu gutem Kurs verkaufen und zugleich ein Dorffest finanzieren",
+            "stat": "biz",
+            "ok": "Pralles Reisegeld und eine reich gedeckte Dorftafel gelingen auf einen Streich zur Freude aller.",
+            "ko": "Eiliges Feilschen gibt die Ware etwas unter Marktpreis ab und hinterlässt leichtes Bedauern."
+          }
+        ]
+      }
+    }
+  ]
+}

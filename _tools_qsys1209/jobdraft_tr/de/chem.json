@@ -1,0 +1,1018 @@
+{
+  "job": "chem",
+  "name": "Chemie-Handwerker",
+  "chapters": [
+    "Laugenkessel-Heizer",
+    "Salpeterhütten-Prüfer",
+    "Färberei-Mischer",
+    "Brennofen-Glasurmacher",
+    "Kreis-Raffineur",
+    "Staatlicher Pulvermacher",
+    "Salpetermeister des Arsenals",
+    "Königlicher Brennofen-Kolorist",
+    "Rezeptmeister des Palastschatzes",
+    "Meisteralchemist der Acht Provinzen"
+  ],
+  "templates": [
+    {
+      "id": "ch01",
+      "m": "scene",
+      "title": "Salpeter aus {a} kristallisieren",
+      "ladder": [
+        "alter Erde unter einem Scheunenboden",
+        "mistreicher Erde einer Kuhstallecke",
+        "feuchter Bodenerde eines Marktstalls",
+        "Herdaschenerde eines Poststationsstalls",
+        "Humus unter den Dielen des Kreisspeichers",
+        "Mauerfuß-Erde einer Bergfestungskaserne",
+        "Sedimenterde eines Marinehafen-Lagers",
+        "gereifter Lagererde des Pulvermagazins Ganghwa",
+        "gereifter Depot-Erde des Hauptstadtkommandos",
+        "erlesener Salpetererde des Königlichen Arsenals"
+      ],
+      "scene": {
+        "setup": "Der in {a} gebundene Salpeter muss ausgelaugt und zu reinen Kristallen eingekocht werden. Lodern die Kesselflammen beim Einkochen der gefilterten Lauge zu heiß, binden sich unreine Salze direkt in den Sud.",
+        "opts": [
+          {
+            "t": "Salzgeschmack und Dichte der Lauge prüfen, um das Holzaschenlaugen-Verhältnis genau abzustimmen",
+            "stat": "int",
+            "ok": "Der Schaum hebt sich sauber ab und zurück bleiben frostweiße Nadelkristalle bis zum Rand der Kühlschalen.",
+            "ko": "Überschüssige Lauge fällt am Boden nur bittere Mischsalze statt reinem Salpeter aus."
+          },
+          {
+            "t": "Die Holzfeuerhitze gleichmäßig halten und aufsteigenden Schaum unablässig mit einer Holzkelle abschöpfen",
+            "stat": "cra",
+            "ok": "Die ruhige Flammenhöhe verhindert Anbrennen am Kesselboden und liefert klare Nadelkristalle.",
+            "ko": "Ein kurzer Moment der Unachtsamkeit überhitzt den Kessel und verdirbt die Kristalle mit verbranntem gelbem Bodensatz."
+          },
+          {
+            "t": "Schwere Filterbottiche wiederholt anheben, um die Lösung drei volle Durchgänge zu seihen",
+            "stat": "str",
+            "ok": "Trüber Schlamm wird restlos herausgefiltert und ergibt auffallend glatte, dichte Kristallkuchen.",
+            "ko": "Schmerzende Rücken lassen den letzten Guss überstürzen, sodass feiner Schlamm zurück in die klare Lauge rinnt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch02",
+      "m": "scene",
+      "title": "Schwarzpulver-Mischung für {a} testen",
+      "ladder": [
+        "Signalböller-Pulver gegen Wildtiere",
+        "Zündpulver für Luntengewehr-Übungen",
+        "Probeladungen einer mittleren Bronzekanone",
+        "Nacht-Rauchladungen für Leuchtfeuerwarten",
+        "Kern-Sprengpulver für Marine-Donnerbomben",
+        "Ladungen fliegender Donnergranaten der Bergfestung",
+        "Treibsätze für Grenzposten-Raketenpfeile",
+        "Treibladungen schwerer Großgeneral-Bolzen",
+        "Salvenpulver für Raketenwagen der Königsschau",
+        "Hauptgeschützpulver der großen Königsparade"
+      ],
+      "scene": {
+        "setup": "Für {a} müssen frische Anteile von Salpeter, Schwefel und Weidenholzkohle genau abgestimmt werden. Schon geringe Abweichungen bei Feuchte oder Korngröße ersticken den Schub in schwachen Funken oder sprengen das Rohr.",
+        "opts": [
+          {
+            "t": "Alle drei Zutaten exakt auf der Feinwaage abwiegen, um die Abbrandgeschwindigkeit zu berechnen",
+            "stat": "int",
+            "ok": "Jedes Korn zündet zugleich ohne Schlackereste und entfaltet exakt die geplante Sprengkraft.",
+            "ko": "Zu viel Holzkohle erstickt den Test in schwarzem Qualm, während die Flamme kraftlos erlischt."
+          },
+          {
+            "t": "Den Steinmörser leicht anfeuchten, um gefahrlos ohne Funkenflug gleichmäßige Körner zu reiben",
+            "stat": "cra",
+            "ok": "Hirsefeine Körner formen sich sauber und tragen die Flamme ohne Zögern die gesamte Zündspur entlang.",
+            "ko": "Ungleichmäßige Körnung brennt stockend und lässt den Funken auf halber Strecke in der Rinne ausgehen."
+          },
+          {
+            "t": "Vor der Zündung Windrichtung und Sicherheitsabstand auf dem Schießplatz prüfen",
+            "stat": "tac",
+            "ok": "Vor Gegenwind geschützt brennt die Lunte sauber ab und der Schusstest gelingt makellos.",
+            "ko": "Eine plötzliche Böe treibt dichten Rauch über den Stand und vereitelt die Messung im Wassereimer-Chaos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch03",
+      "m": "scene",
+      "title": "Brennfarbe von {a} korrigieren",
+      "ladder": [
+        "aschgrauer Engobe auf groben Schalen",
+        "eisenbrauner Glasur für Öllampenschalen",
+        "klarer Feldspatglasur auf weißem Ritualporzellan",
+        "jadegrüner Seladonglasur für Gelehrten-Tropfgefäße",
+        "kupferroter Zinnoberglasur auf Tempelräuchergefäßen",
+        "kobaltblauer Glasur auf Amts-Weinflaschen",
+        "gepinselter Buncheong-Glasur für den Königstribut",
+        "schneeklarer Glasur für Ahnentempel-Gefäße",
+        "tiefblauer Kobaltglasur für königliches Tafelgeschirr",
+        "eisvogelgrüner Glasur auf Staats-Drachenkrügen"
+      ],
+      "scene": {
+        "setup": "Jeder Brand von {a} kommt fleckig oder matt aus dem Ofen und verlangt eine Ursachenanalyse. Eisenspuren im Mineralpulver und schwankender Sauerstoff im Brennofen haben den gewünschten Farbton verfälscht.",
+        "opts": [
+          {
+            "t": "Mineralproben auf Probescherben auftragen und paarweise im Reduktions- und Oxidationsfeuer brennen",
+            "stat": "int",
+            "ok": "Zu viel Zugluft als Ursache entlarvt – das stellt die leuchtende Tiefe der ganzen Charge wieder her.",
+            "ko": "Vertauschte Scherbennummern lassen offen, welche Mischung den gewünschten Ton ergab."
+          },
+          {
+            "t": "Mineralpulver in Absetzbottichen schlämmen, bis schwerer Eisengrus restlos zu Boden sinkt",
+            "stat": "cra",
+            "ok": "Makelloser Glasurschlicker gießt sich glatt und brennt zu spiegelblanken Flächen ohne dunkle Punkte.",
+            "ko": "Zu frühes Tauchen vor dem Absetzen brennt dunkle Eisenflecken in die fertigen Gefäßwände."
+          },
+          {
+            "t": "Schaulöcher im rechten Moment mit nassem Ton abdichten, um die Flammenchemie sauber umzuschalten",
+            "stat": "tac",
+            "ok": "Das rechtzeitige Sperren der Zugluft taucht jedes Gefäß gleichmäßig in tiefe, glänzende Farbe.",
+            "ko": "Zu spätes Abdichten lässt Gefäße halb blau und halb schmutzig gelb gefleckt zurück."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch04",
+      "m": "scene",
+      "title": "Indigo-Färbesud in {a} vergären",
+      "ladder": [
+        "einem kleinen Krug für Baumwollhandtücher",
+        "einem Dorf-Indigotopf für Frauenrockstoffe",
+        "einem Gassen-Färbetopf für Gelehrtenmäntel",
+        "einem Tuchladen-Bottich für marineblaue Ballen",
+        "einem großen Beizbottich für Amtsschreiber-Tracht",
+        "einem Bergtempel-Tonkrug für Mönchsgewänder",
+        "einem Großbottich für Marineuniform-Stoffe",
+        "einem Seiden-Färbebecken für Gesandtenroben",
+        "einem Tiefblau-Reifebecken für Hofbeamtenkleider",
+        "einem Königskrug für zeremonielle Staatsgewänder"
+      ],
+      "scene": {
+        "setup": "In {a} sollte Indigofarbstoff mit Austernschalenkalk und Holzaschenlauge nun eine üppige Schaumblüte treiben. Falsche Wärme oder Lauge tötet die Indigoblume und lässt den Stoff blass.",
+        "opts": [
+          {
+            "t": "Laugenstärke durch Reiben zwischen den Fingern und Geruchsprobe prüfen, bevor Lauge und Reisweinhefe hinzukommen",
+            "stat": "int",
+            "ok": "Glänzend violetter Indigoblumen-Schaum krönt die Küpe und färbt jeden Stoffballen satt und leuchtend marineblau.",
+            "ko": "Zu viel Lauge macht die Flotte scharf, raut das Gewebe auf und wäscht den Farbton aus."
+          },
+          {
+            "t": "Mit dem Rechen behutsam in gleichmäßiger Tiefe vom Bottichboden rühren, ohne Luft einzuschlagen",
+            "stat": "cra",
+            "ok": "Vor frühzeitiger Luft geschützt schlägt der reduzierte Farbstoff im Sonnenlicht sofort von Himmelblau zu sattem Marine um.",
+            "ko": "Heftiges Rühren schlägt vorzeitig Luft ein und fällt das Pigment unlöslich im Bottich aus."
+          },
+          {
+            "t": "Reisspelzen und Strohmatten dicht um den Krugrand schichten, um die Wärme vor Nachtfrost zu schützen",
+            "stat": "str",
+            "ok": "Gleichmäßige Wärme hält bis zum Morgen an und weckt eine kräftige Gärung im gesamten Sud.",
+            "ko": "Eisige Morgenzugluft kühlt den Krug aus und lässt die Gärung mit säuerlichem Geruch stocken."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch05",
+      "m": "scene",
+      "title": "Beizmittel-Ausbluten bei {a} beheben",
+      "ladder": [
+        "pagodenknospengelb gefärbten Seidentüchern",
+        "sappanholzrot gefärbten Hochzeits-Einschlagtüchern",
+        "gallapfelgrau getöntem Mantelstoff",
+        "gardeniengold gefärbtem Bucheinbandstoff",
+        "steinsamenpurpurn gefärbten Adelsseiden",
+        "saflorkarmesin gefärbter Brautgeschenk-Seide",
+        "krappzinnober getönten Offizierswesten",
+        "kurkumagold gefärbter Malgrund-Seide",
+        "Rangabzeichen-Tuch der Königlichen Kleiderkammer",
+        "tiefkarmesinrotem Damast für Zeremonienroben der Königin"
+      ],
+      "scene": {
+        "setup": "Beim Farbfixieren von {a} breiten sich Flecken aus und Farbstoff blutet ins Waschwasser aus. Alaun, Eisenbeize oder herber Schisandraessig müssen exakt auf Gewebe und Farbe abgestimmt werden.",
+        "opts": [
+          {
+            "t": "Stoffreste nacheinander in Alaunwasser und Eisenbeize tauchen, um Farbton und Echtheit zu vergleichen",
+            "stat": "int",
+            "ok": "Das exakte Säureverhältnis der Beize bindet leuchtende Farbe selbst bei kräftigem Ausspülen fest.",
+            "ko": "Zu starke Eisenbeize erdrückt den zarten Farbstoff und trübt leuchtenden Stoff zu schmutzigem Braunrot."
+          },
+          {
+            "t": "Stoff faltenfrei ins lauwarme Beizbad legen und gleichmäßig von Webkante zu Webkante durchkneten",
+            "stat": "cra",
+            "ok": "Die Beize durchdringt jeden Faden gleichmäßig ohne Knötchen und sorgt für einheitliche Farbe von Ende zu Ende.",
+            "ko": "Falten blockieren das Eindringen der Beize und hinterlassen blasse Streifen auf getrockneten Ballen."
+          },
+          {
+            "t": "Beim Auftraggeber mehr Zeit für Schattentrocknung und ein zweites Beizbad aushandeln",
+            "stat": "biz",
+            "ok": "Geduldiges zweifaches Beizen verleiht der Seide tiefen Glanz und bringt Lob samt Extralohn ein.",
+            "ko": "Hastiges Trocknen in greller Sonne bleicht die Farbe aus und bürdet dir die Kosten fürs Nachfärben auf."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch06",
+      "m": "scene",
+      "title": "Legierungsanteile für {a} abstimmen",
+      "ladder": [
+        "flüssiges Messing für Löffel und Essstäbchen",
+        "Weißkupfer-Legierung für Salon-Kerzenständer",
+        "Schmiede-Zinnbronze für Tempel-Windglocken",
+        "dichte Messingbarren für Marktwaage-Gewichte",
+        "präzise Siegelbronze für Kreisamts-Stempel",
+        "klangvolles Glockenmessing für Gongs und Zimbeln",
+        "zähe Geschützbronze für Marine-Drehbasse-Läufe",
+        "Letternbronze für das Amt für bewegliche Lettern",
+        "klangreine Bronze für Königliche Klangglocken",
+        "erlesene Stückbronze für Großkanonen des Arsenals"
+      ],
+      "scene": {
+        "setup": "Bevor man {a} gießt, müssen die genauen Anteile von Reinkupfer, Zinn und Zink feststehen. Zu wenig Zinn ergibt weiches Metall, während zu viel Zinn unter einem Hammerschlag wie Steingut zerspringt.",
+        "opts": [
+          {
+            "t": "Bruchkorn und Glanz erkalteter Proben prüfen, um das Zinn-Kupfer-Verhältnis zurückzurechnen",
+            "stat": "int",
+            "ok": "Silbrig-goldener Glanz zeigt die ideale Mischung aus hoher Zähigkeit und klarer Spannkraft.",
+            "ko": "Unberechneter Zinkverlust in der Hitze hinterlässt zahllose feine Poren im Gussstück."
+          },
+          {
+            "t": "Schmelze im Tiegel mit Holzkohlepulver abdecken, um Oxidation beim Abschäumen der Schlacke zu verhindern",
+            "stat": "cra",
+            "ok": "Spiegelreine Schmelze fließt wie Wasser in die feinsten Winkel jeder Gussform.",
+            "ko": "Die Oxidhaut faltet sich in den Guss und hinterlässt nach dem Erkalten hässliche Narben."
+          },
+          {
+            "t": "Den Blasebalg kräftig treten, bis zur Höchsthitze alle Metalle sauber zu einer Schmelze verschmelzen",
+            "stat": "str",
+            "ok": "Kräftige Herdhitze schmilzt Metalle mit hohem und niedrigem Schmelzpunkt nahtlos zu einer einheitlichen Legierung.",
+            "ko": "Erlahmende Blasebalgstöße lassen das Kupfer ungeschmolzen in trägen Klumpen am Tiegelboden zurück."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch07",
+      "m": "scene",
+      "title": "Silber-Giftnachweis für {a}",
+      "ladder": [
+        "verdächtiges Brunnenwasser hinter einer Markt-Suppenküche",
+        "Bodensatz am Grund eines Gasthaus-Schnapskrugs",
+        "Pilzabsud aus einer Tempelküche",
+        "Honiggefäß auf dem Teetablett eines Gutshofs",
+        "Beilagenbrühe in einer Gesandten-Poststation",
+        "Schalen mit Gefangenenbrei aus dem Provinzkerker",
+        "verdorbene Sojapaste auf einem Steuerkornschiff",
+        "Tribut-Obstwein bei einem Bezirksfest",
+        "Brühe aus Trockenmeeresfrüchten für die Palastküche",
+        "Vorkoster-Brühproben aus der Königsküche"
+      ],
+      "scene": {
+        "setup": "Ein Eilbefehl verlangt, {a} auf Arsen oder üble Schwefelstoffe zu prüfen. Geschwärztes Silber allein verrät nicht, ob harmloser Ei- und Kräuterschwefel oder tödliches weißes Arsen dahintersteckt.",
+        "opts": [
+          {
+            "t": "Polierte Silberstreifen abwechselnd mit saurem Pflaumenessig testen, um Sulfidschicht von Arsenbelag zu trennen",
+            "stat": "int",
+            "ok": "Harmloser Gärungsschwefel lässt sich klar von tödlichem Arsen trennen und spricht einen unschuldigen Koch frei.",
+            "ko": "Vertauschte Reagenzschritte trüben den Farbumschlag und erzwingen ständige Nachtests."
+          },
+          {
+            "t": "Probentropfen in einer Schale einkochen, den Rückstand auf glühende Kohlen geben und auf knoblauchartigen weißen Rauch achten",
+            "stat": "cra",
+            "ok": "Unverkennbare Knoblauchdämpfe aus winzigem weißem Pulver bestätigen das Gift zweifelsfrei.",
+            "ko": "Überhitzte Kohlen verkohlen die ganze Probe sofort schwarz und verdecken Duft wie Asche."
+          },
+          {
+            "t": "Umstehende wegschicken und jedes Probengefäß sofort mit Sicherheitssiegeln verschließen",
+            "stat": "tac",
+            "ok": "Strenge Siegelkontrolle lässt niemandem Raum, deine Befunde anzufechten.",
+            "ko": "Im Gedränge geraten unbeschriftete Schalen durcheinander, sodass die Herkunft der Reaktion unklar bleibt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch08",
+      "m": "scene",
+      "title": "Lack durch Wasserentzug läutern: {a}",
+      "ladder": [
+        "roher Abdichtlack für Holzpantinen",
+        "klarer Bernsteinlack für Esstablett-Oberflächen",
+        "mit Leim gemischter Rohlack für Pfeilschaft-Bindungen",
+        "schwarzer Grundlack für Perlmutt-Spiegelständer",
+        "klare Lackgrundierung unter Tempelaltar-Vergoldung",
+        "goldenes Dendropanax-Harz für Bezirks-Aktentruhen",
+        "wasserfester Rumpfnaht-Lack für Kriegsschiffe",
+        "insektensicherer Feinlack für königliche Annalentruhen",
+        "Zinnoberlack-Mischung für Ahnentempel-Sänften",
+        "hochglänzender Edellack für königliche Siegeltruhen"
+      ],
+      "scene": {
+        "setup": "Zielmaterial: {a}. Überschüssiges Wasser muss sanft verdampfen, während Eisenpulver oder Öl eingemischt werden, um Glanz und Trocknung abzustimmen. Überhitzung kocht den aktiven Saft tot, sodass er nie trocknet.",
+        "opts": [
+          {
+            "t": "Sonnenwärme und Luftfeuchte messen, um die Verdunstung in flachen Holzbecken genau zu steuern",
+            "stat": "int",
+            "ok": "Die Feuchtigkeit entweicht punktgenau und hinterlässt bernsteinklaren, satt glänzenden Edellack.",
+            "ko": "Übertrocknung bildet eine zähe, klebrige Haut, die sauberes Streichen fast unmöglich macht."
+          },
+          {
+            "t": "Rohlack durch dichte Hanfsäcke wringen, um jedes Körnchen Rindenstaub auszufiltern",
+            "stat": "cra",
+            "ok": "Von jedem Partikel befreit, härten die Schichten glatt und spiegelnd wie polierte Bronze aus.",
+            "ko": "Geplatztes Hanfgewebe gibt feine Fasern direkt in den gefilterten Lack ab."
+          },
+          {
+            "t": "Den beißenden Lackdämpfen trotzen und die Masse mit breitem Spatel stetig von unten nach oben rühren",
+            "stat": "str",
+            "ok": "Unermüdliches Rühren erzeugt eine gleichmäßige Zähigkeit von der Oberfläche bis zum Beckenboden.",
+            "ko": "Als die müden Arme pausieren, verkrustet die Oberfläche und die halbe Wanne ist verdorben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch09",
+      "m": "scene",
+      "title": "Tierleim auf exakte Zähigkeit sieden: {a}",
+      "ladder": [
+        "Fischleim zum Kleben von Maulbeer-Fensterpapier",
+        "Rinderhautleim für Truhenverbindungen der Tischler",
+        "Adlerfisch-Blasenleim für Bambuskerne von Hornbögen",
+        "klare Leimbrühe zum Binden von Tempeltrauf-Pigmenten",
+        "Geweihleim zum Binden von Kiefernruß-Tusche",
+        "dünne klare Grundierung für Seiden-Hängerollen",
+        "starke Hautleim-Grundierung für Eisenrüstungen des Arsenals",
+        "verfeinerte weiße Leimlösung für Hofporträt-Farben",
+        "Archivleim ohne Geruch für seltene Bücher der Hofbibliothek",
+        "Geheimrezept-Leim für Zinnober des Staatssiegels"
+      ],
+      "scene": {
+        "setup": "Für {a} müssen Häute und Schwimmblasen zuerst in Kalkwasser entfettet und dann sanft im Wasserbad geschmolzen werden. Direktes Kochen zerstört die Klebekraft und erzeugt üblen Gestank.",
+        "opts": [
+          {
+            "t": "Kalkwasser-Stärke und Alaunmenge berechnen, um unreine Proteine sauber abzusetzen",
+            "stat": "int",
+            "ok": "Gelbes Fett schwindet restlos und ergibt kristallklaren Leim von enormer Klebekraft.",
+            "ko": "Zu viel Alaun lässt die Masse zu schwammigen Klumpen ohne Klebekraft gerinnen."
+          },
+          {
+            "t": "Die Wasserbad-Wärme am inneren Topf mit den Fingern prüfen, um den Leim sanft einzukochen",
+            "stat": "cra",
+            "ok": "Ohne Überkochen glatt eingedickt, erstarrt der Leim beim Abkühlen zu festem, elastischem Gelee.",
+            "ko": "Sprudelndes Wasser schwappt in den Innentopf und verdünnt den Leim, bis er nicht mehr geliert."
+          },
+          {
+            "t": "Direkt mit Metzgern und Fischhändlern feilschen, um frische, fettarme Blasen und Häute zu sichern",
+            "stat": "biz",
+            "ok": "Günstige, erstklassige Frischreste verhindern üblen Geruch und verdoppeln die Ausbeute.",
+            "ko": "Alte Reststücke geraten in die Säcke und hinterlassen einen muffigen Geruch, den keine Läuterung tilgt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch10",
+      "m": "scene",
+      "title": "Öle und Holzaschelauge verseifen für {a}",
+      "ladder": [
+        "Schmalz-Waschstücke für Küchentücher",
+        "Sojamehl-Badekugeln fürs Badehaus",
+        "Scheuerseifen zum Auskochen roher Baumwollballen",
+        "Duft-Gesichtsseifen mit Aprikosenkern fürs Kurtisanenviertel",
+        "Kameliensamen-Waschstücke für Tempelwaschungen",
+        "Mungbohnen-Duftkugeln für adlige Frauengemächer",
+        "Seidenentbastungs-Seifenstücke für die Hofgarderobe",
+        "Orchideen-Waschkugeln für Gesandtenquartiere",
+        "Schwefel-Handseifen für Ärzte der Hofklinik",
+        "königliche Sandelholz-Waschkugeln für den Palast"
+      ],
+      "scene": {
+        "setup": "Für {a} müssen ausgelassenes Fett und Pflanzenöle sauber mit starker Aschelauge reagieren. Überschüssiges Alkali reizt die Haut, während unverseiftes Fett ranzig wird und Schaum verhindert.",
+        "opts": [
+          {
+            "t": "Mit einem frischen Ei die Laugendichte prüfen und das Öl exakt neutralisieren",
+            "stat": "int",
+            "ok": "Keine Spur scharfer Lauge bleibt zurück; glatte Stücke schäumen reich und sanft zur Haut.",
+            "ko": "Schwache Lauge lässt überschüssiges Öl aufschwimmen und macht die Masse zu weichem Brei."
+          },
+          {
+            "t": "Salzlake in den Kessel gießen, um reinen Seifenkern über der dunklen Lauge abzuscheiden",
+            "stat": "cra",
+            "ok": "Trübe Aschelauge sinkt nach unten ab, während schneeweiße, feste Seife sauber aufsteigt.",
+            "ko": "Zu schnell eingegossene Lake zerstreut feine Seifenflocken und erschwert das Abschöpfen."
+          },
+          {
+            "t": "Ohne Pause stetig rühren, bis Fett und Lauge zu einer glatten Emulsion andicken",
+            "stat": "str",
+            "ok": "Beharrliches Rühren ergibt dichte, blasenfreie Stücke, die fest und glatt aushärten.",
+            "ko": "Eine Rührpause für müde Arme lässt Öl und Lauge wieder in getrennte Schichten zerfallen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch11",
+      "m": "scene",
+      "title": "Duftende ätherische Öle destillieren für {a}",
+      "ladder": [
+        "klares Tauwasser aus wilden Chrysanthemenknospen",
+        "kühlendes Duftdestillat aus Pfefferminzblättern",
+        "harziges Kiefernöl aus frischen Nadeln",
+        "zartes Pflaumenblüten-Tauwasser aus Frühlingsknospen",
+        "destillierte Kalmus-Haarspülung zum Dano-Fest",
+        "frisches ätherisches Öl aus Zitronatschalen",
+        "Sandelholz-Duftwasser für Tempelopfer",
+        "konzentrierte Nelkenessenz für Duftsäckchen",
+        "Rosenblüten-Duftnebel für Gesandtenbankette",
+        "destillierte Adlerholz-Essenz für den Thron"
+      ],
+      "scene": {
+        "setup": "Um {a} zu gewinnen, ruhen duftende Kräuter in einer Tonblase unter kaltem Wasser, das aufsteigenden Dampf kondensiert. Zu starkes Feuer mischt bitteren Rauch bei, während warmes Kühlwasser das teure Aroma verfliegen lässt.",
+        "opts": [
+          {
+            "t": "Den Dämpfrost über das kochende Wasser heben, damit nur reiner Dampf durch die Kräuter strömt",
+            "stat": "int",
+            "ok": "Kein Kochgeruch trübt die Vorlage; reines, intensiv duftendes Öl schwimmt auf klarem Tauwasser.",
+            "ko": "Kochendes Wasser schwappt über den Rost und spült trübe Brühe in die Auffangflasche."
+          },
+          {
+            "t": "Fugen der Blase mit Weizenteig luftdicht verkitten und das Kühlwasser rechtzeitig wechseln",
+            "stat": "cra",
+            "ok": "Kein Hauch Dampf entweicht; goldenes ätherisches Öl tropft rein in die Glasfläschchen.",
+            "ko": "Rissiger Teigkitt lässt duftenden Dampf entweichen, sodass kaum Tropfen übrig bleiben."
+          },
+          {
+            "t": "Bergsammler verpflichten, nur im Morgentau gepflückte Blütenblätter zu liefern",
+            "stat": "biz",
+            "ok": "Taufrische, duftsatte Pflanzen liefern selbst aus kleinen Körben reichlich Öl.",
+            "ko": "Mittags welke Kräuter in den Säcken liefern trotz sorgsamen Feuerns nur matten Duft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch12",
+      "m": "scene",
+      "title": "Lampenruß gewinnen für {a}",
+      "ladder": [
+        "harzige Kiefern-Tuschestangen für Schulübungen",
+        "Perillaöl-Tuschestücke für Marktbuchhalter",
+        "blauschimmernde Sesamlampen-Tusche für Akademieverse",
+        "haltbare Kiefernruß-Tusche für Bezirks-Melderegister",
+        "feine Kamelienöl-Tusche für Tempel-Sutra-Abschriften",
+        "Tungöl-Tuschestangen für zarte Tuschmalerei-Abstufungen",
+        "lichtechte Auslese-Tusche für Tagebücher des Hofsekretariats",
+        "ultrafeine Rußtusche für Entwürfe der Wahren Annalen",
+        "violettglänzende Tusche für Kalligrafien der Hofbibliothek",
+        "drachenduftende Edeltusche für den Pinsel des Königs"
+      ],
+      "scene": {
+        "setup": "Um seidigen Ruß für {a} zu sammeln, zählt der genaue Abstand zwischen Dochtspitze und Tonhaube. Zu viel Zugluft verbrennt alles zu heller Asche, zu wenig bildet klebrige Teerklumpen.",
+        "opts": [
+          {
+            "t": "Luftschlitze nach der Flammenspitzen-Farbe einstellen, um nur federleichten Haubenruß zu sammeln",
+            "stat": "int",
+            "ok": "Seidiger, mikrofeiner Ruß reibt sich mühelos auf dem Reibstein zu edlem Blauschimmer.",
+            "ko": "Verengte Luftlöcher schließen unverbranntes Öl im Ruß ein, sodass die fertige Tusche verschmiert."
+          },
+          {
+            "t": "Die Innenhauben sanft mit Vogelfedern abfegen und den gesammelten Ruß streng nach Güte sieben",
+            "stat": "cra",
+            "ok": "Ohne körnige Einschlüsse lässt sich samtiger Ruß mit warmem Tierleim geschmeidig wie Reiskuchen kneten.",
+            "ko": "Heftiges Bürsten kratzt harte Rußkruste von den Tonhauben direkt ins feine Pulver."
+          },
+          {
+            "t": "In der stickigen Rußkammer unermüdlich dutzende Dochte stutzen, um die Flammenhöhe zu halten",
+            "stat": "str",
+            "ok": "Ruhige Dochtflammen brennen gleichmäßig durch und füllen jedes Gefäß mit bestem Lampenruß.",
+            "ko": "Ein kurzer Gang an die frische Luft lässt ungestutzte Dochte hochlodern und grobe Asche verstreuen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch13",
+      "m": "scene",
+      "title": "Bleichlauge für Maulbeerpapier abstimmen: {a}",
+      "ladder": [
+        "grobe Außenrinde zum Bekleben von Gitterfenstern",
+        "robuste weiße Innenrinde für Marktkontobücher",
+        "gleichmäßiges Druckpapier für Dorfschul-Fibeln",
+        "zähe Fächerpapier-Rinde für Faltfächerrippen",
+        "schneeweißes Malpapier für Hofkünstler",
+        "feine Archivbögen für amtliche Bezirksdepeschen",
+        "schneeweißes Packpapier für Gesandten-Gastgeschenke",
+        "erlesenes Druckpapier für Bücher des Letternamts",
+        "alterungsbeständiges Chronikpapier für die Hofannalen",
+        "königliches weißes Papier für Edikte und Staatsbriefe"
+      ],
+      "scene": {
+        "setup": "Für {a} kocht man den Bast in Buchweizenstroh- oder Bohnenstängellauge, um gelben Saft und Rindenharze zu lösen. Zu scharfe Lauge zersetzt die Zellulosefasern, bis nasse Bögen reißen, während zu schwache Lauge fleckige gelbe Rückstände lässt.",
+        "opts": [
+          {
+            "t": "Buchweizenasche und Löschkalk so abstimmen, dass die Lauge Harze löst, aber zähe Fasern schont",
+            "stat": "int",
+            "ok": "Die langen Fasern bleiben geschmeidig und reißfest, erstrahlen aber schneeweiß ohne Laugenschäden.",
+            "ko": "Scharfer Kalk macht die Maulbeerfasern brüchig, sodass die Bögen auf dem Bambussieb zerreißen."
+          },
+          {
+            "t": "Gekochten Bast im klaren Bachlauf wässern, bis beim Sonnenbleichen jede Spur von Lauge ausgespült ist",
+            "stat": "cra",
+            "ok": "Gründliches Spülen im Bach beseitigt Laugenreste und sichert reinweiße Bögen, die nie vergilben.",
+            "ko": "Zu kurzes Spülen lässt Lauge zurück und bildet braune Ränder an den getrockneten Bögen."
+          },
+          {
+            "t": "Schwere nasse Bastbündel auf flachen Steinen mit Holzschlägeln klopfen, bis sich jeder Knoten gleichmäßig löst",
+            "stat": "str",
+            "ok": "Flaumweich und ohne einen einzigen Klumpen geklopft, fügen sich die Fasern zu straffen, glatten Bögen.",
+            "ko": "Ungleichmäßige Schläge hinterlassen grobe Faserknoten als unebene Buckel auf dem fertigen Papier."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch14",
+      "m": "scene",
+      "title": "Mineralpigment-Körnung im Wasserbad schlämmen für {a}",
+      "ladder": [
+        "Grünspan-Pulver für Schreintore",
+        "Rotocker-Erde für Tänzermasken",
+        "Azuritblau-Erz für Akademie-Schilderschrift",
+        "Malachitgrün-Pulver für Tempel-Lotustraufen",
+        "gebranntes Muschelkalkweiß für Adeligen-Wandschirme",
+        "Mennige-Zinnoberpulver für Amtsbanner-Wappen",
+        "Zinnober-Quecksilberrot für Mönchsgewänder",
+        "rohes Malachitgrün für Landschaften des Hofmaleramts",
+        "erlesenes Hämatit- und Lapislazuli-Pulver für Palasttraufen",
+        "feinste Naturmineralfarben für das Königsporträt"
+      ],
+      "scene": {
+        "setup": "Für {a} wird rohes Mineralgestein zerstoßen und im Wasser geschlämmt, um grobe und feine Farbstufen zu trennen. Zu fein gemahlener Mineralstaub wirkt kreidig blass, während zu grober Grieß im Leim nicht bindet und abblättert.",
+        "opts": [
+          {
+            "t": "Wasserhöhe und Absetzzeit in drei Schalen festlegen, um obere, mittlere und tiefe Farbstufen zu trennen",
+            "stat": "int",
+            "ok": "Kräftiger, tiefer Bodengrieß und zarter, heller Oberflächenstaub trennen sich sauber und entfalten volle Farbtiefe.",
+            "ko": "Ein Stoß gegen die Wannen beim Absetzen wirbelt groben Grieß und feinen Staub wieder durcheinander."
+          },
+          {
+            "t": "Kupferplatten mit Essig besprenkeln und die gewachsenen Grünspan-Kristalle hauchdünn mit Bambusmessern abschaben",
+            "stat": "cra",
+            "ok": "Reine blaugrüne Kristalle sammeln sich sauber ohne einen einzigen dunklen Kupferspan.",
+            "ko": "Gräbt die Klinge zu tief, schabt sie rohes Kupfer mit ab und trübt das Pigment dunkel ein."
+          },
+          {
+            "t": "Meistermalern abgestufte Farbmusterbücher vorlegen, um jede Körnungsstufe nach Verwendung zu bepreisen",
+            "stat": "cha",
+            "ok": "Begeistert von den leuchtenden Mustern nehmen die Meistermaler die gesamte Ausbeute von grob bis feinst unter Vertrag.",
+            "ko": "Knappe Erklärungen lassen die Maler grobe, kräftige Körnung für Ausschuss halten und Preisnachlässe fordern."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch15",
+      "m": "scene",
+      "title": "Patina und Belag mit saurem Essig neutralisieren: {a}",
+      "ladder": [
+        "ein grünfleckiges Messing-Waschbecken aus einer Schenke",
+        "kalkverkrustete Kupferrohre eines Thermalbads",
+        "salzzerfressene Eisenketten an einem Hafenpier",
+        "laugenfleckige Kupferschöpfer aus einer Färberei",
+        "rußgeschwärzte Bronze-Räuchergefäße eines alten Tempels",
+        "feuchtigkeitsrostige Eisenhelme aus der Amtswaffenkammer",
+        "tuscheverkrustete Kupfer-Letternplatten des Druckamts",
+        "regenfleckige Bronze-Regenmesserständer der Sternwarte",
+        "matt gewordene Bronze-Klangglocken des Hofmusikinstituts",
+        "angelaufene Messing-Opfergefäße des Ahnenschreins"
+      ],
+      "scene": {
+        "setup": "Hier geht es um {a}: Dicker alkalischer Belag und Grünspan müssen sauber gelöst werden, ohne das Grundmetall anzuätzen. Wirkt herber Schisandra-Sud oder Pflaumenessig zu lange ein, frisst die Säure nach dem Belag auch gesundes Metall an.",
+        "opts": [
+          {
+            "t": "Pflaumenessig passend zur Belagdicke verdünnen und das Stück sofort herausheben, sobald das Sprudeln endet",
+            "stat": "int",
+            "ok": "Die Korrosionskruste löst sich rückstandslos und der ursprüngliche Metallglanz kommt unversehrt zum Vorschein.",
+            "ko": "Zu starke Säure frisst sich durch den grünen Belag und ätzt feine Gravuren rau an."
+          },
+          {
+            "t": "Gelöste Säure sofort in mildem Aschenwasser neutralisieren, gründlich trocknen und dünn mit Öl einpolieren",
+            "stat": "cra",
+            "ok": "Säurereste werden vollständig neutralisiert, sodass später kein neuer grüner Belag mehr ausblüht.",
+            "ko": "Zu sparsames alkalisches Spülen lässt Säurereste beim Trocknen wieder blassgrün ausblühen."
+          },
+          {
+            "t": "Lagerverwalter klar in Neutralisationsspülung und Aufbewahrung mit Öltüchern einweisen",
+            "stat": "cha",
+            "ok": "Da sie die Chemie verstehen, halten die Verwalter das Metall in jedem Regal der Kammer blitzblank.",
+            "ko": "Unaufmerksame Gehilfen stapeln feuchte Gefäße aufeinander und holen den Rost direkt zurück."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch16",
+      "m": "scene",
+      "title": "Bienenwachs bleichen und härten für {a}",
+      "ladder": [
+        "rohes gelbes Wabenwachs aus Wildbienenstöcken",
+        "raucharme Bienenwachskerzen für nächtliche Studiersäle",
+        "weißes Nähwachs zum Glätten von Seidenfäden",
+        "Kiefernharz-Wachsgemisch zum Abdichten von Lederrüstung",
+        "klares raffiniertes Gelbwachs für Tempel-Altarlampen",
+        "hartes Zinnober-Siegelwachs für Amtsdepeschen",
+        "schrumpffreies Haltewachs für bewegliche Metalllettern",
+        "reines schneeweißes Salbenwachs für die Hofapotheke",
+        "rauchfreie Duftwachskerzen für Gesandtenbankette",
+        "schneeweißes Hofwachs zum Siegeln von Palastprotokollen"
+      ],
+      "scene": {
+        "setup": "Um {a} zu veredeln, schmilzt man Wabenreste und Honig über kochendem Wasser aus, schabt dünne Bänder ab und bleicht sie unter Sonne und Tau. Rückstände erzeugen schwarzen Kerzenrauch, während falsche Härte im Sommer einsackt oder im Winter reißt.",
+        "opts": [
+          {
+            "t": "Saisonale Anteile von Kiefernharz und Pflanzenöl im Bienenwachs berechnen, um die ideale Festigkeit zu treffen",
+            "stat": "int",
+            "ok": "Das fertige Wachs reißt weder bei bitterem Frost noch wird es in der Hochsommerhitze weich.",
+            "ko": "Zu viel Kiefernharz macht abgekühlte Blöcke spröde und erzeugt beim Brennen klebrigen schwarzen Ruß."
+          },
+          {
+            "t": "Geschmolzenes Wachs in blütenblattdünnen Flocken auf kaltes Wasser abschöpfen und oft in heller Sonne wenden",
+            "stat": "cra",
+            "ok": "Gelbstich und Stockgeruch schwinden völlig und hinterlassen durchscheinend jadeweiße Wachsflocken.",
+            "ko": "Dicke Platten bleichen nur an der Außenschicht und schließen innen gelbe Honigreste ein."
+          },
+          {
+            "t": "Direkthandel mit Bergimkern aus Gangwon eröffnen, um unverfälschte Erstlingswaben zu beziehen",
+            "stat": "biz",
+            "ok": "Reine Rohwaben ohne Steinstaub oder Talg steigern die Ausbeute an raffiniertem Wachs enorm.",
+            "ko": "Ein Zwischenhändler streckt das Wabengewicht mit Rindertalg, sodass die Kessel wild überschäumen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch17",
+      "m": "scene",
+      "title": "Rohschwefel hochrein sublimieren für {a}",
+      "ladder": [
+        "Zündschwefelpulver für den Herd",
+        "grobe Erdschwefel-Brocken aus Thermalquellen",
+        "Räucherschwefel-Stücke gegen Obstbaumschädlinge",
+        "raffiniertes Schwefelpulver für Leuchtturmsätze",
+        "hochreine Schwefelkristalle für Sprengzündschnüre",
+        "nachraffiniertes Schwefelmehl aus dem Waegwan-Handel",
+        "trockenes Schwefelgestein für Festungskammern",
+        "fein gemahlenes Zündschwefelpulver für Schiffskanonen",
+        "ultrareine Schwefelblüte für Musketenschießpulver",
+        "erstklassiges Schwefelpulver für geheime Arsenalwaffen"
+      ],
+      "scene": {
+        "setup": "Um {a} von Steingrieß und Arsen zu befreien, erhitzt man Roherz in gusseisernen Töpfen, sodass aufsteigender Dampf unter gekühlten Hauben wie gelbe Blüten kondensiert. Jedes Luftleck entzündet blaue Flammen und verbrennt alles zu beißendem Qualm.",
+        "opts": [
+          {
+            "t": "Ofenklappen eng drosseln, um die Hitze genau in der ruhigen Verdampfungszone des Schwefels zu halten",
+            "stat": "int",
+            "ok": "Ohne Feuer zu fangen steigt ruhiger gelber Dampf auf und überzieht die Hauben dick mit leuchtend reiner Schwefelblüte.",
+            "ko": "Zu schwach erhitzte Töpfe verdampfen die Ladung nicht und brennen am Boden zu dunkler Teerschlacke fest."
+          },
+          {
+            "t": "Fugen zwischen Topf und Haube mit Schamotte und Salzpaste fest abdichten, um Außenluft völlig auszusperren",
+            "stat": "cra",
+            "ok": "Kein Hauch beißenden Rauchs entweicht; Steingrieß bleibt zurück und oben sammelt sich reiner sublimierter Schwefel.",
+            "ko": "Rissiger Lehm zieht Luft ein und lässt blaue Flammen aufschießen, bis Sand den Topf erstickt."
+          },
+          {
+            "t": "Arbeitsplätze gegen den Wind anordnen und mit nassen Tüchern sowie Kalkwasserbottichen gegen beißende Dämpfe ausstatten",
+            "stat": "tac",
+            "ok": "Dank durchdachter Sicherheitsordnung gelingt die Großraffination reibungslos, ohne dass auch nur ein Arbeiter hustet.",
+            "ko": "Drehender Wind treibt Dämpfe über den Hof, verjagt die Mannschaft und lässt die Herdfeuer ausgehen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch18",
+      "m": "scene",
+      "title": "Stahl-Abschreckbäder ansetzen für {a}",
+      "ladder": [
+        "Kaltwassertröge zum Härten von Sicheln und Hacken",
+        "Salzlake-Becken für Steinmetzmeißel und Hämmer",
+        "Perillaöl-Bottiche für federnde Jagdspeere",
+        "Tonschlamm-Bäder gegen Risse in Hobelklingen",
+        "Laugenbecken zum Härten von Postpferd-Hufnägeln",
+        "Ölwasser-Tröge für die Schärfe von Wachtrabant-Säbeln",
+        "Massen-Abschreckbäder für Festungs-Pfeilspitzen",
+        "rostschützende Heißölbäder für Kriegsschiff-Klammern",
+        "stoßdämpfende Geheim-Abschrecklaugen für Arsenalpanzer",
+        "zweistufige Kühlbäder für königliche Prunkklingen"
+      ],
+      "scene": {
+        "setup": "Für {a} gilt: Badwärme und Mischung steuern, wie schnell glühender Stahl abkühlt, und entscheiden über Härte oder Zähigkeit. Reines Kaltwasser macht Stahl spröde mit Haarrissen, während pures Öl Federkraft auf Kosten einer weichen Schneide wahrt.",
+        "opts": [
+          {
+            "t": "Das Abendrot-Glühen des Stahls auf Salz- und Ölgehalt des Bads abstimmen, um die Abkühlung zu dosieren",
+            "stat": "int",
+            "ok": "Die Schneiden härten eisig scharf aus, während der Kern geschmeidig bleibt wie grüner Bambus.",
+            "ko": "Übersalzene Lake schreckt den glühenden Stahl zu heftig ab und treibt einen scharfen Riss durch den Rohling."
+          },
+          {
+            "t": "Klingenrücken dick mit Ton-Holzkohle-Schlicker bestreichen, damit der Rücken langsamer abkühlt als die scharfe Schneide",
+            "stat": "cra",
+            "ok": "Eine saubere wellige Härtelinie bildet sich an der Schneide, die Eisen durchtrennt, ohne auszubrechen.",
+            "ko": "Feuchter Ton blättert beim Eintauchen ab und verzieht die Klinge durch ungleiche Abkühlung."
+          },
+          {
+            "t": "Im genauen Takt mit den Schmieden nach kurzem Wassertauchen direkt in warmes Öl wechseln",
+            "stat": "spe",
+            "ok": "Makelloses Timing vereint wassergehärtete Schärfe mit ölangelassener Zähigkeit in einer Meisterklinge.",
+            "ko": "Ein Moment des Zögerns zwischen den Bottichen lässt den Stahl stumpf abkühlen und erzwingt neues Erhitzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch19",
+      "m": "scene",
+      "title": "Kalk-Reiskleister-Mörtel anmischen für {a}",
+      "ladder": [
+        "Kalkkitt-Paste zum Abdichten von Brunnenrändern",
+        "harte Kalkputz-Masse gegen Rattenlöcher in Stadtspeichern",
+        "Unterwasser-Mörtelmasse für steinerne Brückenpfeiler",
+        "zähe Brüstungsmörtel-Masse für Festungswälle",
+        "weiße Kalkputz-Schicht zum Abdichten von Ahnenschreinen",
+        "Rotton-Kalkmischung gegen Wellen an Hafenmolen",
+        "luftdichte Isolierkalk-Schichten für königliche Eiskeller",
+        "feuchtigkeitshemmende Kalkputz-Mischung für Staatsarchive",
+        "hochfeste Grabmörtel-Masse für königliche Steinkammern",
+        "königliche Mörtelmischung für Hauptpalast-Terrassen"
+      ],
+      "scene": {
+        "setup": "Für {a} mischt man frisch gelöschten Branntkalk, feinen Sand und gelbe Erde mit Klebreispaste und gekochtem Seetangsud. Ungelöschte Klumpen sprengen Wände nach dem Aushärten auf, während zu viel Reiskleister zu schildkrötenpanzerartigen Rissen schrumpft.",
+        "opts": [
+          {
+            "t": "Testziegel mit wechselnden Anteilen von Löschkalk, Erde, Sand und Reiskleister aushärten, um das Schwinden zu prüfen",
+            "stat": "int",
+            "ok": "Ausgehärteter Mörtel wird felsenhart ohne den kleinsten Haarriss und weist jeden Regentropfen ab.",
+            "ko": "Zu viel Reiskleister trocknet die Außenhaut zu rasch aus und überzieht die Fläche mit einem Netz feiner Risse."
+          },
+          {
+            "t": "Branntkalk sparsam mit Wasser besprenkeln, um Hitze abzuleiten, und dann fein sieben, um ungelöschte Steinchen aufzufangen",
+            "stat": "cra",
+            "ok": "Mehlfeiner Löschkalk lässt sich samtglatt verputzen, ohne später auf fertigen Wänden Blasen zu werfen.",
+            "ko": "Ungelöschte Kalkkörner geraten in die Mischung und sprengen pockennarbige Krater in den Putz."
+          },
+          {
+            "t": "Treibe die Arbeiter an dampfenden Kalkgruben an, Seetangsud gleichmäßig einzukneten, ehe die Masse steif wird",
+            "stat": "cha",
+            "ok": "Im Gleichtakt arbeiten die Trupps den Seetangschleim gleichmäßig ein und treiben die Bindekraft auf den Höhepunkt.",
+            "ko": "Schlechte Abstimmung lässt eine Ecke vorzeitig erstarren und verdirbt den halben Mörtel."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch20",
+      "m": "scene",
+      "title": "Gerbbrühe für {a} ansetzen",
+      "ladder": [
+        "zähe Rindsrohhaut für Holzfäller-Tragegestelle",
+        "geschmeidiges Schafsleder für Schmiedeblasebälge",
+        "wasserdichtes Pferdeleder für Kuriersatteldecken",
+        "feuchtigkeitsabweisendes Rehleder für Pulverbeutel",
+        "festes Hirschleder für Offiziersköcher und Bogenfutterale",
+        "federnde Stierhaut für große Trommeln der Hofmusik",
+        "salzbeständiges Schweinsleder für Marinestiefel",
+        "leichtes gegerbtes Leder für Brigantinenfutter",
+        "glänzendes Weißleder für Gesandten-Prunkzaumzeug",
+        "feinstes gegerbtes Leder für den Königssattel"
+      ],
+      "scene": {
+        "setup": "Um {a} zuzurichten, löst Kalkwasser Haare und Fett, ehe die Häute für fäulnisfeste Geschmeidigkeit in Eichenrinden-Tannin oder Alaunsalz-Lauge ziehen. Restkalk macht die Narbung im Tannin hart wie ein Brett.",
+        "opts": [
+          {
+            "t": "Restkalk in vergorener Kleiesäure beizen und die Eichenrinden-Gerbstärke schrittweise erhöhen",
+            "stat": "int",
+            "ok": "Das Tannin dringt bis in den Kern vor und ergibt fäulnisfestes Leder, geschmeidig wie schwere Seide.",
+            "ko": "Direktes Einlegen in starke Gerblauge härtet nur die Außenschicht über einem rohen Kern."
+          },
+          {
+            "t": "Emulgiertes Perillaöl gleichmäßig einreiben und im Rauch eine wasserabweisende Schicht aushärten",
+            "stat": "cra",
+            "ok": "Das fertige Leder weist Regen wie Schweiß ab und bleibt selbst in eisigen Böen biegsam.",
+            "ko": "Gestautes Öl und heißer Rauch rollen die Hautränder steif und faltig nach innen."
+          },
+          {
+            "t": "Schwere nasse Häute straff auf Rahmen spannen und mit runden Schabmessern unermüdlich entlang der Faser walken",
+            "stat": "str",
+            "ok": "Zähe Sehnen geben gleichmäßig nach und verleihen dem Leder einheitliche Dicke und Spannkraft.",
+            "ko": "Zu hartes Schaben reißt dünnes Flankenleder ein und drückt den Marktwert."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch21",
+      "m": "scene",
+      "title": "Essiggärung für {a} wiederherstellen",
+      "ladder": [
+        "umgeschlagene Reiswein-Maischekrüge hinter einer Schenke",
+        "klaren Schisandra-Essig zum Aufhellen von Färberdistel",
+        "starken Gersten-Säureessig zum Scheuern von Messing",
+        "Kiefernnadel-Braunreisessig für Tempel-Eingelegtes",
+        "hochsauren Pflaumenessig für Grünspan auf Kupfer",
+        "gereiften Getreideessig für Kreis-Heilkräuter",
+        "Zitrusessig gegen Skorbut auf Seereisen",
+        "kristallklaren Weißessig für Hofgarderoben-Seide",
+        "extra scharfen Feinessig für Mineralarzneien",
+        "aromatischen Tafelessig für Palastmahlzeiten"
+      ],
+      "scene": {
+        "setup": "Geht es um {a}, säuert der Alkohol nicht mehr sauber durch, bildet seltsame Schimmelhäute oder verliert an Schärfe. Ausgewogene Luftzufuhr, Wärme und Grundweinstärke sind für eine gesunde Essigmutter entscheidend.",
+        "opts": [
+          {
+            "t": "Alkoholgehalt und Säure durch Probe und Dichte prüfen, ehe warmer Grundwein und lebende Essigmutter zugegeben werden",
+            "stat": "int",
+            "ok": "Ein dünner weißer Essigmutterschleier breitet sich gleichmäßig aus und bringt beißend frische Säure.",
+            "ko": "Zu viel starker Branntwein tötet die Essigkultur sofort und bringt die Gärung zum Erliegen."
+          },
+          {
+            "t": "Krugöffnungen mit luftigem Hanftuch gegen Fliegen abdecken und fremden Schaum sauber abschöpfen",
+            "stat": "cra",
+            "ok": "Kristallklarer, duftender Essig reift ohne Fehlnote heran, geschätzt in Werkstatt wie Küche.",
+            "ko": "Lockere Hanfränder lassen Essigfliegen eindringen und trüben den gesamten Krug faulig."
+          },
+          {
+            "t": "Günstige Weinreste von örtlichen Brauereien ankaufen und in großen Mengen zu Werkstattsäure vergären",
+            "stat": "biz",
+            "ok": "Aus überschüssiger Maische entsteht einträglicher Säureessig für alle Färbereien am Ort.",
+            "ko": "Verdorbene Maische in den Lieferungen verbreitet üblen Gestank ohne brauchbare Säure."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch22",
+      "m": "scene",
+      "title": "Schmelzversuche mit Glasfluss für {a}",
+      "ladder": [
+        "Salzglasur-Glanzscherben für Tonkrüge",
+        "grüne Niedrigbrand-Bleiglasurziegel für Dachtraufen",
+        "klare Glasperlen als Bergkristallersatz für Brillenmacher",
+        "dünne Klarsichtscheiben als Windschutz für Öllampen",
+        "Cloisonné-Emaille-Probetafeln für Hofmaler",
+        "dicke Tageslichtscheiben für Kreispulvermagazine",
+        "Fünf-Farben-Emaillefritte für Gesandtschaftsgaben",
+        "plane Schauglasdeckel für Observatoriums-Messgeräte",
+        "Jadeit-Imitatperlen für höfische Zeremonialgewänder",
+        "makellose Klarglas-Kugeln für die Sänfte des Königs"
+      ],
+      "scene": {
+        "setup": "Für {a} schmilzt man zerkleinerten Weißquarz mit Mennige oder Pottasche im Testtiegel, um den Schmelzpunkt zu senken. Zu wenig Flussmittel lässt trübe Körner zurück, zu viel verläuft wässrig oder wirft Blasen.",
+        "opts": [
+          {
+            "t": "Quarz-, Salpeter- und Mennige-Anteile in nummerierten Tiegeln abstufen und Hitze samt Klarheit notieren",
+            "stat": "int",
+            "ok": "Du findest das perfekte Mischungsverhältnis, das blasenfrei und klar wie Bergkristall schmilzt.",
+            "ko": "Übersehene Eisenspuren in der Holzasche färben das Klarglas dunkel flaschengrün."
+          },
+          {
+            "t": "Weißen Quarz glühend in kaltem Wasser abschrecken, zerstoßen und zu mehlfeinem Sand sieben",
+            "stat": "cra",
+            "ok": "Das seidige Quarzmehl schmilzt selbst bei mäßiger Hitze gleichmäßig und knotenfrei zu Klarglas.",
+            "ko": "Verirrte grobe Quarzkörner bleiben als weiße Steinchen eingeschlossen und sprengen erkaltete Scheiben."
+          },
+          {
+            "t": "Die Glut im Kühlofen bei verschlossener Tür stufenweise drosseln, damit das Glas spannungsfrei abkühlt",
+            "stat": "tac",
+            "ok": "Langsames Abkühlen ohne Spannung ergibt zähes Klarglas, das leichten Hammerschlägen standhält.",
+            "ko": "Ein ungeduldiger Gehilfe öffnet die Ofentür zu früh und lässt die heißen Scheiben im kalten Zug zerspringen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch23",
+      "m": "scene",
+      "title": "Signalrauch und Leuchtfeuer für {a} mischen",
+      "ladder": [
+        "dichte Weißrauch-Ladungen gegen Küstennebel",
+        "Kiefernharz-Schwarzrauchkugeln für Festungsalarme",
+        "blaugrünes Kupfer-Signalpulver für Hafenpatrouillen",
+        "gelbe Natrium-Leuchtröhren für Eilpost-Stafetten",
+        "karmesinrote Salpeter-Leuchtsignale für Grenztürme",
+        "sturmfeste Rauchbüchsen für Bergwarten",
+        "Fünf-Farben-Kommandofackeln für Flottenflaggschiffe",
+        "helle Gefechtsfeld-Leuchtsätze für Nachtartillerie",
+        "dichte Rauchbomben für die Namsan-Feuertürme",
+        "farbige Feuerwerkssätze für königliche Heerschauen"
+      ],
+      "scene": {
+        "setup": "Die Rezeptur für {a} verlangt hohe, windstabile Rauchsäulen am Tag und unverwechselbare Flammenfarben bei Nacht. Feuchtigkeit oder falsche Brennhitze drücken den Rauch zu Boden und bleichen Farbfeuer weißlich aus.",
+        "opts": [
+          {
+            "t": "Grünspan, Salz und Salpeter mit abgestimmten Oxidationsmitteln für klare Flammenspektren paaren",
+            "stat": "int",
+            "ok": "Unverkennbar blaugrüne und tiefrote Flammen schießen empor und sichern klare Nachtsignale.",
+            "ko": "Dichter Schwefelqualm verdeckt den Flammenkern und macht die Farben auf Distanz unkenntlich."
+          },
+          {
+            "t": "Rauchsätze in Schichten aus Bienenwachs und Ölpapier hüllen, damit sie selbst im Monsun sofort zünden",
+            "stat": "cra",
+            "ok": "Selbst im feuchten Nebel fangen die Lunten sofort Feuer und schicken gerade Rauchsäulen himmelwärts.",
+            "ko": "Zu dickes Siegelwachs erstickt die Lunte, bevor die Hauptladung zündet."
+          },
+          {
+            "t": "Feuerturm-Wachen darin schulen, die Zugklappen je nach Windrichtung und Nässe einzustellen",
+            "stat": "cha",
+            "ok": "Die Wachen beherrschen die Zugregelung rasch und senden lückenlose Rauchzeichen durch Sturmböen.",
+            "ko": "Ein verwirrter Posten schließt alle Zugklappen und erstickt die Ladung mitten im Signal."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch24",
+      "m": "scene",
+      "title": "Schädlings- und Schimmelschutz für {a} verräuchern",
+      "ladder": [
+        "Pfefferschalen-Sud gegen Bücherwürmer in Schulregalen",
+        "Schwefelasche gegen Fäulnis in Sutra-Druckstockhallen",
+        "Kampferkristalle zum Schutz von Seidenlagern",
+        "Pech-Kolophoniumöl gegen Bohrwürmer in Schiffsplanken",
+        "Branntkalk-Trockentiegel für feuchte Registergewölbe",
+        "gelbe Korkbaumfarbe zur Bewahrung adliger Rollbilder",
+        "Alaun-Schnurbaum-Sud für Arsenal-Pfeilbefiederung",
+        "Räucherharz für versiegelte Regale der Hofbibliothek",
+        "natürlichen Archivschutz für die Odaesan-Annalen",
+        "ungiftigen Weihrauchschutz für Ahnenschrein-Siegel"
+      ],
+      "scene": {
+        "setup": "Die Behandlung für {a} muss Silberfischchen und Schimmelsporen restlos tilgen, ohne Tusche, Seide oder bemaltes Holz auszubleichen. Unachtsamer Schwefelrauch entfärbt Schrift und Stoff, während Nässe rohe Schutzmittel in hässliche Flecken verwandelt.",
+        "opts": [
+          {
+            "t": "Bittere Korkbaumrinde mit sublimiertem Kampferdampf zu farbechtem Schutz verbinden",
+            "stat": "int",
+            "ok": "Tusche und bemalte Seide bleiben frisch wie neu, während Bücherwürmer und Schimmelsporen völlig verschwinden.",
+            "ko": "Falsche Säure bleicht blaue Seideneinbände beinahe fleckig gelb aus."
+          },
+          {
+            "t": "Kampferholzspäne dampfdestillieren und schneeweiße Kristalle exakt in Maulbeerpapier-Beutel füllen",
+            "stat": "cra",
+            "ok": "Kein einziger Ölfleck bleibt zurück, während zarter Kampferduft jeden Winkel durchdringt.",
+            "ko": "Unreines Kampferöl sickert durch die Papierbeutel und hinterlässt Fettflecken an Buchecken."
+          },
+          {
+            "t": "Fensterritzen mit Papier luftdicht verkleben und Luftzüge lenken, bis der Rauch jeden Sparrenwinkel erreicht",
+            "stat": "tac",
+            "ok": "Selbst kleine Räuchermengen füllen die hohen Deckenfugen gleichmäßig und stoppen jeden Fraß.",
+            "ko": "Schlecht geplante Lüftung staut den Rauch in einer Ecke und lässt die Gegenseite ungeschützt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ch25",
+      "m": "scene",
+      "title": "Genormtes Handbuch ausarbeiten: {a}",
+      "ladder": [
+        "ein Laugenstärke-Notizbuch einer Viertelsfärberei",
+        "ein Mineralglasur-Mischbuch eines Töpferofens",
+        "ein Leim- und Lackhandbuch für Marktwerkstätten",
+        "ein Kreis-Merkbuch für Bronze und Abschrecken",
+        "ein Provinz-Handbuch zur Salpetergewinnung",
+        "ein Flottenhandbuch für Rumpflack und Signalfeuer",
+        "ein Druckerei-Regelwerk für Lettern und Tusche",
+        "ein bebildertes Färbe-Kompendium der Hofgarderobe",
+        "ein Pulverrezept-Handbuch des Königlichen Arsenals",
+        "das Große Kompendium der Scheidekunst für alle Provinzen"
+      ],
+      "scene": {
+        "setup": "Um {a} zu verfassen, müssen geheime Faustregeln, Hitzezeichen und Fehlerbilder in exakte Gewichte zum Nachmachen übertragen werden. Alte Meister hüten ihr Brot eifersüchtig hinter vagen Antworten.",
+        "opts": [
+          {
+            "t": "Mündliche Rezepte in Testtiegeln auf Feinwaagen nachstellen und Schätzungen in exakte Gewichte fassen",
+            "stat": "int",
+            "ok": "Vage Handvoll-Angaben werden zu klaren Waagestrichen und Reaktionszeichen und senken den Ausschuss sofort.",
+            "ko": "Ausgelassene Unterschiede in der Erzreinheit bringen auswärtige Werkstätten immer wieder zum Scheitern."
+          },
+          {
+            "t": "Echte Mineralfarbproben und Kristallskizzen neben jeden Schritt malen als klare Werkstatthilfe",
+            "stat": "cra",
+            "ok": "Selbst des Lesens unkundige Ofenknechte erkennen den richtigen Moment direkt an Flammen- und Schaumskizzen.",
+            "ko": "Fehlerhaftes Leimbindemittel dunkelt gemalte Farbproben beim Lagern nach und verfälscht die Töne."
+          },
+          {
+            "t": "Alten Meistern Namensnennung und amtliche Ehre im Werk zusichern, um echtes Vertrauen zu gewinnen",
+            "stat": "cha",
+            "ok": "Gerührt von bleibender Ehre teilen die alten Meister lebenslange Feuergeheimnisse ohne Vorbehalt.",
+            "ko": "Zu schroffes Drängen weckt Groll, sodass ein entscheidender Brennschritt auffällig fehlt."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1018 @@
+{
+  "job": "bio",
+  "name": "Biologe",
+  "chapters": [
+    "Junger Grasinsekten-Sammler",
+    "Lehrling der Naturkunde",
+    "Bezirks-Pflanzenbeobachter",
+    "Gärungsforscher für Hefeblüten",
+    "Chronist der Insektenhäutung",
+    "Prüfer für Fischwanderungen",
+    "Naturkundesammler des Südens",
+    "Seidenbau-Berater des Hofkleideramts",
+    "Meereskompendium-Herausgeber im Gyujanggak",
+    "Großnaturforscher von Joseon"
+  ],
+  "templates": [
+    {
+      "id": "bi01",
+      "m": "scene",
+      "title": "Bestäubung zwischen {a} beobachten",
+      "ladder": [
+        "Kürbisblüten am Zaun und Hummeln",
+        "Garten-Kohlblüten und Weißlingen",
+        "Hügel-Azaleen und Bergbienen",
+        "Bach-Schwertlilien und Schwebfliegen",
+        "Obstgarten-Birnblüten und heimischen Honigbienen",
+        "Kiefernwald-Stachelesche und Schwalbenschwänzen",
+        "Namhae-Rapsfeldern und Wildbienenschwärmen",
+        "Jirisan-Kornelkirschen und Felsenbienen",
+        "Gelehrtendorf-Pflaumenblüten und Mauerbienen",
+        "Palastgarten-Pfingstrosen und Goldbienen"
+      ],
+      "scene": {
+        "setup": "Zwischen {a} beobachtest du, wie gelber Blütenstaub an Insektenbeinen haften bleibt und auf Narben gestreift wird, und vergleichst den Fruchtansatz offener mit fein umhüllten Blüten.",
+        "opts": [
+          {
+            "t": "Ausgewählte Blütenstände in feine Ramiesäckchen hüllen, um den Fruchtansatz mit und ohne Insektenbesuch zu vergleichen",
+            "stat": "tac",
+            "ok": "Nur an von Insekten besuchten Zweigen schwellen pralle Früchte, was die entscheidende Rolle der Bestäubung beweist.",
+            "ko": "Stürmischer Regen löst die Ramiebänder, sodass Bienen in die verhüllten Kontrollzweige schlüpfen."
+          },
+          {
+            "t": "Ein Vergrößerungsglas dicht heranhalten und Pollenkörner an Hinterbeinen und Rüsseln skizzieren",
+            "stat": "cra",
+            "ok": "Stachelige und runde Pollenstrukturen jeder Blüte füllen ein kunstvolles Insekten-und-Blumen-Album.",
+            "ko": "Beim nahen Heranbeugen zum Scharfstellen scheuchst du das sammelnde Insekt auf und es fliegt fort."
+          },
+          {
+            "t": "Besuchende Insektenarten nach Blütenfarbe und Hauptduftzeiten ordnen",
+            "stat": "int",
+            "ok": "Tagblühende rote und nachts duftende weiße Blüten locken gezielt ganz eigene Insektenbesucher an.",
+            "ko": "An einem kühlen, trüben Tag bleiben die Blüten ohne Besuch und deine Seiten leer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi02",
+      "m": "scene",
+      "title": "Häutungsstadien bei {a} aufzeichnen",
+      "ladder": [
+        "frisch geschlüpften Maulbeer-Seidenraupen",
+        "ländlichen Seidenraupen im dritten Stadium",
+        "wilden Bergmaulbeer-Seidenraupen",
+        "Eichenblatt-Tussah-Seidenraupen",
+        "weißen Seidenraupen der Bezirkszucht",
+        "Götterbaum-Seidenspinner-Raupen",
+        "edlen Weißraupen der Staatszucht",
+        "Seonjamdan-Tributraupen mit Purpurkokon",
+        "Goldkokon-Seidenraupen des Hofkleideramts",
+        "hofeigenen Stammraupen für den Ritus der Königin"
+      ],
+      "scene": {
+        "setup": "Täglich verfolgst du Häutungsruhen und abgestreifte Häute bei {a} und regelst Wärme sowie Blatttrockenheit vom Einspinnen über die Verpuppung bis zum Schlüpfen des Falters.",
+        "opts": [
+          {
+            "t": "Kopfkapselbreite und Körperlängen-Verhältnis über alle vier Häutungsruhen messen",
+            "stat": "int",
+            "ok": "Vier Häutungen zeigen eine klare Wachstumskurve von Körpergröße und reifenden Spinndrüsen.",
+            "ko": "Du hältst ruhende Raupen vor der Häutung für krank und reißt gesunde Tiere aus der Reihe."
+          },
+          {
+            "t": "Achterschwünge der Spinndüse skizzieren, um innere und äußere Kokonschichten abzubilden",
+            "stat": "cra",
+            "ok": "Ununterbrochene Achterschleifen des Seidenfadens treten auf detaillierten Tafeln klar hervor.",
+            "ko": "Zu frühes Aufschneiden eines frischen Kokons verletzt die weiche Puppe vor Ende der Verwandlung."
+          },
+          {
+            "t": "Abgetupfte Blätter und sanften Durchzug auf Bambushorden für reibungslose Häutungen vergleichen",
+            "stat": "tac",
+            "ok": "Trockene, frische Blätter und milde Wärme sichern verlässliche Regeln für makelloses Häuten.",
+            "ko": "Zu große Kohlenglut dörrt die Nachtluft aus, sodass alte Häute am Rücken festtrocknen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi03",
+      "m": "scene",
+      "title": "Gärschimmelblüten auf {a} prüfen",
+      "ladder": [
+        "Gersten- und Weizenhefekuchen aus der Hüttenküche",
+        "Reisstrohseilen um Hof-Sojabohnenblöcke",
+        "Mungobohnen-Hefeziegeln aus der Schenke",
+        "fermentierten Bohnenlaiben im Klosterspeicher",
+        "Klebreis-Birnblüten-Kuchen der Stadtbrauerei",
+        "Weizenkleie-Meisterkuchen der Kaufmannsgilde",
+        "berühmten Duftwein-Hefelaiben aus Wansan",
+        "Provinz-Tributkuchen für Heilwein",
+        "Weißwasser-Hefescheiben des Saongwon",
+        "Klare-Wein-Tributkuchen der Hofbrauerei"
+      ],
+      "scene": {
+        "setup": "Du prüfst Wärme und Feuchte, bei denen weißer und goldener Schimmel gleichmäßig auf {a} blüht, und verhütest blauschwarzen Verderb, der Wein und Sojapaste säuert.",
+        "opts": [
+          {
+            "t": "Testziegel über warmer Bodenseite, kühlerem Raumende und luftiger Veranda aufhängen und Farben prüfen",
+            "stat": "tac",
+            "ok": "Milde Wärme ohne schwüle Nässe erweist sich als Schlüssel für duftende gelbweiße Blüten.",
+            "ko": "Starke Hitze am Feuerzug backt die Kruste steinhart, während der feuchte Kern innen säuert."
+          },
+          {
+            "t": "Kuchen luftig in Kiefernnadeln und Reisstroh betten, um Kondenswasser zu meiden und tiefes Wachstum zu fördern",
+            "stat": "cra",
+            "ok": "Nützliche Fäden ziehen sauber entlang der Halme ins Innere und zeigen beim Teilen makellose Kerne.",
+            "ko": "Zu dichtes Einwickeln in Strohmatten staut Schwitzwasser und lässt blauschwarze Flecken wuchern."
+          },
+          {
+            "t": "Genaue Feuchtegrenzen zwischen süß-nussigem weißem Flaum und muffigem Verderb aufzeichnen",
+            "stat": "int",
+            "ok": "Tabellen zu Duft und Flaumfarbe lassen Brauer den Gärerfolg sofort an der Nase ablesen.",
+            "ko": "Das Wenden wird verpasst, sodass bittere Feuchte über die Unterseite kriecht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi04",
+      "m": "scene",
+      "title": "Trübwasser-Klärung mit {a} testen",
+      "ladder": [
+        "Wasserlinsen in einem Hinterhof-Tonbecken",
+        "wilden Wasserhyazinthen aus Reisgräben",
+        "Wassernuss-Rosetten aus einem Dorfteich",
+        "Grundnessel-Matten aus Bachschnellen",
+        "Kalmus-Horsten am städtischen Lotusteich",
+        "Seerosen und Schilf aus einem Tempelteich",
+        "Wasserreis-Schilfbeständen am Staudamm",
+        "Rohrkolben und Lotos im Sungkyunkwan-Graben",
+        "Zwerg-Rohrkolben am Gyeonghoeru-Teich",
+        "Wasserlotos-Beeten im Buyongji-Palastgarten"
+      ],
+      "scene": {
+        "setup": "Mit Proben von {a} in Krügen voll Schlammwasser beobachtest du, wie Schlick sinkt und das Wasser klar wird, um die Reinigungskraft von Wurzelhaaren und Winzlingen zu messen.",
+        "opts": [
+          {
+            "t": "Bepflanzte Krüge neben leere Kontrollkrüge stellen, um Klarheit und Geruchsschwund zu vergleichen",
+            "stat": "tac",
+            "ok": "Bepflanzte Krüge klären bis zu den Kieselsteinen auf und verlieren den Geruch, was lebende Pflanzen als Reiniger beweist.",
+            "ko": "Im tiefen Schatten welken die Pflanzen, sodass faulende Blätter das Wasser noch stärker trüben."
+          },
+          {
+            "t": "Eine weiße Porzellanscheibe mit Tuschezeichen hinablassen, um die Sichttiefe Kerbe für Kerbe zu messen",
+            "stat": "cra",
+            "ok": "Stetig größere Sichttiefen belegen das Tempo der Reinigung in klaren, unstrittigen Zahlen.",
+            "ko": "Beim zu tiefen Absenken stößt die Scheibe auf Schlamm und wirbelt abgesetzten Schlick wieder auf."
+          },
+          {
+            "t": "Schlammflocken an Wurzelhaaren samt winzigen Wasserflöhen zwischen den Fasern untersuchen",
+            "stat": "int",
+            "ok": "Wurzelhaare und Kleinstlebewesen erweisen sich als Partner in einem natürlichen Filterkreislauf.",
+            "ko": "Beim bloßen Abkratzen von Grünalgen übersiehst du die eifrig fressenden Wasserflöhe an den Wurzeln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi05",
+      "m": "scene",
+      "title": "Laichzüge bei {a} verfolgen",
+      "ladder": [
+        "Elritzenschwärmen in Bergbächen",
+        "Blass- und Dunkeldöbeln in Fluss-Schnellen",
+        "Meeräschen-Schwärmen im Mündungsschilf",
+        "Ostmeer-Lachsen im Fluss Namdaecheon",
+        "Ayu-Schwärmen in den Seomjingang-Schnellen",
+        "Flusskugelfischen bei Mapo am Hangang",
+        "Sardellen-Alsen an der Geumgang-Mündung",
+        "Gelb-Umber-Schwärmen vor Westmeer-Chilsan",
+        "Heringen und Makrelen vor den Heuksan-Inseln",
+        "Wanderfischen zwischen Joseons Flüssen und Meeren"
+      ],
+      "scene": {
+        "setup": "Du folgst den Zügen und Gezeiten von {a} und kartierst Schnellen sowie Seegraswiesen, wo Rogen schlüpft und Brut je nach Kälte und Kies überlebt.",
+        "opts": [
+          {
+            "t": "Erfahrene Fischer befragen, um Wasserfarbe und Windzeichen für jede Ankunft aufzuzeichnen",
+            "stat": "cha",
+            "ok": "Lebendige Überlieferungen verknüpfen Pfirsichblüte und Gerstenreife mit dem Zug jedes Schwarms.",
+            "ko": "Aus Furcht vor einer Steuerzählung schicken misstrauische Fischer dich zu leeren Flussbiegungen."
+          },
+          {
+            "t": "Reife des Rogens gefangener Fische mit klebrigen Eigelegen auf Schnellenkieseln abgleichen",
+            "stat": "int",
+            "ok": "Brackwasser-Zonen und flussaufwärts liegende Kies-Laichgründe fügen sich zu einer Öko-Karte.",
+            "ko": "Abgelaichte Rückkehrer verfälschen deine Schätzung der eigentlichen Hauptlaichzeit."
+          },
+          {
+            "t": "Durch kühle Morgenschnellen und Felsenbuchten waten, um geschützte Jungfisch-Wirbel zu finden",
+            "stat": "str",
+            "ok": "Von Wasserpflanzen beschattete Kiesbuchten schützen die Brut vor Räubern direkt vor deinen Augen.",
+            "ko": "Ein Ausrutscher in den Stromschnellen durchnässt dein Notizbuch und zwingt zum Abschreiben der Hälfte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi06",
+      "m": "scene",
+      "title": "Pilzmyzel-Fäden in {a} züchten",
+      "ladder": [
+        "einem morschen Eichenstumpf am Hügelhang",
+        "einem gestürzten Hainbuchenstamm im Tal",
+        "einem alten Kastanienstumpf im Hain",
+        "einem schattigen Ulmenstammfuß",
+        "feinen Erdwurzeln unter alten Kiefern",
+        "einem alten Bergmaulbeer-Pilzstamm",
+        "gestapelten Eichenstämmen im Jirisan-Tal",
+        "Tannenholz-Morchelbeeten am Odaesan",
+        "Rotkiefern-Poria-Stämmen vom Seoraksan",
+        "alten Laubholzstämmen für Hof-Lingzhi"
+      ],
+      "scene": {
+        "setup": "Du prüfst Feuchte und Schatten, unter denen weiße Pilzfäden unter der Rinde von {a} wachsen, und schützt vor greller Sonne oder dürrem Holz.",
+        "opts": [
+          {
+            "t": "Laubbedeckte feuchte Stämme mit luftigen Stämmen vergleichen, um das dichteste Myzel zu finden",
+            "stat": "tac",
+            "ok": "Taufeuchter Halbschatten mit sanftem Luftzug eignet sich ideal für dichte weiße Fadengeflechte.",
+            "ko": "Übermäßiges Wässern erstickt die weißen Fäden unter schleimigem schwarzem Schlammschimmel."
+          },
+          {
+            "t": "Kleine Rindenstücke behutsam unter der Lupe anheben und Knoten zu stecknadelgroßen Hüten skizzieren",
+            "stat": "cra",
+            "ok": "Schrittweise Zeichnungen zeigen, wie weiße Knoten zu hirsefeinen Knospen reifen und nach Regen Hüte öffnen.",
+            "ko": "Zu weites Abschälen der Rinde trocknet das Splintholz aus und stoppt die Hutbildung."
+          },
+          {
+            "t": "Strenge Wirtsbaum-Bindungen zwischen Pilzarten, Laubtotholz und lebenden Kiefernwurzeln erforschen",
+            "stat": "int",
+            "ok": "Übersichtliche Wirtstabellen trennen Laubholz-Zersetzerpilze klar von Pilzpartnern lebender Nadelbaumwurzeln.",
+            "ko": "Harzige frische Kiefernholzblöcke mit eichenliebender Pilzbrut zu impfen bringt keinen einzigen Fruchtkörper hervor."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi07",
+      "m": "scene",
+      "title": "Kambiumheilung bei {a} untersuchen",
+      "ladder": [
+        "Wildbirnen-Unterlagen und Süßbirnen-Edelreisern im Hof",
+        "Wildpfirsich-Wurzeln und Weißpfirsich-Trieben am Hang",
+        "Lotuspflaumen-Unterlagen und Süßkakiknospen im Hof",
+        "Bitterorangen-Unterlagen und Zitronatzweigen im Obstgarten",
+        "Wildjujube-Stämmen und Riesenjujube-Trieben im Ort",
+        "Weißdornwurzeln und Holzapfel-Reisern im Gebirge",
+        "Geumseong-Grünbirnreisern auf Wildbirnen-Unterlage",
+        "veredelten Goldjujube-Obstbäumen in Boeun",
+        "Tamna-Mandarinenreisern auf Pampelmusen-Unterlage",
+        "Tribut-Obstbaumveredelungen im Königlichen Garten"
+      ],
+      "scene": {
+        "setup": "Während du beobachtest, wie blasses Kallusgewebe den Rindenschnitt bei {a} überbrückt, prüfst du, wie die grünen Kambiumringe von Unterlage und Edelreis haarfein aufeinandertreffen müssen, damit der Saftstrom nicht abreißt.",
+        "opts": [
+          {
+            "t": "Mit scharfem Veredelungsmesser spiegelglatte Schrägschnitte setzen und die grünen Bastschichten fest mit Hanftuch umwickeln",
+            "stat": "cra",
+            "ok": "An neun von zehn Veredelungsstellen schwillt pralles grünes Kallusgewebe an und treibt kräftige Frühjahrssprosse.",
+            "ko": "Eine stumpfe Klinge reißt ausgefranste Fasern, sodass Regenwasser einsickert und die Schnittstelle fault."
+          },
+          {
+            "t": "Anwachsraten über die frühen Frühlingsabschnitte hinweg auflisten, sobald der Wurzelsaft steigt",
+            "stat": "int",
+            "ok": "Die beste Verwachsung gelingt genau dann, wenn der Saft in der Unterlage steigt, während die Knospen des Edelreises noch fest ruhen.",
+            "ko": "Bereits belaubte Spätfrühlingszweige vertrocknen, bevor sich die Leitungsbahnen verbinden können."
+          },
+          {
+            "t": "Schutzkegel aus Ölpapier gegen Wind und Sonne mit freien Verbänden vergleichen, um das Kalluswachstum zu messen",
+            "stat": "tac",
+            "ok": "Vor austrocknenden Frühlingsböen geschützte Schnittstellen treiben deutlich früher frische Blätter als unbedeckte.",
+            "ko": "Bleiben die Ölpapierkegel nach dem Austrieb zu lange aufgebunden, erschlaffen die zarten Knospen in der Mittagshitze."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi08",
+      "m": "scene",
+      "title": "Nestbau und Jungenaufzucht bei {a} aufzeichnen",
+      "ladder": [
+        "einem Rauchschwalbenpaar unterm Hüttendach",
+        "einer Spechthöhle im Stamm am Hinterhügel",
+        "einem Pirolpaar in einer Reisfeld-Weide",
+        "einem Rohrsängernest im Uferschilf",
+        "einer Regenpfeifer-Mulde auf der Flusssandbank",
+        "einer Silberreiher-Kolonie auf alten Kiefern",
+        "einem Wanderfalken-Felsband hoch an der Klippe",
+        "Mandschurenkranich-Schwärmen auf den Ebenen von Cheorwon",
+        "Singschwan-Schwärmen an der Mündung des Nakdonggang",
+        "Weißbauchspecht-Brutwäldern im Königswald Gwangneung"
+      ],
+      "scene": {
+        "setup": "Gut verborgen und weit abseits von {a}, damit menschliche Nähe die Elternvögel nicht verscheucht, hältst du das Verflechten von Lehm und Gras, die Brutwechsel und die täglichen Fütterungsflüge fest.",
+        "opts": [
+          {
+            "t": "Hinter einem Sichtschutz aus Kiefernzweigen kauern und Beutearten sowie Fütterungsabfolge der Küken still mitzählen",
+            "stat": "tac",
+            "ok": "Die Eltern füttern frisch geschlüpften Küken zuerst weiche Larven und wechseln erst mit dem Federkleid zu größeren Käfern.",
+            "ko": "Ein unter dem Fuß brechender Zweig verscheucht den wachsamen Muttervogel bis zur Abenddämmerung."
+          },
+          {
+            "t": "Brutdauer vom ersten Sitzen bis zum Anpicken der Schale, dem Daunenwechsel und den ersten Flügelschlägen erfassen",
+            "stat": "int",
+            "ok": "Brutzeiten und Flüggewerden fügen sich Art für Art zu einem genauen Vogel-Brutkalender zusammen.",
+            "ko": "Ein heimlich ins Gelege geschmuggeltes Kuckucksei mitzuzählen verfälscht die Wachstumsdaten der Küken."
+          },
+          {
+            "t": "Verlassene Herbstnester untersuchen, um Grashalmgeflecht und Lehmverputz Schritt für Schritt zu skizzieren",
+            "stat": "cra",
+            "ok": "Verflochtenes Stroh und Lehmschichten zeigen, warum selbst zierliche Nestmulden Stürme unbeschadet überstehen.",
+            "ko": "Das Herauslösen eines spröden alten Nestes von Hand lässt die innere, federgepolsterte Nestmulde zerbröseln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi09",
+      "m": "scene",
+      "title": "Nächtliches Flügelschlüpfen bei {a} beobachten",
+      "ladder": [
+        "Glühwürmchen an Grashalmen am Bach",
+        "Zikadenlarven an einer Hof-Zelkove",
+        "Edellibellenlarven an Teichschilfhalmen",
+        "Abendzikadenlarven am Kiefernwaldrand",
+        "Flusseintagsfliegen entlang einer Felsschlucht",
+        "Nashornkäferpuppen in Kastanienhumus",
+        "Hirschkäferpuppen in morscher Eiche",
+        "Spätglühwürmchen an den Wassern von Muju",
+        "Schwalbenschwanzpuppen im Cheonggye-Tal",
+        "Königslibellen am Lotusteich des Geheimen Gartens"
+      ],
+      "scene": {
+        "setup": "Bei der Dämmerungswache neben {a} siehst du, wie der Rückenpanzer aufreißt und zerknitterte Flügel prall zum Trocknen aufgepumpt werden. In diesem heiklen Zeitfenster können Windstöße oder Ameisen ein Tier für immer flugunfähig machen.",
+        "opts": [
+          {
+            "t": "Reglos im taufeuchten Nachtgras ausharren und jede Phase vom ersten Rückenriss bis zum Flug bei Morgengrauen festhalten",
+            "stat": "str",
+            "ok": "Blasse jadefarbene Körper gleiten frei, dunkeln bis zur Festigkeit nach und heben im Morgengrauen ab – ein lückenloser Augenzeugenbericht.",
+            "ko": "Wer in der kühlen Nachtluft kurz einnickt, findet beim Erwachen nur noch eine leere Hülle an der Rinde vor."
+          },
+          {
+            "t": "Die Laterne abblenden und mit feinem Pinsel zeichnen, wie Flüssigkeit durch durchscheinende Flügeladern strömt",
+            "stat": "cra",
+            "ok": "Wie sich winzige zerknitterte Flügelknospen straff wie Fächer entfalten, zeigt sich lebendig in abgestuften Tuschtafeln.",
+            "ko": "Die helle Lampe zu nah heranzuhalten schreckt das weiche Insekt vom Zweig, sodass ein feuchter Flügel verknickt."
+          },
+          {
+            "t": "Schlupfnächte mit Luftfeuchtigkeit nach Regen, Windstille und Mondhelligkeit abgleichen",
+            "stat": "int",
+            "ok": "Gleichzeitiges Schlüpfen in windstillen, feuchten Nächten nach Regen erweist sich als Schlüssel zum Schutz vor Fressfeinden.",
+            "ko": "Fehlen aufrechte Kletterzweige im Aufzuchtgefäß, entfalten schlüpfende Tiere ihre Flügel verkrüppelt am Boden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi10",
+      "m": "scene",
+      "title": "Wie sich {a} im Schatten blütenlos vermehren",
+      "ladder": [
+        "Lebermoospolster an schattiger Brunnenmauer",
+        "Frauenhaar-Moose auf nordseitigen Dachziegeln",
+        "Adlerfarne in einer felsigen Schlucht",
+        "Königsfarn-Bestände an einer Sickerwiese",
+        "Moosfarn-Rosetten auf Waldfelsen",
+        "Filzfarne um einen Höhleneingang",
+        "Felsenmoose in der Gischt eines Wasserfalls",
+        "Lanzettfarne in den Gotjawal-Lavawäldern von Tamna",
+        "Schildfarne im Urwald von Ulleung",
+        "Schattenfarne in der Neun-Drachen-Schlucht des Geumgangsan"
+      ],
+      "scene": {
+        "setup": "Du verfolgst, wie sich {a} ohne Blüten oder Samen über feuchte Nordklippen ausbreiten, und siehst braune Staubkapseln unter den Blättern platzen und bei Tau winzige grüne Häutchen treiben.",
+        "opts": [
+          {
+            "t": "Braunen Sporenstaub von der Blattunterseite auf feuchte Ziegelscherben klopfen und unter der Lupe grüne Vorkeime beobachten",
+            "stat": "cra",
+            "ok": "Aus dem kaum sichtbaren braunen Staub wachsen zuerst winzige herzförmige grüne Häutchen, bevor echte Wedel sprießen.",
+            "ko": "Trocknet die Ziegelscherbe aus, verdorren die zarten grünen Häutchen, noch ehe sich Wedel bilden."
+          },
+          {
+            "t": "Bestäubte Ziegelscherben in die Sonne und in taufeuchten Schatten legen, um die nötige Keimfeuchte zu prüfen",
+            "stat": "tac",
+            "ok": "Tautropfen auf der Oberfläche erweisen sich als unverzichtbar für die blütenlose Befruchtung, bevor ein Stängel wächst.",
+            "ko": "Direkt unter der Traufe abgelegte Ziegelscherben verlieren bei einem einzigen Schauer jedes Körnchen Sporenstaub."
+          },
+          {
+            "t": "Sporentragende Blütenlose getrennt von Samenpflanzen ordnen, um Mythen über Urzeugung zu widerlegen",
+            "stat": "int",
+            "ok": "Beobachtungsgestützte Stammtafeln widerlegen alte Buchirrtümer, Moose und Farne entstünden von selbst aus bloßer Feuchte.",
+            "ko": "Unreife grüne Wedel zu sammeln liefert nur geschlossene Kapseln, die keinerlei Sporenstaub abgeben."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi11",
+      "m": "scene",
+      "title": "Nahrungspfade und Symbiose bei {a} beobachten",
+      "ladder": [
+        "schwarzen Gartenameisen rund um Soßentopf-Terrassen",
+        "Bohnenblattläusen unter Obhut von Wiesenameisen",
+        "Roten Waldameisen-Hügeln unter Kiefernzapfen",
+        "Rossameisen-Kolonnen am Eichensaft",
+        "Ameisenlöwen im Sandtrichter und flinken Wegameisen",
+        "Buckelzikaden im Brombeergebüsch mit Ameisenschutz",
+        "Termiten in abgestorbenen Kernholzstämmen",
+        "Stacheleschen-Raupen und roten Ameisen",
+        "Bläulingsraupen in Ameisennestern am Jirisan",
+        "riesigen Waldameisen-Superkolonien ganz Joseons"
+      ],
+      "scene": {
+        "setup": "Während du beobachtest, wie Arbeiterinnen inmitten von {a} ihre Fühler auf Pfaden betasten und Honigtau-Insekten bewachen, prüfst du, wie sich Kolonnen neu formieren, sobald Späher-Duftspuren weggewischt werden.",
+        "opts": [
+          {
+            "t": "Feuchte Erde über einen Steinpfad reiben, um Duftspuren zu löschen, und beobachten, wie Kolonnen wieder zueinanderfinden",
+            "stat": "tac",
+            "ok": "Ameisen halten inne und tasten mit den Fühlern über den Stein, um die Duftspur neu zu knüpfen – ein klarer Beweis für Duftnavigation.",
+            "ko": "Zu nahes Scharren am Nesteingang treibt Soldatenameisen alarmiert hervor und sprengt die Marschkolonne."
+          },
+          {
+            "t": "Wechselseitigen Schutz festhalten, bei dem Ameisen süße Honigtautropfen melken und dafür Fressfeinde wie Marienkäfer verjagen",
+            "stat": "int",
+            "ok": "Wie Fühlerklopfen im Tausch gegen Leibwachendienste süße Tropfen entlockt, füllt einen anschaulichen Symbiosebericht.",
+            "ko": "Erbeutete Futterinsekten mit umsorgten Honigtaupartnern in einen Topf zu werfen verwirrt die Verhaltensnotizen."
+          },
+          {
+            "t": "Winzige Tupfen aus gelbem Kiefernpollen auf Arbeiterinnenrücken setzen, um Späher, Trägerinnen und Nestwächterinnen zu unterscheiden",
+            "stat": "cra",
+            "ok": "Pollenmarkierungen enthüllen eine klare Arbeitsteilung zwischen Erkundung, Futtertransport und Brutpflege.",
+            "ko": "Zu dicke Pollentupfen überdecken den Nestgeruch, sodass Gefährtinnen markierte Arbeiterinnen als Eindringlinge angreifen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi12",
+      "m": "scene",
+      "title": "Wasser-Metamorphose bei {a} aufzeichnen",
+      "ladder": [
+        "Teichfroschlaich in Reisfelddamm-Pfützen",
+        "Laubfrosch-Kaulquappen in Wasserfenchel-Beeten",
+        "Bergfrosch-Laichballen in einer kalten Quelle",
+        "Kröten-Laichschnüren um Teichpflanzen",
+        "Engmaulfrosch-Kaulquappen in Sumpflachen",
+        "Salamander-Laichsäcken im tiefen Bergbach",
+        "Goldstreifenfrosch-Larven in Ufersümpfen",
+        "Vierzehensalamander-Larven in Gebirgsbächen",
+        "Rotbauchunken-Laich in den Sümpfen von Cheorwon",
+        "Nord-Bergfroschlaich in den Kraterseen des Baekdu"
+      ],
+      "scene": {
+        "setup": "Du verfolgst die Entwicklung bei {a}, wie federige Kiemen Hinterbeinen, Vorderbeinen und dem Landgang weichen, und verzeichnest sowohl den Schwanzrückgang als auch den Wechsel vom Algenweiden zum Insektenfang.",
+        "opts": [
+          {
+            "t": "Stufe für Stufe zeichnen, wie Hinterbeinknospen vor den Vordergliedern erscheinen und sich der Schwanz zurückbildet",
+            "stat": "int",
+            "ok": "Wie fischähnliche Weidegänger zu vierbeinigen Jägern mit verkürztem Darm werden, tritt auf den Tafeln klar hervor.",
+            "ko": "Frosch- und Krötenkaulquappen in einem unbeschrifteten Zuber zu mischen bringt die Entwicklungszeichnungen durcheinander."
+          },
+          {
+            "t": "Tempo der Metamorphose zwischen sonnengewärmten und schattig-kühlen Wasserkrügen vergleichen",
+            "stat": "tac",
+            "ok": "Sonnengewärmte Kaulquappen bilden Gliedmaßen merklich früher aus und beweisen den Einfluss der Wassertemperatur.",
+            "ko": "Mittagshitze überhitzt den Sonnenkrug, sodass ein hastiger Wasserwechsel den Versuch stört."
+          },
+          {
+            "t": "Schräge Dachziegelrampen und Schwimmpflanzen ins Aufzuchtgefäß setzen, damit lungenatmende Jungfrösche sicher an Land klettern",
+            "stat": "cra",
+            "ok": "Frisch lungenatmende Jungfrösche hüpfen mühelos auf die Ziegelbänke, sodass du den vollen Schwanzrückgang festhältst.",
+            "ko": "Steile, glatte Krugwände lassen vierbeinige Jungfrösche ohne Ruheplatz erschöpft im Wasser paddeln."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi13",
+      "m": "scene",
+      "title": "Netzgeometrie und Beutewahrnehmung bei {a} erforschen",
+      "ladder": [
+        "Zitterspinnen in Winkeln unterm Hüttendach",
+        "tauperlenbesetzten Radnetzspinnen im Wiesengras",
+        "Garten-Zebraspinnen an Kürbisspalieren",
+        "Trichterspinnen in Steinmauerspalten",
+        "Wespenspinnen im Uferschilf am Bach",
+        "Wolfsspinnen auf der Lauer unter trockenem Eichenlaub",
+        "Goldseidenspinnen entlang von Kiefernpfaden",
+        "Falltürspinnen unter Erddeckeln",
+        "Wasserspinnen und Listspinnen auf Mooren",
+        "Riesen-Goldnetzspinnen in Namhaes Wäldern"
+      ],
+      "scene": {
+        "setup": "Am Jagdplatz von {a} beobachtest du, wie trockene Speichenfäden vor klebrigen Spiralen gesponnen werden, und prüfst, warum Windlaub ignoriert wird, gefangene Fliegen aber sofort einen Angriff auslösen.",
+        "opts": [
+          {
+            "t": "Mit einer feinen Grasspitze die äußeren Fäden leicht antippen, um Beutezittern von Wind zu unterscheiden",
+            "stat": "tac",
+            "ok": "Rasches Schwirren lockt sie sofort über trockene Speichen herbei und beweist das Vibrationsgespür ihrer Beine.",
+            "ko": "Zu grobes Stoßen mit dem Grashalm zerreißt die Spiralmaschen und verscheucht die Spinne ins Laub."
+          },
+          {
+            "t": "Schwarzes Tuch hinter taufeuchte Morgennetze halten, um Speichenwinkel und Spiralabstände genau abzuzeichnen",
+            "stat": "cra",
+            "ok": "Tauperlen auf Klebespiralen und trockene Nabenspeichen treten auf deinen Tafeln als scharfe Achtecke hervor.",
+            "ko": "Eine flatternde Tuchecke streift das Netz und lässt die Morgenseide klebrig zusammenfallen."
+          },
+          {
+            "t": "Fußkrallen unter dem Vergrößerungsglas prüfen, um zu sehen, wie Spinnen klebfrei über Speichen laufen",
+            "stat": "int",
+            "ok": "Ölige Beinborsten und dreiteilige Fußkrallen erklären, warum sich Netzspinnen nie selbst verfangen.",
+            "ko": "Radnetz-Merkmale auf freilaufende Lauerjäger anzuwenden bringt deine ganze Ordnung durcheinander."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi14",
+      "m": "scene",
+      "title": "Windungsrichtung bei {a} prüfen",
+      "ladder": [
+        "Flaschenkürbis-Trieben auf Strohdächern",
+        "Zaunwinden-Trieben am Gartenzaun",
+        "Gurken- und Schwammkürbisranken im Beet",
+        "Kudzu- und Hopfenranken am Feldrain",
+        "Deodeok- und Glockenwinden-Stängeln am Hang",
+        "Dreispitz-Jungfernreben an Hofsteinmauern",
+        "Blauregen und Strahlengriffeln im Tal",
+        "Sternjasmin und Efeu an Kiefernfelsen",
+        "Geißblatt und Akebien im Südwald",
+        "Trompetenblumen und Wildreben auf Terrassen"
+      ],
+      "scene": {
+        "setup": "Neben jungen Trieben von {a} steckst du Stäbe auf, um zu prüfen, ob sich jede Art streng links- oder rechtsherum windet und wie sich Blattstiele der wandernden Sonne nachdrehen.",
+        "opts": [
+          {
+            "t": "Einen Klettertrieb behutsam lösen und andersherum locker anbinden, um seine Rückdrehung zu beobachten",
+            "stat": "tac",
+            "ok": "Über der lockeren Schlinge biegt sich die Triebspitze bis zum Morgen in ihre gewohnte Drehung zurück.",
+            "ko": "Zu festes Abbinden quetscht die zarten Fasern und lässt die Triebspitze schlapp welken."
+          },
+          {
+            "t": "Pflanzenfamilien genau in Linkswinder, Rechtswinder, Ranker und Haftwurzler einteilen",
+            "stat": "int",
+            "ok": "Gegenläufig wachsender Blauregen und Kudzu belegen eine feste Windungsordnung im Pflanzenreich.",
+            "ko": "Blickwinkel von oben und unten zu vermischen vertauscht Links- und Rechtsdrehung in den Notizen."
+          },
+          {
+            "t": "Topftriebe in Holzkästen mit nur einem Seitenloch stellen, um die Krümmung zum Licht zu messen",
+            "stat": "cra",
+            "ok": "Die Stängel neigen sich sauber zum einzigen Lichtloch und machen das Lichtwachstum messbar.",
+            "ko": "Undichte Eckfugen lassen Streulicht von drei Seiten ein, sodass die Stängel gerade weiterwachsen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi15",
+      "m": "scene",
+      "title": "Gezeitenbauten von {a} erforschen",
+      "ladder": [
+        "Schlammkrabben in Ganghwas Prielen",
+        "Trog- und Teppichmuscheln im Sandwatt von Jemulpo",
+        "Winkerkrabben-Männchen im Watt von Namyang",
+        "Schlammgarnelen und Schwertmuscheln vor Taean",
+        "Schlammspringer-Kolonien im Watt von Boryeong",
+        "Ufer- und Sumpfkrabben an der Gunsan-Mündung",
+        "Kraken-Atemröhren im roten Watt von Muan",
+        "Rotzangenkrabben im Schilfwatt von Suncheon",
+        "Igelwurm-Bauten und Steckmuscheln vor Jindo",
+        "Muschel- und Krabbenvorkommen im Südwestwatt"
+      ],
+      "scene": {
+        "setup": "Im Wattgebiet von {a} kommen die Bewohner bei Ebbe hervor, sieben Schlammkügelchen aus und verschließen vor der Flut ihre Eingänge. Kügelchenform und Gangverlauf sollen einen klaren Bestimmungsschlüssel liefern.",
+        "opts": [
+          {
+            "t": "Warmes Bienenwachs in leere Gänge gießen und die gehärteten Abgüsse samt Verzweigungen ausgraben",
+            "stat": "cra",
+            "ok": "Gerade Röhren heben sich in den heilen Wachsabgüssen klar von gebogenen Gängen mit Luftkammer ab.",
+            "ko": "Stehendes Wasser lässt das Wachs auf halbem Weg zu brüchigen Klumpen vor der Bodenkammer erstarren."
+          },
+          {
+            "t": "Fressradien und Schließzeiten der Schlammdeckel bei Spring- und Nipptiden vergleichen",
+            "stat": "int",
+            "ok": "Krabben dichten ihre Kuppeldeckel ab, noch bevor das Wasser sie erreicht, was ihr feines Gezeitengespür zeigt.",
+            "ko": "Schwere Schritte scheuchen die Krabben verfrüht in ihre Löcher und verfälschen die Gezeiten-Messwerte."
+          },
+          {
+            "t": "Auf einem hölzernen Wattschlitten über knietiefen Schlick gleiten, um das Watt bis zur Flut ruhig zu beobachten",
+            "stat": "str",
+            "ok": "Weit abseits aller Pfade landen sogar die scherenwinkenden Balztänze im tiefen Schlick im Skizzenbuch.",
+            "ko": "Die Schlittenspitze bleibt im zähen Schlick stecken und zwingt vor der steigenden Flut zur Schlammschlacht ans Ufer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi16",
+      "m": "scene",
+      "title": "Essigmutter und Säuregehalt in {a} untersuchen",
+      "ladder": [
+        "einem Reiswein-Essigkrug in der Küchenecke",
+        "einem Gerstenwein-Essigtopf auf dem Hüttenregal",
+        "einer klaren Festwein-Essigflasche",
+        "einem Kaki-Essigfass aus Fallobst",
+        "einem Pflaumenessig-Krug der Tempelküche",
+        "einem Schisandra-Essigtopf der Apotheke",
+        "einem Naturreis-Schwarzessig-Krug der Brauerei",
+        "einem alten Ansatzessig-Topf in Yeongnam",
+        "einem Reisessig-Fass der Hofküche Saongwon",
+        "einem gereiften Heilessig-Krug der Hofklinik"
+      ],
+      "scene": {
+        "setup": "Du beobachtest, wie sich auf {a} eine glatte weiße Haut bildet und der Alkohol herb-sauer wird, und testest Luftzufuhr und Wärme, da festes Verschließen oder Versinken der Haut jede Gärung sofort stoppt.",
+        "opts": [
+          {
+            "t": "Säuerungstempo zwischen mit Ramie-Tuch bedeckten und luftdicht verschlossenen Krügen vergleichen",
+            "stat": "tac",
+            "ok": "Frische Luft erweist sich als unverzichtbar für dicke Oberflächenhäute, die Wein in würzigen Essig wandeln.",
+            "ko": "Grob gewebtes Ramie-Tuch lässt Essigfliegen durchschlüpfen und verdirbt einen Versuchstopf."
+          },
+          {
+            "t": "Ein sauberes Stück reifer Essigmutter behutsam auf frischen Wein setzen, um die Säuerung rasch anzuregen",
+            "stat": "cra",
+            "ok": "Unversehrt auf dem Wein treibend breitet sich die Impfhaut rasch aus und reift zu einer klaren, runden Säure.",
+            "ko": "Ungeschicktes Hantieren lässt die zarte Haut auf den Boden sinken und bremst das Säuern aus."
+          },
+          {
+            "t": "Alkoholstärke und Jahrestemperaturen aufzeichnen, bei denen die Essigmutter gedeiht oder stockt",
+            "stat": "int",
+            "ok": "Zu starker Schnaps und Herbstkühle ersticken die Hautatmung und legen klare Braugrenzen fest.",
+            "ko": "Tägliches Umrühren mit der Probierkelle zerreißt die entstehende Oberflächenhaut immer wieder."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi17",
+      "m": "scene",
+      "title": "Nachtjagd-Anpassungen von {a} erfassen",
+      "ladder": [
+        "Hausfledermäusen an Scheunenbalken",
+        "einer Zwergohreule am Dorfschreinbaum",
+        "einem Falkenkauz-Paar auf einem Schornstein",
+        "einer Halsbandeule am Bambushain",
+        "Hufeisennasen im Höhlengewölbe",
+        "einem Habichtskauz im Berg-Eichenwald",
+        "einem Uhu auf einer Flussklippe",
+        "Gleithörnchen in tiefen Tannenwäldern",
+        "Langohr-Fledermäusen in einer Seorak-Höhle",
+        "Steinkäuzen und Fledermäusen im Nordurwald"
+      ],
+      "scene": {
+        "setup": "Du verfolgst die lautlosen Nachtflüge von {a}, bei denen in tiefster Dunkelheit Beute ohne Zweigberührung gepackt wird, und untersuchst gedämpfte Federsäume sowie feine Gehörlenkung.",
+        "opts": [
+          {
+            "t": "Gezähnte Vorderkanten ausgefallener Eulenfedern mit Tagvogelfedern vergleichen, um den Lautlosflug zu erklären",
+            "stat": "int",
+            "ok": "Samtige Kammsäume schlucken das Windpfeifen, sodass Feldmäuse den Anflug niemals hören.",
+            "ko": "Regenverklebte Mauserfedern verdecken die feinen Kammzähnchen entlang der Außenfahnen."
+          },
+          {
+            "t": "Dünne Hanffäden quer durch eine stockdunkle Scheune spannen, um blindes Ausweichen zu testen",
+            "stat": "tac",
+            "ok": "Fledermäuse schießen in völliger Finsternis sauber zwischen den straffen Fäden hindurch und beweisen ihre Echoortung.",
+            "ko": "Zu viele klingelnde Glöckchen an den Fäden verscheuchen die Fledermäuse direkt durchs Giebellüftungsloch."
+          },
+          {
+            "t": "Ausgewürgte Gewölle unter Schlafplätzen zerlegen, um anhand winziger Knochen den Nachtspeiseplan zu ermitteln",
+            "stat": "cra",
+            "ok": "Zugeordnete Kieferknochen und Käferdecken zeichnen ein genaues Nachtnahrungsnetz aus Wühlmäusen und Käfern.",
+            "ko": "Hastiges Aufbrechen trockener Gewölle zerdrückt zarte Mäuseschädel bis zur Unkenntlichkeit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi18",
+      "m": "scene",
+      "title": "Windausbreitung bei {a} prüfen",
+      "ladder": [
+        "Pusteblumen-Schirmchen im Hof",
+        "Chinaschilf- und Schilfrispen am Hang",
+        "Doppelflügel-Ahornsamen am Bergpfad",
+        "Kiefernzapfen-Flügelsamen im Wald",
+        "Weiden-Wollsamen am Bachufer",
+        "Ulmen-Flügelnüsschen am Berghang",
+        "Seidenpflanzen-Haarsamen auf dem Grat",
+        "Einflügel-Eschensamen im Tal",
+        "Hochland-Fichtenzapfensamen",
+        "Flügelsamen hoher Bäume in Joseon"
+      ],
+      "scene": {
+        "setup": "Du lässt Proben von {a} in trockene Brisen gleiten, um die Drehflugweite vom Mutterbaum zu messen, und prüfst zudem, wie sich Zapfen bei Monsunfeuchte schließen und nur an klaren, trockenen Tagen öffnen.",
+        "opts": [
+          {
+            "t": "Samen aus fester Speicherhöhe fallen lassen, um Eigendrehung und Landeweite im Wind zu messen",
+            "stat": "tac",
+            "ok": "Versetzte Flügelmasse lässt Flügelfrüchte wie kleine Wirbel drehen und Dutzende Schritte weit segeln.",
+            "ko": "Fallversuche bei Böen wehen sämtliche Samen übers Dach aus dem Blickfeld."
+          },
+          {
+            "t": "Zapfen abwechselnd befeuchten und sonnentrocknen, um das Öffnen der Schuppen bei Trockenheit zu erklären",
+            "stat": "int",
+            "ok": "Bei Regen schließende und im Trockenwind spreizende Schuppen beweisen, dass Pflanzen Samen für Fernflug aufsparen.",
+            "ko": "Trocknen direkt neben glühender Kohle verbackt das Harz so fest, dass sich keine Schuppe mehr bewegt."
+          },
+          {
+            "t": "Passende Hanji-Flügelmodelle mit verschiedenem Samengewicht ausschneiden, um die Flugbahnen zu vergleichen",
+            "stat": "cra",
+            "ok": "Ohne das Gewicht an der Spitze reißt die Drehung ab und der Samen trudelt steil zu Boden, was die exakte Balance beweist.",
+            "ko": "Schlaffes, dünnes Hanji knickt ohne Steifheit ein und ahmt den knackigen Naturdrall nicht nach."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi19",
+      "m": "scene",
+      "title": "Laubabbau-Tempo von {a} vergleichen",
+      "ladder": [
+        "roten Kompostwürmern im Gartenkompost",
+        "Keller- und Rollasseln unter einer Steinmauer",
+        "Tausendfüßer-Scharen im Eichenlaub",
+        "Engerlingen in morschen Baumstümpfen",
+        "Mistkäfern unter einem Stallmisthaufen",
+        "Bergregenwürmern im Bambus-Humus",
+        "Ohrwürmern in tiefer Schluchtstreu",
+        "winzigen Bodenmilben in Kiefernstreu",
+        "Humuszersetzern im Laubwald von Gwangneung",
+        "Bodenkleintieren in Joseons Wäldern"
+      ],
+      "scene": {
+        "setup": "In Versuchskästen mit {a} vergleichst du, wie rasch trockenes Falllaub zu fetten schwarzen Bodenkrümeln zersetzt wird, während winzige Gänge festen Boden für Pflanzenwurzeln belüften.",
+        "opts": [
+          {
+            "t": "Laubkästen mit Tieren neben gesiebte tierfreie Vergleichskästen stellen, um Krümelbildung zu testen",
+            "stat": "tac",
+            "ok": "Trockenes Laub wird nur dort zu dunklem, lockerem Humus, wo Bodentiere fressen, was ihre Zersetzerrolle beweist.",
+            "ko": "Ungelochte Kastenböden stauen Regenwasser an und treiben jeden Regenwurm über den Rand hinaus."
+          },
+          {
+            "t": "Wassereinsickerung und Feuchtespeicherung von rundlichem Wurmkot mit kargem Rotlehm vergleichen",
+            "stat": "int",
+            "ok": "Körniger Wurmkot speichert Feuchtigkeit und öffnet zugleich Luftporen für Wurzeln – so entsteht lebendige Bodenfruchtbarkeit.",
+            "ko": "Werden zähe Kiefernnadeln ungleichmäßig mit weichem Eichenlaub gemischt, verfälscht das den Vergleich der Verrottungsrate."
+          },
+          {
+            "t": "Setze eine klare Glasscheibe in einen schmalen Holzrahmen, um zu beobachten, wie Regenwürmer dunkle und gelbe Erdschichten vermengen",
+            "stat": "cra",
+            "ok": "Deutliche Humus- und Unterbodenschichten verflechten sich durch gewundene Gänge sichtbar direkt hinter dem Glas.",
+            "ko": "Bleibt das Glas unbedeckt, verkriechen sich die lichtscheuen Würmer tief nach innen außer Sicht."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi20",
+      "m": "scene",
+      "title": "Bachschnellen-Habitate für {a} kartieren",
+      "ladder": [
+        "Süßwasserschnecken auf Kiesbänken im Hinterbach",
+        "Flusskrebse in kalten Berggräben",
+        "Flohkrebse und Steinfliegenlarven unter Stromschnellen-Steinen",
+        "Schläfergrundeln und Streifenelritzen in klaren Bächen",
+        "Körbchen- und Flussmuscheln auf Mittellauf-Sandbänken",
+        "Blutegel und Schlammröhrenwürmer unterhalb von Dorf-Waschsteinen",
+        "gehäusebauende Köcherfliegenlarven in tiefen Bergläufen",
+        "gefleckte Barben und Wasserinsekten in Donggang-Schleifen",
+        "Diamantelritzen und Flusskrebse in unberührten Quellbächen",
+        "Wassertiere von Bergquellen bis zu Flussmündungen"
+      ],
+      "scene": {
+        "setup": "Bei der Erkundung der Bachabschnitte, in denen {a} leben, verfolgst du, wie Strömungsgeschwindigkeit und Wasserklarheit bestimmen, wo Kaltwasserbewohner flussabwärts trübungstoleranten Arten weichen.",
+        "opts": [
+          {
+            "t": "Trenne reine Kaltwasser-Quellarten von Trübwasser-Überlebenden, um einen lebenden Wassergüte-Index zu erstellen",
+            "stat": "int",
+            "ok": "Ein kurzer Blick auf eine Handvoll Wasserinsekten unter Steinen verrät Reisenden sofort, ob das Bachwasser trinkbar ist.",
+            "ko": "Eine Erhebung direkt nach einem Wolkenbruch findet talwärts gespülte Quelllarven vor und verwischt die Zonengrenzen."
+          },
+          {
+            "t": "Sammle und zeichne tragbare Köcherfliegen-Gehäuse, mit Seide aus Sandkörnern und Zweigstückchen gewoben",
+            "stat": "cra",
+            "ok": "Schwere Kies-Ballastköcher in Stromschnellen gegen schwimmfähige Schilfköcher in Tümpeln zeigen verblüffende Anpassung.",
+            "ko": "Grobes Herausziehen der Larve mit einer Bambuspinzette zerdrückt ihre zarte Kiesröhre."
+          },
+          {
+            "t": "Drehe alle hundert Schritt in eisiger Strömung zehn gleiche Kiesel um, um anhaftende Tiere sauber zu zählen",
+            "stat": "str",
+            "ok": "Konsequente Kieselzählungen von der Quelle abwärts ergeben eine lückenlose Verbreitungskarte je Bachabschnitt.",
+            "ko": "Bleiben umgedrehte Steine verkehrt herum liegen, legen sie schattige Gelege frei und stören das Bachbett."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi21",
+      "m": "scene",
+      "title": "Winterverstecke – {a} untersuchen",
+      "ladder": [
+        "Laubfrösche in Erdhöhlen unter Steinmauern",
+        "Igel tief eingerollt in Laubhaufen",
+        "Kletternattern eingerollt in Felsspalten",
+        "Streifenhörnchen neben Eichelvorräten an Eichenwurzeln",
+        "Dachsfamilien in Erdgängen am Berghang",
+        "Riesenhirschkäfer in morschen Baumstämmen",
+        "Fledermauskolonien hoch in winterlichen Kalkhöhlen",
+        "Weichschildkröten vergraben im Teichschlamm",
+        "Kragenbären in hohlen Seorak-Baumstämmen",
+        "überwinternde Bergtiere in verschneiten Nordhöhlen"
+      ],
+      "scene": {
+        "setup": "Du spürst die Winterlager auf, in denen {a} die kalte Jahreszeit verbringen, und untersuchst Höhlentiefe, Windschutz und Polsterdicke, die den verlangsamten Atem durch tiefen Frost ohne Nahrung bewahren.",
+        "opts": [
+          {
+            "t": "Miss leise Windschutz-Ausrichtung und Trockenlaub-Dicke, ehe du den Eingang ungestört wieder abdeckst",
+            "stat": "tac",
+            "ok": "Ohne einen Schläfer zu wecken, landen windgeschützte Südhänge und dickes Graspolster in deinen Notizen.",
+            "ko": "Weites Aufreißen der Laubpfropfen lässt eisige Böen herein, sodass das ruhende Tier erwacht und kostbares Fett verbrennt."
+          },
+          {
+            "t": "Vergleiche fettzehrende Tiefschläfer mit Leichtschläfern, die gelegentlich zum Eichelknabbern erwachen",
+            "stat": "int",
+            "ok": "Echte Winterschläfer lassen sich bei Waldarten klar von vorratssammelnden Winterruhenden trennen.",
+            "ko": "Einen Eichelvorrat der Feldmaus mit einer Streifenhörnchen-Schlafkammer zu verwechseln, verwirrt deine Notizen."
+          },
+          {
+            "t": "Taste Raureifränder und Gangtiefe behutsam mit einem eingeteilten Bambusstab ab, um die frostfreie Bodengrenze zu finden",
+            "stat": "cra",
+            "ok": "Kammern drei Chi unter der Erde liegen sicher unter der gefrorenen Kruste und bestimmen die Überlebenstiefe im Winter.",
+            "ko": "Einen geraden Bambusstab gewaltsam um eine scharfe Biegung zu drücken, lässt lockere Eingangserde einstürzen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi22",
+      "m": "scene",
+      "title": "Wirtssaft-Parasitismus durch {a} erforschen",
+      "ladder": [
+        "Ackerseide-Ranken auf Sojapflanzen",
+        "Küstenseide-Ranken im Beifußgestrüpp",
+        "Riesenseide-Ranken an Berg-Kudzuranken",
+        "Mistelbüschel hoch in Eichenkronen",
+        "gelbbeerige Misteln an alten Birnbäumen",
+        "Sommerwurz-Triebe an Silbergraswurzeln",
+        "schmarotzende Sommerwurz-Ähren an Erlenwurzeln",
+        "Geisterpfeifen-Büschel durch tiefe Kiefernnadeln",
+        "Kamelienmisteln an Tamna-Kamelienzweigen",
+        "seltene Wurzel- und Astschmarotzer der Bergwälder"
+      ],
+      "scene": {
+        "setup": "Du untersuchst Haftstellen, an denen {a} ohne Bodenwurzeln oder grüne Blätter lebende Wirte anzapfen, und schneidest Übergänge auf, um zu sehen, wie Saugzapfen Wasser- und Saftgefäße durchdringen.",
+        "opts": [
+          {
+            "t": "Schneide hauchdünne Querschnitte getrockneter Wirt-Schmarotzer-Stellen und zeichne keilförmige Saugzapfen unter der Lupe",
+            "stat": "cra",
+            "ok": "Keilzapfen, die direkt in Wasser- und Saftringe des Wirts greifen, treten in den Schnittzeichnungen scharf hervor.",
+            "ko": "Das Zerhacken frischer Stängel mit stumpfem Messer zerquetscht Gewebegrenzen bis zur Unkenntlichkeit."
+          },
+          {
+            "t": "Verfolge fruchtfressende Vögel, die klebrige Samen in hohe Rindenritzen streifen, um die Kronenverbreitung zu klären",
+            "stat": "int",
+            "ok": "Bülbüls und Drosseln, die zähe Samen an hohe Äste wischen, lösen das Rätsel der Baumkronen-Mistel.",
+            "ko": "Zu vermuten, Wind habe schwere Beeren bergauf geweht, verkennt den Zweck des klebrigen Fruchtfleisches für Vögel."
+          },
+          {
+            "t": "Säe Seidensamen neben Wirtspflanzen und in Einzeltöpfe, um zu sehen, wie Keimlinge nach dem Umschlingen ihre Bodenwurzeln kappen",
+            "stat": "tac",
+            "ok": "Einzelkeimlinge verdorren rasch, während wirtsumschlingende Ranken ihre Bodenwurzeln kappen und in der Höhe gedeihen.",
+            "ko": "Ungehemmter Teufelszwirn überwuchert die kleine Topf-Wirtspflanze so dicht, dass beide vorzeitig verdorren."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi23",
+      "m": "scene",
+      "title": "Regeneration verlorener Glieder – {a} beobachten",
+      "ladder": [
+        "schwanzlose Skinke beim Sonnen auf Steinmauern",
+        "Gottesanbeterinnen-Nymphen ohne ein Laufbein",
+        "geteilte Regenwürmer in feuchtem Gartenlehm",
+        "Wollhandkrabben mit fehlender Schere am Bach",
+        "Leopard-Eidechsen mit nachwachsendem Schwanz auf Sandbänken",
+        "vierarmige Seesterne in felsigen Gezeitentümpeln",
+        "Küstenkraken beim Nachwachsen einer Armspitze",
+        "Bergbach-Salamander mit heilenden Zehen",
+        "einscherige Fächerkrabben an Namhae-Riffen",
+        "sich regenerierende Küsten- und Waldwesen"
+      ],
+      "scene": {
+        "setup": "Du dokumentierst Wundverschluss und Knospenwachstum, während {a} gesunden, und stellst Arten mit stetigem Weichgewebewuchs Krebstieren gegenüber, die Ersatzbeine Häutung für Häutung entfalten.",
+        "opts": [
+          {
+            "t": "Vergleiche Schuppenmuster und inneren Halt nachgewachsener Echsenschwänze mit dem ursprünglichen Wirbelbau",
+            "stat": "int",
+            "ok": "Nachgewachsene Schwänze werden von biegsamen Knorpelstäben statt echter Knochengelenke gestützt und tragen andere Schuppen.",
+            "ko": "Angeborene Fehlbildungen mit nachwachsenden Schwänzen in einen Topf zu werfen, trübt die anatomischen Notizen."
+          },
+          {
+            "t": "Halte gut gefütterte Einzeltiere in Zuchtbecken, um das Entfalten gefalteter Beinknospen über Häutungen hinweg zu verfolgen",
+            "stat": "tac",
+            "ok": "Krabben bilden im alten Panzer gefaltete Beinknospen, die bei jeder Häutung größer hervorspringen.",
+            "ko": "Zu viele Krabben in einem Becken führen dazu, dass hartschalige Nachbarn ein frisch gehäutetes Tier zwicken."
+          },
+          {
+            "t": "Miss die Knospenlänge behutsam in festen Abständen mit Seidenfaden für maßstäbliche Wachstumstafeln",
+            "stat": "cra",
+            "ok": "Sobald Wunden glatt verheilen, zeichnet sich das rasche Strecken der Knospe klar in lebensgroßen Stufenskizzen ab.",
+            "ko": "Ein zu grober Griff beim Nachmessen erschreckt den Skink, sodass er den heilenden Schwanz erneut abwirft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi24",
+      "m": "scene",
+      "title": "Tag-Nacht-Bewegung von Blatt und Blüte – {a} erfassen",
+      "ladder": [
+        "Prunkwinden und Abend-Wunderblumen im Hof",
+        "Fiederblättchen eines Seidenbaums an der Veranda",
+        "dreiteilige Sauerkleeblätter im Gartenbeet",
+        "Seerosen und Lotusblüten am Teichufer",
+        "Nachtkerzen-Horste am grasigen Hang",
+        "abends öffnende weiße Kürbisblüten am Hang",
+        "Springkraut- und Kudzublätter im feuchten Tal",
+        "Portulakröschen und Löwenzahn im Blumenbeet",
+        "weiße und rosa Lotusblumen im Tempelhof",
+        "morgens und abends blühende Pflanzen auf den Changgyeonggung-Terrassen"
+      ],
+      "scene": {
+        "setup": "Du verfolgst die Öffnungs- und Schließzeiten, wenn {a} von der Morgendämmerung bis zum Abend reagieren, und prüfst, ob trüber Himmel oder dunkle Schuppen den inneren Pflanzenrhythmus stören.",
+        "opts": [
+          {
+            "t": "Decke mittags Versuchstöpfe mit dunklen Holzkisten neben Sonnentöpfen ab, um die Faltzeiten der Blättchen zu vergleichen",
+            "stat": "tac",
+            "ok": "Selbst im Dunkeln falten sich Seidenbaumblättchen pünktlich zur Dämmerung und verraten eine innere Pflanzenuhr.",
+            "ko": "In der Mittagssonne erhitzte schwarze Kisten lassen Blätter vor Hitze welken statt sich zur Schlafstellung zu falten."
+          },
+          {
+            "t": "Verknüpfe Öffnungszeiten von Tag- und Nachtblühern mit den Flugstunden von Tagfaltern und Schwärmern",
+            "stat": "int",
+            "ok": "Blütenöffnung und Duftabgabe stimmen exakt mit den Wachzeiten der Bestäuber überein.",
+            "ko": "Den Tau-Schutzschlaf der Blätter mit der bestäuberlockenden Blütenöffnung zu vermischen, verwässert deine Erklärung."
+          },
+          {
+            "t": "Miss die Blütenöffnung an jeder Schattenmarke der Sonnenuhr, um ein stündliches Blumenuhr-Zifferblatt zu entwerfen",
+            "stat": "cra",
+            "ok": "Blüten, die von der Tigerstunde im Morgengrauen bis zur nächtlichen Eberstunde öffnen und schließen, bilden eine lebendige Blumenuhr.",
+            "ko": "Regenwolken tilgen die Sonnenuhr-Schatten, sodass geschätzte Stundenmarken die Blütentafel verzerren."
+          }
+        ]
+      }
+    },
+    {
+      "id": "bi25",
+      "m": "scene",
+      "title": "Klassische Naturkunde prüfen – {a}",
+      "ladder": [
+        "ein altes Insekten-Fisch-Album vom Buchladen",
+        "eine Kreisschul-Handschrift zur Pflanzenwelt",
+        "ein altes Gelehrtenheft über Gras und Insekten",
+        "ein überliefertes Naturglossar eines Bergtempels",
+        "ein bebildertes Meeresbuch eines Hafendorfs",
+        "ein Seidenbau-Kompendium eines Yeongnam-Adelshauses",
+        "ein gedrucktes Heilpflanzen-Namensbuch der Provinz",
+        "die Meereskunde-Handschrift eines verbannten Heuksan-Gelehrten",
+        "eine seltene Naturkunde-Schrift aus Sungkyunkwan",
+        "das Acht-Provinzen-Naturkompendium des Gyujanggak"
+      ],
+      "scene": {
+        "setup": "Du prüfst alte Behauptungen – Quelle ist {a} –, wonach Insekten und kleine Fische von selbst aus faulendem Unkraut entstehen, und ziehst Tiere aus Gelegen auf, um überlieferte Irrtümer empirisch zu berichtigen.",
+        "opts": [
+          {
+            "t": "Lege abgekochtes feuchtes Unkraut in feintuchversiegelte und offene Gläser, um zu belegen, dass Larven nur aus gelegten Eiern schlüpfen",
+            "stat": "tac",
+            "ok": "Larven winden sich ausschließlich in offenen, von Fliegen besuchten Gläsern – jedes Leben entspringt Elterneiern.",
+            "ko": "Ungewaschenes rohes Unkraut schleppt winzige Eier in versiegelte Gläser ein und verdirbt den ersten Versuch."
+          },
+          {
+            "t": "Gleiche mehrdeutige klassische Namen mit Regionaldialekten und lebenden Exemplaren aus den Provinzen ab",
+            "stat": "int",
+            "ok": "Regionale Synonyme einer Art von namensgleichen Doppelgängern zu trennen, erneuert die Systematik.",
+            "ko": "Stures Festhalten an gelehrten Buchnamen übergeht lebendige Volksnamen von Fischern und Bauern."
+          },
+          {
+            "t": "Zeige konservierte Gelege und Häutungshüllen in einer Gelehrtenrunde, um die Urzeugungslehre zu widerlegen",
+            "stat": "spe",
+            "ok": "Angesichts greifbarer Eihüllen und abgestreifter Häute erkennen selbst strenge Klassiker den Wert der Beobachtung an.",
+            "ko": "Schroffer Spott über alte Weise lässt den Hörsaal in eisiger Feindseligkeit erstarren."
+          }
+        ]
+      }
+    }
+  ]
+}

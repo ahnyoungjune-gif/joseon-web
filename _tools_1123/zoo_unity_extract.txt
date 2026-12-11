@@ -1,0 +1,76 @@
+﻿    public static class ZOO
+    {
+        public class Animal { public string id, n, d; public string[] w; public int pop, diff; }
+        public const string TECH = "zoo", BLD = "zoo"; public const int COST = 3000; public const double MEET_P = 0.45, CATCH_K = 0.9;
+        public static readonly List<Animal> A = new List<Animal> {
+            new Animal { id = "tiger", n = "호랑이", w = new[] { "joseon", "jurchen" }, pop = 40, diff = 85, d = "산군(山君). 동물원의 으뜸 볼거리." },
+            new Animal { id = "leopard", n = "표범", w = new[] { "joseon" }, pop = 30, diff = 70, d = "바위를 타는 날랜 사냥꾼." },
+            new Animal { id = "moonbear", n = "반달가슴곰", w = new[] { "joseon", "neutral" }, pop = 24, diff = 65, d = "가슴에 흰 반달 무늬." },
+            new Animal { id = "wolf", n = "늑대", w = new[] { "joseon", "jurchen", "mongol" }, pop = 14, diff = 45, d = "무리 지어 우는 들개의 조상." },
+            new Animal { id = "fox", n = "여우", w = new[] { "joseon", "japan" }, pop = 10, diff = 25, d = "꼬리 긴 꾀쟁이." },
+            new Animal { id = "otter", n = "수달", w = new[] { "joseon" }, pop = 14, diff = 30, d = "물속에서 물고기를 잡는 재주꾼." },
+            new Animal { id = "muskdeer", n = "사향노루", w = new[] { "joseon" }, pop = 12, diff = 30, d = "수컷 송곳니가 길다. 사향 주머니로 유명." },
+            new Animal { id = "goral", n = "산양", w = new[] { "joseon" }, pop = 12, diff = 40, d = "벼랑을 뛰어다니는 산 염소." },
+            new Animal { id = "leopardcat", n = "삵", w = new[] { "joseon", "annam" }, pop = 10, diff = 30, d = "호랑이 무늬 들고양이." },
+            new Animal { id = "crane", n = "두루미", w = new[] { "joseon", "jurchen" }, pop = 18, diff = 30, d = "붉은 정수리의 학. 장수를 뜻한다." },
+            new Animal { id = "spoonbill", n = "저어새", w = new[] { "joseon" }, pop = 14, diff = 25, d = "주걱 같은 부리로 갯벌을 휘젓는다." },
+            new Animal { id = "amurleopard", n = "아무르표범", w = new[] { "jurchen" }, pop = 34, diff = 75, d = "눈 덮인 숲의 털 긴 표범." },
+            new Animal { id = "brownbear", n = "불곰", w = new[] { "jurchen", "matsumae" }, pop = 26, diff = 72, d = "곰 가운데 가장 크다." },
+            new Animal { id = "reindeer", n = "순록", w = new[] { "jurchen" }, pop = 16, diff = 30, d = "암수 모두 뿔이 있는 북쪽 사슴." },
+            new Animal { id = "lynx", n = "스라소니", w = new[] { "jurchen", "mongol" }, pop = 18, diff = 50, d = "귀 끝에 털 뭉치가 달린 큰 살쾡이." },
+            new Animal { id = "panda", n = "대웅묘 (판다)", w = new[] { "chengdu", "chongqing", "xian" }, pop = 60, diff = 55, d = "대나무만 먹는 흑백 곰. 보기만 해도 사람이 몰린다." },
+            new Animal { id = "goldmonkey", n = "금빛원숭이", w = new[] { "chengdu", "xian", "chongqing" }, pop = 30, diff = 45, d = "황금빛 털, 파란 얼굴의 원숭이." },
+            new Animal { id = "redpanda", n = "붉은판다", w = new[] { "chengdu", "kunming" }, pop = 28, diff = 35, d = "너구리를 닮은 붉은 털 짐승." },
+            new Animal { id = "alligator", n = "양쯔악어", w = new[] { "nanjing", "anqing", "wuchang", "nanchang", "hangzhou", "suzhou", "yangzhoufu" }, pop = 26, diff = 55, d = "장강에 사는 작은 악어." },
+            new Animal { id = "davidsdeer", n = "사불상", w = new[] { "beijing", "tianjin", "baoding" }, pop = 22, diff = 35, d = "말·소·사슴·당나귀를 다 닮았다는 사슴." },
+            new Animal { id = "peacock", n = "공작", w = new[] { "kunming", "guilin", "guangdong", "hainan", "hanoi" }, pop = 22, diff = 20, d = "꽁지깃을 부채처럼 펼친다." },
+            new Animal { id = "gibbon", n = "긴팔원숭이", w = new[] { "hainan", "kunming", "hanoi" }, pop = 20, diff = 35, d = "긴 팔로 나무 사이를 날아다닌다." },
+            new Animal { id = "chinatiger", n = "남중국호랑이", w = new[] { "changsha", "guilin", "fuzhou", "nanchang" }, pop = 34, diff = 80, d = "몸집이 작고 줄무늬가 촘촘한 범." },
+            new Animal { id = "snowleopard", n = "눈표범", w = new[] { "lanzhou", "ningxia", "karakorum" }, pop = 36, diff = 80, d = "설산의 유령. 꼬리가 몸만큼 길다." },
+            new Animal { id = "bactrian", n = "쌍봉낙타", w = new[] { "mongol", "lanzhou", "ningxia", "datong" }, pop = 18, diff = 25, d = "혹이 둘. 사막을 건너는 배." },
+            new Animal { id = "takhi", n = "몽골야생말", w = new[] { "mongol" }, pop = 20, diff = 45, d = "길들여진 적 없는 마지막 야생말." },
+            new Animal { id = "gazelle", n = "몽골가젤", w = new[] { "mongol" }, pop = 12, diff = 40, d = "초원을 무리 지어 내달린다." },
+            new Animal { id = "goldeagle", n = "검독수리", w = new[] { "mongol", "jurchen" }, pop = 20, diff = 50, d = "유목민이 매사냥에 쓰는 큰 독수리." },
+            new Animal { id = "macaque", n = "일본원숭이", w = new[] { "japan" }, pop = 18, diff = 30, d = "겨울에 온천에 몸을 담근다." },
+            new Animal { id = "sikadeer", n = "꽃사슴", w = new[] { "nara", "kyoto", "hiroshima" }, pop = 14, diff = 20, d = "흰 점박이 사슴. 나라의 신사 사슴." },
+            new Animal { id = "serow", n = "일본산양", w = new[] { "japan" }, pop = 14, diff = 40, d = "산속 바위틈에 사는 영양." },
+            new Animal { id = "tanuki", n = "너구리", w = new[] { "japan", "joseon" }, pop = 8, diff = 15, d = "둥그런 몸에 검은 눈두덩." },
+            new Animal { id = "ibis", n = "따오기", w = new[] { "niigata", "kanazawa", "akita" }, pop = 24, diff = 30, d = "분홍빛 깃털의 귀한 새." },
+            new Animal { id = "iriomote", n = "류큐 바다거북", w = new[] { "ryukyu", "kagoshima" }, pop = 20, diff = 25, d = "남쪽 바다에서 알을 낳으러 오는 큰 거북." },
+            new Animal { id = "formosamonkey", n = "대만원숭이", w = new[] { "neutral" }, pop = 16, diff = 30, d = "섬 숲에 사는 짧은 꼬리 원숭이." },
+            new Animal { id = "elephant", n = "코끼리", w = new[] { "annam" }, pop = 50, diff = 70, d = "코가 손인 거대한 짐승. 태종 때 일본이 바친 적이 있다." },
+            new Animal { id = "saola", n = "사올라", w = new[] { "annam" }, pop = 40, diff = 60, d = "안남 깊은 숲의 뿔 곧은 소. 좀처럼 보기 어렵다." },
+            new Animal { id = "waterbuffalo", n = "물소", w = new[] { "annam", "guangdong" }, pop = 12, diff = 35, d = "뿔이 활처럼 휜 논갈이 소." } };
+        public static Animal Of(string id) => A.Find(a => a.id == id);
+        public static ZooState S(Player p) => p.zoo ??= new ZooState();
+        public static int towns;   // 동물원이 있는 고을 수 (Shell 이 날마다 맞춘다)
+        /// <summary>사냥 뒤: 이 고을(또는 나라)에 사는, 아직 못 잡은 짐승을 45% 로 만난다</summary>
+        public static Animal meet(Player p, Eco c)
+        {
+            if (p == null || c == null || !p.techs.Contains(TECH)) return null; var Z = S(p);
+            var L = A.Where(a => (a.w.Contains(c.id) || a.w.Contains(c.nation)) && !Z.has.ContainsKey(a.id) && !Z.bag.ContainsKey(a.id)).ToList();
+            if (L.Count == 0 || ENG.Rand() > MEET_P) return null; return L[ENG.R(0, L.Count - 1)];
+        }
+        public static string tryCatch(Player p, Animal a, List<string> news)
+        {
+            double me = ENG.eff(p, "str") * 0.7 + ENG.R(0, 60) + (TOWN.hasProf(p, "tiger") ? 15 : 0);
+            if (me >= a.diff * CATCH_K) { var Z = S(p); Z.bag[a.id] = (Z.bag.TryGetValue(a.id, out var n) ? n : 0) + 1; TOWN.grow(p, "str", 1, news); return $"{ENG.jo(a.n, "을")} 산 채로 사로잡아 우리에 넣었다! 「동물원」 창에서 동물원으로 보내자."; }
+            int hurt = (int)Math.Round(10 + a.diff / 4.0); p.sta = Math.Max(0, p.sta - hurt); return $"{ENG.jo(a.n, "이")} 그물을 찢고 달아났다… 몸만 다쳤다. (체력 -{hurt})";
+        }
+        public static string send(Player p, string id, string city, int y, int m, List<string> news)
+        {
+            var Z = S(p); var a = Of(id); if (a == null || !Z.bag.TryGetValue(id, out var n) || n <= 0) return null;
+            if (towns <= 0) return $"먼저 마을에 동물원을 지어야 한다 (관아 「가게·시설 짓기」 · 동물원 {COST:#,0}냥)";
+            Z.bag[id] = n - 1; if (Z.bag[id] <= 0) Z.bag.Remove(id);
+            if (Z.has.TryGetValue(id, out var h)) { h.n++; return $"{a.n} 한 마리를 더 동물원에 보냈다"; }
+            Z.has[id] = new ZooHas { n = 1, y = y, m = m, city = city }; int fame = (int)Math.Round(a.pop / 4.0) + 2; p.fame += fame;
+            news?.Add($"동물원에 {ENG.jo(a.n, "이")} 들어왔다. 구경꾼이 몰려든다 (명성 +{fame})"); return $"동물원에 새 식구: {a.n}! (명성 +{fame})";
+        }
+        /// <summary>한 달 관람료 합 (짐승 인기 × 마릿수 덤)</summary>
+        public static double income(Player p) => p?.zoo == null ? 0 : Math.Round(p.zoo.has.Sum(kv => (Of(kv.Key)?.pop ?? 0) * (1 + Math.Min(4, kv.Value.n - 1) * 0.15)) * 12);
+        /// <summary>DAILY.zoo: 동물원 고을 하루 관람료</summary>
+        public static double daily(Eco c, Player p) => income(p) / 30 / Math.Sqrt(Math.Max(1, towns)) * (0.6 + Math.Max(1, c.size) * 0.2);
+    }
+
+    public static class TT
+    {
