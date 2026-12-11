@@ -52,7 +52,9 @@ for (const mode of ['balance', 'collapse']) {
 // ---- 4: 석전 ----
 {
   const ctx = { console, Math, JSON, Date, setTimeout, clearTimeout, performance: { now: () => 0 } }; ctx.window = ctx; ctx.globalThis = ctx; vm.createContext(ctx);
-  vm.runInContext(fs.readFileSync(path.join(WEB, 'seokjeon1211.js'), 'utf8'), ctx);
+  // 12/12: 경기 엔진이 skirmish1212.js(전장 틀)로 옮겨졌으므로 그 파일을 먼저 불러야 Seokjeon1211 이 생긴다
+  for (const f of ['skirmish1212.js', 'seokjeon1211.js']) vm.runInContext(fs.readFileSync(path.join(WEB, f), 'utf8'), ctx);
+  if (!ctx.Seokjeon1211) throw new Error('seokjeon1211.js 를 불러오지 못함(skirmish1212.js 확인)');
   const SJ = ctx.Seokjeon1211;
   const team = (n, side) => Array.from({ length: n }, (_, i) => ({ name: 'u' + side + i, isMe: false, skill: 0.5, seed: 1000 + i + side * 100, town: null }));
   const run = (seed, size) => { const S = SJ._int.mkMatch({ seed, size, ter: 'field', teamA: team(size, 0), teamB: team(size, 1), auto: true, lv: 1 }); let n = 0; while (S.phase === 'play' && n < 60 * 400) { SJ._int.tick(S, 1 / S.SZ.hz); n++; } return n + '|' + S.units.map(u => u.x.toFixed(3) + ',' + u.y.toFixed(3) + ',' + u.hp.toFixed(3) + (u.alive ? 'a' : 'd')).join(';'); };
