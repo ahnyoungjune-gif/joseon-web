@@ -40,7 +40,7 @@ for ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'names_mo
     ln=ln.rstrip('\n')
     if not ln.strip() or ln.startswith('#'): continue
     c=ln.split('|'); assert len(c)==len(LANGS)+1,(c[0],len(c))
-    key=c[0] if c[0].startswith('cat_') else 'it_'+c[0]
+    key=c[0] if c[0].startswith(('cat_','ui_')) else 'it_'+c[0]
     assert key not in K and all(key not in MORE[l] for l in LANGS),('겹치는 키',key)
     for l,v in zip(LANGS,c[1:]): assert v.strip(),(key,l); MORE[l][key]=v
 for l,s in R.items():
