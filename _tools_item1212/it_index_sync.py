@@ -1,8 +1,8 @@
-# item1212(새 물건·약방 빚기·장터 갈래)을 모든 index*.html 에 넣는다. 여러 번 돌려도 같은 결과.
+# item1212(새 물건·약방 빚기·장터 갈래·가게별 팔기)을 모든 index*.html 에 넣는다. 여러 번 돌려도 같은 결과.
 # 넣는 자리: quest731_1211.js 바로 뒤. 바뀐 파일(quest_sys1209.js, wood1201.js)은 ?v= 를 올려 캐시를 새로 받게 한다.
 import glob, os, re, sys
 web = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = 'it1212a'
+V = 'it1212b'
 TAG = ('<!--it1212 새 물건·장터 갈래: _tools_item1212/it_index_sync.py 가 넣음, 손으로 고치지 말 것-->'
        '<script src="item1212_txt.js?v=%s" charset="utf-8"></script><script src="item1212.js?v=%s" charset="utf-8"></script><!--/it1212-->' % (V, V))
 ANCHOR = re.compile(r'(<script src="quest731_1211\.js\?v=[^"]*" charset="utf-8"></script>)')

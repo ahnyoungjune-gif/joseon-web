@@ -1,13 +1,17 @@
-/* item1212.js (2026-12-12) — 새 물건 등록소 · 약방 「도구·빚기」 · 장터 갈래 나누기
-   1) 새 물건(약·도구)은 아래 ITEMS 표에 한 줄씩 넣는다. 이름은 item1212_txt.js 의 it_<id>.
-      약(kind:'med')은 MEDS 에 붙어 소지품에서 먹을 수 있고, made:1 인 약은 약방에서 팔지 않고 빚어서만 얻는다.
-      도구(kind:'tool')는 약방에서 한 번 사 두면 계속 쓴다(G.p.tools1212). req 는 먼저 끝내야 하는 기술 id.
-   2) 약 빚기 방법은 RECIPES 표. 재료(약·장터 물건)와 도구가 있으면 약방에서 바로 빚는다.
-   3) 일감 보상: 일감 선택지에 "give":{"<id>":개수} 를 넣으면 성공했을 때 그 물건을 준다(quest_sys1209 가 부른다).
-      "tool":["<id>",...] 를 넣으면 그 도구를 가진 만큼 성공 확률이 오른다.
-   4) 장터 갈래: 물건마다 GOODS_CAT[이름] = 갈래 키. 새 물건은 addGood1212(이름, 값, 갈래)로 넣으면 저절로 그 갈래 탭에 들어간다.
-      갈래 키: food 먹거리 · herb 약재 · cloth 옷감 · ore 광물 · mat 자재 · gem 보물 · lux 기호품 · beast 가축(새 갈래는 CAT_ORDER 와 글 cat_<키>에 더한다).
-      갈래가 없거나 모르는 키인 물건은 '기타' 탭으로 간다. 갈래 탭은 물건이 있는 것만 보인다. */
+/* item1212.js (2026-12-12) — 새 물건 등록소 · 파는 곳 나누기 · 약방 빚기 · 장터 갈래
+   ■ 기본 규칙(오너 12/12): 물건은 종류에 따라 파는 곳이 정해진다. 새 물건도 이 규칙을 따른다(시험 item1212_test.js 가 확인).
+      약 → 약방 · 기계·도구 → 공방 · 무기 → 대장간 · 나머지 → 장터(갈래 탭).
+      - 새 물건(ITEMS): kind 로 정한다. med=약방, tool=공방, weapon=대장간. 다른 kind 는 시험에서 실패.
+      - 발명품(기술의 prod): 기술 갈래(lane)로 정하고(med=약방, mil=대장간, eng·phys=공방, 나머지=장터), 어긋나는 것은 PROD_SHOP 에 기술 id 로 적는다.
+      - 장터 물건(GOODS): 모두 장터. GOODS_CAT[이름]=갈래 키로 탭이 정해진다. 인삼·약재 같은 날 약재는 고을마다 나는 교역품이라 장터에 둔다.
+      - 무기·갑옷 장비(EQUIPS)는 원래대로 shop:'smith' → 대장간.
+   1) 새 물건(약·도구)은 ITEMS 표에 한 줄씩. 이름은 item1212_txt.js 의 it_<id>.
+      약은 MEDS 에 붙어 소지품에서 먹을 수 있고, made:1 인 약은 약방에서 팔지 않고 빚어서만 얻는다.
+      도구는 공방에서 한 번 사 두면 계속 쓴다(G.p.tools1212). req 는 먼저 끝내야 하는 기술 id.
+   2) 약 빚기는 RECIPES 표. 재료(약·장터 물건)와 도구가 있으면 약방에서 빚는다.
+   3) 일감 보상: 선택지에 "give":{"<id>":개수} → 성공하면 그 물건. "tool":["<id>"] → 가진 도구만큼 성공 확률 +.
+   4) 장터 갈래 키: food 먹거리 · herb 약재 · cloth 옷감 · ore 광물 · mat 자재 · gem 보물 · lux 기호품 · beast 가축.
+      새 장터 물건은 addGood1212(이름, 값, 갈래). 갈래가 없거나 모르는 키면 '기타' 탭. 물건이 없는 탭은 안 보인다. */
 (function () {
 'use strict';
 if (typeof window === 'undefined') return;
@@ -43,6 +47,30 @@ const BASE_GOODS = [
 /* 탭 순서. 'mine'(내 짐)·'sell'(팔 것: 신상품·사냥감)·'etc'(갈래 없는 물건)는 저절로 붙는다 */
 const CAT_ORDER = ['food', 'herb', 'cloth', 'ore', 'mat', 'gem', 'lux', 'beast', 'etc'];
 
+/* ---- 파는 곳 (기본 규칙) ---- */
+const SHOPS = ['pharmacy', 'workshop', 'smith', 'market'];
+const KIND_SHOP = { med: 'pharmacy', tool: 'workshop', weapon: 'smith' };
+const LANE_SHOP = { med: 'pharmacy', mil: 'smith', eng: 'workshop', phys: 'workshop' };
+/* 기술 갈래만으로 맞지 않는 발명품(기술 id → 파는 곳) */
+const PROD_SHOP = {
+  // 기계·도구 → 공방
+  agri_5_1: 'workshop', agri_6_0: 'workshop', agri_7_0: 'workshop', agri_8_2: 'workshop',   // 개량 쟁기·탈곡기·트랙터·수경 재배기
+  bio_2_0: 'workshop', craft_3_1: 'workshop', craft_4_0: 'workshop', craft_5_2: 'workshop', // 현미경·돋보기·태엽 인형·나사
+  craft_6_0: 'workshop', craft_6_1: 'workshop', craft_6_2: 'workshop', craft_7_0: 'workshop', // 톱니바퀴·쌍안경·사진기·전자 부품
+  craft_8_1: 'workshop', craft_8_2: 'workshop', sea_2_1: 'workshop', sea_7_1: 'workshop',   // 반도체 칩·3D 프린터·나침반·음파 탐지기
+  arch_6_1: 'workshop', cul_5_2: 'workshop', cul_6_1: 'workshop',                           // 보일러·라디오·텔레비전
+  glass: 'workshop', clock: 'workshop', smallengine: 'workshop',                            // 안경·시계·소형 엔진
+  // 약 → 약방
+  animal_5_1: 'pharmacy', bio_5_2: 'pharmacy', distill: 'pharmacy', penicillin: 'pharmacy',  // 가축 백신·영양제·소독주정·페니실린
+  // 무기 → 대장간
+  chem_3_2: 'smith', chem_6_0: 'smith', sea_6_0: 'smith', sea_6_1: 'smith',                 // 화약·다이너마이트·어뢰·잠수함
+  spg: 'smith', marines: 'smith', drone: 'smith', netgun: 'smith', heli: 'smith', crossbow: 'smith',
+  // 재료라서 장터
+  furnace: 'market',                                                                         // 강철
+};
+function prodShop(t) { if (!t) return 'market'; return PROD_SHOP[t.id] || LANE_SHOP[t.lane] || 'market'; }
+const itemShop = id => KIND_SHOP[(ITEMS[id] || {}).kind] || null;
+
 /* ---- 글 ---- */
 const lang = () => { try { return typeof TJ_LANG1210 === 'object' ? TJ_LANG1210.cur() : (window.LANG || 'ko'); } catch (e) { return 'ko'; } };
 function tx(k) { const T = window.ITEM1212_TX || {}, L = T[lang()] || {}; return L[k] != null ? L[k] : (T.en && T.en[k] != null ? T.en[k] : ((T.ko && T.ko[k]) || k)); }
@@ -75,6 +103,8 @@ const P = () => (window.G && G.p) || null;
 function tools() { const p = P(); if (!p) return {}; if (!p.tools1212 || typeof p.tools1212 !== 'object') p.tools1212 = {}; return p.tools1212; }
 const hasTool = id => !!tools()[id];
 const knows = tech => { const p = P(); return !tech || !!(p && Array.isArray(p.techs) && p.techs.includes(tech)); };
+const city = () => { try { return G.cities[G.p.city]; } catch (e) { return null; } };
+const prodTech = name => { try { return (typeof TECHS !== 'undefined' && TECHS.find(x => x.prod && x.prod.n === name)) || null; } catch (e) { return null; } };
 const techName = id => { try { return (typeof TECH !== 'undefined' && TECH[id] && TECH[id].n) || id; } catch (e) { return id; } };
 
 /* 약을 MEDS 에 붙인다(언어별 이름). useMed·invWin 이 MEDS 로 찾으므로 그대로 먹을 수 있다 */
@@ -113,12 +143,25 @@ function buyTool(id) {
   return true;
 }
 function toast1(s) { try { if (typeof toast === 'function') toast(s); } catch (e) {} }
-function redrawMed() { try { if (typeof refresh === 'function') refresh(); } catch (e) {} try { if (typeof medWin === 'function') medWin(); } catch (e) {} }
+function redraw() { try { if (typeof refresh === 'function') refresh(); } catch (e) {} try { if (cur && cur.again) cur.again(); } catch (e) {} }
+/* 발명품 팔기: 장터 신상품 팔기와 같은 값 계산(10개 묶음마다 값이 내려감) */
+function sellProd(name, want) {
+  const p = P(), c = city(), t = prodTech(name); if (!p || !c || !t || !p.prods || !(p.prods[name] > 0)) return 0;
+  if (typeof prodPrice !== 'function' || typeof press !== 'function' || typeof addPress !== 'function') return 0;
+  const n = Math.min(want, p.prods[name]); let left = n; const m0 = p.money;
+  while (left > 0) { const room = 10 - (press(c, '#' + name) % 10 + 10) % 10; const k = Math.min(left, room || 10); p.money += prodPrice(c, t) * k; p.prods[name] -= k; addPress(c, '#' + name, k); left -= k; }
+  p.fame = (p.fame || 0) + Math.min(5, n);
+  try { if (typeof sfx === 'function') sfx('coins'); } catch (e) {}
+  toast1(`${name} ${n} · +${p.money - m0}`);
+  return n;
+}
 
 /* ---- 일감에서 쓰는 길 ---- */
 const ITEM1212 = window.ITEM1212 = {
   items: ITEMS, recipes: RECIPES,
-  name: nameOf, hasTool, catOf, make, buyTool, recipeShort, koGood: ko => KO2LOCAL[ko],
+  name: nameOf, hasTool, catOf, make, buyTool, recipeShort, sellProd, koGood: ko => KO2LOCAL[ko],
+  /* 파는 곳 규칙 */
+  SHOPS, KIND_SHOP, PROD_SHOP, prodShop, itemShop,
   /* 도구를 가진 만큼 성공 확률 덧셈 */
   toolBonus(list) { if (!Array.isArray(list)) return 0; return list.filter(hasTool).length * TOOL_BONUS; },
   /* {"<id>":개수} 를 주고 보상 글을 돌려준다 */
@@ -151,6 +194,8 @@ let curCat = 'all';
 function decorateTrade(w) {
   const tbl = w.querySelector('table.tbl.trade'); if (!tbl || !tbl.querySelector('button[data-b]')) return;
   const p = P() || { goods: {} };
+  /* 약·기계·무기 발명품은 장터에서 팔지 않는다(약방·공방·대장간에서 판다) */
+  tbl.querySelectorAll('button[data-ps]').forEach(b => { const t = prodTech(b.dataset.ps); if (t && prodShop(t) !== 'market') { const tr = b.closest('tr'); if (tr) tr.remove(); } });
   const rows = [...tbl.querySelectorAll('tr')].filter(tr => !tr.querySelector('th'));
   const tagOf = tr => { const b = tr.querySelector('button[data-b]'); return b ? catOf(b.dataset.b) : 'sell'; };
   const mine = tr => { const b = tr.querySelector('button[data-b]'); return b ? ((p.goods || {})[b.dataset.b] || 0) > 0 : true; };
@@ -172,41 +217,82 @@ function decorateTrade(w) {
   show();
 }
 
-/* 약방: 빚어서만 얻는 약은 사는 줄에서 빼고, 아래에 도구·빚기 표를 붙인다 */
+/* 가게 창에 붙이는 표: 그 가게에서 파는 새 물건(도구 등) · 그 가게에서 받는 발명품 팔기 */
+const money = v => (typeof fmt === 'function' ? fmt(v) : String(v));
+function itemTable(shop) {
+  const p = P(); if (!p) return '';
+  const rows = Object.entries(ITEMS).filter(([id, d]) => d.kind !== 'med' && itemShop(id) === shop).map(([id, d]) => {
+    const right = hasTool(id) ? `<i class="tag lo">${esc(tx('ui_own'))}</i>`
+      : knows(d.req) ? `<button type="button" data-yt="${id}"${p.money < d.price ? ' disabled' : ''}>${esc(tx('ui_buy'))}</button>`
+      : `<small>${esc(tx('ui_need'))}: ${esc(techName(d.req))}</small>`;
+    return `<tr><td><b>${esc(nameOf(id))}</b></td><td>${money(d.price)}</td><td>${right}</td></tr>`;
+  }).join('');
+  return rows ? `<h4>${esc(tx('ui_tools'))}</h4><table class="tbl">${rows}</table>` : '';
+}
+function sellTable(shop) {
+  const p = P(), c = city(); if (!p || !c || typeof prodPrice !== 'function') return '';
+  const list = Object.keys(p.prods || {}).filter(k => p.prods[k] > 0).map(k => [k, prodTech(k)]).filter(([, t]) => t && t.id !== 'cart' && prodShop(t) === shop);
+  if (!list.length) return '';
+  const rows = list.map(([n, t]) => `<tr><td><b>${esc(n)}</b></td><td>${money(prodPrice(c, t))}</td><td>${p.prods[n]}</td><td class="tb"><div class="tb-row"><button type="button" data-ys="${esc(n)}" data-n="1">1</button><button type="button" data-ys="${esc(n)}" data-n="10">10</button><button type="button" data-ys="${esc(n)}" data-n="999999">${esc(tx('cat_all'))}</button></div></td></tr>`).join('');
+  return `<h4>${esc(tx('cat_sell'))}</h4><table class="tbl">${rows}</table>`;
+}
+function bindShopBox(box) {
+  box.querySelectorAll('[data-yt]').forEach(b => b.addEventListener('click', () => { if (buyTool(b.dataset.yt)) redraw(); }));
+  box.querySelectorAll('[data-yk]').forEach(b => b.addEventListener('click', () => { if (make(RECIPES[+b.dataset.yk])) redraw(); }));
+  box.querySelectorAll('[data-ys]').forEach(b => b.addEventListener('click', () => { if (sellProd(b.dataset.ys, +b.dataset.n)) redraw(); }));
+}
+function appendBox(w, html) {
+  if (!html) return null; const body = w.querySelector('.win-body'); if (!body) return null;
+  const box = document.createElement('div'); box.className = 'yb1212'; box.innerHTML = html; body.appendChild(box); bindShopBox(box); return box;
+}
+/* 약방: 빚어서만 얻는 약은 사는 줄에서 빼고, 빚기 · 약 발명품 팔기 */
 function decorateMed(w) {
   const tbl = w.querySelector('.win-body > table.tbl:not(.trade)');
-  if (!tbl || !tbl.querySelector('td > button[data-m]:not(.act)')) return;
-  const p = P(); if (!p) return;
-  tbl.querySelectorAll('td > button[data-m]').forEach(b => { const d = ITEMS[b.dataset.m]; if (d && d.made) { const tr = b.closest('tr'); if (tr) tr.remove(); } });
-  const toolRows = Object.entries(ITEMS).filter(([, d]) => d.kind === 'tool').map(([id, d]) => {
-    const own = hasTool(id), ok = knows(d.req);
-    const right = own ? `<i class="tag lo">${esc(tx('ui_own'))}</i>`
-      : ok ? `<button type="button" data-yt="${id}"${p.money < d.price ? ' disabled' : ''}>${esc(tx('ui_buy'))}</button>`
-      : `<small>${esc(tx('ui_need'))}: ${esc(techName(d.req))}</small>`;
-    return `<tr><td><b>${esc(nameOf(id))}</b></td><td>${typeof fmt === 'function' ? fmt(d.price) : d.price}</td><td>${right}</td></tr>`;
-  }).join('');
+  if (tbl) tbl.querySelectorAll('td > button[data-m]').forEach(b => { const d = ITEMS[b.dataset.m]; if (d && d.made) { const tr = b.closest('tr'); if (tr) tr.remove(); } });
   const recRows = RECIPES.map((r, i) => {
     const ins = [...Object.entries(r.meds || {}).map(([id, n]) => `${nameOf(id)} ${n}`), ...Object.entries(r.goods || {}).map(([ko, n]) => `${KO2LOCAL[ko] || ko} ${n}`)].join(' + ');
     const out = ITEMS[r.out];
     return `<tr><td>${esc(ins)} → <b>${esc(nameOf(r.out))} ${r.n}</b><small> ${esc(tx('ui_hp'))} +${out.hp}</small></td><td><small>${hasTool(r.tool) ? '✓' : '✗'} ${esc(nameOf(r.tool))}</small></td><td><button type="button" data-yk="${i}"${recipeShort(r) ? ' disabled' : ''}>${esc(tx('ui_make'))}</button></td></tr>`;
   }).join('');
-  const box = document.createElement('div'); box.className = 'yb1212';
-  box.innerHTML = `<h4>${esc(tx('ui_tools'))}</h4><table class="tbl">${toolRows}</table><h4>${esc(tx('ui_make'))}</h4><table class="tbl">${recRows}</table>`;
-  tbl.parentNode.insertBefore(box, tbl.nextSibling);
-  box.querySelectorAll('[data-yt]').forEach(b => b.addEventListener('click', () => { if (buyTool(b.dataset.yt)) redrawMed(); }));
-  box.querySelectorAll('[data-yk]').forEach(b => b.addEventListener('click', () => { if (make(RECIPES[+b.dataset.yk])) redrawMed(); }));
+  appendBox(w, `<h4>${esc(tx('ui_make'))}</h4><table class="tbl">${recRows}</table>` + itemTable('pharmacy') + sellTable('pharmacy'));
+}
+/* 공방: 도구 사기 · 기계 발명품 팔기 */
+function decorateWorkshop(w) { appendBox(w, itemTable('workshop') + sellTable('workshop')); }
+/* 대장간: 창 이름을 대장간으로 · 무기 발명품 팔기 */
+function decorateSmith(w) {
+  const sp = w.querySelector('.win-title span'); if (sp) sp.textContent = tx('shop_smith');
+  appendBox(w, itemTable('smith') + sellTable('smith'));
 }
 
+/* 어느 가게 창인지: 가게 함수를 감싸 표시해 두고, 같은 제목으로 다시 그릴 때까지 이어 간다 */
+let pend = null, cur = null;   // cur = { shop, title, again }
+function wrapShopFn(name, pick) {
+  const f = window[name]; if (typeof f !== 'function' || f.__it1212) return;
+  const g = function () { const args = arguments, self = this; const shop = pick.apply(this, args); pend = shop ? { shop, again: () => g.apply(self, args) } : null; try { return f.apply(this, args); } finally { pend = null; } };
+  g.__it1212 = 1; window[name] = g;
+}
 function hookWin() {
   if (typeof openWin !== 'function' || openWin.__it1212) return;
   const _ow = openWin;
-  const wrapped = function () {
+  const wrapped = function (title) {
+    if (pend) cur = { shop: pend.shop, title, again: pend.again }; else if (cur && cur.title !== title) cur = null;
     const r = _ow.apply(this, arguments);
-    try { const w = document.getElementById('win'); if (w && !w.hidden) { css(); decorateTrade(w); decorateMed(w); } } catch (e) { try { console.warn('item1212', e); } catch (x) {} }
+    try {
+      const w = document.getElementById('win');
+      if (w && !w.hidden) {
+        css(); decorateTrade(w);
+        if (cur && cur.shop === 'pharmacy') decorateMed(w);
+        else if (cur && cur.shop === 'workshop') decorateWorkshop(w);
+        else if (cur && cur.shop === 'smith') decorateSmith(w);
+      }
+    } catch (e) { try { console.warn('item1212', e); } catch (x) {} }
     return r;
   };
   wrapped.__it1212 = 1;
   openWin = wrapped; // eslint-disable-line no-global-assign
+  wrapShopFn('medWin', () => 'pharmacy');
+  wrapShopFn('craftWin', (c, home) => (home ? null : 'workshop'));
+  wrapShopFn('shopWin', shop => (shop === 'smith' ? 'smith' : null));
 }
 
 seedGoodsCat(); addMeds(); hookWin();
