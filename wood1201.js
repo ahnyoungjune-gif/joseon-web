@@ -52,6 +52,7 @@ const LOG=GK.indexOf('목재')>=0?'목재':GK[7];
 const FW=L('fw'),PL=L('pl'),PLY=L('ply');
 if(GOODS[FW]==null)GOODS[FW]=6;
 if(GOODS[PL]==null)GOODS[PL]=40;
+try{const C=window.GOODS_CAT=window.GOODS_CAT||{};C[FW]=C[FW]||'mat';C[PL]=C[PL]||'mat';}catch(e){} /* 1212 장터 갈래: 땔감·판재는 자재 */
 try{if(typeof RES_GLYPH!=='undefined'){RES_GLYPH[FW]=RES_GLYPH[FW]||'柴';RES_GLYPH[PL]=RES_GLYPH[PL]||'板';}}catch(e){}
 
 /* ---- 2. 기술 4개 (techs.js 형식) ---- */

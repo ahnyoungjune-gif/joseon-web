@@ -300,7 +300,8 @@ function finish(a) {
       if (ch === 10) { rf += 80; say1(tx('sp10')); s.sp[job + '10'] = 1; if (JOBS.includes(job)) unlock('ACH_QJ_' + job); }
     }
   }
-  const rtxt = give(rm, rf); sfx1('coin');
+  let rtxt = give(rm, rf); sfx1('coin');
+  if (a.give) { try { const I = IT(), it = I ? I.give(a.give) : ''; if (it) rtxt = rtxt ? rtxt + ' · ' + it : it; } catch (e) {} delete a.give; }
   say1('✦ ' + tx('done') + ' · ' + titleOf(a) + (rtxt ? '\n' + tx('reward') + ' ' + rtxt : '') + (praise(a) ? '\n' + praise(a) : ''));
   s.act = s.act.filter(x => x !== a);
   try { if (typeof refresh === 'function' && !(window.UI && UI.busy)) refresh(); } catch (e) {}
@@ -329,7 +330,10 @@ const ladderOf = (t, c) => { const L = (t && t.ladder) || []; return String(L[Ma
 function jqTitle(a) { const t = jqTpl(a); if (!t) { try { jqLoad(a.job || prof()); } catch (e) {} return tx('lane_job'); } return String(t.title).split('{a}').join(ladderOf(t, a.c)); }
 /* ---- 일감 장면: 상황 한 줄 + 선택 2~3개(능력치 판정) → 해결 ---- */
 const STATK = ['int', 'str', 'cha', 'tac', 'biz', 'spe', 'cra'];
-function rollOpt(stat, c) { let e = 50; try { if (typeof eff === 'function') e = +eff(stat) || 0; } catch (x) {} return Math.random() < Math.max(0.15, Math.min(0.92, 0.30 + e / 140 - 0.015 * c)); }
+function rollOpt(stat, c, bonus) { let e = 50; try { if (typeof eff === 'function') e = +eff(stat) || 0; } catch (x) {} return Math.random() < Math.max(0.15, Math.min(0.92, 0.30 + e / 140 - 0.015 * c + (+bonus || 0))); }
+/* 12/12 물건 잇기(item1212.js): 선택지 "tool":[id] 는 가진 도구만큼 확률 덧셈, "give":{id:개수} 는 성공 때 물건 보상 */
+const IT = () => (typeof window !== 'undefined' && window.ITEM1212) || null;
+function toolBonus(o) { try { const I = IT(); return I && o && o.tool ? I.toolBonus(o.tool) : 0; } catch (e) { return 0; } }
 let sceneEl = null;
 function closeScene() { if (sceneEl && sceneEl.parentNode) sceneEl.parentNode.removeChild(sceneEl); sceneEl = null; }
 function openScene(idx) {
@@ -344,9 +348,9 @@ function openScene(idx) {
   box2.appendChild(h); box2.appendChild(body);
   const mkBtn = (txt, tag, fn) => { const b = document.createElement('button'); b.type = 'button'; b.style.cssText = 'display:block;width:100%;text-align:left;margin:5px 0;padding:8px 10px;font-size:13px;border-radius:6px;border:1px solid #5d7a3a;background:#f9f5e3;color:#2b1a0f;cursor:pointer;font-family:inherit'; b.textContent = txt; if (tag) { const sp = document.createElement('span'); sp.style.cssText = 'float:right;font-size:11px;color:#6b5a2f'; sp.textContent = tag; b.appendChild(sp); } b.addEventListener('click', fn); return b; };
   t.scene.opts.forEach(o => box2.appendChild(mkBtn(fillA(o.t), tx('stat_' + o.stat), () => {
-    const ok = rollOpt(o.stat, a.c); body.textContent = fillA(ok ? o.ok : o.ko); Array.from(box2.querySelectorAll('button')).forEach(b => b.remove());
+    const ok = rollOpt(o.stat, a.c, toolBonus(o)); body.textContent = fillA(ok ? o.ok : o.ko); Array.from(box2.querySelectorAll('button')).forEach(b => b.remove());
     const res = document.createElement('div'); res.style.cssText = 'font-weight:700;margin:6px 0;color:' + (ok ? '#2f5a14' : '#8a2a1a'); res.textContent = tx(ok ? 'scene_ok' : 'scene_fail'); box2.appendChild(res);
-    box2.appendChild(mkBtn(tx('scene_close'), '', () => { closeScene(); if (!ok) { a.rm = Math.round((a.rm || 0) * 0.4); a.rf = 0; } a.res = 1; finish(a); render(); }));
+    box2.appendChild(mkBtn(tx('scene_close'), '', () => { closeScene(); if (!ok) { a.rm = Math.round((a.rm || 0) * 0.4); a.rf = 0; } else if (o.give) a.give = o.give; a.res = 1; finish(a); render(); }));
   })));
   sceneEl.appendChild(box2); document.body.appendChild(sceneEl);
 }
