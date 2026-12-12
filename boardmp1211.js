@@ -138,21 +138,35 @@ function hostChannel(room, name) {
   const ch = new BroadcastChannel(name);
   ch.onmessage = ev => {
     const d = ev.data || {};
-    if (d.t === 'submit') { const r = room.submit(d.side, d.m); if (!r.ok) ch.postMessage({ t: 'reject', side: d.side, err: r.err, id: d.id }); else ch.postMessage({ t: 'ack', id: d.id, n: r.n }); }
+    if (d.t === 'submit') {
+      // 12/12 고침: 답은 채널의 모든 창에 퍼지므로 보낸 창의 cid 를 함께 돌려줘야 다른 창이 남의 답을 가로채지 않는다
+      const r = room.submit(d.side, d.m), to = { id: d.id, cid: d.cid, side: d.side };
+      ch.postMessage(r.ok ? Object.assign({ t: 'ack', n: r.n }, to) : Object.assign({ t: 'reject', err: r.err }, to));
+    }
     else if (d.t === 'resign') room.resign(d.side);
     else if (d.t === 'hello') ch.postMessage({ t: 'sync', rec: room.rec });
   };
   const off = room.on(e => ch.postMessage(Object.assign({ t: 'ev' }, e)));
   return { close() { off(); ch.close(); } };
 }
+/* 창 이름표: 화면용이라 계산 난수(시드)와 상관없다. crypto 가 없으면 시각+난수로 만든다. */
+const CID_RADIX = 36, CID_LEN = 8;
+let cidSeq = 0;
+function newCid(side) {
+  let r = '';
+  try { if (typeof crypto !== 'undefined' && crypto && typeof crypto.randomUUID === 'function') r = crypto.randomUUID(); } catch (e) { r = ''; }
+  if (!r) r = Date.now().toString(CID_RADIX) + Math.random().toString(CID_RADIX).slice(2, 2 + CID_LEN);
+  return 's' + (side | 0) + '-' + (++cidSeq) + '-' + r;
+}
 function joinChannel(name, side) {
   const ch = new BroadcastChannel(name), subs = [];
   let id = 0; const wait = {};
-  ch.onmessage = ev => { const d = ev.data || {}; if ((d.t === 'ack' || d.t === 'reject') && wait[d.id]) { wait[d.id](d.t === 'ack' ? { ok: true, n: d.n } : { ok: false, err: d.err }); delete wait[d.id]; } else if (d.t === 'ev' || d.t === 'sync') subs.slice().forEach(f => f(d)); };
+  const cid = newCid(side);   // 이 창만의 이름표 — 같은 채널의 다른 창과 요청 번호가 겹쳐도 답이 섞이지 않게
+  ch.onmessage = ev => { const d = ev.data || {}; if ((d.t === 'ack' || d.t === 'reject') && d.cid === cid && wait[d.id]) { wait[d.id](d.t === 'ack' ? { ok: true, n: d.n } : { ok: false, err: d.err }); delete wait[d.id]; } else if (d.t === 'ev' || d.t === 'sync') subs.slice().forEach(f => f(d)); };
   const on = f => { subs.push(f); return () => { const i = subs.indexOf(f); if (i >= 0) subs.splice(i, 1); }; };
   return {
     side,
-    submit: m => new Promise(res => { const k = ++id; wait[k] = res; ch.postMessage({ t: 'submit', side, m, id: k }); }),
+    submit: m => new Promise(res => { const k = ++id; wait[k] = res; ch.postMessage({ t: 'submit', side, m, id: k, cid }); }),
     resign: () => ch.postMessage({ t: 'resign', side }),
     next: () => new Promise(res => { const off = on(d => { if (d.t === 'ev' && d.k === 'move' && d.side !== side) { off(); res(d.m); } else if (d.t === 'ev' && d.k === 'end') { off(); res(null); } }); }),
     hello: () => ch.postMessage({ t: 'hello' }),
