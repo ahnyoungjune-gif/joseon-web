@@ -1,0 +1,96 @@
+/* item1212_more.js (2026-12-12) — 일감·시나리오 글에 나오는 물건을 게임에 넣는 표. item1212.js 보다 먼저 읽힌다.
+   ■ 기본 규칙(AGENTS.md): 글에 나오는 물건은 게임에 있어야 하고, 종류에 따라 파는 곳이 정해진다.
+      good  → 장터(cat: food herb cloth ore mat gem lux beast book)
+      med   → 약방(hp 체력, price 값, max 하루에 먹을 수 있는 수)
+      tool  → 공방(price 값, req 먼저 끝낼 기술 id)
+      weapon→ 대장간
+   ■ 이름은 _tools_item1212/names_more.txt(26개 언어) → make_txt.py → item1212_txt.js 의 it_<id>.
+   ■ aka: 글에서 같은 물건을 다르게 부른 이름(한국어). 시험이 의사 일감 글의 이름을 이 표로 찾는다.
+   ■ 값은 냥. 기준: 쌀 20 · 약재 50 · 인삼 150 · 쌍화탕 30. */
+(function () {
+'use strict';
+const M = window.ITEM1212_MORE = window.ITEM1212_MORE || { good: {}, med: {}, tool: {}, weapon: {} };
+const put = (kind, tbl) => { M[kind] = M[kind] || {}; Object.assign(M[kind], tbl); };
+
+/* ---- 의사 일감 2차(dc101~dc210): 약재 ---- */
+put('good', {
+  banha:      { price: 40,  cat: 'herb' },  // 반하
+  cheonnam:   { price: 45,  cat: 'herb' },  // 천남성
+  choo:       { price: 50,  cat: 'herb' },  // 초오(독이 있음)
+  baekban:    { price: 30,  cat: 'herb' },  // 백반
+  saenggang:  { price: 15,  cat: 'herb' },  // 생강
+  nokyong:    { price: 400, cat: 'herb' },  // 녹용
+  gamcho:     { price: 30,  cat: 'herb' },  // 감초
+  danggwi:    { price: 45,  cat: 'herb' },  // 당귀
+  daechu:     { price: 20,  cat: 'herb' },  // 대추
+  hwanggi:    { price: 40,  cat: 'herb' },  // 황기
+  gyeolmyeong:{ price: 25,  cat: 'herb' },  // 결명자
+  jine:       { price: 35,  cat: 'herb' },  // 지네
+  ssuk:       { price: 8,   cat: 'herb' },  // 쑥
+  jihwang:    { price: 35,  cat: 'herb' },  // 지황
+  jakyak:     { price: 35,  cat: 'herb' },  // 작약
+  doraji:     { price: 15,  cat: 'herb', aka: ['도라지(뿌리)'] },  // 도라지
+  cheongung:  { price: 40,  cat: 'herb' },  // 천궁
+  sanjoin:    { price: 45,  cat: 'herb' },  // 산조인
+  maeka:      { price: 15,  cat: 'herb' },  // 맥아
+  baekchul:   { price: 35,  cat: 'herb' },  // 백출
+  yulmu:      { price: 20,  cat: 'herb' },  // 율무
+  hwangryeon: { price: 60,  cat: 'herb' },  // 황련
+  gyepi:      { price: 40,  cat: 'herb' },  // 계피
+  sukjihwang: { price: 45,  cat: 'herb' },  // 숙지황
+  sanyak:     { price: 25,  cat: 'herb' },  // 산약
+  gukhwa:     { price: 20,  cat: 'herb' },  // 국화
+  eoseong:    { price: 15,  cat: 'herb' },  // 어성초
+  maekmun:    { price: 35,  cat: 'herb' },  // 맥문동
+  deodeok:    { price: 30,  cat: 'herb' },  // 더덕
+  cheonma:    { price: 70,  cat: 'herb' },  // 천마
+  hwangchil:  { price: 90,  cat: 'herb' },  // 황칠나무
+  daehwang:   { price: 40,  cat: 'herb' },  // 대황
+  mindeulle:  { price: 10,  cat: 'herb' },  // 민들레
+  tongcho:    { price: 30,  cat: 'herb' },  // 통초
+  wangbul:    { price: 35,  cat: 'herb' },  // 왕불류행
+  haengin:    { price: 30,  cat: 'herb' },  // 행인
+  banmyo:     { price: 60,  cat: 'herb' },  // 반묘
+  bokryong:   { price: 25,  cat: 'herb' },  // 복룡간
+  dunggul:    { price: 20,  cat: 'herb' },  // 둥굴레
+  chik:       { price: 12,  cat: 'herb' },  // 칡뿌리
+  gugija:     { price: 35,  cat: 'herb' },  // 구기자
+  hwangbaek:  { price: 35,  cat: 'herb' },  // 황백
+  bakha:      { price: 15,  cat: 'herb' },  // 박하
+  changpo:    { price: 20,  cat: 'herb' },  // 창포
+  soebireum:  { price: 8,   cat: 'herb' },  // 쇠비름
+  jilgyeong:  { price: 8,   cat: 'herb' },  // 질경이
+  maesil:     { price: 20,  cat: 'herb' },  // 매실
+  bangpung:   { price: 35,  cat: 'herb' },  // 방풍
+  baekboksin: { price: 50,  cat: 'herb' },  // 백복신
+  ungdam:     { price: 500, cat: 'herb' },  // 웅담
+  sahyang:    { price: 600, cat: 'herb' },  // 사향
+  uhwang:     { price: 700, cat: 'herb' },  // 우황
+});
+/* ---- 의사 일감 2차: 먹거리·자재 ---- */
+put('good', {
+  songjin:    { price: 20, cat: 'mat' },   // 송진
+  bori:       { price: 15, cat: 'food' },  // 보리
+  nokdu:      { price: 18, cat: 'food' },  // 녹두
+  seokhoe:    { price: 12, cat: 'mat' },   // 석회
+  sikcho:     { price: 12, cat: 'food' },  // 식초
+  jocheong_g: { price: 30, cat: 'food' },  // 조청(물엿)
+});
+/* ---- 의사 일감 2차: 책 ---- */
+put('good', {
+  uiseo:         { price: 80,  cat: 'book', aka: ['의서 교본(언문·한문)', '보급판 의서(인쇄본)'] },
+  donguibogam:   { price: 300, cat: 'book' },
+  bonchogangmok: { price: 250, cat: 'book' },
+  hyangyak:      { price: 200, cat: 'book' },
+  boncho:        { price: 120, cat: 'book', aka: ['약초 도감', '본초도', '약초 그림'] },
+  gugeupbang:    { price: 60,  cat: 'book' },
+  sinhyeong:     { price: 150, cat: 'book' },
+  haebudo:       { price: 120, cat: 'book', aka: ['서양 해부도(도감)'] },
+  wonseo:        { price: 300, cat: 'book', aka: ['영문 해부학 원서'] },
+  jongdu_book:   { price: 40,  cat: 'book', aka: ['우두 책'] },
+  ankwa:         { price: 200, cat: 'book' },
+  bangyeok:      { price: 40,  cat: 'book' },
+  ganho:         { price: 40,  cat: 'book', aka: ['간호 지침(교육안)'] },
+  bibang:        { price: 250, cat: 'book', aka: ['비방 책자'] },
+});
+})();

@@ -30,6 +30,16 @@ ok(!bad.length, `언어판 25개 장터 물건 순서·값 맞음${bad.length ? 
   const SHOPS = grab(/const SHOPS = (\[[^\]]*\]);/), KIND = grab(/const KIND_SHOP = (\{[^}]*\});/), LANE = grab(/const LANE_SHOP = (\{[^}]*\});/), PS = grab(/const PROD_SHOP = (\{[\s\S]*?\n\});/);
   const CATS = grab(/const CAT_ORDER = (\[[^\]]*\]);/);
   const kinds = [...src.match(/const ITEMS = \{([\s\S]*?)\n\};/)[1].matchAll(/kind: '(\w+)'/g)].map(m => m[1]);
+  const MW = {}; vm.runInNewContext(rd('item1212_more.js'), { window: MW }); const MORE = MW.ITEM1212_MORE;
+  const sections = Object.keys(MORE).filter(k => Object.keys(MORE[k]).length);
+  ok(sections.every(k => k === 'good' || KIND[k]), `item1212_more.js 표 이름이 good 또는 파는 곳이 정해진 종류: ${sections.join(',')}`);
+  for (const k of sections) if (k !== 'good') for (const id of Object.keys(MORE[k])) kinds.push(k);
+  const bad2 = Object.entries(MORE.good || {}).filter(([, d]) => !CATS.includes(d.cat) || d.cat === 'etc' || !(d.price > 0)).map(([id]) => id);
+  ok(!bad2.length, `장터 새 물건 ${Object.keys(MORE.good || {}).length}개 모두 갈래·값 있음${bad2.length ? ' — 없음: ' + bad2.join(',') : ''}`);
+  const allIds = [...Object.keys(MORE.good || {}), ...sections.filter(k => k !== 'good').flatMap(k => Object.keys(MORE[k]))];
+  const noName = allIds.filter(id => !T.ko['it_' + id]);
+  ok(!noName.length, `새 물건 ${allIds.length}개 모두 이름 글 있음${noName.length ? ' — 없음: ' + noName.join(',') : ''}`);
+  const MORE_REQ = sections.filter(k => k !== 'good').flatMap(k => Object.values(MORE[k]).map(d => d.req).filter(Boolean));
   ok(kinds.length && kinds.every(k => SHOPS.includes(KIND[k])), `새 물건 ${kinds.length}개 모두 kind 로 파는 곳이 정해짐(${[...new Set(kinds)].join(',')})`);
   ok(Object.values(KIND).concat(Object.values(LANE), Object.values(PS)).every(v => SHOPS.includes(v)), '파는 곳 값은 약방·공방·대장간·장터 중 하나');
   ok(BASE.every(b => CATS.includes(b[2]) && b[2] !== 'etc'), `장터 기본 물건 ${BASE.length}개 모두 갈래가 있음`);
@@ -39,6 +49,10 @@ ok(!bad.length, `언어판 25개 장터 물건 순서·값 맞음${bad.length ? 
   const ids = new Set();
   for (const [f, , s] of TF) s.split('|').forEach((tier, ei) => tier.split(',').forEach((c, j) => { if (GP[c]) ids.add(`${f}_${ei + 1}_${j}`); }));
   for (const f of ['techs.js', 'data.js', 'arms.js', 'infra.js', 'navy.js']) { try { for (const m of rd(f).matchAll(/\bid:'(\w+)'[^{}]*?prod:\{n:/g)) ids.add(m[1]); } catch (e) {} }
+  const allTech = new Set(ids); for (const [f, , s] of TF) s.split('|').forEach((tier, ei) => tier.split(',').forEach((c, j) => allTech.add(`${f}_${ei + 1}_${j}`)));
+  for (const m of t.matchAll(/\bid:'(\w+)'/g)) allTech.add(m[1]);
+  const badReq = MORE_REQ.filter(r => !allTech.has(r));
+  ok(!badReq.length, `새 도구의 먼저 끝낼 기술 id 가 모두 있음${badReq.length ? ' — 없음: ' + badReq.join(',') : ''}`);
   const ghost = Object.keys(PS).filter(id => !ids.has(id));
   ok(!ghost.length, `PROD_SHOP 기술 id ${Object.keys(PS).length}개 모두 실제 발명품 기술${ghost.length ? ' — 없음: ' + ghost.join(',') : ''}`);
   const fields = TF.map(x => x[0]); ok(Object.keys(LANE).every(l => fields.includes(l)), 'LANE_SHOP 갈래가 모두 실제 기술 갈래: ' + Object.keys(LANE).join(','));
@@ -70,7 +84,7 @@ function boot(lang) {
     ${fnLine('openWin')}
     ${fnLine('medWin')}`);
   w.toast = s => toasts.push(s);
-  w.run(rd('item1212_txt.js')); w.run(rd('item1212.js'));
+  w.run(rd('item1212_txt.js')); w.run(rd('item1212_more.js')); w.run(rd('item1212.js'));
   return { w, toasts };
 }
 { /* 장터 */
@@ -78,11 +92,15 @@ function boot(lang) {
   const rows = (w.run('window.__g=Object.keys(GOODS)'),w.__g).map(g => `<tr><td>${g}</td><td><button data-b="${g}" data-n="1">사기</button></td></tr>`).join('');
   w.run(`openWin('한성 장터', ${JSON.stringify(`<div class="tscroll"><table class="tbl trade"><tr><th>물품</th></tr>${rows}${['환약', '톱니바퀴', '화차', '부채'].map(n => `<tr class="prod"><td>${n}<i>신상품</i></td><td><button data-ps="${n}">팔기</button></td></tr>`).join('')}</table></div>`)})`);
   const d = w.document, tabs = [...d.querySelectorAll('.mkcat1212 button')].map(b => b.dataset.cat1212);
-  ok(tabs[0] === 'all' && tabs.includes('mine') && tabs.includes('ore') && tabs.includes('sell') && !tabs.includes('etc'), '장터 갈래 탭: ' + tabs.join(','));
+  ok(tabs[0] === 'all' && tabs.includes('mine') && tabs.includes('ore') && tabs.includes('book') && tabs.includes('sell') && !tabs.includes('etc'), '장터 갈래 탭: ' + tabs.join(','));
+  const NG = Object.keys(w.ITEM1212.more.good).length, ALL = 34 + NG;
   const vis = () => [...d.querySelectorAll('table.trade tr')].filter(tr => !tr.querySelector('th') && tr.style.display !== 'none').length;
   const ps = [...d.querySelectorAll('[data-ps]')].map(b => b.dataset.ps);
   ok(ps.join() === '부채', '장터 팔기: 약(환약)·기계(톱니바퀴)·무기(화차) 발명품은 빠지고 부채만 남음 — ' + ps.join());
-  ok(vis() === 35, '전체 탭: 35줄 보임');
+  ok(vis() === ALL + 1, `전체 탭: ${ALL + 1}줄 보임`);
+  const NHERB = Object.values(w.ITEM1212.more.good).filter(d => d.cat === 'herb').length, NBOOK = Object.values(w.ITEM1212.more.good).filter(d => d.cat === 'book').length;
+  d.querySelector('[data-cat1212="herb"]').click(); ok(vis() === 2 + NHERB, `약재 탭: 인삼·약재 + 새 약재 ${NHERB} = ${vis()}줄`);
+  d.querySelector('[data-cat1212="book"]').click(); ok(vis() === NBOOK, `책 탭: ${vis()}줄`);
   d.querySelector('[data-cat1212="ore"]').click(); ok(vis() === 7, '광물 탭: 7줄(철·은·구리·금·석탄·유황·석유)');
   d.querySelector('[data-cat1212="mine"]').click(); ok(vis() === 2, '내 짐 탭: 쌀 + 팔 것 1줄');
   w.run(`openWin('한성 장터', ${JSON.stringify(`<div class="tscroll"><table class="tbl trade"><tr><th>x</th></tr>${rows}</table></div>`)})`);
@@ -116,6 +134,9 @@ function boot(lang) {
   ok(p.meds.hwan_s === 5 && p.meds.jocheong === 3 && /소형 환약 ×3/.test(g), '일감 보상 글: ' + g);
   const m = (w.run('window.__m=MEDS'),w.__m).find(x => x.id === 'jocheong');
   ok(m && m.hp === 40, '조청 물약은 MEDS 에 있어 소지품에서 먹을 수 있음');
+  const g2 = I.give({ gamcho: 2, donguibogam: 1 });
+  ok(p.goods['감초'] === 2 && p.goods['동의보감'] === 1 && /감초 ×2/.test(g2), '일감 보상으로 장터 물건도 줌: ' + g2);
+  ok((I.find('약초 도감') || {}).id === 'boncho' && (I.find('인삼') || {}).kind === 'good' && I.find('없는 물건') === null, '한국어 이름·다른 이름으로 물건 찾기');
   /* 발명품은 종류별 가게에서 판다 */
   Object.assign(p.prods, { 환약: 3, 톱니바퀴: 2, 화차: 1, 부채: 1 });
   const sells = () => [...d.querySelectorAll('[data-ys]')].map(b => b.dataset.ys).filter((x, i, a) => a.indexOf(x) === i).join();
@@ -131,6 +152,16 @@ function boot(lang) {
 { /* 언어판 이름 */
   const { w } = boot('ja');
   ok(w.ITEM1212.name('w_still') === '西洋式蒸留器', '일본어판 이름: ' + w.ITEM1212.name('w_still'));
+  const G2 = (w.run('window.__g=GOODS'), w.__g);
+  ok(G2['甘草'] === 30 && w.GOODS_CAT['甘草'] === 'herb' && w.ITEM1212.goodName('gamcho') === '甘草', '일본어판 장터에 甘草(감초)가 약재로 들어감');
+}
+/* 의사 일감 2차(dc101~dc210) 글에 나오는 물건이 모두 게임에 있는지 (dc_named.json: 장마다 이름) */
+{
+  const { w } = boot('ko'), I = w.ITEM1212;
+  const meds = (w.run('window.__m=MEDS.map(m=>m.n)'), w.__m);
+  const extra = new Set(JSON.parse(rd('_tools_item1212/dc_named.json')).already || []);
+  const L = JSON.parse(rd('_tools_item1212/dc_named.json')).need, miss = [];
+  for (const [ch, names] of Object.entries(L)) { const m = names.filter(n => !I.find(n) && !meds.includes(n) && !extra.has(n)); if (m.length) miss.push(ch + ': ' + m.join(',')); ok(!m.length, `${ch} 글에 나오는 물건 ${names.length}개 모두 게임에 있음${m.length ? ' — 없음: ' + m.join(',') : ''}`); }
 }
 /* 일감 원고에 쓴 물건 id 가 등록소에 있는지 */
 {

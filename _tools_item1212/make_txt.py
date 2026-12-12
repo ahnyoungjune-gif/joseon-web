@@ -31,9 +31,22 @@ R={
 out=['/* item1212_txt.js (2026-12-12) — 새 물건(약·도구)·약방 빚기·장터 갈래 글(ITEM1212_TX). 26개 언어 모두. 없는 키 → en → ko.',
 '   만든 곳: _tools_item1212/make_txt.py 가 씀, 손으로 고치지 말 것 */',
 '(function () {','\'use strict\';','const T = window.ITEM1212_TX = window.ITEM1212_TX || {};']
+# 새 물건 이름 표(names_more.txt): id|ko|en|... 26칸 → it_<id> (cat_ 로 시작하면 그대로 키)
+import os
+LANGS='ko en ja zh-CN zh-TW es pt de fr ru vi id tr pl it uk th ar hi ms nl sv cs hu fil ro'.split()  # names_more.txt 칸 순서(R 순서와 다름)
+assert sorted(LANGS)==sorted(R)
+MORE={l:{} for l in LANGS}
+for ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'names_more.txt'),encoding='utf-8'):
+    ln=ln.rstrip('\n')
+    if not ln.strip() or ln.startswith('#'): continue
+    c=ln.split('|'); assert len(c)==len(LANGS)+1,(c[0],len(c))
+    key=c[0] if c[0].startswith('cat_') else 'it_'+c[0]
+    assert key not in K and all(key not in MORE[l] for l in LANGS),('겹치는 키',key)
+    for l,v in zip(LANGS,c[1:]): assert v.strip(),(key,l); MORE[l][key]=v
 for l,s in R.items():
     v=s.split('|'); assert len(v)==len(K),(l,len(v))
-    out.append('T[%s] = %s;'%(json.dumps(l),json.dumps(dict(zip(K,v)),ensure_ascii=False)))
+    d=dict(zip(K,v)); d.update(MORE[l])
+    out.append('T[%s] = %s;'%(json.dumps(l),json.dumps(d,ensure_ascii=False)))
 out.append('})();')
 open('/home/user/joseon-web/item1212_txt.js','w',encoding='utf-8',newline='\n').write('\n'.join(out)+'\n')
 print(len(R))

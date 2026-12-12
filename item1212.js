@@ -45,7 +45,7 @@ const BASE_GOODS = [
   ['향신료', 160, 'lux'], ['커피', 80, 'lux'], ['설탕', 50, 'food'], ['모직', 90, 'cloth'], ['상아', 350, 'gem'], ['보석', 800, 'gem'], ['포도주', 120, 'lux'],
 ];
 /* 탭 순서. 'mine'(내 짐)·'sell'(팔 것: 신상품·사냥감)·'etc'(갈래 없는 물건)는 저절로 붙는다 */
-const CAT_ORDER = ['food', 'herb', 'cloth', 'ore', 'mat', 'gem', 'lux', 'beast', 'etc'];
+const CAT_ORDER = ['food', 'herb', 'cloth', 'ore', 'mat', 'gem', 'lux', 'beast', 'book', 'etc'];
 
 /* ---- 파는 곳 (기본 규칙) ---- */
 const SHOPS = ['pharmacy', 'workshop', 'smith', 'market'];
@@ -69,6 +69,10 @@ const PROD_SHOP = {
   furnace: 'market',                                                                         // 강철
 };
 function prodShop(t) { if (!t) return 'market'; return PROD_SHOP[t.id] || LANE_SHOP[t.lane] || 'market'; }
+/* 글에 나오는 물건 표(item1212_more.js): 약·도구·무기는 ITEMS 로, 장터 물건(good)은 GOODS 로 들어간다 */
+const MORE = window.ITEM1212_MORE || {};
+for (const kind of Object.keys(KIND_SHOP)) for (const [id, d] of Object.entries(MORE[kind] || {})) if (!ITEMS[id]) ITEMS[id] = Object.assign({}, d, { kind });
+const MORE_GOOD = MORE.good || {};
 const itemShop = id => KIND_SHOP[(ITEMS[id] || {}).kind] || null;
 
 /* ---- 글 ---- */
@@ -91,6 +95,17 @@ function seedGoodsCat() {
   });
 }
 /* 새 장터 물건을 넣는 길: 값과 갈래를 함께 */
+/* 표에 있는 장터 물건을 이 언어 이름으로 GOODS 에 넣는다 */
+const koOf = id => ((window.ITEM1212_TX || {}).ko || {})['it_' + id] || id;
+const GOOD_LOCAL = {};   // id → 이 언어 이름
+function seedMoreGoods() {
+  if (typeof GOODS === 'undefined') return;
+  for (const [id, d] of Object.entries(MORE_GOOD)) {
+    const local = nameOf(id); GOOD_LOCAL[id] = local; KO2LOCAL[koOf(id)] = local;
+    if (GOODS[local] == null) GOODS[local] = +d.price || 1;
+    if (!GOODS_CAT[local]) GOODS_CAT[local] = d.cat;
+  }
+}
 window.addGood1212 = function (name, price, cat) {
   if (typeof GOODS === 'undefined' || !name) return;
   if (GOODS[name] == null) GOODS[name] = +price || 1;
@@ -159,6 +174,15 @@ function sellProd(name, want) {
 /* ---- 일감에서 쓰는 길 ---- */
 const ITEM1212 = window.ITEM1212 = {
   items: ITEMS, recipes: RECIPES,
+  more: MORE, goodName: id => GOOD_LOCAL[id],
+  /* 한국어 이름(또는 aka) → { id, kind }. 일감 글 이름이 게임에 있는지 찾을 때 쓴다 */
+  find(ko) {
+    if (!ko) return null;
+    for (const [id, d] of Object.entries(ITEMS)) if (koOf(id) === ko || (d.aka || []).includes(ko)) return { id, kind: d.kind };
+    for (const [id, d] of Object.entries(MORE_GOOD)) if (koOf(id) === ko || (d.aka || []).includes(ko)) return { id, kind: 'good' };
+    if (BASE_GOODS.some(b => b[0] === ko)) return { id: ko, kind: 'good' };
+    return null;
+  },
   name: nameOf, hasTool, catOf, make, buyTool, recipeShort, sellProd, koGood: ko => KO2LOCAL[ko],
   /* 파는 곳 규칙 */
   SHOPS, KIND_SHOP, PROD_SHOP, prodShop, itemShop,
@@ -169,9 +193,10 @@ const ITEM1212 = window.ITEM1212 = {
     const p = P(); if (!p || !spec || typeof spec !== 'object') return '';
     const out = [];
     for (const [id, n0] of Object.entries(spec)) {
-      const d = ITEMS[id], n = Math.max(0, Math.floor(+n0 || 0)); if (!d || !n) continue;
+      const d = ITEMS[id] || (MORE_GOOD[id] && { kind: 'good' }), n = Math.max(0, Math.floor(+n0 || 0)); if (!d || !n) continue;
       if (d.kind === 'med') { p.meds = p.meds || {}; p.meds[id] = (p.meds[id] || 0) + n; out.push(`${nameOf(id)} ×${n}`); }
       else if (d.kind === 'tool') { if (!hasTool(id)) { tools()[id] = 1; out.push(nameOf(id)); } }
+      else if (GOOD_LOCAL[id]) { p.goods = p.goods || {}; p.goods[GOOD_LOCAL[id]] = (p.goods[GOOD_LOCAL[id]] || 0) + n; out.push(`${GOOD_LOCAL[id]} ×${n}`); }
     }
     return out.join(', ');
   },
@@ -295,5 +320,5 @@ function hookWin() {
   wrapShopFn('shopWin', shop => (shop === 'smith' ? 'smith' : null));
 }
 
-seedGoodsCat(); addMeds(); hookWin();
+seedGoodsCat(); seedMoreGoods(); addMeds(); hookWin();
 })();
