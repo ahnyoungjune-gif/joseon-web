@@ -93,4 +93,35 @@ put('good', {
   ganho:         { price: 40,  cat: 'book', aka: ['간호 지침(교육안)'] },
   bibang:        { price: 250, cat: 'book', aka: ['비방 책자'] },
 });
+/* ---- 의사 일감 2차: 약(약방). hp 체력, max 최대 체력 덧셈 ---- */
+put('med', {
+  boyak:          { hp: 60,  price: 70 },                                   // 보약
+  yakcheop:       { hp: 25,  price: 20, aka: ['약봉지'] },                  // 약첩
+  yakcha:         { hp: 10,  price: 8,  aka: ['보양차', '피로 회복 차'] },   // 약차
+  goyak:          { hp: 15,  price: 12 },                                   // 고약
+  tteumssuk:      { hp: 12,  price: 10 },                                   // 뜸쑥
+  ansintang:      { hp: 30,  price: 35, aka: ['안신약'] },                  // 안신탕
+  sanjointang:    { hp: 30,  price: 35 },                                   // 산조인탕
+  yakbegae:       { hp: 8,   price: 40 },                                   // 약베개
+  yeongo:         { hp: 15,  price: 15, aka: ['약초 연고'] },               // 연고
+  yebangyak:      { hp: 10,  price: 15 },                                   // 예방약
+  jjimjil:        { hp: 12,  price: 12, aka: ['약초 주머니', '약초 찜질'] }, // 찜질 주머니
+  gongjindan:     { hp: 100, price: 400, max: 1 },                          // 공진단
+  bohyeoltang:    { hp: 50,  price: 60 },                                   // 보혈탕
+  sangbiyak:      { hp: 20,  price: 25 },                                   // 상비약
+  gamgiyak:       { hp: 20,  price: 20 },                                   // 감기약
+  sohwaje:        { hp: 15,  price: 15 },                                   // 소화제
+  yakjuk:         { hp: 20,  price: 12, aka: ['약선 죽', '약선죽'] },       // 약죽
+  saengmaeksan:   { hp: 25,  price: 25 },                                   // 생맥산
+  doksamtang:     { hp: 70,  price: 150 },                                  // 독삼탕
+  cheongyeoltang: { hp: 25,  price: 25 },                                   // 청열탕
+  hwangryeontang: { hp: 25,  price: 25 },                                   // 황련탕
+  hunjeungje:     { hp: 10,  price: 12, aka: ['훈증 약(쑥·창포 달인 증기)'] }, // 훈증제
+  yangyak:        { hp: 50,  price: 90, aka: ['수입 약품(서양 약품)'] },    // 양약
+  jihyeol:        { hp: 20,  price: 18 },                                   // 지혈 가루
+  anyak:          { hp: 10,  price: 15 },                                   // 안약
+  gwakhyang:      { hp: 25,  price: 25 },                                   // 곽향정기산
+  bulsusan:       { hp: 30,  price: 35 },                                   // 불수산
+  hyangyusan:     { hp: 20,  price: 20 },                                   // 향유산
+});
 })();

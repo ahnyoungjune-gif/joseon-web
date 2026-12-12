@@ -116,6 +116,7 @@ function boot(lang) {
   w.run('medWin()');
   const medIds = [...d.querySelectorAll('.win-body > table.tbl button[data-m]')].map(b => b.dataset.m);
   ok(medIds.includes('tang') && !medIds.includes('hwan_s') && !medIds.includes('jocheong'), '약방: 탕약은 팔고, 환약·조청 물약은 안 팖');
+  ok(medIds.includes('gongjindan') && medIds.includes('yakcheop') && medIds.length === 2 + Object.keys(I.more.med).length, `약방: 글에 나온 약 ${Object.keys(I.more.med).length}개도 팖(모두 ${medIds.length}줄)`);
   ok(!d.querySelector('[data-yt]'), '약방에서는 도구를 팔지 않음');
   w.run('craftWin({},true)'); ok(!d.querySelector('.yb1212'), '자택 소규모 제작 창에는 가게 표 없음');
   w.run('craftWin({})');

@@ -127,7 +127,7 @@ function addMeds() {
   if (typeof MEDS === 'undefined' || !Array.isArray(MEDS)) return;
   for (const [id, d] of Object.entries(ITEMS)) {
     if (d.kind !== 'med' || MEDS.some(m => m.id === id)) continue;
-    MEDS.push({ id, n: nameOf(id), hp: d.hp, p: d.price, made1212: d.made ? 1 : 0 });
+    MEDS.push(Object.assign({ id, n: nameOf(id), hp: d.hp, p: d.price, made1212: d.made ? 1 : 0 }, d.max ? { max: d.max } : {}));
   }
 }
 
