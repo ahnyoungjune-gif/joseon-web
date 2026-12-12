@@ -46,11 +46,11 @@ const BASE_GOODS = [
   ['향신료', 160, 'lux'], ['커피', 80, 'lux'], ['설탕', 50, 'food'], ['모직', 90, 'cloth'], ['상아', 350, 'gem'], ['보석', 800, 'gem'], ['포도주', 120, 'lux'],
 ];
 /* 탭 순서. 'mine'(내 짐)·'sell'(팔 것: 신상품·사냥감)·'etc'(갈래 없는 물건)는 저절로 붙는다 */
-const CAT_ORDER = ['food', 'herb', 'cloth', 'ore', 'mat', 'gem', 'lux', 'beast', 'book', 'etc'];
+const CAT_ORDER = ['food', 'herb', 'cloth', 'ore', 'mat', 'gem', 'lux', 'beast', 'book', 'doc', 'etc'];
 
 /* ---- 파는 곳 (기본 규칙) ---- */
 const SHOPS = ['pharmacy', 'workshop', 'smith', 'market'];
-const KIND_SHOP = { med: 'pharmacy', tool: 'workshop', weapon: 'smith' };
+const KIND_SHOP = { med: 'pharmacy', tool: 'workshop', prop: 'workshop', weapon: 'smith' };   // prop = 배경 소품(살림·소품)
 const LANE_SHOP = { med: 'pharmacy', mil: 'smith', eng: 'workshop', phys: 'workshop' };
 /* 기술 갈래만으로 맞지 않는 발명품(기술 id → 파는 곳) */
 const PROD_SHOP = {
@@ -196,7 +196,7 @@ const ITEM1212 = window.ITEM1212 = {
     for (const [id, n0] of Object.entries(spec)) {
       const d = ITEMS[id] || (MORE_GOOD[id] && { kind: 'good' }), n = Math.max(0, Math.floor(+n0 || 0)); if (!d || !n) continue;
       if (d.kind === 'med') { p.meds = p.meds || {}; p.meds[id] = (p.meds[id] || 0) + n; out.push(`${nameOf(id)} ×${n}`); }
-      else if (d.kind === 'tool') { if (!hasTool(id)) { tools()[id] = 1; out.push(nameOf(id)); } }
+      else if (d.kind === 'tool' || d.kind === 'prop' || d.kind === 'weapon') { if (!hasTool(id)) { tools()[id] = 1; out.push(nameOf(id)); } }
       else if (GOOD_LOCAL[id]) { p.goods = p.goods || {}; p.goods[GOOD_LOCAL[id]] = (p.goods[GOOD_LOCAL[id]] || 0) + n; out.push(`${GOOD_LOCAL[id]} ×${n}`); }
     }
     return out.join(', ');
@@ -245,15 +245,22 @@ function decorateTrade(w) {
 
 /* 가게 창에 붙이는 표: 그 가게에서 파는 새 물건(도구 등) · 그 가게에서 받는 발명품 팔기 */
 const money = v => (typeof fmt === 'function' ? fmt(v) : String(v));
+/* 가게 표 한 칸: kind 가 같은 물건만. 살림·소품은 많아서 접어 둔다 */
+const TABLE_HEAD = { tool: 'ui_tools', prop: 'ui_props', weapon: 'ui_weapons' };
 function itemTable(shop) {
   const p = P(); if (!p) return '';
-  const rows = Object.entries(ITEMS).filter(([id, d]) => d.kind !== 'med' && itemShop(id) === shop).map(([id, d]) => {
-    const right = hasTool(id) ? `<i class="tag lo">${esc(tx('ui_own'))}</i>`
-      : knows(d.req) ? `<button type="button" data-yt="${id}"${p.money < d.price ? ' disabled' : ''}>${esc(tx('ui_buy'))}</button>`
-      : `<small>${esc(tx('ui_need'))}: ${esc(techName(d.req))}</small>`;
-    return `<tr><td><b>${esc(nameOf(id))}</b></td><td>${money(d.price)}</td><td>${right}</td></tr>`;
+  return ['tool', 'weapon', 'prop'].map(kind => {
+    const rows = Object.entries(ITEMS).filter(([id, d]) => d.kind === kind && itemShop(id) === shop).map(([id, d]) => {
+      const right = hasTool(id) ? `<i class="tag lo">${esc(tx('ui_own'))}</i>`
+        : knows(d.req) ? `<button type="button" data-yt="${id}"${p.money < d.price ? ' disabled' : ''}>${esc(tx('ui_buy'))}</button>`
+        : `<small>${esc(tx('ui_need'))}: ${esc(techName(d.req))}</small>`;
+      return `<tr><td><b>${esc(nameOf(id))}</b></td><td>${money(d.price)}</td><td>${right}</td></tr>`;
+    });
+    if (!rows.length) return '';
+    const tbl = `<table class="tbl">${rows.join('')}</table>`;
+    return kind === 'prop' ? `<details class="yp1212"><summary><b>${esc(tx(TABLE_HEAD[kind]))}</b> <small>${rows.length}</small></summary>${tbl}</details>`
+      : `<h4>${esc(tx(TABLE_HEAD[kind]))}</h4>${tbl}`;
   }).join('');
-  return rows ? `<h4>${esc(tx('ui_tools'))}</h4><table class="tbl">${rows}</table>` : '';
 }
 function sellTable(shop) {
   const p = P(), c = city(); if (!p || !c || typeof prodPrice !== 'function') return '';
