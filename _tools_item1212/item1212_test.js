@@ -92,7 +92,7 @@ function boot(lang) {
   const rows = (w.run('window.__g=Object.keys(GOODS)'),w.__g).map(g => `<tr><td>${g}</td><td><button data-b="${g}" data-n="1">사기</button></td></tr>`).join('');
   w.run(`openWin('한성 장터', ${JSON.stringify(`<div class="tscroll"><table class="tbl trade"><tr><th>물품</th></tr>${rows}${['환약', '톱니바퀴', '화차', '부채'].map(n => `<tr class="prod"><td>${n}<i>신상품</i></td><td><button data-ps="${n}">팔기</button></td></tr>`).join('')}</table></div>`)})`);
   const d = w.document, tabs = [...d.querySelectorAll('.mkcat1212 button')].map(b => b.dataset.cat1212);
-  ok(tabs[0] === 'all' && tabs.includes('mine') && tabs.includes('ore') && tabs.includes('book') && tabs.includes('sell') && !tabs.includes('etc'), '장터 갈래 탭: ' + tabs.join(','));
+  ok(tabs[0] === 'all' && tabs.includes('mine') && tabs.includes('ore') && tabs.includes('book') && tabs.includes('doc') && tabs.includes('sell') && !tabs.includes('etc'), '장터 갈래 탭: ' + tabs.join(','));
   const NG = Object.keys(w.ITEM1212.more.good).length, ALL = 34 + NG;
   const vis = () => [...d.querySelectorAll('table.trade tr')].filter(tr => !tr.querySelector('th') && tr.style.display !== 'none').length;
   const ps = [...d.querySelectorAll('[data-ps]')].map(b => b.dataset.ps);
@@ -101,7 +101,9 @@ function boot(lang) {
   const NHERB = Object.values(w.ITEM1212.more.good).filter(d => d.cat === 'herb').length, NBOOK = Object.values(w.ITEM1212.more.good).filter(d => d.cat === 'book').length;
   d.querySelector('[data-cat1212="herb"]').click(); ok(vis() === 2 + NHERB, `약재 탭: 인삼·약재 + 새 약재 ${NHERB} = ${vis()}줄`);
   d.querySelector('[data-cat1212="book"]').click(); ok(vis() === NBOOK, `책 탭: ${vis()}줄`);
-  d.querySelector('[data-cat1212="ore"]').click(); ok(vis() === 7, '광물 탭: 7줄(철·은·구리·금·석탄·유황·석유)');
+  const NDOC = Object.values(w.ITEM1212.more.good).filter(d => d.cat === 'doc').length;
+  d.querySelector('[data-cat1212="doc"]').click(); ok(NDOC >= 10 && vis() === NDOC, `문서 탭(장면 속 기록): ${vis()}줄`);
+  d.querySelector('[data-cat1212="ore"]').click(); { const NORE = Object.values(w.ITEM1212.more.good).filter(d => d.cat === 'ore').length; ok(vis() === 7 + NORE, `광물 탭: 기본 7줄(철·은·구리·금·석탄·유황·석유) + 새 ${NORE}`); }
   d.querySelector('[data-cat1212="mine"]').click(); ok(vis() === 2, '내 짐 탭: 쌀 + 팔 것 1줄');
   w.run(`openWin('한성 장터', ${JSON.stringify(`<div class="tscroll"><table class="tbl trade"><tr><th>x</th></tr>${rows}</table></div>`)})`);
   ok(d.querySelector('.mkcat1212 button.on').dataset.cat1212 === 'mine', '다시 그려도 고른 탭이 남음');
@@ -121,7 +123,10 @@ function boot(lang) {
   w.run('craftWin({},true)'); ok(!d.querySelector('.yb1212'), '자택 소규모 제작 창에는 가게 표 없음');
   w.run('craftWin({})');
   ok(!!d.querySelector('[data-yt="tab_mold"]') && !d.querySelector('[data-yt="w_still"]'), '공방 도구: 약초학 있으면 타정 틀 사기, 증류법 없으면 증류기는 필요 표시');
-  ok(!!d.querySelector('[data-yt="jeoul"]') && !d.querySelector('[data-yt="cheongjingi"]') && d.querySelectorAll('.yb1212 tr').length === 2 + Object.keys(I.more.tool).length, `공방: 글에 나온 도구 ${Object.keys(I.more.tool).length}개도 있음(저울은 사기, 청진기는 기술 필요)`);
+  ok(!!d.querySelector('[data-yt="jeoul"]') && !d.querySelector('[data-yt="cheongjingi"]') && d.querySelectorAll('.yb1212 > table tr').length === 2 + Object.keys(I.more.tool).length, `공방: 글에 나온 도구 ${Object.keys(I.more.tool).length}개도 있음(저울은 사기, 청진기는 기술 필요)`);
+  const NP = Object.keys(I.more.prop).length;
+  ok(d.querySelectorAll('.yb1212 details.yp1212 tr').length === NP && !!d.querySelector('[data-yt="bitjaru"]') && !!d.querySelector('[data-yt="hangari"]'), `공방 살림·소품: 배경 소품 ${NP}개(빗자루·항아리 등) 사기`);
+  { const m0 = p.money; d.querySelector('[data-yt="bitjaru"]').click(); ok(I.hasTool('bitjaru') && p.money === m0 - 3, '공방에서 빗자루 사기: 3냥'); p.money = m0; w.run('craftWin({})'); }
   d.querySelector('[data-yt="tab_mold"]').click();
   ok(I.hasTool('tab_mold') && p.money === 700, '공방에서 타정 틀 사기: 300냥 빠짐');
   ok(d.querySelector('.win-title span').textContent === '공방 · 제조' && !!d.querySelector('.yb1212 .tag'), '사고 나면 공방 창이 다시 그려져 가진 것 표시');
@@ -146,7 +151,8 @@ function boot(lang) {
   const m0 = p.money; d.querySelector('[data-ys="환약"][data-n="1"]').click();
   ok(p.prods['환약'] === 2 && p.money === m0 + 100 && p.fame === 1, '약방에서 환약 1개 팔기: +100냥 · 이름 +1');
   w.run('craftWin({})'); ok(sells() === '톱니바퀴', '공방 팔기: 톱니바퀴만 — ' + sells());
-  w.run(`shopWin('smith')`); ok(sells() === '화차' && d.querySelector('.win-title span').textContent === '대장간', '대장간 창 이름 · 팔기: 화차만 — ' + sells());
+  w.run(`shopWin('smith')`); ok(!!d.querySelector('[data-yt="hwasal"]') && !d.querySelector('[data-yt="bitjaru"]'), '대장간: 화살 등 무기를 팔고 소품은 안 팖');
+  ok(sells() === '화차' && d.querySelector('.win-title span').textContent === '대장간', '대장간 창 이름 · 팔기: 화차만 — ' + sells());
   w.run(`shopWin('cloth')`); ok(!d.querySelector('.yb1212'), '포목점에는 가게 표 없음');
   w.run('medWin()'); ok(!d.querySelector('[data-yt]') && sells() === '환약', '다른 창 갔다 와도 약방은 약방');
   ok(toasts.length > 0, '알림 ' + toasts.length + '번');
