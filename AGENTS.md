@@ -21,7 +21,8 @@
 | 나머지 | 장터 (갈래 탭으로 나눠서) |
 
 어디에 무엇을 적는지:
-- **새 물건** (`item1212.js` 의 `ITEMS`): `kind` 를 `med`(약방) · `tool`(공방) · `weapon`(대장간) 중에서 고른다. 이름은 `_tools_item1212/make_txt.py` 에 26개 언어로 넣고 돌려 `item1212_txt.js` 를 만든다.
+- **새 물건**: `item1212_more.js` 의 `put('med'|'tool'|'weapon'|'good', {...})` 표에 한 줄씩. 표 이름이 곧 파는 곳이다: med=약방, tool=공방, weapon=대장간, good=장터(`cat` 갈래). 글에서 같은 물건을 다르게 부르면 `aka` 에 적는다. 이름은 `_tools_item1212/names_more.txt` 에 26개 언어로 한 줄 넣고 `python3 _tools_item1212/make_txt.py` 를 돌려 `item1212_txt.js` 를 만든다.
+- 새 일감 원고를 넣으면 그 글에 나오는 물건 이름을 `_tools_item1212/dc_named.json` 처럼 장별로 적어 두고 시험이 게임에 있는지 확인하게 한다.
 - **발명품** (기술의 `prod`): 기술 갈래로 정해진다(`LANE_SHOP`: med=약방, mil=대장간, eng·phys=공방, 나머지=장터). 갈래와 어긋나는 발명품은 `PROD_SHOP` 에 기술 id 로 적는다(예: 현미경 `bio_2_0` → 공방, 화약 `chem_3_2` → 대장간).
 - **장터 물건** (`GOODS`): 새 물건은 `addGood1212(이름, 값, 갈래)` 로 넣는다. 갈래 키: food 먹거리 · herb 약재 · cloth 옷감 · ore 광물 · mat 자재 · gem 보물 · lux 기호품 · beast 가축. 인삼·약재 같은 날 약재는 고을마다 나는 교역품이라 장터에 둔다.
 - **무기·갑옷 장비** (`EQUIPS`): `shop:'smith'` 이면 대장간에서 판다.

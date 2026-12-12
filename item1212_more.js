@@ -124,4 +124,35 @@ put('med', {
   bulsusan:       { hp: 30,  price: 35 },                                   // 불수산
   hyangyusan:     { hp: 20,  price: 20 },                                   // 향유산
 });
+/* ---- 의사 일감 2차: 도구(공방). req = 먼저 끝낼 기술 ---- */
+put('tool', {
+  jeoul:       { price: 40 },                                         // 저울
+  yakdanji:    { price: 20 },                                         // 약단지
+  jipge:       { price: 8 },                                          // 대나무 집게
+  geonjodae:   { price: 30 },                                         // 약초 건조대
+  jeolgu:      { price: 25, aka: ['절구공이'] },                      // 절구
+  yakyeon:     { price: 60, req: 'med_1_1' },                         // 약연 (약초학)
+  che:         { price: 10 },                                         // 체
+  yakjang:     { price: 200, req: 'med_1_1', aka: ['약장(서랍)'] },   // 약장 (약초학)
+  yaktanggi:   { price: 30, aka: ['약주전자'] },                      // 약탕기
+  chimtong:    { price: 25, req: 'med_1_0' },                         // 침통 (침구술)
+  bumok:       { price: 15, req: 'med_1_2' },                         // 부목 (상처 봉합)
+  deulgeot:    { price: 40, req: 'med_1_2' },                         // 들것 (상처 봉합)
+  yaksabal:    { price: 10 },                                         // 약사발
+  yaksangja:   { price: 50, aka: ['약통'] },                          // 약상자
+  yakchokal:   { price: 20 },                                         // 약초 칼
+  buhang:      { price: 40, req: 'med_1_0' },                         // 부항 (침구술)
+  yakbyeong:   { price: 30, req: 'chem_2_2', aka: ['유리병', '유리 약병'] }, // 약병 (유리 용해)
+  yurigwan:    { price: 40, req: 'chem_2_2' },                        // 유리관 (유리 용해)
+  myoaek:      { price: 150, req: 'med_4_0' },                        // 묘액 보관 상자 (위생학)
+  jongduchim:  { price: 60, req: 'med_4_0', aka: ['종두 칼날'] },     // 종두침 (위생학)
+  kalchim:     { price: 30, req: 'med_1_0' },                         // 칼침 (침구술)
+  cheongjingi: { price: 300, req: 'med_4_2' },                        // 청진기 (병원 제도)
+  model_arm:   { price: 80, req: 'med_4_0' },                         // 모형 팔뚝 (위생학)
+  sodoksom:    { price: 10, req: 'med_3_1' },                         // 소독 솜 (소독법)
+  susuldae:    { price: 500, req: 'med_4_2' },                        // 수술대 (병원 제도)
+  seokgo:      { price: 40, req: 'med_4_2' },                         // 석고 붕대 (병원 제도)
+  jusagi:      { price: 120, req: 'med_4_1' },                        // 유리 주사기 (마취법)
+  eunsujeo:    { price: 50 },                                         // 은수저(독 가리기)
+});
 })();

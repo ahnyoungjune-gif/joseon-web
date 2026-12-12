@@ -121,6 +121,7 @@ function boot(lang) {
   w.run('craftWin({},true)'); ok(!d.querySelector('.yb1212'), '자택 소규모 제작 창에는 가게 표 없음');
   w.run('craftWin({})');
   ok(!!d.querySelector('[data-yt="tab_mold"]') && !d.querySelector('[data-yt="w_still"]'), '공방 도구: 약초학 있으면 타정 틀 사기, 증류법 없으면 증류기는 필요 표시');
+  ok(!!d.querySelector('[data-yt="jeoul"]') && !d.querySelector('[data-yt="cheongjingi"]') && d.querySelectorAll('.yb1212 tr').length === 2 + Object.keys(I.more.tool).length, `공방: 글에 나온 도구 ${Object.keys(I.more.tool).length}개도 있음(저울은 사기, 청진기는 기술 필요)`);
   d.querySelector('[data-yt="tab_mold"]').click();
   ok(I.hasTool('tab_mold') && p.money === 700, '공방에서 타정 틀 사기: 300냥 빠짐');
   ok(d.querySelector('.win-title span').textContent === '공방 · 제조' && !!d.querySelector('.yb1212 .tag'), '사고 나면 공방 창이 다시 그려져 가진 것 표시');
@@ -168,6 +169,7 @@ function boot(lang) {
 {
   const W = {}; vm.runInNewContext(rd('item1212_txt.js'), { window: W });
   const ids = new Set(); const items = rd('item1212.js').match(/const ITEMS = \{([\s\S]*?)\n\};/)[1]; for (const m of items.matchAll(/^\s*(\w+):\s*\{/gm)) ids.add(m[1]);
+  const MW2 = {}; vm.runInNewContext(rd('item1212_more.js'), { window: MW2 }); for (const tbl of Object.values(MW2.ITEM1212_MORE)) for (const id of Object.keys(tbl)) ids.add(id);
   const miss = [];
   for (const f of ['_tools_qsys1209/jobdraft_v2_extra/doctor.json']) { const d = JSON.parse(rd(f)); for (const t of d.templates) for (const o of t.scene.opts) for (const id of [...(o.tool || []), ...Object.keys(o.give || {})]) if (!ids.has(id)) miss.push(t.id + ':' + id); }
   ok(!miss.length, '일감 원고의 tool·give id 가 모두 등록소에 있음' + (miss.length ? ' — 없음: ' + miss.join(',') : ''));

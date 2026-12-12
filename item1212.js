@@ -18,6 +18,7 @@ if (typeof window === 'undefined') return;
 
 /* ---- 숫자 ---- */
 const TOOL_BONUS = 0.10;        // 일감에서 도구 하나를 가졌을 때 성공 확률 덧셈
+const TOOL_BONUS_MAX = 0.20;    // 도구가 여럿이어도 이만큼까지
 const CRA_GROW_MAKE = 0.2;      // 약 한 번 빚을 때 제조 능력치 오름
 
 /* ---- 새 물건 표 ---- */
@@ -187,7 +188,7 @@ const ITEM1212 = window.ITEM1212 = {
   /* 파는 곳 규칙 */
   SHOPS, KIND_SHOP, PROD_SHOP, prodShop, itemShop,
   /* 도구를 가진 만큼 성공 확률 덧셈 */
-  toolBonus(list) { if (!Array.isArray(list)) return 0; return list.filter(hasTool).length * TOOL_BONUS; },
+  toolBonus(list) { if (!Array.isArray(list)) return 0; return Math.min(TOOL_BONUS_MAX, list.filter(hasTool).length * TOOL_BONUS); },
   /* {"<id>":개수} 를 주고 보상 글을 돌려준다 */
   give(spec) {
     const p = P(); if (!p || !spec || typeof spec !== 'object') return '';
