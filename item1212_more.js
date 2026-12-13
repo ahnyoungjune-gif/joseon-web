@@ -326,4 +326,45 @@ put('good', {
   geurim:      { price: 15, cat: 'doc', aka: ['독사 구별 그림', '설명 그림', '구황 식물 그림', '도면'] },
   dapanji:     { price: 2,  cat: 'doc' },
 });
+
+/* ---- 이순신 구국영웅전(yss1213, 2026-12-13): 100 퀘스트 글에 나오는 물건 ---- */
+put('weapon', {
+  hwapo:       { price: 300, aka: ['대포', '야포', '이동식 소형 화포', '총통'] },  // 화포
+  jukchang:    { price: 8 },                                                    // 죽창
+  sochong:     { price: 250, aka: ['총', '서양식 소총'] },                       // 소총
+  hwaseungchong:{ price: 150, aka: ['조총'] },                                  // 화승총
+  chonggeom:   { price: 60 },                                                   // 총검
+  girwe:       { price: 400 },                                                  // 기뢰
+  yeonmaktan:  { price: 40, aka: ['연막 화약'] },                               // 연막탄
+  norisoe:     { price: 30 },                                                   // 노리쇠
+});
+put('good', {
+  gokshik:     { price: 18,  cat: 'food',  aka: ['곡물', '식량', '군량미'] },   // 곡식
+  notsoe:      { price: 30,  cat: 'ore' },                                      // 놋쇠
+  yeomcho:     { price: 25,  cat: 'ore' },                                      // 염초
+  cheolpan:    { price: 60,  cat: 'mat' },                                      // 철판
+  yangbok:     { price: 80,  cat: 'cloth' },                                    // 양복
+  namaksin:    { price: 8,   cat: 'cloth' },                                    // 나막신
+  durumagi:    { price: 30,  cat: 'cloth' },                                    // 두루마기
+  dopo:        { price: 40,  cat: 'cloth' },                                    // 도포
+  sobok:       { price: 20,  cat: 'cloth' },                                    // 소복
+  somot:       { price: 25,  cat: 'cloth' },                                    // 솜옷
+  satgat:      { price: 6,   cat: 'cloth' },                                    // 삿갓
+  dorongi:     { price: 5,   cat: 'cloth' },                                    // 도롱이
+  joyakseo:    { price: 50,  cat: 'doc',   aka: ['조약 초안 문서', '조약 초안'] }, // 조약서
+  sangso:      { price: 5,   cat: 'doc',   aka: ['상소'] },                     // 상소문
+  gyeokmun:    { price: 3,   cat: 'doc' },                                      // 격문
+  gigidoseol:  { price: 120, cat: 'book' },                                     // 기기도설
+});
+put('tool', {
+  dat:         { price: 80 },                                                   // 닻(배에 다는 쇠닻)
+});
+/* 이미 있는 물건을 이순신 글에서 다르게 부른 이름 */
+const akaAdd = (kind, id, names) => { const d = M[kind] && M[kind][id]; if (!d) return; d.aka = [...new Set([...(d.aka || []), ...names])]; };
+akaAdd('weapon', 'naptan', ['탄환', '탄약', '탄피', '탄약 상자']);
+akaAdd('weapon', 'sinhopo', ['신호 불꽃']);
+akaAdd('good', 'gongmun', ['보고서', '외교 문서', '서류', '보급 서류']);
+akaAdd('good', 'seosin', ['편지']);
+akaAdd('good', 'girokjang', ['일기장']);
+for (const k of ['prop', 'tool']) { akaAdd(k, 'dojang', ['인장', '어보']); akaAdd(k, 'gitbal', ['태극기']); }
 })();
