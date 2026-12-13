@@ -1,5 +1,5 @@
 # yss1213 빌드: 이순신 구국영웅전 100 퀘스트 (2026-12-13 사용자 지시 "이걸 넣어놔 모든 버전에 등록해놔")
-#   원고: yi_sun_sin_100_quests-v2.json · 그림 프롬프트: yi_sun_sin_image_prompts.json (사용자가 준 파일, 고치지 않는다)
+#   원고: yi_sun_sin_100_quests-v2.json · 그림 프롬프트: yi_sun_sin_image_prompts_100.json (사용자 원본 22 + Gemini 78)
 #   만드는 것:
 #     ../yss1213_data.js      언어와 상관없는 자료(해·달·종류·조건·선택 효과·그림 자리·적)
 #     ../yss1213/<lang>.js    글(26개 언어). 한국어는 원고에서, 나머지는 tx/<lang>.json(번역)에서
@@ -9,7 +9,6 @@ import json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); WEB = os.path.dirname(H)
 LANGS = ['ko', 'en', 'ja', 'zh-CN', 'zh-TW', 'es', 'pt', 'de', 'fr', 'ru', 'vi', 'id', 'tr', 'pl', 'it', 'uk', 'th', 'ar', 'hi', 'ms', 'nl', 'sv', 'cs', 'hu', 'fil', 'ro']
 SRC = json.load(open(os.path.join(H, 'yi_sun_sin_100_quests-v2.json'), encoding='utf-8'))
-PR = json.load(open(os.path.join(H, 'yi_sun_sin_image_prompts.json'), encoding='utf-8'))
 
 # ---- 말하는 사람 → 키 (이름은 글로 번역) ----
 WHO = {'이순신': 'yi', '추적자': 'tracker', '선조': 'seonjo', '광해군': 'gwanghae', '윤희순': 'yunhs', '정약용': 'jyy',
@@ -41,22 +40,11 @@ JOIN = {'yi_006': {'ret': 'yunhs'}, 'yi_024': {'ret': 'jyy'}, 'yi_028': {'ret': 
 RET = {'yunhs': {'sex': 'f', 'age': 34, 'st': {'str': 62, 'tac': 66, 'cha': 82, 'cra': 72}},
        'jyy':   {'sex': 'm', 'age': 32, 'st': {'int': 98, 'cra': 95, 'biz': 72, 'tac': 40}},
        'namjh': {'sex': 'f', 'age': 23, 'st': {'str': 58, 'tac': 72, 'spe': 88, 'cha': 76}}}
-# ---- 그림: 퀘스트 → 프롬프트 id (프롬프트 22장, 같은 막 안에서 장면이 맞는 것) ----
-IMG = {
-  'act01_noryang': [1], 'act01_hanyang': [2, 3, 5, 6, 7, 8, 10], 'act01_pungdo': [4, 9],
-  'act02_seonjo': [11, 13, 14, 17, 20], 'act02_gwanghwamun': [12, 15, 16, 18, 19],
-  'act03_jemulpo': [22, 23, 24, 25, 26, 29], 'act03_wongudan': [21, 27, 28, 30],
-  'act04_train': [32, 34, 35, 36, 38, 40], 'act04_warning': [31, 33, 37, 39],
-  'act05_yangmuho': [41, 42, 43, 44, 45, 49, 50], 'act05_fog': [46, 47, 48],
-  'act06_pyongyang': [51, 52, 53, 54, 55, 56, 59, 60], 'act06_ambush': [57, 58],
-  'act07_jungmyeongjeon': [61, 62, 63, 64, 66, 68, 69], 'act07_flare': [65, 67, 70],
-  'act08_smithy': [71, 72, 73, 74, 78], 'act08_namdaemun': [75, 76, 77, 79, 80],
-  'act09_yangju': [81, 82, 83, 84, 85, 87, 90], 'act09_dongdaemun': [86, 88, 89],
-  'act10_blockade': [91, 93, 94, 95, 96], 'act10_seonjo_bow': [92, 97, 98], 'act10_ending': [99, 100]}
-Q2IMG = {}
-for pid, ns in IMG.items():
-    for n in ns: assert 'yi_%03d' % n not in Q2IMG, n; Q2IMG['yi_%03d' % n] = pid
-assert len(Q2IMG) == 100 and set(Q2IMG.values()) == {p['id'] for p in PR['prompts']}
+# ---- 그림: 퀘스트마다 한 장 (2026-12-13 사용자: 프롬프트 100개). img/yss1213/<퀘스트 id>.webp ----
+#   프롬프트: yi_sun_sin_image_prompts_100.json (원본 22개 + Gemini 78개, make_prompts100.py)
+PR = json.load(open(os.path.join(H, 'yi_sun_sin_image_prompts_100.json'), encoding='utf-8'))
+assert [p['id'] for p in PR['prompts']] == ['yi_%03d' % n for n in range(1, 101)]
+Q2IMG = {p['id']: p['id'] for p in PR['prompts']}
 
 # ---- 게임 화면 글(한국어 원본). 짧은 이름표·숫자로 ----
 UI = {
@@ -130,7 +118,7 @@ open(os.path.join(H, 'tx_ko.json'), 'w', encoding='utf-8').write(json.dumps(ko, 
 names_rows = {k: {'ko': v} for k, v in ITEM_NAMES.items()}
 hdr = '/* yss1213_data.js — 이순신 구국영웅전 100 퀘스트 자료(언어와 상관없음). _tools_yss1213/build.py 가 만든다. 손으로 고치지 말 것. */\n'
 open(os.path.join(WEB, 'yss1213_data.js'), 'w', encoding='utf-8').write(
-    hdr + 'window.YSS1213_DATA=' + esc_js({'q': data, 'enemy': ENEMY, 'ret': RET, 'who_sex': WHO_SEX, 'imgs': [p['id'] for p in PR['prompts']]}) + ';\n')
+    hdr + 'window.YSS1213_DATA=' + esc_js({'q': data, 'enemy': ENEMY, 'ret': RET, 'who_sex': WHO_SEX}) + ';\n')
 miss = []
 for L in LANGS:
     if L == 'ko': tx = ko
