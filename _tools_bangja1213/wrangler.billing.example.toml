@@ -1,0 +1,23 @@
+# 방자 결제 서버(billing_worker1213.mjs) 배포 예시 — 복사해서 wrangler.toml 로 쓰고 <...> 를 채운다.
+# 비밀값은 이 파일에 쓰지 않는다:
+#   wrangler secret put PORTONE_API_SECRET
+#   wrangler secret put PORTONE_WEBHOOK_SECRET
+#   wrangler secret put ENT_SECRET
+# PortOne 콘솔 웹훅 주소: https://<worker>.workers.dev/billing/webhook  (버전 2024-04-01)
+name = "bangja-billing"
+main = "billing_worker1213.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+BILLING_MODE = "test"              # 테스트 채널로 먼저 확인 → 다 되면 "live"
+PORTONE_STORE_ID = "<store-...>"
+PORTONE_CHANNEL_CARD = "<channel-key-...>"
+PORTONE_CHANNEL_KAKAOPAY = "<channel-key-...>"
+PORTONE_CHANNEL_NAVERPAY = "<channel-key-...>"
+PORTONE_CHANNEL_SAMSUNGPAY = "<channel-key-...>"
+PORTONE_CHANNEL_TOSSPAY = "<channel-key-...>"
+ALLOW_ORIGINS = "<https://게임-주소>"
+
+[[kv_namespaces]]
+binding = "BILLING_KV"
+id = "<kv-namespace-id>"
