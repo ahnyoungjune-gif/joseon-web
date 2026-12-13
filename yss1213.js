@@ -44,14 +44,12 @@
   const has = k => { const t = TX(); return !!((t[lang()] && t[lang()][k]) || (t.en && t.en[k]) || (t.ko && t.ko[k])); };
   const loaded = {};
   function loadLang() {
-    const l = lang(); if (TX()[l] || loaded[l]) return;
-    if (Array.isArray(D.langs) && !D.langs.includes(l)) return;   // 아직 번역이 없는 언어는 영어(없으면 한국어)로 보인다
-    loaded[l] = 1;
-    try { const s = document.createElement('script'); s.src = 'yss1213/' + l + '.js?v=' + CFG.txVer; s.onerror = () => {}; document.head.appendChild(s); } catch (e) {}
-    if (l !== 'en' && !TX().en && !loaded.en && (!Array.isArray(D.langs) || D.langs.includes('en'))) {
-      loaded.en = 1; try { const s = document.createElement('script'); s.src = 'yss1213/en.js?v=' + CFG.txVer; s.onerror = () => {}; document.head.appendChild(s); } catch (e) {}
-    }
+    const l = lang(), has = x => !Array.isArray(D.langs) || D.langs.includes(x);
+    const add = x => { if (TX()[x] || loaded[x] || !has(x)) return; loaded[x] = 1; try { const s = document.createElement('script'); s.src = 'yss1213/' + x + '.js?v=' + CFG.txVer; s.onerror = () => {}; document.head.appendChild(s); } catch (e) {} };
+    if (l !== 'ko') add(l);
+    if (l !== 'ko' && l !== 'en') add('en');   // 아직 번역이 없는 언어는 영어(없으면 한국어)로 보인다
   }
+
 
   // ---- 상태 ----
   const Q = {}; D.q.forEach((q, i) => { Q[q.id] = q; q._i = i; });

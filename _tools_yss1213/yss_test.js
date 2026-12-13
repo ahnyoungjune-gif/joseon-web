@@ -120,6 +120,13 @@ async function play(mode) {
   const C = makeCtx('pass'); C.sb.G.p.heroId = 'nami'; C.sb.monthly();
   ok(!C.sb.G.yss && !C.said.length, '다른 영웅 판에서는 꺼짐');
 
+  // 언어: 번역이 없는 언어(ja)는 영어 글 파일을 읽고, 영어판은 영어 파일 하나만 읽는다
+  for (const [L, want] of [['ja', ['en']], ['en', ['en']], ['ko', []]]) {
+    const D2 = makeCtx('pass'), got = [];
+    D2.sb.window.LANG = L; D2.sb.LANG = L; D2.sb.document.head.appendChild = el => got.push(String(el.src || '').replace(/^yss1213\/|\.js.*$/g, ''));
+    D2.sb.monthly();
+    ok(got.join(',') === want.join(','), `${L} 판 글 파일: ${got.join(',') || '없음'}`);
+  }
   console.log(fails ? `실패 ${fails}` : '모두 통과');
   process.exit(fails ? 1 : 0);
 })();
