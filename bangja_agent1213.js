@@ -116,7 +116,7 @@
     if (name == null || String(name).trim() === '') delete m[k];
     else { const c = checkName(name); if (!c.ok) return { ok: false, why: 'bad_name' }; const def = k in DEF ? DEF[k] : null; if (def && c.n === def) delete m[k]; else m[k] = c.n; }
     nsave(m); applyRet(); rerender(); try { if (typeof refresh === 'function') refresh(); } catch (e) { }
-    return { ok: true, id: k, name: getNpcDisplayName(k) };
+    return { ok: true, npc: k, name: getNpcDisplayName(k) };
   }
   function renameList() {
     const L = []; const pick = (B.getPick && B.getPick()) || (B.state && B.state().companion);
@@ -300,7 +300,7 @@
   async function run(input) {
     const o = typeof input === 'string' ? { cmd: input } : Object.assign({}, input || {});
     o.id = o.id || ('a' + (++seq)); const name = ALIAS[o.cmd] || o.cmd, def = CMD[name], args = o.args || {};
-    const reply = r => Object.assign({ id: o.id, cmd: name }, r);
+    const reply = r => Object.assign({ cmd: name }, r, { id: o.id });
     if (!def) { speakT(line('unknown')); return reply({ ok: false, why: 'unknown_cmd' }); }
     const now = Date.now(); stamps = stamps.filter(t => now - t < 1000);
     if (!def.free) { if (stamps.length >= 5) return reply({ ok: false, why: 'rate' }); const key = name + JSON.stringify(args); if (key === lastKey && now - lastAt < 300 && !o.confirm) return reply({ ok: false, why: 'dup' }); lastKey = key; lastAt = now; stamps.push(now); }
