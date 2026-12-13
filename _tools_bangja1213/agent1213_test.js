@@ -18,13 +18,25 @@ let fail = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); i
     await pg.evaluate(() => { try { closeWin(); } catch (e) { } });
   };
 
-  // ---- 0단계: 명령 막힘 ----
+  // ---- 무료 체험(주 1시간) ----
   await run('', async pg => {
     await start(pg);
+    const a = await pg.evaluate(async () => { const s0 = BangjaAgent.state(); const r = await BangjaAgent.run({ cmd: 'inventory' }); await new Promise(z => setTimeout(z, 2600)); const s1 = BangjaAgent.state(); return { t: s0.tier, paid: s0.paidTier, on: s0.trial.on, left: s0.trial.leftMin, inv: r.ok, used: JSON.parse(localStorage.getItem('bangjaTrial1213') || '{}').used, bp: window.BANGJA_PAID, buy2: (await BangjaAgent.buyTier2()).why }; });
+    ok(a.t === 2 && a.paid === 0 && a.on && a.left === 60, 'free user: trial tier 2, 60 min left'); ok(a.inv, 'trial: command works'); ok(a.used >= 1000, 'trial: usage time counted (' + a.used + 'ms)'); ok(a.bp === true, 'trial: hut AI talk open (BANGJA_PAID on)'); ok(a.buy2 === 'need_tier1', 'trial is not tier 1: tier 2 purchase refused');
+    const b = await pg.evaluate(async () => { closeWin(); const t = JSON.parse(localStorage.getItem('bangjaTrial1213')); t.used = 3600e3 - 500; localStorage.setItem('bangjaTrial1213', JSON.stringify(t)); await BangjaAgent.run({ cmd: 'status' }); await new Promise(z => setTimeout(z, 2600)); const box = !!document.querySelector('.bangja-modal button[data-k="buy"]'); document.querySelectorAll('.bangja-modal').forEach(x => x.remove()); closeWin(); const r = await BangjaAgent.run({ cmd: 'inventory' }); return { t: BangjaAgent.tier(), bp: window.BANGJA_PAID, box, why: r.why, over: JSON.parse(localStorage.getItem('bangjaTrial1213')).over }; });
+    ok(b.t === 0 && b.bp === false && b.over, 'trial used up → tier 0, AI talk closed'); ok(b.box, 'trial over → subscribe prompt box'); ok(b.why === 'trial_over', 'command after trial → trial_over');
+    const c = await pg.evaluate(() => { const t = JSON.parse(localStorage.getItem('bangjaTrial1213')); t.wk = '2000-01-03'; localStorage.setItem('bangjaTrial1213', JSON.stringify(t)); return BangjaAgent.state().trial; });
+    ok(c.on && c.leftMin === 60, 'new week → 1 hour again');
+  });
+  // ---- 0단계: 체험 다 쓴 뒤 명령 막힘 ----
+  await run('', async pg => {
+    await start(pg);
+    await pg.evaluate(() => { const d = new Date(Date.now() + 9 * 3600e3), dow = (d.getUTCDay() + 6) % 7; d.setUTCHours(0, 0, 0, 0); d.setUTCDate(d.getUTCDate() - dow); localStorage.setItem('bangjaTrial1213', JSON.stringify({ wk: d.toISOString().slice(0, 10), used: 3600e3, over: true })); });
+    await pg.waitForTimeout(1500);
     const r = await pg.evaluate(async () => ({ t: BangjaAgent.tier(), inv: await BangjaAgent.run({ cmd: 'inventory' }), get: await BangjaAgent.run({ cmd: 'get', args: { path: 'money' } }) }));
     const hut = await pg.evaluate(async () => { openBuilding('bangja'); await new Promise(z => setTimeout(z, 300)); const pickBox = document.querySelector('.bangja-modal button[data-k="bangja"]'); if (!pickBox) return 'no pick box'; pickBox.click(); await new Promise(z => setTimeout(z, 300)); const nb = document.querySelector('.bangja-modal #bj-nm'); if (!nb) return 'no name box'; document.querySelector('.bangja-modal button[data-k="=돌쇠"]').click(); await new Promise(z => setTimeout(z, 300)); const n = getNpcDisplayName('bangja'); for (let i = 0; i < 40; i++) { document.querySelectorAll('.bangja-modal').forEach(x => x.remove()); if (!document.getElementById('msg').hidden) msgClick(); await new Promise(z => setTimeout(z, 50)); } return n + '|' + BANGJA1210.name.bangja; });
     ok(hut === '돌쇠|돌쇠', 'hut first meeting → name box → 돌쇠 (' + hut + ')');
-    ok(r.t === 0, 'tier 0 without pass'); ok(r.inv.why === 'tier' && r.inv.need === 2, 'inventory refused at tier 0'); ok(r.get.why === 'tier', 'get refused at tier 0');
+    ok(r.t === 0, 'tier 0 without pass'); ok(r.inv.why === 'trial_over' && r.inv.need === 2, 'inventory refused at tier 0'); ok(r.get.why === 'trial_over', 'get refused at tier 0');
   });
   // ---- 1단계 ----
   await run('?test=bangja1', async pg => {
@@ -32,7 +44,7 @@ let fail = 0; const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); i
     const r = await pg.evaluate(async () => ({ t: BangjaAgent.tier(), get: await BangjaAgent.run({ cmd: 'get', args: { path: 'money' } }), inv: await BangjaAgent.run({ cmd: 'inventory' }), buy: await BangjaAgent.buyTier2() }));
     ok(r.t === 1, 'tier 1 with test=bangja1'); ok(r.get.ok && typeof r.get.value === 'number', 'get money at tier 1 = ' + r.get.value); ok(r.inv.why === 'tier', 'inventory refused at tier 1'); ok(r.buy.ok && r.buy.tier === 2, 'buy tier 2 on top of tier 1');
     // 번들 해지: 1단계 이용권이 만료되면 2단계도 지워짐
-    const r2 = await pg.evaluate(() => { localStorage.setItem('bangjaEnt1213', JSON.stringify({ t2: { at: 1 } })); localStorage.setItem('bangjaEnt1210', JSON.stringify({ exp: '2000-01-01' })); window.BANGJA_PAID = false; const t = BangjaAgent.tier(); return { t, e2: JSON.parse(localStorage.getItem('bangjaEnt1213')), e1: localStorage.getItem('bangjaEnt1210') }; });
+    const r2 = await pg.evaluate(() => { localStorage.setItem('bangjaEnt1213', JSON.stringify({ t2: { at: 1 } })); localStorage.setItem('bangjaEnt1210', JSON.stringify({ exp: '2000-01-01' })); window.BANGJA_PAID = false; const t = BangjaAgent.paidTier(); return { t, e2: JSON.parse(localStorage.getItem('bangjaEnt1213')), e1: localStorage.getItem('bangjaEnt1210') }; });
     ok(r2.t === 0 && !r2.e2.t2 && r2.e2.cancelled && r2.e2.cancelled.why === 'tier1_ended' && r2.e1 === null, 'tier 1 expiry cancels tier 2 (bundle)');
   });
   // ---- 2단계: 명령 전부 ----

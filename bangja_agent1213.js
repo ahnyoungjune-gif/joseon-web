@@ -37,7 +37,10 @@
     bad: ['쓸 수 없는 이름', 'Name not allowed', '使えない名前', '不可用的名字', '不可用的名字', 'Nombre no válido', 'Nome inválido', 'Name unzulässig', 'Nom refusé', 'Имя недоступно', 'Tên không hợp lệ', 'Nama tidak boleh', 'Geçersiz isim', 'Niedozwolone imię', 'Nome non valido', 'Ім’я недоступне', 'ใช้ชื่อนี้ไม่ได้', 'اسم غير مسموح', 'नाम मान्य नहीं', 'Nama tidak sah', 'Naam niet toegestaan', 'Namn ej tillåtet', 'Nepovolené jméno', 'Nem engedélyezett', 'Bawal ang pangalan', 'Nume nepermis'],
     helper: ['도우미', 'Helper', 'お供', '助手', '助手', 'Ayudante', 'Ajudante', 'Helfer', 'Aide', 'Помощник', 'Người giúp', 'Pembantu', 'Yardımcı', 'Pomocnik', 'Aiutante', 'Помічник', 'ผู้ช่วย', 'مساعد', 'सहायक', 'Pembantu', 'Helper', 'Hjälpare', 'Pomocník', 'Segítő', 'Katulong', 'Ajutor'],
     ret: ['가신', 'Retainer', '家臣', '家臣', '家臣', 'Vasallo', 'Vassalo', 'Gefolgsmann', 'Vassal', 'Вассал', 'Gia thần', 'Pengikut', 'Maiyet', 'Wasal', 'Vassallo', 'Васал', 'ข้ารับใช้', 'تابع', 'अनुचर', 'Pengikut', 'Leenman', 'Vasall', 'Vazal', 'Hűbéres', 'Basalyo', 'Vasal'],
-    reset: ['처음 이름', 'Default', '元の名前', '原名', '原名', 'Original', 'Original', 'Original', 'Origine', 'Исходное', 'Tên gốc', 'Asli', 'Varsayılan', 'Domyślne', 'Originale', 'Початкове', 'ชื่อเดิม', 'الأصلي', 'मूल नाम', 'Asal', 'Origineel', 'Original', 'Původní', 'Eredeti', 'Orihinal', 'Original']
+    reset: ['처음 이름', 'Default', '元の名前', '原名', '原名', 'Original', 'Original', 'Original', 'Origine', 'Исходное', 'Tên gốc', 'Asli', 'Varsayılan', 'Domyślne', 'Originale', 'Початкове', 'ชื่อเดิม', 'الأصلي', 'मूल नाम', 'Asal', 'Origineel', 'Original', 'Původní', 'Eredeti', 'Orihinal', 'Original'],
+    trial_over: ['이번 주 무료 1시간 끝', 'Free hour used up this week', '今週の無料1時間終了', '本周免费1小时已用完', '本週免費1小時已用完', 'Hora gratis de la semana agotada', 'Hora grátis da semana esgotada', 'Gratisstunde dieser Woche aufgebraucht', 'Heure gratuite de la semaine épuisée', 'Бесплатный час на неделе исчерпан', 'Đã hết 1 giờ miễn phí tuần này', 'Jam gratis minggu ini habis', 'Bu haftaki ücretsiz saat bitti', 'Darmowa godzina w tym tygodniu wykorzystana', 'Ora gratuita della settimana esaurita', 'Безкоштовну годину цього тижня вичерпано', 'ใช้ชั่วโมงฟรีของสัปดาห์นี้หมดแล้ว', 'انتهت الساعة المجانية لهذا الأسبوع', 'इस सप्ताह का मुफ़्त घंटा खत्म', 'Jam percuma minggu ini habis', 'Gratis uur deze week op', 'Veckans gratistimme är slut', 'Volná hodina tohoto týdne vyčerpána', 'Az e heti ingyenes óra elfogyott', 'Ubos na ang libreng oras ngayong linggo', 'Ora gratuită a săptămânii s-a terminat'],
+    trial_reset: ['월요일 0시에 다시 1시간', 'Another hour on Monday 00:00 (KST)', '月曜0時にまた1時間', '周一0点再送1小时', '週一0點再送1小時', 'Otra hora el lunes 00:00 (KST)', 'Mais uma hora segunda 00:00 (KST)', 'Montag 00:00 (KST) wieder 1 Stunde', 'Une heure de plus lundi 00:00 (KST)', 'Ещё час в понедельник 00:00 (KST)', 'Thêm 1 giờ vào 0h thứ Hai (KST)', 'Satu jam lagi Senin 00:00 (KST)', 'Pazartesi 00:00 (KST) yine 1 saat', 'Kolejna godzina w poniedziałek 00:00 (KST)', 'Un’altra ora lunedì 00:00 (KST)', 'Ще година в понеділок 00:00 (KST)', 'ได้อีก 1 ชั่วโมงวันจันทร์ 00:00 (KST)', 'ساعة أخرى يوم الاثنين 00:00 (KST)', 'सोमवार 00:00 (KST) फिर 1 घंटा', 'Satu jam lagi Isnin 00:00 (KST)', 'Maandag 00:00 (KST) weer 1 uur', 'Ny timme måndag 00:00 (KST)', 'Další hodina v pondělí 00:00 (KST)', 'Hétfő 00:00-kor (KST) újabb óra', 'Isa pang oras sa Lunes 00:00 (KST)', 'Încă o oră luni 00:00 (KST)'],
+    subscribe: ['구독하기', 'Subscribe', '購読する', '订阅', '訂閱', 'Suscribirse', 'Assinar', 'Abonnieren', 'S’abonner', 'Подписаться', 'Đăng ký', 'Berlangganan', 'Abone ol', 'Subskrybuj', 'Abbonati', 'Підписатися', 'สมัครสมาชิก', 'اشترك', 'सदस्यता लें', 'Langgan', 'Abonneren', 'Prenumerera', 'Předplatit', 'Előfizetés', 'Mag-subscribe', 'Abonează-te']
   };
   const lang = () => { try { const l = (window.TJ_LANG1210 && TJ_LANG1210.cur && TJ_LANG1210.cur()) || window.LANG || 'ko'; return LANGS.includes(l) ? l : (LANGS.find(x => x === String(l).split('-')[0]) || 'en'); } catch (e) { return 'ko'; } };
   const T = k => { const row = TXT[k]; if (!row) return k; return row[LANGS.indexOf(lang())] || row[1] || row[0]; };
@@ -186,16 +189,62 @@
   function syncEnt() {
     const e1 = jget(E1, null);
     if (e1 && !alive(e1)) ls.del(E1);   // 1단계 기간 끝 → 이용권 지움(bangja1210 도 만료로 봄)
-    const t1 = typeof B.paid === 'function' ? !!B.paid() : false;
+    const t1 = realT1();
     const e2 = jget(E2, {}) || {};
     if (!t1 && e2.t2) { e2.cancelled = { at: Date.now(), why: 'tier1_ended', t2: e2.t2 }; delete e2.t2; ls.set(E2, JSON.stringify(e2)); }   // 번들 해지
     const t2 = t1 && (window.BANGJA_TIER === 2 || /[?&]test=bangja2\b/.test(q) || (e2.t2 && alive(e2.t2)));
     return t1 ? (t2 ? 2 : 1) : 0;
   }
-  const tier = () => { try { return syncEnt(); } catch (e) { return 0; } };
+  // ---- 무료 체험: 주 1시간(오너 결정 12/13). 결제 안 한 사람도 방자 AI 대화·에이전트 기능을 한 주에 1시간까지 씀 ----
+  //  시간은 방자 기능을 쓰는 동안만 셈(명령 뒤 60초 · 방자 상자/부름/말하는 중, 탭이 보일 때). 한 주 = 한국시간 월요일 0시부터.
+  //  체험 중에는 window.BANGJA_PAID 를 켜서 bangja1210 의 고용 대화 흐름이 그대로 열리고, 다 쓰면 끄고 결제 안내 상자를 띄움.
+  const TK = 'bangjaTrial1213', TLIMIT = 3600e3;
+  let trialPaid = false, lastUse = 0, lastOverBox = 0;
+  function realT1() {
+    if (typeof B.paid !== 'function') return false;
+    if (!trialPaid) return !!B.paid();
+    const was = window.BANGJA_PAID; window.BANGJA_PAID = false; try { return !!B.paid(); } finally { window.BANGJA_PAID = was; }
+  }
+  const weekStart = () => { const k = new Date(Date.now() + 9 * 3600e3), dow = (k.getUTCDay() + 6) % 7; k.setUTCHours(0, 0, 0, 0); k.setUTCDate(k.getUTCDate() - dow); return k.toISOString().slice(0, 10); };
+  function tload() { const t = jget(TK, {}) || {}, w = weekStart(); return t.wk === w ? Object.assign({ used: 0, over: false }, t) : { wk: w, used: 0, over: false }; }
+  const trialLeft = () => Math.max(0, TLIMIT - tload().used);
+  const markUse = () => { lastUse = Date.now(); };
+  const tier = () => { try { const r = syncEnt(); if (r > 0) return r; return trialLeft() > 0 ? 2 : 0; } catch (e) { return 0; } };
+  const isTrial = () => { try { return syncEnt() === 0 && trialLeft() > 0; } catch (e) { return false; } };
+  function trialOverBox() {
+    if (Date.now() - lastOverBox < 60e3 || $q('.bangja-modal')) return; lastOverBox = Date.now();
+    const o = document.createElement('div'); o.className = 'bangja-modal';
+    o.style.cssText = 'position:fixed;inset:0;z-index:99999;background:rgba(10,6,3,.62);display:flex;align-items:center;justify-content:center;font-family:"Gowun Batang",serif';
+    o.innerHTML = '<div style="width:min(400px,90vw);background:#2a1a10;border:2px solid #c9a24a;border-radius:10px;padding:20px;color:#f3e7c9;text-align:center">'
+      + '<div style="font-size:19px;font-weight:700;margin-bottom:8px">' + esc(T('trial_over')) + '</div><div style="font-size:14px;opacity:.85;margin-bottom:14px">' + esc(T('trial_reset')) + '</div>'
+      + '<div style="display:flex;gap:10px"><button data-k="no" style="flex:1;padding:10px;background:#3b2a1d;color:#f3e7c9;border:1px solid #8a6a3a;border-radius:6px;font-size:15px">' + esc(T('cancel')) + '</button>'
+      + '<button data-k="buy" style="flex:1;padding:10px;background:#a8452f;color:#fff;border:1px solid #e9c46a;border-radius:6px;font-size:15px">' + esc(T('subscribe')) + '</button></div></div>';
+    document.body.appendChild(o);
+    o.querySelectorAll('button').forEach(b => b.onclick = async () => {
+      o.remove(); if (b.dataset.k !== 'buy') return;
+      try { if (window.BangjaBilling && typeof BangjaBilling.buy === 'function') { const r = await BangjaBilling.buy(sp()); if (r === 'ok' && typeof toast === 'function') toast(T('subscribe') + ' ✓'); }
+        else if (inGame() && typeof openBuilding === 'function') { if (UI.mode !== 'town') setMode('town'); openBuilding('bangja'); } } catch (e) { }
+    });
+  }
+  setInterval(() => {
+    try {
+      const testPaid = /[?&]test=bangja(paid|[12])\b/.test(q);
+      if (syncEnt() > 0) { if (trialPaid) { trialPaid = false; window.BANGJA_PAID = testPaid; } return; }
+      const t = tload();
+      if (t.used < TLIMIT) {
+        if (!trialPaid && window.BANGJA_PAID !== true) { window.BANGJA_PAID = true; trialPaid = true; }
+        const active = document.visibilityState !== 'hidden' && (Date.now() - lastUse < 60e3 || !!$q('.bangja-modal,.bangja-call') || B.speaking || B.busy);
+        if (active) { t.used = Math.min(TLIMIT, t.used + 1000); ls.set(TK, JSON.stringify(t)); }
+      } else {
+        if (trialPaid) { window.BANGJA_PAID = false; trialPaid = false; }
+        if (!t.over) { t.over = true; ls.set(TK, JSON.stringify(t)); trialOverBox(); }
+      }
+    } catch (e) { }
+  }, 1000);
+  try { const _ask = B.ask; if (typeof _ask === 'function') B.ask = function () { markUse(); return _ask.apply(this, arguments); }; } catch (e) { }
   // 2단계 가입: 1단계가 있을 때만(실제 결제는 BangjaBilling.buy('bangja_ctrl_m') 연결 자리)
   async function buyTier2() {
-    if (tier() < 1) return { ok: false, why: 'need_tier1' };
+    if (syncEnt() < 1) return { ok: false, why: 'need_tier1' };   // 체험 시간은 1단계 구독이 아님
     if (window.BangjaBilling && typeof BangjaBilling.buy === 'function') { try { const r = await BangjaBilling.buy('bangja_ctrl_m'); if (r !== 'ok') return { ok: false, why: String(r) }; } catch (e) { return { ok: false, why: 'error' }; } }
     const e2 = jget(E2, {}) || {}; e2.t2 = { at: Date.now(), test: !window.BangjaBilling }; ls.set(E2, JSON.stringify(e2)); return { ok: true, tier: tier() };
   }
@@ -231,6 +280,7 @@
   function state() {
     const scr = vis($q('#game')) ? 'game' : vis($q('#create')) ? 'create' : 'title';
     const w = $q('#win'), m = $q('#msg'), out = { v: VERSION, screen: scr, tier: tier(), companion: (B.getPick && B.getPick()) || null, names: { bangja: getNpcDisplayName('bangja'), bangnyeon: getNpcDisplayName('bangnyeon') }, stopMuted: !!(B.stopMuted && B.stopMuted()), autoplay };
+    { const tt = tload(); out.paidTier = syncEnt(); out.trial = { on: out.paidTier === 0 && tt.used < TLIMIT, usedMin: Math.floor(tt.used / 60e3), leftMin: Math.ceil(Math.max(0, TLIMIT - tt.used) / 60e3), week: tt.wk }; }
     try { out.free = !!(B.free && B.free()); } catch (e) { out.free = false; }
     out.win = w && !w.hidden ? (w.dataset.title || '') : null;
     out.msg = m && !m.hidden ? { open: true, text: ($q('#msgtext') || {}).textContent || '', choices: [...document.querySelectorAll('#msgchoices .choice')].map(b => b.textContent) } : { open: false };
@@ -305,7 +355,8 @@
     const now = Date.now(); stamps = stamps.filter(t => now - t < 1000);
     if (!def.free) { if (stamps.length >= 5) return reply({ ok: false, why: 'rate' }); const key = name + JSON.stringify(args); if (key === lastKey && now - lastAt < 300 && !o.confirm) return reply({ ok: false, why: 'dup' }); lastKey = key; lastAt = now; stamps.push(now); }
     let why = guard(name, def);
-    if (why === 'tier') { speakT(line('tier')); return reply({ ok: false, why, need: def.tier, tier: tier() }); }
+    if (why === 'tier') { if (syncEnt() === 0 && trialLeft() <= 0) { trialOverBox(); return reply({ ok: false, why: 'trial_over', need: def.tier, tier: 0 }); } speakT(line('tier')); return reply({ ok: false, why, need: def.tier, tier: tier() }); }
+    if (!def.free) markUse();
     if (why === 'busy' && !o._queued) {   // 행동 중이면 최대 3개까지 10초 기다림
       if (queue.length >= 3) { speakT(line('busy')); return reply({ ok: false, why: 'busy' }); }
       return new Promise(res => { const job = { o: Object.assign({}, o, { _queued: true }), res, at: now }; queue.push(job); pump(); });
@@ -349,6 +400,6 @@
   }
   setTimeout(wsOpen, 1500);
 
-  window.BangjaAgent = { version: VERSION, state, get: getPath, run, commands, tier, buyTier2, on(fn) { if (typeof fn === 'function') subs.push(fn); return () => { const i = subs.indexOf(fn); if (i >= 0) subs.splice(i, 1); }; },
+  window.BangjaAgent = { version: VERSION, state, get: getPath, run, commands, tier, paidTier: () => syncEnt(), trialLeft, isTrial, trialOverBox, buyTier2, on(fn) { if (typeof fn === 'function') subs.push(fn); return () => { const i = subs.indexOf(fn); if (i >= 0) subs.splice(i, 1); }; },
     rename, renameWin, renameList, isHistorical, getNpcDisplayName, firstMeetName, swapNames, stop, _cmd: CMD, _txt: TXT };
 })();
