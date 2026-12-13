@@ -117,8 +117,6 @@ for k, v in ITEM_NAMES.items(): ko['item.' + k] = v
 open(os.path.join(H, 'tx_ko.json'), 'w', encoding='utf-8').write(json.dumps(ko, ensure_ascii=False, indent=0))
 names_rows = {k: {'ko': v} for k, v in ITEM_NAMES.items()}
 hdr = '/* yss1213_data.js — 이순신 구국영웅전 100 퀘스트 자료(언어와 상관없음). _tools_yss1213/build.py 가 만든다. 손으로 고치지 말 것. */\n'
-open(os.path.join(WEB, 'yss1213_data.js'), 'w', encoding='utf-8').write(
-    hdr + 'window.YSS1213_DATA=' + esc_js({'q': data, 'enemy': ENEMY, 'ret': RET, 'who_sex': WHO_SEX}) + ';\n')
 miss = []
 for L in LANGS:
     if L == 'ko': tx = ko
@@ -137,6 +135,9 @@ for L in LANGS:
     tx = {k: v for k, v in tx.items() if not k.startswith('item.')}
     open(os.path.join(WEB, 'yss1213', L + '.js'), 'w', encoding='utf-8').write(
         '/* yss1213/%s.js — 이순신 구국영웅전 글. _tools_yss1213/build.py 가 만든다. */\n(window.YSS1213_TX=window.YSS1213_TX||{})[%s]=%s;\n' % (L, json.dumps(L), esc_js(tx)))
+# 자료: langs = 글 파일이 있는 언어(없는 언어는 엔진이 영어, 없으면 한국어로 보인다)
+open(os.path.join(WEB, 'yss1213_data.js'), 'w', encoding='utf-8').write(
+    hdr + 'window.YSS1213_DATA=' + esc_js({'q': data, 'enemy': ENEMY, 'ret': RET, 'who_sex': WHO_SEX, 'langs': [L for L in LANGS if L not in miss]}) + ';\n')
 # 물건 이름 26개 언어가 다 모이면 names_more.txt 줄을 만든다(넣기는 add_names.py)
 if all(len(r) == len(LANGS) for r in names_rows.values()):
     open(os.path.join(H, 'names_rows.txt'), 'w', encoding='utf-8').write(''.join('|'.join([k] + [r[l].replace('|', '/') for l in LANGS]) + '\n' for k, r in names_rows.items()))
