@@ -1,0 +1,1402 @@
+{
+"ko": [
+{
+"id": "chem",
+"n": "화학자",
+"g": "과학자",
+"fixed": {
+"int": 90
+},
+"fields": [
+"chem"
+],
+"d": "비누·성냥·화약·비료 같은 화학 기술을 빨리 깨우친다."
+},
+{
+"id": "phys",
+"n": "물리학자",
+"g": "과학자",
+"fixed": {
+"int": 90
+},
+"fields": [
+"phys"
+],
+"d": "수차·시계·증기기관·전기에 밝다."
+},
+{
+"id": "eng",
+"n": "공학자",
+"g": "과학자",
+"fixed": {
+"int": 90
+},
+"fields": [
+"eng"
+],
+"d": "도로·우물·제철·철도를 설계한다."
+},
+{
+"id": "craft",
+"n": "세공기술자",
+"g": "과학자",
+"fixed": {
+"cra": 90
+},
+"fields": [
+"craft"
+],
+"d": "장신구·유리·시계를 정밀하게 만든다."
+},
+{
+"id": "physio",
+"n": "생리학자",
+"g": "과학자",
+"fixed": {
+"int": 90
+},
+"fields": [
+"med",
+"bio"
+],
+"d": "인체를 알아 의술·생물 연구에 강하다."
+},
+{
+"id": "bio",
+"n": "생물학자",
+"g": "과학자",
+"fixed": {
+"int": 90
+},
+"fields": [
+"bio"
+],
+"d": "미생물·백신·품종 개량."
+},
+{
+"id": "animal",
+"n": "축산학자",
+"g": "과학자",
+"fixed": {
+"int": 90
+},
+"fields": [
+"animal",
+"bio"
+],
+"d": "가축 개량과 군마 육성."
+},
+{
+"id": "agri",
+"n": "농학자",
+"g": "과학자",
+"fixed": {
+"int": 90
+},
+"fields": [
+"agri"
+],
+"d": "구황작물·윤작·비료로 기근을 몰아낸다."
+},
+{
+"id": "natural",
+"n": "박물학자",
+"g": "과학자",
+"fixed": {
+"int": 90
+},
+"fields": [
+"bio",
+"animal",
+"agri"
+],
+"d": "동식물을 알아본다. 생물을 더 먼 곳에서도 찾아내고, 발견할 때 얻는 연구·권위가 크다."
+},
+{
+"id": "arch",
+"n": "고고학자",
+"g": "과학자",
+"fixed": {
+"int": 85,
+"hp": 75
+},
+"fields": [
+"craft"
+],
+"d": "땅밑과 물속의 유적을 찾아 판다. 출토 유물을 박물관에 전시해 명성과 권위를 얻는다."
+},
+{
+"id": "doctor",
+"n": "의사",
+"g": "전문직",
+"fixed": {
+"int": 90
+},
+"fields": [
+"med"
+],
+"d": "역병을 직접 고치고 약방에서 진료로 돈을 번다."
+},
+{
+"id": "memory",
+"n": "완전기억자",
+"g": "전문직",
+"fixed": {
+"int": 100,
+"tac": 100,
+"cra": 70
+},
+"fields": [
+"all"
+],
+"d": "본 것은 모두 기억한다. 모든 분야 연구에 능하다."
+},
+{
+"id": "none",
+"n": "무능력자",
+"g": "서민",
+"fixed": {},
+"fields": [],
+"d": "가진 게 없다. 대신 무엇이든 1.5배 빨리 는다."
+},
+{
+"id": "thug",
+"n": "깡패",
+"g": "뒷골목",
+"fixed": {},
+"fields": [],
+"d": "갈취가 가능하고 시정잡배를 말로 굴복시킨다."
+},
+{
+"id": "conman",
+"n": "사기꾼",
+"g": "뒷골목",
+"fixed": {},
+"fields": [
+"biz"
+],
+"d": "사기 행동 가능. 홀짝·도둑질에 유리."
+},
+{
+"id": "parttime",
+"n": "알바생",
+"g": "서민",
+"fixed": {},
+"fields": [],
+"d": "어떤 건물에서 일하든 수금이 더 붙는다 (일한 돈 +30%)."
+},
+{
+"id": "housewife",
+"n": "주부",
+"g": "서민",
+"fixed": {},
+"fields": [],
+"d": "자택에서 쉬거나 일하면 더 좋다 (휴식·수입 +30%). 물건을 싸게 산다."
+},
+{
+"id": "hostess",
+"n": "술집여성",
+"g": "서민",
+"fixed": {},
+"fields": [],
+"d": "주막에서 일하면 수금이 더 붙는다 (+50%). 대화로 얻는 정보·화술 2배."
+},
+{
+"id": "martial",
+"n": "무술가",
+"g": "무인",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"mil"
+],
+"d": "전투력 +15%."
+},
+{
+"id": "tiger",
+"n": "호랑이사냥꾼",
+"g": "무인",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "호환 퇴치 +30%, 사냥 수입 2배."
+},
+{
+"id": "sword",
+"n": "검객",
+"g": "무인",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"mil"
+],
+"d": "일대일 전투 +20%."
+},
+{
+"id": "taoist",
+"n": "도사",
+"g": "무인",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"med"
+],
+"d": "약초를 캐고 점을 쳐 소문을 꿰뚫는다. 명산에서 선인을 만날 확률이 30배."
+},
+{
+"id": "boxer",
+"n": "권술가",
+"g": "무인",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "맨손 전투 +15%."
+},
+{
+"id": "fighter",
+"n": "무투가",
+"g": "무인",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "전투 +15%, 쉽게 지치지 않는다."
+},
+{
+"id": "wood",
+"n": "나무꾼",
+"g": "노동",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "나무하기 수입 2배. 사냥터에서 추가 수입 (+30%). 나무하기 수입 2배. 상단으로 짐을 나를 때 다른 인물보다 20% 더 싣는다."
+},
+{
+"id": "porter",
+"n": "지게꾼",
+"g": "노동",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "짐꾼 수입 2배, 짐을 많이 진다. 상단으로 짐을 나를 때 다른 인물보다 20% 더 싣는다."
+},
+{
+"id": "peddler",
+"n": "보부상",
+"g": "상인",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"biz"
+],
+"d": "교역 이익 +15%, 이동 빠름. 상단으로 짐을 나를 때 다른 인물보다 20% 더 싣는다."
+},
+{
+"id": "sailor",
+"n": "선원",
+"g": "바다",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"sea"
+],
+"d": "배로 다닐 때 20% 빠르고 해전 통솔 +20%."
+},
+{
+"id": "captain",
+"n": "선장",
+"g": "바다",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"sea",
+"mil"
+],
+"d": "자기 배(판옥선 1척)를 가지고 시작해 배삯을 내지 않는다. 배로 다닐 때 20% 빠르고 해전 통솔 +20%."
+},
+{
+"id": "barowner",
+"n": "술집주인",
+"g": "상인",
+"fixed": {
+"biz": 85,
+"spe": 70
+},
+"fields": [
+"biz"
+],
+"d": "내 영지가 아니어도 주막을 살 수 있다. 주막 일 수입 2배."
+},
+{
+"id": "shop",
+"n": "상점주인",
+"g": "상인",
+"fixed": {
+"biz": 85,
+"spe": 70
+},
+"fields": [
+"biz"
+],
+"d": "건물을 지을 때마다 20% 싸게 짓는다. 점포 수익 +30%."
+},
+{
+"id": "gambler",
+"n": "놀이판주인",
+"g": "상인",
+"fixed": {
+"biz": 85,
+"spe": 70
+},
+"fields": [
+"biz"
+],
+"d": "내 영지가 아니어도 놀이판을 살 수 있다. 도박 승률이 높다."
+},
+{
+"id": "lender",
+"n": "공방 주인",
+"g": "상인",
+"fixed": {
+"cra": 60
+},
+"fields": [
+"craft",
+"biz"
+],
+"wsOwner": 1,
+"d": "관청에 매이지 않은 사장(私匠)으로 자기 공방을 꾸린다. 생산물 +15% (공방에서 만드는 물건 수, 소수점은 모아 두었다가 1개가 차면 더 준다)."
+},
+{
+"id": "trainer",
+"n": "조련사",
+"g": "무인",
+"fixed": {
+"hp": 85,
+"cha": 70
+},
+"fields": [
+"animal"
+],
+"d": "짐승을 길들인다. 사냥터에서 늑대·멧돼지·곰·호랑이를 사로잡고, 시장에서 사냥개·고양이·매를 사들여 동물 부대를 꾸린다."
+},
+{
+"id": "interp",
+"n": "통역사",
+"g": "전문직",
+"fixed": {
+"spe": 85,
+"int": 70
+},
+"fields": [
+"biz"
+],
+"d": "왜어·한어·서양말을 한다. 먼바다 교역에서 25% 더 받고, 외국 사람과 막힘없이 통한다."
+},
+{
+"id": "cook",
+"n": "요리사",
+"g": "서민",
+"fixed": {
+"cra": 80
+},
+"fields": [
+"food"
+],
+"d": "24시간 편의점·분식집에서 일하면 자금이 더 붙는다 (+50%). 주막 일 2배, 잔치 음식."
+},
+{
+"id": "singer",
+"n": "소리꾼",
+"g": "예인",
+"fixed": {
+"cha": 80,
+"spe": 70
+},
+"fields": [
+"cul"
+],
+"d": "내 영지가 아니어도 공연장을 살 수 있다. 장터에서 판소리로 돈과 명성."
+},
+{
+"id": "painter",
+"n": "화가",
+"g": "예인",
+"fixed": {
+"cra": 85
+},
+"fields": [
+"cul"
+],
+"d": "예술품 제작(그림 그려 팔기)·화원 설립·전국 풍속화 여행을 할 수 있다."
+},
+{
+"id": "shaman",
+"n": "무속인",
+"g": "예인",
+"fixed": {
+"cha": 75
+},
+"fields": [],
+"d": "박수 · 점집을 차려 매달 수입을 얻고, 모든 행동 전에 점괘(추가 정보)를 본다 — 정보부대가 없어도."
+},
+{
+"id": "thief",
+"n": "밤도둑",
+"g": "뒷골목",
+"fixed": {
+"str": 65
+},
+"fields": [],
+"d": "밤에 순라군 눈에 잘 안 띄고, 담을 넘어 대갓집·관아를 턴다."
+},
+{
+"id": "police",
+"n": "경찰",
+"g": "무인",
+"fixed": {
+"hp": 85,
+"tac": 75
+},
+"fields": [
+"mil"
+],
+"d": "현대 형사. 현상금 사냥 수입 2배, 포졸들이 같은 편처럼 봐준다."
+},
+{
+"id": "monk",
+"n": "스님",
+"g": "무인",
+"fixed": {
+"hp": 85,
+"int": 70
+},
+"fields": [
+"med"
+],
+"d": "약초를 두 배로 캐고, 산사에서 참선하면 기력이 가득 찬다."
+},
+{
+"id": "haenyeo",
+"n": "해녀",
+"g": "바다",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"sea"
+],
+"d": "나루에서 물질로 전복·미역을 따고, 운이 좋으면 진주를 건진다."
+},
+{
+"id": "swordsman",
+"n": "도술가",
+"g": "무인",
+"fixed": {
+"str": 88,
+"hp": 80
+},
+"fields": [],
+"d": "한자로 刀術家. 무예도보통지를 익힌 큰칼 검객. 도술(刀術) 네 기술(회오리참·회전참·무예도보통지·비결 최종참)을 처음부터 제한 없이 쓴다."
+},
+{
+"id": "explorer",
+"n": "탐험가",
+"g": "전문직",
+"fixed": {
+"int": 80,
+"hp": 80
+},
+"fields": [
+"eng",
+"sea"
+],
+"d": "한양의 임금께 탐험 명을 받아 이름난 유적과 고유한 짐승·풀꽃을 찾아 나선다. 찾을 때마다 명성이 쌓이고 지력·체력·학문이 는다. 관아에서 「둘레 탐험」을 할 수 있다."
+},
+{
+"id": "cartog",
+"n": "지도제작자",
+"g": "전문직",
+"fixed": {
+"int": 80,
+"cra": 70
+},
+"fields": [
+"eng",
+"sea"
+],
+"d": "대동여지도를 지은 김정호의 자손에게 지도 만들기를 배웠다. 다니는 고을 둘레의 숨은 특산물·광물을 저절로 알아내고, 지역 탐사 성공률이 크게 오른다."
+},
+{
+"id": "farmer",
+"n": "농부",
+"g": "서민",
+"fixed": {
+"hp": 85
+},
+"fields": [],
+"d": "전용 일: 내 농장·내 목장·사냥터 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "blacksmith",
+"n": "대장장이",
+"g": "노동",
+"fixed": {
+"cra": 85,
+"str": 70
+},
+"fields": [],
+"d": "전용 일: 대장간·금속 공장·군수 공장 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "scholar",
+"n": "선비",
+"g": "전문직",
+"fixed": {
+"int": 85
+},
+"fields": [],
+"d": "전용 일: 서원·관아 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "officer",
+"n": "무관",
+"g": "무인",
+"fixed": {
+"tac": 80,
+"str": 70
+},
+"fields": [],
+"d": "전용 일: 훈련소·병영 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "clerk",
+"n": "아전",
+"g": "서민",
+"fixed": {
+"biz": 75,
+"int": 65
+},
+"fields": [],
+"d": "전용 일: 관아 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "spy",
+"n": "밀정",
+"g": "뒷골목",
+"fixed": {
+"spe": 80
+},
+"fields": [],
+"d": "전용 일: 정보부 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "carpenter",
+"n": "목수",
+"g": "노동",
+"fixed": {
+"cra": 80,
+"hp": 70
+},
+"fields": [],
+"d": "전용 일: 공방·조선소 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "seamstress",
+"n": "침모",
+"g": "서민",
+"fixed": {
+"cra": 80
+},
+"fields": [],
+"d": "전용 일: 포목점·옷공장 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "courtlady",
+"n": "궁녀",
+"g": "전문직",
+"fixed": {
+"cha": 80,
+"int": 65
+},
+"fields": [],
+"d": "전용 일: 양반가 · 일대기 3갈래 (명인·관리·왕)",
+"eras": null
+},
+{
+"id": "teacher",
+"n": "교사",
+"g": "전문직",
+"fixed": {
+"int": 80,
+"cha": 65
+},
+"fields": [],
+"d": "전용 일: 신식 학당·서원 · 일대기 3갈래 (명인·관리·왕)",
+"eras": [
+"end",
+"colonial"
+]
+},
+{
+"id": "driver",
+"n": "기관사",
+"g": "노동",
+"fixed": {
+"spe": 80,
+"cra": 65
+},
+"fields": [],
+"d": "전용 일: 철도역 · 일대기 3갈래 (명인·관리·왕)",
+"eras": [
+"colonial"
+]
+},
+{
+"id": "king",
+"n": "왕",
+"g": "왕실",
+"fixed": {
+"cha": 90,
+"tac": 70
+},
+"fields": [
+"mil"
+],
+"moneyMul": 5,
+"d": "왕실의 핏줄을 타고났다. 매력이 높고 시작 자금이 5배다. 전술·무력은 70을 넘지 않는다."
+},
+{
+"id": "queen",
+"n": "왕비",
+"g": "왕실",
+"fixed": {
+"cha": 90,
+"int": 80
+},
+"fields": [
+"cul"
+],
+"moneyMul": 5,
+"d": "왕실에서 자란 몸가짐. 매력·지력이 높고 시작 자금이 5배다. 여성만 고를 수 있다."
+}
+],
+"en": [
+{
+"id": "chem",
+"n": "Chemist",
+"g": "Scientist",
+"fixed": {
+"int": 90
+},
+"fields": [
+"chem"
+],
+"d": "Quickly masters chemistry such as soap, matches, gunpowder and fertilizer."
+},
+{
+"id": "phys",
+"n": "Physicist",
+"g": "Scientist",
+"fixed": {
+"int": 90
+},
+"fields": [
+"phys"
+],
+"d": "Knows waterwheels, clocks, steam engines and electricity."
+},
+{
+"id": "eng",
+"n": "Engineer",
+"g": "Scientist",
+"fixed": {
+"int": 90
+},
+"fields": [
+"eng"
+],
+"d": "Designs roads, wells, ironworks and railways."
+},
+{
+"id": "craft",
+"n": "Artisan",
+"g": "Scientist",
+"fixed": {
+"cra": 90
+},
+"fields": [
+"craft"
+],
+"d": "Makes jewelry, glass and clocks with precision."
+},
+{
+"id": "physio",
+"n": "Physiologist",
+"g": "Scientist",
+"fixed": {
+"int": 90
+},
+"fields": [
+"med",
+"bio"
+],
+"d": "Knows the human body; strong in medicine and biology research."
+},
+{
+"id": "bio",
+"n": "Biologist",
+"g": "Scientist",
+"fixed": {
+"int": 90
+},
+"fields": [
+"bio"
+],
+"d": "Microbes, vaccines, crop breeding."
+},
+{
+"id": "animal",
+"n": "Animal scientist",
+"g": "Scientist",
+"fixed": {
+"int": 90
+},
+"fields": [
+"animal",
+"bio"
+],
+"d": "Livestock breeding and raising warhorses."
+},
+{
+"id": "agri",
+"n": "Agronomist",
+"g": "Scientist",
+"fixed": {
+"int": 90
+},
+"fields": [
+"agri"
+],
+"d": "Drives off famine with famine crops, crop rotation and fertilizer."
+},
+{
+"id": "natural",
+"n": "Naturalist",
+"g": "Scientist",
+"fixed": {
+"int": 90
+},
+"fields": [
+"bio",
+"animal",
+"agri"
+],
+"d": "Knows plants and animals. Finds species from farther away and gains more research and authority from each discovery."
+},
+{
+"id": "arch",
+"n": "Archaeologist",
+"g": "Scientist",
+"fixed": {
+"int": 85,
+"hp": 75
+},
+"fields": [
+"craft"
+],
+"d": "Finds and excavates sites underground and underwater. Exhibits finds in museums for fame and authority."
+},
+{
+"id": "doctor",
+"n": "Doctor",
+"g": "Professional",
+"fixed": {
+"int": 90
+},
+"fields": [
+"med"
+],
+"d": "Cures plagues in person and earns money treating patients at the pharmacy."
+},
+{
+"id": "memory",
+"n": "Eidetic memory",
+"g": "Professional",
+"fixed": {
+"int": 100,
+"tac": 100,
+"cra": 70
+},
+"fields": [
+"all"
+],
+"d": "Remembers everything seen. Good at research in every field."
+},
+{
+"id": "none",
+"n": "Nobody",
+"g": "Commoner",
+"fixed": {},
+"fields": [],
+"d": "Has nothing. Instead, improves at everything 1.5× faster."
+},
+{
+"id": "thug",
+"n": "Thug",
+"g": "Underworld",
+"fixed": {},
+"fields": [],
+"d": "Can extort and talk street toughs into submission."
+},
+{
+"id": "conman",
+"n": "Con artist",
+"g": "Underworld",
+"fixed": {},
+"fields": [
+"biz"
+],
+"d": "Can run scams. Better at Odd or Even and theft."
+},
+{
+"id": "parttime",
+"n": "Part-timer",
+"g": "Commoner",
+"fixed": {},
+"fields": [],
+"d": "Earns extra in any building job (+30% wages)."
+},
+{
+"id": "housewife",
+"n": "Homemaker",
+"g": "Commoner",
+"fixed": {},
+"fields": [],
+"d": "Better at home: rest and income at home +30%. Buys cheaply."
+},
+{
+"id": "hostess",
+"n": "Hostess",
+"g": "Commoner",
+"fixed": {},
+"fields": [],
+"d": "Tavern work pays +50%. Double info and speech growth from talks."
+},
+{
+"id": "martial",
+"n": "Martial artist",
+"g": "Martial",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"mil"
+],
+"d": "Combat power +15%."
+},
+{
+"id": "tiger",
+"n": "Tiger hunter",
+"g": "Martial",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "Tiger slaying +30%, hunting income ×2."
+},
+{
+"id": "sword",
+"n": "Swordsman",
+"g": "Martial",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"mil"
+],
+"d": "One-on-one combat +20%."
+},
+{
+"id": "taoist",
+"n": "Taoist",
+"g": "Martial",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"med"
+],
+"d": "Gathers herbs and reads fortunes to see through rumors. 30× the chance of meeting immortals on famous mountains."
+},
+{
+"id": "boxer",
+"n": "Boxer",
+"g": "Martial",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "Bare-handed combat +15%."
+},
+{
+"id": "fighter",
+"n": "Brawler",
+"g": "Martial",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "Combat +15%, rarely tires."
+},
+{
+"id": "wood",
+"n": "Woodcutter",
+"g": "Labor",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "Woodcutting income ×2. Extra income at hunting grounds (+30%). Woodcutting x2. Caravans carry 20% more cargo than others."
+},
+{
+"id": "porter",
+"n": "Porter",
+"g": "Labor",
+"fixed": {
+"hp": 90
+},
+"fields": [],
+"d": "Porter income ×2, carries more. Caravans carry 20% more cargo than others."
+},
+{
+"id": "peddler",
+"n": "Peddler",
+"g": "Merchant",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"biz"
+],
+"d": "Trade profit +15%, travels fast. Caravans carry 20% more cargo than others."
+},
+{
+"id": "sailor",
+"n": "Sailor",
+"g": "Sea",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"sea"
+],
+"d": "20% faster by ship, +20% command in naval battles."
+},
+{
+"id": "captain",
+"n": "Captain",
+"g": "Sea",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"sea",
+"mil"
+],
+"d": "Starts with an own ship (no fares). 20% faster by ship, +20% naval command."
+},
+{
+"id": "barowner",
+"n": "Tavern owner",
+"g": "Merchant",
+"fixed": {
+"biz": 85,
+"spe": 70
+},
+"fields": [
+"biz"
+],
+"d": "Can buy a tavern even outside your domain. Tavern work x2."
+},
+{
+"id": "shop",
+"n": "Shopkeeper",
+"g": "Merchant",
+"fixed": {
+"biz": 85,
+"spe": 70
+},
+"fields": [
+"biz"
+],
+"d": "Builds every building 20% cheaper. Shop income +30%."
+},
+{
+"id": "gambler",
+"n": "Game hall owner",
+"g": "Merchant",
+"fixed": {
+"biz": 85,
+"spe": 70
+},
+"fields": [
+"biz"
+],
+"d": "Can buy a game hall even outside your domain. Better odds."
+},
+{
+"id": "lender",
+"n": "Workshop Owner",
+"g": "Merchant",
+"fixed": {
+"cra": 60
+},
+"fields": [
+"craft",
+"biz"
+],
+"wsOwner": 1,
+"d": "A private artisan (sajang), bound to no government office, running a workshop of your own. Output +15% (number of goods made in the workshop; fractions are saved up and paid out as a whole item)."
+},
+{
+"id": "trainer",
+"n": "Beast tamer",
+"g": "Martial",
+"fixed": {
+"hp": 85,
+"cha": 70
+},
+"fields": [
+"animal"
+],
+"d": "Tames beasts. Captures wolves, boars, bears and tigers at hunting grounds, and buys hunting dogs, cats and hawks at markets to form an animal corps."
+},
+{
+"id": "interp",
+"n": "Translator",
+"g": "Professional",
+"fixed": {
+"spe": 85,
+"int": 70
+},
+"fields": [
+"biz"
+],
+"d": "Speaks Japanese, Chinese and Western tongues. Earns 25% more in ocean trade and talks freely with foreigners."
+},
+{
+"id": "cook",
+"n": "Cook",
+"g": "Commoner",
+"fixed": {
+"cra": 80
+},
+"fields": [
+"food"
+],
+"d": "Extra money at 24h stores and snack bars (+50%). Tavern work x2, feasts."
+},
+{
+"id": "singer",
+"n": "Pansori singer",
+"g": "Performer",
+"fixed": {
+"cha": 80,
+"spe": 70
+},
+"fields": [
+"cul"
+],
+"d": "Can buy a theater even outside your domain. Earns by pansori at markets."
+},
+{
+"id": "painter",
+"n": "Painter",
+"g": "Performer",
+"fixed": {
+"cra": 85
+},
+"fields": [
+"cul"
+],
+"d": "Can make artworks, found an art studio and travel the land painting genre scenes."
+},
+{
+"id": "shaman",
+"n": "Shaman",
+"g": "Performer",
+"fixed": {
+"cha": 75
+},
+"fields": [],
+"d": "Baksu (male shaman) · Runs a fortune-telling house for income and sees an omen before every action — even without intel corps."
+},
+{
+"id": "thief",
+"n": "Night thief",
+"g": "Underworld",
+"fixed": {
+"str": 65
+},
+"fields": [],
+"d": "Hard for the night watch to spot; climbs walls to rob noble houses and offices."
+},
+{
+"id": "police",
+"n": "Police",
+"g": "Martial",
+"fixed": {
+"hp": 85,
+"tac": 75
+},
+"fields": [
+"mil"
+],
+"d": "A modern detective. Double income from bounty hunting; constables treat you like one of their own."
+},
+{
+"id": "monk",
+"n": "Buddhist monk",
+"g": "Martial",
+"fixed": {
+"hp": 85,
+"int": 70
+},
+"fields": [
+"med"
+],
+"d": "Gathers twice the herbs, and meditating at a mountain temple fully restores energy."
+},
+{
+"id": "haenyeo",
+"n": "Haenyeo diver",
+"g": "Sea",
+"fixed": {
+"hp": 90
+},
+"fields": [
+"sea"
+],
+"d": "Dives at the ferry for abalone and seaweed, and with luck brings up pearls."
+},
+{
+"id": "swordsman",
+"n": "Saber master",
+"g": "Martial",
+"fixed": {
+"str": 88,
+"hp": 80
+},
+"fields": [],
+"d": "A great-sword fighter versed in the Muyedobo Tongji. Uses all four saber arts (Whirlwind Slash · Spinning Slash · Muyedobo Tongji · Secret Final Slash) from the start without limit."
+},
+{
+"id": "explorer",
+"n": "Explorer",
+"g": "Professional",
+"fixed": {
+"int": 80,
+"hp": 80
+},
+"fields": [
+"eng",
+"sea"
+],
+"d": "Takes exploration commissions from the king in Hanyang and seeks famous ruins and native animals and plants. Every find builds fame and raises Intellect, Stamina and Learning. Can “Explore the surroundings” at the magistracy."
+},
+{
+"id": "cartog",
+"n": "Cartographer",
+"g": "Professional",
+"fixed": {
+"int": 80,
+"cra": 70
+},
+"fields": [
+"eng",
+"sea"
+],
+"d": "Learned map-making from a descendant of Kim Jeong-ho (Daedongyeojido). Automatically finds hidden specialties around visited towns; survey success greatly up."
+},
+{
+"id": "farmer",
+"n": "Farmer",
+"g": "Commoner",
+"fixed": {
+"hp": 85
+},
+"fields": [],
+"d": "Job: My farm·My ranch·Hunting ground · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "blacksmith",
+"n": "Blacksmith",
+"g": "Labor",
+"fixed": {
+"cra": 85,
+"str": 70
+},
+"fields": [],
+"d": "Job: Smithy·Metal factory·Munitions factory · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "scholar",
+"n": "Scholar",
+"g": "Professional",
+"fixed": {
+"int": 85
+},
+"fields": [],
+"d": "Job: Seowon academy·Government office · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "officer",
+"n": "Military Officer",
+"g": "Martial",
+"fixed": {
+"tac": 80,
+"str": 70
+},
+"fields": [],
+"d": "Job: Training ground·Barracks · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "clerk",
+"n": "County Clerk",
+"g": "Commoner",
+"fixed": {
+"biz": 75,
+"int": 65
+},
+"fields": [],
+"d": "Job: Government office · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "spy",
+"n": "Spy",
+"g": "Underworld",
+"fixed": {
+"spe": 80
+},
+"fields": [],
+"d": "Job: Intelligence bureau · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "carpenter",
+"n": "Carpenter",
+"g": "Labor",
+"fixed": {
+"cra": 80,
+"hp": 70
+},
+"fields": [],
+"d": "Job: Workshop·Shipyard · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "seamstress",
+"n": "Seamstress",
+"g": "Commoner",
+"fixed": {
+"cra": 80
+},
+"fields": [],
+"d": "Job: Cloth shop·Clothing factory · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "courtlady",
+"n": "Court Lady",
+"g": "Professional",
+"fixed": {
+"cha": 80,
+"int": 65
+},
+"fields": [],
+"d": "Job: Yangban houses · Life story: Master · Official · King",
+"eras": null
+},
+{
+"id": "teacher",
+"n": "Teacher",
+"g": "Professional",
+"fixed": {
+"int": 80,
+"cha": 65
+},
+"fields": [],
+"d": "Job: Modern school·Seowon academy · Life story: Master · Official · King",
+"eras": [
+"end",
+"colonial"
+]
+},
+{
+"id": "driver",
+"n": "Engine Driver",
+"g": "Labor",
+"fixed": {
+"spe": 80,
+"cra": 65
+},
+"fields": [],
+"d": "Job: Railway station · Life story: Master · Official · King",
+"eras": [
+"colonial"
+]
+},
+{
+"id": "king",
+"n": "King",
+"g": "Royal",
+"fixed": {
+"cha": 90,
+"tac": 70
+},
+"fields": [
+"mil"
+],
+"moneyMul": 5,
+"d": "Born of royal blood. High charisma; starting money ×5. Tactics and might stay at 70 or below."
+},
+{
+"id": "queen",
+"n": "Queen",
+"g": "Royal",
+"fixed": {
+"cha": 90,
+"int": 80
+},
+"fields": [
+"cul"
+],
+"moneyMul": 5,
+"d": "Raised at court. High charisma and intellect; starting money ×5. Women only."
+}
+]
+}
