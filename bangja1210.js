@@ -58,7 +58,9 @@
   async function choose(s, paidAccount) {   // 오두막 문 앞 선택지(화면 정중앙). 결제 전엔 누를 때마다 다시, 결제한 계정의 새 게임에선 고른 즉시 고정
     const cp = H.ui.companion_pick, ch = cp.choices;
     const k = await modal('', '누구를 만나고 싶으십니까?', ch.map(x => ({ key: x.key, label: x.label })), paidAccount ? cp.hint_paid : (platform() === 'demo' ? cp.hint_demo : cp.hint));
-    if (s.companion !== k) { s.companion = k; s.nextBundle = 0; } save(s); return k;
+    if (s.companion !== k) { s.companion = k; s.nextBundle = 0; } save(s);
+    try { if (window.BangjaAgent && BangjaAgent.firstMeetName) await BangjaAgent.firstMeetName(k); } catch (e) { console.error('[bangja1210 name]', e); }   // 1213: 첫 만남 이름 짓기(bangja_agent1213.js)
+    return k;
   }
   async function ageCheck(s) {
     if (s.age) return s.age; const a = H.ui.age_check;

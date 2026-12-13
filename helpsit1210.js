@@ -25,16 +25,21 @@
     hook('rest', o => function (kind) { try { if (hasG()) { const s = S(), k = dayKey(); if (kind === 'tavern') s.tavern = 2; s.rest = (s.restAt && Date.now() - s.restAt < 600e3 ? s.rest || 0 : 0) + 1; s.restDay = k; s.restAt = Date.now(); if (s.rest >= 3) { s.longRest = 1; emit('longRest', { days: s.rest }); } emit('tavernDone', { kind: 'rest' }); } } catch (e) { } return o.apply(this, arguments); });
     hook('work', o => function (label) { try { if (hasG() && String(label || '').includes('주막')) { S().tavern = 2; emit('tavernDone', { kind: 'work' }); } if (hasG()) { S().rest = 0; } } catch (e) { } return o.apply(this, arguments); });
     hook('openBuilding', o => function (id) { try { if (hasG()) { const s = S(); if (id === 'hunt') { s.hunt = 1; emit('huntVisit'); } } } catch (e) { } return o.apply(this, arguments); });
-    hook('vsBattle', o => function (opt) { try { S().coast = !!(opt && opt.bg === 'coast'); } catch (e) { } const p = o.apply(this, arguments); try { if (p && p.then) p.then(() => { try { S().battle = 1; emit('battleEnd'); } catch (e) { } }); } catch (e) { } return p; });
+    hook('vsBattle', o => function (opt) { try { S().coast = !!(opt && opt.bg === 'coast'); } catch (e) { } const p = o.apply(this, arguments); try { if (p && p.then) p.then(() => { try { const s = S(); s.battle = 1; s.coast = false; emit('battleEnd'); } catch (e) { } }); } catch (e) { } return p; });
     hook('setMode', o => function (m) { try { if (hasG()) { const s = S(); if (m === 'map') { s.mapAt = Date.now(); s.mapDone = 0; s.map1 = (s.map1 || 0) + 1; } else s.mapAt = 0; } } catch (e) { } return o.apply(this, arguments); });
     // 완공(시장 등): 완공 알림 글에서 건물 이름 읽기
     hook('toast', o => function (m) { try { const t = String(m || ''); if (hasG() && /완공/.test(t)) { const s = S(); s.built.any = 1; if (/시장/.test(t)) s.built.market = 1; emit('built', { text: t }); } } catch (e) { } return o.apply(this, arguments); });
     // 퀘스트 완료·정책 개수·퀘스트 기한: 1초마다 상태 비교
-    setInterval(() => { try { if (!hasG()) return; const s = S(), q = G.qs1209; if (q) { const n = Object.values(q.done || {}).filter(v => v === 'ok').length; if (n > s.q) { if (s.q >= 0) { s.questNew = 1; emit('questDone', { n }); } } s.q = n; }
-      const pn = (G.policies || []).length; if (s.pol >= 0 && pn > s.pol) { s.polNew = 1; emit('policyOn', { n: pn }); } s.pol = pn;
-      if (s.mapAt && !s.mapDone && Date.now() - s.mapAt > 120e3 && typeof UI !== 'undefined' && UI.mode === 'map') { s.mapDone = 1; emit('mapIdle', { sec: 120 }); try { window.Helper1209 && Helper1209.openSub('map', true); } catch (e) { } } } catch (e) { } }, 1000);
+    setInterval(tick, 1000);
   }
+  function tick() { try { if (!hasG()) return; const s = S(), q = G.qs1209; if (q) { const n = Object.values(q.done || {}).filter(v => v === 'ok').length; if (n > s.q) { if (s.q >= 0) { s.questNew = 1; emit('questDone', { n }); } } s.q = n; }
+      const wn = dangerN(); if (s.warN != null && s.warN >= 0 && wn > s.warN) { s.danger = 1; emit('danger', { n: wn }); } s.warN = wn;
+      const pn = (G.policies || []).length; if (s.pol >= 0 && pn > s.pol) { s.polNew = 1; emit('policyOn', { n: pn }); } s.pol = pn;
+      if (s.mapAt && !s.mapDone && Date.now() - s.mapAt > 120e3 && typeof UI !== 'undefined' && UI.mode === 'map') { s.mapDone = 1; emit('mapIdle', { sec: 120 }); try { window.Helper1209 && Helper1209.openSub('map', true); } catch (e) { } } } catch (e) { } }
+  // 진행 중인 전쟁(G.wars, 플레이어 자신 빼고) + 끝나지 않은 반란(G.revolts) 수
+  function dangerN() { let n = 0; try { for (const k in (G.wars || {})) if (G.wars[k] && k !== 'player') n++; for (const r of (G.revolts || [])) if (r && !r.over) n++; } catch (e) { } return n; }
   // ---- 한 줄 고르기 ----
+  const HEARD = () => FIRST_QUEST_DONE() || !!S().hunt;   // 사냥터 그 애 떡밥(rumor_01)을 꺼낼 때: 첫 일감 끝 또는 사냥터 다녀옴
   const FIRST_QUEST_DONE = () => { try { return Object.values((G.qs1209 && G.qs1209.done) || {}).some(v => v === 'ok'); } catch (e) { return false; } };
   const rainy = () => { try { return typeof townRainy === 'function' && townRainy(); } catch (e) { return false; } };
   const questSoon = () => { try { return window.Quest1209 && Quest1209.active && Quest1209.active().some(r => r.left != null && r.left <= 30); } catch (e) { return false; } };
@@ -46,21 +51,22 @@
       if (s.built.market && !s.shown.ajeon_tip_01) add('ajeon_tip_01', 'tip', () => { s.shown.ajeon_tip_01 = 1; s.built.market = 0; });
       if (questSoon()) add('ajeon_tip_02', 'tip');
       if (s.polNew) add('ajeon_rumor_02', 'rumor', () => { s.polNew = 0; });
-      if (FIRST_QUEST_DONE() && !s.shown.ajeon_rumor_01) add('ajeon_rumor_01', 'rumor', () => { s.shown.ajeon_rumor_01 = 1; });
+      if (HEARD() && !s.shown.ajeon_rumor_01) add('ajeon_rumor_01', 'rumor', () => { s.shown.ajeon_rumor_01 = 1; });
       if (rainy()) add('ajeon_joke_01', 'joke');
       if (s.longRest) add('ajeon_joke_02', 'joke', () => { s.longRest = 0; });
     }
     if (place === 'map' || place === 'corps' || place === 'prep') {
-      if (place === 'map' && FIRST_QUEST_DONE() && !s.shown.chaeksa_rumor_01) add('chaeksa_rumor_01', 'rumor', () => { s.shown.chaeksa_rumor_01 = 1; });
+      if (place === 'map' && HEARD() && !s.shown.chaeksa_rumor_01) add('chaeksa_rumor_01', 'rumor', () => { s.shown.chaeksa_rumor_01 = 1; });
       if (place === 'corps' && s.battle && FIRST_QUEST_DONE() && !s.shown.chaeksa_rumor_02) add('chaeksa_rumor_02', 'rumor', () => { s.shown.chaeksa_rumor_02 = 1; s.battle = 0; });
-      try { if (s.coast && s.battle && !s.shown.chaeksa_tip_01 && typeof army === 'function' && (army().marine || 0) > 0) add('chaeksa_tip_01', 'tip', () => { s.shown.chaeksa_tip_01 = 1; s.coast = 0; }); } catch (e) { }
+      try { if (place === 'prep' && s.coast && !s.shown.chaeksa_tip_01 && typeof army === 'function' && (army().marine || 0) > 0) add('chaeksa_tip_01', 'tip', () => { s.shown.chaeksa_tip_01 = 1; }); } catch (e) { }
+      if (s.danger) add('chaeksa_tip_02', 'tip', () => { s.danger = 0; });   // 새 전쟁·반란이 일면 한 번
       if (s.mapDone === 1 && place === 'map') add('chaeksa_joke_01', 'joke', () => { s.mapDone = 2; });
       if (s.questNew) add('chaeksa_joke_02', 'joke', () => { s.questNew = 0; });
     }
     if (place === 'tavern') {
       if (!s.shown.jumo_tip_01) add('jumo_tip_01', 'tip', () => { s.shown.jumo_tip_01 = 1; });
       try { if (G.p.money >= RICH) add('jumo_tip_02', 'tip'); } catch (e) { }
-      if (FIRST_QUEST_DONE() && s.day.jumo !== dayKey()) add('jumo_rumor_01', 'rumor', () => { s.day.jumo = dayKey(); });
+      if (HEARD() && s.day.jumo !== dayKey()) add('jumo_rumor_01', 'rumor', () => { s.day.jumo = dayKey(); });
       if (s.tavern === 2) add('jumo_rumor_02', 'rumor', () => { s.tavern = 1; });
       if (rainy()) add('jumo_joke_01', 'joke');
       if (s.longRest) add('jumo_joke_02', 'joke', () => { s.longRest = 0; });
@@ -89,6 +95,7 @@
     } catch (e) { return []; }
   }
   H.reset = () => { lastP = null; };
+  H._t = { cands, install, dangerN, tick: () => tick() };   // 시험용
   H.signals = () => { try { return JSON.parse(JSON.stringify(S())); } catch (e) { return null; } };
   const t = setInterval(() => { if (typeof G !== 'undefined' && typeof rest === 'function') { clearInterval(t); install(); } }, 500);
 })();
