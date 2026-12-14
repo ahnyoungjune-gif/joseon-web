@@ -31,13 +31,20 @@ async def main():
         # 1) 숫자 칸: 범위 밖 → 끝값
         for k, lo, hi, a, z in (('height', 150, 230, 100, 300), ('weight', 35, 185, 10, 400)):
             await setn(k, a); v1 = await val(k); await setn(k, z); v2 = await val(k); ok(f'clamp_{k}', (v1, v2) == (lo, hi), [v1, v2])
-        # 2) ± 단추: 한 번 1 · 길게 누르면 빨라짐 · 손 떼면 멈춤
+        # 2) ± 단추: 누르는 순간 1 · 0.6초 뒤부터 0.25초마다 5 · 손 떼면 멈춤 · 끝값에서 멈춤 · 자판(Enter)으로도 1 (세 판 같은 규칙)
+        want = lambda t: 1 if t < 600 else 1 + 5 * (int((t - 600) // 250) + 1)
         for k, start in (('height', 170), ('weight', 70)):
             await setn(k, start); q = pg.locator(btn(k, 1)).first; await q.click(); await pg.wait_for_timeout(300); one = await val(k)
-            await setn(k, start); bb = await pg.locator(btn(k, 1)).first.bounding_box(); await pg.mouse.move(bb['x'] + bb['width'] / 2, bb['y'] + bb['height'] / 2); await pg.mouse.down(); seq = []
-            for _ in range(6): await pg.wait_for_timeout(500); seq.append(await val(k) - start)
-            await pg.mouse.up(); await pg.wait_for_timeout(400); e1 = await val(k); await pg.wait_for_timeout(600); e2 = await val(k)
-            ok(f'hold_{k}', one == start + 1 and (seq[5] - seq[3]) > (seq[2] - seq[0]) * 1.4 and e1 == e2, {'한 번': one - start, '0.5초마다 더해진 값': seq, '뗀 뒤': [e1, e2]})
+            await pg.locator(btn(k, 1)).first.focus(); await pg.keyboard.press('Enter'); await pg.wait_for_timeout(300); kb = await val(k)
+            # 누르고 있는 동안 값이 바뀐 때를 화면 안에서 적음(바깥 대기 시간에 흔들리지 않게)
+            await setn(k, start); bb = await pg.locator(btn(k, 1)).first.bounding_box(); await pg.mouse.move(bb['x'] + bb['width'] / 2, bb['y'] + bb['height'] / 2)
+            await pg.evaluate("""k=>{window.__h=[];let last=CC[k],t0=0;window.addEventListener('pointerdown',()=>{t0=performance.now()},{capture:true,once:true});
+              window.__hi=setInterval(()=>{if(CC[k]!==last){__h.push([Math.round(performance.now()-t0),CC[k]-last]);last=CC[k]}},4)}""", k)
+            await pg.mouse.down(); await pg.wait_for_timeout(2500); await pg.mouse.up(); await pg.wait_for_timeout(400); e1 = await val(k); await pg.wait_for_timeout(600); e2 = await val(k)
+            ev = await pg.evaluate("()=>{clearInterval(__hi);return __h}")
+            good = one == start + 1 and kb == start + 2 and e1 == e2 and ev[0][1] == 1 and ev[0][0] < 100 and all(d == 5 for _, d in ev[1:]) and 590 <= ev[1][0] <= 750 and all(240 <= y[0] - x[0] <= 340 for x, y in zip(ev[1:], ev[2:])) and len(ev) >= 7
+            ok(f'hold_{k}', good, {'한 번': one - start, '자판': kb - one, '[누른 뒤 ms, 더해진 값]': ev, '뗀 뒤': [e1, e2]})
+        await setn('weight', 178); bb = await pg.locator(btn('weight', 1)).first.bounding_box(); await pg.mouse.move(bb['x'] + bb['width'] / 2, bb['y'] + bb['height'] / 2); await pg.mouse.down(); await pg.wait_for_timeout(1800); await pg.mouse.up(); await pg.wait_for_timeout(400); ok('hold_end', await val('weight') == 185, await val('weight'))
         # 3) 끝값 캡처
         for h, w in ((150, 35), (230, 185)):
             await setn('height', h); await setn('weight', w); await pg.mouse.move(20, 600); await pg.wait_for_timeout(5000)   # 고침 확대 상자가 사라질 때까지
