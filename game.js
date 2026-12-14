@@ -474,7 +474,7 @@ function rumor(c,npc){
   if(G.ret.length===0&&Math.random()<0.4)lines.push([`나 같은 사람도 쓸모가 있을 텐데... 누가 거둬 줄 사람 없나.`,'self']);
   return pick(lines);
 }
-async function talk(c){if(!(await useDay(0)))return;sfx('crowd');const npc=makeNpc(c);const[t,kind,is]=rumor(c,npc);
+async function talk(c){if(!(await useDay(0)))return;if(window.NpcChatCount&&!NpcChatCount.tryChat())return;sfx('crowd');const npc=makeNpc(c);const[t,kind,is]=rumor(c,npc);
   await say(t,{n:`${npc.n} (${npc.job})`,seed:npc.seed,sex:npc.sex,age:npc.age});
   if(kind==='issue'){const d=ISSUES[is.type];const hints=(d.hint||[]).filter(h=>G.p.known.includes(h)||G.p.techs.includes(h));if(hints.length)await say(`(현대 지식이 번뜩인다. ${hints.map(h=>TECH[h].n).join('이나 ')}${hints.length>1?'':''} 기술이라면 해결할 수 있어! ${G.p.techs.includes(hints[0])?'나는 이미 알고 있다.':'서원에서 연구해 보자.'})`);}
   if(kind==='self'||Math.random()<0.35){if(G.met.length>=30)G.met.shift();G.met.push(npc);G.news.push(`${jo(npc.n,'과')} 안면을 텄다`);}
