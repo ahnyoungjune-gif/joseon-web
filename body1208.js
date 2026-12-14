@@ -1,13 +1,14 @@
 /* ==== body1208.js (설계3c, 12/08 밤 — 사용자 「얼굴을 고른 뒤 신체 비율 화면에서 몸을 자유롭게」 결정 §8) ====
-   캐릭터 만들기 ③ 기본 정보 단계(새 화면 없음)에 「신체」 막대: 체격·근육(−100~100) · 나이 느낌·어깨·배·가슴(0~100) + 키(cm, 남 145~177 · 여 137~168 — 기존 키 막대 범위를 이 안으로).
-   저장: G.p.body = { v:1, sex, h, build, muscle, age, shoulder, belly, chest } (설계10 tpsbody1208 · 유니티 ExtTpsPlayer 가 읽음). 안드로이드판은 2D 라 미리보기 없이 막대만.
+   캐릭터 만들기 ③ 기본 정보 단계(새 화면 없음)에 「신체」 막대: 체격·근육(−100~100) · 나이 느낌·어깨·배·가슴(0~100) + 키(cm)·몸무게(kg) 막대(범위는 아래 12/11).
+   저장: G.p.body = { v:2, sex, h, w, bmi, speedFactor, build, muscle, age, shoulder, belly, bellyUser, chest } (설계10 tpsbody1208 · 유니티 ExtTpsPlayer 가 읽음). 안드로이드판은 2D 라 미리보기 없이 막대만.
    막대 → 모양 키 값은 읽는 쪽이 bar_max.json 으로 변환(가슴은 청소년 이용가 원칙으로 여자 0.5·남 1.5 상한이 거기 들어 있음) — 여기선 막대 값만 저장.
    title1126.js s3() 가 Body1208.html(mob) 을 부르고, 이 파일이 renderCreate(키 범위)·startGame(G.p.body 저장)을 감싼다. 글은 18개 언어, 단추·막대 글에 괄호 없음.
    12/11 키몸무게(프로젝트_결정_기록 2026-12-11 · 키몸무게_계획.md 6절 오너 답):
      키 150~230cm · 몸무게 35~185kg 남녀 공통(옛 남 145~177·여 137~168 폐기), 범위 밖은 가까운 끝값.
      몸무게 막대 추가. 몸무게 ↔ 체격 막대 연동: 체격 = BMI(kg÷m²) 띠 13 / B0 / 32 로 펼침(B0 기준 몸 남 20.1·여 18.0), 32~45 는 배 막대에 덧(snapshot 에서 더함),
      띠 밖은 모양이 끝값에서 멈춤(kg·cm 숫자는 그대로). 체격 막대를 움직이면 그 BMI 의 kg 으로 몸무게가 바뀐다.
-     주사위(randomizeCC): 남 158~190cm·50~95kg, 여 150~178cm·40~80kg. 옛 세이브: 불러온 뒤 늘 끝값으로 자름(잘려 저장된 키는 되살리지 않음). */
+     주사위(randomizeCC): 남 158~190cm·50~95kg, 여 150~178cm·40~80kg. 옛 세이브: 불러온 뒤 늘 끝값으로 자름(잘려 저장된 키는 되살리지 않음).
+     이동 속도 배율 speedFactor(item 401): BMI 만 — 22 에서 1.0, 낮으면 1마다 +1%(최대 1.1), 높으면 1마다 −2%(최소 0.7). 키 무관, 공격 속도 불변. fist1211 spdOf · 유니티 JBody1208.SpeedMul 과 같은 식. */
 (function () {
   'use strict';
   if (window.Body1208) return;
@@ -20,7 +21,7 @@
     shoulder: '어깨|Shoulders|肩幅|肩宽|肩寬|Hombros|Ombros|Schultern|Épaules|Плечи|Vai|Bahu|Omuzlar|Ramiona|Spalle|Плечі|ไหล่|الأكتاف|कंधे|Shoulders|Shoulders|Shoulders|Shoulders|Shoulders|Shoulders|Shoulders',
     belly: '배|Belly|お腹|腹部|腹部|Barriga|Barriga|Bauch|Ventre|Живот|Bụng|Perut|Karın|Brzuch|Pancia|Живіт|พุง|البطن|पेट|Belly|Belly|Belly|Belly|Belly|Belly|Belly',
     chest: '가슴|Chest|胸|胸部|胸部|Pecho|Peito|Brust|Poitrine|Грудь|Ngực|Dada|Göğüs|Klatka|Petto|Груди|หน้าอก|الصدر|छाती|Chest|Chest|Chest|Chest|Chest|Chest|Chest',
-    weight: '몸무게|Weight',
+    weight: '몸무게|Weight|体重|体重|體重|Peso|Peso|Gewicht|Poids|Вес|Cân nặng|Berat|Kilo|Waga|Peso|Вага|น้ำหนัก|الوزن|वज़न|Berat|Gewicht|Vikt|Váha|Súly|Timbang|Greutate',
     height: '키|Height|身長|身高|身高|Altura|Altura|Größe|Taille|Рост|Chiều cao|Tinggi|Boy|Wzrost|Altezza|Зріст|ส่วนสูง|الطول|ऊँचाई|Height|Height|Height|Height|Height|Height|Height',
     close: '닫기|Close|閉じる|关闭|關閉|Cerrar|Fechar|Schließen|Fermer|Закрыть|Đóng|Tutup|Kapat|Zamknij|Chiudi|Закрити|ปิด|إغلاق|बंद करें|Close|Close|Close|Close|Close|Close|Close'
   };
@@ -38,6 +39,13 @@
   function weightKg() { const c = cc(); return clamp(Math.round(+(c && c.weight) || 68), WRANGE[0], WRANGE[1]); }
   /* 몸무게 ↔ 체격(BMI 띠). 모양 키 값 = 막대/100 × bar_max(체중+ 2.5 · 체중− 2.0 · 배 2.0) — 읽는 쪽이 변환 */
   const bmiOf = (cm, kg) => kg / Math.pow(cm / 100, 2);
+  /* 이동 속도 배율: BMI 만(키·성별 무관). 몸무게를 모르면(없음·0) 1 */
+  function speedOf(cm, kg) {
+    if (!(+cm > 0) || !(+kg > 0)) return 1;
+    const bmi = bmiOf(clamp(+cm, RANGE.m[0], RANGE.m[1]), clamp(+kg, WRANGE[0], WRANGE[1]));
+    const v = bmi <= 22 ? Math.min(1.1, 1 + 0.01 * (22 - bmi)) : Math.max(0.7, 1 - 0.02 * (bmi - 22));
+    return Math.round(v * 1000) / 1000;
+  }
   function shapeOf(cm, kg, sex) {
     const bmi = bmiOf(clamp(cm, RANGE.m[0], RANGE.m[1]), clamp(kg, WRANGE[0], WRANGE[1])), b0 = B0[sex === 'f' ? 'f' : 'm'];
     const build = bmi >= b0 ? 100 * Math.min(1, (bmi - b0) / (BMI_HI - b0)) : -100 * Math.min(1, (b0 - bmi) / (b0 - BMI_LO));
@@ -54,7 +62,7 @@
   function snapshot(sexOverride) {
     const c = cc(); const sex = sexOverride || (c && c.sex) || 'm';
     const sh = shapeOf(heightCm(), weightKg(), sex);
-    return { v: 2, sex: sex === 'f' ? 'f' : 'm', h: heightCm(), w: weightKg(), bmi: sh.bmi, build: sh.build, muscle: val('muscle'), age: val('age'), shoulder: val('shoulder'), belly: clamp(val('belly') + sh.bellyAdd, 0, 100), bellyUser: val('belly'), chest: val('chest') };
+    return { v: 2, sex: sex === 'f' ? 'f' : 'm', h: heightCm(), w: weightKg(), bmi: sh.bmi, speedFactor: speedOf(heightCm(), weightKg()), build: sh.build, muscle: val('muscle'), age: val('age'), shoulder: val('shoulder'), belly: clamp(val('belly') + sh.bellyAdd, 0, 100), bellyUser: val('belly'), chest: val('chest') };
   }
   const row = (k, a, b) => { const v = val(k); return `<div class="b1208-row" data-k="${k}"><label for="b1208-${k}">${esc(tr(k))}</label><input type="range" id="b1208-${k}" data-b1208="${k}" min="${a}" max="${b}" value="${v}"><output id="b1208-${k}-v">${v}</output></div>`; };
   function hrow() { const c = cc(); const r = RANGE[c && c.sex === 'f' ? 'f' : 'm']; const v = heightCm(); return `<div class="b1208-row" data-k="height"><label for="b1208-height">${esc(tr('height'))}</label><input type="range" id="b1208-height" data-b1208h="1" min="${r[0]}" max="${r[1]}" value="${v}"><output id="b1208-height-v">${v}cm</output></div>`; }
@@ -121,7 +129,7 @@
   /* 옛 세이브 끝값 보정: 범위 안이면 그대로, 밖이면 가까운 끝값(이미 잘려 저장된 키는 되살리지 않음). 몇 번 돌려도 같다. */
   function clampSave(g) {
     try { const p = g && g.p; if (!p) return false; let ch = false; const fx = (o, k, a, b) => { if (o && o[k] != null && isFinite(+o[k])) { const v = clamp(+o[k], a, b); if (v !== +o[k]) { o[k] = v; ch = true; } } };
-      fx(p, 'height', RANGE.m[0], RANGE.m[1]); fx(p, 'weight', WRANGE[0], WRANGE[1]); if (p.body && typeof p.body === 'object') { fx(p.body, 'h', RANGE.m[0], RANGE.m[1]); fx(p.body, 'w', WRANGE[0], WRANGE[1]); }
+      fx(p, 'height', RANGE.m[0], RANGE.m[1]); fx(p, 'weight', WRANGE[0], WRANGE[1]); if (p.body && typeof p.body === 'object') { fx(p.body, 'h', RANGE.m[0], RANGE.m[1]); fx(p.body, 'w', WRANGE[0], WRANGE[1]); const sf = speedOf(p.body.h || p.height, p.body.w || p.weight); if (p.body.speedFactor !== sf) { p.body.speedFactor = sf; ch = true; } }
       return ch; } catch (e) { return false; }
   }
   function wrap() {
@@ -131,5 +139,5 @@
     try { if (typeof startGame === 'function' && !startGame.__b1208) { const f = startGame; const g = function () { let snap = null; try { fitHeight(); snap = snapshot(); } catch (e) { } const r = f.apply(this, arguments); const put = () => { try { if (G && G.p && snap && !G.p.body) { G.p.body = snap; return true; } } catch (e) { } return false; }; if (!put()) { let n = 0; const iv = setInterval(() => { if (put() || ++n > 80) clearInterval(iv); }, 100); } return r; }; g.__b1208 = 1; startGame = g; } } catch (e) { }
   }
   wrap(); document.addEventListener('DOMContentLoaded', wrap); setTimeout(wrap, 600); setTimeout(wrap, 2500);
-  window.Body1208 = { html, snapshot, get: snapshot, range: RANGE, wrange: WRANGE, tx: TX, bars: BARS, shapeOf, kgOfBuild, setHW, clampSave };
+  window.Body1208 = { html, snapshot, get: snapshot, range: RANGE, wrange: WRANGE, tx: TX, bars: BARS, shapeOf, kgOfBuild, speedOf, setHW, clampSave };
 })();

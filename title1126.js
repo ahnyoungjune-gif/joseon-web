@@ -956,7 +956,8 @@ const SIL1211 = (() => {
     g.clearRect(0, 0, r[2], r[3]); g.drawImage(bg, 0, 0);
     const hh = Math.max(150, Math.min(230, Math.round(+v.h || 174))), kk = Math.max(35, Math.min(185, Math.round(+v.kg || 68)));
     const sh0 = spr.bot - spr.top + 1, th = (FEET - TOP) * F * hh / 230, dw = spr.w * (th / sh0) * wide(hh, kk, v.sex), feet = FEET * F - r[1];
-    g.drawImage(spr.c, 0, spr.top, spr.w, sh0, CX * F - r[0] - dw / 2, feet - th, dw, th);
+    const cx = Math.max(CX * F - r[0], dw / 2 + 2 * F);   // 1214 끝값(230cm·185kg 등): 넓으면 판 왼쪽 끝에서 팔이 잘리지 않게 가운데를 오른쪽으로
+    g.drawImage(spr.c, 0, spr.top, spr.w, sh0, cx - dw / 2, feet - th, dw, th);
     const ax = AX * F - r[0], ty = feet - th, hd = 7 * F; g.strokeStyle = g.fillStyle = '#3b2e22'; g.lineWidth = Math.max(1.5, 1.6 * F);
     g.beginPath(); g.moveTo(ax, ty + 2); g.lineTo(ax, feet - 2); g.moveTo(ax - hd, ty); g.lineTo(ax + hd, ty); g.moveTo(ax - hd, feet); g.lineTo(ax + hd, feet); g.stroke();
     g.beginPath(); g.moveTo(ax, ty); g.lineTo(ax - 4 * F, ty + 10 * F); g.lineTo(ax + 4 * F, ty + 10 * F); g.closePath(); g.fill();
