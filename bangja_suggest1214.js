@@ -3,6 +3,9 @@
      ① 되풀이: 마지막 10개 행동 중 8개 이상이 하루 쉬기(next_day)·창 닫기(close)
      ② 오래 쉼: 탭이 보이는데 5분 넘게 명령도 손짓(누르기·글쇠)도 없음. 한 번 권한 뒤에는 주인이 다시 움직여야 또 셈
    행동은 BangjaAgent.on(fn) 의 change 알림(앞뒤 상태 비교)으로 안다 → 말·채팅·손으로 누른 것이 모두 잡힌다.
+   자동 진행(가신 3명 이상, 오너 결정 1214b): 묻지 않고 켜지 않는다. 말로 묻고 채팅창을 열어 둠 → 「그래·응·해줘」 같은 대답이 오면 켬.
+     답 없이 다른 일을 하거나 채팅창을 닫으면 없던 일. 한 번 승낙하면 그 판에서는 다음부터 바로 켬:
+     localStorage bangjaAutoplayOk1214 = 그 판의 표(G.sgid1214). 새 놀이에는 표가 없으므로 지워지고 다시 물음.
    권하기: say 한 마디 → 2초 뒤 권한 일을 실행하거나 채팅창을 엶. 그 사이 주인이 움직이면 그만둔다.
    쉬는 때: 10분에 한 번(localStorage bangjaLastSuggest1214) · 「그만」으로 조용히 하는 동안 · 자동 진행 중.
    글은 BangjaAgent._txt 에 보태 label() 로 읽음(26개 언어). say 가 120자에서 자르므로 두 마디를 합쳐 120자 안으로. 소리 내지 않음. */
@@ -12,7 +15,9 @@
   const KEY = 'bangjaLastSuggest1214', COOL = 10 * 60e3, IDLE = 5 * 60e3, WAIT = 2000, N = 10, NEED = 8, RICH = 500;
 
   // 순서: ko en ja zh-CN zh-TW es pt de fr ru vi id tr pl it uk th ar hi ms nl sv cs hu fil ro
+  const ASK = ['나리, 한참 가만히 계시는디... 지가 좀 해볼까유?', 'You have been still a while... Shall I take over?', 'ずいぶん静かですね… 私が代わりにやりましょうか？', '您好一会儿没动了…要不我来代劳？', '您好一會兒沒動了…要不我來代勞？', 'Lleva un rato quieto... ¿Me encargo yo?', 'Está parado há um tempo... Posso cuidar disso?', 'Ihr seid schon lange still... Soll ich übernehmen?', 'Vous voilà bien immobile... Je m’en occupe ?', 'Вы давно не двигаетесь... Мне заняться делами?', 'Ngài im lặng khá lâu... Để tôi làm thay nhé?', 'Sudah lama diam... Biar saya yang urus?', 'Epeydir hareketsizsiniz... Ben halledeyim mi?', 'Dość długo tu cisza... Mam się tym zająć?', 'È fermo da un po’... Ci penso io?', 'Ви давно не рухаєтесь... Мені взятися до справ?', 'ท่านนิ่งไปนาน... ให้ข้าทำแทนไหม?', 'أنت ساكن منذ مدة... هل أتولى الأمر؟', 'आप देर से शांत हैं... क्या मैं संभाल लूँ?', 'Sudah lama diam... Biar saya uruskan?', 'U bent al een tijd stil... Zal ik het overnemen?', 'Ni har varit stilla länge... Ska jag ta över?', 'Už dlouho se nehýbete... Mám se toho ujmout?', 'Rég mozdulatlan... Átvegyem?', 'Matagal na po kayong tahimik... Ako na po ba?', 'Stați nemișcat de ceva vreme... Mă ocup eu?'];
   Object.assign(A._txt, {
+    sg_ask: ASK, sg_ask_bn: ['나리, 오래 조용하시네요. 제가 대신 좀 움직여 볼까요?'].concat(ASK.slice(1)),   // 방자 · 방년이(말투는 한국어만 다름)
     sg_rest: ['계속 쉬기만 하십니까?', 'Resting again?', 'またお休みですか？', '又在歇息吗？', '又在歇息嗎？', '¿Otra vez descansando?', 'Descansando de novo?', 'Schon wieder Rast?', 'Encore du repos ?', 'Опять отдыхаете?', 'Lại nghỉ nữa sao?', 'Istirahat lagi?', 'Yine mi dinleniyorsunuz?', 'Znowu odpoczynek?', 'Ancora riposo?', 'Знову відпочиваєте?', 'พักอีกแล้วหรือ?', 'استراحة مجددًا؟', 'फिर आराम?', 'Berehat lagi?', 'Alweer rusten?', 'Vilar ni igen?', 'Zase odpočíváte?', 'Már megint pihen?', 'Pahinga na naman?', 'Iar odihnă?'],
     sg_idle: ['심심하신 것이오?', 'Feeling bored?', '退屈ですか？', '觉得无聊吗？', '覺得無聊嗎？', '¿Se aburre?', 'Está entediado?', 'Ist Euch langweilig?', 'On s’ennuie ?', 'Скучаете?', 'Buồn chán sao?', 'Bosan?', 'Sıkıldınız mı?', 'Nudno?', 'Ci si annoia?', 'Нудьгуєте?', 'เบื่อหรือ?', 'هل تشعر بالملل؟', 'ऊब रहे हैं?', 'Bosan?', 'Verveelt u zich?', 'Har ni tråkigt?', 'Nudíte se?', 'Unatkozik?', 'Naiinip po ba?', 'Vă plictisiți?'],
     sg_trade: ['상단을 꾸려 장거리 무역을 해보시는 건 어떻겠습니까?', 'How about forming a caravan for long-distance trade?', '商団を組んで遠方と交易なさっては？', '组支商队，做做远途贸易如何？', '組支商隊，做做遠途貿易如何？', '¿Y si forma una caravana para comerciar lejos?', 'Que tal formar uma caravana e negociar longe?', 'Wie wäre es mit einer Karawane für den Fernhandel?', 'Et si l’on formait une caravane pour commercer au loin ?', 'Не собрать ли караван для дальней торговли?', 'Hay lập thương đoàn đi buôn đường xa?', 'Bagaimana kalau membentuk kafilah dagang jarak jauh?', 'Bir kervan kurup uzak ticarete ne dersiniz?', 'Może zebrać karawanę i handlować w dalekich stronach?', 'E se formassimo una carovana per commerci lontani?', 'Чи не зібрати караван для далекої торгівлі?', 'ตั้งกองคาราวานไปค้าขายแดนไกลดีไหม?', 'ما رأيك بقافلة للتجارة البعيدة؟', 'कारवाँ बनाकर दूर का व्यापार करें?', 'Apa kata bentuk kafilah untuk dagangan jauh?', 'Zullen we een karavaan vormen voor verre handel?', 'Vad sägs om en karavan för fjärrhandel?', 'Co takhle sestavit karavanu pro dálkový obchod?', 'Mi lenne, ha karavánt indítana távoli kereskedésre?', 'Bumuo kaya ng karawana para sa malayong kalakalan?', 'Ce-ar fi o caravană pentru negoț la distanță?'],
@@ -27,16 +32,40 @@
   const lsGet = k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, lsSet2 = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { } };
   const cooling = () => { const d = Date.now() - (+lsGet(KEY) || 0); return d >= 0 && d < COOL; };
 
+  // ---------------- 자동 진행 승낙 ----------------
+  const OKKEY = 'bangjaAutoplayOk1214';
+  // 통째로 긍정일 때만(「저장해줘」「좋아하지 않아」는 아님). 빈칸·문장 부호는 떼고 봄. 뒤는 다른 언어의 「예」
+  const YES = /^((그래|그러자|그렇게해|해줘|해주세요|해봐|응+|어|네|예|좋아|좋지|좋소|부탁해|부탁드려|ㅇㅇ)(요|유|줘|주세요)?|yes|yeah|yep|ok|okay|sure|please|はい|うん|お願い(します)?|好的?|可以|是的?|行|sí|si|sim|ja|oui|да|так|có|vâng|được|ya|baik|evet|tamam|tak|dobrze|certo|ใช่|ได้|ตกลง|نعم|हाँ|हां|ठीकहै|boleh|jajamen|ano|dobře|igen|oo|sige|da|bine)+$/i;
+  const isYes = t => YES.test(String(t == null ? '' : t).normalize('NFC').replace(/[\s.,!?~…。、！？،؟]+/g, ''));
+  const approved = () => { try { return !!G.sgid1214 && lsGet(OKKEY) === G.sgid1214; } catch (e) { return false; } };
+  const form = () => $('#bjchat form'), sayBox = () => $('#bjchat-say');
+  let asking = '';   // 대답을 기다리는 물음
+  const noAsk = () => { if (!asking) return; const b = sayBox(); if (b && b.textContent === asking) b.hidden = true; asking = ''; };
+  function ask() {
+    const s = A.state(), sp = s.companion === 'bangnyeon' ? 'bangnyeon' : 'bangja', t = A.label(sp === 'bangnyeon' ? 'sg_ask_bn' : 'sg_ask');
+    run('say', { text: t }); openChat(); asking = s.names[sp] + ': ' + t; keepAsk();
+  }
+  // 물음은 대답할 때까지 입력창 위에 남김(자리를 비웠다 와도 보이게). 창을 닫으면 거절
+  function keepAsk() { if (!asking) return; const f = form(), b = sayBox(); if (!f || f.hidden) return noAsk(); if (b && (b.hidden || !b.textContent)) { b.textContent = asking; b.hidden = false; } }
+  // chat 명령의 들머리에서 엿봄(입력창·음성 bangja:cmd·다른 탭이 모두 여기로 옴. on(fn) 은 상태만 알려 주고 말은 안 알려 줌).
+  // 기다리는 중 긍정이 오면 chat 이 아는 말로 바꿔 줌(→ 자동 진행 · 군사 강화 · 「알아서 하겠소」). 다른 말이면 물음을 거둠
+  const C0 = A._cmd.chat, chat0 = C0.fn;
+  C0.fn = a => {
+    if (!asking) return chat0(a); const yes = isYes(a && a.text); noAsk(); if (!yes) return chat0(a);
+    try { G.sgid1214 = G.sgid1214 || Date.now().toString(36) + Math.random().toString(36).slice(2, 8); lsSet2(OKKEY, G.sgid1214); } catch (e) { }
+    return chat0({ text: '군사 자동' });
+  };
+
   // ---------------- 행동 적기 ----------------
   let log = [], prev = null, lastTouch = Date.now(), idleDone = false, pending = 0, own = 0, lastKind = '';
   // 주인이 움직였다: 5분을 다시 세고, 곧 실행하려던 권유는 거둠
   function touch() { lastTouch = Date.now(); idleDone = false; if (pending) { clearTimeout(pending); pending = 0; } }
-  function note(k, n) { for (let i = 0; i < (n || 1); i++) log.push(k); log = log.slice(-N); if (Date.now() > own) touch(); }
+  function note(k, n) { for (let i = 0; i < (n || 1); i++) log.push(k); log = log.slice(-N); if (Date.now() > own) { touch(); noAsk(); } }
   // 앞뒤 상태로 무슨 행동이었는지: rest 쉬기 · close 창 닫기 · open 창 열기 · act 그 밖(길·일·장사·화면 바꾸기)
   function onEvent(ev) {
     const s = ev && ev.state, p = prev; if (!s) return; prev = s.date ? s : null;
-    if (!p || !s.date || s.screen !== 'game' || p.screen !== 'game' || p.who.name !== s.who.name || s.who.days < p.who.days) { log = []; return; }   // 새 놀이·불러오기
-    if (s.autoplay || p.autoplay) { log = []; lastTouch = Date.now(); return; }
+    if (!p || !s.date || s.screen !== 'game' || p.screen !== 'game' || p.who.name !== s.who.name || s.who.days < p.who.days) { log = []; if (s.date) noAsk(); return; }   // 새 놀이·불러오기
+    if (s.autoplay || p.autoplay) { log = []; lastTouch = Date.now(); noAsk(); return; }
     const days = s.who.days - p.who.days;
     if ((p.place || {}).id !== (s.place || {}).id) return note('act');
     if (days > 0) {
@@ -68,7 +97,7 @@
     const L = [], t = newTown();
     if (s.money >= RICH) L.push({ k: 'trade', go: async () => { const r = await run('chat', { text: '무역' }); if (r.did === 'status') await run('building', { id: 'market' }); } });   // chat 이 아직 「무역」을 몰라 상황만 말하면 운송부대가 있는 장터를 엶
     if (!s.retainers.length) L.push({ k: 'ret0', go: () => run('retainers') });
-    if (s.retainers.length >= 3) L.push({ k: 'army', go: () => run('autoplay', { on: true, goal: '군사 강화' }) });
+    if (s.retainers.length >= 3) L.push({ k: 'army', ask: !approved(), go: () => run('autoplay', { on: true, goal: '군사 강화' }) });
     if (t.any) L.push({ k: 'town', go: () => t.city ? openChat(goText(t.city.name)) : run('map') });   // 길 떠나기는 되물릴 수 없어 말을 채워 두고 주인이 보냄
     try { if (TECHS.some(x => !G.p.techs.includes(x.id))) L.push({ k: 'tech', go: () => run('research') }); } catch (e) { }
     L.push({ k: 'goal', go: () => openChat() });
@@ -86,6 +115,7 @@
   function suggest(w, s) {
     const all = options(s), L = all.filter(o => o.k !== lastKind), o = L[Math.floor(Math.random() * L.length)] || all[0];
     lastKind = o.k; log = []; idleDone = true; lsSet2(KEY, String(Date.now()));
+    if (o.ask) { own = Date.now() + 1000; ask(); return o.k; }   // 아직 승낙 안 함: 묻기만 하고 실행하지 않음
     run('say', { text: A.label('sg_' + w) + ' ' + A.label('sg_' + o.k) });
     pending = setTimeout(async () => {
       pending = 0;
@@ -101,7 +131,7 @@
     if (pending || cooling()) return null; const w = why(); if (!w || A.tier() < 2) return null;
     const s = A.state(); return free(s) ? suggest(w, s) : null;
   }
-  setInterval(() => { try { check(); } catch (e) { } }, 1000);
+  setInterval(() => { try { if (lsGet(OKKEY) && typeof G !== 'undefined' && G && G.p && !approved()) localStorage.removeItem(OKKEY); /* 다른 판 */ keepAsk(); check(); } catch (e) { } }, 1000);
 
-  window.BangjaSuggest = { version: 'sg1214a', check, options: () => options(A.state()).map(o => o.k), debug: () => ({ log: log.slice(), why: why(), cooling: cooling(), idleMs: Date.now() - lastTouch, lastKind }) };
+  window.BangjaSuggest = { version: 'sg1214b', check, options: () => options(A.state()).map(o => o.k), debug: () => ({ log: log.slice(), why: why(), cooling: cooling(), idleMs: Date.now() - lastTouch, lastKind, asking, approved: approved() }), isYes };
 })();
