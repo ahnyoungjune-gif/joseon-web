@@ -8,6 +8,8 @@
    - 요금: 1단계(AI 대화, 월 3,000원) = 기존 이용권 bangjaEnt1210 · 2단계(음성조작·자동플레이·대화형·흥미유발, 월 3,000원 추가) = bangjaEnt1213.t2
      2단계는 1단계 위에서만. 1단계가 끝나면 2단계도 함께 해지(번들) — bangjaEnt1213.t2 를 지우고 cancelled 기록.
      시험: ?test=bangja1 (1단계) · ?test=bangja2 (1+2단계) · 기존 ?test=bangjapaid = 1단계
+   - 자동 진행(1213b): run({cmd:'autoplay',args:{on:true,goal:'상업 발전'|'군사 강화'|'균형 발전'}}) → 2~4초마다 규칙대로 다음 명령을 run() 으로 실행(AI 호출 없음).
+     대화는 넘기고(선택지는 첫 번째) 창은 닫고 goal 순서대로. 끄기 {on:false} · 「그만」(멈춤) · 이용권 끝 · 게임 화면을 떠남.
    - 「그만」: 오너 결정(nudge stop_rule) 그대로 — 5분 안 보통 「그만」 1·2번째는 능청, 3번째에 멈춤, 세게 말하면 바로 멈춤. 기록 키는 bangja1210 과 같은 bangjaStop1210.
    - 이름: localStorage 'npcName1213' = { bangja:'…', bangnyeon:'…', 'ret:<가신 id>':'…', _asked:{bangja:1} }
      getNpcDisplayName(id) — 'bangja'|'bangnyeon'|'ret:<id>'|가신 id. 역사 인물(HIST_PEOPLE·TIME_HEROES·th_/h_ id)은 바꿀 수 없음.
@@ -22,7 +24,7 @@
   const vis = e => !!e && !e.hidden && e.offsetParent !== null;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const VERSION = '1213a';
+  const VERSION = '1213b';
 
   // ---------------- 짧은 이름표 26개 언어 ----------------
   const LANGS = ['ko', 'en', 'ja', 'zh-CN', 'zh-TW', 'es', 'pt', 'de', 'fr', 'ru', 'vi', 'id', 'tr', 'pl', 'it', 'uk', 'th', 'ar', 'hi', 'ms', 'nl', 'sv', 'cs', 'hu', 'fil', 'ro'];
@@ -40,7 +42,17 @@
     reset: ['처음 이름', 'Default', '元の名前', '原名', '原名', 'Original', 'Original', 'Original', 'Origine', 'Исходное', 'Tên gốc', 'Asli', 'Varsayılan', 'Domyślne', 'Originale', 'Початкове', 'ชื่อเดิม', 'الأصلي', 'मूल नाम', 'Asal', 'Origineel', 'Original', 'Původní', 'Eredeti', 'Orihinal', 'Original'],
     trial_over: ['이번 주 무료 1시간 끝', 'Free hour used up this week', '今週の無料1時間終了', '本周免费1小时已用完', '本週免費1小時已用完', 'Hora gratis de la semana agotada', 'Hora grátis da semana esgotada', 'Gratisstunde dieser Woche aufgebraucht', 'Heure gratuite de la semaine épuisée', 'Бесплатный час на неделе исчерпан', 'Đã hết 1 giờ miễn phí tuần này', 'Jam gratis minggu ini habis', 'Bu haftaki ücretsiz saat bitti', 'Darmowa godzina w tym tygodniu wykorzystana', 'Ora gratuita della settimana esaurita', 'Безкоштовну годину цього тижня вичерпано', 'ใช้ชั่วโมงฟรีของสัปดาห์นี้หมดแล้ว', 'انتهت الساعة المجانية لهذا الأسبوع', 'इस सप्ताह का मुफ़्त घंटा खत्म', 'Jam percuma minggu ini habis', 'Gratis uur deze week op', 'Veckans gratistimme är slut', 'Volná hodina tohoto týdne vyčerpána', 'Az e heti ingyenes óra elfogyott', 'Ubos na ang libreng oras ngayong linggo', 'Ora gratuită a săptămânii s-a terminat'],
     trial_reset: ['월요일 0시에 다시 1시간', 'Another hour on Monday 00:00 (KST)', '月曜0時にまた1時間', '周一0点再送1小时', '週一0點再送1小時', 'Otra hora el lunes 00:00 (KST)', 'Mais uma hora segunda 00:00 (KST)', 'Montag 00:00 (KST) wieder 1 Stunde', 'Une heure de plus lundi 00:00 (KST)', 'Ещё час в понедельник 00:00 (KST)', 'Thêm 1 giờ vào 0h thứ Hai (KST)', 'Satu jam lagi Senin 00:00 (KST)', 'Pazartesi 00:00 (KST) yine 1 saat', 'Kolejna godzina w poniedziałek 00:00 (KST)', 'Un’altra ora lunedì 00:00 (KST)', 'Ще година в понеділок 00:00 (KST)', 'ได้อีก 1 ชั่วโมงวันจันทร์ 00:00 (KST)', 'ساعة أخرى يوم الاثنين 00:00 (KST)', 'सोमवार 00:00 (KST) फिर 1 घंटा', 'Satu jam lagi Isnin 00:00 (KST)', 'Maandag 00:00 (KST) weer 1 uur', 'Ny timme måndag 00:00 (KST)', 'Další hodina v pondělí 00:00 (KST)', 'Hétfő 00:00-kor (KST) újabb óra', 'Isa pang oras sa Lunes 00:00 (KST)', 'Încă o oră luni 00:00 (KST)'],
-    subscribe: ['구독하기', 'Subscribe', '購読する', '订阅', '訂閱', 'Suscribirse', 'Assinar', 'Abonnieren', 'S’abonner', 'Подписаться', 'Đăng ký', 'Berlangganan', 'Abone ol', 'Subskrybuj', 'Abbonati', 'Підписатися', 'สมัครสมาชิก', 'اشترك', 'सदस्यता लें', 'Langgan', 'Abonneren', 'Prenumerera', 'Předplatit', 'Előfizetés', 'Mag-subscribe', 'Abonează-te']
+    subscribe: ['구독하기', 'Subscribe', '購読する', '订阅', '訂閱', 'Suscribirse', 'Assinar', 'Abonnieren', 'S’abonner', 'Подписаться', 'Đăng ký', 'Berlangganan', 'Abone ol', 'Subskrybuj', 'Abbonati', 'Підписатися', 'สมัครสมาชิก', 'اشترك', 'सदस्यता लें', 'Langgan', 'Abonneren', 'Prenumerera', 'Předplatit', 'Előfizetés', 'Mag-subscribe', 'Abonează-te'],
+    // 자동 진행 중 한 마디(com 상업 · mil 군사 · bal 균형)
+    ap_com1: ['돈을 모으는 중이오.', 'Gathering coin.', '銭を集めております。', '正在攒钱。', '正在攢錢。', 'Juntando dinero.', 'Juntando dinheiro.', 'Ich sammle Münzen.', 'J’amasse des sous.', 'Коплю деньги.', 'Đang gom tiền.', 'Sedang mengumpulkan uang.', 'Para biriktiriyorum.', 'Zbieram grosz.', 'Raccolgo denaro.', 'Збираю гроші.', 'กำลังเก็บเงิน', 'أجمع المال.', 'पैसे जोड़ रहे हैं।', 'Sedang mengumpul wang.', 'Ik spaar munten.', 'Jag samlar mynt.', 'Sbírám peníze.', 'Gyűjtöm a pénzt.', 'Nag-iipon ng pera.', 'Strâng bani.'],
+    ap_com2: ['장사가 잘되는 날이오!', 'A good day for trade!', '商い日和です！', '今天生意兴隆！', '今天生意興隆！', '¡Buen día para comerciar!', 'Bom dia para negociar!', 'Ein guter Tag zum Handeln!', 'Bon jour pour le commerce !', 'Хороший день для торговли!', 'Ngày buôn bán tốt!', 'Hari baik untuk berdagang!', 'Ticaret için güzel gün!', 'Dobry dzień na handel!', 'Buona giornata per gli affari!', 'Гарний день для торгівлі!', 'วันนี้ค้าขายดี!', 'يوم جيد للتجارة!', 'व्यापार का अच्छा दिन!', 'Hari baik untuk berniaga!', 'Goede dag voor handel!', 'En bra dag för handel!', 'Dobrý den pro obchod!', 'Jó nap a kereskedésre!', 'Magandang araw para magnegosyo!', 'O zi bună de negoț!'],
+    ap_com3: ['시장 형편을 살피겠소.', 'Checking the market.', '市場を見て参ります。', '去看看行情。', '去看看行情。', 'Miro el mercado.', 'Vou ver o mercado.', 'Ich sehe nach dem Markt.', 'Je regarde le marché.', 'Посмотрю рынок.', 'Để xem chợ thế nào.', 'Melihat keadaan pasar.', 'Pazara bakıyorum.', 'Sprawdzam rynek.', 'Controllo il mercato.', 'Огляну ринок.', 'ขอดูตลาดหน่อย', 'أتفقد السوق.', 'बाज़ार देखते हैं।', 'Melihat keadaan pasar.', 'Ik bekijk de markt.', 'Jag kollar marknaden.', 'Obhlížím trh.', 'Megnézem a piacot.', 'Titingnan ang palengke.', 'Verific piața.'],
+    ap_mil1: ['군사를 기르는 중이오.', 'Raising troops.', '兵を鍛えております。', '正在练兵。', '正在練兵。', 'Formando tropas.', 'Formando tropas.', 'Ich stelle Truppen auf.', 'Je forme des troupes.', 'Готовлю войско.', 'Đang rèn quân.', 'Sedang membina pasukan.', 'Asker yetiştiriyorum.', 'Szkolę wojsko.', 'Addestro le truppe.', 'Готую військо.', 'กำลังฝึกทหาร', 'أُعدّ الجنود.', 'सेना तैयार कर रहे हैं।', 'Sedang membina tentera.', 'Ik train troepen.', 'Jag tränar trupper.', 'Cvičím vojsko.', 'Sereget nevelek.', 'Nagsasanay ng hukbo.', 'Pregătesc oastea.'],
+    ap_mil2: ['창칼을 벼리시오!', 'Sharpen the blades!', '槍刀を研げ！', '磨快刀枪！', '磨快刀槍！', '¡Afilad las armas!', 'Afiem as armas!', 'Schärft die Klingen!', 'Affûtez les lames !', 'Точите клинки!', 'Mài gươm giáo đi!', 'Asah senjata!', 'Kılıçları bileyin!', 'Ostrzcie broń!', 'Affilate le lame!', 'Гостріть клинки!', 'ลับหอกดาบ!', 'اشحذوا السيوف!', 'हथियार तेज़ करो!', 'Asah senjata!', 'Slijp de wapens!', 'Vässa klingorna!', 'Nabrušte zbraně!', 'Élesítsétek a pengéket!', 'Hasain ang mga sandata!', 'Ascuțiți armele!'],
+    ap_mil3: ['가신들을 살피겠소.', 'Checking on the retainers.', '家臣の様子を見ます。', '去看看家臣。', '去看看家臣。', 'Veo a los vasallos.', 'Vou ver os vassalos.', 'Ich sehe nach den Gefolgsleuten.', 'Je vois les vassaux.', 'Проведаю вассалов.', 'Để xem các gia thần.', 'Memeriksa para pengikut.', 'Maiyete bakıyorum.', 'Doglądam wasali.', 'Controllo i vassalli.', 'Огляну васалів.', 'ขอดูข้ารับใช้', 'أتفقد الأتباع.', 'अनुचरों को देखते हैं।', 'Memeriksa para pengikut.', 'Ik kijk bij de leenmannen.', 'Jag ser till vasallerna.', 'Dohlížím na vazaly.', 'Megnézem a hűbéreseket.', 'Titingnan ang mga basalyo.', 'Văd de vasali.'],
+    ap_bal1: ['오늘도 힘차게!', 'Onward, with vigor!', '今日も元気に！', '今天也加油！', '今天也加油！', '¡Hoy también con ánimo!', 'Hoje também com força!', 'Auch heute mit Schwung!', 'Encore une journée d’entrain !', 'И сегодня бодро!', 'Hôm nay cũng hăng hái!', 'Semangat hari ini!', 'Bugün de gayretle!', 'Dziś też z werwą!', 'Anche oggi con vigore!', 'І сьогодні бадьоро!', 'วันนี้ก็สู้ ๆ!', 'بهمّة اليوم أيضًا!', 'आज भी जोश से!', 'Semangat hari ini!', 'Ook vandaag vol goede moed!', 'Friska tag i dag också!', 'I dnes s chutí!', 'Ma is lendülettel!', 'Sigla ulit ngayon!', 'Și azi cu avânt!'],
+    ap_bal2: ['차근차근 가겠소.', 'Step by step.', '一歩ずつ参ります。', '一步一步来。', '一步一步來。', 'Paso a paso.', 'Passo a passo.', 'Schritt für Schritt.', 'Pas à pas.', 'Шаг за шагом.', 'Từng bước một.', 'Selangkah demi selangkah.', 'Adım adım.', 'Krok po kroku.', 'Passo dopo passo.', 'Крок за кроком.', 'ทีละก้าว', 'خطوة بخطوة.', 'एक-एक कदम।', 'Selangkah demi selangkah.', 'Stap voor stap.', 'Steg för steg.', 'Krok za krokem.', 'Lépésről lépésre.', 'Paunti-unti.', 'Pas cu pas.'],
+    ap_bal3: ['살림을 두루 살피겠소.', 'Minding the household.', '家のことを見て回ります。', '家事都照看着。', '家事都照看著。', 'Cuido de la casa.', 'Cuido da casa.', 'Ich kümmere mich um den Haushalt.', 'Je veille sur la maison.', 'Присмотрю за хозяйством.', 'Để trông nom việc nhà.', 'Mengurus rumah tangga.', 'Haneye göz kulak oluyorum.', 'Doglądam gospodarstwa.', 'Bado alla casa.', 'Догляну господарство.', 'ขอดูแลเรือน', 'أرعى شؤون البيت.', 'घर-बार संभालते हैं।', 'Mengurus rumah tangga.', 'Ik zorg voor het huishouden.', 'Jag ser till hushållet.', 'Starám se o domácnost.', 'Gondozom a háztartást.', 'Inaasikaso ang tahanan.', 'Am grijă de gospodărie.']
   };
   const lang = () => { try { const l = (window.TJ_LANG1210 && TJ_LANG1210.cur && TJ_LANG1210.cur()) || window.LANG || 'ko'; return LANGS.includes(l) ? l : (LANGS.find(x => x === String(l).split('-')[0]) || 'en'); } catch (e) { return 'ko'; } };
   const T = k => { const row = TXT[k]; if (!row) return k; return row[LANGS.indexOf(lang())] || row[1] || row[0]; };
@@ -260,17 +272,17 @@
     fail: { bangja: '그건 지금 헐 수가 없슈.', bangnyeon: '그건 지금은 할 수 없어요.' }
   };
   const line = (k, v) => { const r = LINE[k] || LINE.fail; return String(r[sp()] || r.bangja).replace('{q}', v || ''); };
-  const speakT = t => { try { if (typeof toast === 'function') toast(getNpcDisplayName(sp()) + ': ' + t, 3200); } catch (e) { } };   // 글자만(소리 없음), 큰 대사 상자를 막지 않음
+  const speakT = (t, ms) => { try { if (typeof toast === 'function') toast(getNpcDisplayName(sp()) + ': ' + t, ms || 3200); } catch (e) { } };   // 글자만(소리 없음), 큰 대사 상자를 막지 않음
 
   // 「그만」(오너 결정: 2~3번 되풀이해야 멈춤, 세게 말하면 바로)
   const SK = 'bangjaStop1210';
-  let autoplay = false;
+  let autoplay = { on: false, goal: '' };
   function stop(text) {
     let k = 0; try { k = typeof B.stopIntent === 'function' ? B.stopIntent(text || '그만') : 1; } catch (e) { k = 1; }
     if (!k) return { ok: false, why: 'not_stop' };
     const st = jget(SK, {}) || {}, now = Date.now(); st.win = (st.win || []).filter(x => now - x < 5 * 60e3); if (k === 1) st.win.push(now);
     const quit = k === 2 || st.win.length >= 3, ND = window.NUDGE1210, pool = ND && ND.stop ? ND.stop.filter(x => x.t === (quit ? 'quit' : 'tease')) : [];
-    if (quit) { st.win = []; st.muteUntil = now + (k === 2 ? 60 : 30) * 60e3; try { if (hasG()) { G.nd1210 = G.nd1210 || {}; G.nd1210.stop = { until: st.muteUntil, strong: k === 2 }; } } catch (e) { } autoplay = false; queue.length = 0; pend.clear(); }
+    if (quit) { st.win = []; st.muteUntil = now + (k === 2 ? 60 : 30) * 60e3; try { if (hasG()) { G.nd1210 = G.nd1210 || {}; G.nd1210.stop = { until: st.muteUntil, strong: k === 2 }; } } catch (e) { } autoStop('stop'); queue.length = 0; pend.clear(); }
     ls.set(SK, JSON.stringify(st));
     const l = pool[Math.floor(Math.random() * pool.length)]; if (l) speakT(l[sp()] || l.bangja);
     return { ok: true, stopped: quit, count: quit ? 0 : st.win.length, strong: k === 2 };
@@ -279,7 +291,8 @@
   // ================= 4. 상태 읽기 =================
   function state() {
     const scr = vis($q('#game')) ? 'game' : vis($q('#create')) ? 'create' : 'title';
-    const w = $q('#win'), m = $q('#msg'), out = { v: VERSION, screen: scr, tier: tier(), companion: (B.getPick && B.getPick()) || null, names: { bangja: getNpcDisplayName('bangja'), bangnyeon: getNpcDisplayName('bangnyeon') }, stopMuted: !!(B.stopMuted && B.stopMuted()), autoplay };
+    const w = $q('#win'), m = $q('#msg'), out = { v: VERSION, screen: scr, tier: tier(), companion: (B.getPick && B.getPick()) || null, names: { bangja: getNpcDisplayName('bangja'), bangnyeon: getNpcDisplayName('bangnyeon') }, stopMuted: !!(B.stopMuted && B.stopMuted()), autoplay: autoplay.on };
+    if (autoplay.on) out.goal = autoplay.goal;
     { const tt = tload(); out.paidTier = syncEnt(); out.trial = { on: out.paidTier === 0 && tt.used < TLIMIT, usedMin: Math.floor(tt.used / 60e3), leftMin: Math.ceil(Math.max(0, TLIMIT - tt.used) / 60e3), week: tt.wk }; }
     try { out.free = !!(B.free && B.free()); } catch (e) { out.free = false; }
     out.win = w && !w.hidden ? (w.dataset.title || '') : null;
@@ -329,7 +342,7 @@
     'msg.next': { tier: 2, msgOk: true, fn: async () => { if (!msgOpen()) return { ok: false, why: 'no_msg' }; msgClick(); return { ok: true }; } },
     'msg.choose': { tier: 2, msgOk: true, fn: async a => { const bs = [...document.querySelectorAll('#msgchoices .choice:not([disabled]), .bangja-modal button')]; let b = null; if (a.k != null && /^\d+$/.test(String(a.k))) b = document.querySelector('#msgchoices .choice[data-k="' + (+a.k) + '"]'); if (!b && a.text) b = bs.find(x => x.textContent.includes(String(a.text))); if (!b) return { ok: false, why: 'no_choice' }; b.click(); return { ok: true }; } },
     rename: { tier: 2, msgOk: true, inTitle: true, fn: async a => rename(a.id || sp(), a.name) },
-    autoplay: { tier: 2, fn: async a => { autoplay = a.on !== false; return { ok: true, autoplay, note: 'auto_play 진행 규칙은 다음 단계' }; } },
+    autoplay: { tier: 2, msgOk: true, fn: async a => { if (a.on === false) autoStop('off'); else autoStart(a.goal); return { ok: true, autoplay: autoplay.on, goal: autoplay.goal }; } },   // msgOk: 대화 중·행동 중에도 끌 수 있게
     stop: { tier: 1, msgOk: true, inTitle: true, free: true, fn: async a => stop(a.text) },
     get: { tier: 1, msgOk: true, inTitle: true, free: true, fn: async a => ({ ok: true, value: getPath(a.path) }) },
     say: { tier: 1, msgOk: true, inTitle: true, free: true, fn: async a => { speakT(String(a.text || '').slice(0, 120)); return { ok: true }; } }
@@ -367,7 +380,7 @@
       if (!(o.confirm && p && p.cmd === name && now - p.at < 10e3)) { const ask = def.confirm(args); pend.set(o.id, { cmd: name, at: now }); speakT(line('confirm', ask)); return reply({ ok: false, why: 'confirm', ask: ask.replace(/,\s*$/, '') + '?' }); }
       pend.delete(o.id);
     }
-    try { const r = await def.fn(args) || { ok: true }; if (r.ok && !def.free && name !== 'stop' && name !== 'msg.next' && name !== 'msg.choose' && name !== 'close') speakT(line('done')); return reply(Object.assign(r, { state: def.free ? undefined : state() })); }
+    try { const r = await def.fn(args) || { ok: true }; if (r.ok && !def.free && name !== 'stop' && name !== 'msg.next' && name !== 'msg.choose' && name !== 'close' && !o._auto) speakT(line('done')); return reply(Object.assign(r, { state: def.free ? undefined : state() })); }
     catch (e) { console.error('[bangja_agent1213 ' + name + ']', e); speakT(line('fail')); return reply({ ok: false, why: 'error', err: String(e && e.message || e) }); }
   }
   let pumping = false;
@@ -378,13 +391,75 @@
   }
   function commands() { const t = tier(); return Object.keys(CMD).map(k => ({ cmd: k, tier: CMD[k].tier, confirm: !!CMD[k].confirm, can: CMD[k].tier <= t && !guard(k, CMD[k]) })); }
 
+  // ================= 5-1. 자동 진행(규칙 기반, AI 호출 없음) =================
+  const AUTO_GOAL = '균형 발전', AUTO_POOR = 100;   // 이보다 돈이 적으면 '돈 적음'
+  const SHOPS = ['market', 'cloth', 'pharmacy', 'workshop', 'smith'], DRILLS = ['camp', 'barracks', 'dojo'];   // 훈련소 → 병영 → 무술도장
+  const MENU_OF = { research: 'research', retainers: 'ret' };
+  let autoTimer = 0, autoStep = 0, autoAway = 0, autoSeen = {}, autoLine = 0;
+  const autoPlan = g => /상업|장사|돈|재물|commerc|trade|money/i.test(g) ? 'com' : /군사|군대|병사|훈련|militar|army/i.test(g) ? 'mil' : 'bal';
+  function autoStart(goal) { autoplay = { on: true, goal: String(goal == null ? '' : goal).trim().slice(0, 40) || AUTO_GOAL }; autoStep = 0; autoAway = 0; autoSeen = {}; autoNext(); }
+  function autoStop(why) { clearTimeout(autoTimer); autoTimer = 0; if (autoplay.on) console.log('[bangja autoplay] 멈춤', why || ''); autoplay = { on: false, goal: '' }; }
+  function autoNext() { clearTimeout(autoTimer); autoTimer = setTimeout(autoTick, 2000 + Math.random() * 2000); }
+  // 지금 할 순서의 행동. 이 고을에 맞는 건물이 없으면 건너뜀
+  function autoPick(s) {
+    const plan = autoPlan(autoplay.goal);
+    if (plan === 'bal') {   // 창만 되풀이해 열지 않게 같은 날에는 한 번씩만
+      const day = [s.date.y, s.date.m, s.date.d].join('.'), once = k => autoSeen[k] !== day && (autoSeen[k] = day);
+      if (s.money < AUTO_POOR && once('research')) return { cmd: 'research' };
+      if (!s.retainers.length && once('retainers')) return { cmd: 'retainers' };
+      return { cmd: 'next_day' };
+    }
+    const seq = plan === 'com' ? ['research', SHOPS, 'next_day'] : ['retainers', DRILLS, 'next_day'];
+    for (; ;) {
+      const x = seq[autoStep++ % seq.length]; if (typeof x === 'string') return { cmd: x };
+      const id = x.find(bldHere); if (id) return { cmd: 'building', args: { id } };
+    }
+  }
+  // 다음에 열 창이 이미 열려 있으면(주인이 열어 둠) 그 순서는 한 셈 친다
+  function autoSkipOpen(s) {
+    const plan = autoPlan(autoplay.goal); if (plan === 'bal' || !s.win) return; const i = autoStep % 3;
+    if (i === 0 && s.menu === MENU_OF[plan === 'com' ? 'research' : 'retainers']) autoStep++;
+    else if (i === 1 && (plan === 'com' ? SHOPS : DRILLS).some(id => BUILD[id] && s.win.startsWith(BUILD[id].n))) autoStep++;
+  }
+  function autoDecide(s) {
+    if (s.msg.open) { const c = $q('#msgchoices .choice:not([disabled])'); return c ? { cmd: 'msg.choose', args: { k: c.dataset.k } } : { cmd: 'msg.next' }; }
+    if (s.win != null) { autoSkipOpen(s); return { cmd: 'close' }; }
+    if (s.busy) return null;   // 행동이 끝나기를 기다림
+    return autoPick(s);
+  }
+  // 행동마다 한 마디. 창이 떠 있는 동안 알림은 밀리므로(noticeq1210) 창을 여는 행동은 닫으면서 말한다.
+  // 기다리는 게임 알림이 있으면 그쪽이 먼저. 짧게(1.6초) 띄워 다음 차례 전에 사라지게.
+  function autoSay() {
+    if (!autoplay.on || (window.NOTICEQ1210 && NOTICEQ1210.Q && NOTICEQ1210.Q.length)) return;
+    autoLine = (autoLine + 1 + Math.floor(Math.random() * 2)) % 3; speakT(T('ap_' + autoPlan(autoplay.goal) + (autoLine + 1)), 1600);
+  }
+  function autoTick() {
+    if (!autoplay.on) return;
+    try {
+      const s = state();
+      if (s.screen !== 'game' || !s.date) { if (++autoAway >= 5) return autoStop('not_in_game'); }
+      else {
+        autoAway = 0;
+        // 이름 짓기·결제 같은 방자 상자는 주인이 정할 일이라 누르지 않고 기다림
+        const act = s.modal ? null : autoDecide(s);
+        if (act) {
+          console.log('[bangja autoplay]', autoplay.goal, '→', act.cmd, act.args || '');
+          // 기다리지 않음: next_day 는 도중에 뜬 대화를 다음 차례에 넘겨야 끝난다
+          run({ cmd: act.cmd, args: act.args, _auto: true }).then(r => { if (!r.ok && /^(tier|trial_over)$/.test(r.why)) autoStop(r.why); else if (r.ok && act.cmd === 'close') autoSay(); });
+          if (act.cmd === 'next_day') autoSay();
+        }
+      }
+    } catch (e) { console.error('[bangja_agent1213 autoplay]', e); }
+    if (autoplay.on) autoNext();
+  }
+
   // ================= 6. 운반: CustomEvent · storage · WebSocket =================
   const emit = (type, detail) => { try { window.dispatchEvent(new CustomEvent(type, { detail })); } catch (e) { } };
   window.addEventListener('bangja:cmd', e => { const d = e.detail || {}; run(d).then(r => { emit('bangja:result', r); wsSend(Object.assign({ t: 'result' }, r)); }); });
   window.addEventListener('storage', e => { if (e.key !== 'bangjaCmd1213' || !e.newValue) return; let d = null; try { d = JSON.parse(e.newValue); } catch (er) { } ls.del('bangjaCmd1213'); if (d) emit('bangja:cmd', d); });
   // 구독: 날·화면·창·돈이 바뀌면 알림
   const subs = []; let snap = '';
-  setInterval(() => { try { const s = state(), k = JSON.stringify([s.screen, s.mode, s.win, s.menu, s.msg.open, s.date, s.money, s.sta]); if (k === snap) return; snap = k; const ev = { ev: 'change', state: s }; subs.forEach(f => { try { f(ev); } catch (e) { } }); emit('bangja:event', ev); wsSend(Object.assign({ t: 'event' }, ev)); } catch (e) { } }, 500);
+  setInterval(() => { try { const s = state(), k = JSON.stringify([s.screen, s.mode, s.win, s.menu, s.msg.open, s.date, s.money, s.sta, s.autoplay, s.goal]); if (k === snap) return; snap = k; const ev = { ev: 'change', state: s }; subs.forEach(f => { try { f(ev); } catch (e) { } }); emit('bangja:event', ev); wsSend(Object.assign({ t: 'event' }, ev)); } catch (e) { } }, 500);
   // 로컬 다리(2단계만): voice_command.py 가 ws 서버. 받은 명령은 CustomEvent 로 다시 쏨
   let ws = null, wsTimer = 0;
   function wsConf() { const m = q.match(/[?&]bangjaws=(\d{2,5})/), k = q.match(/[?&]bk=([\w-]{6,64})/); if (m) return { port: +m[1], k: k ? k[1] : '' }; const c = jget('bangjaWs1213', null); return c && c.port ? c : null; }
