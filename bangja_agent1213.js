@@ -10,6 +10,8 @@
      시험: ?test=bangja1 (1단계) · ?test=bangja2 (1+2단계) · 기존 ?test=bangjapaid = 1단계
    - 자동 진행(1213b): run({cmd:'autoplay',args:{on:true,goal:'상업 발전'|'군사 강화'|'균형 발전'}}) → 2~4초마다 규칙대로 다음 명령을 run() 으로 실행(AI 호출 없음).
      대화는 넘기고(선택지는 첫 번째) 창은 닫고 goal 순서대로. 끄기 {on:false} · 「그만」(멈춤) · 이용권 끝 · 게임 화면을 떠남.
+   - 대화(1213c): run({cmd:'chat',args:{text:'한양으로 가줘'}}) → 낱말 규칙으로 명령을 골라 실행하고 한 마디(AI 호출 없음). 모르는 말은 현재 상황 한 줄. 입력창은 bangja_chat1214.js.
+     결과: {ok, did:실행한 명령 또는 'status'|'advice', say:방자가 한 말}. 자동 진행 중의 「그만」은 바로 끔.
    - 「그만」: 오너 결정(nudge stop_rule) 그대로 — 5분 안 보통 「그만」 1·2번째는 능청, 3번째에 멈춤, 세게 말하면 바로 멈춤. 기록 키는 bangja1210 과 같은 bangjaStop1210.
    - 이름: localStorage 'npcName1213' = { bangja:'…', bangnyeon:'…', 'ret:<가신 id>':'…', _asked:{bangja:1} }
      getNpcDisplayName(id) — 'bangja'|'bangnyeon'|'ret:<id>'|가신 id. 역사 인물(HIST_PEOPLE·TIME_HEROES·th_/h_ id)은 바꿀 수 없음.
@@ -24,7 +26,7 @@
   const vis = e => !!e && !e.hidden && e.offsetParent !== null;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const sleep = ms => new Promise(r => setTimeout(r, ms));
-  const VERSION = '1213b';
+  const VERSION = '1213c';
 
   // ---------------- 짧은 이름표 26개 언어 ----------------
   const LANGS = ['ko', 'en', 'ja', 'zh-CN', 'zh-TW', 'es', 'pt', 'de', 'fr', 'ru', 'vi', 'id', 'tr', 'pl', 'it', 'uk', 'th', 'ar', 'hi', 'ms', 'nl', 'sv', 'cs', 'hu', 'fil', 'ro'];
@@ -52,7 +54,25 @@
     ap_mil3: ['가신들을 살피겠소.', 'Checking on the retainers.', '家臣の様子を見ます。', '去看看家臣。', '去看看家臣。', 'Veo a los vasallos.', 'Vou ver os vassalos.', 'Ich sehe nach den Gefolgsleuten.', 'Je vois les vassaux.', 'Проведаю вассалов.', 'Để xem các gia thần.', 'Memeriksa para pengikut.', 'Maiyete bakıyorum.', 'Doglądam wasali.', 'Controllo i vassalli.', 'Огляну васалів.', 'ขอดูข้ารับใช้', 'أتفقد الأتباع.', 'अनुचरों को देखते हैं।', 'Memeriksa para pengikut.', 'Ik kijk bij de leenmannen.', 'Jag ser till vasallerna.', 'Dohlížím na vazaly.', 'Megnézem a hűbéreseket.', 'Titingnan ang mga basalyo.', 'Văd de vasali.'],
     ap_bal1: ['오늘도 힘차게!', 'Onward, with vigor!', '今日も元気に！', '今天也加油！', '今天也加油！', '¡Hoy también con ánimo!', 'Hoje também com força!', 'Auch heute mit Schwung!', 'Encore une journée d’entrain !', 'И сегодня бодро!', 'Hôm nay cũng hăng hái!', 'Semangat hari ini!', 'Bugün de gayretle!', 'Dziś też z werwą!', 'Anche oggi con vigore!', 'І сьогодні бадьоро!', 'วันนี้ก็สู้ ๆ!', 'بهمّة اليوم أيضًا!', 'आज भी जोश से!', 'Semangat hari ini!', 'Ook vandaag vol goede moed!', 'Friska tag i dag också!', 'I dnes s chutí!', 'Ma is lendülettel!', 'Sigla ulit ngayon!', 'Și azi cu avânt!'],
     ap_bal2: ['차근차근 가겠소.', 'Step by step.', '一歩ずつ参ります。', '一步一步来。', '一步一步來。', 'Paso a paso.', 'Passo a passo.', 'Schritt für Schritt.', 'Pas à pas.', 'Шаг за шагом.', 'Từng bước một.', 'Selangkah demi selangkah.', 'Adım adım.', 'Krok po kroku.', 'Passo dopo passo.', 'Крок за кроком.', 'ทีละก้าว', 'خطوة بخطوة.', 'एक-एक कदम।', 'Selangkah demi selangkah.', 'Stap voor stap.', 'Steg för steg.', 'Krok za krokem.', 'Lépésről lépésre.', 'Paunti-unti.', 'Pas cu pas.'],
-    ap_bal3: ['살림을 두루 살피겠소.', 'Minding the household.', '家のことを見て回ります。', '家事都照看着。', '家事都照看著。', 'Cuido de la casa.', 'Cuido da casa.', 'Ich kümmere mich um den Haushalt.', 'Je veille sur la maison.', 'Присмотрю за хозяйством.', 'Để trông nom việc nhà.', 'Mengurus rumah tangga.', 'Haneye göz kulak oluyorum.', 'Doglądam gospodarstwa.', 'Bado alla casa.', 'Догляну господарство.', 'ขอดูแลเรือน', 'أرعى شؤون البيت.', 'घर-बार संभालते हैं।', 'Mengurus rumah tangga.', 'Ik zorg voor het huishouden.', 'Jag ser till hushållet.', 'Starám se o domácnost.', 'Gondozom a háztartást.', 'Inaasikaso ang tahanan.', 'Am grijă de gospodărie.']
+    ap_bal3: ['살림을 두루 살피겠소.', 'Minding the household.', '家のことを見て回ります。', '家事都照看着。', '家事都照看著。', 'Cuido de la casa.', 'Cuido da casa.', 'Ich kümmere mich um den Haushalt.', 'Je veille sur la maison.', 'Присмотрю за хозяйством.', 'Để trông nom việc nhà.', 'Mengurus rumah tangga.', 'Haneye göz kulak oluyorum.', 'Doglądam gospodarstwa.', 'Bado alla casa.', 'Догляну господарство.', 'ขอดูแลเรือน', 'أرعى شؤون البيت.', 'घर-बार संभालते हैं।', 'Mengurus rumah tangga.', 'Ik zorg voor het huishouden.', 'Jag ser till hushållet.', 'Starám se o domácnost.', 'Gondozom a háztartást.', 'Inaasikaso ang tahanan.', 'Am grijă de gospodărie.'],
+    // 대화(chat) 대답 · 입력창 이름표. {c} 고을 {m} 돈 {d} 날 {n} 저장 칸
+    c_go: ['{c} 가겠소.', 'Off to {c}.', '{c}へ参ります。', '这就去{c}。', '這就去{c}。', 'Vamos a {c}.', 'Vamos a {c}.', 'Auf nach {c}.', 'En route pour {c}.', 'Едем: {c}.', 'Đi {c} thôi.', 'Berangkat ke {c}.', '{c} yolundayız.', 'Ruszamy: {c}.', 'Si va a {c}.', 'Їдемо: {c}.', 'ไป{c}กัน', 'إلى {c}.', '{c} चलते हैं।', 'Bertolak ke {c}.', 'Op naar {c}.', 'Vi far till {c}.', 'Vyrážíme: {c}.', 'Irány {c}.', 'Tayo na sa {c}.', 'Pornim spre {c}.'],
+    c_here: ['이미 {c}에 있소.', 'Already in {c}.', 'もう{c}におります。', '已经在{c}了。', '已經在{c}了。', 'Ya estamos en {c}.', 'Já estamos em {c}.', 'Wir sind schon in {c}.', 'Nous sommes déjà à {c}.', 'Мы уже здесь: {c}.', 'Đang ở {c} rồi.', 'Sudah di {c}.', 'Zaten buradayız: {c}.', 'Już tu jesteśmy: {c}.', 'Siamo già a {c}.', 'Ми вже тут: {c}.', 'อยู่ที่{c}แล้ว', 'نحن في {c} بالفعل.', 'पहले से {c} में हैं।', 'Sudah di {c}.', 'We zijn al in {c}.', 'Vi är redan i {c}.', 'Už jsme zde: {c}.', 'Már itt vagyunk: {c}.', 'Nasa {c} na tayo.', 'Suntem deja în {c}.'],
+    c_where: ['어느 고을이오?', 'Which town?', 'どの町へ？', '去哪座城？', '去哪座城？', '¿A qué ciudad?', 'Para qual cidade?', 'Welche Stadt?', 'Quelle ville ?', 'В какой город?', 'Đến thành nào?', 'Ke kota mana?', 'Hangi şehir?', 'Do którego miasta?', 'Quale città?', 'До якого міста?', 'ไปเมืองไหน?', 'أي مدينة؟', 'किस नगर?', 'Ke kota mana?', 'Welke stad?', 'Vilken stad?', 'Do kterého města?', 'Melyik városba?', 'Saang bayan?', 'În ce oraș?'],
+    c_on: ['알아서 하겠소.', 'Leave it to me.', 'お任せください。', '交给我吧。', '交給我吧。', 'Déjamelo a mí.', 'Deixe comigo.', 'Überlass es mir.', 'Je m’en charge.', 'Положитесь на меня.', 'Cứ để tôi lo.', 'Serahkan padaku.', 'Bana bırakın.', 'Zostaw to mnie.', 'Ci penso io.', 'Покладіться на мене.', 'ไว้ใจได้เลย', 'اترك الأمر لي.', 'मुझ पर छोड़िए।', 'Serahkan kepada saya.', 'Laat het aan mij over.', 'Överlåt det åt mig.', 'Nechte to na mně.', 'Bízza rám.', 'Ako na ang bahala.', 'Lăsați pe mine.'],
+    c_off: ['멈추었소.', 'Stopped.', '止めました。', '停下了。', '停下了。', 'Detenido.', 'Parado.', 'Angehalten.', 'Arrêté.', 'Остановлено.', 'Đã dừng.', 'Berhenti.', 'Durdum.', 'Zatrzymano.', 'Fermo.', 'Зупинено.', 'หยุดแล้ว', 'توقفت.', 'रुक गया।', 'Berhenti.', 'Gestopt.', 'Stoppat.', 'Zastaveno.', 'Megálltam.', 'Huminto na.', 'M-am oprit.'],
+    c_saved: ['{n}번 칸에 저장했소.', 'Saved to slot {n}.', '{n}番に保存しました。', '已存到第{n}格。', '已存到第{n}格。', 'Guardado en la ranura {n}.', 'Salvo no espaço {n}.', 'In Platz {n} gespeichert.', 'Sauvegardé, case {n}.', 'Сохранено в ячейку {n}.', 'Đã lưu vào ô {n}.', 'Tersimpan di slot {n}.', '{n}. yuvaya kaydedildi.', 'Zapisano w miejscu {n}.', 'Salvato nello slot {n}.', 'Збережено в комірку {n}.', 'บันทึกช่อง {n} แล้ว', 'حُفظ في الخانة {n}.', 'खाना {n} में सहेजा।', 'Disimpan di slot {n}.', 'Opgeslagen in vak {n}.', 'Sparat på plats {n}.', 'Uloženo na pozici {n}.', 'Mentve: {n}. hely.', 'Na-save sa slot {n}.', 'Salvat în locul {n}.'],
+    c_over: ['{n}번 칸에 덮어쓸까요? (응/아니)', 'Overwrite slot {n}? (yes/no)', '{n}番に上書き？ (yes/no)', '覆盖第{n}格？ (yes/no)', '覆蓋第{n}格？ (yes/no)', '¿Sobrescribir la ranura {n}? (yes/no)', 'Substituir o espaço {n}? (yes/no)', 'Platz {n} überschreiben? (yes/no)', 'Écraser la case {n} ? (yes/no)', 'Перезаписать ячейку {n}? (yes/no)', 'Ghi đè ô {n}? (yes/no)', 'Timpa slot {n}? (yes/no)', '{n}. yuvanın üzerine yazılsın mı? (yes/no)', 'Nadpisać miejsce {n}? (yes/no)', 'Sovrascrivere lo slot {n}? (yes/no)', 'Перезаписати комірку {n}? (yes/no)', 'เขียนทับช่อง {n}? (yes/no)', 'استبدال الخانة {n}؟ (yes/no)', 'खाना {n} पर लिखें? (yes/no)', 'Tulis ganti slot {n}? (yes/no)', 'Vak {n} overschrijven? (yes/no)', 'Skriva över plats {n}? (yes/no)', 'Přepsat pozici {n}? (yes/no)', 'Felülírjam: {n}. hely? (yes/no)', 'Patungan ang slot {n}? (yes/no)', 'Suprascriu locul {n}? (yes/no)'],
+    c_open: ['여기 있소.', 'Here it is.', 'こちらです。', '在这里。', '在這裡。', 'Aquí está.', 'Aqui está.', 'Hier, bitte.', 'Voici.', 'Вот, прошу.', 'Đây ạ.', 'Ini dia.', 'Buyurun.', 'Proszę.', 'Ecco.', 'Ось, прошу.', 'นี่ขอรับ', 'تفضل.', 'यह लीजिए।', 'Ini dia.', 'Alstublieft.', 'Här är det.', 'Tady to je.', 'Tessék.', 'Heto po.', 'Poftim.'],
+    c_day: ['하루가 지났소.', 'A day has passed.', '一日が過ぎました。', '过了一天。', '過了一天。', 'Ha pasado un día.', 'Passou um dia.', 'Ein Tag ist vergangen.', 'Un jour a passé.', 'Прошёл день.', 'Một ngày đã qua.', 'Sehari telah berlalu.', 'Bir gün geçti.', 'Minął dzień.', 'È passato un giorno.', 'Минув день.', 'ผ่านไปหนึ่งวัน', 'مرّ يوم.', 'एक दिन बीता।', 'Sehari telah berlalu.', 'Er is een dag voorbij.', 'En dag har gått.', 'Uplynul den.', 'Eltelt egy nap.', 'Lumipas ang isang araw.', 'A trecut o zi.'],
+    c_no: ['지금은 못 하오.', 'Not possible now.', '今はできません。', '现在不行。', '現在不行。', 'Ahora no se puede.', 'Agora não dá.', 'Geht gerade nicht.', 'Impossible pour l’instant.', 'Сейчас нельзя.', 'Lúc này chưa được.', 'Belum bisa sekarang.', 'Şimdi olmaz.', 'Teraz się nie da.', 'Ora non si può.', 'Зараз не можна.', 'ตอนนี้ยังไม่ได้', 'غير ممكن الآن.', 'अभी नहीं हो सकता।', 'Tidak boleh sekarang.', 'Nu niet mogelijk.', 'Går inte nu.', 'Teď to nejde.', 'Most nem lehet.', 'Hindi pwede ngayon.', 'Acum nu se poate.'],
+    c_stat: ['{c} · 현재 돈 {m}냥 · {d}일차', '{c} · {m} nyang · Day {d}', '{c} · 所持金 {m}両 · {d}日目', '{c} · 钱 {m}两 · 第{d}天', '{c} · 錢 {m}兩 · 第{d}天', '{c} · {m} nyang · Día {d}', '{c} · {m} nyang · Dia {d}', '{c} · {m} Nyang · Tag {d}', '{c} · {m} nyang · Jour {d}', '{c} · {m} нян · День {d}', '{c} · {m} nyang · Ngày {d}', '{c} · {m} nyang · Hari {d}', '{c} · {m} nyang · {d}. gün', '{c} · {m} nyang · Dzień {d}', '{c} · {m} nyang · Giorno {d}', '{c} · {m} нян · День {d}', '{c} · {m} นยาง · วันที่ {d}', '{c} · {m} نيانغ · اليوم {d}', '{c} · {m} न्यांग · दिन {d}', '{c} · {m} nyang · Hari {d}', '{c} · {m} nyang · Dag {d}', '{c} · {m} nyang · Dag {d}', '{c} · {m} nyang · Den {d}', '{c} · {m} nyang · {d}. nap', '{c} · {m} nyang · Araw {d}', '{c} · {m} nyang · Ziua {d}'],
+    c_poor: ['돈이 적으니 장사부터 하시오.', 'Coin is short. Trade first.', '銭が少ない。まず商いを。', '钱不多，先做买卖吧。', '錢不多，先做買賣吧。', 'Poco dinero: primero, comerciar.', 'Pouco dinheiro: primeiro, negociar.', 'Wenig Geld: erst handeln.', 'Peu d’argent : d’abord le commerce.', 'Денег мало: сначала торговля.', 'Ít tiền, hãy buôn bán trước.', 'Uang sedikit, berdaganglah dulu.', 'Para az, önce ticaret.', 'Mało pieniędzy: najpierw handel.', 'Pochi soldi: prima il commercio.', 'Грошей мало: спершу торгівля.', 'เงินน้อย ค้าขายก่อนเถิด', 'المال قليل، ابدأ بالتجارة.', 'पैसे कम हैं, पहले व्यापार करें।', 'Wang sedikit, berniaga dahulu.', 'Weinig geld: eerst handelen.', 'Ont om mynt: handla först.', 'Málo peněz: nejdřív obchod.', 'Kevés a pénz: előbb kereskedés.', 'Kaunti ang pera, magnegosyo muna.', 'Bani puțini: întâi negoțul.'],
+    c_tired: ['기력이 낮소. 하루 쉬시오.', 'Low stamina. Rest a day.', '体力が低い。一日休みを。', '体力不足，歇一天吧。', '體力不足，歇一天吧。', 'Poca energía: descansa un día.', 'Pouca energia: descanse um dia.', 'Wenig Kraft: einen Tag ruhen.', 'Peu d’énergie : un jour de repos.', 'Мало сил: отдохните день.', 'Sức yếu, nghỉ một ngày đi.', 'Tenaga rendah, istirahat sehari.', 'Güç az, bir gün dinlenin.', 'Mało sił: odpocznij dzień.', 'Poca energia: riposa un giorno.', 'Мало сил: відпочиньте день.', 'แรงน้อย พักสักวันเถิด', 'الطاقة منخفضة، استرح يومًا.', 'ताकत कम है, एक दिन आराम करें।', 'Tenaga rendah, rehat sehari.', 'Weinig kracht: rust een dag.', 'Lite ork: vila en dag.', 'Málo sil: den odpočiňte.', 'Kevés az erő: pihenjen egy napot.', 'Mababa ang lakas, magpahinga muna.', 'Puțină vlagă: odihnă o zi.'],
+    c_ret0: ['가신이 없소. 사람부터 구하시오.', 'No retainers. Find people first.', '家臣がいません。まず人を。', '没有家臣，先招人吧。', '沒有家臣，先招人吧。', 'Sin vasallos: busca gente.', 'Sem vassalos: procure gente.', 'Keine Gefolgsleute: erst Leute suchen.', 'Aucun vassal : cherchez des gens.', 'Нет вассалов: найдите людей.', 'Chưa có gia thần, hãy tìm người.', 'Belum ada pengikut, cari orang dulu.', 'Maiyet yok, önce adam bulun.', 'Brak wasali: najpierw znajdź ludzi.', 'Nessun vassallo: cerca gente.', 'Немає васалів: знайдіть людей.', 'ยังไม่มีข้ารับใช้ หาคนก่อนเถิด', 'لا أتباع. ابحث عن رجال أولًا.', 'अनुचर नहीं हैं, पहले लोग खोजें।', 'Tiada pengikut, cari orang dahulu.', 'Geen leenmannen: zoek eerst mensen.', 'Inga vasaller: sök folk först.', 'Žádní vazalové: nejdřív najděte lidi.', 'Nincs hűbéres: előbb embert keressen.', 'Walang basalyo, maghanap muna ng tao.', 'Fără vasali: găsiți întâi oameni.'],
+    c_tech: ['연구할 때요.', 'Time for research.', '研究の時です。', '该研究了。', '該研究了。', 'Hora de investigar.', 'Hora de pesquisar.', 'Zeit zu forschen.', 'C’est l’heure de la recherche.', 'Пора исследовать.', 'Đến lúc nghiên cứu.', 'Saatnya meneliti.', 'Araştırma zamanı.', 'Czas na badania.', 'È ora di ricerca.', 'Час досліджувати.', 'ถึงเวลาวิจัย', 'حان وقت البحث.', 'शोध का समय है।', 'Masa untuk menyelidik.', 'Tijd voor onderzoek.', 'Dags att forska.', 'Čas na výzkum.', 'Ideje kutatni.', 'Oras nang magsaliksik.', 'E vremea cercetării.'],
+    chat: ['말 걸기', 'Talk', '話す', '说话', '說話', 'Hablar', 'Falar', 'Reden', 'Parler', 'Говорить', 'Nói chuyện', 'Bicara', 'Konuş', 'Rozmowa', 'Parla', 'Говорити', 'พูดคุย', 'تحدّث', 'बात करें', 'Bercakap', 'Praten', 'Prata', 'Mluvit', 'Beszéd', 'Kausapin', 'Vorbește'],
+    chat_ph: ['예: 한양으로 가줘', 'Type here', 'ここに入力', '在此输入', '在此輸入', 'Escribe aquí', 'Escreva aqui', 'Hier tippen', 'Écrivez ici', 'Пишите здесь', 'Nhập ở đây', 'Ketik di sini', 'Buraya yazın', 'Pisz tutaj', 'Scrivi qui', 'Пишіть тут', 'พิมพ์ที่นี่', 'اكتب هنا', 'यहाँ लिखें', 'Taip di sini', 'Typ hier', 'Skriv här', 'Pište sem', 'Írjon ide', 'Mag-type dito', 'Scrie aici']
   };
   const lang = () => { try { const l = (window.TJ_LANG1210 && TJ_LANG1210.cur && TJ_LANG1210.cur()) || window.LANG || 'ko'; return LANGS.includes(l) ? l : (LANGS.find(x => x === String(l).split('-')[0]) || 'en'); } catch (e) { return 'ko'; } };
   const T = k => { const row = TXT[k]; if (!row) return k; return row[LANGS.indexOf(lang())] || row[1] || row[0]; };
@@ -272,7 +292,8 @@
     fail: { bangja: '그건 지금 헐 수가 없슈.', bangnyeon: '그건 지금은 할 수 없어요.' }
   };
   const line = (k, v) => { const r = LINE[k] || LINE.fail; return String(r[sp()] || r.bangja).replace('{q}', v || ''); };
-  const speakT = (t, ms) => { try { if (typeof toast === 'function') toast(getNpcDisplayName(sp()) + ': ' + t, ms || 3200); } catch (e) { } };   // 글자만(소리 없음), 큰 대사 상자를 막지 않음
+  let lastSaid = '';   // 방금 한 말(chat 이 결과로 돌려줌)
+  const speakT = (t, ms) => { lastSaid = String(t); emit('bangja:say', { text: lastSaid }); try { if (typeof toast === 'function') toast(getNpcDisplayName(sp()) + ': ' + t, ms || 3200); } catch (e) { } };   // 글자만(소리 없음), 큰 대사 상자를 막지 않음
 
   // 「그만」(오너 결정: 2~3번 되풀이해야 멈춤, 세게 말하면 바로)
   const SK = 'bangjaStop1210';
@@ -343,6 +364,7 @@
     'msg.choose': { tier: 2, msgOk: true, fn: async a => { const bs = [...document.querySelectorAll('#msgchoices .choice:not([disabled]), .bangja-modal button')]; let b = null; if (a.k != null && /^\d+$/.test(String(a.k))) b = document.querySelector('#msgchoices .choice[data-k="' + (+a.k) + '"]'); if (!b && a.text) b = bs.find(x => x.textContent.includes(String(a.text))); if (!b) return { ok: false, why: 'no_choice' }; b.click(); return { ok: true }; } },
     rename: { tier: 2, msgOk: true, inTitle: true, fn: async a => rename(a.id || sp(), a.name) },
     autoplay: { tier: 2, msgOk: true, fn: async a => { if (a.on === false) autoStop('off'); else autoStart(a.goal); return { ok: true, autoplay: autoplay.on, goal: autoplay.goal }; } },   // msgOk: 대화 중·행동 중에도 끌 수 있게
+    chat: { tier: 2, msgOk: true, fn: async a => chat(a.text) },   // msgOk: 대화·행동 중에도 「그만」「다음」이 통하게(고른 명령은 저마다 다시 확인함)
     stop: { tier: 1, msgOk: true, inTitle: true, free: true, fn: async a => stop(a.text) },
     get: { tier: 1, msgOk: true, inTitle: true, free: true, fn: async a => ({ ok: true, value: getPath(a.path) }) },
     say: { tier: 1, msgOk: true, inTitle: true, free: true, fn: async a => { speakT(String(a.text || '').slice(0, 120)); return { ok: true }; } }
@@ -366,7 +388,7 @@
     const reply = r => Object.assign({ cmd: name }, r, { id: o.id });
     if (!def) { speakT(line('unknown')); return reply({ ok: false, why: 'unknown_cmd' }); }
     const now = Date.now(); stamps = stamps.filter(t => now - t < 1000);
-    if (!def.free) { if (stamps.length >= 5) return reply({ ok: false, why: 'rate' }); const key = name + JSON.stringify(args); if (key === lastKey && now - lastAt < 300 && !o.confirm) return reply({ ok: false, why: 'dup' }); lastKey = key; lastAt = now; stamps.push(now); }
+    if (!def.free && !o._chat) { if (stamps.length >= 5) return reply({ ok: false, why: 'rate' }); const key = name + JSON.stringify(args); if (key === lastKey && now - lastAt < 300 && !o.confirm) return reply({ ok: false, why: 'dup' }); lastKey = key; lastAt = now; stamps.push(now); }
     let why = guard(name, def);
     if (why === 'tier') { if (syncEnt() === 0 && trialLeft() <= 0) { trialOverBox(); return reply({ ok: false, why: 'trial_over', need: def.tier, tier: 0 }); } speakT(line('tier')); return reply({ ok: false, why, need: def.tier, tier: tier() }); }
     if (!def.free) markUse();
@@ -380,7 +402,7 @@
       if (!(o.confirm && p && p.cmd === name && now - p.at < 10e3)) { const ask = def.confirm(args); pend.set(o.id, { cmd: name, at: now }); speakT(line('confirm', ask)); return reply({ ok: false, why: 'confirm', ask: ask.replace(/,\s*$/, '') + '?' }); }
       pend.delete(o.id);
     }
-    try { const r = await def.fn(args) || { ok: true }; if (r.ok && !def.free && name !== 'stop' && name !== 'msg.next' && name !== 'msg.choose' && name !== 'close' && !o._auto) speakT(line('done')); return reply(Object.assign(r, { state: def.free ? undefined : state() })); }
+    try { const r = await def.fn(args) || { ok: true }; if (r.ok && !def.free && name !== 'stop' && name !== 'msg.next' && name !== 'msg.choose' && name !== 'close' && name !== 'chat' && !o._auto) speakT(line('done')); return reply(Object.assign(r, { state: def.free ? undefined : state() })); }
     catch (e) { console.error('[bangja_agent1213 ' + name + ']', e); speakT(line('fail')); return reply({ ok: false, why: 'error', err: String(e && e.message || e) }); }
   }
   let pumping = false;
@@ -453,6 +475,71 @@
     if (autoplay.on) autoNext();
   }
 
+  // ================= 5-2. 대화(낱말 규칙, AI 호출 없음) =================
+  const CITY_GO = /^(?:으로|로|에|까지)?(?:좀|얼른|빨리|당장)?(?:가(?:$|[자줘주고세라볼요]|겠|는|야)|갑시다|갈|이동|여행|떠나|출발|데려)/;
+  const GO_WORD = /가\s*(줘|주[세시]|자|라|고\s*싶|볼까)|갑시다|여행|이동|떠나|travel|go to/i;
+  const YES = /^(응|어|예|네|그래|좋아|해|맞아|오케이|ok|yes|ㅇㅇ)/i;
+  let chatAsk = null;   // 되물은 명령(덮어쓰기). 다음 말이 「응」이면 실행
+  // 말 속의 고을: 긴 이름 먼저. 「하기」「영원」 같은 보통 낱말과 겹치는 고을이 있어 뒤에 가자는 말이 붙거나 고을 이름만 말했을 때만
+  function chatCity(t) {
+    const n = t.replace(/[\s.!?~]+/g, ''), L = Object.values(G.cities).filter(c => c.name).sort((a, b) => b.name.length - a.name.length);
+    for (const c of L) { const k = String(c.name).replace(/\s+/g, ''); for (let i = n.indexOf(k); i >= 0; i = n.indexOf(k, i + 1)) { const aft = n.slice(i + k.length); if (CITY_GO.test(aft) || (i === 0 && /^(으로|로|까지)?$/.test(aft))) return c; } }
+    return null;
+  }
+  const fill = (k, v) => T(k).replace(/\{(\w)\}/g, (m, x) => (v && v[x] != null ? v[x] : m));
+  function chatStat() { const s = state(); return fill('c_stat', { c: s.place ? s.place.name : '-', m: Number(s.money || 0).toLocaleString(), d: ((s.who && s.who.days) || 0) + 1 }); }
+  async function chat(text) {
+    const t = String(text == null ? '' : text).trim().slice(0, 200); if (!t) return { ok: false, why: 'empty' };
+    lastSaid = '';
+    const tell = (did, s, r) => { speakT(s); return Object.assign({ ok: true }, r, { did, say: s }); };
+    // 고른 명령을 실행하고 한 마디. 막힌 까닭을 run() 이 이미 말했으면 되풀이하지 않음
+    const act = async (cmd, args, s) => {
+      const r = await run({ cmd, args: args || {}, yes: true, _auto: true, _chat: true });
+      if (r.ok) return s ? tell(cmd, s) : { ok: true, did: cmd, say: lastSaid };
+      if (!/^(tier|trial_over|msg_open|busy|error)$/.test(r.why)) return tell(cmd, T('c_no'), { ok: false, why: r.why });
+      return { ok: false, did: cmd, why: r.why, say: lastSaid };
+    };
+    const ask = chatAsk; chatAsk = null;
+    if (ask && Date.now() - ask.at < 60e3 && YES.test(t)) return act(ask.cmd, ask.args, ask.say);
+    // 그만: 자동 진행 중이면 바로 끔. 아니면 「그만」 규칙(stop) 그대로
+    let k = 0; try { k = B.stopIntent ? B.stopIntent(t) : 0; } catch (e) { }
+    if (k || /멈춰|멈추|정지|\bstop\b/i.test(t)) {
+      if (autoplay.on && k !== 2) { autoStop('chat'); return tell('autoplay', T('c_off')); }
+      if (k) { const r = stop(t); return { ok: r.ok, did: 'stop', stopped: r.stopped, say: lastSaid }; }
+      return tell('stop', T('c_off'));
+    }
+    const auto = /자동|알아서|\bauto/i.test(t), no = /(지\s*(마|말|않)|말고|꺼|끄|\boff\b|\bdon.?t\b)/i.test(t);
+    if (auto && no) { autoStop('chat'); return tell('autoplay', T('c_off')); }
+    if (no) return tell('status', chatStat());
+    if (/저장|세이브|\bsave\b/i.test(t)) {
+      const m = t.match(/(\d{1,2})\s*번/), last = +ls.get(LAST) || 0, n = Math.max(1, Math.min(24, m ? +m[1] : last || 1)), s = fill('c_saved', { n });
+      if (n !== last && ls.get(SKEY + n)) { chatAsk = { cmd: 'save', args: { slot: n }, say: s, at: Date.now() }; return tell('save', fill('c_over', { n }), { ok: false, why: 'confirm' }); }   // 주인이 직접 저장해 둔 칸은 되물음
+      return act('save', { slot: n }, s);
+    }
+    if (auto) { const p = autoPlan(t); return act('autoplay', { on: true, goal: p === 'com' ? '상업 발전' : p === 'mil' ? '군사 강화' : '' }, T('c_on')); }
+    if (/(뭐|뭘|무엇|무얼|무슨\s*일)\s*(을|를)?\s*(하|해|할|부터)|어떡|어떻게|조언|추천|what (next|now|should)|advice/i.test(t)) {
+      const s = state();
+      if (s.money < AUTO_POOR) return Object.assign(await act('research', null, T('c_poor')), { advice: 'poor' });
+      if (s.sta < s.staMax * 0.3) return tell('advice', T('c_tired'), { advice: 'tired' });
+      if (!s.retainers.length) return tell('advice', T('c_ret0'), { advice: 'retainers' });
+      return Object.assign(await act('research', null, T('c_tech')), { advice: 'research' });
+    }
+    const city = chatCity(t);
+    if (city) {
+      if (city.id === G.p.city) return tell('travel', fill('c_here', { c: city.name }), { here: true });
+      const b = batchim(city.name), c = city.name + (lang() === 'ko' ? (b && b !== 8 ? '으로' : '로') : '');
+      if (!guard('travel', CMD.travel)) speakT(fill('c_go', { c }));   // 길에서 대화가 이어지므로 떠나기 전에 말함
+      return act('travel', { city: city.id });
+    }
+    if (GO_WORD.test(t)) return tell('travel', T('c_where'), { ok: false, why: 'no_city' });
+    if (/지도|\bmap\b/i.test(t)) return act('map', null, T('c_open'));
+    if (/가신|부하|retainer/i.test(t)) return act('retainers', null, T('c_open'));
+    if (/연구|research/i.test(t)) return act('research', null, T('c_open'));
+    if (/다음|\bnext\b/i.test(t) && msgOpen()) return act('msg.next');
+    if (/다음|하루|쉬어|쉬자|쉴래|\bnext\b|\brest\b/i.test(t)) return act('next_day', null, T('c_day'));
+    return tell('status', chatStat());
+  }
+
   // ================= 6. 운반: CustomEvent · storage · WebSocket =================
   const emit = (type, detail) => { try { window.dispatchEvent(new CustomEvent(type, { detail })); } catch (e) { } };
   window.addEventListener('bangja:cmd', e => { const d = e.detail || {}; run(d).then(r => { emit('bangja:result', r); wsSend(Object.assign({ t: 'result' }, r)); }); });
@@ -476,5 +563,5 @@
   setTimeout(wsOpen, 1500);
 
   window.BangjaAgent = { version: VERSION, state, get: getPath, run, commands, tier, paidTier: () => syncEnt(), trialLeft, isTrial, trialOverBox, buyTier2, on(fn) { if (typeof fn === 'function') subs.push(fn); return () => { const i = subs.indexOf(fn); if (i >= 0) subs.splice(i, 1); }; },
-    rename, renameWin, renameList, isHistorical, getNpcDisplayName, firstMeetName, swapNames, stop, _cmd: CMD, _txt: TXT };
+    rename, renameWin, renameList, isHistorical, getNpcDisplayName, firstMeetName, swapNames, stop, label: T, _cmd: CMD, _txt: TXT };
 })();
