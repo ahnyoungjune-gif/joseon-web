@@ -1,148 +1,76 @@
-/* ==== npc_chat_count.js — 하루 NPC 대화 5마디 한도 (안드로이드판) ====
-   §6-8 설계서 기준. 방자·방년이 AI 호출(bangja1210.js)은 별도 카운트.
-   자정 = 한국 시간(KST, UTC+9) 기준.
-   저장: localStorage 'npc_chat_count'(오늘 쓴 마디 수) · 'npc_chat_reset_date'(그 날짜). 옛 'NCC' {count,date} 는 처음 읽을 때 옮기고 지움.
-   글: 키 npc_chat_limit_title/body/btn_more/btn_close, 26개 언어 칸(ko·en 값, 나머지 빈칸=en 폴백). 폴백: 해당 언어 → en → ko */
+/* ==== npc_chat_count.js (12/14, ncc1214b) 방자·방년이 AI 하루 한도 (안드로이드판) ====
+   설계서 §6-6·§6-7. 안드로이드판은 일반 NPC 대화가 무제한이라 세지 않는다(§6-8 은 PC판 전용).
+   세는 것: 실제 AI 호출(window.BANGJA_AI)뿐. FAQ·정해진 대사·「그만」 답·chat 명령은 안 셈. 실패한 호출은 되돌림.
+   바꾸기: 아래 CFG.mode 하나 — 'count' = 하루 N마디 · 'time' = 하루 N분. 이 파일보다 먼저 window.NPC_CHAT_LIMIT = { mode:'time' } 로도 됨.
+   time 이 재는 것: 호출 시작 ~ 대답을 닫을 때까지, 한 번에 최대 maxCallSec 초(켜 두고 자리 비움 대비).
+   횟수와 시간은 mode 와 상관없이 둘 다 적으므로 낮에 바꿔도 그날 쓴 만큼 이어진다.
+   저장: localStorage npc_chat_count(횟수) · npc_chat_ms(시간) · npc_chat_reset_date(기기 현지 날짜, 바뀌면 0).
+   쓰기: const t = NpcChatCount.begin(); if (!t) 한도 초과; 실패 → t.cancel(); 대답 받음·닫음 → t.mark(). (bangja1210.js aiSay) */
 (function () {
   'use strict';
+  const CFG = Object.assign({
+    mode: 'count',                     // ← 'count' | 'time'
+    count: { free: 5, paid: 20 },      // 하루 마디(설계서 §6-6)
+    time: { free: 5, paid: 20 },       // TODO(오너 결정): 하루 분. 설계서에 없어 임시값
+    maxCallSec: 60
+  }, window.NPC_CHAT_LIMIT || {});
+  const K_COUNT = 'npc_chat_count', K_MS = 'npc_chat_ms', K_DATE = 'npc_chat_reset_date';
 
-  const KEY_COUNT = 'npc_chat_count', KEY_DATE = 'npc_chat_reset_date', OLD_KEY = 'NCC';
-  const LIMIT = 5;
-
-  // --- KST 오늘 날짜 문자열 'YYYY-MM-DD' ---
-  function kstToday() {
-    const now = new Date(Date.now() + 9 * 3600 * 1000);
-    return now.toISOString().slice(0, 10);
-  }
-
-  // --- 저장/불러오기 (옛 NCC {count,date} 는 한 번 옮기고 지움) ---
-  function migrate() {
-    try {
-      const raw = localStorage.getItem(OLD_KEY);
-      if (raw === null) return;
-      if (localStorage.getItem(KEY_COUNT) === null && localStorage.getItem(KEY_DATE) === null) {
-        const o = JSON.parse(raw) || {};
-        if (typeof o.count === 'number' && o.date) { localStorage.setItem(KEY_COUNT, String(o.count)); localStorage.setItem(KEY_DATE, String(o.date)); }
-      }
-      localStorage.removeItem(OLD_KEY);
-    } catch (e) { try { localStorage.removeItem(OLD_KEY); } catch (e2) {} }
+  const today = () => { const d = new Date(), p = n => String(n).padStart(2, '0'); return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); };
+  let mem = null;   // localStorage 를 못 쓰는 기기에서는 켜 둔 동안만 셈
+  function save(s) {
+    mem = s;
+    try { localStorage.setItem(K_COUNT, String(s.count)); localStorage.setItem(K_MS, String(s.ms)); localStorage.setItem(K_DATE, s.date); } catch (e) { }
   }
   function load() {
-    migrate();
-    try { return { count: parseInt(localStorage.getItem(KEY_COUNT), 10) || 0, date: localStorage.getItem(KEY_DATE) || '' }; } catch (e) { return {}; }
-  }
-  function save(d) {
-    try { localStorage.setItem(KEY_COUNT, String(d.count)); localStorage.setItem(KEY_DATE, d.date); } catch (e) {}
-  }
-
-  // --- 날짜가 바뀌었으면 초기화 ---
-  function getState() {
-    const today = kstToday();
-    let d = load();
-    if (d.date !== today) { d = { count: 0, date: today }; save(d); }
-    return d;
+    const num = k => Math.max(0, parseInt(localStorage.getItem(k), 10) || 0);
+    let s = mem;
+    try { if (localStorage.getItem(K_DATE)) s = { count: num(K_COUNT), ms: num(K_MS), date: localStorage.getItem(K_DATE) }; } catch (e) { }
+    if (!s || s.date !== today()) { s = { count: 0, ms: 0, date: today() }; save(s); }
+    return s;
   }
 
-  // --- 무제한 여부 (방자·방년이 구독 중이면 npc 대화도 무제한) ---
-  function isUnlimited() {
-    // BangjaBilling 구독 상태 확인 (동기 캐시값 우선)
-    if (window.BangjaBilling && typeof BangjaBilling._store === 'function') {
-      try {
-        const ent = JSON.parse(localStorage.getItem('bangjaEnt1210') || '{}');
-        if (ent && ent.paid) return true;
-      } catch (e) {}
-    }
-    // 실제 이용권: 저장값 bangjaEnt1210 {ent, exp} 가 아직 안 끝났으면 무제한. 만료되면 한도 복원(당일 카운트 그대로)
-    try {
-      const e2 = JSON.parse(localStorage.getItem('bangjaEnt1210') || 'null');
-      if (e2 && e2.ent && (!e2.exp || new Date(e2.exp).getTime() > Date.now())) return true;   // exp 없으면 끝날 때 없는 이용권으로 봄
-    } catch (e) {}
-    // ?test=bangjapaid 쿼리로 테스트 가능
-    if (location.search.includes('bangjapaid')) return true;
-    return false;
+  // 이용권(1단계). 끝난 이용권은 무료로 봄. window.BANGJA_PAID 는 주 1시간 무료 체험 중에도 켜지므로 보지 않음
+  function paid() {
+    if (/[?&]test=bangja(paid|[12]\b)/.test(location.search)) return true;
+    try { const e = JSON.parse(localStorage.getItem('bangjaEnt1210') || 'null'); return !!e && (!e.exp || new Date(e.exp).getTime() > Date.now()); } catch (e) { return false; }
   }
+  const mode = () => CFG.mode === 'time' ? 'time' : 'count';
+  const limit = () => CFG[mode()][paid() ? 'paid' : 'free'];
+  const used = () => { const s = load(); return mode() === 'time' ? s.ms / 60e3 : s.count; };   // 마디 또는 분
+  const remaining = () => Math.max(0, limit() - used());
 
-  // --- 글(26개 언어 칸). ko·en 만 채움, 나머지는 빈칸 → en 폴백 ---
-  const LANGS = ['ko','en','ja','zh-CN','zh-TW','es','pt','de','fr','ru','vi','id','tr','pl','it','uk','th','ar','hi','ms','nl','sv','cs','hu','fil','ro'];
-  const KEYS = ['npc_chat_limit_title', 'npc_chat_limit_body', 'npc_chat_limit_btn_more', 'npc_chat_limit_btn_close'];
-  const VAL = {
-    ko: ['오늘 대화를 모두 쓰셨습니다.', '내일 자정에 5마디가 다시 채워집니다.', '더 많은 대화 보러 가기 →', '닫기'],
-    en: ["You've used all of today's conversations.", 'Your 5 chats refill at midnight tomorrow.', 'Get more conversations →', 'Close']
-  };
-  const I18N = {};
-  LANGS.forEach(function (l) { I18N[l] = {}; KEYS.forEach(function (k, n) { I18N[l][k] = (VAL[l] && VAL[l][n]) || ''; }); });
-  function curLang() { try { return (window.TJ_LANG1210 && TJ_LANG1210.cur && TJ_LANG1210.cur()) || window.LANG || 'ko'; } catch (e) { return 'ko'; } }
-  function tr(key) {   // 해당 언어 → en → ko
-    const L = curLang();
-    return (I18N[L] && I18N[L][key]) || (I18N.en && I18N.en[key]) || I18N.ko[key] || key;
-  }
-
-  // --- 팝업 표시: 한도 초과 안내 ---
-  function showLimitPopup() {
-    // openWin이 로드돼 있으면 사용, 아니면 alert 대체
-    const html =
-      '<div class="ncc-popup" style="text-align:center;padding:8px 0 4px">' +
-      '<p style="margin:0 0 6px"><b>' + tr('npc_chat_limit_title') + '</b></p>' +
-      '<p style="margin:0 0 14px;color:#888;font-size:.9em">' + tr('npc_chat_limit_body') + '</p>' +
-      '<div style="display:flex;justify-content:space-between;gap:8px">' +
-      '<button class="act" id="ncc-close" style="flex:1">' + tr('npc_chat_limit_btn_close') + '</button>' +
-      '<button class="act" id="ncc-pay" style="flex:2;background:#a0522d;color:#fff">' +
-      tr('npc_chat_limit_btn_more') + '</button>' +
-      '</div></div>';
-
-    if (typeof openWin === 'function') {
-      openWin(tr('npc_chat_limit_title'), html, function (w) {
-        w.querySelector('#ncc-close').addEventListener('click', function () {
-          if (typeof closeWin === 'function') closeWin();
-        });
-        w.querySelector('#ncc-pay').addEventListener('click', function () {
-          if (typeof closeWin === 'function') closeWin();
-          // 방자·방년이 결제 화면 열기
-          if (window.BangjaBilling && typeof BangjaBilling.buy === 'function') {
-            try { BangjaBilling.buy('방자'); } catch (e) {}   // 실제 결제(1단계 월 구독)
-          } else if (window.Bangja && typeof Bangja.openPay === 'function') {
-            Bangja.openPay();
-          } else if (window.Bangja1210 && typeof Bangja1210.openPay === 'function') {
-            Bangja1210.openPay();
-          } else {
-            // 직접 bangja1210.js payWin 에 접근 불가 — 오두막 이동 안내
-            if (typeof say === 'function') {
-              say('방자 오두막에서 이용권을 구매할 수 있습니다.');
-            }
-          }
-        });
-      });
-    } else {
-      alert(tr('npc_chat_limit_title') + '\n' + tr('npc_chat_limit_body'));
-    }
-  }
-
-  // --- 공개 API ---
-  window.NpcChatCount = {
-    i18n: I18N, tr: tr,   // 다른 언어는 NpcChatCount.i18n['ja'].npc_chat_limit_title = '…' 로 채움
-    // talk() 첫 줄에서 호출. 대화 가능이면 true, 한도 초과면 false.
-    tryChat: function () {
-      if (isUnlimited()) return true;
-      const d = getState();
-      if (d.count >= LIMIT) {
-        showLimitPopup();
-        return false;
+  function begin() {
+    if (remaining() <= 0) return null;
+    const s = load(), day = s.date, t0 = Date.now(); let charged = 0, off = false;
+    s.count++; save(s);
+    return {
+      mark() {   // 지금까지 걸린 시간을 더함(여러 번 불러도 늘어난 만큼만)
+        if (off) return; const ms = Math.min(CFG.maxCallSec * 1000, Math.max(0, Date.now() - t0)), s = load();
+        if (s.date === day && ms > charged) { s.ms += ms - charged; charged = ms; save(s); }
+      },
+      cancel() {   // 호출 실패: 안 쓴 것으로
+        if (off) return; off = true; const s = load();
+        if (s.date === day) { s.count = Math.max(0, s.count - 1); s.ms = Math.max(0, s.ms - charged); save(s); }
       }
-      d.count++;
-      save(d);
-      return true;
-    },
-    // 현재 남은 마디 수
-    remaining: function () {
-      if (isUnlimited()) return Infinity;
-      const d = getState();
-      return Math.max(0, LIMIT - d.count);
-    },
-    // 테스트용: 카운트 강제 세팅
-    _set: function (n) {
-      const d = getState();
-      d.count = n;
-      save(d);
-    },
+    };
+  }
+
+  // ---- 글(26개 언어, ko 부터 LANGS 차례) ----
+  const LANGS = ['ko', 'en', 'ja', 'zh-CN', 'zh-TW', 'es', 'pt', 'de', 'fr', 'ru', 'vi', 'id', 'tr', 'pl', 'it', 'uk', 'th', 'ar', 'hi', 'ms', 'nl', 'sv', 'cs', 'hu', 'fil', 'ro'];
+  const TXT = {
+    npc_chat_limit_title: ['오늘 AI 대화', 'AI chat today', '今日のAI会話', '今日AI对话', '今日AI對話', 'Chat IA de hoy', 'Chat de IA hoje', 'KI-Chat heute', 'Chat IA du jour', 'ИИ-чат сегодня', 'Trò chuyện AI hôm nay', 'Obrolan AI hari ini', 'Bugünkü YZ sohbeti', 'Czat AI dzisiaj', 'Chat IA di oggi', 'ШІ-чат сьогодні', 'แชต AI วันนี้', 'محادثة الذكاء الاصطناعي اليوم', 'आज की AI बातचीत', 'Sembang AI hari ini', 'AI-chat vandaag', 'AI-chatt i dag', 'AI chat dnes', 'Mai MI-csevegés', 'AI chat ngayon', 'Chat AI azi'],
+    npc_chat_limit_count: ['{n}마디', '{n} messages', '{n}回', '{n}句', '{n}句', '{n} mensajes', '{n} mensagens', '{n} Nachrichten', '{n} messages', 'Сообщений: {n}', '{n} tin nhắn', '{n} pesan', '{n} mesaj', 'Wiadomości: {n}', '{n} messaggi', 'Повідомлень: {n}', '{n} ข้อความ', 'الرسائل: {n}', '{n} संदेश', '{n} mesej', '{n} berichten', '{n} meddelanden', 'Zprávy: {n}', '{n} üzenet', '{n} mensahe', 'Mesaje: {n}'],
+    npc_chat_limit_time: ['{n}분', '{n} min', '{n}分', '{n}分钟', '{n}分鐘', '{n} min', '{n} min', '{n} Min.', '{n} min', '{n} мин', '{n} phút', '{n} menit', '{n} dk', '{n} min', '{n} min', '{n} хв', '{n} นาที', '{n} دقيقة', '{n} मिनट', '{n} minit', '{n} min', '{n} min', '{n} min', '{n} perc', '{n} min', '{n} min'],
+    npc_chat_limit_btn_more: ['더 말하기', 'More chat', 'もっと話す', '更多对话', '更多對話', 'Más chat', 'Mais chat', 'Mehr Chat', 'Plus de chat', 'Больше чата', 'Trò chuyện thêm', 'Obrolan lagi', 'Daha fazla sohbet', 'Więcej czatu', 'Altra chat', 'Більше чату', 'คุยเพิ่ม', 'محادثة أكثر', 'और बातचीत', 'Sembang lagi', 'Meer chat', 'Mer chatt', 'Více chatu', 'Több csevegés', 'Dagdag na chat', 'Mai mult chat'],
+    npc_chat_limit_btn_close: ['닫기', 'Close', '閉じる', '关闭', '關閉', 'Cerrar', 'Fechar', 'Schließen', 'Fermer', 'Закрыть', 'Đóng', 'Tutup', 'Kapat', 'Zamknij', 'Chiudi', 'Закрити', 'ปิด', 'إغلاق', 'बंद करें', 'Tutup', 'Sluiten', 'Stäng', 'Zavřít', 'Bezárás', 'Isara', 'Închide']
   };
+  function tr(key) {
+    let l = 'ko'; try { l = (window.TJ_LANG1210 && TJ_LANG1210.cur && TJ_LANG1210.cur()) || window.LANG || 'ko'; } catch (e) { }
+    const i = LANGS.indexOf(l); return TXT[key][i < 0 ? 1 : i];
+  }
+  // 한도 알림 글: 제목 · 「5마디 · ↻ 00:00」 · 단추
+  const texts = () => ({ title: tr('npc_chat_limit_title'), body: tr('npc_chat_limit_' + mode()).replace('{n}', limit()) + ' · ↻ 00:00', more: tr('npc_chat_limit_btn_more'), close: tr('npc_chat_limit_btn_close') });
+
+  window.NpcChatCount = { version: 'ncc1214b', cfg: CFG, begin, remaining, used, limit, mode, paid, texts, _txt: TXT, _langs: LANGS };
 }());

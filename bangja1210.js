@@ -12,7 +12,7 @@
   B.state = load; B.resetPick = () => { const s = load(); s.companion = null; s.nextBundle = 0; save(s); ls.set('bangja-pick', ''); };   // 새 게임에서만 호출
   const isPaid = () => window.BANGJA_PAID === true || /[?&]test=bangjapaid/.test(location.search) || !!ls.get(ENT);
   B.paid = isPaid;
-  const L = id => H.lines[id], one = (sp, kind, n) => Object.values(H.lines).filter(l => l.s === sp && l.k === kind)[n || 0];
+  const L = id => H.lines[id], one = (sp, kind, n) => kindsOf(sp, kind)[n || 0];   // id 까지 있어야 speak 가 말함
   const kindsOf = (sp, kind) => Object.entries(H.lines).filter(([, l]) => l.s === sp && l.k === kind).map(([id, l]) => ({ id, ...l }));
   const kstDay = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 
@@ -135,8 +135,20 @@
     if (/방자|방년/.test(text) && !text.includes(B.name[s.companion])) return speak(one(s.companion, 'other_unknown').id);
     await loadFaq();   // 설계4 FAQ 매처(서버·모델 없음): 확실하면 AI 0회·0원, 애매하면 유료 AI 로
     if (window.FaqMatch) { try { const r = FaqMatch.match(text, s.companion, null, platform() === 'pc' ? 'unity' : platform() === 'demo' ? 'demo' : 'android'); B.lastMatch = r; if (r && r.decision === 'faq') { voice(r.lineId, s.companion); return say(B.name[s.companion] + ': ' + r.answer); } } catch (e) { console.warn('[bangja faq]', e); } }
-    if (typeof window.BANGJA_AI === 'function') return say(B.name[s.companion] + ': ' + await window.BANGJA_AI(s.companion, text));
+    if (typeof window.BANGJA_AI === 'function') return aiSay(s, text);
     return say('(AI 대화는 아직 연결 전입니다. 보낸 말: ' + text + ')');
+  }
+  // 실제 AI 호출은 여기서만 — 하루 한도(npc_chat_count.js). 넘으면 정해진 대사, 무료면 이용권 안내까지. 호출 실패는 안 셈
+  async function aiSay(s, text) {
+    const N = window.NpcChatCount, t = N && N.begin(), sp = s.companion;
+    if (N && !t) {
+      await speak(one(sp, 'farewell').id); if (N.paid()) return;
+      const x = N.texts(), k = await modal(x.title, x.body, [{ key: 'close', label: x.close }, { key: 'more', label: x.more }]);
+      if (k === 'more' && await payWin(s) === 'ok') { s.wasPaid = true; save(s); await speak(rnd(kindsOf(sp, 'hire_done')).id); }
+      return;
+    }
+    let a; try { a = await window.BANGJA_AI(sp, text); } catch (e) { if (t) t.cancel(); console.warn('[bangja ai]', e); return speak(one(sp, 'offline').id); }
+    if (t) t.mark(); try { await say(B.name[sp] + ': ' + a); } finally { if (t) t.mark(); }
   }
   async function talkAI(s) {
     if (typeof B.hook === 'function') return B.hook(s.companion);
