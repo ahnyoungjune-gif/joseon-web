@@ -135,13 +135,18 @@
     if (/방자|방년/.test(text) && !text.includes(B.name[s.companion])) return speak(one(s.companion, 'other_unknown').id);
     await loadFaq();   // 설계4 FAQ 매처(서버·모델 없음): 확실하면 AI 0회·0원, 애매하면 유료 AI 로
     if (window.FaqMatch) { try { const r = FaqMatch.match(text, s.companion, null, platform() === 'pc' ? 'unity' : platform() === 'demo' ? 'demo' : 'android'); B.lastMatch = r; if (r && r.decision === 'faq') { voice(r.lineId, s.companion); return say(B.name[s.companion] + ': ' + r.answer); } } catch (e) { console.warn('[bangja faq]', e); } }
-    if (typeof window.BANGJA_AI === 'function') return say(B.name[s.companion] + ': ' + await window.BANGJA_AI(s.companion, text));
+    if (typeof window.BANGJA_AI === 'function') {
+      const N = window.NpcChatCount, q = N ? N.tryAI() : { ok: true };   // 하루 한도(npc_chat_count.js): AI 를 부르는 이 자리에서만 셈
+      if (!q.ok) return say(q.message);
+      return say(B.name[s.companion] + ': ' + await window.BANGJA_AI(s.companion, text));
+    }
     return say('(AI 대화는 아직 연결 전입니다. 보낸 말: ' + text + ')');
   }
   async function talkAI(s) {
+    // hook·BANGJA_TALK 로 대화를 통째로 바꾸면, 그쪽에서 AI 를 부르기 직전 NpcChatCount.tryAI(), 끝날 때 end() 를 부를 것
     if (typeof B.hook === 'function') return B.hook(s.companion);
     if (typeof window.BANGJA_TALK === 'function') return window.BANGJA_TALK(s.companion);
-    for (let i = 0; i < 20; i++) { const t = await B.ask(s.companion); if (!t) return; await reply(s, t); }
+    try { for (let i = 0; i < 20; i++) { const t = await B.ask(s.companion); if (!t) return; await reply(s, t); } } finally { if (window.NpcChatCount) NpcChatCount.end(); }
   }
   async function offerFlow(s, force) {
     const sp = s.companion, expiredCase = force === 'expired';
