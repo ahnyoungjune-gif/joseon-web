@@ -1,0 +1,139 @@
+{
+ "_설명": "허리에 찬 칼(Sword): 엉덩이 축(x 오른→왼 엉덩관절, y 위, z 앞)에서 칼집을 밀고(m) 눕힘(도). weight_up·belly = 모양 키 1마다(키 값 = 막대 0~1 × BAR_MAX), flex = 왼 허벅지를 앞으로 접음(15°→90° 를 0→1), ext = 뒤로 폄(5°→40°), bend = 윗몸 굽힘(3°→18°), *_fat = 살찐 정도(weight_up/5 + belly/4) 배. pitch = x 축 돌림, splay = 칼끝이 바깥으로. credit = 동작(막기·점프) 자체가 이미 밖으로 뺀 만큼 덜 미는 비율, rest_out = 서 있을 때 칼 뼈의 x. 손에 쥐었는지는 칼끝 방향으로 봄(손과의 거리로 보면 팔이 스칠 때 꺼짐). 조총(Gun)은 옛 식 그대로: 두 손에서 15 cm 넘게 떨어져 있으면 골반→무기 수평 방향으로 Σ(키 값 × m/키1). 맞춘 도구 x11_dump.py → x11_fit.py, 같은 식 파이썬 판 x11_rule.py (12/14, item 401 b)",
+ "male": {
+  "Sword": {
+   "weight_up": {
+    "out": 0.0235,
+    "up": 0.0043,
+    "fwd": -0.0028,
+    "pitch": 4.69,
+    "splay": -0.45
+   },
+   "belly": {
+    "out": 0.0062,
+    "up": 0.0018,
+    "fwd": -0.0009,
+    "pitch": 2.34,
+    "splay": 0.02
+   },
+   "flex": {
+    "out": 0.0342,
+    "out_fat": -0.0213,
+    "pitch": 8.82,
+    "pitch_fat": -16.26,
+    "splay": -7.04
+   },
+   "ext": {
+    "out": -0.0026,
+    "out_fat": -0.0174,
+    "pitch": 13.95,
+    "splay": 10.89
+   },
+   "bend": {
+    "out": 0.0369,
+    "pitch": 0.81
+   },
+   "credit": 0.903,
+   "rest_out": 0.1605
+  },
+  "Gun": {
+   "weight_up": 0.0118,
+   "belly": 0.0
+  }
+ },
+ "male_check_cm": {
+  "base": {
+   "Sword": 2.7,
+   "Gun": 1.8
+  },
+  "fat_before": {
+   "Sword": [
+    5.64,
+    "Cast_Magic f31"
+   ],
+   "Gun": [
+    3.76,
+    "Run f12"
+   ]
+  },
+  "fat_after": {
+   "Sword": [
+    2.79,
+    "Walk f42"
+   ],
+   "Gun": [
+    1.81,
+    "Run f12"
+   ]
+  },
+  "설명": "이 표는 12/08 옛 식(체중 키만) 값. 새 식 값은 x10_hw_extremes.py sword 로 잰 보고_키몸무게401_1214.md 4절"
+ },
+ "female": {
+  "Sword": {
+   "weight_up": {
+    "out": 0.0193,
+    "up": 0.0111,
+    "fwd": 0.0045,
+    "pitch": 3.65,
+    "splay": 1.29
+   },
+   "belly": {
+    "out": 0.0096,
+    "up": 0.0055,
+    "fwd": -0.0018,
+    "pitch": 0.83,
+    "splay": -1.93
+   },
+   "flex": {
+    "out": 0.0368,
+    "out_fat": -0.0323,
+    "pitch": 8.82,
+    "pitch_fat": 4.45,
+    "splay": -7.54
+   },
+   "ext": {
+    "out": 0.0084,
+    "out_fat": 0.005,
+    "pitch": 11.73,
+    "splay": 5.82
+   },
+   "bend": {
+    "out": 0.0046,
+    "pitch": 17.71
+   },
+   "credit": 1,
+   "rest_out": 0.1576
+  },
+  "Gun": {
+   "weight_up": 0.0077,
+   "belly": 0.0
+  }
+ },
+ "female_check_cm": {
+  "base": {
+   "Sword": 2.21,
+   "Gun": 0.69
+  },
+  "fat_before": {
+   "Sword": [
+    5.06,
+    "Cast_Magic f31"
+   ],
+   "Gun": [
+    1.62,
+    "Run f12"
+   ]
+  },
+  "fat_after": {
+   "Sword": [
+    2.52,
+    "Dodge_Back f31"
+   ],
+   "Gun": [
+    1.6,
+    "Run f12"
+   ]
+  },
+  "설명": "이 표는 12/08 옛 식(체중 키만) 값. 새 식 값은 x10_hw_extremes.py sword 로 잰 보고_키몸무게401_1214.md 4절"
+ }
+}

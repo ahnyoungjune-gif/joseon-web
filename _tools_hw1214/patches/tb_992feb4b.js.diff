@@ -1,0 +1,32 @@
+--- a/tb_992feb4b.js
++++ b/tb_992feb4b.js
+@@ -2429,15 +2429,13 @@
+ function hwCommit(k) { log(k, { v: CC[k] }); rr(); }
+ const HOLD = { t: 0, k: '', done: 0, on: 0 };
+ function holdStop() { if (!HOLD.on) return; HOLD.on = 0; clearTimeout(HOLD.t); if (HOLD.done) { const k = HOLD.k; setTimeout(() => { HOLD.done = 0; hwCommit(k); }, 0); } }
+-// 오너 12/11 가속 → 2차(master 반려 2번: 끝에서 너무 빠름) — 한 번에 늘 1씩, 가장 빠를 때 몸무게 초당 20kg 상한.
+-// 키는 같은 기준을 cm 로 비례(키 범위 80cm / 몸무게 범위 150kg × 20 ≈ 초당 10.6cm). 0.4초 뒤 반복 → 처음 1초 느리게 → 그 뒤 상한 속도
+-const HOLD_SPEC = { delay: 400, fastAt: 1000, weight: { slow: 125, fast: 50 }, height: { slow: 235, fast: 94 } };
++// 12/14 세 판 같게(title1126.js · JStart.cs): 누르는 순간 1, 누르고 있으면 0.6초 뒤부터 0.25초마다 5씩(초당 20 — 12/11 상한 그대로). 손 떼거나 끝값이면 멈춤
++const HOLD_SPEC = { delay: 600, gap: 250, step: 5 };
+ function holdStart(k, d) {
+-  holdStop(); Object.assign(HOLD, { k, done: 0, on: 1 }); const t0 = Date.now() + HOLD_SPEC.delay;
+-  const tick = () => { if (!HOLD.on) return; const el = Date.now() - t0;
+-    hwSet(k, CC[k] + d); HOLD.done = 1; const sp = HOLD_SPEC[k];
++  holdStop(); Object.assign(HOLD, { k, done: 1, on: 1 }); hwSet(k, CC[k] + d);
++  const tick = () => { if (!HOLD.on) return; hwSet(k, CC[k] + d * HOLD_SPEC.step);
+     if (CC[k] <= HW_LIM[k][0] || CC[k] >= HW_LIM[k][1]) return;   // 끝값에서 멈춤
+-    HOLD.t = setTimeout(tick, el >= HOLD_SPEC.fastAt ? sp.fast : sp.slow); };
++    HOLD.t = setTimeout(tick, HOLD_SPEC.gap); };
+   HOLD.t = setTimeout(tick, HOLD_SPEC.delay);
+ }
+ ['pointerup', 'pointercancel', 'blur'].forEach(ev => window.addEventListener(ev, holdStop, true));
+@@ -2452,7 +2450,7 @@
+   st.querySelectorAll('[data-sx]').forEach(b => b.onclick = () => { CC.sex = b.dataset.sx; if (CC.pt && !sexOk(CC.pt, CC.sex)) CC.pt = CC.sex === 'f' ? 'f_modern' : 'm_modern'; log('sex', { sex: CC.sex }); rr(); });
+   [['age', v => v], ['looks', v => v + '/10'], ['life', v => v + L('yr')]].forEach(([k, f]) => { const e = $('m27-' + k);
+     e.oninput = () => { CC[k] = +e.value; $('m27-v-' + k).textContent = f(CC[k]); }; e.onchange = () => { CC[k] = +e.value; log(k, { v: CC[k] }); rr(); }; });
+-  st.querySelectorAll('[data-d]').forEach(b => { b.onclick = () => { if (HOLD.done) { HOLD.done = 0; return; } hwSet(b.dataset.d, CC[b.dataset.d] + +b.dataset.v); hwCommit(b.dataset.d); };
++  st.querySelectorAll('[data-d]').forEach(b => { b.onclick = ev => { if (ev && ev.detail) return; /* 손가락·마우스는 pointerdown 이 이미 1 더함, 여기는 자판(Enter)만 */ hwSet(b.dataset.d, CC[b.dataset.d] + +b.dataset.v); hwCommit(b.dataset.d); };
+     b.onpointerdown = ev => { if (!ev.button) holdStart(b.dataset.d, +b.dataset.v); }; b.onpointerleave = holdStop; b.oncontextmenu = ev => ev.preventDefault(); });
+   st.querySelectorAll('input.hwn').forEach(n => { const k = n.dataset.hwn;
+     n.onfocus = () => { try { n.select(); } catch (e) {} };

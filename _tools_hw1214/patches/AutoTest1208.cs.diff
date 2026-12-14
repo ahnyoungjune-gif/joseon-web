@@ -1,0 +1,19 @@
+--- a/AutoTest1208.cs
++++ b/AutoTest1208.cs
+@@ -183,14 +183,14 @@
+                 // 오너 12/11 추가: ± 누르고 있으면 가속 — ① 규칙 흉내 표 ② 실제 화면 단추를 「누르고 있음」으로 두고 시간별 값·캡처
+                 foreach (var row in new[] { ("몸무게 + 35부터", 35, 1, 35, 185), ("키 + 150부터", 150, 1, 150, 230), ("키 - 230부터", 230, -1, 150, 230) })
+                 {
+-                    var s = "hw: 누름 표 " + row.Item1 + ":"; foreach (var sec in new[] { 0f, 0.39f, 0.5f, 1f, 1.5f, 2f, 2.5f, 3f, 4f }) s += $" {sec:0.##}s={JStart.NbSim1211(row.Item2, row.Item3, row.Item4, row.Item5, sec)}"; Log(s);
++                    var s = "hw: 누름 표 " + row.Item1 + ":"; foreach (var sec in new[] { 0f, 0.59f, 0.61f, 1f, 1.5f, 2f, 2.5f, 3f, 4f }) s += $" {sec:0.##}s={JStart.NbSim1211(row.Item2, row.Item3, row.Item4, row.Item5, sec)}"; Log(s);
+                 }
+                 const BindingFlags SFJ = BindingFlags.Static | BindingFlags.NonPublic | BindingFlags.Public; var jt = typeof(JStart);
+                 foreach (var hk in new[] { ("w+", "w", 35), ("h+", "h", 150) })
+                 {
+                     if (hk.Item2 == "w") cc.weight = hk.Item3; else cc.height = hk.Item3; yield return new WaitForSeconds(0.5f);
+                     if (hk.Item2 == "w") cc.weight += 1; else cc.height += 1;   // 누른 순간 1 (MouseDown 과 같음)
+-                    float t0h = Time.unscaledTime; JStart.nbTestHold1211 = true; jt.GetField("nbHold", SFJ)?.SetValue(null, hk.Item1); jt.GetField("nbHoldT", SFJ)?.SetValue(null, t0h); jt.GetField("nbNextT", SFJ)?.SetValue(null, t0h + 0.4f);
++                    float t0h = Time.unscaledTime; JStart.nbTestHold1211 = true; jt.GetField("nbHold", SFJ)?.SetValue(null, hk.Item1); jt.GetField("nbHoldT", SFJ)?.SetValue(null, t0h); jt.GetField("nbNextT", SFJ)?.SetValue(null, t0h + JStart.NB_HOLD_FIRST);
+                     foreach (var at in new[] { 0.5f, 1f, 1.5f, 2f, 2.5f, 3f })
+                     {
+                         while (Time.unscaledTime - t0h < at) yield return null;

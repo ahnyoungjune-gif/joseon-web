@@ -1,0 +1,27 @@
+--- a/JStart.cs
++++ b/JStart.cs
+@@ -332,12 +332,12 @@
+             Pair(x, ref y, hw, JBody1208.T("belly"), cc.bBelly.ToString(), ref cc.bBelly, 0, 100, JBody1208.T("chest"), cc.bChest.ToString(), ref cc.bChest, 0, 100);
+         }
+         // ---------- 1211 키몸무게: 키·몸무게 칸 (막대 + −/+ 길게 누르면 빨라짐 + 숫자 직접 입력). 높이 74 = 옛 Pair 한 줄과 같음(BASIC_NEED_H1208 그대로) ----------
+-        // 오너 12/11 추가: 한 번 누르면 1. 누르고 있으면 0.4초 뒤부터 되풀이 — 1초까지 1초에 약 8번, 1초 뒤 약 20번, 2초 뒤 한 번에 5씩. 손 떼면 바로 멈춤, 끝값에서 멈춤
+-        const float NB_HOLD_FIRST = 0.40f, NB_REP_SLOW = 0.125f, NB_FAST_T = 1.0f, NB_REP_FAST = 0.05f, NB_STEP5_T = 2.0f; const int NB_STEP_BIG = 5, NB_CATCHUP_MAX = 8;
++        // 12/14 세 판 같게(웹 title1126.js · 체험판 evnote1126.js): 누르는 순간 1, 누르고 있으면 0.6초 뒤부터 0.25초마다 5씩(초당 20). 손 떼면 바로 멈춤, 끝값에서 멈춤
++        internal const float NB_HOLD_FIRST = 0.60f, NB_REP = 0.25f; const int NB_STEP_BIG = 5, NB_CATCHUP_MAX = 8;
+         static readonly Dictionary<string, string> nbBuf = new Dictionary<string, string>(); static string nbHold, nbFoc; static float nbHoldT, nbNextT; static GUIStyle nbSt;
+         internal static bool nbTestHold1211;   // 자동시험(-hw1211)만: 실제 단추를 누르지 않고 「누르고 있음」으로 본다
+         /// <summary>누른 시간 → (다음까지 간격 초, 한 번에 더할 값)</summary>
+-        internal static (float gap, int step) NbRate1211(float held) => held >= NB_STEP5_T ? (NB_REP_FAST, NB_STEP_BIG) : held >= NB_FAST_T ? (NB_REP_FAST, 1) : (NB_REP_SLOW, 1);
++        internal static (float gap, int step) NbRate1211(float held) => (NB_REP, NB_STEP_BIG);
+         /// <summary>시험용 흉내: 값 v0 에서 dir 쪽으로 secs 초 누르고 있을 때(fps 프레임) 값 — 화면 단추와 같은 규칙</summary>
+         internal static int NbSim1211(int v0, int dir, int lo, int hi, float secs, float fps = 60)
+         {
+@@ -381,7 +381,7 @@
+             if (!foc) nbBuf[key] = v.ToString();
+             return Mathf.Clamp(v, lo, hi);
+         }
+-        /// <summary>−/+ 단추: 한 번 누르면 1, 누르고 있으면 0.4초 뒤부터 되풀이(1초까지 초당 8번, 1초 뒤 초당 20번, 2초 뒤 5씩). 끝값이면 멈춤</summary>
++        /// <summary>−/+ 단추: 한 번 누르면 1, 누르고 있으면 0.6초 뒤부터 0.25초마다 5씩. 끝값이면 멈춤</summary>
+         static int HoldBtn1211(Rect r, string t, string id, int v, int dir, int lo, int hi)
+         {
+             bool ok = dir < 0 ? v > lo : v < hi, h = ok && (Hover(r) || nbHold == id);
