@@ -11,7 +11,7 @@
   const CFG = Object.assign({
     mode: 'count',                     // ← 'count' | 'time'
     count: { free: 5, paid: 20 },      // 하루 마디(설계서 §6-6)
-    time: { free: 5, paid: 20 },       // TODO(오너 결정): 하루 분. 설계서에 없어 임시값
+    time: { free: 5, paid: 20 },       // 하루 분(오너 확정 12/14)
     maxCallSec: 60
   }, window.NPC_CHAT_LIMIT || {});
   const K_COUNT = 'npc_chat_count', K_MS = 'npc_chat_ms', K_DATE = 'npc_chat_reset_date';
