@@ -171,6 +171,21 @@ function boot(lang) {
   const L = JSON.parse(rd('_tools_item1212/dc_named.json')).need, miss = [];
   for (const [ch, names] of Object.entries(L)) { const m = names.filter(n => !I.find(n) && !meds.includes(n) && !extra.has(n)); if (m.length) miss.push(ch + ': ' + m.join(',')); ok(!m.length, `${ch} 글에 나오는 물건 ${names.length}개 모두 게임에 있음${m.length ? ' — 없음: ' + m.join(',') : ''}`); }
 }
+/* 이순신 구국영웅전(yss1213) 100 퀘스트 글에 나오는 물건이 모두 게임에 있는지 (yss_named.json) */
+{
+  const { w } = boot('ko'), I = w.ITEM1212;
+  const meds = (w.run('window.__m=MEDS.map(m=>m.n)'), w.__m), J = JSON.parse(rd('_tools_item1212/yss_named.json'));
+  const tsrc = rd('techs.js') + rd('data.js') + rd('arms.js'), prods = [...tsrc.matchAll(/prod:\{n:'([^']+)'/g), ...tsrc.matchAll(/\bprod:'([^']+)'/g)].map(m => m[1]);
+  for (const nm of ['GEN_PROD', 'CORE_PROD']) { const i = tsrc.indexOf('const ' + nm + '='); if (i >= 0) for (const m of tsrc.slice(i, tsrc.indexOf('};', i)).matchAll(/:\s*'([^']+)'/g)) prods.push(m[1]); }
+  const eqs = [...rd('data.js').slice(rd('data.js').indexOf('const EQUIPS=')).split('];')[0].matchAll(/\bn:'([^']+)'/g)].map(m => m[1]);
+  const extra = new Set([...(J.already || []), ...prods, ...eqs]), same = J.same || {};
+  for (const [a, b] of Object.entries(same)) ok(!!I.find(b) || extra.has(b), `이순신 글 「${a}」 = 게임의 「${b}」 있음`);
+  for (const [ch, names] of Object.entries(J.need)) { const m = names.map(n => same[n] || n).filter(n => !I.find(n) && !meds.includes(n) && !extra.has(n)); ok(!m.length, `이순신 ${ch} 글에 나오는 물건 ${names.length}개 모두 게임에 있음` + (m.length ? ' — 없음: ' + m.join(',') : '')); }
+  const nameOf = id => (I.name ? I.name(id) : id);
+  const shop = { hwapo: 'weapon', sochong: 'weapon', girwe: 'weapon', gokshik: 'good', yangbok: 'good', gigidoseol: 'good' };
+  const MW3 = {}; vm.runInNewContext(rd('item1212_more.js'), { window: MW3 });
+  ok(Object.entries(shop).every(([id, k]) => MW3.ITEM1212_MORE[k][id]), '이순신 물건: 무기는 대장간, 옷감·곡식·책은 장터 표에 있음');
+}
 /* 일감 원고에 쓴 물건 id 가 등록소에 있는지 */
 {
   const W = {}; vm.runInNewContext(rd('item1212_txt.js'), { window: W });
